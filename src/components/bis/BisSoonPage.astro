@@ -9,6 +9,7 @@ import { localizePath, useTranslations } from '../../i18n/utils';
 import { bisTabEras, classes, classLabel, specLabel } from '../../config/bis';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTabs from '../EraTabs.astro';
+import BisAddonLink from './BisAddonLink.astro';
 import { bisEraCounts, bisPath, eraHrefs } from '../../lib/bis';
 import { bisT } from '../../i18n/bis';
 import '../../styles/guides.css';
@@ -52,6 +53,7 @@ const title = t('detailTitle', { name });
     </header>
     <p class="wf-bsoonpage__tag">{t('comingSoon')}</p>
     <p class="wf-bsoonpage__text">{s.text}</p>
+    <BisAddonLink locale={locale} />
     <p class="wf-bsoonpage__links">
       <a class="wf-gchip" href={localizePath('classes/' + cls, locale) + '/'}>{s.classPage}</a>
       <a class="wf-gchip" href={localizePath('classes/' + cls + '/' + guideSpec, locale) + '/'}>{s.guide}</a>

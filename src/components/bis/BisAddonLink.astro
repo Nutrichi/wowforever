@@ -1,0 +1,68 @@
+---
+/*
+ * Verwijzing naar onze eigen addon WoW Forever BiS op CurseForge (Nutri,
+ * 29 november 2026: "on each individual page there should be a link to this
+ * addon"). Staat op /bis/, op elke fasepagina, op elke lijst en op de
+ * Coming soon-pagina's. Eén regel, zonder beeld, in de stijl van de chips.
+ */
+import type { Locale } from '../../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const BIS_ADDON_URL = 'https://www.curseforge.com/wow/addons/wow-forever-bis-list';
+
+const S: Record<Locale, { lead: string; text: string; cta: string }> = {
+  en: { lead: 'WoW Forever BiS addon', text: 'These lists in game, on your character screen.', cta: 'Get it on CurseForge' },
+  nl: { lead: 'WoW Forever BiS-addon', text: 'Deze lijsten in het spel, op je characterscherm.', cta: 'Download op CurseForge' },
+  fr: { lead: 'Addon WoW Forever BiS', text: 'Ces listes en jeu, sur votre fenêtre de personnage.', cta: 'Télécharger sur CurseForge' },
+  es: { lead: 'Addon WoW Forever BiS', text: 'Estas listas en el juego, en la ventana de tu personaje.', cta: 'Descargar en CurseForge' },
+  it: { lead: 'Addon WoW Forever BiS', text: 'Queste liste in gioco, nella finestra del personaggio.', cta: 'Scarica su CurseForge' },
+  de: { lead: 'WoW Forever BiS-Addon', text: 'Diese Listen im Spiel, im Charakterfenster.', cta: 'Auf CurseForge laden' },
+};
+const s = S[locale];
+---
+
+<a class="wf-bisaddon" href={BIS_ADDON_URL} target="_blank" rel="noopener" data-pagefind-ignore>
+  <span class="wf-bisaddon__diamond" aria-hidden="true"></span>
+  <span class="wf-bisaddon__lead">{s.lead}</span>
+  <span class="wf-bisaddon__text">{s.text}</span>
+  <span class="wf-bisaddon__cta">{s.cta} <span aria-hidden="true">→</span></span>
+</a>
+
+<style>
+  .wf-bisaddon {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px;
+    margin: 12px 0 18px;
+    padding: 10px 16px;
+    border: 1px solid var(--wf-border);
+    border-radius: var(--wf-r-card-sm);
+    color: var(--wf-body);
+    text-decoration: none;
+    transition: var(--wf-transition);
+  }
+  .wf-bisaddon:hover { border-color: var(--wf-accent); }
+  .wf-bisaddon__diamond {
+    width: 9px; height: 9px; flex: none;
+    background: var(--wf-accent);
+    transform: rotate(45deg);
+  }
+  .wf-bisaddon__lead {
+    font-family: var(--wf-display);
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--wf-accent);
+  }
+  .wf-bisaddon__text { color: var(--wf-muted); }
+  .wf-bisaddon__cta { margin-left: auto; color: var(--wf-accent); font-weight: 600; }
+  @media (max-width: 600px) {
+    .wf-bisaddon__cta { margin-left: 0; flex-basis: 100%; }
+  }
+</style>

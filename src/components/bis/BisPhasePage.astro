@@ -23,6 +23,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTabs from '../EraTabs.astro';
 import BisSpecPill from './BisSpecPill.astro';
 import PhaseContents from './PhaseContents.astro';
+import BisAddonLink from './BisAddonLink.astro';
 import { bisTabEras, isBisEra, phaseContent } from '../../config/bis';
 import { bisEraCounts, bisPath, bisPhasePath, eraHrefs, listsForEra, phasesWithLists } from '../../lib/bis';
 import { bisT, phaseLabel } from '../../i18n/bis';
@@ -104,6 +105,8 @@ const jsonLd = { '@context': 'https://schema.org', ...breadcrumbJsonLd(crumbs, A
       <h1 class="wf-phasepage__title">{h1}</h1>
       {lists.length > 0 && <p class="wf-phasepage__count">{t('listCount', { n: lists.length })}</p>}
     </header>
+
+    {forever && <BisAddonLink locale={locale} />}
 
     {isBisEra(era) && <PhaseContents locale={locale} era={era} phase={phase} />}
 

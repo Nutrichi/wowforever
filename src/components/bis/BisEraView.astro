@@ -28,6 +28,7 @@ import { bisPath, bisPhasePath, lastUpdated, listsForEra, phasesWithLists } from
 import { bisT, phaseLabel, roleLabel } from '../../i18n/bis';
 import { longDate } from '../../lib/date';
 import BisSpecPill from './BisSpecPill.astro';
+import BisAddonLink from './BisAddonLink.astro';
 
 interface Props {
   locale: Locale;
@@ -56,6 +57,8 @@ const roles = ['all', 'tank', 'healer', 'dps'] as const;
     <span class="wf-bishead__live"><span class="wf-bishead__dot" aria-hidden="true"></span>{t('live', { phase: phaseLabel(live, locale) })}</span>
   )}
 </header>
+
+{era === 'forever' && <BisAddonLink locale={locale} />}
 
 {ready && isBisEra(era) && (
   <div class="wf-bis" data-wf-bis data-era={era} data-default-phase={defaultPhase}>

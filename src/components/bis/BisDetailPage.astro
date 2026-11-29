@@ -27,6 +27,7 @@ import { eras } from '../../config/eras';
 import { bisTabEras, classes, classLabel, phaseRaids, roleKey, slotParts, specLabel } from '../../config/bis';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTabs from '../EraTabs.astro';
+import BisAddonLink from './BisAddonLink.astro';
 import { bisEraCounts, bisPath, bisPhasePath, eraHrefs, samSpecPhases, siblingSpecs, type BisList } from '../../lib/bis';
 import { bisT, gemColorLabel, phaseLabel, roleLabel, slotLabel } from '../../i18n/bis';
 import { translateSource } from '../../i18n/bis-sources';
@@ -217,6 +218,8 @@ const jsonLd = {
         </p>
       </div>
     </header>
+
+    {list.era === 'forever' && <BisAddonLink locale={locale} />}
 
     {phases.length > 1 && (
       <nav class="wf-bisd__chips" aria-label={t('samePhases')} data-pagefind-ignore>
