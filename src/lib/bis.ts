@@ -18,7 +18,10 @@ import { bisTabEras, classes, foreverSpecs, isBisEra, listEras, phaseIds, type B
 
 export type BisItem = { name: string; source?: string };
 export type BisSlot = { slot: string; items: BisItem[] };
-export type BisEnchant = { slot: string; name: string; source?: string };
+/** `rank` (Forever, from bis-forever-extras.json): 1 is the best enchant for the slot, 2 the alternative or budget option. */
+export type BisEnchant = { slot: string; name: string; source?: string; rank?: number };
+/** A raid consumable (Forever): `type` is flask, elixir, potion, ... (labels in i18n/bis.ts). */
+export type BisConsumable = { type: string; name: string };
 export type BisGem = { color: string; name: string };
 
 export type BisList = {
@@ -37,16 +40,27 @@ export type BisList = {
   slots: BisSlot[];
   enchants: BisEnchant[];
   gems: BisGem[];
+  consumables: BisConsumable[];
   /** `<class>-<spec>`, het laatste deel van het adres. */
   slug: string;
 };
 
 const DIR = path.join(process.cwd(), 'src/data/bis');
+/*
+ * Enchants (best and alternative) and raid consumables per Forever spec (Nutri, 29 November 2026).
+ * One source with the addon: tools/addon/enchants/, written here by to_site.py.
+ */
+const EXTRAS = path.join(process.cwd(), 'src/data/bis-forever-extras.json');
 
 let cache: BisList[] | null = null;
 
 function readAll(): BisList[] {
   const files = fs.readdirSync(DIR).filter((file) => file.endsWith('.json'));
+  const extrasFile = fs.existsSync(EXTRAS) ? JSON.parse(fs.readFileSync(EXTRAS, 'utf8')) : { specs: {}, updated: '' };
+  const extras: Record<string, { enchants: BisEnchant[]; consumables: BisConsumable[] }> = extrasFile.specs;
+  // A Forever list counts as updated when its enchants or consumables change too: the app
+  // fetches a list again only when `updated` changes (BisClient.list).
+  const extrasUpdated: string = extrasFile.updated ?? '';
   const lists: BisList[] = files.map((file) => {
     const raw = JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8'));
     const expected = `${raw.expansion}-${raw.phase}-${raw.class}-${raw.spec}.json`;
@@ -63,11 +77,13 @@ function readAll(): BisList[] {
       spec: raw.spec,
       role: raw.role ?? '',
       notes: raw.notes ?? '',
-      updated: raw.updated ?? '',
+      updated: raw.expansion === 'forever' && extrasUpdated > (raw.updated ?? '') ? extrasUpdated : (raw.updated ?? ''),
       slots: raw.slots ?? [],
       horde: raw.horde,
-      enchants: raw.enchants ?? [],
+      enchants: (raw.enchants?.length ? raw.enchants : null)
+        ?? (raw.expansion === 'forever' ? extras[`${raw.class}-${raw.spec}`]?.enchants : null) ?? [],
       gems: raw.gems ?? [],
+      consumables: (raw.expansion === 'forever' ? extras[`${raw.class}-${raw.spec}`]?.consumables : null) ?? [],
       slug: `${raw.class}-${raw.spec}`,
     };
   });

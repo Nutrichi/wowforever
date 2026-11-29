@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-17",
+ "updated": "2026-11-28",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,16 +13,16 @@
    "slot": "Head",
    "items": [
     {
+     "name": "Virtuous Crown",
+     "source": "Vendor"
+    },
+    {
      "name": "Bad Hat",
-     "source": "Quest (Azshara)"
+     "source": "Quest reward"
     },
     {
      "name": "Mooncloth Circlet",
-     "source": "Crafted"
-    },
-    {
-     "name": "Earthenweave Crown",
-     "source": "Crafted"
+     "source": "Crafted (Tailoring)"
     }
    ]
   },
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Virtuous Mantle",
+     "source": "Vendor"
+    },
+    {
      "name": "Mooncloth Shoulders",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
     },
     {
-     "name": "Mantle of the Scarlet Crusade",
+     "name": "Burial Shawl",
      "source": "Cannon Master Willey (Stratholme)"
-    },
-    {
-     "name": "Nethergeld Shoulders",
-     "source": "Crafted"
     }
    ]
   },
@@ -65,7 +65,15 @@
    "items": [
     {
      "name": "Hide of the Wild",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Drape of Recovery",
+     "source": "Pix Xizzix (Tarnished Undermine Real)"
+    },
+    {
+     "name": "Heliotrope Cloak",
+     "source": "Illyanna Ravenoak (Dire Maul)"
     }
    ]
   },
@@ -74,7 +82,15 @@
    "items": [
     {
      "name": "Truefaith Vestments",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robes of the Exalted",
+     "source": "Baron Rivendare (Stratholme)"
+    },
+    {
+     "name": "Virtuous Robe",
+     "source": "Tier 0.5 questline"
     }
    ]
   },
@@ -82,8 +98,16 @@
    "slot": "Wrists",
    "items": [
     {
-     "name": "Wyrmthalak's Shackles",
-     "source": "Quest (Blackrock Spire)"
+     "name": "Virtuous Bracers",
+     "source": "Reward from the quest An Earnest Proposition"
+    },
+    {
+     "name": "Ironweave Bracers",
+     "source": "Reward from the quest General Drakkisath's Command or General Drakkisath's Demise"
+    },
+    {
+     "name": "Devout Bracers",
+     "source": "Stratholme trash"
     }
    ]
   },
@@ -91,8 +115,16 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Virtuous Mitts",
+     "source": "Dawn Gloves and Belt Set Vendor"
+    },
+    {
      "name": "Hands of the Exalted Herald",
-     "source": "Zone Drop (Blackrock Depths)"
+     "source": "Princess Moira Bronzebeard (Blackrock Depths)"
+    },
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted (Tailoring)"
     }
    ]
   },
@@ -100,8 +132,16 @@
    "slot": "Waist",
    "items": [
     {
+     "name": "Penitent's Cinch",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
+    },
+    {
      "name": "Wisdom of the Timbermaw",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Whipvine Cord",
+     "source": "Alzzin the Wildshaper (Dire Maul)"
     }
    ]
   },
@@ -109,8 +149,16 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Virtuous Skirt",
+     "source": "Vendor"
+    },
+    {
      "name": "Padre's Trousers",
      "source": "Illyanna Ravenoak (Dire Maul)"
+    },
+    {
+     "name": "Mooncloth Leggings",
+     "source": "Crafted (Tailoring)"
     }
    ]
   },
@@ -118,8 +166,16 @@
    "slot": "Feet",
    "items": [
     {
+     "name": "Virtuous Sandals",
+     "source": "Vendor"
+    },
+    {
      "name": "Ogreseer Tower Boots",
      "source": "Spirestone Lord Magus (Blackrock Spire)"
+    },
+    {
+     "name": "Swarmtender's Footpads",
+     "source": "Crafted (Tailoring)"
     }
    ]
   },
@@ -127,8 +183,16 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Fordring's Seal",
-     "source": "Reward from the quest In Dreams"
+     "name": "Blessed Band of Light",
+     "source": "Pix Xizzix"
+    },
+    {
+     "name": "Band of Mending",
+     "source": "Zone Drop (Stratholme)"
+    },
+    {
+     "name": "Rosewine Circle",
+     "source": "Urok Doomhowl (Blackrock Spire)"
     }
    ]
   },
@@ -138,6 +202,14 @@
     {
      "name": "Fordring's Seal",
      "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Band of Mending",
+     "source": "Zone Drop (Stratholme)"
+    },
+    {
+     "name": "Rosewine Circle",
+     "source": "Urok Doomhowl (Blackrock Spire)"
     }
    ]
   },
@@ -145,8 +217,16 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Serenity Field",
-     "source": "Pix Xizzix (Stranglethorn Vale): / Holy Bologna: What the Light Won't Tell You (Dire Maul)"
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Holy Bologna: What the Light Won't Tell You"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
     }
    ]
   },
@@ -155,7 +235,15 @@
    "items": [
     {
      "name": "Serenity Field",
-     "source": "Pix Xizzix (Stranglethorn Vale): / Holy Bologna: What the Light Won't Tell You (Dire Maul)"
+     "source": "Pix Xizzix"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
     }
    ]
   },
@@ -165,6 +253,10 @@
     {
      "name": "Gift of the Elven Magi",
      "source": "Zone Drop (Stratholme)"
+    },
+    {
+     "name": "Hammer of Revitalization",
+     "source": "Dungeon Drop"
     }
    ]
   },
@@ -174,6 +266,32 @@
     {
      "name": "Penelope's Rose",
      "source": "Reward from the quest Kirtonos the Herald"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Glowing Brightwood Staff",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Wand of Eternal Light",
+     "source": "Secret Safe (Blackrock Depths)"
+    },
+    {
+     "name": "Bonecreeper Stylus",
+     "source": "Kirtonos the Herald (Scholomance)"
+    },
+    {
+     "name": "Noxious Shooter",
+     "source": "Crafted (Enchanting)"
     }
    ]
   }

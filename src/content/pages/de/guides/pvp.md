@@ -3,7 +3,7 @@ title: "PvP in WoW Forever erklärt: Rank Points, Honor und jeder Rang"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor und alle 14 Ränge"
 description: "So funktioniert PvP in WoW Forever: Rank Points (RP) und Wochenlimit, Honor, Marks of Honor, alle 14 Ränge mit Belohnungen, Schlachtfelder, Stufenbereiche und Darkspear Islands."
 short: "PvP"
-updated: 2026-11-24
+updated: 2026-11-29
 lang: de
 manual: true
 faq:
@@ -55,6 +55,7 @@ Auf Level 60 gibt <a class="wf-wh wf-plain" href="https://www.wowhead.com/foreve
 | <a href="https://www.wowhead.com/forever/quest=96912">Field of Honor: Week 1</a> | Gewinne 10 Duelle | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Schließe 3 Warsong-Gulch-Schlachten ab | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Töte 25 Spieler der anderen Fraktion in Warsong Gulch | 300 | 500 |
+| <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Schließe 3 Arathi-Basin-Schlachten ab | 300 | 750 |
 
 ## Honor
 
@@ -103,7 +104,7 @@ Jedes klassische Schlachtfeld hat außerdem einen eigenen Ruf und einen Versorgu
 
 ## Schlachtfelder und Stufenbereiche
 
-Forever hat vier Schlachtfelder. Du meldest dich allein oder als Gruppe an, aber [Premades treffen nur auf andere Premades](/de/news/solo-players-never-face-a-premade/). Ein Sieg bringt drei Marks of Honor und Bonus-Honor, eine Niederlage eine Mark. Schlachtfelder können Spieler mehrerer [Rulesets](/de/guides/rulesets/) mischen, aber nie Hardcore. Alterac Valley gibt keine Rank Points; die anderen drei schon, mehr für einen Sieg als für eine Niederlage.
+Forever hat vier Schlachtfelder. Du meldest dich allein oder als Gruppe an, aber [Premades treffen nur auf andere Premades](/de/news/solo-players-never-face-a-premade/). Ein Sieg bringt drei Marks of Honor und Bonus-Honor, eine Niederlage eine Mark. Schlachtfelder können Spieler mehrerer [Rulesets](/de/guides/rulesets/) mischen, aber nie Hardcore. Alterac Valley gibt keine Rank Points; die anderen drei schon, 150 für einen Sieg und 35 für eine Niederlage.
 
 | Schlachtfeld | Stufenbereiche |
 |---|---|

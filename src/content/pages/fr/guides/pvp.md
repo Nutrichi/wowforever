@@ -3,7 +3,7 @@ title: "Le PvP de WoW Forever expliqué : Rank Points, Honor et chaque rang"
 metaTitle: "PvP WoW Forever : Rank Points (RP), Honor et les 14 rangs"
 description: "Comment marche le PvP dans WoW Forever : Rank Points (RP) et plafond hebdo, Honor, Marks of Honor, les 14 rangs et leurs récompenses, champs de bataille et Darkspear Islands."
 short: "PvP"
-updated: 2026-11-24
+updated: 2026-11-29
 lang: fr
 manual: true
 faq:
@@ -55,6 +55,7 @@ Au niveau 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/np
 | <a href="https://www.wowhead.com/forever/quest=96912">Field of Honor: Week 1</a> | Gagner 10 duels | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Terminer 3 batailles de Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Tuer 25 joueurs de la faction adverse dans Warsong Gulch | 300 | 500 |
+| <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Terminer 3 batailles d'Arathi Basin | 300 | 750 |
 
 ## Honor
 
@@ -103,7 +104,7 @@ Chaque champ de bataille classique a aussi sa réputation et son intendant, prè
 
 ## Champs de bataille et tranches de niveau
 
-Forever compte quatre champs de bataille. Vous vous inscrivez seul ou en groupe, mais [les groupes préformés ne croisent que d'autres groupes préformés](/fr/news/solo-players-never-face-a-premade/). Une victoire donne trois Marks of Honor et de l'Honor en bonus, une défaite une Mark. Les champs de bataille peuvent mêler des joueurs de plusieurs [rulesets](/fr/guides/rulesets/), mais jamais Hardcore. Alterac Valley ne donne aucun Rank Point ; les trois autres oui, davantage pour une victoire que pour une défaite.
+Forever compte quatre champs de bataille. Vous vous inscrivez seul ou en groupe, mais [les groupes préformés ne croisent que d'autres groupes préformés](/fr/news/solo-players-never-face-a-premade/). Une victoire donne trois Marks of Honor et de l'Honor en bonus, une défaite une Mark. Les champs de bataille peuvent mêler des joueurs de plusieurs [rulesets](/fr/guides/rulesets/), mais jamais Hardcore. Alterac Valley ne donne aucun Rank Point ; les trois autres oui, 150 pour une victoire et 35 pour une défaite.
 
 | Champ de bataille | Tranches |
 |---|---|

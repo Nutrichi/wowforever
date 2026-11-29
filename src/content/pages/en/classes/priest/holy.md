@@ -1,13 +1,13 @@
 ---
 title: "Holy Priest guide for WoW Forever"
-metaTitle: "WoW Forever Holy Priest: 18/33/0 build, healing and stats"
-description: "The Holy Priest in WoW Forever: the 18/33/0 build for level 60, Prayer of Mending and Litany of Light, tank and group healing, mana, stats and races."
+metaTitle: "WoW Forever Holy Priest: 17/34/0 build, healing and stats"
+description: "The Holy Priest in WoW Forever: the 17/34/0 build for level 60, Prayer of Mending and Litany of Light, tank and group healing, mana, stats and races."
 short: "Holy Priest"
-updated: 2026-11-22
+updated: 2026-11-29
 lang: en
 faq:
   - q: "Is Holy Priest good in WoW Forever?"
-    a: "Yes, Holy is a very solid raid healer with a tool for almost every situation: Renew, shields, fast single target heals, Holy Nova and Prayer of Mending. Its weak points are movement and some randomness in where Prayer of Mending jumps."
+    a: "Yes, Holy is a very solid raid healer with a tool for almost every situation: Renew, shields, fast single target heals, Prayer of Healing and Prayer of Mending. Its weak points are movement and some randomness in where Prayer of Mending jumps."
   - q: "What does Prayer of Mending do?"
     a: "It sits on a target and heals them the next time they take damage. Then it jumps to another party or raid member within 20 yards, up to 5 times, and lasts 30 seconds after each jump. Only one can be active per Priest."
   - q: "What is Litany of Light?"
@@ -31,7 +31,7 @@ The Holy Priest in WoW Forever is a healer with an answer for every injury: Rene
 | | |
 |---|---|
 | Role | Healer, best at group and raid healing |
-| Build for level 60 | 18/33/0 |
+| Build for level 60 | 17/34/0 |
 | Key talents | Improved Renew, Spiritual Guidance, Litany of Light, Spiritual Healing, Prayer of Mending, Meditation |
 | Strength | A very solid raid healer with many tools |
 | Weakness | Almost no movement, randomness in Prayer of Mending |
@@ -59,24 +59,22 @@ The Holy Priest in WoW Forever is a healer with an answer for every injury: Rene
 
 Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
-### Raid build, 18/33/0
+### Raid build, 17/34/0
 
-18 points in Discipline and 33 in Holy. [Open the raid build in the talent calculator](/talents/priest/?t=00500500133001-10505103230121531).
+17 points in Discipline and 34 in Holy. [Open the raid build in the talent calculator](/talents/priest/?t=00500503103-23505003030121531).
 
 | Talent | Points |
 |---|---|
 | **Twin Disciplines** | 5/5 |
 | **Mental Strength** | 5/5 |
+| **Mental Agility** | 3/3 |
 | **Inner Focus** | 1/1 |
-| **Improved Power Word: Shield** | 3/3 |
 | **Meditation** | 3/3 |
-| **Soul Warding** | 1/1 |
-| **Twilight Focus** | 1/3 |
+| **Twilight Focus** | 2/3 |
+| **Improved Renew** | 3/3 |
 | **Holy Specialization** | 5/5 |
 | **Divine Fury** | 5/5 |
-| **Holy Nova** | 1/1 |
 | **Inspiration** | 3/3 |
-| **Holy Reach** | 2/2 |
 | **Improved Healing** | 3/3 |
 | **Holy Binding** | 1/1 |
 | **Litany of Light** | 2/2 |
@@ -85,7 +83,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Spiritual Healing** | 3/3 |
 | **Prayer of Mending** | 1/1 |
 
-For dungeons, a variant moves a few points: [open the dungeon build](/talents/priest/?t=025005001330011-0350510303002053).
+For dungeons, a variant moves a few points: [open the dungeon build](/talents/priest/?t=005005031330001-0350500303012143).
 
 ### Leveling build, 16/0/35
 
@@ -115,14 +113,14 @@ A healer has no fixed rotation. You respond to the damage that comes in and to y
 - Power Word: Shield on the tank before a big hit, and on yourself against pushback. A shield on a caster also keeps them from being pushed back.
 - Flash Heal when the tank needs health fast.
 - Greater Heal when you know a big hit is coming, or when you need a lot of healing at once. Combine it with Inner Focus.
-- Holy Nova or Prayer of Mending when more people take damage.
+- Prayer of Mending when more people take damage.
 
 **Healing the group** (the strength of Holy)
 - Renew on as many targets as possible that take steady damage.
 - Shields on whoever is about to take a big hit.
 - Flash Heal to top up targets one after the other.
 - Greater Heal with Inner Focus for big gaps.
-- Holy Nova when the whole group takes damage at once.
+- Prayer of Healing when the whole group takes damage at once.
 
 **Cooldowns and utility**
 - **Abolish Disease** first when an important disease goes out.

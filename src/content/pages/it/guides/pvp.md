@@ -3,7 +3,7 @@ title: "Il PvP di WoW Forever spiegato: Rank Points, Honor e ogni grado"
 metaTitle: "PvP in WoW Forever: Rank Points (RP), Honor e i 14 gradi"
 description: "Come funziona il PvP in WoW Forever: Rank Points (RP) e tetto settimanale, Honor, Marks of Honor, i 14 gradi e le loro ricompense, campi di battaglia e Darkspear Islands."
 short: "PvP"
-updated: 2026-11-24
+updated: 2026-11-29
 lang: it
 manual: true
 faq:
@@ -55,6 +55,7 @@ Al livello 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/n
 | <a href="https://www.wowhead.com/forever/quest=96912">Field of Honor: Week 1</a> | Vinci 10 duelli | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Completa 3 battaglie di Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Uccidi 25 giocatori dell'altra fazione in Warsong Gulch | 300 | 500 |
+| <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Completa 3 battaglie di Arathi Basin | 300 | 750 |
 
 ## Honor
 
@@ -103,7 +104,7 @@ Ogni campo di battaglia classico ha anche una propria reputazione e un ufficiale
 
 ## Campi di battaglia e fasce di livello
 
-Forever ha quattro campi di battaglia. Ti metti in coda da solo o in gruppo, ma [i gruppi premade incontrano solo altri premade](/it/news/solo-players-never-face-a-premade/). Vincere dà tre Marks of Honor e Honor bonus, perdere una Mark. I campi di battaglia possono mescolare giocatori di più [ruleset](/it/guides/rulesets/), ma mai Hardcore. Alterac Valley non dà Rank Points; gli altri tre sì, di più per una vittoria che per una sconfitta.
+Forever ha quattro campi di battaglia. Ti metti in coda da solo o in gruppo, ma [i gruppi premade incontrano solo altri premade](/it/news/solo-players-never-face-a-premade/). Vincere dà tre Marks of Honor e Honor bonus, perdere una Mark. I campi di battaglia possono mescolare giocatori di più [ruleset](/it/guides/rulesets/), ma mai Hardcore. Alterac Valley non dà Rank Points; gli altri tre sì, 150 per una vittoria e 35 per una sconfitta.
 
 | Campo di battaglia | Fasce |
 |---|---|

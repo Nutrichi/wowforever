@@ -1,14 +1,14 @@
 ---
 title: "Holy Priest in WoW Forever: de gids"
-metaTitle: "WoW Forever Holy Priest: 18/33/0-build, healing en stats"
-description: "De Holy Priest in WoW Forever: de build 18/33/0 voor level 60, Prayer of Mending en Litany of Light, tank- en groepshealing, mana, stats en races."
+metaTitle: "WoW Forever Holy Priest: 17/34/0-build, healing en stats"
+description: "De Holy Priest in WoW Forever: de build 17/34/0 voor level 60, Prayer of Mending en Litany of Light, tank- en groepshealing, mana, stats en races."
 short: "Holy Priest"
-updated: 2026-11-22
+updated: 2026-11-29
 lang: nl
 manual: true
 faq:
   - q: "Is de Holy Priest goed in WoW Forever?"
-    a: "Ja, Holy is een heel degelijke raidhealer met een middel voor bijna elke situatie: Renew, shields, snelle heals op één doelwit, Holy Nova en Prayer of Mending. De zwakke punten zijn beweging en wat toeval in waar Prayer of Mending heen springt."
+    a: "Ja, Holy is een heel degelijke raidhealer met een middel voor bijna elke situatie: Renew, shields, snelle heals op één doelwit, Prayer of Healing en Prayer of Mending. De zwakke punten zijn beweging en wat toeval in waar Prayer of Mending heen springt."
   - q: "Wat doet Prayer of Mending?"
     a: "Het zit op een doelwit en heelt dat de volgende keer dat het schade krijgt. Dan springt het naar een ander groeps- of raidlid binnen 20 meter, tot 5 keer, en blijft het na elke sprong 30 seconden staan. Per Priest kan er maar één actief zijn."
   - q: "Wat is Litany of Light?"
@@ -32,7 +32,7 @@ De Holy Priest in WoW Forever is een healer met een antwoord op elke wonde: Rene
 | | |
 |---|---|
 | Rol | Healer, het sterkst in groeps- en raidhealing |
-| Build voor level 60 | 18/33/0 |
+| Build voor level 60 | 17/34/0 |
 | Belangrijkste talenten | Improved Renew, Spiritual Guidance, Litany of Light, Spiritual Healing, Prayer of Mending, Meditation |
 | Sterk in | Een heel degelijke raidhealer met veel middelen |
 | Zwak in | Bijna geen beweging, toeval in Prayer of Mending |
@@ -60,24 +60,22 @@ De Holy Priest in WoW Forever is een healer met een antwoord op elke wonde: Rene
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-### Raidbuild, 18/33/0
+### Raidbuild, 17/34/0
 
-18 punten in Discipline en 33 in Holy. [Open de raidbuild in de talentcalculator](/nl/talents/priest/?t=00500500133001-10505103230121531).
+17 punten in Discipline en 34 in Holy. [Open de raidbuild in de talentcalculator](/nl/talents/priest/?t=00500503103-23505003030121531).
 
 | Talent | Punten |
 |---|---|
 | **Twin Disciplines** | 5/5 |
 | **Mental Strength** | 5/5 |
+| **Mental Agility** | 3/3 |
 | **Inner Focus** | 1/1 |
-| **Improved Power Word: Shield** | 3/3 |
 | **Meditation** | 3/3 |
-| **Soul Warding** | 1/1 |
-| **Twilight Focus** | 1/3 |
+| **Twilight Focus** | 2/3 |
+| **Improved Renew** | 3/3 |
 | **Holy Specialization** | 5/5 |
 | **Divine Fury** | 5/5 |
-| **Holy Nova** | 1/1 |
 | **Inspiration** | 3/3 |
-| **Holy Reach** | 2/2 |
 | **Improved Healing** | 3/3 |
 | **Holy Binding** | 1/1 |
 | **Litany of Light** | 2/2 |
@@ -86,7 +84,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Spiritual Healing** | 3/3 |
 | **Prayer of Mending** | 1/1 |
 
-Voor dungeons verschuift een variant een paar punten: [open de dungeonbuild](/nl/talents/priest/?t=025005001330011-0350510303002053).
+Voor dungeons verschuift een variant een paar punten: [open de dungeonbuild](/nl/talents/priest/?t=005005031330001-0350500303012143).
 
 ### Levelbuild, 16/0/35
 
@@ -116,14 +114,14 @@ Een healer heeft geen vaste rotatie. Je reageert op de schade die binnenkomt en 
 - Power Word: Shield op de tank voor een grote klap, en op jezelf tegen pushback. Een shield op een caster houdt die ook vrij van pushback.
 - Flash Heal als de tank snel health nodig heeft.
 - Greater Heal als je weet dat er een grote klap komt, of als je veel healing in één keer nodig hebt. Combineer met Inner Focus.
-- Holy Nova of Prayer of Mending als meer mensen schade krijgen.
+- Prayer of Mending als meer mensen schade krijgen.
 
 **De groep healen** (de sterkte van Holy)
 - Renew op zoveel mogelijk doelwitten die constant schade krijgen.
 - Shields op wie een grote klap gaat krijgen.
 - Flash Heal om doelwitten na elkaar bij te vullen.
 - Greater Heal met Inner Focus voor grote gaten.
-- Holy Nova als de hele groep tegelijk schade krijgt.
+- Prayer of Healing als de hele groep tegelijk schade krijgt.
 
 **Cooldowns en utility**
 - **Abolish Disease** eerst als er een belangrijke disease rondgaat.

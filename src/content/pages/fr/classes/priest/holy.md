@@ -1,14 +1,14 @@
 ---
 title: "Guide du Holy Priest dans WoW Forever"
-metaTitle: "WoW Forever Holy Priest : build 18/33/0, soins et stats"
-description: "Le Holy Priest dans WoW Forever : le build 18/33/0 pour le niveau 60, Prayer of Mending et Litany of Light, soins de tank et de groupe, mana, stats et races."
+metaTitle: "WoW Forever Holy Priest : build 17/34/0, soins et stats"
+description: "Le Holy Priest dans WoW Forever : le build 17/34/0 pour le niveau 60, Prayer of Mending et Litany of Light, soins de tank et de groupe, mana, stats et races."
 short: "Holy Priest"
-updated: 2026-11-22
+updated: 2026-11-29
 lang: fr
 manual: true
 faq:
   - q: "Le Holy Priest est-il bon dans WoW Forever ?"
-    a: "Oui, Holy est un soigneur de raid très solide avec un outil pour presque chaque situation : Renew, boucliers, soins rapides sur une cible, Holy Nova et Prayer of Mending. Ses points faibles sont la mobilité et un peu de hasard dans les sauts de Prayer of Mending."
+    a: "Oui, Holy est un soigneur de raid très solide avec un outil pour presque chaque situation : Renew, boucliers, soins rapides sur une cible, Prayer of Healing et Prayer of Mending. Ses points faibles sont la mobilité et un peu de hasard dans les sauts de Prayer of Mending."
   - q: "Que fait Prayer of Mending ?"
     a: "Il se pose sur une cible et la soigne la prochaine fois qu’elle subit des dégâts. Puis il saute sur un autre membre du groupe ou du raid à 20 mètres, jusqu’à 5 fois, et dure 30 secondes après chaque saut. Un seul peut être actif par Priest."
   - q: "Qu’est-ce que Litany of Light ?"
@@ -32,7 +32,7 @@ Le Holy Priest de WoW Forever est un soigneur avec une réponse à chaque blessu
 | | |
 |---|---|
 | Rôle | Soigneur, au mieux en soins de groupe et de raid |
-| Build pour le niveau 60 | 18/33/0 |
+| Build pour le niveau 60 | 17/34/0 |
 | Talents clés | Improved Renew, Spiritual Guidance, Litany of Light, Spiritual Healing, Prayer of Mending, Meditation |
 | Force | Un soigneur de raid très solide avec beaucoup d’outils |
 | Faiblesse | Presque aucune mobilité, hasard dans Prayer of Mending |
@@ -60,24 +60,22 @@ Le Holy Priest de WoW Forever est un soigneur avec une réponse à chaque blessu
 
 Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
 
-### Build de raid, 18/33/0
+### Build de raid, 17/34/0
 
-18 points en Discipline et 33 en Holy. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/priest/?t=00500500133001-10505103230121531).
+17 points en Discipline et 34 en Holy. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/priest/?t=00500503103-23505003030121531).
 
 | Talent | Points |
 |---|---|
 | **Twin Disciplines** | 5/5 |
 | **Mental Strength** | 5/5 |
+| **Mental Agility** | 3/3 |
 | **Inner Focus** | 1/1 |
-| **Improved Power Word: Shield** | 3/3 |
 | **Meditation** | 3/3 |
-| **Soul Warding** | 1/1 |
-| **Twilight Focus** | 1/3 |
+| **Twilight Focus** | 2/3 |
+| **Improved Renew** | 3/3 |
 | **Holy Specialization** | 5/5 |
 | **Divine Fury** | 5/5 |
-| **Holy Nova** | 1/1 |
 | **Inspiration** | 3/3 |
-| **Holy Reach** | 2/2 |
 | **Improved Healing** | 3/3 |
 | **Holy Binding** | 1/1 |
 | **Litany of Light** | 2/2 |
@@ -86,7 +84,7 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Spiritual Healing** | 3/3 |
 | **Prayer of Mending** | 1/1 |
 
-Pour les donjons, une variante déplace quelques points : [ouvrir le build de donjon](/fr/talents/priest/?t=025005001330011-0350510303002053).
+Pour les donjons, une variante déplace quelques points : [ouvrir le build de donjon](/fr/talents/priest/?t=005005031330001-0350500303012143).
 
 ### Build de leveling, 16/0/35
 
@@ -116,14 +114,14 @@ Un soigneur n’a pas de rotation fixe. Vous réagissez aux dégâts qui arriven
 - Power Word: Shield sur le tank avant un gros coup, et sur vous contre le recul. Un bouclier sur un lanceur de sorts le protège aussi du recul.
 - Flash Heal quand le tank a besoin de vie rapidement.
 - Greater Heal quand vous savez qu’un gros coup arrive, ou quand il faut beaucoup de soins d’un coup. Combinez avec Inner Focus.
-- Holy Nova ou Prayer of Mending quand plusieurs personnes prennent des dégâts.
+- Prayer of Mending quand plusieurs personnes prennent des dégâts.
 
 **Soigner le groupe** (la force de Holy)
 - Renew sur le plus de cibles possible qui prennent des dégâts réguliers.
 - Des boucliers sur ceux qui vont prendre un gros coup.
 - Flash Heal pour remonter les cibles l’une après l’autre.
 - Greater Heal avec Inner Focus pour les gros trous.
-- Holy Nova quand tout le groupe prend des dégâts en même temps.
+- Prayer of Healing quand tout le groupe prend des dégâts en même temps.
 
 **Temps de recharge et utilité**
 - **Abolish Disease** en premier quand une maladie importante circule.

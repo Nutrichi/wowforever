@@ -152,6 +152,27 @@ const extraView = (kind: 'enchant' | 'gem', raw: string, source?: string) => {
 const enchants = list.enchants.filter((enchant) => !/^(n\/a|none|-)?$/i.test(enchant.name.trim()));
 
 /*
+ * Forever: per slot the best enchant and an alternative or budget option (rank 1 and 2, from
+ * tools/addon/enchants, the same picks as the addon). Shown as Slot | Best | Alternative.
+ */
+const ranked = enchants.some((enchant) => enchant.rank);
+const enchantRows = ranked
+  ? [...new Set(enchants.map((e) => e.slot))].map((slot) => ({
+      slot,
+      best: enchants.find((e) => e.slot === slot && e.rank === 1),
+      alt: enchants.find((e) => e.slot === slot && e.rank === 2),
+    }))
+  : [];
+
+/* Raid consumables (Forever), grouped by type in the order of the data. */
+const consumableRows: { type: string; names: string[] }[] = [];
+for (const c of list.consumables) {
+  const row = consumableRows.find((r) => r.type === c.type);
+  if (row) row.names.push(c.name); else consumableRows.push({ type: c.type, names: [c.name] });
+}
+
+
+/*
  * De fase staat als eigen stap in het kruimelpad, want ze heeft sinds
  * 22 september 2026 een eigen pagina. Zo wijst elke van de 4.542
  * detailpagina's naar de fasepagina waar ze bij hoort (PROJECT_SPEC.md §11).
@@ -320,7 +341,99 @@ const jsonLd = {
     {/* Een advertentie tussen gear en enchants (Nutri, 20 oktober 2026), geparkeerd:
     <AdSlot locale={locale} kind="display" /> */}
 
-    {enchants.length > 0 && (
+    {ranked && (
+      <section class="wf-bisd__block" aria-labelledby="wf-bisd-enchants">
+        <h2 class="wf-bisd__label" id="wf-bisd-enchants">{t('enchants')}</h2>
+        <div class="wf-bisd__table">
+          <table>
+            <thead class="wf-bisd__head-row">
+              <tr>
+                <th scope="col">{t('slot')}</th>
+                <th scope="col">{t('enchBest')}</th>
+                <th scope="col">{t('enchAlt')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {enchantRows.map((row) => (
+                <tr>
+                  <th scope="row">{slotLabel(slotParts(row.slot), locale)}</th>
+                  {[row.best, row.alt].map((enchant) => {
+                    if (!enchant) return <td></td>;
+                    const link = linkView('enchant', enchant.name);
+                    const view = extraView('enchant', enchant.name);
+                    return (
+                      <td>
+                        <span class="wf-bisd__name">
+                          <a
+                            class:list={['wf-bisd__item', link.quality]}
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener nofollow"
+                            title={t('wowhead', { item: searchName(enchant.name) })}
+                          >
+                            {link.icon && (
+                              <img class="wf-bisd__icon" src={link.icon} alt="" width="36" height="36" loading="lazy" decoding="async" />
+                            )}
+                            <span>{view.main}</span>
+                          </a>
+                          {view.note && <span class="wf-bisd__note is-inline">{view.note}</span>}
+                        </span>
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {consumableRows.length > 0 && (
+      <section class="wf-bisd__block" aria-labelledby="wf-bisd-consumables">
+        <h2 class="wf-bisd__label" id="wf-bisd-consumables">{t('consumables')}</h2>
+        <div class="wf-bisd__table">
+          <table>
+            <thead class="wf-bisd__head-row">
+              <tr>
+                <th scope="col">{t('consType')}</th>
+                <th scope="col">{t('consItem')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {consumableRows.map((row) => (
+                <tr>
+                  <th scope="row">{t(`cons_${row.type}` as Parameters<typeof t>[0])}</th>
+                  <td>
+                    <span class="wf-bisd__name wf-bisd__names">
+                      {row.names.map((name) => {
+                        const link = linkView('gear', name);
+                        return (
+                          <a
+                            class:list={['wf-bisd__item', link.quality]}
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener nofollow"
+                            title={t('wowhead', { item: name })}
+                          >
+                            {link.icon && (
+                              <img class="wf-bisd__icon" src={link.icon} alt="" width="36" height="36" loading="lazy" decoding="async" />
+                            )}
+                            <span>{name}</span>
+                          </a>
+                        );
+                      })}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {!ranked && enchants.length > 0 && (
       <section class="wf-bisd__block" aria-labelledby="wf-bisd-enchants">
         <h2 class="wf-bisd__label" id="wf-bisd-enchants">{t('enchants')}</h2>
         <div class="wf-bisd__table">
@@ -630,6 +743,9 @@ const jsonLd = {
   }
 
   .wf-bisd__name .is-none { font-style: italic; color: var(--wf-muted); }
+
+  /* Several consumables of one type, side by side and wrapping on a phone. */
+  .wf-bisd__names { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 
   /* De rang binnen één slot: 1 is de beste keuze. */
   .wf-bisd__rank {

@@ -3,7 +3,7 @@ title: "El PvP de WoW Forever explicado: Rank Points, Honor y cada rango"
 metaTitle: "PvP en WoW Forever: Rank Points (RP), Honor y los 14 rangos"
 description: "Cómo funciona el PvP en WoW Forever: Rank Points (RP) y el tope semanal, Honor, Marks of Honor, los 14 rangos y sus recompensas, campos de batalla y Darkspear Islands."
 short: "PvP"
-updated: 2026-11-24
+updated: 2026-11-29
 lang: es
 manual: true
 faq:
@@ -55,6 +55,7 @@ A nivel 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=
 | <a href="https://www.wowhead.com/forever/quest=96912">Field of Honor: Week 1</a> | Gana 10 duelos | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Completa 3 batallas de Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Mata a 25 jugadores de la otra facción en Warsong Gulch | 300 | 500 |
+| <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Completa 3 batallas de Arathi Basin | 300 | 750 |
 
 ## Honor
 
@@ -103,7 +104,7 @@ Cada campo de batalla clásico tiene además su propia reputación y su oficial 
 
 ## Campos de batalla y franjas de nivel
 
-Forever tiene cuatro campos de batalla. Te apuntas solo o en grupo, pero [los grupos premade solo se cruzan con otros premade](/es/news/solo-players-never-face-a-premade/). Ganar da tres Marks of Honor y Honor extra; perder, una Mark. Los campos de batalla pueden mezclar jugadores de varios [rulesets](/es/guides/rulesets/), pero nunca Hardcore. Alterac Valley no da Rank Points; los otros tres sí, más por ganar que por perder.
+Forever tiene cuatro campos de batalla. Te apuntas solo o en grupo, pero [los grupos premade solo se cruzan con otros premade](/es/news/solo-players-never-face-a-premade/). Ganar da tres Marks of Honor y Honor extra; perder, una Mark. Los campos de batalla pueden mezclar jugadores de varios [rulesets](/es/guides/rulesets/), pero nunca Hardcore. Alterac Valley no da Rank Points; los otros tres sí, 150 por ganar y 35 por perder.
 
 | Campo de batalla | Franjas |
 |---|---|

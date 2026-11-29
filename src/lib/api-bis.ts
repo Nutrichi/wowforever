@@ -121,8 +121,11 @@ export type ApiBisList = {
   /** De adressen van de volledige lijst op de site, per taal. */
   url: Record<string, string>;
   slots: ApiSlot[];
-  enchants: { slot: string; name: string; source?: string }[];
+  /** `rank` (Forever): 1 the best enchant for the slot, 2 the alternative or budget option. */
+  enchants: { slot: string; name: string; source?: string; rank?: number; id?: number; icon?: string }[];
   gems: { color: string; name: string }[];
+  /** Forever: the raid consumables of the spec, `type` is flask, elixir, potion, ... */
+  consumables: (ApiItem & { type: string })[];
   /** De notities, per taal, al vertaald. */
   notes: Record<string, string[]>;
 };
@@ -163,11 +166,18 @@ export function apiBisList(list: BisList, urls: Record<string, string>): ApiBisL
         items: slot.items.map((raw) => item(list.era, raw)),
       };
     }),
-    enchants: list.enchants.map((enchant) => ({
-      slot: enchant.slot,
-      name: splitName('enchant', enchant.name).main,
-      ...(enchant.source ? { source: enchant.source } : {}),
-    })),
+    enchants: list.enchants.map((enchant) => {
+      const entry = wowheadEntry(list.era, 'enchant', enchant.name);
+      return {
+        slot: enchant.slot,
+        name: splitName('enchant', enchant.name).main,
+        ...(enchant.source ? { source: enchant.source } : {}),
+        ...(enchant.rank ? { rank: enchant.rank } : {}),
+        ...(entry ? { id: entry.id } : {}),
+        ...(entry?.icon ? { icon: `/wh/${entry.icon}.jpg` } : {}),
+      };
+    }),
+    consumables: list.consumables.map((c) => ({ type: c.type, ...item(list.era, { name: c.name }) })),
     gems: list.gems.map((gem) => ({ color: gem.color, name: splitName('gem', gem.name).main })),
     notes,
   };

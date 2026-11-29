@@ -5,7 +5,7 @@
  "spec": "beast-mastery",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -94,16 +94,16 @@
    "slot": "Wrists",
    "items": [
     {
+     "name": "Marksman Bands",
+     "source": "Zone Drop (Dire Maul)"
+    },
+    {
+     "name": "Slashclaw Bracers",
+     "source": "Halycon (Blackrock Spire)"
+    },
+    {
      "name": "Beastmaster's Bindings",
      "source": "Quest"
-    },
-    {
-     "name": "Bracers of the Eclipse",
-     "source": "Prince Tortheldrin (Dire Maul)"
-    },
-    {
-     "name": "Satyrhide Armbands",
-     "source": "Quest (Dire Maul)"
     }
    ]
   },
@@ -133,7 +133,7 @@
     },
     {
      "name": "Ranger's Belt",
-     "source": "Reals vendor in Booty Bay (100 Reals)"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
      "name": "Warpwood Binding",
@@ -193,7 +193,7 @@
    "items": [
     {
      "name": "Cutthroat's Signet",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
      "name": "Tarnished Elven Ring",

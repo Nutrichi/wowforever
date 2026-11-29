@@ -3,7 +3,7 @@ title: "PvP in WoW Forever uitgelegd: Rank Points, Honor en elke rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor en alle 14 ranks"
 description: "Zo werkt PvP in WoW Forever: Rank Points (RP) en de weeklimiet, Honor, Marks of Honor, alle 14 ranks met hun beloningen, battlegrounds, brackets en Darkspear Islands."
 short: "PvP"
-updated: 2026-11-24
+updated: 2026-11-29
 lang: nl
 manual: true
 faq:
@@ -55,6 +55,7 @@ Op level 60 geeft <a class="wf-wh wf-plain" href="https://www.wowhead.com/foreve
 | <a href="https://www.wowhead.com/forever/quest=96912">Field of Honor: Week 1</a> | Win 10 duels | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Speel 3 Warsong Gulch-gevechten uit | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Dood 25 spelers van de andere faction in Warsong Gulch | 300 | 500 |
+| <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Speel 3 Arathi Basin-gevechten uit | 300 | 750 |
 
 ## Honor
 
@@ -103,7 +104,7 @@ Elke klassieke battleground heeft ook een eigen reputatie en supply officer, bij
 
 ## Battlegrounds en brackets
 
-Forever heeft vier battlegrounds. Je gaat alleen of als groep in de wachtrij, maar [premades treffen alleen andere premades](/nl/news/solo-players-never-face-a-premade/). Winst geeft drie Marks of Honor en extra Honor, verlies één Mark. Battlegrounds kunnen spelers van meerdere [rulesets](/nl/guides/rulesets/) mengen, maar nooit Hardcore. Alterac Valley geeft geen Rank Points; de andere drie wel, meer bij winst dan bij verlies.
+Forever heeft vier battlegrounds. Je gaat alleen of als groep in de wachtrij, maar [premades treffen alleen andere premades](/nl/news/solo-players-never-face-a-premade/). Winst geeft drie Marks of Honor en extra Honor, verlies één Mark. Battlegrounds kunnen spelers van meerdere [rulesets](/nl/guides/rulesets/) mengen, maar nooit Hardcore. Alterac Valley geeft geen Rank Points; de andere drie wel, 150 bij winst en 35 bij verlies.
 
 | Battleground | Brackets |
 |---|---|

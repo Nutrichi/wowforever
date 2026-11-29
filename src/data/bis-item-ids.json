@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18470,
+      "id": 18471,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 226885,
+      "id": 22011,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -34521,6 +34521,732 @@
       "id": 18371,
       "icon": "inv_battery_02",
       "quality": 3
+    },
+    "Marksman Bands": {
+      "kind": "item",
+      "id": 18296,
+      "icon": "inv_bracer_06",
+      "quality": 3
+    },
+    "Slashclaw Bracers": {
+      "kind": "item",
+      "id": 13211,
+      "icon": "inv_bracer_07",
+      "quality": 3
+    },
+    "Jereman's Bauble": {
+      "kind": "item",
+      "id": 275738,
+      "icon": "inv_jewelry_ring_16",
+      "quality": 3
+    },
+    "Ironweave Bracers": {
+      "kind": "item",
+      "id": 22313,
+      "icon": "inv_bracer_13",
+      "quality": 3
+    },
+    "Devout Bracers": {
+      "kind": "item",
+      "id": 16697,
+      "icon": "inv_belt_31",
+      "quality": 3
+    },
+    "Mooncloth Leggings": {
+      "kind": "item",
+      "id": 14137,
+      "icon": "inv_pants_13",
+      "quality": 3
+    },
+    "Swarmtender's Footpads": {
+      "kind": "item",
+      "id": 275609,
+      "icon": "inv_boots_cloth_01",
+      "quality": 3
+    },
+    "Hammer of Revitalization": {
+      "kind": "item",
+      "id": 22315,
+      "icon": "inv_hammer_02",
+      "quality": 3
+    },
+    "Noxious Shooter": {
+      "kind": "item",
+      "id": 17745,
+      "icon": "inv_wand_04",
+      "quality": 3
+    },
+    "Arcanum of Focus": {
+      "kind": "item",
+      "id": 18330,
+      "icon": "inv_misc_gem_02",
+      "quality": 2
+    },
+    "Lesser Arcanum of Voracity (Intellect)": {
+      "kind": "item",
+      "id": 11648,
+      "icon": "inv_misc_gem_03",
+      "quality": 2
+    },
+    "Enchant Cloak - Subtlety": {
+      "kind": "spell",
+      "id": 25084,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Cloak - Greater Resistance": {
+      "kind": "spell",
+      "id": 20014,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Mystic Rugged Armor Kit": {
+      "kind": "item",
+      "id": 252487,
+      "icon": "inv_misc_armorkit_09",
+      "quality": 2
+    },
+    "Enchant Chest - Major Intellect": {
+      "kind": "spell",
+      "id": 20028,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Bracer - Greater Spellpower": {
+      "kind": "spell",
+      "id": 1220624,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Gloves - Arcane Power": {
+      "kind": "spell",
+      "id": 1213626,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Gloves - Natural Power": {
+      "kind": "spell",
+      "id": 1248645,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Boots - Speed": {
+      "kind": "spell",
+      "id": 1328948,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Weapon - Spell Power": {
+      "kind": "spell",
+      "id": 22749,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Off-Hand - Wisdom": {
+      "kind": "spell",
+      "id": 1219579,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant 2H Weapon - Spellblasting": {
+      "kind": "spell",
+      "id": 1219580,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant 2H Weapon - Mighty Spell Power": {
+      "kind": "spell",
+      "id": 1248607,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Flask of Supreme Power": {
+      "kind": "item",
+      "id": 13512,
+      "icon": "inv_potion_41",
+      "quality": 1
+    },
+    "Greater Arcane Elixir": {
+      "kind": "item",
+      "id": 13454,
+      "icon": "inv_potion_109",
+      "quality": 1
+    },
+    "Elixir of the Owl": {
+      "kind": "item",
+      "id": 250337,
+      "icon": "inv_potion_164",
+      "quality": 1
+    },
+    "Greater Mageblood Elixir": {
+      "kind": "item",
+      "id": 250341,
+      "icon": "inv_potion_168",
+      "quality": 1
+    },
+    "Elixir of Nature Power": {
+      "kind": "item",
+      "id": 250343,
+      "icon": "inv_potion_97",
+      "quality": 1
+    },
+    "Cerebral Cortex Compound": {
+      "kind": "item",
+      "id": 8423,
+      "icon": "inv_potion_32",
+      "quality": 1
+    },
+    "Major Spellblasting Potion": {
+      "kind": "item",
+      "id": 250937,
+      "icon": "inv_potione_4",
+      "quality": 1
+    },
+    "Major Mana Potion": {
+      "kind": "item",
+      "id": 13444,
+      "icon": "inv_potion_76",
+      "quality": 1
+    },
+    "Demonic Rune": {
+      "kind": "item",
+      "id": 12662,
+      "icon": "inv_misc_rune_04",
+      "quality": 2
+    },
+    "Brilliant Wizard Oil": {
+      "kind": "item",
+      "id": 20749,
+      "icon": "inv_potion_105",
+      "quality": 1
+    },
+    "Baked Salmon": {
+      "kind": "item",
+      "id": 13935,
+      "icon": "inv_misc_fish_20",
+      "quality": 1
+    },
+    "Arcanum of Rapidity": {
+      "kind": "item",
+      "id": 18329,
+      "icon": "inv_misc_gem_02",
+      "quality": 2
+    },
+    "Lesser Arcanum of Voracity (Agility)": {
+      "kind": "item",
+      "id": 11647,
+      "icon": "inv_misc_gem_03",
+      "quality": 2
+    },
+    "Enchant Cloak - Agility": {
+      "kind": "spell",
+      "id": 1219587,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Chest - Greater Stats": {
+      "kind": "spell",
+      "id": 20025,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Forceful Rugged Armor Kit": {
+      "kind": "item",
+      "id": 252488,
+      "icon": "inv_misc_armorkit_09",
+      "quality": 2
+    },
+    "Enchant Bracer - Superior Agility": {
+      "kind": "spell",
+      "id": 1248599,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Bracer - Superior Strength": {
+      "kind": "spell",
+      "id": 20010,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Gloves - Greater Agility": {
+      "kind": "spell",
+      "id": 20012,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Boots - Greater Agility": {
+      "kind": "spell",
+      "id": 20023,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Boots - Minor Speed": {
+      "kind": "spell",
+      "id": 13890,
+      "icon": "spell_holy_greaterheal",
+      "quality": null
+    },
+    "Enchant Weapon - Crusader": {
+      "kind": "spell",
+      "id": 20034,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Weapon - Agility": {
+      "kind": "spell",
+      "id": 23800,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Flask of Natural Aggression": {
+      "kind": "item",
+      "id": 274274,
+      "icon": "inv_potionc_1",
+      "quality": 2
+    },
+    "Elixir of the Mongoose": {
+      "kind": "item",
+      "id": 13452,
+      "icon": "inv_potion_32",
+      "quality": 1
+    },
+    "Juju Might": {
+      "kind": "item",
+      "id": 12460,
+      "icon": "inv_misc_monsterscales_07",
+      "quality": 1
+    },
+    "Winterfall Firewater": {
+      "kind": "item",
+      "id": 12820,
+      "icon": "inv_potion_92",
+      "quality": 1
+    },
+    "Ground Scorpok Assay": {
+      "kind": "item",
+      "id": 8412,
+      "icon": "inv_misc_dust_02",
+      "quality": 1
+    },
+    "Major Frenzy Potion": {
+      "kind": "item",
+      "id": 250943,
+      "icon": "inv_potione_6",
+      "quality": 1
+    },
+    "Major Healing Potion": {
+      "kind": "item",
+      "id": 13446,
+      "icon": "inv_potion_54",
+      "quality": 1
+    },
+    "Filet o' Flank": {
+      "kind": "item",
+      "id": 238638,
+      "icon": "inv_misc_food_88_ravagernuggets",
+      "quality": 1
+    },
+    "Goblin Sapper Charge": {
+      "kind": "item",
+      "id": 10646,
+      "icon": "spell_fire_selfdestruct",
+      "quality": 1
+    },
+    "Lesser Arcanum of Voracity (Stamina)": {
+      "kind": "item",
+      "id": 11646,
+      "icon": "inv_misc_gem_03",
+      "quality": 2
+    },
+    "Lesser Arcanum of Voracity (Strength)": {
+      "kind": "item",
+      "id": 11645,
+      "icon": "inv_misc_gem_03",
+      "quality": 2
+    },
+    "Enchant Cloak - Superior Defense": {
+      "kind": "spell",
+      "id": 20015,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Rugged Armor Kit": {
+      "kind": "item",
+      "id": 15564,
+      "icon": "inv_misc_armorkit_09",
+      "quality": 1
+    },
+    "Enchant Chest - Major Stamina": {
+      "kind": "spell",
+      "id": 20026,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Enchant Bracer - Superior Deflection": {
+      "kind": "spell",
+      "id": 1248665,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Bracer - Superior Stamina": {
+      "kind": "spell",
+      "id": 20011,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Weapon - Recovery": {
+      "kind": "spell",
+      "id": 1248760,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant 2H Weapon - Agility": {
+      "kind": "spell",
+      "id": 27837,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Flask of the Titans": {
+      "kind": "item",
+      "id": 13510,
+      "icon": "inv_potion_62",
+      "quality": 1
+    },
+    "Juju Power": {
+      "kind": "item",
+      "id": 12451,
+      "icon": "inv_misc_monsterscales_11",
+      "quality": 1
+    },
+    "Elixir of the Phalanx": {
+      "kind": "item",
+      "id": 250329,
+      "icon": "trade_alchemy_dpotion_a25",
+      "quality": 1
+    },
+    "Elixir of Greater Defense": {
+      "kind": "item",
+      "id": 13445,
+      "icon": "inv_potion_66",
+      "quality": 1
+    },
+    "Lung Juice Cocktail": {
+      "kind": "item",
+      "id": 8411,
+      "icon": "inv_drink_12",
+      "quality": 1
+    },
+    "Greater Stoneshield Potion": {
+      "kind": "item",
+      "id": 13455,
+      "icon": "inv_potion_69",
+      "quality": 1
+    },
+    "Plated Armorfish": {
+      "kind": "item",
+      "id": 286152,
+      "icon": "inv_misc_fish_04",
+      "quality": 1
+    },
+    "Dirge's Kickin' Chimaerok Chops": {
+      "kind": "item",
+      "id": 21023,
+      "icon": "inv_misc_food_65",
+      "quality": 1
+    },
+    "Rumsey Rum Black Label": {
+      "kind": "item",
+      "id": 21151,
+      "icon": "inv_drink_04",
+      "quality": 1
+    },
+    "Lesser Arcane Amalgamation": {
+      "kind": "spell",
+      "id": 15406,
+      "icon": "temp",
+      "quality": null
+    },
+    "Enchant Bracer - Healing Power": {
+      "kind": "spell",
+      "id": 23802,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Enchant Gloves - Healing Power": {
+      "kind": "spell",
+      "id": 25079,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Weapon - Healing Power": {
+      "kind": "spell",
+      "id": 22750,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant 2H Weapon - Mighty Healing Power": {
+      "kind": "spell",
+      "id": 1248636,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Flask of Distilled Wisdom": {
+      "kind": "item",
+      "id": 13511,
+      "icon": "inv_potion_97",
+      "quality": 1
+    },
+    "Greater Cleric's Elixir": {
+      "kind": "item",
+      "id": 250333,
+      "icon": "inv_potion_150",
+      "quality": 1
+    },
+    "Elixir of the Whale": {
+      "kind": "item",
+      "id": 250348,
+      "icon": "inv_potion_163",
+      "quality": 1
+    },
+    "Elixir of Greater Fortitude": {
+      "kind": "item",
+      "id": 250335,
+      "icon": "inv_potion_45",
+      "quality": 1
+    },
+    "Gizzard Gum": {
+      "kind": "item",
+      "id": 8424,
+      "icon": "inv_misc_food_30",
+      "quality": 1
+    },
+    "Dark Rune": {
+      "kind": "item",
+      "id": 20520,
+      "icon": "spell_shadow_sealofkings",
+      "quality": 2
+    },
+    "Brilliant Mana Oil": {
+      "kind": "item",
+      "id": 20748,
+      "icon": "inv_potion_100",
+      "quality": 1
+    },
+    "Sunrise Omelette": {
+      "kind": "item",
+      "id": 238639,
+      "icon": "inv_misc_food_35",
+      "quality": 1
+    },
+    "Kreeg's Stout Beatdown": {
+      "kind": "item",
+      "id": 18284,
+      "icon": "inv_drink_05",
+      "quality": 2
+    },
+    "Enchant Gloves - Minor Haste": {
+      "kind": "spell",
+      "id": 13948,
+      "icon": "spell_holy_greaterheal",
+      "quality": null
+    },
+    "Enchant 2H Weapon - Superior Impact": {
+      "kind": "spell",
+      "id": 20030,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "SAF-T Ultra Precision Scope": {
+      "kind": "item",
+      "id": 279272,
+      "icon": "inv_engineering_90_scope_blue",
+      "quality": 3
+    },
+    "Biznicks 247x128 Accurascope": {
+      "kind": "item",
+      "id": 18283,
+      "icon": "inv_misc_spyglass_02",
+      "quality": 3
+    },
+    "Swiftfeather Arrow": {
+      "kind": "item",
+      "id": 274387,
+      "icon": "inv_ammo_arrow_06",
+      "quality": 4
+    },
+    "Swiftstrike Shot": {
+      "kind": "item",
+      "id": 274388,
+      "icon": "inv_ammo_bullet_06",
+      "quality": 4
+    },
+    "Swiftstrike Steak": {
+      "kind": "item",
+      "id": 250072,
+      "icon": "inv_misc_food_49",
+      "quality": 1
+    },
+    "Enchant Bracer - Superior Intellect": {
+      "kind": "spell",
+      "id": 1248661,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Mana Ruby": {
+      "kind": "item",
+      "id": 8008,
+      "icon": "inv_misc_gem_ruby_01",
+      "quality": 1
+    },
+    "Scroll of Imbue Precision": {
+      "kind": "item",
+      "id": 277502,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4",
+      "quality": 2
+    },
+    "Scroll of Imbue Greater Flame": {
+      "kind": "item",
+      "id": 277500,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2",
+      "quality": 2
+    },
+    "Enchant Gloves - Frost Power": {
+      "kind": "spell",
+      "id": 25074,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Shield - Law of Nature": {
+      "kind": "spell",
+      "id": 463871,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Gloves - Superior Strength": {
+      "kind": "spell",
+      "id": 1248640,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Enchant Gloves - Greater Strength": {
+      "kind": "spell",
+      "id": 20013,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Boots - Greater Stamina": {
+      "kind": "spell",
+      "id": 20020,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Shield - Greater Stamina": {
+      "kind": "spell",
+      "id": 20017,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Thorium Shield Spike": {
+      "kind": "item",
+      "id": 12645,
+      "icon": "inv_misc_armorkit_20",
+      "quality": 2
+    },
+    "Free Action Potion": {
+      "kind": "item",
+      "id": 5634,
+      "icon": "inv_potion_04",
+      "quality": 1
+    },
+    "Enchant Gloves - Holy Power": {
+      "kind": "spell",
+      "id": 1213622,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Elixir of Holy Power": {
+      "kind": "item",
+      "id": 21546,
+      "icon": "inv_potion_62",
+      "quality": 1
+    },
+    "Elixir of the Grizzly": {
+      "kind": "item",
+      "id": 250351,
+      "icon": "inv_potion_160",
+      "quality": 1
+    },
+    "R.O.I.D.S.": {
+      "kind": "item",
+      "id": 8410,
+      "icon": "inv_stone_15",
+      "quality": 1
+    },
+    "Enchant Gloves - Shadow Power": {
+      "kind": "spell",
+      "id": 25073,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Elixir of Shadow Power": {
+      "kind": "item",
+      "id": 9264,
+      "icon": "inv_potion_48",
+      "quality": 1
+    },
+    "Thistle Tea": {
+      "kind": "item",
+      "id": 7676,
+      "icon": "inv_drink_milk_05",
+      "quality": 1
+    },
+    "Elemental Sharpening Stone": {
+      "kind": "item",
+      "id": 18262,
+      "icon": "inv_stone_02",
+      "quality": 2
+    },
+    "Instant Poison": {
+      "kind": "item",
+      "id": 6947,
+      "icon": "ability_poisons",
+      "quality": 1
+    },
+    "Enchant Bracer - Greater Strength": {
+      "kind": "spell",
+      "id": 13939,
+      "icon": "spell_holy_greaterheal",
+      "quality": null
+    },
+    "Bear Bruscitti": {
+      "kind": "item",
+      "id": 250070,
+      "icon": "inv_misc_food_legion_fighterchow",
+      "quality": 1
+    },
+    "Enchant Gloves - Fire Power": {
+      "kind": "spell",
+      "id": 25078,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Mighty Rage Potion": {
+      "kind": "item",
+      "id": 13442,
+      "icon": "inv_potion_41",
+      "quality": 1
+    },
+    "Enchant Weapon - Strength": {
+      "kind": "spell",
+      "id": 23799,
+      "icon": "inv_misc_note_01",
+      "quality": null
+    },
+    "Dense Sharpening Stone": {
+      "kind": "item",
+      "id": 12404,
+      "icon": "inv_stone_sharpeningstone_05",
+      "quality": 1
     }
   }
 }

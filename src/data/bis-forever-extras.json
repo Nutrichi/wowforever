@@ -1,0 +1,4180 @@
+{
+ "updated": "2026-11-29",
+ "specs": {
+  "druid-balance": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Arcane Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Natural Power",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Nature Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "druid-feral": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "food",
+     "name": "Filet o' Flank"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "druid-feral-tank": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Deflection",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Superior Defense",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Stamina",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Deflection",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Stamina",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Recovery",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of the Titans"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Phalanx"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Defense"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "zanza",
+     "name": "Lung Juice Cocktail"
+    },
+    {
+     "type": "potion",
+     "name": "Greater Stoneshield Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "food",
+     "name": "Plated Armorfish"
+    },
+    {
+     "type": "food",
+     "name": "Dirge's Kickin' Chimaerok Chops"
+    },
+    {
+     "type": "alcohol",
+     "name": "Rumsey Rum Black Label"
+    }
+   ]
+  },
+  "druid-restoration": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Lesser Arcane Amalgamation",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcane Amalgamation",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Healing Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Cleric's Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Whale"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Fortitude"
+    },
+    {
+     "type": "zanza",
+     "name": "Gizzard Gum"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Sunrise Omelette"
+    },
+    {
+     "type": "alcohol",
+     "name": "Kreeg's Stout Beatdown"
+    }
+   ]
+  },
+  "hunter-beast-mastery": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Superior Impact",
+     "rank": 2
+    },
+    {
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
+     "rank": 1
+    },
+    {
+     "slot": "Ranged",
+     "name": "Biznicks 247x128 Accurascope",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "ammo",
+     "name": "Swiftfeather Arrow"
+    },
+    {
+     "type": "ammo",
+     "name": "Swiftstrike Shot"
+    },
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "food",
+     "name": "Swiftstrike Steak"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "hunter-marksmanship": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Superior Impact",
+     "rank": 2
+    },
+    {
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
+     "rank": 1
+    },
+    {
+     "slot": "Ranged",
+     "name": "Biznicks 247x128 Accurascope",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "ammo",
+     "name": "Swiftfeather Arrow"
+    },
+    {
+     "type": "ammo",
+     "name": "Swiftstrike Shot"
+    },
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "food",
+     "name": "Swiftstrike Steak"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "hunter-survival": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
+     "rank": 1
+    },
+    {
+     "slot": "Ranged",
+     "name": "Biznicks 247x128 Accurascope",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "ammo",
+     "name": "Swiftfeather Arrow"
+    },
+    {
+     "type": "ammo",
+     "name": "Swiftstrike Shot"
+    },
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "food",
+     "name": "Swiftstrike Steak"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "mage-arcane": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Arcane Power",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "gem",
+     "name": "Mana Ruby"
+    },
+    {
+     "type": "scroll",
+     "name": "Scroll of Imbue Precision"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "mage-fire": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "gem",
+     "name": "Mana Ruby"
+    },
+    {
+     "type": "scroll",
+     "name": "Scroll of Imbue Greater Flame"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "mage-frost": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Frost Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "gem",
+     "name": "Mana Ruby"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "paladin-holy": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Shield - Law of Nature",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Cleric's Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Whale"
+    },
+    {
+     "type": "zanza",
+     "name": "Gizzard Gum"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Sunrise Omelette"
+    },
+    {
+     "type": "alcohol",
+     "name": "Kreeg's Stout Beatdown"
+    }
+   ]
+  },
+  "paladin-protection": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Deflection",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Superior Defense",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Stamina",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Deflection",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Stamina",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Stamina",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Shield - Greater Stamina",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Thorium Shield Spike",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of the Titans"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Phalanx"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Defense"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "zanza",
+     "name": "Lung Juice Cocktail"
+    },
+    {
+     "type": "potion",
+     "name": "Greater Stoneshield Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Free Action Potion"
+    },
+    {
+     "type": "food",
+     "name": "Dirge's Kickin' Chimaerok Chops"
+    },
+    {
+     "type": "alcohol",
+     "name": "Rumsey Rum Black Label"
+    }
+   ]
+  },
+  "paladin-retribution": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Holy Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Holy Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Grizzly"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "zanza",
+     "name": "R.O.I.D.S."
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "priest-discipline": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Cleric's Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Whale"
+    },
+    {
+     "type": "zanza",
+     "name": "Gizzard Gum"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Sunrise Omelette"
+    },
+    {
+     "type": "alcohol",
+     "name": "Kreeg's Stout Beatdown"
+    }
+   ]
+  },
+  "priest-holy": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Cleric's Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Whale"
+    },
+    {
+     "type": "zanza",
+     "name": "Gizzard Gum"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Sunrise Omelette"
+    },
+    {
+     "type": "alcohol",
+     "name": "Kreeg's Stout Beatdown"
+    }
+   ]
+  },
+  "priest-shadow": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Shadow Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Shadow Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "rogue-assassination": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 2
+    },
+    {
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
+     "rank": 1
+    },
+    {
+     "slot": "Ranged",
+     "name": "Biznicks 247x128 Accurascope",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Thistle Tea"
+    },
+    {
+     "type": "stone",
+     "name": "Elemental Sharpening Stone"
+    },
+    {
+     "type": "poison",
+     "name": "Instant Poison"
+    },
+    {
+     "type": "food",
+     "name": "Filet o' Flank"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "rogue-combat": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
+     "rank": 1
+    },
+    {
+     "slot": "Ranged",
+     "name": "Biznicks 247x128 Accurascope",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Thistle Tea"
+    },
+    {
+     "type": "stone",
+     "name": "Elemental Sharpening Stone"
+    },
+    {
+     "type": "poison",
+     "name": "Instant Poison"
+    },
+    {
+     "type": "food",
+     "name": "Filet o' Flank"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "rogue-subtlety": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
+     "rank": 1
+    },
+    {
+     "slot": "Ranged",
+     "name": "Biznicks 247x128 Accurascope",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "Ground Scorpok Assay"
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Thistle Tea"
+    },
+    {
+     "type": "stone",
+     "name": "Elemental Sharpening Stone"
+    },
+    {
+     "type": "poison",
+     "name": "Instant Poison"
+    },
+    {
+     "type": "food",
+     "name": "Filet o' Flank"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "shaman-elemental": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Natural Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Shield - Law of Nature",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Nature Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "shaman-enhancement": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Superior Impact",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Grizzly"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "R.O.I.D.S."
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "food",
+     "name": "Bear Bruscitti"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "shaman-restoration": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Shield - Law of Nature",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Cleric's Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Whale"
+    },
+    {
+     "type": "zanza",
+     "name": "Gizzard Gum"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Sunrise Omelette"
+    },
+    {
+     "type": "alcohol",
+     "name": "Kreeg's Stout Beatdown"
+    }
+   ]
+  },
+  "warlock-affliction": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Shadow Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Shadow Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "warlock-demonology": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Shadow Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Fire Power",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Shadow Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "warlock-destruction": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Subtlety",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Greater Resistance",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Spellpower",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Lesser Healing Power",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Fire Power",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Shadow Power",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Focus",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Spell Power",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Supreme Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Arcane Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Owl"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Shadow Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
+    },
+    {
+     "type": "potion",
+     "name": "Major Spellblasting Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Mana Potion"
+    },
+    {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Wizard Oil"
+    },
+    {
+     "type": "food",
+     "name": "Baked Salmon"
+    }
+   ]
+  },
+  "warrior-arms": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Superior Impact",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Grizzly"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "R.O.I.D.S."
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Mighty Rage Potion"
+    },
+    {
+     "type": "stone",
+     "name": "Elemental Sharpening Stone"
+    },
+    {
+     "type": "food",
+     "name": "Bear Bruscitti"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "warrior-fury": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Lesser Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Forceful Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Agility",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Superior Impact",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Grizzly"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Power"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Winterfall Firewater"
+    },
+    {
+     "type": "zanza",
+     "name": "R.O.I.D.S."
+    },
+    {
+     "type": "potion",
+     "name": "Major Frenzy Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Mighty Rage Potion"
+    },
+    {
+     "type": "stone",
+     "name": "Elemental Sharpening Stone"
+    },
+    {
+     "type": "food",
+     "name": "Bear Bruscitti"
+    },
+    {
+     "type": "explosive",
+     "name": "Goblin Sapper Charge"
+    }
+   ]
+  },
+  "warrior-protection": {
+   "enchants": [
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "rank": 1
+    },
+    {
+     "slot": "Head",
+     "name": "Lesser Arcanum of Voracity (Strength)",
+     "rank": 2
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Deflection",
+     "rank": 1
+    },
+    {
+     "slot": "Neck",
+     "name": "Enchant Necklace - Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Superior Defense",
+     "rank": 1
+    },
+    {
+     "slot": "Back",
+     "name": "Enchant Cloak - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Stamina",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Enchant Chest - Greater Stats",
+     "rank": 2
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Deflection",
+     "rank": 1
+    },
+    {
+     "slot": "Wrists",
+     "name": "Enchant Bracer - Superior Stamina",
+     "rank": 2
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Superior Strength",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
+     "name": "Enchant Gloves - Greater Strength",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Greater Stamina",
+     "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Minor Speed",
+     "rank": 2
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Recovery",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Shield - Greater Stamina",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Thorium Shield Spike",
+     "rank": 2
+    }
+   ],
+   "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of the Titans"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Phalanx"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Defense"
+    },
+    {
+     "type": "elixir",
+     "name": "Juju Power"
+    },
+    {
+     "type": "zanza",
+     "name": "Lung Juice Cocktail"
+    },
+    {
+     "type": "potion",
+     "name": "Greater Stoneshield Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Free Action Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Mighty Rage Potion"
+    },
+    {
+     "type": "stone",
+     "name": "Dense Sharpening Stone"
+    },
+    {
+     "type": "food",
+     "name": "Dirge's Kickin' Chimaerok Chops"
+    },
+    {
+     "type": "alcohol",
+     "name": "Rumsey Rum Black Label"
+    }
+   ]
+  }
+ }
+}

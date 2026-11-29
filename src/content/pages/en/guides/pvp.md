@@ -3,7 +3,7 @@ title: "PvP in WoW Forever explained: Rank Points, Honor and every rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor and all 14 ranks"
 description: "How PvP works in WoW Forever: Rank Points (RP) and the weekly cap, Honor, Marks of Honor, all 14 ranks and their rewards, battlegrounds, brackets and Darkspear Islands."
 short: "PvP"
-updated: 2026-11-24
+updated: 2026-11-29
 lang: en
 faq:
   - q: "What are Rank Points (RP) in WoW Forever?"
@@ -54,6 +54,7 @@ At level 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc
 | <a href="https://www.wowhead.com/forever/quest=96912">Field of Honor: Week 1</a> | Win 10 duels | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Complete 3 Warsong Gulch battles | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Kill 25 players of the other faction in Warsong Gulch | 300 | 500 |
+| <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Complete 3 Arathi Basin battles | 300 | 750 |
 
 ## Honor
 
@@ -102,7 +103,7 @@ Each classic battleground also has its own reputation and supply officer, near t
 
 ## Battlegrounds and brackets
 
-Forever has four battlegrounds. You queue alone or as a group, but [premades only meet other premades](/news/solo-players-never-face-a-premade/). A win gives three Marks of Honor and bonus Honor, a loss one Mark. Battlegrounds can mix players from several [rulesets](/guides/rulesets/), but never Hardcore. Alterac Valley gives no Rank Points; the other three do, more for a win than a loss.
+Forever has four battlegrounds. You queue alone or as a group, but [premades only meet other premades](/news/solo-players-never-face-a-premade/). A win gives three Marks of Honor and bonus Honor, a loss one Mark. Battlegrounds can mix players from several [rulesets](/guides/rulesets/), but never Hardcore. Alterac Valley gives no Rank Points; the other three do, 150 for a win and 35 for a loss.
 
 | Battleground | Brackets |
 |---|---|
