@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -255,12 +255,12 @@
      "source": "Emperor Dagran Thaurissan"
     },
     {
-     "name": "Persuader",
-     "source": "Crafted with Blacksmithing"
-    },
-    {
      "name": "Iceblade Hacker",
      "source": "Ras Frostwhisper"
+    },
+    {
+     "name": "Persuader",
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },

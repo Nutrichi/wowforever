@@ -5,7 +5,7 @@
  "spec": "demonology",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,16 +39,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Mantle of the Timbermaw",
+     "source": "Crafted, pattern from Timbermaw Hold (Revered)"
+    },
+    {
      "name": "Argent Shoulders",
      "source": "Crafted, pattern from Argent Dawn (Revered)"
     },
     {
      "name": "Master's Mantle",
      "source": "World drop"
-    },
-    {
-     "name": "Shroud of the Nathrezim",
-     "source": "Balnazzar in Stratholme"
     }
    ]
   },
@@ -62,8 +62,25 @@
    ]
   },
   {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Robe of the Void",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robes of Dark Summons",
+     "source": "Impaan the Imprisoner in Blackmaw Hold"
+    }
+   ]
+  },
+  {
    "slot": "Wrists",
    "items": [
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
+    },
     {
      "name": "Tearfall Bracers",
      "source": "The Unforgiven in Stratholme"
@@ -71,10 +88,6 @@
     {
      "name": "High Councillor's Bracers",
      "source": "World drop"
-    },
-    {
-     "name": "Premier Legionnaire's Felweave Bracers",
-     "source": "PvP vendor Rank 8"
     }
    ]
   },
@@ -82,16 +95,16 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Deathmist Wraps",
+     "source": "Reward from the quest Just Compensation"
+    },
+    {
      "name": "Gloves of Spell Mastery",
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Hands of Power",
-     "source": "Quartermaster Zigris in Blackrock Spire"
-    },
-    {
-     "name": "Master's Gloves",
-     "source": "World drop"
+     "name": "Felcloth Gloves",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -99,16 +112,16 @@
    "slot": "Waist",
    "items": [
     {
-     "name": "Defiler's Cloth Girdle",
-     "source": "The Defilers or The League of Arathor (Honored)"
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
     },
     {
-     "name": "High Councillor's Sash",
-     "source": "World drop"
+     "name": "Ban'thok Sash",
+     "source": "Ok'thor the Breaker in Blackrock Depths"
     },
     {
-     "name": "Frostwolf Cloth Belt",
-     "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley, Honored"
+     "name": "Magician's Cord",
+     "source": "Pix Xizzix in Stranglethorn Vale"
     }
    ]
   },
@@ -116,16 +129,16 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "High Councillor's Pants",
-     "source": "World drop"
+     "name": "Sentinel's Silk Leggings",
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Magister's Leggings",
-     "source": "Baron Rivendare in Stratholme"
+     "name": "Skyshroud Leggings",
+     "source": "Highlord Omokk in Blackrock Spire"
     },
     {
-     "name": "Ghostweave Pants",
-     "source": "Crafted with Tailoring"
+     "name": "Leggings of Torment",
+     "source": "Lord Valthalak in Blackrock Spire"
     }
    ]
   },
@@ -137,12 +150,12 @@
      "source": "World drop"
     },
     {
-     "name": "Venomspew Footpads",
-     "source": "Crafted, pattern from Cenarion Circle (Honored)"
+     "name": "Omnicast Boots",
+     "source": "Golem Lord Argelmach in Blackrock Depths"
     },
     {
-     "name": "Dragonrider Boots",
-     "source": "Warchief Rend Blackhand in Blackrock Spire"
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
     }
    ]
   },
@@ -158,8 +171,8 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Blessed Band of Light",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess Saved? or The Princess's Surprise"
     }
    ]
   },
@@ -175,8 +188,8 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Blessed Band of Light",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess Saved? or The Princess's Surprise"
     }
    ]
   },
@@ -184,16 +197,16 @@
    "slot": "Trinket 1",
    "items": [
     {
+     "name": "Weakness Analyzer",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
      "name": "Briarwood Reed",
      "source": "Jed Runewatcher in Blackrock Spire"
-    },
-    {
-     "name": "Frozen Heart of the Mountain",
-     "source": "Crafted with Enchanting"
-    },
-    {
-     "name": "Draconic Infused Emblem",
-     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -201,16 +214,16 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Smolderweb's Eye",
-     "source": "Mother Smolderweb in Blackrock Spire"
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Harnessing Shadows"
     },
     {
-     "name": "Frozen Heart of the Mountain",
-     "source": "Crafted with Enchanting"
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
-     "name": "Draconic Infused Emblem",
-     "source": "General Drakkisath in Blackrock Spire"
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
     }
    ]
   },
@@ -218,16 +231,16 @@
    "slot": "Main-Hand",
    "items": [
     {
-     "name": "Premier High Warlord's Spellblade",
+     "name": "Sageblade",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Premier Grand Marshal's Mageblade",
      "source": "PvP vendor Rank 14"
     },
     {
-     "name": "Mindfang",
+     "name": "Sageclaw",
      "source": "The Defilers or The League of Arathor (Exalted)"
-    },
-    {
-     "name": "Grove Subjugator's Blade",
-     "source": "Legashi demons in Azshara"
     }
    ]
   },
@@ -235,16 +248,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Therazane's Touch",
+     "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley, Exalted"
+    },
+    {
      "name": "Tome of Fiery Arcana",
      "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley"
     },
     {
      "name": "Tome of Shadow Force",
      "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
-    },
-    {
-     "name": "Premier High Warlord's Tome of Destruction",
-     "source": "PvP vendor Rank 14"
     }
    ]
   },
@@ -252,8 +265,296 @@
    "slot": "Two-Hand",
    "items": [
     {
-     "name": "Whiteout Staff",
-     "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley, Revered"
+     "name": "Ironbark Staff",
+     "source": "The Defilers or The League of Arathor (Exalted)"
+    },
+    {
+     "name": "Premier Grand Marshal's Stave",
+     "source": "PvP vendor Rank 14"
+    },
+    {
+     "name": "Headmaster's Charge",
+     "source": "Darkmaster Gandling in Scholomance"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Bonecreeper Stylus",
+     "source": "Darkmaster Gandling in Scholomance"
+    },
+    {
+     "name": "Skul's Ghastly Touch",
+     "source": "Skul in Stratholme"
+    },
+    {
+     "name": "Oblivion's Touch",
+     "source": "Death Knight Darkreaver in Scholomance"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Spellweaver's Turban",
+     "source": "General Drakkisath in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey in Stratholme"
+    },
+    {
+     "name": "Orb of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+    },
+    {
+     "name": "Star of Mystaria",
+     "source": "Grand Crusader Dathrohan in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Mantle of the Timbermaw",
+     "source": "Crafted, pattern from Timbermaw Hold (Revered)"
+    },
+    {
+     "name": "Argent Shoulders",
+     "source": "Crafted, pattern from Argent Dawn (Revered)"
+    },
+    {
+     "name": "Master's Mantle",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Robe of the Void",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robes of Dark Summons",
+     "source": "Impaan the Imprisoner in Blackmaw Hold"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
+    },
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
+    },
+    {
+     "name": "High Councillor's Bracers",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Deathmist Wraps",
+     "source": "Reward from the quest Just Compensation"
+    },
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Felcloth Gloves",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Ban'thok Sash",
+     "source": "Ok'thor the Breaker in Blackrock Depths"
+    },
+    {
+     "name": "Magician's Cord",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Outrider's Silk Leggings",
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
+    },
+    {
+     "name": "Skyshroud Leggings",
+     "source": "Highlord Omokk in Blackrock Spire"
+    },
+    {
+     "name": "Leggings of Torment",
+     "source": "Lord Valthalak in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Master's Boots",
+     "source": "World drop"
+    },
+    {
+     "name": "Omnicast Boots",
+     "source": "Golem Lord Argelmach in Blackrock Depths"
+    },
+    {
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess Saved? or The Princess's Surprise"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Channeler's Ring",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess Saved? or The Princess's Surprise"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Harnessing Shadows"
+    },
+    {
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Sageblade",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Premier High Warlord's Spellblade",
+     "source": "PvP vendor Rank 14"
+    },
+    {
+     "name": "Mindfang",
+     "source": "The Defilers or The League of Arathor (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Therazane's Touch",
+     "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley, Exalted"
+    },
+    {
+     "name": "Tome of Fiery Arcana",
+     "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley"
+    },
+    {
+     "name": "Tome of Shadow Force",
+     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Ironbark Staff",
+     "source": "The Defilers or The League of Arathor (Exalted)"
     },
     {
      "name": "Premier High Warlord's War Staff",

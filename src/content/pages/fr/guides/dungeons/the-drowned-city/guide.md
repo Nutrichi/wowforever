@@ -1,9 +1,9 @@
 ---
 title: "The Drowned City"
 metaTitle: "Guide de The Drowned City pour WoW Forever : entrée, plan, boss"
-description: "Comment rejoindre The Drowned City sous l'eau au large de Stranglethorn Vale dans WoW Forever, les monstres à surveiller et comment battre ses six boss et deux rares."
+description: "Comment rejoindre The Drowned City sous l'eau au large de Stranglethorn Vale dans WoW Forever, les monstres à surveiller et comment battre ses six boss et trois rares."
 short: "Guide"
-updated: 2026-11-22
+updated: 2026-11-30
 lang: fr
 manual: true
 sources:
@@ -40,7 +40,7 @@ Depuis un hotfix du 9 novembre, les créatures d'ici n'infligent plus environ 30
 
 ## Les boss
 
-Six boss dans l'ordre où vous les croisez, plus deux rares qui ne sont pas toujours là : Umbra et Gill. Deathless Marrow est de loin le combat le plus dur.
+Six boss dans l'ordre où vous les croisez, plus trois rares qui ne sont pas toujours là : Umbra, Gill et Pyromancer Braxton. Deathless Marrow est de loin le combat le plus dur.
 
 ### 1. Zul'Alai
 
@@ -75,6 +75,10 @@ Umbra arrive avec cinq Saltscale Murlocs dont les saignements s'additionnent vit
 ### Gill (rare)
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264177">Gill</a> est le deuxième rare, un élite rare. Il se trouve sur le chemin du Primeval Elemental dans les Deep Archives et lance de la dynamite sur le tank. Un combat facile, tant que vous n'attirez pas les monstres à côté de lui. Il fait partie des trois rares qui laissent tomber les <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=271718"><img class="wf-wh__icon" src="/wh/inv_boots_chain_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Linken's Boots of Iron</a>, des bottes pour marcher sous l'eau ; plus dans [l'article sur les bottes](/fr/news/linkens-boots-of-iron-let-you-walk-underwater/).
+
+### Pyromancer Braxton (rare)
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=260468">&quot;Pyromancer&quot; Braxton</a> est le troisième rare, un autre Saltseer Pirate. Sa seule technique est Head Smash, qui étourdit le tank pendant 2 secondes. Il n'est guère plus dangereux que les monstres autour de lui, vous pouvez donc l'attirer avec eux. Il laisse tomber <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286651"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flamestarter's Signet</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286650"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyromancer's Baton</a>.
 
 ### Zin'aka
 

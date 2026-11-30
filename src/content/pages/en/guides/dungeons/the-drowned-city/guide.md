@@ -1,9 +1,9 @@
 ---
 title: "The Drowned City"
 metaTitle: "The Drowned City guide for WoW Forever: entrance, layout, bosses"
-description: "How to reach The Drowned City under water off Stranglethorn Vale in WoW Forever, the trash to watch out for and how to beat its six bosses and two rares."
+description: "How to reach The Drowned City under water off Stranglethorn Vale in WoW Forever, the trash to watch out for and how to beat its six bosses and three rares."
 short: "Guide"
-updated: 2026-11-22
+updated: 2026-11-30
 lang: en
 sources:
   - name: "Wowhead, Explore the Drowned City"
@@ -39,7 +39,7 @@ Since a hotfix on 9 November, creatures here no longer do about 30% more damage 
 
 ## The bosses
 
-Six bosses in the order you meet them, plus two rares that are not always there: Umbra and Gill. Deathless Marrow is by far the hardest fight.
+Six bosses in the order you meet them, plus three rares that are not always there: Umbra, Gill and Pyromancer Braxton. Deathless Marrow is by far the hardest fight.
 
 ### 1. Zul'Alai
 
@@ -74,6 +74,10 @@ Umbra comes with five Saltscale Murlocs whose bleeds add up fast. Umbra has no k
 ### Gill (rare)
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264177">Gill</a> is the second rare, a rare elite. He waits on the path to the Primeval Elemental in the Deep Archives and throws dynamite at the tank. An easy fight, as long as you do not pull the trash next to him along. He is one of the three rares that drop <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=271718"><img class="wf-wh__icon" src="/wh/inv_boots_chain_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Linken's Boots of Iron</a>, boots that let you walk underwater; more in [the post about the boots](/news/linkens-boots-of-iron-let-you-walk-underwater/).
+
+### Pyromancer Braxton (rare)
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=260468">&quot;Pyromancer&quot; Braxton</a> is the third rare, another Saltseer Pirate. His only ability is Head Smash, which stuns the tank for 2 seconds. He is hardly more dangerous than the trash around him, so you can pull him along with it. He drops <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286651"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flamestarter's Signet</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286650"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyromancer's Baton</a>.
 
 ### Zin'aka
 

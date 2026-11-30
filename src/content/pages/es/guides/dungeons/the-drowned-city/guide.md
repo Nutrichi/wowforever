@@ -1,9 +1,9 @@
 ---
 title: "The Drowned City"
 metaTitle: "Guía de The Drowned City para WoW Forever: entrada, plano y jefes"
-description: "Cómo llegar a The Drowned City bajo el agua frente a Stranglethorn Vale en WoW Forever, los enemigos a vigilar y cómo vencer a sus seis jefes y dos raros."
+description: "Cómo llegar a The Drowned City bajo el agua frente a Stranglethorn Vale en WoW Forever, los enemigos a vigilar y cómo vencer a sus seis jefes y tres raros."
 short: "Guía"
-updated: 2026-11-22
+updated: 2026-11-30
 lang: es
 manual: true
 sources:
@@ -40,7 +40,7 @@ Desde un hotfix del 9 de noviembre, las criaturas de aquí ya no hacen un 30% m�
 
 ## Los jefes
 
-Seis jefes en el orden en que te los encuentras, más dos raros que no siempre están: Umbra y Gill. Deathless Marrow es con diferencia el combate más duro.
+Seis jefes en el orden en que te los encuentras, más tres raros que no siempre están: Umbra, Gill y Pyromancer Braxton. Deathless Marrow es con diferencia el combate más duro.
 
 ### 1. Zul'Alai
 
@@ -75,6 +75,10 @@ Umbra llega con cinco Saltscale Murlocs cuyos sangrados se suman rápido. Umbra 
 ### Gill (raro)
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264177">Gill</a> es el segundo raro, un élite raro. Está en el camino hacia el Primeval Elemental en los Deep Archives y lanza dinamita al tanque. Un combate fácil, siempre que no atraigas a los enemigos de al lado. Es uno de los tres raros que sueltan las <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=271718"><img class="wf-wh__icon" src="/wh/inv_boots_chain_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Linken's Boots of Iron</a>, botas para caminar bajo el agua; más en [la noticia sobre las botas](/es/news/linkens-boots-of-iron-let-you-walk-underwater/).
+
+### Pyromancer Braxton (raro)
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=260468">&quot;Pyromancer&quot; Braxton</a> es el tercer raro, otro Saltseer Pirate. Su única habilidad es Head Smash, que aturde al tanque durante 2 segundos. Apenas es más peligroso que los enemigos que lo rodean, así que puedes atraerlo junto con ellos. Suelta <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286651"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flamestarter's Signet</a> y <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286650"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyromancer's Baton</a>.
 
 ### Zin'aka
 

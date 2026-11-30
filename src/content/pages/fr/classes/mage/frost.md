@@ -3,7 +3,7 @@ title: "Guide du Frost Mage dans WoW Forever"
 metaTitle: "WoW Forever : Frost Mage, build Ice Lance, rotation et Shatter"
 description: "Le Frost Mage dans WoW Forever : Ice Lance et Fingers of Frost, le build niveau 60, la rotation, le kite, le mana, Shatter, les stats, l'équipement, les races et les métiers."
 short: "Frost Mage"
-updated: 2026-11-22
+updated: 2026-11-30
 lang: fr
 manual: true
 faq:
@@ -62,22 +62,23 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 
 ### Build de raid, 18/0/33
 
-18 points en Arcane et 33 en Frost. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/mage/?t=2032050030003--053500031100331251).
+18 points en Arcane et 33 en Frost. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/mage/?t=2032250100003--053500020120331251).
 
 | Talent | Points |
 |---|---|
 | **Wand Specialization** | 2/2 |
 | **Arcane Resilience** | 3/3 |
 | **Arcane Subtlety** | 2/2 |
+| **Magic Absorption** | 2/2 |
 | **Arcane Concentration** | 5/5 |
-| **Arcane Impact** | 3/3 |
+| **Arcane Geometry** | 1/2 |
 | **Arcane Meditation** | 3/3 |
 | **Improved Frostbolt** | 5/5 |
 | **Precision** | 3/3 |
 | **Ice Shards** | 5/5 |
-| **Frost Channeling** | 3/3 |
-| **Improved Blizzard** | 1/3 |
+| **Frost Channeling** | 2/3 |
 | **Ice Lance** | 1/1 |
+| **Arctic Reach** | 2/2 |
 | **Shatter** | 3/3 |
 | **Improved Cone of Cold** | 3/3 |
 | **Cold Snap** | 1/1 |

@@ -1,9 +1,9 @@
 ---
 title: "The Drowned City"
 metaTitle: "Guide zu The Drowned City für WoW Forever: Eingang, Aufbau, Bosse"
-description: "So erreichst du The Drowned City unter Wasser vor Stranglethorn Vale in WoW Forever, auf diesen Trash achtest du und so besiegst du die sechs Bosse und zwei Rares."
+description: "So erreichst du The Drowned City unter Wasser vor Stranglethorn Vale in WoW Forever, auf diesen Trash achtest du und so besiegst du die sechs Bosse und drei Rares."
 short: "Guide"
-updated: 2026-11-22
+updated: 2026-11-30
 lang: de
 manual: true
 sources:
@@ -40,7 +40,7 @@ Seit einem Hotfix vom 9. November machen die Kreaturen hier nicht mehr etwa 30 %
 
 ## Die Bosse
 
-Sechs Bosse in der Reihenfolge, in der du sie triffst, plus zwei Rares, die nicht immer da sind: Umbra und Gill. Deathless Marrow ist mit Abstand der schwerste Kampf.
+Sechs Bosse in der Reihenfolge, in der du sie triffst, plus drei Rares, die nicht immer da sind: Umbra, Gill und Pyromancer Braxton. Deathless Marrow ist mit Abstand der schwerste Kampf.
 
 ### 1. Zul'Alai
 
@@ -75,6 +75,10 @@ Umbra kommt mit fünf Saltscale Murlocs, deren Blutungen sich schnell summieren.
 ### Gill (Rare)
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264177">Gill</a> ist der zweite Rare, ein seltener Elite. Er steht auf dem Weg zum Primeval Elemental in den Deep Archives und wirft Dynamit auf den Tank. Ein leichter Kampf, solange du den Trash neben ihm nicht mitziehst. Er ist einer der drei Rares, die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=271718"><img class="wf-wh__icon" src="/wh/inv_boots_chain_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Linken's Boots of Iron</a> fallen lassen, Stiefel zum Laufen unter Wasser; mehr im [Beitrag über die Stiefel](/de/news/linkens-boots-of-iron-let-you-walk-underwater/).
+
+### Pyromancer Braxton (Rare)
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=260468">&quot;Pyromancer&quot; Braxton</a> ist der dritte Rare, ein weiterer Saltseer Pirate. Seine einzige Fähigkeit ist Head Smash, die den Tank 2 Sekunden lang betäubt. Er ist kaum gefährlicher als der Trash um ihn herum, du kannst ihn also einfach mitziehen. Er droppt <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286651"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flamestarter's Signet</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286650"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyromancer's Baton</a>.
 
 ### Zin'aka
 

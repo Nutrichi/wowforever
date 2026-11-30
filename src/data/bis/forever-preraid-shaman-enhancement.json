@@ -5,7 +5,7 @@
  "spec": "enhancement",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -219,7 +219,7 @@
    "items": [
     {
      "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak (Lower Blackrock Spire)"
+     "source": "Overlord Wyrmthalak"
     },
     {
      "name": "Hand of Justice",
@@ -235,12 +235,12 @@
      "source": "Thanthaldis Snowgleam"
     },
     {
-     "name": "Flameslash Crescent",
-     "source": "Impaan the Imprisoner"
+     "name": "Brain Hacker",
+     "source": "World drop"
     },
     {
-     "name": "Hammer of Thundering Hooves",
-     "source": "Thunderhoof"
+     "name": "Flameslash Crescent",
+     "source": "Impaan the Imprisoner"
     }
    ]
   },
@@ -253,7 +253,7 @@
     },
     {
      "name": "Totem of the Storm",
-     "source": "Pix Xizzix"
+     "source": "World drop"
     }
    ]
   }

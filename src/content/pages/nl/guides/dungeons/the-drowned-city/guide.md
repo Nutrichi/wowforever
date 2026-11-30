@@ -1,9 +1,9 @@
 ---
 title: "The Drowned City"
 metaTitle: "Gids voor The Drowned City in WoW Forever: ingang, indeling, bazen"
-description: "Zo bereik je The Drowned City onder water voor Stranglethorn Vale in WoW Forever, op deze trash let je en zo versla je de zes bazen en twee rares."
+description: "Zo bereik je The Drowned City onder water voor Stranglethorn Vale in WoW Forever, op deze trash let je en zo versla je de zes bazen en drie rares."
 short: "Gids"
-updated: 2026-11-22
+updated: 2026-11-30
 lang: nl
 manual: true
 sources:
@@ -40,7 +40,7 @@ Sinds een hotfix van 9 november doen de wezens hier niet langer ongeveer 30% mee
 
 ## De bazen
 
-Zes bazen in de volgorde waarin je ze tegenkomt, plus twee rares die er niet altijd staan: Umbra en Gill. Deathless Marrow is veruit het zwaarste gevecht.
+Zes bazen in de volgorde waarin je ze tegenkomt, plus drie rares die er niet altijd staan: Umbra, Gill en Pyromancer Braxton. Deathless Marrow is veruit het zwaarste gevecht.
 
 ### 1. Zul'Alai
 
@@ -75,6 +75,10 @@ Umbra komt met vijf Saltscale Murlocs, en hun bleeds tellen snel op. Umbra zelf 
 ### Gill (rare)
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264177">Gill</a> is de tweede rare, een rare elite. Hij staat op het pad naar de Primeval Elemental in de Deep Archives en gooit dynamiet naar de tank. Een makkelijk gevecht, zolang je de trash naast hem niet meetrekt. Hij is een van de drie rares die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=271718"><img class="wf-wh__icon" src="/wh/inv_boots_chain_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Linken's Boots of Iron</a> laten vallen, laarzen waarmee je onder water loopt; meer in [de post over de laarzen](/nl/news/linkens-boots-of-iron-let-you-walk-underwater/).
+
+### Pyromancer Braxton (rare)
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=260468">&quot;Pyromancer&quot; Braxton</a> is de derde rare, nog een Saltseer Pirate. Zijn enige vaardigheid is Head Smash, die de tank 2 seconden verdooft. Hij is nauwelijks gevaarlijker dan de trash om hem heen, dus je mag hem gewoon meetrekken. Hij laat <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286651"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flamestarter's Signet</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=286650"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyromancer's Baton</a> vallen.
 
 ### Zin'aka
 

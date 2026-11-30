@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20220,
+      "id": 20069,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 22011,
+      "id": 226885,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -35246,6 +35246,120 @@
       "kind": "item",
       "id": 12404,
       "icon": "inv_stone_sharpeningstone_05",
+      "quality": 1
+    },
+    "Tome of the Ice Lord": {
+      "kind": "item",
+      "id": 19310,
+      "icon": "inv_misc_book_11",
+      "quality": 4
+    },
+    "Ring of Awareness": {
+      "kind": "item",
+      "id": 272409,
+      "icon": "inv_jewelry_ring_01",
+      "quality": 3
+    },
+    "Darkspear Pauldrons": {
+      "kind": "item",
+      "id": 272105,
+      "icon": "inv_shoulder_06",
+      "quality": 4
+    },
+    "Defiler's Leather Girdle": {
+      "kind": "item",
+      "id": 20190,
+      "icon": "inv_belt_17",
+      "quality": 3
+    },
+    "Pip's Skinner": {
+      "kind": "item",
+      "id": 12709,
+      "icon": "inv_sword_33",
+      "quality": 3
+    },
+    "Brain Hacker": {
+      "kind": "item",
+      "id": 1263,
+      "icon": "inv_weapon_halberd_10",
+      "quality": 4
+    },
+    "Tooth of Gnarr": {
+      "kind": "item",
+      "id": 13141,
+      "icon": "inv_jewelry_necklace_09",
+      "quality": 3
+    },
+    "Felcloth Shoulders": {
+      "kind": "item",
+      "id": 14112,
+      "icon": "inv_shoulder_23",
+      "quality": 2
+    },
+    "Robe of the Void": {
+      "kind": "item",
+      "id": 14153,
+      "icon": "inv_chest_cloth_51",
+      "quality": 4
+    },
+    "Deathguard's Cloak": {
+      "kind": "item",
+      "id": 20068,
+      "icon": "inv_misc_cape_02",
+      "quality": 4
+    },
+    "Talon of Tor'Rel": {
+      "kind": "item",
+      "id": 280012,
+      "icon": "inv_sword_35",
+      "quality": 3
+    },
+    "Lesser Mana Oil": {
+      "kind": "item",
+      "id": 20747,
+      "icon": "inv_potion_99",
+      "quality": 1
+    },
+    "Wizard Oil": {
+      "kind": "item",
+      "id": 20750,
+      "icon": "inv_potion_104",
+      "quality": 1
+    },
+    "Sage's Tea": {
+      "kind": "item",
+      "id": 249870,
+      "icon": "inv_drink_15",
+      "quality": 1
+    },
+    "Wicked Smoothie": {
+      "kind": "item",
+      "id": 249876,
+      "icon": "inv_drink_15_color04",
+      "quality": 1
+    },
+    "Enchant Off-Hand - Superior Intellect": {
+      "kind": "spell",
+      "id": 1219577,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Major Spellstone": {
+      "kind": "item",
+      "id": 13603,
+      "icon": "inv_misc_gem_sapphire_01",
+      "quality": 1
+    },
+    "Elixir of Fire Power": {
+      "kind": "item",
+      "id": 6373,
+      "icon": "inv_potion_55",
+      "quality": 1
+    },
+    "Major Firestone": {
+      "kind": "item",
+      "id": 13701,
+      "icon": "inv_misc_gem_bloodstone_02",
       "quality": 1
     }
   }

@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,7 +39,7 @@
     },
     {
      "name": "Nacreous Shell Necklace",
-     "source": "Cannon Master Willey"
+     "source": "Cannon Master Willey (Stratholme)"
     }
    ]
   },
@@ -51,12 +51,12 @@
      "source": "World drop"
     },
     {
-     "name": "Soulforge Pauldrons",
+     "name": "Soulforge Spaulders",
      "source": "Tier 0.5 Questline"
     },
     {
-     "name": "Warder's Pauldrons",
-     "source": "Crafted"
+     "name": "Soulforge Pauldrons",
+     "source": "Tier 0.5 Questline"
     }
    ]
   },
@@ -73,7 +73,7 @@
     },
     {
      "name": "Redoubt Cloak",
-     "source": "Mizzle the Crafty"
+     "source": "Mizzle the Crafty (Dire Maul)"
     }
    ]
   },
@@ -132,16 +132,16 @@
    "slot": "Waist",
    "items": [
     {
+     "name": "Warder's Waistguard",
+     "source": "Crafted"
+    },
+    {
+     "name": "Vindicator's Belt",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
      "name": "Deathbone Girdle",
-     "source": "Multiple bosses in Scholomance"
-    },
-    {
-     "name": "Soulforge Belt",
-     "source": "Tier 0.5 Questline"
-    },
-    {
-     "name": "Soulforge Waistguard",
-     "source": "Tier 0.5 Questline"
+     "source": "Several bosses in Scholomance"
     }
    ]
   },
@@ -175,7 +175,7 @@
     },
     {
      "name": "Deathbone Sabatons",
-     "source": "Multiple bosses in Scholomance"
+     "source": "Several bosses in Scholomance"
     }
    ]
   },
@@ -183,16 +183,16 @@
    "slot": "Ring 1",
    "items": [
     {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard (Exalted)"
+    },
+    {
      "name": "Drakeclaw Band",
-     "source": "Weaver"
+     "source": "Weaver (Sunken Temple)"
     },
     {
-     "name": "Don Mauricio's Band of Domination",
-     "source": "Darkmaster Gandling"
-    },
-    {
-     "name": "Naglering",
-     "source": "Golem Lord Argelmach (Blackrock Depths)"
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak (Blackrock Spire)"
     }
    ]
   },
@@ -200,16 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
+     "name": "Ring of Awareness",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Drakeclaw Band",
+     "source": "Weaver (Sunken Temple)"
+    },
+    {
      "name": "Rune Band of Wizardry",
-     "source": "Lord Valthalak"
-    },
-    {
-     "name": "Don Mauricio's Band of Domination",
-     "source": "Darkmaster Gandling"
-    },
-    {
-     "name": "Naglering",
-     "source": "Golem Lord Argelmach (Blackrock Depths)"
+     "source": "Lord Valthalak (Blackrock Spire)"
     }
    ]
   },
@@ -239,11 +239,11 @@
     },
     {
      "name": "Draconian Deflector",
-     "source": "General Drakkisath"
+     "source": "General Drakkisath (Blackrock Spire)"
     },
     {
      "name": "Draconian Aegis of the Legion",
-     "source": "Lord Valthalak (Upper Blackrock Spire)"
+     "source": "Lord Valthalak (Blackrock Spire)"
     }
    ]
   },
@@ -260,7 +260,7 @@
     },
     {
      "name": "Steadfast Libram",
-     "source": "Crafted"
+     "source": "Crafted with Enchanting"
     }
    ]
   }

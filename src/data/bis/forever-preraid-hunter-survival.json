@@ -5,7 +5,7 @@
  "spec": "survival",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -95,7 +95,7 @@
     },
     {
      "name": "Beastmaster's Bindings",
-     "source": "Quest Vendor"
+     "source": "Quest"
     },
     {
      "name": "Deepfury Bracers",
@@ -209,10 +209,6 @@
      "source": "Overlord Wyrmthalak (Blackrock Spire)"
     },
     {
-     "name": "Highborne Research Tablet",
-     "source": "Reward from the quest Your Final Reward"
-    },
-    {
      "name": "Blackhand's Breadth",
      "source": "Quest (Blackrock Spire)"
     }
@@ -221,10 +217,6 @@
   {
    "slot": "Trinket 2",
    "items": [
-    {
-     "name": "Darkmoon Card: Maelstrom",
-     "source": "Reward from the quest Darkmoon Elementals Deck"
-    },
     {
      "name": "Highborne Research Tablet",
      "source": "Reward from the quest Your Final Reward"

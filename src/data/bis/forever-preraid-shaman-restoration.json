@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-25",
+ "updated": "2026-11-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -36,6 +36,10 @@
     {
      "name": "Heart of the Fiend",
      "source": "Kirtonos the Herald (Scholomance)"
+    },
+    {
+     "name": "Tooth of Gnarr",
+     "source": "General Drakkisath (Blackrock Spire)"
     }
    ]
   },
@@ -163,7 +167,7 @@
    "items": [
     {
      "name": "Premier Linkmail Walkers",
-     "source": "PvP vendor"
+     "source": "Vendor"
     },
     {
      "name": "Greaves of The Five Thunders",
@@ -183,12 +187,12 @@
      "source": "Reward from the quest In Dreams"
     },
     {
-     "name": "Emerald Flame Ring",
-     "source": "Prince Tortheldrin (Dire Maul)"
+     "name": "Blessed Band of Light",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "High Clerist's Seal",
-     "source": "Scarlet High Clerist (Western Plaguelands)"
+     "name": "Ring of Nature's Cycles",
+     "source": "Reward from the quest Work Well Done"
     }
    ]
   },
@@ -200,12 +204,12 @@
      "source": "Zone Drop (Stratholme)"
     },
     {
-     "name": "Emerald Flame Ring",
-     "source": "Prince Tortheldrin (Dire Maul)"
+     "name": "Blessed Band of Light",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "High Clerist's Seal",
-     "source": "Scarlet High Clerist (Western Plaguelands)"
+     "name": "Ring of Nature's Cycles",
+     "source": "Reward from the quest Work Well Done"
     }
    ]
   },

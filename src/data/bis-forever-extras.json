@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -569,11 +569,19 @@
     },
     {
      "type": "oil",
-     "name": "Brilliant Mana Oil"
+     "name": "Lesser Mana Oil"
+    },
+    {
+     "type": "oil",
+     "name": "Wizard Oil"
     },
     {
      "type": "food",
-     "name": "Sunrise Omelette"
+     "name": "Sage's Tea"
+    },
+    {
+     "type": "food",
+     "name": "Wicked Smoothie"
     },
     {
      "type": "alcohol",
@@ -2459,16 +2467,6 @@
      "rank": 2
     },
     {
-     "slot": "Two-Hand",
-     "name": "Enchant 2H Weapon - Agility",
-     "rank": 1
-    },
-    {
-     "slot": "Two-Hand",
-     "name": "Enchant Weapon - Crusader",
-     "rank": 2
-    },
-    {
      "slot": "Ranged",
      "name": "SAF-T Ultra Precision Scope",
      "rank": 1
@@ -2618,6 +2616,16 @@
      "rank": 2
     },
     {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
      "slot": "Ranged",
      "name": "SAF-T Ultra Precision Scope",
      "rank": 1
@@ -2763,6 +2771,16 @@
     },
     {
      "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
      "name": "Enchant Weapon - Agility",
      "rank": 2
     },
@@ -3293,12 +3311,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Greater Defense",
      "rank": 2
     },
     {
@@ -3323,7 +3341,7 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Shadow Power",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 1
     },
     {
@@ -3343,27 +3361,22 @@
     },
     {
      "slot": "Feet",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Speed",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
-    },
-    {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
     },
     {
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Off-Hand - Wisdom",
+     "name": "Enchant Off-Hand - Superior Intellect",
      "rank": 1
     },
     {
@@ -3415,8 +3428,16 @@
      "name": "Demonic Rune"
     },
     {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
      "type": "oil",
-     "name": "Brilliant Wizard Oil"
+     "name": "Wizard Oil"
+    },
+    {
+     "type": "stone",
+     "name": "Major Spellstone"
     },
     {
      "type": "food",
@@ -3443,12 +3464,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Greater Defense",
      "rank": 2
     },
     {
@@ -3473,12 +3494,12 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Shadow Power",
+     "name": "Enchant Gloves - Minor Haste",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Fire Power",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -3493,27 +3514,22 @@
     },
     {
      "slot": "Feet",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Speed",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
-    },
-    {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
     },
     {
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Off-Hand - Wisdom",
+     "name": "Enchant Off-Hand - Superior Intellect",
      "rank": 1
     },
     {
@@ -3549,6 +3565,10 @@
      "name": "Elixir of Shadow Power"
     },
     {
+     "type": "elixir",
+     "name": "Elixir of Fire Power"
+    },
+    {
      "type": "zanza",
      "name": "Cerebral Cortex Compound"
     },
@@ -3565,8 +3585,20 @@
      "name": "Demonic Rune"
     },
     {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
      "type": "oil",
-     "name": "Brilliant Wizard Oil"
+     "name": "Wizard Oil"
+    },
+    {
+     "type": "stone",
+     "name": "Major Spellstone"
+    },
+    {
+     "type": "stone",
+     "name": "Major Firestone"
     },
     {
      "type": "food",
@@ -3593,12 +3625,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Greater Defense",
      "rank": 2
     },
     {
@@ -3623,12 +3655,12 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Fire Power",
+     "name": "Enchant Gloves - Minor Haste",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Shadow Power",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -3643,27 +3675,22 @@
     },
     {
      "slot": "Feet",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Speed",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
-    },
-    {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
     },
     {
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Off-Hand - Wisdom",
+     "name": "Enchant Off-Hand - Superior Intellect",
      "rank": 1
     },
     {
@@ -3699,6 +3726,10 @@
      "name": "Elixir of Shadow Power"
     },
     {
+     "type": "elixir",
+     "name": "Elixir of Fire Power"
+    },
+    {
      "type": "zanza",
      "name": "Cerebral Cortex Compound"
     },
@@ -3715,8 +3746,16 @@
      "name": "Demonic Rune"
     },
     {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
      "type": "oil",
-     "name": "Brilliant Wizard Oil"
+     "name": "Wizard Oil"
+    },
+    {
+     "type": "stone",
+     "name": "Major Firestone"
     },
     {
      "type": "food",
