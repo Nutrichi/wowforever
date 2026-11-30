@@ -3,7 +3,7 @@ title: "Fishing dans WoW Forever : maîtres, progression et équipement"
 metaTitle: "Guide Fishing de WoW Forever : maîtres, progression de 1 à 225, zones et équipement"
 description: "Fishing dans WoW Forever : chaque maître, la progression de 1 à 225, la compétence que demande chaque zone, la quête Artisan, cannes, leurres, plats avec un buff de Fishing, la nouvelle Fishing Extravaganza et les objets de camp."
 short: "Fishing"
-updated: 2026-11-24
+updated: 2026-11-30
 video: 0Su2_6eVSpU
 lang: fr
 faq:
@@ -97,7 +97,7 @@ Fishing progresse selon le nombre de poissons pêchés ; la zone n’y change ri
 | 1 à 75 | N’importe quelle zone de départ |
 | 75 à 150 | Une capitale : Stormwind, Ironforge ou Darnassus ; Orgrimmar, Thunder Bluff ou Undercity |
 | 150 à 225 | Dustwallow Marsh (plus simple pour l’Alliance) ou Stranglethorn Vale (plus simple pour la Horde) |
-| 225 à 300 | Eaux intérieures de Feralas (sauf Jademir Lake), Felwood, Moonglade, The Hinterlands, Un'Goro Crater ou Western Plaguelands : environ 60 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8365"><img class="wf-wh__icon" src="/wh/inv_misc_fish_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Raw Mithril Head Trout</a>, puis 150 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13758"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Raw Redgill</a>. Ou les Floating Wreckage le long des côtes de Feralas et de Tanaris |
+| 225 à 300 | Eaux intérieures de Feralas (sauf Jademir Lake), Felwood, Moonglade, The Hinterlands, Un'Goro Crater ou Western Plaguelands : environ 60 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8365"><img class="wf-wh__icon" src="/wh/inv_misc_fish_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Raw Mithril Head Trout</a>, puis 150 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13758"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Raw Redgill</a>. Ou les Floating Wreckage le long des côtes de Feralas et de Tanaris. Ou Tanaris, avec <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13756"><img class="wf-wh__icon" src="/wh/inv_misc_fish_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Raw Summer Bass</a> ou <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13755"><img class="wf-wh__icon" src="/wh/inv_misc_fish_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Raw Winter Squid</a> selon la saison ; une prise à chaque fois à partir de 300 de compétence |
 
 Dès 150, il faut 225 de compétence pour une prise à chaque fois dans ces zones, utilisez donc des leurres. La capitale marche encore si l’argent vous importe peu.
 
@@ -130,6 +130,7 @@ La FC-5000 est réservée à la Horde. La Strong Fishing Pole est vendue par les
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=6529"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shiny Bauble</a> | +25 | 1 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=6530"><img class="wf-wh__icon" src="/wh/inv_misc_monstertail_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nightcrawlers</a> | +50 | 50 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=6811"><img class="wf-wh__icon" src="/wh/inv_misc_spyglass_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Aquadynamic Fish Lens</a> | +50 | 50 |
+| <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=291005"><img class="wf-wh__icon" src="/wh/inv_qiraj_skinsandworm.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camper's Lure</a> | +60 | 50 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=6532"><img class="wf-wh__icon" src="/wh/inv_misc_gem_variety_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bright Baubles</a> | +75 | 100 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7307"><img class="wf-wh__icon" src="/wh/inv_misc_monstertail_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flesh Eating Worm</a> | +75 | 100 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=6533"><img class="wf-wh__icon" src="/wh/inv_misc_food_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Aquadynamic Fish Attractor</a> | +100 | 100 |

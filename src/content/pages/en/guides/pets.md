@@ -45,7 +45,7 @@ The list comes from the game files and the item database of WoW Forever. For pet
 | [Gill'el](/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Not known yet |  |
 | [Jungle Boa](/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 silver 63 copper | Orgrimmar |
 | [Lunar Lantern](/guides/pets/lunar-lantern/ "wh:item=74610:q2:achievement_worldevent_lunar") | Not known yet |  |
-| [Minfernal](/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Not known yet |  |
+| [Minfernal](/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> | Felwood |
 | [Mini Uber Diablo](/guides/pets/mini-uber-diablo/ "wh:item=268879:q1:inv_diablostone") | Not known yet |  |
 | [Minimule](/guides/pets/minimule/ "wh:item=284664:q2:inv_misc_food_54") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256384">Gishah</a>, 1,500 Merchant's Favor | Redridge Mountains and The Barrens |
 | [Musical Gustjumper](/guides/pets/musical-gustjumper/ "wh:item=268109:q1:inv_frog2_blue") | Found in the world: a frog that sings back | Zephras Isle |

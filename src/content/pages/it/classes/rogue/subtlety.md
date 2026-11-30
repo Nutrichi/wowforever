@@ -3,7 +3,7 @@ title: "Subtlety Rogue in WoW Forever: la guida"
 metaTitle: "WoW Forever Subtlety Rogue: build Ambush e sanguinamento"
 description: "Il Subtlety Rogue in WoW Forever: una build Ambush e una a sanguinamento, entrambe con Death Mark, per il livello 60, con rotazioni, energia, Shank, veleni e razze."
 short: "Subtlety Rogue"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: it
 manual: true
 faq:
@@ -95,7 +95,7 @@ La [build di leveling del Rogue](/it/leveling/rogue/) dà il talento per ogni li
 
 #### Build PvP
 
-La build PvP, 14/10/27, è la stessa per tutte e tre le specializzazioni del Rogue: a fondo in Subtlety per Preparation, Premeditation, Ghostly Strike e Hemorrhage, con Dirty Deeds ed Elusiveness per controllo e fuga. [Apri la build PvP](/it/talents/rogue/?t=325000202-3203002-0322232313211011).
+La build PvP, 16/14/21, è la stessa per tutte e tre le specializzazioni del Rogue: Subtlety per Preparation e Premeditation, con Dirty Deeds ed Elusiveness per controllo e fuga, Cold Blood per il burst, ed Endurance e Composure in Combat. [Apri la build PvP](/it/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## Cosa fanno i talenti chiave
 

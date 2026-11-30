@@ -44,3 +44,5 @@ The bow carries no level requirement in its tooltip, while the shield and the of
 | **Horde** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=211022">Owen Thadd</a> | The Magic Quarter, Undercity, /way 74.0 32.4 |
 
 ![Garion Wendell, Librarian, in purple and green robes in front of a candelabrum and bookcases, a screenshot from the beta of World of Warcraft: Forever](../../../assets/posts/2026-10-02-wow-forever-librarian-garion-wendell.jpg)
+
+**Update 30 November:** at the launch the quest for 25 books asks for level 35, not 30. The [library books guide](/guides/library-books/) has the current levels.

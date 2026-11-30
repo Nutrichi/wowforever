@@ -3,7 +3,7 @@ title: "Assassination Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue: poison builds, Venom and rotation"
 description: "The Assassination Rogue in WoW Forever: Venom and Shank, Mutilate from level 40, the Rogue level build, the rotation, Energy, poisons and races."
 short: "Assassination Rogue"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: en
 faq:
   - q: "Is Assassination Rogue good in WoW Forever?"
@@ -19,7 +19,7 @@ faq:
   - q: "Which race is best for an Assassination Rogue?"
     a: "Human for the Alliance, for 1% more critical strike chance, which now also counts for poisons. Orc for the Horde, for 10% more attack power from Blood Fury."
   - q: "Is there a level 60 build?"
-    a: "Yes. For raids and dungeons there is one build, 31/19/1, with Mutilate, Seal Fate and Cold Blood. For PvP there are two: 14/10/27 with Preparation, and 31/8/12 with Mutilate and Premeditation. All three open in our talent calculator."
+    a: "Yes. For raids and dungeons there is one build, 31/19/1, with Mutilate, Seal Fate and Cold Blood. For PvP there are two: 16/14/21 with Preparation, and 31/8/12 with Mutilate and Premeditation. All three open in our talent calculator."
 sources:
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
@@ -68,7 +68,7 @@ For raids and dungeons there is one build: 31 points in Assassination, 19 in Com
 
 #### PvP builds
 
-The standard PvP build, 14/10/27, goes deep into Subtlety for Preparation, Premeditation, Ghostly Strike and Hemorrhage, with Dirty Deeds and Elusiveness for control and escapes. [Open the standard PvP build](/talents/rogue/?t=325000202-3203002-0322232313211011).
+The standard PvP build, 16/14/21, takes Subtlety for Preparation and Premeditation, with Dirty Deeds and Elusiveness for control and escapes, Cold Blood for burst, and Endurance and Composure in Combat. [Open the standard PvP build](/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 The Mutilate PvP build, 31/8/12, keeps Cold Blood, Mutilate and Seal Fate for burst and adds Improved Gouge, Improved Kidney Shot and Premeditation. [Open the Mutilate PvP build](/talents/rogue/?t=30520021251301231-3203-0250300011).
 

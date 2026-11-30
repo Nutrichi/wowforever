@@ -1,13 +1,13 @@
 ---
 title: "Minfernal: how to get the pet in WoW Forever"
 metaTitle: "How to get Minfernal in WoW Forever"
-description: "Minfernal is a companion pet that is new in World of Warcraft: Forever. The game files of WoW Forever hold this pet, but where it comes from is not known yet."
+description: "Minfernal is a companion pet that is new in World of Warcraft: Forever. It drops from Immolatus in Felwood."
 short: "Minfernal"
-updated: 2026-09-30
+updated: 2026-11-30
 lang: en
 faq:
   - q: "How do you get Minfernal in WoW Forever?"
-    a: "The game files of WoW Forever hold this pet, but where it comes from is not known yet. This page gets updated as soon as players find it."
+    a: "It drops from Immolatus in Felwood."
   - q: "Is Minfernal new in WoW Forever?"
     a: "Yes. Minfernal is new in WoW Forever and was not in Classic."
 sources:
@@ -25,13 +25,14 @@ Minfernal is a companion pet that is new in World of Warcraft: Forever. You lear
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=284214"><img class="wf-wh__icon" src="/wh/spell_shadow_summoninfernal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minfernal</a> |
-| Source | Not known yet |
+| Source | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> |
+| Where | Felwood |
 | New in Forever | yes |
 | Account-wide | yes, in the game data |
 
 ## How to get it
 
-The game files of WoW Forever hold this pet, but where it comes from is not known yet. This page gets updated as soon as players find it.
+It drops from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> in Felwood.
 
 ## Good to know
 
@@ -39,13 +40,13 @@ The game data marks the pet as account-wide: learned once, it would be there for
 
 ## More pets from the same source
 
-- [Albino Snapjaw](/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/guides/pets/azure-whelpling/)
-- [Azurky](/guides/pets/azurky/)
-- [Baby Shark](/guides/pets/baby-shark/)
-- [Blossoming Ancient](/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/guides/pets/disgusting-oozeling/)
+- [Baby Crocolisk](/guides/pets/baby-crocolisk/)
+- [Black Tabby](/guides/pets/black-tabby/)
+- [Condor Hatchling](/guides/pets/condor-hatchling/)
+- [Crimson Whelpling](/guides/pets/crimson-whelpling/)
+- [Dark Whelpling](/guides/pets/dark-whelpling/)
+- [Emerald Whelpling](/guides/pets/emerald-whelpling/)
+- [Green Wing Macaw](/guides/pets/green-wing-macaw/)
+- [Hyacinth Macaw](/guides/pets/hyacinth-macaw/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

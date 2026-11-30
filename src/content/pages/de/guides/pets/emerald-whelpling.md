@@ -51,6 +51,6 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 - [Dark Whelpling](/de/guides/pets/dark-whelpling/)
 - [Green Wing Macaw](/de/guides/pets/green-wing-macaw/)
 - [Hyacinth Macaw](/de/guides/pets/hyacinth-macaw/)
-- [Siamese](/de/guides/pets/siamese/)
+- [Minfernal](/de/guides/pets/minfernal/)
 
 Jedes Haustier von WoW Forever, mit seiner Herkunft, steht im [Haustier-Guide](/de/guides/pets/).

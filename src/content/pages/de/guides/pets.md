@@ -46,7 +46,7 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 | [Gill'el](/de/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Noch nicht bekannt |  |
 | [Jungle Boa](/de/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 Silber 63 Kupfer | Orgrimmar |
 | [Lunar Lantern](/de/guides/pets/lunar-lantern/ "wh:item=74610:q2:achievement_worldevent_lunar") | Noch nicht bekannt |  |
-| [Minfernal](/de/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Noch nicht bekannt |  |
+| [Minfernal](/de/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Beute: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> | Felwood |
 | [Mini Uber Diablo](/de/guides/pets/mini-uber-diablo/ "wh:item=268879:q1:inv_diablostone") | Noch nicht bekannt |  |
 | [Minimule](/de/guides/pets/minimule/ "wh:item=284664:q2:inv_misc_food_54") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256384">Gishah</a>, 1.500 Merchant's Favor | Redridge Mountains und The Barrens |
 | [Musical Gustjumper](/de/guides/pets/musical-gustjumper/ "wh:item=268109:q1:inv_frog2_blue") | In der Welt: ein Frosch, der zurücksingt | Zephras Isle |

@@ -3,7 +3,7 @@ title: "Retribution Paladin in WoW Forever: la guida"
 metaTitle: "WoW Forever Retribution Paladin: build, rotazione e sigilli"
 description: "Il Retribution Paladin in WoW Forever: la build di livello 60, la rotazione con Seal of Command, i Judgement, le benedizioni, le stats e le razze."
 short: "Retribution Paladin"
-updated: 2026-11-24
+updated: 2026-11-30
 lang: it
 manual: true
 faq:
@@ -84,6 +84,8 @@ La build per livellare prende prima i talenti che aiutano a uccidere da soli. [A
 ### Build PvP, 12/8/31
 
 La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel calcolatore di talenti](/it/talents/paladin/?t=050050002-503-50233011201301351).
+
+La build Shockadin per il PvP, 21/0/30, tiene Holy Shock e Divine Favor e aggiunge Repentance per il controllo. [Aprila nel calcolatore di talenti](/it/talents/paladin/?t=50025010222101--5023310120130135).
 
 ## Cosa fanno i talenti chiave
 

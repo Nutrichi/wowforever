@@ -46,7 +46,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets 
 | [Gill'el](/nl/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Nog niet bekend |  |
 | [Jungle Boa](/nl/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 zilver en 63 koper | Orgrimmar |
 | [Lunar Lantern](/nl/guides/pets/lunar-lantern/ "wh:item=74610:q2:achievement_worldevent_lunar") | Nog niet bekend |  |
-| [Minfernal](/nl/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Nog niet bekend |  |
+| [Minfernal](/nl/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> | Felwood |
 | [Mini Uber Diablo](/nl/guides/pets/mini-uber-diablo/ "wh:item=268879:q1:inv_diablostone") | Nog niet bekend |  |
 | [Minimule](/nl/guides/pets/minimule/ "wh:item=284664:q2:inv_misc_food_54") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256384">Gishah</a>, 1.500 Merchant's Favor | Redridge Mountains en The Barrens |
 | [Musical Gustjumper](/nl/guides/pets/musical-gustjumper/ "wh:item=268109:q1:inv_frog2_blue") | In de wereld: een kikker die terugzingt | Zephras Isle |

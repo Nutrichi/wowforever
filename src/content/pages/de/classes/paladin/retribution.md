@@ -3,7 +3,7 @@ title: "Retribution Paladin in WoW Forever: der Guide"
 metaTitle: "WoW Forever Retribution Paladin: Build, Rotation und Siegel"
 description: "Der Retribution Paladin in WoW Forever: der Build für Level 60, die Rotation mit Seal of Command, Judgements, Segen, Werte und Völker."
 short: "Retribution Paladin"
-updated: 2026-11-24
+updated: 2026-11-30
 lang: de
 manual: true
 faq:
@@ -84,6 +84,8 @@ Der Leveling-Build nimmt zuerst die Talente, die beim Töten allein helfen. [Im 
 ### PvP-Build, 12/8/31
 
 Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Talentrechner öffnen](/de/talents/paladin/?t=050050002-503-50233011201301351).
+
+Der Shockadin-Build für PvP, 21/0/30, behält Holy Shock und Divine Favor und nimmt Repentance für Kontrolle dazu. [Öffne ihn im Talentrechner](/de/talents/paladin/?t=50025010222101--5023310120130135).
 
 ## Was die wichtigsten Talente tun
 

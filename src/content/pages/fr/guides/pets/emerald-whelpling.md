@@ -51,6 +51,6 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 - [Dark Whelpling](/fr/guides/pets/dark-whelpling/)
 - [Green Wing Macaw](/fr/guides/pets/green-wing-macaw/)
 - [Hyacinth Macaw](/fr/guides/pets/hyacinth-macaw/)
-- [Siamese](/fr/guides/pets/siamese/)
+- [Minfernal](/fr/guides/pets/minfernal/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

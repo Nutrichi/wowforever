@@ -3,7 +3,7 @@ title: "BMAH: het Black Market Auction House in WoW Forever"
 metaTitle: "BMAH in WoW Forever: locatie, agenten, items en setbonussen"
 description: "Waar het Black Market Auction House van WoW Forever staat, wie wat verkoopt, de items die op de beta gevonden zijn, en hoe Dungeon Set 1 verschilt van Classic."
 short: "BMAH"
-updated: 2026-09-27
+updated: 2026-11-30
 lang: nl
 manual: true
 faq:
@@ -18,6 +18,8 @@ faq:
   - q: "Bied je op items zoals op de Black Market van retail?"
     a: "Dat is nog niet bekend. Tot nu toe is alleen bekend dat het gear 100 goud of meer kost."
 sources:
+  - name: "Icy Veins"
+    url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/news/buy-gear-pets-mounts-and-more-on-the-wow-forever-black-market-auction-house-383078"
 ---
@@ -103,6 +105,10 @@ Alle vier hebben een pagina in de [petgids](/nl/guides/pets/): de [Sprite Darter
 </div>
 
 Ook die twee komen van lootkaarten van de trading card game. De Carved Ogre Idol verandert een speler 10 minuten in een grote paarse ogre, met een cooldown van een uur.
+
+## Goedkoper met Bartering
+
+Volgens spelers werkt het Legacy-talent Bartering ook in de Black Market: 5% korting op rank 1 en 10% op rank 2, zoals bij elke verkoper. Hetzelfde geldt voor kortingen van facties, maar welke factie hier meetelt, is niet bekend. Meer in de post [Bartering maakt verkopers en de BMAH goedkoper](/nl/news/bartering-cuts-vendor-and-black-market-prices/).
 
 ## Wat nog niet bekend is
 

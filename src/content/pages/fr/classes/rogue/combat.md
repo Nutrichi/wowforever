@@ -3,7 +3,7 @@ title: "Combat Rogue dans WoW Forever : le guide"
 metaTitle: "WoW Forever Combat Rogue : builds Hack and Slash jusqu'au 60"
 description: "Le Combat Rogue dans WoW Forever : Hack and Slash pour chaque type d'arme, deux builds niveau 60 (standard et dagues), Blade Flurry, Adrenaline Rush, Énergie, poisons et races."
 short: "Combat Rogue"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: fr
 manual: true
 faq:
@@ -94,7 +94,7 @@ Le [build de leveling du Rogue](/fr/leveling/rogue/) donne le talent de chaque n
 
 #### Build PvP
 
-Le build PvP, 14/10/27, est le même pour les trois spécialisations du Rogue : loin en Subtlety pour Preparation, Premeditation, Ghostly Strike et Hemorrhage, avec Dirty Deeds et Elusiveness pour le contrôle et la fuite. [Ouvrir le build PvP](/fr/talents/rogue/?t=325000202-3203002-0322232313211011).
+Le build PvP, 16/14/21, est le même pour les trois spécialisations du Rogue : Subtlety pour Preparation et Premeditation, avec Dirty Deeds et Elusiveness pour le contrôle et la fuite, Cold Blood pour le burst, et Endurance et Composure en Combat. [Ouvrir le build PvP](/fr/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## Ce que font les talents clés
 

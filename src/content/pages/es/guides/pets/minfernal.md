@@ -1,14 +1,14 @@
 ---
 title: "Minfernal: cómo conseguir la mascota en WoW Forever"
 metaTitle: "Cómo conseguir Minfernal en WoW Forever"
-description: "Minfernal es una mascota de compañía nueva en World of Warcraft: Forever."
+description: "Minfernal es una mascota de compañía nueva en World of Warcraft: Forever. La suelta Immolatus en Felwood."
 short: "Minfernal"
-updated: 2026-09-30
+updated: 2026-11-30
 lang: es
 manual: true
 faq:
   - q: "¿Cómo se consigue Minfernal en WoW Forever?"
-    a: "Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren."
+    a: "La suelta Immolatus en Felwood."
   - q: "¿Es Minfernal nueva en WoW Forever?"
     a: "Sí. Minfernal es nueva en WoW Forever y no estaba en Classic."
 sources:
@@ -26,13 +26,14 @@ Minfernal es una mascota de compañía nueva en World of Warcraft: Forever. La a
 | | |
 |---|---|
 | Objeto | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=284214"><img class="wf-wh__icon" src="/wh/spell_shadow_summoninfernal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minfernal</a> |
-| Origen | Aún no se sabe |
+| Origen | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> |
+| Dónde | Felwood |
 | Nueva en Forever | sí |
 | Para toda la cuenta | sí, según los datos del juego |
 
 ## Cómo conseguirla
 
-Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren.
+La suelta <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> en Felwood.
 
 ## Conviene saber
 
@@ -40,13 +41,13 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 
 ## Más mascotas del mismo origen
 
-- [Albino Snapjaw](/es/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/es/guides/pets/azure-whelpling/)
-- [Azurky](/es/guides/pets/azurky/)
-- [Baby Shark](/es/guides/pets/baby-shark/)
-- [Blossoming Ancient](/es/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/es/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/es/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/es/guides/pets/disgusting-oozeling/)
+- [Baby Crocolisk](/es/guides/pets/baby-crocolisk/)
+- [Black Tabby](/es/guides/pets/black-tabby/)
+- [Condor Hatchling](/es/guides/pets/condor-hatchling/)
+- [Crimson Whelpling](/es/guides/pets/crimson-whelpling/)
+- [Dark Whelpling](/es/guides/pets/dark-whelpling/)
+- [Emerald Whelpling](/es/guides/pets/emerald-whelpling/)
+- [Green Wing Macaw](/es/guides/pets/green-wing-macaw/)
+- [Hyacinth Macaw](/es/guides/pets/hyacinth-macaw/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

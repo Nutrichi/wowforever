@@ -1,14 +1,14 @@
 ---
 title: "Minfernal: zo krijg je de pet in WoW Forever"
 metaTitle: "Zo krijg je Minfernal in WoW Forever"
-description: "Minfernal is een companion pet die nieuw is in World of Warcraft: Forever."
+description: "Minfernal is een companion pet die nieuw is in World of Warcraft: Forever. Hij valt van Immolatus in Felwood."
 short: "Minfernal"
-updated: 2026-09-30
+updated: 2026-11-30
 lang: nl
 manual: true
 faq:
   - q: "Hoe krijg je Minfernal in WoW Forever?"
-    a: "De spelbestanden van WoW Forever bevatten deze pet, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden."
+    a: "Hij valt van Immolatus in Felwood."
   - q: "Is Minfernal nieuw in WoW Forever?"
     a: "Ja. Minfernal is nieuw in WoW Forever en zat niet in Classic."
 sources:
@@ -26,13 +26,14 @@ Minfernal is een companion pet die nieuw is in World of Warcraft: Forever. Je le
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=284214"><img class="wf-wh__icon" src="/wh/spell_shadow_summoninfernal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minfernal</a> |
-| Bron | Nog niet bekend |
+| Bron | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> |
+| Waar | Felwood |
 | Nieuw in Forever | ja |
 | Voor het hele account | ja, volgens de spelgegevens |
 
 ## Zo krijg je hem
 
-De spelbestanden van WoW Forever bevatten deze pet, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden.
+Hij valt van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> in Felwood.
 
 ## Goed om te weten
 
@@ -40,13 +41,13 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 
 ## Meer pets uit dezelfde bron
 
-- [Albino Snapjaw](/nl/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/nl/guides/pets/azure-whelpling/)
-- [Azurky](/nl/guides/pets/azurky/)
-- [Baby Shark](/nl/guides/pets/baby-shark/)
-- [Blossoming Ancient](/nl/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/nl/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/nl/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/nl/guides/pets/disgusting-oozeling/)
+- [Baby Crocolisk](/nl/guides/pets/baby-crocolisk/)
+- [Black Tabby](/nl/guides/pets/black-tabby/)
+- [Condor Hatchling](/nl/guides/pets/condor-hatchling/)
+- [Crimson Whelpling](/nl/guides/pets/crimson-whelpling/)
+- [Dark Whelpling](/nl/guides/pets/dark-whelpling/)
+- [Emerald Whelpling](/nl/guides/pets/emerald-whelpling/)
+- [Green Wing Macaw](/nl/guides/pets/green-wing-macaw/)
+- [Hyacinth Macaw](/nl/guides/pets/hyacinth-macaw/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

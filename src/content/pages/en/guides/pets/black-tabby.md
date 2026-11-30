@@ -54,6 +54,6 @@ The game data marks the pet as account-wide: learned once, it would be there for
 - [Emerald Whelpling](/guides/pets/emerald-whelpling/)
 - [Green Wing Macaw](/guides/pets/green-wing-macaw/)
 - [Hyacinth Macaw](/guides/pets/hyacinth-macaw/)
-- [Siamese](/guides/pets/siamese/)
+- [Minfernal](/guides/pets/minfernal/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

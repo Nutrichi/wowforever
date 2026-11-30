@@ -45,3 +45,5 @@ L'infobulle de l'arc n'indique aucun niveau requis, alors que le bouclier et la 
 | **Horde** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=211022">Owen Thadd</a> | The Magic Quarter, Undercity, /way 74.0 32.4 |
 
 ![Garion Wendell, Librarian, en robe violette et verte devant un chandelier et des étagères, une capture d'écran de la bêta de World of Warcraft: Forever](../../../assets/posts/2026-10-02-wow-forever-librarian-garion-wendell.jpg)
+
+**Mise à jour du 30 novembre :** au lancement, la quête pour 25 livres demande le niveau 35, pas 30. Le [guide des livres de bibliothèque](/fr/guides/library-books/) donne les niveaux actuels.

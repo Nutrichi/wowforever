@@ -3,7 +3,7 @@ title: "Assassination Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Assassination Rogue: poison-builds, Venom en rotatie"
 description: "De Assassination Rogue in WoW Forever: Venom en Shank, Mutilate vanaf level 40, de levelbuild voor de Rogue, de rotatie, Energy en poisons."
 short: "Assassination Rogue"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: nl
 manual: true
 faq:
@@ -20,7 +20,7 @@ faq:
   - q: "Welk ras is het beste voor een Assassination Rogue?"
     a: "Human voor de Alliance, voor 1% meer critical strike chance, wat nu ook telt voor poisons. Orc voor de Horde, voor 10% meer attack power van Blood Fury."
   - q: "Is er een build voor level 60?"
-    a: "Ja. Voor raids en dungeons is er één build, 31/19/1, met Mutilate, Seal Fate en Cold Blood. Voor PvP zijn er twee: 14/10/27 met Preparation, en 31/8/12 met Mutilate en Premeditation. Alle drie openen in onze talentcalculator."
+    a: "Ja. Voor raids en dungeons is er één build, 31/19/1, met Mutilate, Seal Fate en Cold Blood. Voor PvP zijn er twee: 16/14/21 met Preparation, en 31/8/12 met Mutilate en Premeditation. Alle drie openen in onze talentcalculator."
 sources:
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
@@ -69,7 +69,7 @@ Voor raids en dungeons is er één build: 31 punten in Assassination, 19 in Comb
 
 #### PvP-builds
 
-De standaard PvP-build, 14/10/27, gaat diep in Subtlety voor Preparation, Premeditation, Ghostly Strike en Hemorrhage, met Dirty Deeds en Elusiveness voor controle en ontsnappen. [Open de standaard PvP-build](/nl/talents/rogue/?t=325000202-3203002-0322232313211011).
+De standaard PvP-build, 16/14/21, neemt Subtlety voor Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, Cold Blood voor burst, en Endurance en Composure in Combat. [Open de standaard PvP-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 De Mutilate PvP-build, 31/8/12, houdt Cold Blood, Mutilate en Seal Fate voor burst en voegt Improved Gouge, Improved Kidney Shot en Premeditation toe. [Open de Mutilate PvP-build](/nl/talents/rogue/?t=30520021251301231-3203-0250300011).
 

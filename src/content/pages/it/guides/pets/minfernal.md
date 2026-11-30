@@ -1,14 +1,14 @@
 ---
 title: "Minfernal: come ottenere la mascotte in WoW Forever"
 metaTitle: "Come ottenere Minfernal in WoW Forever"
-description: "Minfernal è una mascotte da compagnia nuova in World of Warcraft: Forever."
+description: "Minfernal è una mascotte da compagnia nuova in World of Warcraft: Forever. La lascia cadere Immolatus a Felwood."
 short: "Minfernal"
-updated: 2026-09-30
+updated: 2026-11-30
 lang: it
 manual: true
 faq:
   - q: "Come si ottiene Minfernal in WoW Forever?"
-    a: "I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno."
+    a: "La lascia cadere Immolatus a Felwood."
   - q: "Minfernal è nuova in WoW Forever?"
     a: "Sì. Minfernal è nuova in WoW Forever e non c'era in Classic."
 sources:
@@ -26,13 +26,14 @@ Minfernal è una mascotte da compagnia nuova in World of Warcraft: Forever. La i
 | | |
 |---|---|
 | Oggetto | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=284214"><img class="wf-wh__icon" src="/wh/spell_shadow_summoninfernal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minfernal</a> |
-| Fonte | Non ancora noto |
+| Fonte | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> |
+| Dove | Felwood |
 | Nuova in Forever | sì |
 | Per tutto l'account | sì, secondo i dati del gioco |
 
 ## Come ottenerla
 
-I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.
+La lascia cadere <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> a Felwood.
 
 ## Da sapere
 
@@ -40,13 +41,13 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 
 ## Altre mascotte dalla stessa fonte
 
-- [Albino Snapjaw](/it/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/it/guides/pets/azure-whelpling/)
-- [Azurky](/it/guides/pets/azurky/)
-- [Baby Shark](/it/guides/pets/baby-shark/)
-- [Blossoming Ancient](/it/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/it/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/it/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/it/guides/pets/disgusting-oozeling/)
+- [Baby Crocolisk](/it/guides/pets/baby-crocolisk/)
+- [Black Tabby](/it/guides/pets/black-tabby/)
+- [Condor Hatchling](/it/guides/pets/condor-hatchling/)
+- [Crimson Whelpling](/it/guides/pets/crimson-whelpling/)
+- [Dark Whelpling](/it/guides/pets/dark-whelpling/)
+- [Emerald Whelpling](/it/guides/pets/emerald-whelpling/)
+- [Green Wing Macaw](/it/guides/pets/green-wing-macaw/)
+- [Hyacinth Macaw](/it/guides/pets/hyacinth-macaw/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

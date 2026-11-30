@@ -49,6 +49,6 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 - [Emerald Whelpling](/es/guides/pets/emerald-whelpling/)
 - [Green Wing Macaw](/es/guides/pets/green-wing-macaw/)
 - [Hyacinth Macaw](/es/guides/pets/hyacinth-macaw/)
-- [Siamese](/es/guides/pets/siamese/)
+- [Minfernal](/es/guides/pets/minfernal/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

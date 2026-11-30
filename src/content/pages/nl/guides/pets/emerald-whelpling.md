@@ -51,6 +51,6 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 - [Dark Whelpling](/nl/guides/pets/dark-whelpling/)
 - [Green Wing Macaw](/nl/guides/pets/green-wing-macaw/)
 - [Hyacinth Macaw](/nl/guides/pets/hyacinth-macaw/)
-- [Siamese](/nl/guides/pets/siamese/)
+- [Minfernal](/nl/guides/pets/minfernal/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

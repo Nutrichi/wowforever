@@ -3,7 +3,7 @@ title: "BMAH: the Black Market Auction House in WoW Forever"
 metaTitle: "BMAH in WoW Forever: location, agents, items and set bonuses"
 description: "Where the Black Market Auction House of WoW Forever is, who sells what, the items found on the beta, and how Dungeon Set 1 differs from Classic."
 short: "BMAH"
-updated: 2026-09-27
+updated: 2026-11-30
 lang: en
 faq:
   - q: "Where is the Black Market Auction House in WoW Forever?"
@@ -17,6 +17,8 @@ faq:
   - q: "Do you bid on items like on the retail Black Market?"
     a: "That is not known yet. So far it is only known that the gear goes for 100 gold or more."
 sources:
+  - name: "Icy Veins"
+    url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/news/buy-gear-pets-mounts-and-more-on-the-wow-forever-black-market-auction-house-383078"
 ---
@@ -102,6 +104,10 @@ All four have a page in the [pet guide](/guides/pets/): the [Sprite Darter Hatch
 </div>
 
 Both come from loot cards of the trading card game as well. The Carved Ogre Idol turns a player into a hulking purple ogre for 10 minutes, with a cooldown of one hour.
+
+## Cheaper with Bartering
+
+Players report that the Legacy talent Bartering also works at the Black Market: 5% off at rank 1 and 10% at rank 2, as at every vendor. The same goes for faction discounts, but which faction counts here is not known. More in the post [Bartering cuts vendor and Black Market prices](/news/bartering-cuts-vendor-and-black-market-prices/).
 
 ## What is not known yet
 

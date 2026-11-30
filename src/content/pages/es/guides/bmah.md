@@ -3,7 +3,7 @@ title: "BMAH: la Black Market Auction House en WoW Forever"
 metaTitle: "BMAH en WoW Forever: ubicación, agentes, objetos y bonificaciones de set"
 description: "Dónde está la Black Market Auction House de WoW Forever, quién vende qué, los objetos encontrados en la beta y en qué se diferencia el Dungeon Set 1 de Classic."
 short: "BMAH"
-updated: 2026-09-27
+updated: 2026-11-30
 lang: es
 manual: true
 faq:
@@ -18,6 +18,8 @@ faq:
   - q: "¿Se puja por los objetos como en el Black Market de retail?"
     a: "Aún no se sabe. Por ahora solo se sabe que el equipo cuesta 100 de oro o más."
 sources:
+  - name: "Icy Veins"
+    url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/news/buy-gear-pets-mounts-and-more-on-the-wow-forever-black-market-auction-house-383078"
 ---
@@ -103,6 +105,10 @@ Las cuatro tienen página en la [guía de mascotas](/es/guides/pets/): el [Sprit
 </div>
 
 Esos dos también vienen de cartas de botín del juego de cartas. El Carved Ogre Idol convierte a un jugador en un enorme ogro morado durante 10 minutos, con una hora de reutilización.
+
+## Más barato con Bartering
+
+Según los jugadores, el talento Legacy Bartering también funciona en el Mercado Negro: un 5 % de descuento en el rango 1 y un 10 % en el rango 2, como en cada vendedor. Lo mismo vale para los descuentos de facción, pero no se sabe qué facción cuenta aquí. Más en la noticia [Bartering abarata a los vendedores y la BMAH](/es/news/bartering-cuts-vendor-and-black-market-prices/).
 
 ## Lo que aún no se sabe
 

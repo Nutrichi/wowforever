@@ -3,7 +3,7 @@ title: "Retribution Paladin in WoW Forever: de gids"
 metaTitle: "WoW Forever Retribution Paladin: build, rotatie en seals"
 description: "De Retribution Paladin in WoW Forever: de build voor level 60, de rotatie met Seal of Command, Judgements, blessings, stats en races."
 short: "Retribution Paladin"
-updated: 2026-11-24
+updated: 2026-11-30
 lang: nl
 manual: true
 faq:
@@ -84,6 +84,8 @@ De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open he
 ### PvP-build, 12/8/31
 
 De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/paladin/?t=050050002-503-50233011201301351).
+
+De Shockadin-build voor PvP, 21/0/30, houdt Holy Shock en Divine Favor en neemt Repentance voor controle. [Open hem in de talentcalculator](/nl/talents/paladin/?t=50025010222101--5023310120130135).
 
 ## Wat de belangrijkste talenten doen
 

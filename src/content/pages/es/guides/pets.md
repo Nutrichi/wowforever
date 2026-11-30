@@ -46,7 +46,7 @@ La lista sale de los archivos del juego y de la base de objetos de WoW Forever. 
 | [Gill'el](/es/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Aún no se sabe |  |
 | [Jungle Boa](/es/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 de plata y 63 de cobre | Orgrimmar |
 | [Lunar Lantern](/es/guides/pets/lunar-lantern/ "wh:item=74610:q2:achievement_worldevent_lunar") | Aún no se sabe |  |
-| [Minfernal](/es/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Aún no se sabe |  |
+| [Minfernal](/es/guides/pets/minfernal/ "wh:item=284214:q3:spell_shadow_summoninfernal") | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7137">Immolatus</a> | Felwood |
 | [Mini Uber Diablo](/es/guides/pets/mini-uber-diablo/ "wh:item=268879:q1:inv_diablostone") | Aún no se sabe |  |
 | [Minimule](/es/guides/pets/minimule/ "wh:item=284664:q2:inv_misc_food_54") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256384">Gishah</a>, 1.500 Merchant's Favor | Redridge Mountains y The Barrens |
 | [Musical Gustjumper](/es/guides/pets/musical-gustjumper/ "wh:item=268109:q1:inv_frog2_blue") | En el mundo: una rana que canta | Zephras Isle |

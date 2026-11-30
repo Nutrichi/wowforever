@@ -45,3 +45,5 @@ Der Tooltip des Bogens nennt keine Stufenvoraussetzung, während Schild und Schi
 | **Horde** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=211022">Owen Thadd</a> | The Magic Quarter, Undercity, /way 74.0 32.4 |
 
 ![Garion Wendell, Librarian, in einer violett-grünen Robe vor einem Kerzenständer und Bücherregalen, ein Screenshot aus der Beta von World of Warcraft: Forever](../../../assets/posts/2026-10-02-wow-forever-librarian-garion-wendell.jpg)
+
+**Update 30. November:** Zum Launch verlangt die Quest für 25 Bücher Level 35, nicht 30. Der [Guide zu den Bibliotheksbüchern](/de/guides/library-books/) hat die aktuellen Level.

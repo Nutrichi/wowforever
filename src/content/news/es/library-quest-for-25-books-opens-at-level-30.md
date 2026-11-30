@@ -45,3 +45,5 @@ La descripción del arco no indica ningún nivel requerido, mientras que el escu
 | **Horda** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=211022">Owen Thadd</a> | The Magic Quarter, Undercity, /way 74.0 32.4 |
 
 ![Garion Wendell, Librarian, con una túnica morada y verde ante un candelabro y estanterías, una captura de la beta de World of Warcraft: Forever](../../../assets/posts/2026-10-02-wow-forever-librarian-garion-wendell.jpg)
+
+**Actualización 30 de noviembre:** en el lanzamiento, la misión de 25 libros pide el nivel 35, no el 30. La [guía de los libros de biblioteca](/es/guides/library-books/) tiene los niveles actuales.

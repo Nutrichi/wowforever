@@ -45,3 +45,5 @@ De boog draagt in zijn tooltip geen levelvereiste, terwijl het schild en de off-
 | **Horde** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=211022">Owen Thadd</a> | The Magic Quarter, Undercity, /way 74.0 32.4 |
 
 ![Garion Wendell, Librarian, in een paars-groen gewaad voor een kandelaar en boekenkasten, een schermafdruk uit de beta van World of Warcraft: Forever](../../../assets/posts/2026-10-02-wow-forever-librarian-garion-wendell.jpg)
+
+**Update 30 november:** bij de launch vraagt de quest voor 25 boeken level 35, niet 30. De [gids over de bibliotheekboeken](/nl/guides/library-books/) heeft de huidige levels.

@@ -3,7 +3,7 @@ title: "Combat Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Combat Rogue: Hack and Slash-builds tot level 60"
 description: "De Combat Rogue in WoW Forever: Hack and Slash voor elk wapentype, twee builds voor level 60 (standaard en dolken), Blade Flurry, Adrenaline Rush, Energy, poisons en races."
 short: "Combat Rogue"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: nl
 manual: true
 faq:
@@ -94,7 +94,7 @@ De [levelbuild voor de Rogue](/nl/leveling/rogue/) geeft het talent voor elk lev
 
 #### PvP-build
 
-De PvP-build, 14/10/27, is dezelfde voor alle drie de specs van de Rogue: diep in Subtlety voor Preparation, Premeditation, Ghostly Strike en Hemorrhage, met Dirty Deeds en Elusiveness voor controle en ontsnappen. [Open de PvP-build](/nl/talents/rogue/?t=325000202-3203002-0322232313211011).
+De PvP-build, 16/14/21, is dezelfde voor alle drie de specs van de Rogue: Subtlety voor Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, Cold Blood voor burst, en Endurance en Composure in Combat. [Open de PvP-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## Wat de belangrijkste talenten doen
 

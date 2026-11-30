@@ -3,7 +3,7 @@ title: "Bibliotheksbücher in WoW Forever: alle Fundorte und Belohnungen"
 metaTitle: "WoW Forever Bibliotheksbücher: alle 39 Fundorte mit /way, die Belohnungen und wo man sie abgibt"
 description: "Wo jedes Bibliotheksbuch in WoW Forever liegt: 39 Bücher mit /way in vier Levelstufen, wo Alliance und Horde sie abgeben, und die Belohnungen für 10, 20, 25 und 35 Bücher."
 short: "Bibliotheksbücher"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: de
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Wo gibt man Bibliotheksbücher ab?"
     a: "Die Alliance bei Garion Wendell im Mage Quarter von Stormwind, die Horde bei Owen Thadd im Magic Quarter von Undercity."
   - q: "Was sind die Belohnungen für Bibliotheksbücher?"
-    a: "Bei 10 Büchern eine Halskette, bei 20 Büchern ein Ring ab Level 20, und bei 25 Büchern ein Bogen, Schild oder Nebenhandgegenstand ab Level 30, der Level 40 zum Tragen verlangt. Bei 35 Büchern, ab Level 50, ein Schild oder eine von zwei Halsketten."
+    a: "Bei 10 Büchern eine Halskette, bei 20 Büchern ein Ring ab Level 20, und bei 25 Büchern ein Bogen, Schild oder Nebenhandgegenstand ab Level 35, der Level 40 zum Tragen verlangt. Bei 35 Büchern, ab Level 50, ein Schild oder eine von zwei Halsketten."
   - q: "Kann man ein Bibliotheksbuch erneut looten?"
     a: "Nein. Ein zerstörtes Buch lässt sich nach dem Stand der Beta nicht erneut looten."
 sources:
@@ -37,10 +37,10 @@ In World of Warcraft: Forever liegen überall in Azeroth Bücher verstreut. Gebt
 |---|---|---|---|
 | **10** | <a href="https://www.wowhead.com/forever/quest=78150">Friend of the Library</a> | keins | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277203"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Scholarly Pendant</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277204"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Erudite's Amulet</a> |
 | **20** | <a href="https://www.wowhead.com/forever/quest=79536">Greater Friend of the Library</a> | 20 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=281634"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Field Researcher's Loop</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=281635"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Philanthropist's Ring</a> |
-| **25** | <a href="https://www.wowhead.com/forever/quest=82208">Greater Friend of the Library</a> | 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277254"><img class="wf-wh__icon" src="/wh/inv_weapon_bow_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Truthseeker's Bow</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277258"><img class="wf-wh__icon" src="/wh/spell_holy_powerwordshield.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crest of Elucidation</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277260"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Researcher's Night Light</a> |
+| **25** | <a href="https://www.wowhead.com/forever/quest=82208">Greater Friend of the Library</a> | 35 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277254"><img class="wf-wh__icon" src="/wh/inv_weapon_bow_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Truthseeker's Bow</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277258"><img class="wf-wh__icon" src="/wh/spell_holy_powerwordshield.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crest of Elucidation</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277260"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Researcher's Night Light</a> |
 | **35** | <a href="https://www.wowhead.com/forever/quest=84394">Greater Friend of the Library</a> | 50 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=281637"><img class="wf-wh__icon" src="/wh/inv_shield_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Antique Bulwark</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277202"><img class="wf-wh__icon" src="/wh/trade_archaeology_pendant-of-the-aqir.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Artifact Seeker's Pendant</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=281636"><img class="wf-wh__icon" src="/wh/trade_archaeology_mithrilnecklace.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Museum Keeper's Chain</a> |
 
-Die zwei Halsketten sanken in der Beta auf [grüne Qualität](/de/news/necklaces-for-10-books-drop-to-green-quality/), und [Field Researcher's Loop](/de/news/field-researchers-loop-now-fits-every-class/) passt zu jeder Klasse. Die Quest für 25 Bücher öffnet auf Level 30, aber alle drei Belohnungen [verlangen Level 40](/de/news/truthseekers-bow-now-requires-level-40/) zum Tragen.
+Die zwei Halsketten sanken in der Beta auf [grüne Qualität](/de/news/necklaces-for-10-books-drop-to-green-quality/), und [Field Researcher's Loop](/de/news/field-researchers-loop-now-fits-every-class/) passt zu jeder Klasse. Die Quest für 25 Bücher öffnet auf Level 35, aber alle drei Belohnungen [verlangen Level 40](/de/news/truthseekers-bow-now-requires-level-40/) zum Tragen.
 
 ## Wo man sie abgibt
 

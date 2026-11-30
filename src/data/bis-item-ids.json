@@ -35361,6 +35361,24 @@
       "id": 13701,
       "icon": "inv_misc_gem_bloodstone_02",
       "quality": 1
+    },
+    "Enchant Boots - Spirit": {
+      "kind": "spell",
+      "id": 20024,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Elixir of Sages": {
+      "kind": "item",
+      "id": 250338,
+      "icon": "inv_potion_165",
+      "quality": 1
+    },
+    "Major Troll's Blood Elixir": {
+      "kind": "item",
+      "id": 20004,
+      "icon": "inv_potion_82",
+      "quality": 1
     }
   }
 }

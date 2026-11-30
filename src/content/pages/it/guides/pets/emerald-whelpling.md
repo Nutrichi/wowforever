@@ -51,6 +51,6 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 - [Dark Whelpling](/it/guides/pets/dark-whelpling/)
 - [Green Wing Macaw](/it/guides/pets/green-wing-macaw/)
 - [Hyacinth Macaw](/it/guides/pets/hyacinth-macaw/)
-- [Siamese](/it/guides/pets/siamese/)
+- [Minfernal](/it/guides/pets/minfernal/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

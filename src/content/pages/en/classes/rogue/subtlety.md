@@ -3,7 +3,7 @@ title: "Subtlety Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Subtlety Rogue: Ambush and bleed builds to 60"
 description: "The Subtlety Rogue in WoW Forever: an Ambush build and a bleed build, both with Death Mark, for level 60, with rotations, Energy, Shank, poisons and races."
 short: "Subtlety Rogue"
-updated: 2026-11-23
+updated: 2026-11-30
 lang: en
 faq:
   - q: "Is Subtlety Rogue good in PvE in WoW Forever?"
@@ -94,7 +94,7 @@ The [Rogue level build](/leveling/rogue/) gives the talent for every level from 
 
 #### PvP build
 
-The PvP build, 14/10/27, is the same for all three Rogue specs: deep Subtlety for Preparation, Premeditation, Ghostly Strike and Hemorrhage, with Dirty Deeds and Elusiveness for control and escapes. [Open the PvP build](/talents/rogue/?t=325000202-3203002-0322232313211011).
+The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Preparation and Premeditation, with Dirty Deeds and Elusiveness for control and escapes, Cold Blood for burst, and Endurance and Composure in Combat. [Open the PvP build](/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## What the key talents do
 

@@ -480,11 +480,6 @@
      "rank": 1
     },
     {
-     "slot": "Hands",
-     "name": "Enchant Gloves - Healing Power",
-     "rank": 2
-    },
-    {
      "slot": "Legs",
      "name": "Lesser Arcane Amalgamation",
      "rank": 1
@@ -501,7 +496,7 @@
     },
     {
      "slot": "Feet",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Boots - Spirit",
      "rank": 2
     },
     {
@@ -549,11 +544,23 @@
     },
     {
      "type": "elixir",
-     "name": "Elixir of Greater Fortitude"
+     "name": "Elixir of Sages"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Phalanx"
+    },
+    {
+     "type": "elixir",
+     "name": "Major Troll's Blood Elixir"
     },
     {
      "type": "zanza",
      "name": "Gizzard Gum"
+    },
+    {
+     "type": "zanza",
+     "name": "Cerebral Cortex Compound"
     },
     {
      "type": "potion",
@@ -1531,13 +1538,8 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Healing Power",
-     "rank": 1
-    },
-    {
-     "slot": "Hands",
      "name": "Mystic Rugged Armor Kit",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Legs",
@@ -1971,13 +1973,8 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Healing Power",
-     "rank": 1
-    },
-    {
-     "slot": "Hands",
      "name": "Mystic Rugged Armor Kit",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Legs",
@@ -2122,13 +2119,8 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Healing Power",
-     "rank": 1
-    },
-    {
-     "slot": "Hands",
      "name": "Mystic Rugged Armor Kit",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Legs",
@@ -3190,13 +3182,8 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Healing Power",
-     "rank": 1
-    },
-    {
-     "slot": "Hands",
      "name": "Mystic Rugged Armor Kit",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Legs",
