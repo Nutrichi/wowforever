@@ -9,6 +9,7 @@
  * `collect()` in dat gereedschap.
  */
 import ids from '../data/bis-item-ids.json';
+import classItems from '../data/bis-class-items.json';
 import { wowheadPath, type BisEra } from '../config/bis';
 import type { Locale } from '../i18n/ui';
 
@@ -68,9 +69,13 @@ export function lookupName(kind: 'gear' | 'enchant' | 'gem', raw: string): strin
 }
 
 /** Wat Wowhead van deze naam weet, of niets als het ID niet bevestigd is. */
-export function wowheadEntry(era: BisEra, kind: 'gear' | 'enchant' | 'gem', raw: string):
+export function wowheadEntry(era: BisEra, kind: 'gear' | 'enchant' | 'gem', raw: string, cls?: string):
   WowheadEntry | undefined {
-  return book[era]?.[lookupName(kind, raw)];
+  const name = lookupName(kind, raw);
+  const entry = book[era]?.[name];
+  // Same name, other ID per class (Royal Seal of Eldre'Thalas): src/data/bis-class-items.json.
+  const perClass = cls ? (classItems as unknown as Record<string, Record<string, Record<string, number>>>)[era]?.[name]?.[cls] : undefined;
+  return entry && perClass ? { ...entry, id: perClass } : entry;
 }
 
 /** De link naar de pagina van dit item of deze spreuk. */

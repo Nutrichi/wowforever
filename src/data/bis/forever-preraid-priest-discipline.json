@@ -5,7 +5,7 @@
  "spec": "discipline",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -265,12 +265,12 @@
      "source": "World drop"
     },
     {
-     "name": "Hammer of the Grand Crusader",
-     "source": "Balnazzar (Stratholme Live)"
-    },
-    {
      "name": "Staff of Metanoia",
      "source": "Jandice Barov (Scholomance)"
+    },
+    {
+     "name": "Redemption",
+     "source": "Cannon Master Willey (Stratholme Live)"
     }
    ]
   },

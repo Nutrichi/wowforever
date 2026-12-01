@@ -5,7 +5,7 @@
  "spec": "marksmanship",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-25",
+ "updated": "2026-11-30",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -48,11 +48,11 @@
    "items": [
     {
      "name": "Theramore Epaulets",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted) 19.1778g"
     },
     {
      "name": "Darkspear Epaulets",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
+     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted) 19.9595g"
     },
     {
      "name": "Bone Golem Shoulders",
@@ -137,7 +137,7 @@
     },
     {
      "name": "Highlander's Chain Girdle",
-     "source": "Samuel Hawke (Arathi Highlands), The League of Arathor (Honored)"
+     "source": "Samuel Hawke (Arathi Highlands), The League of Arathor (Honored) 8.8066g"
     }
    ]
   },
@@ -167,7 +167,7 @@
     },
     {
      "name": "Beastmaster's Treads",
-     "source": "Quest Vendor"
+     "source": "Quest Vendor: 50g"
     },
     {
      "name": "Bloodmail Boots",
@@ -180,7 +180,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted) Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), 75.5555g Frostwolf Clan (Horde) (Exalted), 75.5555g"
     },
     {
      "name": "Tarnished Elven Ring",
@@ -277,16 +277,16 @@
    "slot": "Ranged",
    "items": [
     {
-     "name": "Bloodseeker",
-     "source": "Quest (Alterac Valley)"
+     "name": "Deep Jungle Rifle",
+     "source": "Thunderhoof (The Shaper's Terrace)"
     },
     {
      "name": "Eaglehorn Long Bow",
      "source": "Drop in Silithus"
     },
     {
-     "name": "Dwarven Hand Cannon",
-     "source": "World drop"
+     "name": "Bloodseeker",
+     "source": "Quest (Alterac Valley)"
     }
    ]
   }

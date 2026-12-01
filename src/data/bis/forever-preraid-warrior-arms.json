@@ -5,7 +5,7 @@
  "spec": "arms",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -55,18 +55,14 @@
      "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
     },
     {
-     "name": "Truestrike Shoulders",
-     "source": "Princess Moira Bronzebeard"
+     "name": "Premier Mortarplate Shoulders",
+     "source": "PvP vendor"
     }
    ]
   },
   {
    "slot": "Back",
    "items": [
-    {
-     "name": "Howler's Furs",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
     {
      "name": "Cape of the Black Baron",
      "source": "Baron Rivendare"
@@ -170,8 +166,12 @@
      "source": "Tier 0.5 Questline"
     },
     {
+     "name": "Premier Mortarplate Boots",
+     "source": "PvP vendor"
+    },
+    {
      "name": "Bloodmail Boots",
-     "source": "Multiple bosses in Scholomance"
+     "source": "Multiple bosses insides in Scholomance"
     }
    ]
   },
@@ -179,16 +179,16 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Exalted) - Frostwolf Clan"
-    },
-    {
-     "name": "Magni's Will",
-     "source": "Reward from the quest The Princess's Surprise"
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Painweaver Band",
      "source": "General Drakkisath"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "World drop"
     }
    ]
   },
@@ -196,16 +196,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Cutthroat's Signet",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
      "name": "Magni's Will",
      "source": "Reward from the quest The Princess's Surprise"
     },
     {
      "name": "Painweaver Band",
      "source": "General Drakkisath"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "World drop"
     }
    ]
   },
@@ -215,6 +215,10 @@
     {
      "name": "Heart of Wyrmthalak",
      "source": "Overlord Wyrmthalak"
+    },
+    {
+     "name": "Hand of Justice",
+     "source": "Emperor Dagran Thaurissan"
     }
    ]
   },
@@ -224,6 +228,255 @@
     {
      "name": "Blackhand's Breadth",
      "source": "Reward from the quest General Drakkisath's Demise"
+    },
+    {
+     "name": "Hand of Justice",
+     "source": "Emperor Dagran Thaurissan"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Destiny",
+     "source": "World drop"
+    },
+    {
+     "name": "Blackblade of Shahram",
+     "source": "General Drakkisath"
+    },
+    {
+     "name": "Runeblade of Baron Rivendare",
+     "source": "Baron Rivendare"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Lionheart Helm",
+     "source": "Crafted"
+    },
+    {
+     "name": "Fury Visor",
+     "source": "Reward from the quest Voodoo Feathers"
+    },
+    {
+     "name": "Eye of Rend",
+     "source": "Warchief Rend Blackhand"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Amulet of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+    },
+    {
+     "name": "Beads of Ogre Might",
+     "source": "Reward from the quest Falrin's Vendetta"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Dark Warder's Pauldrons",
+     "source": "Warder Stilgiss"
+    },
+    {
+     "name": "Darkspear Epaulets",
+     "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
+    },
+    {
+     "name": "Premier Mortarplate Shoulders",
+     "source": "PvP vendor"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Cape of the Black Baron",
+     "source": "Baron Rivendare"
+    },
+    {
+     "name": "Shroud of Domination",
+     "source": "Lord Valthalak"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Timbermaw Tunic",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Breastplate of Heroism",
+     "source": "Tier 0.5 Questline"
+    },
+    {
+     "name": "Savage Gladiator Chain",
+     "source": "Gorosh the Dervish"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Vambraces of the Sadist",
+     "source": "Timmy the Cruel"
+    },
+    {
+     "name": "Battleborn Armbraces",
+     "source": "Warchief Rend Blackhand"
+    },
+    {
+     "name": "Spike Crested Bracers",
+     "source": "Bonesnout the Unbroken"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Devilsaur Gauntlets",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Raider Gauntlets",
+     "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
+    },
+    {
+     "name": "Gauntlets of Heroism",
+     "source": "Tier 0.5 Questline"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Valiant's Waistguard",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
+     "name": "Defiler's Plate Girdle",
+     "source": "The League of Arathor or The Defilers (Honored)"
+    },
+    {
+     "name": "Brigam Girdle",
+     "source": "General Drakkisath"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Outrider's Plate Legguards",
+     "source": "Silverwing Sentinels (Exalted) - Warsong Outriders"
+    },
+    {
+     "name": "Legplates of Heroism",
+     "source": "Tier 0.5 Questline"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Boots of Heroism",
+     "source": "Tier 0.5 Questline"
+    },
+    {
+     "name": "Premier Mortarplate Boots",
+     "source": "PvP vendor"
+    },
+    {
+     "name": "Bloodmail Boots",
+     "source": "Multiple bosses insides in Scholomance"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Magni's Will",
+     "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak"
+    },
+    {
+     "name": "Hand of Justice",
+     "source": "Emperor Dagran Thaurissan"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest General Drakkisath's Demise"
+    },
+    {
+     "name": "Hand of Justice",
+     "source": "Emperor Dagran Thaurissan"
     }
    ]
   },

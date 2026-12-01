@@ -95,7 +95,7 @@ const wowhead = (item: string) => wowheadSearch(list.era, locale, searchName(ite
  * hiervoor voor alles was.
  */
 const linkView = (kind: 'gear' | 'enchant' | 'gem', raw: string) => {
-  const entry = wowheadEntry(list.era, kind, raw);
+  const entry = wowheadEntry(list.era, kind, raw, list.class);
   return {
     href: entry ? wowheadLink(list.era, locale, entry) : wowhead(raw),
     icon: entry ? wowheadIcon(entry) : undefined,

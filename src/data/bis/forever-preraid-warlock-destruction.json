@@ -5,7 +5,7 @@
  "spec": "destruction",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -57,7 +57,7 @@
    "items": [
     {
      "name": "Arcanoweave Cloak",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 75 Tarnished Undermine Real"
     }
    ]
   },
@@ -121,7 +121,7 @@
     },
     {
      "name": "Magician's Cord",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 100 Tarnished Undermine Real"
     },
     {
      "name": "Ban'thok Sash",
@@ -176,7 +176,7 @@
     },
     {
      "name": "Channeler's Ring",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 75 Tarnished Undermine Real"
     }
    ]
   },
@@ -193,7 +193,7 @@
     },
     {
      "name": "Channeler's Ring",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 75 Tarnished Undermine Real"
     }
    ]
   },
@@ -202,7 +202,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 125 Tarnished Undermine Real"
     },
     {
      "name": "Eye of the Beast",
@@ -349,7 +349,7 @@
    "items": [
     {
      "name": "Arcanoweave Cloak",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 75 Tarnished Undermine Real"
     }
    ]
   },
@@ -413,7 +413,7 @@
     },
     {
      "name": "Magician's Cord",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 100 Tarnished Undermine Real"
     },
     {
      "name": "Ban'thok Sash",
@@ -468,7 +468,7 @@
     },
     {
      "name": "Channeler's Ring",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 75 Tarnished Undermine Real"
     }
    ]
   },
@@ -485,7 +485,7 @@
     },
     {
      "name": "Channeler's Ring",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 75 Tarnished Undermine Real"
     }
    ]
   },
@@ -494,7 +494,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Pix Xizzix Stranglethorn Vale 125 Tarnished Undermine Real"
     },
     {
      "name": "Eye of the Beast",

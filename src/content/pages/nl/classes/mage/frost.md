@@ -3,7 +3,7 @@ title: "Frost Mage in WoW Forever: de gids"
 metaTitle: "WoW Forever Frost Mage: Ice Lance-build, rotatie en Shatter"
 description: "De Frost Mage in WoW Forever: Ice Lance en Fingers of Frost, de build voor level 60, de rotatie, kiten, mana, Shatter, stats, gear, races en beroepen."
 short: "Frost Mage"
-updated: 2026-11-30
+updated: 2026-12-01
 lang: nl
 manual: true
 faq:
@@ -90,6 +90,16 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open hem in de talentcalculator](/nl/talents/mage/?t=0502052001003--053530000101331251). De [levelbuild voor de Mage](/nl/leveling/mage/) geeft het talent voor elk level.
 
+### Meer builds voor level 60
+
+Nog drie builds uit dezelfde talentbomen.
+
+**Dungeon, 18/0/33.** Ook een goede build voor alles in de open wereld. [Open de dungeonbuild](/nl/talents/mage/?t=2032250100003--053530001100331251).
+
+**AoE-farmen, 18/0/33.** Zonder Frostbite, zodat vijanden niet een voor een blijven staan en in een strakke groep voor Blizzard blijven. [Open de AoE-build](/nl/talents/mage/?t=2032250100003--053500333121301201).
+
+**Solo, 0/3/48.** Neemt elk Frost-talent voor controle en schade. Past bij solo spelen, of bij een groep die je tijd geeft om te drinken. [Open de solobuild](/nl/talents/mage/?t=-3-253532333121331251).
+
 ### PvP-build, 17/0/34
 
 De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/mage/?t=203204220002--050530300121331241).
@@ -159,6 +169,20 @@ Een doel bevriezen en het laten spatten is de kern van de spec. Frost Nova is de
 Je Health blijft laag. Tot <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11426"><img class="wf-wh__icon" src="/wh/spell_ice_lament.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ice Barrier</a> op level 40 steun je op bevriezen, Mana Shield en Blink. Bij elites en meerdere vijanden tegelijk komt het daarop aan.
 
 ## Enchants en consumables
+
+De beste enchant per slot. Zet ze op gear die je een tijd houdt; tijdens het levelen volstaan de goedkopere versies van dezelfde enchant.
+
+| Slot | Beste |
+|---|---|
+| **Wapen** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219580"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Spellblasting</a> (tweehandig), <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248805"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Revelation</a> (eenhandig) |
+| **Off-hand** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219579"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Off-Hand - Wisdom</a> |
+| **Hoofd** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18333"><img class="wf-wh__icon" src="/wh/inv_misc_book_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Libram of Focus</a> |
+| **Nek** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
+| **Borst** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20028"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Chest - Major Intellect</a> |
+| **Polsen** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1220624"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Bracer - Greater Spellpower</a> |
+| **Handen** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1213626"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Arcane Power</a> |
+| **Benen** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18333"><img class="wf-wh__icon" src="/wh/inv_misc_book_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Libram of Focus</a> |
+| **Voeten** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1328948"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Speed</a> |
 
 De enchants en consumables die het meest opleveren, per level. Geen ervan is nodig om level 60 te halen: kies wat in je budget past, en zet enchants op gear die je een tijd houdt.
 

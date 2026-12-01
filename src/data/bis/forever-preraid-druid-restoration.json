@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -73,7 +73,7 @@
     },
     {
      "name": "Drape of Recovery",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (75 )"
     }
    ]
   },
@@ -98,16 +98,16 @@
    "slot": "Wrists",
    "items": [
     {
+     "name": "Feralheart Bindings",
+     "source": "T0.5 Questline"
+    },
+    {
      "name": "Bleak Howler Armguards",
      "source": "Gizrul the Slavener (Lower Blackrock Spire)"
     },
     {
      "name": "Wyrmthalak's Shackles",
      "source": "Reward from the quest Maxwell's Mission or Warlord's Command"
-    },
-    {
-     "name": "Feralheart Bindings",
-     "source": "T0.5 Questline"
     }
    ]
   },
@@ -137,7 +137,7 @@
     },
     {
      "name": "Caretaker's Cord",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (100 )"
     },
     {
      "name": "Wisdom of the Timbermaw",
@@ -149,12 +149,12 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Feralheart Pants",
-     "source": "T0.5 Questline"
-    },
-    {
      "name": "Devout Skirt",
      "source": "Baron Rivendare (Stratholme Undead)"
+    },
+    {
+     "name": "Feralheart Pants",
+     "source": "T0.5 Questline"
     },
     {
      "name": "Padre's Trousers",
@@ -201,7 +201,7 @@
    "items": [
     {
      "name": "Blessed Band of Light",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (75 )"
     },
     {
      "name": "Ring of Nature's Cycles",
@@ -218,7 +218,7 @@
    "items": [
     {
      "name": "Serenity Field",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (125 )"
     },
     {
      "name": "Burst of Knowledge",
@@ -303,7 +303,7 @@
    "items": [
     {
      "name": "Idol of Synthesis",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (50 )"
     },
     {
      "name": "Mystic Mushroom",
@@ -311,7 +311,7 @@
     },
     {
      "name": "Idol of Rejuvenation",
-     "source": "Mor Grayhoof (Upper Blackrock Spire)"
+     "source": "Mor Grayhoof"
     }
    ]
   }

@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18471,
+      "id": 18467,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 226885,
+      "id": 22011,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -35378,6 +35378,36 @@
       "kind": "item",
       "id": 20004,
       "icon": "inv_potion_82",
+      "quality": 1
+    },
+    "Redemption": {
+      "kind": "item",
+      "id": 22406,
+      "icon": "inv_staff_23",
+      "quality": 3
+    },
+    "Premier Mortarplate Shoulders": {
+      "kind": "item",
+      "id": 272637,
+      "icon": "inv_shoulder_11",
+      "quality": 3
+    },
+    "Premier Mortarplate Boots": {
+      "kind": "item",
+      "id": 272477,
+      "icon": "inv_boots_plate_09",
+      "quality": 3
+    },
+    "Myrmidon's Signet": {
+      "kind": "item",
+      "id": 2246,
+      "icon": "inv_jewelry_ring_05",
+      "quality": 4
+    },
+    "Lobster Stew": {
+      "kind": "item",
+      "id": 13933,
+      "icon": "inv_drink_17",
       "quality": 1
     }
   }

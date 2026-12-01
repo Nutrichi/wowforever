@@ -130,9 +130,9 @@ export type ApiBisList = {
   notes: Record<string, string[]>;
 };
 
-function item(era: BisEra, raw: { name: string; source?: string }): ApiItem {
+function item(era: BisEra, raw: { name: string; source?: string }, cls?: string): ApiItem {
   const { main, extra } = splitName('gear', raw.name);
-  const entry = wowheadEntry(era, 'gear', raw.name);
+  const entry = wowheadEntry(era, 'gear', raw.name, cls);
   const quality = entry?.quality ?? -1;
   const out: ApiItem = { name: main };
   const source = raw.source?.trim() || extra || undefined;
@@ -163,7 +163,7 @@ export function apiBisList(list: BisList, urls: Record<string, string>): ApiBisL
         label: parts.raw,
         key: parts.key,
         pane: (parts.key && paneOf[parts.key]) || null,
-        items: slot.items.map((raw) => item(list.era, raw)),
+        items: slot.items.map((raw) => item(list.era, raw, list.class)),
       };
     }),
     enchants: list.enchants.map((enchant) => {

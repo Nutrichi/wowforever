@@ -1,0 +1,16 @@
+{
+  "_note": "Items with one name and a different ID per class (Nutri, 1 December 2026: Royal Seal of Eldre'Thalas per spec). Checked on Wowhead Forever tooltips (dataEnv=16), 1 December 2026. Used by src/lib/bis-items.ts and tools/addon/build_bis_addon.py.",
+  "forever": {
+    "Royal Seal of Eldre'Thalas": {
+      "rogue": 18465,
+      "warrior": 18466,
+      "warlock": 18467,
+      "mage": 18468,
+      "priest": 18469,
+      "druid": 18470,
+      "shaman": 18471,
+      "paladin": 18472,
+      "hunter": 18473
+    }
+  }
+}
