@@ -236,7 +236,7 @@ Les tranches de niveaux viennent de Blizzard, qui a publié la liste complète l
 
 ### Barrow Deeps, 10 joueurs
 
-Le premier raid pour 10 joueurs, l’ancienne prison d’Illidan Stormrage sous Kalimdor, avec huit boss. Trois entrées y mènent : par Mount Hyjal, Winterspring et Blackmaw Hold. Il ouvre le 9 décembre.
+Le premier raid pour 10 joueurs, l’ancienne prison d’Illidan Stormrage sous Kalimdor, avec huit boss. Trois entrées y mènent : par Mount Hyjal, Winterspring et Blackmaw Hold. Il ouvre le 9 décembre. Les cinq premiers boss lâchent des fragments de la Brooch of the Wardens. Seuls les joueurs avec assez de réputation auprès de The Watchers peuvent l’assembler, et la broche ouvre une porte vers le reste du raid.
 
 ### Hyjal Summit, 20 joueurs
 

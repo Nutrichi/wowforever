@@ -43,7 +43,7 @@ Il Frost Mage di WoW Forever rallenta e congela i suoi bersagli, sopravvive megl
 ## Cosa cambia per il Frost
 
 - **Ice Lance è nuovo.** Un talento al livello 20: istantaneo, 45 di mana e il 300% di danni in più ai bersagli Frozen. Prima era del 200%.
-- **Fingers of Frost è nuovo.** I tuoi effetti di Chill hanno il 15% di probabilità di trattare i tuoi 2 incantesimi successivi come se il bersaglio fosse Frozen. Funziona sui bersagli che non si possono congelare, come la maggior parte dei boss.
+- **Fingers of Frost è nuovo.** I tuoi effetti di Chill hanno il 15% di probabilità di trattare i tuoi 2 incantesimi successivi come se il bersaglio fosse Frozen. Funziona sui bersagli che non si possono congelare, come la maggior parte dei boss. Dagli hotfix del 1° dicembre la probabilità si tira una volta per ondata di Blizzard, non per ogni bersaglio colpito.
 - **Frost Blast** non c'è più: le note di sviluppo del 2 novembre lo hanno rimosso.
 - **I ranghi inferiori attivano meno.** Un rango inferiore di un incantesimo ha molta meno probabilità di attivare effetti. Frostbolt di rango 1 rallenta ancora, ma non cerca più Frostbite né Fingers of Frost.
 

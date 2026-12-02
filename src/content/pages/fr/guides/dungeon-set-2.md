@@ -174,6 +174,8 @@ Si Grimstone lance d’abord l’événement normal de l’arène, Theldren ne v
 
 Chacun de ces boss peut lâcher la pièce d’amulette, même quand un membre du groupe l’invoque pour sa propre quête. Votre quête vous demande quand même de tuer votre propre boss.
 
+Depuis les hotfixes du 1er décembre, le butin de Jarien et Sothos revient à tout le groupe. Avant, seul le joueur qui ouvrait le coffre pouvait le ramasser.
+
 Après le dernier rendu, vous gagnez un Legacy Point, et un marchand propose des pièces supplémentaires. Avec le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22057"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Invocation</a>, vous invoquez à nouveau chaque boss de la chaîne, même ceux que vous n’avez jamais eus en quête.
 
 ## Les sets par classe et spécialisation

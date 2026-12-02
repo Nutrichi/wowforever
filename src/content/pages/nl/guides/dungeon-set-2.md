@@ -174,6 +174,8 @@ Start Grimstone eerst het gewone arena-event, dan komt Theldren niet. De groep m
 
 Elk van deze bazen kan het stuk van het amulet laten vallen, ook als een groepslid hem oproept voor zijn eigen quest. Je quest vraagt wel dat je je eigen baas doodt.
 
+Sinds de hotfixes van 1 december gaat de buit van Jarien en Sothos naar de hele groep. Daarvoor kon alleen de speler die de kist opende hem oppakken.
+
 Na de laatste inlevering krijg je een Legacy Point, en een verkoper biedt extra stukken aan. Met de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22057"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Invocation</a> roep je elke baas van de keten opnieuw op, ook de bazen die je nooit als quest kreeg.
 
 ## De sets per class en spec

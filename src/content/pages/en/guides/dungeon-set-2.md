@@ -173,6 +173,8 @@ If Grimstone starts the normal arena event first, Theldren does not come. The gr
 
 Any of these bosses can drop the amulet piece, even when a group member summons it for their own quest. Your quest still asks you to kill your own boss.
 
+Since the hotfixes of 1 December, the loot of Jarien and Sothos goes to the whole group. Before, only the player who opened the chest could loot it.
+
 After the last turn-in you earn a Legacy Point, and a vendor offers extra pieces. With the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22057"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Invocation</a> you can summon every boss of the chain again, also the ones you never got as a quest.
 
 ## The sets per class and spec

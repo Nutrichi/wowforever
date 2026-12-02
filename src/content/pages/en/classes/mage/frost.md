@@ -42,7 +42,7 @@ The Frost Mage in WoW Forever slows and freezes its targets, survives better tha
 ## What changes for Frost
 
 - **Ice Lance is new.** A talent at level 20: instant, 45 mana, and 300% more damage to Frozen targets. It used to be 200%.
-- **Fingers of Frost is new.** Your Chill effects have a 15% chance to treat your next 2 spells as if the target were Frozen. That works on targets you cannot freeze, such as most bosses.
+- **Fingers of Frost is new.** Your Chill effects have a 15% chance to treat your next 2 spells as if the target were Frozen. That works on targets you cannot freeze, such as most bosses. Since the hotfixes of 1 December, it rolls once per wave of Blizzard, not once per target hit.
 - **Frost Blast** is gone: the development notes of 2 November removed it.
 - **Lower ranks proc less.** A lower rank of a spell has a much smaller chance to trigger effects. Rank 1 Frostbolt still slows, but no longer fishes for Frostbite or Fingers of Frost.
 

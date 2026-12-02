@@ -236,7 +236,7 @@ Los tramos de nivel vienen de Blizzard, que publicó la lista completa el 14 de 
 
 ### Barrow Deeps, 10 jugadores
 
-La primera banda para 10 jugadores, la antigua prisión de Illidan Stormrage bajo Kalimdor, con ocho jefes. Tres entradas llevan dentro: por Mount Hyjal, Winterspring y Blackmaw Hold. Se abre el 9 de diciembre.
+La primera banda para 10 jugadores, la antigua prisión de Illidan Stormrage bajo Kalimdor, con ocho jefes. Tres entradas llevan dentro: por Mount Hyjal, Winterspring y Blackmaw Hold. Se abre el 9 de diciembre. Los cinco primeros jefes sueltan fragmentos del Brooch of the Wardens. Solo los jugadores con suficiente reputación con The Watchers pueden montarlo, y el broche abre una puerta al resto de la raid.
 
 ### Hyjal Summit, 20 jugadores
 

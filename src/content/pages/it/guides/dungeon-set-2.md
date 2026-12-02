@@ -174,6 +174,8 @@ Se Grimstone avvia prima il normale evento dell’arena, Theldren non arriva. Il
 
 Ognuno di questi boss può lasciare il pezzo dell’amuleto, anche quando un compagno lo evoca per la sua missione. La tua missione chiede comunque di uccidere il tuo boss.
 
+Dagli hotfix del 1° dicembre il bottino di Jarien e Sothos va a tutto il gruppo. Prima poteva raccoglierlo solo il giocatore che apriva lo scrigno.
+
 Dopo l’ultima consegna ottieni un Legacy Point, e un mercante offre pezzi extra. Con il <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22057"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Invocation</a> evochi di nuovo ogni boss della catena, anche quelli che non hai mai avuto come missione.
 
 ## I set per classe e specializzazione

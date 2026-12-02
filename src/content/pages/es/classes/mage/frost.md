@@ -43,7 +43,7 @@ El Frost Mage de WoW Forever ralentiza y congela a sus objetivos, sobrevive mejo
 ## Qué cambia para Frost
 
 - **Ice Lance es nuevo.** Un talento a nivel 20: instantáneo, 45 de maná y un 300 % más de daño a objetivos Frozen. Antes era del 200 %.
-- **Fingers of Frost es nuevo.** Tus efectos de Chill tienen un 15 % de probabilidad de tratar tus 2 hechizos siguientes como si el objetivo estuviera Frozen. Funciona en objetivos que no se pueden congelar, como la mayoría de los jefes.
+- **Fingers of Frost es nuevo.** Tus efectos de Chill tienen un 15 % de probabilidad de tratar tus 2 hechizos siguientes como si el objetivo estuviera Frozen. Funciona en objetivos que no se pueden congelar, como la mayoría de los jefes. Desde los hotfixes del 1 de diciembre, la probabilidad se tira una vez por oleada de Blizzard, no por cada objetivo alcanzado.
 - **Frost Blast** ya no está: las notas de desarrollo del 2 de noviembre lo quitaron.
 - **Los rangos inferiores activan menos.** Un rango inferior de un hechizo tiene mucha menos probabilidad de activar efectos. Frostbolt de rango 1 sigue ralentizando, pero ya no busca Frostbite ni Fingers of Frost.
 

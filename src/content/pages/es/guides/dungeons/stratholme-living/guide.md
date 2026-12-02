@@ -90,4 +90,4 @@ El combate empieza fácil. Luego Dathrohan se convierte en el demonio Balnazzar.
 
 - **Las recompensas** de las seis misiones en los datos de Forever.
 - **El botín**: 33 de los 46 objetos de Classic aún no están en los datos de Forever.
-- **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. En Classic, Jarien y Sothos se invocaban aquí para las misiones de Tier 0.5; no se sabe si esa invocación existe en Forever.
+- **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. Jarien y Sothos se invocan en la sala de Balnazzar para el [Dungeon Set 2](/es/guides/dungeon-set-2/). Desde los hotfixes del 1 de diciembre, su botín es para todo el grupo.

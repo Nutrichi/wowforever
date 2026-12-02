@@ -90,4 +90,4 @@ Le combat commence facilement. Puis Dathrohan se change en démon, Balnazzar. Ta
 
 - **Les récompenses** des six quêtes dans les données de Forever.
 - **Le butin** : 33 des 46 objets de Classic ne sont pas encore dans les données de Forever.
-- **Les changements pour Forever** : pas encore connus. Dans Classic, Jarien et Sothos étaient invoqués ici pour les quêtes du Tier 0.5 ; on ne sait pas si cette invocation existe dans Forever.
+- **Les changements pour Forever** : pas encore connus. Jarien et Sothos sont invoqués dans la salle de Balnazzar pour le [Dungeon Set 2](/fr/guides/dungeon-set-2/). Depuis les hotfixes du 1er décembre, leur butin revient à tout le groupe.

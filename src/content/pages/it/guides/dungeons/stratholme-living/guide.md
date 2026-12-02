@@ -90,4 +90,4 @@ Lo scontro inizia facile. Poi Dathrohan si trasforma nel demone Balnazzar. Tanka
 
 - **Le ricompense** delle sei missioni nei dati di Forever.
 - **Il bottino**: 33 dei 46 oggetti di Classic non sono ancora nei dati di Forever.
-- **Cambiamenti per Forever**: non ancora noti. In Classic qui si evocavano Jarien e Sothos per le missioni del Tier 0.5; non si sa se questa evocazione esista in Forever.
+- **Cambiamenti per Forever**: non ancora noti. Jarien e Sothos si evocano nella sala di Balnazzar per il [Dungeon Set 2](/it/guides/dungeon-set-2/). Dagli hotfix del 1° dicembre il loro bottino va a tutto il gruppo.

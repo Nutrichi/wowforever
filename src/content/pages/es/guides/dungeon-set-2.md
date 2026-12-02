@@ -174,6 +174,8 @@ Si Grimstone empieza antes el evento normal de la arena, Theldren no aparece. El
 
 Cualquiera de estos jefes puede soltar la pieza del amuleto, aunque un miembro del grupo lo invoque para su propia misión. Tu misión te pide igualmente matar a tu propio jefe.
 
+Desde los hotfixes del 1 de diciembre, el botín de Jarien y Sothos es para todo el grupo. Antes solo podía recogerlo el jugador que abría el cofre.
+
 Tras la última entrega ganas un Legacy Point, y un vendedor ofrece piezas extra. Con el <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22057"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Invocation</a> invocas de nuevo a cada jefe de la cadena, también a los que nunca te tocaron como misión.
 
 ## Los sets por clase y especialización

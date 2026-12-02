@@ -43,7 +43,7 @@ De Frost Mage in WoW Forever vertraagt en bevriest zijn doelen, overleeft beter 
 ## Wat er verandert voor Frost
 
 - **Ice Lance is nieuw.** Een talent op level 20: instant, 45 mana en 300% meer schade tegen Frozen doelen. Eerder was dat 200%.
-- **Fingers of Frost is nieuw.** Je Chill-effecten hebben 15% kans om je volgende 2 spells te behandelen alsof het doel Frozen is. Dat werkt op doelen die je niet kan bevriezen, zoals de meeste bazen.
+- **Fingers of Frost is nieuw.** Je Chill-effecten hebben 15% kans om je volgende 2 spells te behandelen alsof het doel Frozen is. Dat werkt op doelen die je niet kan bevriezen, zoals de meeste bazen. Sinds de hotfixes van 1 december rolt het één keer per golf van Blizzard, niet per geraakt doel.
 - **Frost Blast** is weg: de ontwikkelnotities van 2 november haalden het eruit.
 - **Lagere ranks proccen minder.** Een lagere rank van een spell heeft een veel kleinere kans op effecten. Rank 1 Frostbolt vertraagt nog, maar lokt geen Frostbite of Fingers of Frost meer uit.
 

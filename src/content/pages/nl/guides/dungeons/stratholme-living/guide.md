@@ -90,4 +90,4 @@ Het gevecht begint makkelijk. Dan verandert Dathrohan in de demon Balnazzar. Tan
 
 - **De beloningen** van de zes quests in de data van Forever.
 - **De loot**: 33 van de 46 items uit Classic staan nog niet in de data van Forever.
-- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. In Classic werden Jarien en Sothos hier opgeroepen voor de quests van Tier 0.5; of die oproep in Forever bestaat, is niet bekend.
+- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. Jarien en Sothos worden in de zaal van Balnazzar opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/). Sinds de hotfixes van 1 december gaat hun buit naar de hele groep.

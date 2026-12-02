@@ -43,7 +43,7 @@ Der Frost Mage in WoW Forever verlangsamt und friert seine Ziele ein, überlebt 
 ## Was sich für Frost ändert
 
 - **Ice Lance ist neu.** Ein Talent auf Level 20: sofort, 45 Mana und 300 % mehr Schaden an Frozen-Zielen. Vorher waren es 200 %.
-- **Fingers of Frost ist neu.** Deine Chill-Effekte haben eine Chance von 15 %, deine nächsten 2 Zauber so zu behandeln, als wäre das Ziel Frozen. Das wirkt auf Ziele, die du nicht einfrieren kannst, wie die meisten Bosse.
+- **Fingers of Frost ist neu.** Deine Chill-Effekte haben eine Chance von 15 %, deine nächsten 2 Zauber so zu behandeln, als wäre das Ziel Frozen. Das wirkt auf Ziele, die du nicht einfrieren kannst, wie die meisten Bosse. Seit den Hotfixes vom 1. Dezember wird einmal pro Welle von Blizzard gewürfelt, nicht pro getroffenem Ziel.
 - **Frost Blast** ist weg: Die Entwicklungsnotizen vom 2. November haben es entfernt.
 - **Niedrigere Ränge procen seltener.** Ein niedrigerer Rang eines Zaubers hat eine viel kleinere Chance, Effekte auszulösen. Frostbolt Rang 1 verlangsamt noch, kitzelt aber kein Frostbite und kein Fingers of Frost mehr heraus.
 

@@ -89,4 +89,4 @@ The fight starts easy. Then Dathrohan turns into the demon Balnazzar. Tank him i
 
 - **The rewards** of the six quests in the Forever data.
 - **The loot**: 33 of the 46 Classic items are not in the Forever data yet.
-- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. In Classic, Jarien and Sothos were summoned here for the Tier 0.5 quests; whether that summon exists in Forever is not known.
+- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. Jarien and Sothos are summoned in the room of Balnazzar for [Dungeon Set 2](/guides/dungeon-set-2/). Since the hotfixes of 1 December, their loot goes to the whole group.

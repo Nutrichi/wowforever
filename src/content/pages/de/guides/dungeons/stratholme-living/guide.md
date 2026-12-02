@@ -90,4 +90,4 @@ Der Kampf beginnt leicht. Dann verwandelt sich Dathrohan in den Dämon Balnazzar
 
 - **Die Belohnungen** der sechs Quests in den Daten von Forever.
 - **Die Beute**: 33 der 46 Gegenstände aus Classic stehen noch nicht in den Daten von Forever.
-- **Änderungen für Forever**: noch nicht bekannt. In Classic wurden hier Jarien und Sothos für die Quests von Tier 0.5 beschworen; ob es diese Beschwörung in Forever gibt, ist nicht bekannt.
+- **Änderungen für Forever**: noch nicht bekannt. Jarien und Sothos werden im Raum von Balnazzar für [Dungeon Set 2](/de/guides/dungeon-set-2/) beschworen. Seit den Hotfixes vom 1. Dezember geht ihre Beute an die ganze Gruppe.

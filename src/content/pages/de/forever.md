@@ -236,7 +236,7 @@ Die Stufenbereiche stammen von Blizzard, das die vollständige Liste am 14. Sept
 
 ### Barrow Deeps, 10 Spieler
 
-Der erste Raid für 10 Spieler, das alte Gefängnis von Illidan Stormrage unter Kalimdor, mit acht Bossen. Drei Eingänge führen hinein: über Mount Hyjal, Winterspring und Blackmaw Hold. Er öffnet am 9. Dezember.
+Der erste Raid für 10 Spieler, das alte Gefängnis von Illidan Stormrage unter Kalimdor, mit acht Bossen. Drei Eingänge führen hinein: über Mount Hyjal, Winterspring und Blackmaw Hold. Er öffnet am 9. Dezember. Die ersten fünf Bosse lassen Fragmente der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie zusammensetzen, und die Brosche öffnet eine Tür zum Rest des Raids.
 
 ### Hyjal Summit, 20 Spieler
 

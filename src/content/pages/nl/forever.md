@@ -236,7 +236,7 @@ De levelbereiken komen van Blizzard, dat de volledige lijst op 14 september 2026
 
 ### Barrow Deeps, 10 spelers
 
-De eerste raid voor 10 spelers, de oude gevangenis van Illidan Stormrage onder Kalimdor, met acht bazen. Drie ingangen leiden naar binnen: via Mount Hyjal, Winterspring en Blackmaw Hold. De raid opent op 9 december.
+De eerste raid voor 10 spelers, de oude gevangenis van Illidan Stormrage onder Kalimdor, met acht bazen. Drie ingangen leiden naar binnen: via Mount Hyjal, Winterspring en Blackmaw Hold. De raid opent op 9 december. De eerste vijf bazen laten fragmenten van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen die samenvoegen, en de broche opent een deur naar de rest van de raid.
 
 ### Hyjal Summit, 20 spelers
 

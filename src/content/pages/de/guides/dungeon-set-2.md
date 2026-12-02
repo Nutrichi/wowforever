@@ -174,6 +174,8 @@ Startet Grimstone zuerst das normale Arena-Event, kommt Theldren nicht. Die Grup
 
 Jeder dieser Bosse kann das Amulettteil droppen, auch wenn ein Gruppenmitglied ihn für seine eigene Quest beschwört. Deine Quest verlangt trotzdem, dass du deinen eigenen Boss tötest.
 
+Seit den Hotfixes vom 1. Dezember geht die Beute von Jarien und Sothos an die ganze Gruppe. Vorher konnte nur der Spieler, der die Truhe öffnete, sie plündern.
+
 Nach der letzten Abgabe bekommst du einen Legacy Point, und ein Händler bietet zusätzliche Teile an. Mit dem <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22057"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Invocation</a> beschwörst du jeden Boss der Reihe erneut, auch die, die du nie als Quest bekommen hast.
 
 ## Die Sets pro Klasse und Spezialisierung
