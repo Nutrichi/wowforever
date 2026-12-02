@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Beast Mastery Hunter : build niveau 60 et rotation"
 description: "Le Beast Mastery Hunter dans WoW Forever : le build 31/20/0 pour le niveau 60, Summon Hawk et Bestial Wrath, la rotation mono-cible et multi-cibles, les familiers, le mana, les stats et les races."
 short: "Beast Mastery Hunter"
-updated: 2026-11-22
+updated: 2026-12-02
 lang: fr
 manual: true
 faq:
@@ -86,7 +86,7 @@ Le build de leveling prend d’abord les talents qui aident à tuer seul. [L’o
 
 ### Build PvP, 31/16/4
 
-Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir le build PvP dans le calculateur de talents](/fr/talents/hunter/?t=5023001505101251-0550050001-4).
+Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir le build PvP dans le calculateur de talents](/fr/talents/hunter/?t=5023001505121231-0550050001-4).
 
 ## Ce que font les talents clés
 
@@ -169,7 +169,7 @@ Le meilleur enchantement par emplacement. Mettez-les sur l’équipement que vou
 | Emplacement | Meilleur choix |
 |---|---|
 | **Arme** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=27837"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Agility</a> |
-| **Arme à distance** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279272"><img class="wf-wh__icon" src="/wh/inv_engineering_90_scope_blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">SAF-T Ultra Precision Scope</a> |
+| **Arme à distance** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10548"><img class="wf-wh__icon" src="/wh/inv_misc_spyglass_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Sniper Scope</a> |
 | **Tête** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Cou** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249059"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Agility</a> |
 | **Cape** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219587"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Agility</a> |

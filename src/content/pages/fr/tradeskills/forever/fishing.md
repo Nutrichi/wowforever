@@ -3,7 +3,7 @@ title: "Fishing dans WoW Forever : maîtres, progression et équipement"
 metaTitle: "Guide Fishing de WoW Forever : maîtres, progression de 1 à 225, zones et équipement"
 description: "Fishing dans WoW Forever : chaque maître, la progression de 1 à 225, la compétence que demande chaque zone, la quête Artisan, cannes, leurres, plats avec un buff de Fishing, la nouvelle Fishing Extravaganza et les objets de camp."
 short: "Fishing"
-updated: 2026-11-30
+updated: 2026-12-02
 video: 0Su2_6eVSpU
 lang: fr
 faq:
@@ -155,6 +155,8 @@ Certains plats de poisson de Classic augmentent désormais votre compétence de 
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=4594"><img class="wf-wh__icon" src="/wh/inv_misc_fish_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rockscale Cod</a> | +12 | 25 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13930"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filet of Redgill</a> | +18 | 35 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8957"><img class="wf-wh__icon" src="/wh/inv_misc_fish_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Spinefin Halibut</a> | +18 | 45 |
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=286732"><img class="wf-wh__icon" src="/wh/inv_misc_coin_18.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shiny Silver Coin</a> n’est pas de la nourriture, mais augmente aussi votre compétence de Fishing de 30 pendant un moment, dès le niveau 1 du personnage.
 
 ## La Fishing Extravaganza
 

@@ -3,7 +3,7 @@ title: "Fishing in WoW Forever: trainers, leveling and gear"
 metaTitle: "WoW Forever Fishing guide: trainers, leveling 1 to 225, zones and gear"
 description: "Fishing in WoW Forever: every trainer, leveling from 1 to 225, the skill each zone needs, the Artisan quest, poles, lures, food with a Fishing buff, the new Fishing Extravaganza and the camp objects."
 short: "Fishing"
-updated: 2026-11-30
+updated: 2026-12-02
 video: 0Su2_6eVSpU
 lang: en
 faq:
@@ -144,6 +144,8 @@ Some fish dishes from Classic now raise your Fishing skill for a while. The leve
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=4594"><img class="wf-wh__icon" src="/wh/inv_misc_fish_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rockscale Cod</a> | +12 | 25 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13930"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filet of Redgill</a> | +18 | 35 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8957"><img class="wf-wh__icon" src="/wh/inv_misc_fish_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Spinefin Halibut</a> | +18 | 45 |
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=286732"><img class="wf-wh__icon" src="/wh/inv_misc_coin_18.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shiny Silver Coin</a> is not food, but also raises your Fishing skill by 30 for a while, from character level 1.
 
 | Other gear | Skill |
 |---|---|

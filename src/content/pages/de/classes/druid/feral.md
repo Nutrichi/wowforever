@@ -3,7 +3,7 @@ title: "Feral Druid in WoW Forever: der Guide"
 metaTitle: "WoW Forever Feral Druid: Katzen- und Bärenbuilds, Rotation, Werte"
 description: "Der Feral Druid in WoW Forever: Builds für Level 60 für Raids, Leveln und PvP, Shifting Power und Primal Bite, die Rotationen als Katze und Bär, Werte und Völker."
 short: "Feral Druid"
-updated: 2026-11-22
+updated: 2026-12-02
 lang: de
 manual: true
 faq:
@@ -122,7 +122,7 @@ Für den Solobuild: ein schnelles Rejuvenation und Swiftmend heilen dich hoch, d
 5. Shifting Power, sobald bereit, wenn du unter 50 Energie bist.
 6. Shred für Combo Points, oder <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1082"><img class="wf-wh__icon" src="/wh/ability_druid_rake.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Claw</a>, wenn du nicht hinter das Ziel kommst.
 
-Spar genug Energie, um eine Blutung sofort neu zu setzen, wenn sie ausläuft, aber erneuere sie nicht früher. Bei Monstern, die schnell sterben, lass die Blutungen weg und bleib bei Shred oder Claw. Ferocious Bite ist seine Energie derzeit nicht wert.
+Spar genug Energie, um eine Blutung sofort neu zu setzen, wenn sie ausläuft, aber erneuere sie nicht früher. Bei Monstern, die schnell sterben, lass die Blutungen weg und bleib bei Shred oder Claw. Mit Clearcasting immer Shred. Ferocious Bite nur, um ein Ziel zu erledigen, das innerhalb von 3 Sekunden stirbt, wenn du mehr als 3 Combopunkte hast.
 
 ## Rotation als Bär
 
@@ -131,7 +131,7 @@ Spar genug Energie, um eine Blutung sofort neu zu setzen, wenn sie ausläuft, ab
 3. Halte Demoralizing Roar aufrecht.
 4. Primal Bite auf das Hauptziel, sobald bereit.
 5. Lacerate bis 5 Stapel, und halte sie aufrecht.
-6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> gegen mehrere Ziele, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> gegen eins.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> gegen mehrere Ziele. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> nur mit überschüssiger Wut (über 35 gegen ein Ziel, über 50 gegen eine Gruppe), und nie, wenn dir dann Wut für Primal Bite fehlt.
 
 Bei schwachen Monstern: Primal Bite und Maul gegen ein Ziel, oder nur Swipe gegen eine Gruppe.
 
@@ -190,9 +190,9 @@ Die Verzauberungen und Verbrauchsgüter, die sich am meisten lohnen, nach Level.
 
 ### Werte und Ausrüstung
 
-**Katze:** Hit bis zur Grenze (Nature's Reach gibt 4 %, gegen Raidbosse brauchst du 9 %), dann Expertise bis zu ihrer Grenze, dann Crit, Agility (Angriffskraft und Crit), Strength (doppelt so viel Angriffskraft wie Agility) und Angriffskraft. Haste ist selten.
+**Katze:** zuerst Crit, dann Hit bis 8 %, geringere Chance, ausgewichen oder pariert zu werden, bis 6,5 %, Haste, Waffenschaden, Agility und Strength (gleich), Angriffskraft, dann Intellect, Spirit und Stamina. Die Reihenfolge ist noch eine Schätzung, weil die Beta auf Level 30 endete.
 
-**Bär:** die Werte der Katze für Bedrohung, dazu Defense bis 440 gegen Raidbosse, damit sie dich nicht kritisch treffen, Dodge (du kannst weder blocken noch parieren), Rüstung und Stamina. Ein Druid als Tank fängt schwere Treffer mit viel Gesundheit ab, nicht mit Schadensminderung.
+**Bär:** zum Überleben zuerst Stamina, dann Verteidigung bis 440, damit Raidbosse keine kritischen Treffer landen, Rüstung, Agility, Ausweichen und Verteidigung über 440. Für Bedrohung: geringere Chance, ausgewichen oder pariert zu werden, Hit, Crit, Haste, Feral-Combat-Fertigkeit, Waffenschaden, Strength und Agility. Ein Druiden-Tank fängt schwere Treffer mit viel Gesundheit ab, nicht mit Schadensminderung.
 
 **Ausrüstung.** Leder mit den Werten oben. Feral-Angriffe nutzen in Forever den Waffenschaden, such also eine hart zuschlagende Zweihandwaffe, aber keine mit nutzlosen Werten. Ein **Götze** im Reliktplatz gibt einen kleinen Bonus; zwei zum Wechseln mitzunehmen ist in Ordnung. Ausrüstung für Level 60 ist noch nicht bekannt.
 

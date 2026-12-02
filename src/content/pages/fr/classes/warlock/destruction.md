@@ -3,7 +3,7 @@ title: "Guide du Destruction Warlock dans WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock : builds, Conflagrate, Hellfire"
 description: "Le Destruction Warlock dans WoW Forever : le build niveau 60 avec Bane, Aftermath, Shadowburn et Conflagrate, la rotation, Hellfire en donjon, le mana, la menace, les stats et les races."
 short: "Destruction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: fr
 manual: true
 faq:
@@ -180,7 +180,7 @@ Les enchantements et consommables les plus rentables, par niveau. Aucun n’est 
 
 ### Stats et équipement
 
-**Puissance des sorts, dégâts de Feu et dégâts d’Ombre** d’abord, puis **Intelligence et Esprit**, puis **Endurance**. Les dégâts de Feu aident Immolate, Conflagrate et Hellfire, les dégâts d’Ombre aident Shadow Bolt et Shadowburn. L’Intelligence compte plus que pour les autres spés, car Destruction dépense le plus de mana. Avec Suppression à 5/5, vous ne ratez plus les ennemis de votre niveau. Le critique aide Destruction plus que les autres spés.
+Au niveau 60, l’ordre est : **puissance des sorts et dégâts de Feu**, puis **critique**, **toucher** (jusqu’à 12 % sur l’équipement avec 5/5 en Suppression), **hâte**, **pénétration des sorts**, **Intelligence** et **Esprit**. Les dégâts de Feu valent environ deux tiers de la puissance des sorts pour vous, les dégâts d’Ombre environ un tiers. Le critique et le toucher sont presque à égalité, à environ 9 de puissance des sorts par 1 % ; au-delà du plafond de toucher, remplacez le toucher par de la puissance des sorts ou du critique. L’Intelligence et l’Esprit n’aident que votre mana ; l’Esprit renforce aussi Life Tap désormais.
 
 - **Tailoring** a de nouvelles pièces de Flamme liées à l’âme qui renforcent Immolate, Conflagrate et Hellfire, et des pièces d’Ombre comme <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Seul le tailleur qui les fabrique peut les porter.
 - **Armes.** Votre arme est un bâton de stats, sa puissance des sorts compte plus que ses dégâts. La quête Warlock de l’Orb of Soran’ruk vous laisse choisir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

@@ -3,7 +3,7 @@ title: "Guía del Demonology Warlock en WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demonios"
 description: "El Demonology Warlock en WoW Forever: la build de nivel 60 con Demonic Brand, Demonic Knowledge y Soul Link, la rotación, la amenaza, los demonios, Life Tap, los stats y las razas."
 short: "Demonology Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: es
 manual: true
 faq:
@@ -164,7 +164,7 @@ Los encantamientos y consumibles que más compensan, por nivel. Ninguno hace fal
 
 ### Stats y equipo
 
-**Poder con hechizos, daño de Sombras y daño de Fuego** primero, luego **Aguante y Espíritu**, luego **Intelecto**. El poder con hechizos también hace más fuerte a tu demonio. El daño de Sombras ayuda a Corruption y Bane of Agony, el de Fuego a Searing Pain. El Aguante da más salud para Life Tap, el Espíritu más maná por Life Tap. El índice de golpe y el crítico son raros en el equipo a nivel 60, y esta build no tiene Suppression, así que fallas contra enemigos de tu nivel un 4 % de las veces.
+A nivel 60, el orden es: **poder con hechizos con daño de Fuego o de Sombras** (según tu build), luego **índice de golpe** (17 % del equipo, menos un 1 % por punto en Suppression), **crítico**, **celeridad**, **penetración de hechizos**, **Intelecto** y **Espíritu**. El golpe sube más que en las otras especializaciones: tu demonio usa tu probabilidad de golpe, así que cada fallo que eliminas os ayuda a los dos. El poder con hechizos también hace más fuerte a tu demonio. El daño de Fuego solo vale una quinta parte del poder con hechizos para la build de Sombras, y el de Sombras lo mismo para la de Fuego. El Intelecto y el Espíritu solo ayudan a tu maná; el Espíritu ahora también hace más fuerte Life Tap.
 
 - **Tailoring** tiene nuevas piezas de Sombras ligadas como <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> y <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, y piezas de Llama que refuerzan Searing Pain. Solo el sastre que las fabrica puede llevarlas.
 - **Armas.** Tu arma es un palo de stats, su poder con hechizos cuenta más que su daño. La misión de Warlock del Orb of Soran'ruk te deja elegir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> y <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> de Razorfen Kraul tiene más daño de Sombras, pero no hace nada por Searing Pain.

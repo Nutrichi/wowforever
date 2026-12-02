@@ -3,7 +3,7 @@ title: "Guide de l'Affliction Warlock dans WoW Forever"
 metaTitle: "WoW Forever : Affliction Warlock, build, rotation et Life Tap"
 description: "L'Affliction Warlock dans WoW Forever : ce qui change, le build drain tank pour le niveau 60, la rotation, Life Tap et Drain Life, les démons, les stats, les races et les métiers."
 short: "Affliction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: fr
 manual: true
 faq:
@@ -138,7 +138,7 @@ La nouvelle commande Move place votre démon où vous voulez. Liez Attack et Fol
 
 ## Stats et équipement
 
-**Dégâts des sorts et dégâts d'ombre** d'abord, puis **Endurance et Esprit**, puis **Intelligence**. L'Endurance donne plus de vie à convertir, l'Esprit plus de mana par Life Tap. La Hâte ne fait rien pour les DoTs ou les canalisations.
+Au niveau 60, l’ordre est : **puissance des sorts et dégâts d’Ombre**, puis **critique**, **toucher** (jusqu’à 12 % sur l’équipement avec 5/5 en Suppression), **hâte**, **pénétration des sorts**, **Intelligence** et **Esprit**. Vos ticks de DoT peuvent faire des critiques dans Forever, donc le critique vaut plus qu’en Classic : environ 9 de puissance des sorts par 1 %, devant le toucher à environ 7,5. La hâte raccourcit vos incantations, mais pas vos ticks de DoT ni Wrack. L’Intelligence et l’Esprit n’aident que votre mana ; l’Esprit renforce aussi Life Tap désormais.
 
 - **Tailoring** a de nouvelles pièces d'ombre liées comme <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, que seul le tailleur peut porter.
 - **Armes.** La quête de Warlock de l'Orb of Soran'ruk vous fait choisir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> de Razorfen Kraul est excellent s'il tombe.

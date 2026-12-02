@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20069,
+      "id": 20220,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18467,
+      "id": 18471,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 22011,
+      "id": 226885,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -35408,6 +35408,36 @@
       "kind": "item",
       "id": 13933,
       "icon": "inv_drink_17",
+      "quality": 1
+    },
+    "Outlaw's Collar": {
+      "kind": "item",
+      "id": 279253,
+      "icon": "inv_misc_bandana_03",
+      "quality": 4
+    },
+    "Timbermaw Brawlers": {
+      "kind": "item",
+      "id": 19049,
+      "icon": "inv_gauntlets_26",
+      "quality": 3
+    },
+    "Protector's Band": {
+      "kind": "item",
+      "id": 19514,
+      "icon": "inv_jewelry_ring_10",
+      "quality": 3
+    },
+    "Clam Linguine": {
+      "kind": "item",
+      "id": 250081,
+      "icon": "inv_misc_bowl_01",
+      "quality": 1
+    },
+    "Sniper Scope": {
+      "kind": "item",
+      "id": 10548,
+      "icon": "inv_misc_spyglass_02",
       "quality": 1
     }
   }

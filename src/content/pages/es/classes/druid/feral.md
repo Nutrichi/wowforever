@@ -3,7 +3,7 @@ title: "Feral Druid en WoW Forever: la guía"
 metaTitle: "WoW Forever Feral Druid: builds de felino y oso, rotación, stats"
 description: "El Feral Druid en WoW Forever: builds de nivel 60 para bandas, subir de nivel y PvP, Shifting Power y Primal Bite, las rotaciones de felino y de oso, los stats y las razas."
 short: "Feral Druid"
-updated: 2026-11-22
+updated: 2026-12-02
 lang: es
 manual: true
 faq:
@@ -122,7 +122,7 @@ Para la build en solitario: un Rejuvenation rápido y Swiftmend te curan, y vuel
 5. Shifting Power en cuanto esté listo si tienes menos de 50 de energía.
 6. Shred para generar Combo Points, o <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1082"><img class="wf-wh__icon" src="/wh/ability_druid_rake.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Claw</a> si no puedes ponerte detrás del objetivo.
 
-Guarda energía suficiente para volver a poner un sangrado en cuanto termine, pero no lo renueves antes. Contra monstruos que mueren rápido, sáltate los sangrados y quédate con Shred o Claw. Ferocious Bite no vale su energía por ahora.
+Guarda energía suficiente para volver a poner un sangrado en cuanto termine, pero no lo renueves antes. Contra monstruos que mueren rápido, sáltate los sangrados y quédate con Shred o Claw. Con Clearcasting, siempre Shred. Ferocious Bite solo para rematar un objetivo que muere en menos de 3 segundos cuando tienes más de 3 puntos de combo.
 
 ## Rotación de oso
 
@@ -131,7 +131,7 @@ Guarda energía suficiente para volver a poner un sangrado en cuanto termine, pe
 3. Mantén Demoralizing Roar activo.
 4. Primal Bite en el objetivo principal en cuanto esté listo.
 5. Lacerate hasta 5 acumulaciones, y mantenlas.
-6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> contra varios objetivos, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> contra uno.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> contra varios objetivos. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> solo con ira de sobra (más de 35 contra un objetivo, más de 50 contra un grupo), y nunca si te deja sin bastante para Primal Bite.
 
 Contra monstruos débiles: Primal Bite y Maul contra uno, o solo Swipe contra un grupo.
 
@@ -190,9 +190,9 @@ Los encantamientos y consumibles que más compensan, por nivel. Ninguno hace fal
 
 ### Stats y equipo
 
-**Felino:** Hit hasta el tope (Nature's Reach da un 4 %, contra jefes de banda necesitas un 9 %), luego Expertise hasta su tope, luego Crit, Agility (poder de ataque y Crit), Strength (el doble de poder de ataque que la Agility) y poder de ataque. La Haste es rara.
+**Felino:** primero Crit, luego Hit hasta el 8 %, menos probabilidad de ser esquivado o parado hasta el 6,5 %, Haste, daño del arma, Agility y Strength (iguales), poder de ataque, y después Intellect, Spirit y Stamina. El orden sigue siendo una estimación, porque la beta se quedaba en el nivel 30.
 
-**Oso:** los stats del felino para la amenaza, más Defense hasta 440 contra jefes de banda para que no te hagan críticos, Dodge (no puedes bloquear ni parar), armadura y Stamina. Un Druid tanque aguanta los golpes fuertes con mucha salud, no con mitigación.
+**Oso:** para sobrevivir, primero Stamina, luego defensa hasta 440 para que los jefes de banda no puedan asestar golpes críticos, armadura, Agility, esquiva y defensa por encima de 440. Para la amenaza: menos probabilidad de ser esquivado o parado, Hit, Crit, Haste, habilidad Feral Combat, daño del arma, Strength y Agility. Un Druida tanque aguanta los golpes fuertes con una gran reserva de salud, no con mitigación.
 
 **Equipo.** Cuero con los stats de arriba. En Forever, los ataques Feral usan el daño del arma, así que busca un arma a dos manos que pegue fuerte, pero no una con stats inútiles. Un **ídolo** en la ranura de reliquia da un pequeño bonus; llevar dos para alternar está bien. El equipo de nivel 60 aún no se conoce.
 

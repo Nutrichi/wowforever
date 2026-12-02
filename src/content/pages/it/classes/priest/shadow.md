@@ -3,7 +3,7 @@ title: "Guida allo Shadow Priest in WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: build 14/3/34, rotazione e stats"
 description: "Lo Shadow Priest in WoW Forever: la build 14/3/34 per il livello 60, Improved Mind Flay e Vampiric Embrace, la rotazione dei DoT, Shadowform, mana, stats e razze."
 short: "Shadow Priest"
-updated: 2026-12-01
+updated: 2026-12-02
 lang: it
 manual: true
 faq:
@@ -172,11 +172,11 @@ Il miglior incantamento per slot. Mettili sull’equipaggiamento che terrai per 
 
 ### Stats ed equipaggiamento
 
-L’ordine per uno Shadow Priest:
+L’ordine per uno Shadow Priest al livello 60:
 
-1. **Probabilità di colpire** fino al limite. Un incantesimo che manca non fa nulla e lascia scadere gli accumuli di Shadow Weaving.
-2. **Potere magico e danni d’Ombra.** Il guadagno più grande una volta raggiunto il limite. I danni d’Ombra valgono lo stesso per te.
-3. **Probabilità di critico.** Shadowform raddoppia il bonus ai danni critici dei tuoi incantesimi d’Ombra, quindi i critici valgono più di quanto dica il loro posto in questa lista.
+1. **Probabilità di colpire** fino al 17%. Un incantesimo che manca non fa nulla e lascia scadere le cariche di Shadow Weaving.
+2. **Critico.** Shadowform raddoppia il bonus ai danni critici dei tuoi incantesimi d’Ombra, quindi il critico viene prima dei danni magici.
+3. **Danni magici e danni magici d’Ombra.** Un aumento diretto su ogni incantesimo. I danni d’Ombra contano allo stesso modo per te.
 4. **Intelletto** per una riserva di mana più grande e più critici con gli incantesimi.
 5. **Spirito** arriva con l’equipaggiamento. Non cercarlo.
 

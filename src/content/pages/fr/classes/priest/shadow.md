@@ -3,7 +3,7 @@ title: "Guide du Shadow Priest dans WoW Forever"
 metaTitle: "WoW Forever Shadow Priest : build 14/3/34, rotation et stats"
 description: "Le Shadow Priest dans WoW Forever : le build 14/3/34 pour le niveau 60, Improved Mind Flay et Vampiric Embrace, la rotation des DoT, Shadowform, le mana, les stats et les races."
 short: "Shadow Priest"
-updated: 2026-12-01
+updated: 2026-12-02
 lang: fr
 manual: true
 faq:
@@ -172,13 +172,13 @@ Le meilleur enchantement par emplacement. Mettez-les sur l’équipement que vou
 
 ### Stats et équipement
 
-L’ordre pour un Shadow Priest :
+L’ordre pour un Shadow Priest au niveau 60 :
 
-1. **Toucher** jusqu’au plafond. Un sort qui rate ne fait rien et laisse tomber les cumuls de Shadow Weaving.
-2. **Puissance des sorts et dégâts d’ombre.** Le plus gros gain une fois le toucher plafonné. Les dégâts d’ombre comptent autant pour vous.
-3. **Chances de coup critique.** Shadowform double le bonus de dégâts critiques de vos sorts d’ombre, donc les critiques valent plus que leur place dans cette liste.
+1. **Chances de toucher** jusqu’à 17 %. Un sort raté ne fait rien et laisse expirer les cumuls de Shadow Weaving.
+2. **Critique.** Shadowform double le bonus de dégâts critiques de vos sorts d’Ombre, donc le critique passe avant les dégâts des sorts.
+3. **Dégâts des sorts et dégâts des sorts d’Ombre.** Un gain direct sur chaque sort. Les dégâts des sorts d’Ombre comptent pareil pour vous.
 4. **Intelligence** pour une plus grande réserve de mana et plus de critiques avec les sorts.
-5. **Esprit** vient avec l’équipement. Ne le cherchez pas.
+5. **Esprit** vient avec votre équipement. Ne le cherchez pas.
 
 **Armure.** Du tissu avec de la puissance des sorts ou des dégâts d’ombre vous convient. Du tissu avec de la Force ou de l’Agilité, non.
 

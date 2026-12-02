@@ -3,7 +3,7 @@ title: "Fishing in WoW Forever: Lehrer, Skillen und Ausrüstung"
 metaTitle: "WoW Forever Fishing-Guide: Lehrer, Skillen von 1 bis 225, Zonen und Ausrüstung"
 description: "Fishing in WoW Forever: jeder Lehrer, Skillen von 1 bis 225, der Skill, den jede Zone verlangt, die Artisan-Quest, Angeln, Köder, Essen mit Fishing-Buff, die neue Fishing Extravaganza und die Lagerobjekte."
 short: "Fishing"
-updated: 2026-11-30
+updated: 2026-12-02
 video: 0Su2_6eVSpU
 lang: de
 faq:
@@ -155,6 +155,8 @@ Einige Fischgerichte aus Classic erhöhen jetzt eine Weile deinen Fishing-Skill.
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=4594"><img class="wf-wh__icon" src="/wh/inv_misc_fish_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rockscale Cod</a> | +12 | 25 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13930"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filet of Redgill</a> | +18 | 35 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8957"><img class="wf-wh__icon" src="/wh/inv_misc_fish_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Spinefin Halibut</a> | +18 | 45 |
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=286732"><img class="wf-wh__icon" src="/wh/inv_misc_coin_18.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shiny Silver Coin</a> ist kein Essen, erhöht deine Fishing-Fertigkeit aber auch eine Zeit lang um 30, ab Charakterstufe 1.
 
 ## Die Fishing Extravaganza
 

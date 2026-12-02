@@ -3,7 +3,7 @@ title: "Guide du Demonology Warlock dans WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock : builds, Demonic Brand, démons"
 description: "Le Demonology Warlock dans WoW Forever : le build niveau 60 avec Demonic Brand, Demonic Knowledge et Soul Link, la rotation, la menace, les démons, Life Tap, les stats et les races."
 short: "Demonology Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: fr
 manual: true
 faq:
@@ -164,7 +164,7 @@ Les enchantements et consommables les plus rentables, par niveau. Aucun n’est 
 
 ### Stats et équipement
 
-**Puissance des sorts, dégâts d’Ombre et dégâts de Feu** d’abord, puis **Endurance et Esprit**, puis **Intelligence**. La puissance des sorts rend aussi votre démon plus fort. Les dégâts d’Ombre aident Corruption et Bane of Agony, les dégâts de Feu aident Searing Pain. L’Endurance donne plus de vie à tapper, l’Esprit plus de mana par Life Tap. Le toucher et le critique sont rares sur l’équipement au niveau 60, et ce build n’a pas de Suppression, donc vous ratez les ennemis de votre niveau 4 % du temps.
+Au niveau 60, l’ordre est : **puissance des sorts avec dégâts de Feu ou d’Ombre** (selon votre build), puis **toucher** (17 % sur l’équipement, moins 1 % par point en Suppression), **critique**, **hâte**, **pénétration des sorts**, **Intelligence** et **Esprit**. Le toucher compte plus que pour les autres spés : votre démon utilise vos chances de toucher, donc chaque raté en moins vous aide tous les deux. La puissance des sorts rend aussi votre démon plus fort. Les dégâts de Feu ne valent qu’un cinquième de la puissance des sorts pour le build Ombre, et les dégâts d’Ombre autant pour le build Feu. L’Intelligence et l’Esprit n’aident que votre mana ; l’Esprit renforce aussi Life Tap désormais.
 
 - **Tailoring** a de nouvelles pièces d’Ombre liées à l’âme comme <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, et des pièces de Flamme qui renforcent Searing Pain. Seul le tailleur qui les fabrique peut les porter.
 - **Armes.** Votre arme est un bâton de stats, sa puissance des sorts compte plus que ses dégâts. La quête Warlock de l’Orb of Soran’ruk vous laisse choisir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> de Razorfen Kraul a plus de dégâts d’Ombre, mais ne fait rien pour Searing Pain.

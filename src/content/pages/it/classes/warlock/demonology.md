@@ -3,7 +3,7 @@ title: "Guida al Demonology Warlock in WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: build, Demonic Brand, demoni"
 description: "Il Demonology Warlock in WoW Forever: la build di livello 60 con Demonic Brand, Demonic Knowledge e Soul Link, la rotazione, la minaccia, i demoni, Life Tap, statistiche e razze."
 short: "Demonology Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: it
 manual: true
 faq:
@@ -164,7 +164,7 @@ Gli incantamenti e i consumabili che rendono di più, per livello. Nessuno serve
 
 ### Statistiche ed equipaggiamento
 
-**Potere magico, danni da Ombra e danni da Fuoco** prima, poi **Tempra e Spirito**, poi **Intelletto**. Il potere magico rende più forte anche il demone. I danni da Ombra aiutano Corruption e Bane of Agony, quelli da Fuoco Searing Pain. La Tempra dà più vita da convertire, lo Spirito più mana per Life Tap. Colpire e critico sono rari sull’equipaggiamento al livello 60, e questa build non ha Suppression, quindi manchi i nemici del tuo livello il 4% delle volte.
+Al livello 60 l’ordine è: **potere magico con danni da Fuoco o da Ombra** (secondo la tua build), poi **colpire** (17% dall’equipaggiamento, meno l’1% per punto in Suppression), **critico**, **celerità**, **penetrazione magica**, **Intelletto** e **Spirito**. Il colpire conta più che per le altre spec: il demone usa la tua probabilità di colpire, quindi ogni mancato in meno aiuta entrambi. Il potere magico rende più forte anche il demone. I danni da Fuoco valgono solo un quinto del potere magico per la build d’Ombra, e quelli d’Ombra lo stesso per la build di Fuoco. Intelletto e Spirito aiutano solo il mana; lo Spirito ora rende anche più forte Life Tap.
 
 - **Tailoring** ha nuovi pezzi d’Ombra vincolati come <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, e pezzi di Fiamma che potenziano Searing Pain. Solo il sarto che li crea può indossarli.
 - **Armi.** La tua arma è un bastone di statistiche, il suo potere magico conta più dei danni. La missione Warlock dell’Orb of Soran'ruk ti fa scegliere tra <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> da Razorfen Kraul ha più danni da Ombra, ma non fa nulla per Searing Pain.

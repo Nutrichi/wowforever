@@ -3,7 +3,7 @@ title: "Affliction-Warlock-Guide für WoW Forever"
 metaTitle: "WoW Forever Affliction Warlock: Build, Rotation und Life Tap"
 description: "Der Affliction Warlock in WoW Forever: was sich ändert, der Drain-Tank-Build für Level 60, die Rotation, Life Tap und Drain Life, Dämonen, Werte, Völker und Berufe."
 short: "Affliction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: de
 manual: true
 faq:
@@ -138,7 +138,7 @@ Mit dem neuen Befehl Move stellst du deinen Dämon hin, wo du willst. Leg Attack
 
 ## Werte und Ausrüstung
 
-**Zauberschaden und Schattenschaden** zuerst, dann **Ausdauer und Willenskraft**, dann **Intelligenz**. Ausdauer gibt mehr Gesundheit zum Umwandeln, Willenskraft mehr Mana pro Life Tap. Tempo tut nichts für DoTs oder Kanalisierungen.
+Auf Level 60 ist die Reihenfolge: **Zaubermacht und Schattenschaden**, dann **kritische Treffer**, **Trefferchance** (bis 12 % von Ausrüstung mit 5/5 in Suppression), **Tempo**, **Zauberdurchschlag**, **Intelligenz** und **Willenskraft**. Deine DoT-Ticks können in Forever kritisch treffen, deshalb sind kritische Treffer mehr wert als in Classic: etwa 9 Zaubermacht pro 1 %, vor der Trefferchance mit etwa 7,5. Tempo verkürzt deine Zauber, aber nicht deine DoT-Ticks oder Wrack. Intelligenz und Willenskraft helfen nur deinem Mana; Willenskraft macht Life Tap jetzt auch stärker.
 
 - **Tailoring** hat neue seelengebundene Schattenteile wie <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, die nur der Schneider selbst tragen kann.
 - **Waffen.** In der Warlock-Quest für den Orb of Soran'ruk wählst du zwischen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> aus Razorfen Kraul ist ausgezeichnet, wenn er droppt.

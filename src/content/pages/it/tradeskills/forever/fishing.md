@@ -3,7 +3,7 @@ title: "Fishing in WoW Forever: istruttori, livellamento ed equipaggiamento"
 metaTitle: "Guida a Fishing di WoW Forever: istruttori, livellamento da 1 a 225, zone ed equipaggiamento"
 description: "Fishing in WoW Forever: ogni istruttore, come salire da 1 a 225, l’abilità che chiede ogni zona, la missione Artisan, canne, esche, cibo con un buff di Fishing, la nuova Fishing Extravaganza e gli oggetti da campo."
 short: "Fishing"
-updated: 2026-11-30
+updated: 2026-12-02
 video: 0Su2_6eVSpU
 lang: it
 faq:
@@ -155,6 +155,8 @@ Alcuni piatti di pesce di Classic ora alzano per un po’ la tua abilità di Fis
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=4594"><img class="wf-wh__icon" src="/wh/inv_misc_fish_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rockscale Cod</a> | +12 | 25 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13930"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filet of Redgill</a> | +18 | 35 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8957"><img class="wf-wh__icon" src="/wh/inv_misc_fish_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Spinefin Halibut</a> | +18 | 45 |
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=286732"><img class="wf-wh__icon" src="/wh/inv_misc_coin_18.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shiny Silver Coin</a> non è cibo, ma aumenta anch’esso la tua abilità di Fishing di 30 per un po’, dal livello 1 del personaggio.
 
 ## La Fishing Extravaganza
 

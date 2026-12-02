@@ -3,7 +3,7 @@ title: "Demonology-Warlock-Guide für WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: Builds, Demonic Brand, Dämonen"
 description: "Der Demonology Warlock in WoW Forever: der Build für Level 60 mit Demonic Brand, Demonic Knowledge und Soul Link, die Rotation, Bedrohung, Dämonen, Life Tap, Werte und Völker."
 short: "Demonology Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: de
 manual: true
 faq:
@@ -164,7 +164,7 @@ Die Verzauberungen und Verbrauchsgüter, die sich am meisten lohnen, nach Level.
 
 ### Werte und Ausrüstung
 
-**Zaubermacht, Schattenschaden und Feuerschaden** zuerst, dann **Ausdauer und Willenskraft**, dann **Intelligenz**. Zaubermacht macht auch deinen Dämon stärker. Schattenschaden hilft Corruption und Bane of Agony, Feuerschaden hilft Searing Pain. Ausdauer gibt mehr Gesundheit für Life Tap, Willenskraft mehr Mana pro Life Tap. Trefferchance und kritische Treffer sind auf Level 60 selten auf Ausrüstung, und dieser Build hat kein Suppression, du verfehlst Gegner deines Levels also in 4 % der Fälle.
+Auf Level 60 ist die Reihenfolge: **Zaubermacht mit Feuer- oder Schattenschaden** (passend zu deinem Build), dann **Trefferchance** (17 % von Ausrüstung, minus 1 % pro Punkt in Suppression), **kritische Treffer**, **Tempo**, **Zauberdurchschlag**, **Intelligenz** und **Willenskraft**. Die Trefferchance zählt mehr als bei den anderen Spezialisierungen: dein Dämon nutzt deine Trefferchance, also hilft jeder vermiedene Fehlschlag euch beiden. Zaubermacht macht auch deinen Dämon stärker. Feuerschaden ist für den Schatten-Build nur ein Fünftel der Zaubermacht wert, Schattenschaden für den Feuer-Build genauso. Intelligenz und Willenskraft helfen nur deinem Mana; Willenskraft macht Life Tap jetzt auch stärker.
 
 - **Tailoring** hat neue seelengebundene Schattenteile wie <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a> sowie Flammenteile, die Searing Pain verstärken. Nur der Schneider selbst kann sie tragen.
 - **Waffen.** Deine Waffe ist ein Werteträger, ihre Zaubermacht zählt mehr als ihr Schaden. Die Warlock-Quest für die Orb of Soran'ruk lässt dich zwischen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a> wählen. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> aus Razorfen Kraul hat mehr Schattenschaden, tut aber nichts für Searing Pain.

@@ -3,7 +3,7 @@ title: "Destruction-Warlock-Guide für WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: Builds, Conflagrate, Hellfire"
 description: "Der Destruction Warlock in WoW Forever: der Build für Level 60 mit Bane, Aftermath, Shadowburn und Conflagrate, die Rotation, Hellfire in Dungeons, Mana, Bedrohung, Werte und Völker."
 short: "Destruction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: de
 manual: true
 faq:
@@ -180,7 +180,7 @@ Die Verzauberungen und Verbrauchsgüter, die sich am meisten lohnen, nach Level.
 
 ### Werte und Ausrüstung
 
-**Zaubermacht, Feuerschaden und Schattenschaden** zuerst, dann **Intelligenz und Willenskraft**, dann **Ausdauer**. Feuerschaden hilft Immolate, Conflagrate und Hellfire, Schattenschaden hilft Shadow Bolt und Shadowburn. Intelligenz zählt mehr als bei den anderen Spezialisierungen, weil Destruction das meiste Mana verbraucht. Mit Suppression bei 5/5 verfehlst du Gegner deines Levels nicht mehr. Kritische Treffer helfen Destruction mehr als den anderen Spezialisierungen.
+Auf Level 60 ist die Reihenfolge: **Zaubermacht und Feuerschaden**, dann **kritische Treffer**, **Trefferchance** (bis 12 % von Ausrüstung mit 5/5 in Suppression), **Tempo**, **Zauberdurchschlag**, **Intelligenz** und **Willenskraft**. Feuerschaden ist für dich etwa zwei Drittel der Zaubermacht wert, Schattenschaden etwa ein Drittel. Kritische Treffer und Trefferchance liegen fast gleichauf, bei etwa 9 Zaubermacht pro 1 %; über der Treffergrenze tauschst du Trefferchance gegen Zaubermacht oder kritische Treffer. Intelligenz und Willenskraft helfen nur deinem Mana; Willenskraft macht Life Tap jetzt auch stärker.
 
 - **Tailoring** hat neue seelengebundene Flammenteile, die Immolate, Conflagrate und Hellfire verstärken, und Schattenteile wie <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Nur der Schneider selbst kann sie tragen.
 - **Waffen.** Deine Waffe ist ein Werteträger, ihre Zaubermacht zählt mehr als ihr Schaden. Die Warlock-Quest für die Orb of Soran'ruk lässt dich zwischen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a> wählen.

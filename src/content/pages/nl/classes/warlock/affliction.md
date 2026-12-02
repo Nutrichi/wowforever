@@ -3,7 +3,7 @@ title: "Affliction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Affliction Warlock: build, rotatie en Life Tap"
 description: "De Affliction Warlock in WoW Forever: wat er verandert, de drain tank-build voor level 60, de rotatie, Life Tap en Drain Life, demons, stats, races en beroepen."
 short: "Affliction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: nl
 manual: true
 faq:
@@ -138,7 +138,7 @@ Met het nieuwe commando Move zet je je demon waar je wil. Leg Attack en Follow o
 
 ## Stats en gear
 
-**Spell damage en Shadow damage** eerst, dan **Stamina en Spirit**, dan **Intellect**. Stamina geeft meer health om te tappen, Spirit meer mana per Life Tap. Haste doet niets voor DoTs of channels.
+Op level 60 is de volgorde: **Spell Power en Shadow-schade**, dan **Crit**, **Hit** (tot 12% uit gear met 5/5 Suppression), **Haste**, **spell penetration**, **Intellect** en **Spirit**. Je DoT-ticks kunnen in Forever critten, dus Crit is meer waard dan in Classic: ongeveer 9 Spell Power per 1%, voor Hit met ongeveer 7,5. Haste maakt je casts korter, maar niet je DoT-ticks of Wrack. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
 
 - **Tailoring** heeft nieuwe soulbound Shadow-stukken zoals <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, die alleen de tailor zelf kan dragen.
 - **Wapens.** Met de Warlock-quest voor de Orb of Soran'ruk kies je tussen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> uit Razorfen Kraul is uitstekend als hij dropt.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -229,13 +229,13 @@
      "rank": 2
     },
     {
-     "slot": "Main-Hand",
+     "slot": "Two-Hand",
      "name": "Enchant Weapon - Crusader",
      "rank": 1
     },
     {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Agility",
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
      "rank": 2
     }
    ],
@@ -414,7 +414,7 @@
     },
     {
      "type": "food",
-     "name": "Dirge's Kickin' Chimaerok Chops"
+     "name": "Clam Linguine"
     },
     {
      "type": "alcohol",
@@ -680,12 +680,12 @@
     },
     {
      "slot": "Ranged",
-     "name": "SAF-T Ultra Precision Scope",
+     "name": "Sniper Scope",
      "rank": 1
     },
     {
      "slot": "Ranged",
-     "name": "Biznicks 247x128 Accurascope",
+     "name": "SAF-T Ultra Precision Scope",
      "rank": 2
     }
    ],
@@ -725,6 +725,10 @@
     {
      "type": "rune",
      "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
     },
     {
      "type": "food",
@@ -830,12 +834,12 @@
     },
     {
      "slot": "Ranged",
-     "name": "SAF-T Ultra Precision Scope",
+     "name": "Sniper Scope",
      "rank": 1
     },
     {
      "slot": "Ranged",
-     "name": "Biznicks 247x128 Accurascope",
+     "name": "SAF-T Ultra Precision Scope",
      "rank": 2
     }
    ],
@@ -875,6 +879,10 @@
     {
      "type": "rune",
      "name": "Demonic Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Brilliant Mana Oil"
     },
     {
      "type": "food",
@@ -980,12 +988,12 @@
     },
     {
      "slot": "Ranged",
-     "name": "SAF-T Ultra Precision Scope",
+     "name": "Sniper Scope",
      "rank": 1
     },
     {
      "slot": "Ranged",
-     "name": "Biznicks 247x128 Accurascope",
+     "name": "SAF-T Ultra Precision Scope",
      "rank": 2
     }
    ],
@@ -1025,6 +1033,10 @@
     {
      "type": "rune",
      "name": "Demonic Rune"
+    },
+    {
+     "type": "stone",
+     "name": "Elemental Sharpening Stone"
     },
     {
      "type": "food",
@@ -2957,12 +2969,12 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
+     "name": "Enchant Weapon - Revelation",
      "rank": 1
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Revelation",
+     "name": "Enchant Weapon - Spell Power",
      "rank": 2
     },
     {
@@ -3025,7 +3037,7 @@
     },
     {
      "type": "oil",
-     "name": "Brilliant Wizard Oil"
+     "name": "Wizard Oil"
     },
     {
      "type": "food",

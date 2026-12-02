@@ -3,7 +3,7 @@ title: "Feral Druid in WoW Forever: de gids"
 metaTitle: "WoW Forever Feral Druid: cat- en bearbuilds, rotatie, stats"
 description: "De Feral Druid in WoW Forever: builds voor level 60 voor raids, levelen en PvP, Shifting Power en Primal Bite, de rotaties als cat en bear, stats en races."
 short: "Feral Druid"
-updated: 2026-11-22
+updated: 2026-12-02
 lang: nl
 manual: true
 faq:
@@ -122,7 +122,7 @@ Voor de soloversie: een snelle Rejuvenation en Swiftmend helen je op, en dan ga 
 5. Shifting Power op cooldown als je onder 50 Energy zit.
 6. Shred om Combo Points op te bouwen, of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1082"><img class="wf-wh__icon" src="/wh/ability_druid_rake.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Claw</a> als je niet achter het doelwit raakt.
 
-Spaar genoeg Energy om een bleed meteen terug te zetten zodra hij afloopt, maar ververs hem niet eerder. Op monsters die snel sterven, sla je de bleeds over en gebruik je alleen Shred of Claw. Ferocious Bite is zijn Energy voorlopig niet waard.
+Spaar genoeg Energy om een bleed meteen terug te zetten zodra hij afloopt, maar ververs hem niet eerder. Op monsters die snel sterven, sla je de bleeds over en gebruik je alleen Shred of Claw. Met Clearcasting altijd Shred. Ferocious Bite alleen om een doelwit af te maken dat binnen 3 seconden sterft terwijl je meer dan 3 Combo Points hebt.
 
 ## Rotatie als bear
 
@@ -131,7 +131,7 @@ Spaar genoeg Energy om een bleed meteen terug te zetten zodra hij afloopt, maar 
 3. Hou Demoralizing Roar actief.
 4. Primal Bite op het hoofddoelwit op cooldown.
 5. Lacerate tot 5 stacks en hou ze actief.
-6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> tegen meerdere doelwitten, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> tegen één.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> tegen meerdere doelwitten. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> alleen met Rage over (boven 35 tegen één doelwit, boven 50 tegen een groep), en nooit als je daardoor te weinig hebt voor Primal Bite.
 
 Op zwakke monsters: Primal Bite en Maul voor één doelwit, of alleen Swipe voor een groep.
 
@@ -190,9 +190,9 @@ De enchants en consumables die het meest opleveren, per level. Geen ervan is nod
 
 ### Stats en gear
 
-**Cat:** Hit tot aan de cap (Nature's Reach geeft 4%, tegen raidbosses heb je 9% nodig), dan Expertise tot aan zijn cap, dan Crit, Agility (attack power en Crit), Strength (dubbel zoveel attack power als Agility) en attack power. Haste is zeldzaam.
+**Cat:** eerst Crit, dan Hit tot 8%, minder kans om ontweken of gepareerd te worden tot 6,5%, Haste, wapenschade, Agility en Strength (gelijk), attack power, dan Intellect, Spirit en Stamina. De volgorde is nog een schatting, want de beta stopte op level 30.
 
-**Bear:** de stats van de cat voor threat, plus Defense tot 440 tegen raidbosses zodat ze geen kritieke klappen kunnen uitdelen, Dodge (je kunt niet blocken of parryen), armor en Stamina. Een Druid als tank vangt zware klappen op met een grote healthpool, niet met mitigatie.
+**Bear:** om te overleven eerst Stamina, dan defense tot 440 zodat raidbosses geen critical hits kunnen landen, armor, Agility, dodge, en defense boven 440. Voor threat: minder kans om ontweken of gepareerd te worden, Hit, Crit, Haste, Feral Combat-skill, wapenschade, Strength en Agility. Een Druid-tank vangt zware klappen op met een grote healthpool, niet met mitigation.
 
 **Gear.** Leather met de stats hierboven. Feral-aanvallen gebruiken in Forever wapenschade, dus zoek een hard slaand tweehandig wapen, maar niet een met nutteloze stats. Een **idol** in het relic-slot geeft een kleine bonus; er twee meenemen om te wisselen kan. Gear voor level 60 is nog niet bekend.
 

@@ -3,7 +3,7 @@ title: "Guía del Destruction Warlock en WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "El Destruction Warlock en WoW Forever: la build de nivel 60 con Bane, Aftermath, Shadowburn y Conflagrate, la rotación, Hellfire en mazmorras, el maná, la amenaza, los stats y las razas."
 short: "Destruction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: es
 manual: true
 faq:
@@ -180,7 +180,7 @@ Los encantamientos y consumibles que más compensan, por nivel. Ninguno hace fal
 
 ### Stats y equipo
 
-**Poder con hechizos, daño de Fuego y daño de Sombras** primero, luego **Intelecto y Espíritu**, luego **Aguante**. El daño de Fuego ayuda a Immolate, Conflagrate y Hellfire, el de Sombras a Shadow Bolt y Shadowburn. El Intelecto cuenta más que en las otras specs, porque Destruction gasta más maná que ninguna. Con Suppression con 5/5 ya no fallas contra enemigos de tu nivel. El crítico ayuda a Destruction más que a las otras specs.
+A nivel 60, el orden es: **poder con hechizos y daño de Fuego**, luego **crítico**, **índice de golpe** (hasta un 12 % del equipo con 5/5 en Suppression), **celeridad**, **penetración de hechizos**, **Intelecto** y **Espíritu**. Para ti, el daño de Fuego vale unas dos terceras partes del poder con hechizos, y el de Sombras alrededor de un tercio. El crítico y el golpe están casi empatados, a unos 9 de poder con hechizos por cada 1 %; pasado el tope de golpe, cambia el golpe por poder con hechizos o crítico. El Intelecto y el Espíritu solo ayudan a tu maná; el Espíritu ahora también hace más fuerte Life Tap.
 
 - **Tailoring** tiene nuevas piezas de Llama ligadas que refuerzan Immolate, Conflagrate y Hellfire, y piezas de Sombras como <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Solo el sastre que las fabrica puede llevarlas.
 - **Armas.** Tu arma es un palo de stats, su poder con hechizos cuenta más que su daño. La misión de Warlock del Orb of Soran'ruk te deja elegir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> y <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

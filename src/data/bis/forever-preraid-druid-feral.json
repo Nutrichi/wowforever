@@ -5,7 +5,7 @@
  "spec": "feral",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-23",
+ "updated": "2026-12-02",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -17,8 +17,12 @@
      "source": "End of Tier 0.5 Questchain"
     },
     {
-     "name": "Ghostshroud",
-     "source": "Blackrock Depths: Chest of The Seven"
+     "name": "Outlaw's Collar",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Eye of Rend",
+     "source": "Warchief Rend Blackhand"
     }
    ]
   },
@@ -81,12 +85,12 @@
      "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Feralheart Tunic",
-     "source": "End of Tier 0.5 Questchain"
+     "name": "Dawn Armor",
+     "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Defias Enforcer's Chest",
-     "source": "Zone Drop (Alcaz Prison)"
+     "name": "Feralheart Tunic",
+     "source": "End of Tier 0.5 Questchain"
     }
    ]
   },
@@ -113,6 +117,10 @@
     {
      "name": "Theramore Gloves",
      "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
+    },
+    {
+     "name": "Timbermaw Brawlers",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Panic Hands",
@@ -179,12 +187,12 @@
      "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
-     "name": "Band of the Cultist",
-     "source": "Chest of Spoils"
+     "name": "Protector's Band",
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels; Horde: Legionnaire's Band from Kelm Hargunth (The Barrens)"
     },
     {
-     "name": "Magma Forged Band",
-     "source": "Secret Safe (Blackrock Depths)"
+     "name": "Band of the Cultist",
+     "source": "Chest of Spoils"
     }
    ]
   },
@@ -196,12 +204,12 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Band of the Cultist",
-     "source": "Chest of Spoils"
+     "name": "Protector's Band",
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels; Horde: Legionnaire's Band from Kelm Hargunth (The Barrens)"
     },
     {
-     "name": "Magma Forged Band",
-     "source": "Secret Safe (Blackrock Depths)"
+     "name": "Band of the Cultist",
+     "source": "Chest of Spoils"
     }
    ]
   },
@@ -213,12 +221,12 @@
      "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
     },
     {
-     "name": "Adaptive Combat Assistant",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "name": "Flamebreak Talisman",
+     "source": "Unbound Spirit (Blackmaw Hold)"
     },
     {
-     "name": "Bolt's Charged Eyeball",
-     "source": "Bolt or Vitrix"
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak"
     }
    ]
   },
@@ -230,29 +238,29 @@
      "source": "Blackmaw Behemoth in Blackmaw Hold"
     },
     {
-     "name": "Adaptive Combat Assistant",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "name": "Flamebreak Talisman",
+     "source": "Unbound Spirit (Blackmaw Hold)"
     },
     {
-     "name": "Bolt's Charged Eyeball",
-     "source": "Bolt or Vitrix"
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak"
     }
    ]
   },
   {
-   "slot": "Main-Hand",
+   "slot": "Two-Hand",
    "items": [
     {
      "name": "The Unstoppable Force",
      "source": "Thanthaldis Snowgleam"
     },
     {
-     "name": "Ice Barbed Spear",
-     "source": "Reward from the quest The Legend of Korrak"
+     "name": "Legionite Glaive",
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Bonecrusher",
-     "source": "Reward from the quest The Treasure of the Shen'dralar"
+     "name": "Ice Barbed Spear",
+     "source": "Reward from the quest The Legend of Korrak"
     }
    ]
   },

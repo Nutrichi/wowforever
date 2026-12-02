@@ -3,7 +3,7 @@ title: "Feral Druid guide for WoW Forever"
 metaTitle: "WoW Forever Feral Druid: cat and bear builds, rotation, stats"
 description: "The Feral Druid in WoW Forever: level 60 builds for raids, leveling and PvP, Shifting Power and Primal Bite, the cat and bear rotations, stats and races."
 short: "Feral Druid"
-updated: 2026-11-22
+updated: 2026-12-02
 lang: en
 faq:
   - q: "Can a Feral Druid tank and deal damage with one build?"
@@ -121,7 +121,7 @@ For the solo build: a quick Rejuvenation and Swiftmend heals you up, then you go
 5. Shifting Power on cooldown when you are below 50 Energy.
 6. Shred to build Combo Points, or <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1082"><img class="wf-wh__icon" src="/wh/ability_druid_rake.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Claw</a> when you cannot get behind the target.
 
-Save enough Energy to put a bleed back as soon as it ends, but do not refresh it before then. On monsters that die quickly, skip the bleeds and just Shred or Claw. Ferocious Bite is not worth its Energy for now.
+Save enough Energy to put a bleed back as soon as it ends, but do not refresh it before then. On monsters that die quickly, skip the bleeds and just Shred or Claw. With Clearcasting, always Shred. Ferocious Bite only finishes a target that dies within 3 seconds while you have more than 3 Combo Points.
 
 ## Bear rotation
 
@@ -130,7 +130,7 @@ Save enough Energy to put a bleed back as soon as it ends, but do not refresh it
 3. Keep Demoralizing Roar up.
 4. Primal Bite on the main target on cooldown.
 5. Lacerate up to 5 stacks and keep them up.
-6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> against several targets, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> against one.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=779"><img class="wf-wh__icon" src="/wh/inv_misc_monsterclaw_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swipe</a> against several targets. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6807"><img class="wf-wh__icon" src="/wh/ability_druid_maul.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Maul</a> only with spare Rage (above 35 against one target, above 50 against a group), and never when it would leave you short for Primal Bite.
 
 On weak monsters, Primal Bite and Maul for one target, or only Swipe for a group.
 
@@ -189,9 +189,9 @@ The enchants and consumables that pay off most, by level. None of them are neede
 
 ### Stats and gear
 
-**Cat:** hit up to the cap (Nature's Reach gives 4%, against raid bosses you need 9%), then expertise up to its cap, then critical strike chance, Agility (attack power and critical strike), Strength (twice the attack power of Agility) and attack power. Haste is rare.
+**Cat:** Crit first, then Hit up to 8%, reduced chance to be dodged or parried up to 6.5%, Haste, weapon damage, Agility and Strength (equal), attack power, then Intellect, Spirit and Stamina. The order is still an estimate, because the beta stopped at level 30.
 
-**Bear:** the cat stats for threat, plus defense up to 440 against raid bosses so they cannot land critical hits, dodge (you cannot block or parry), armor and Stamina. A Druid tank takes heavy hits with a large health pool rather than with mitigation.
+**Bear:** for survival Stamina first, then defense up to 440 so raid bosses cannot land critical hits, armor, Agility, dodge, and defense past 440. For threat: reduced chance to be dodged or parried, Hit, Crit, Haste, Feral Combat skill, weapon damage, Strength and Agility. A Druid tank takes heavy hits with a large health pool rather than with mitigation.
 
 **Gear.** Leather with the stats above. Feral attacks use weapon damage in Forever, so look for a hard-hitting two-handed weapon, but not one with useless stats. An **idol** in the relic slot gives a small bonus; carrying two to swap is fine. Level 60 gear is not known yet.
 

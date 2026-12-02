@@ -3,7 +3,7 @@ title: "Guía del Shadow Priest en WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: build 14/3/34, rotación y stats"
 description: "El Shadow Priest en WoW Forever: la build 14/3/34 para nivel 60, Improved Mind Flay y Vampiric Embrace, la rotación de DoTs, Shadowform, el maná, los stats y las razas."
 short: "Shadow Priest"
-updated: 2026-12-01
+updated: 2026-12-02
 lang: es
 manual: true
 faq:
@@ -172,13 +172,13 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 
 ### Stats y equipo
 
-El orden para un Shadow Priest:
+El orden para un Shadow Priest a nivel 60:
 
-1. **Golpe** hasta el tope. Un hechizo que falla no hace nada y deja caer las acumulaciones de Shadow Weaving.
-2. **Poder con hechizos y daño de Sombra.** La mayor mejora una vez tienes el tope de golpe. El daño de Sombra cuenta igual para ti.
-3. **Probabilidad de golpe crítico.** Shadowform duplica la bonificación al daño crítico de tus hechizos de Sombra, así que los críticos valen más de lo que sugiere su puesto en esta lista.
-4. **Intelecto** para una reserva de maná mayor y más críticos con hechizos.
-5. **Espíritu** viene con el equipo. No lo busques.
+1. **Probabilidad de golpe** hasta el 17 %. Un hechizo que falla no hace nada y deja que se agoten los acumulados de Shadow Weaving.
+2. **Crítico.** Shadowform duplica la bonificación de daño crítico de tus hechizos de Sombras, así que el crítico va antes que el daño con hechizos.
+3. **Daño con hechizos y daño con hechizos de Sombras.** Un aumento directo en cada hechizo. El daño de Sombras cuenta igual para ti.
+4. **Intelecto** para una reserva de maná mayor y más probabilidad de crítico con hechizos.
+5. **Espíritu** viene con tu equipo. No lo busques.
 
 **Armadura.** La tela con poder con hechizos o daño de Sombra te sirve. La tela con Fuerza o Agilidad, no.
 

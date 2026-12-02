@@ -3,7 +3,7 @@ title: "Shadow Priest guide for WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: 14/3/34 build, rotation and stats"
 description: "The Shadow Priest in WoW Forever: the 14/3/34 build for level 60, Improved Mind Flay and Vampiric Embrace, the DoT rotation, Shadowform, mana, stats and races."
 short: "Shadow Priest"
-updated: 2026-12-01
+updated: 2026-12-02
 lang: en
 faq:
   - q: "Is Shadow Priest good in WoW Forever?"
@@ -171,11 +171,11 @@ The best enchant per slot. Put them on gear you will keep for a while; while you
 
 ### Stats and gear
 
-The order for a Shadow Priest:
+The order for a Shadow Priest at level 60:
 
-1. **Hit chance** until the cap. A spell that misses deals nothing and lets the Shadow Weaving stacks run out.
-2. **Spell damage and Shadow spell damage.** The biggest gain once you are hit capped. Shadow spell damage counts the same for you.
-3. **Critical strike chance.** Shadowform doubles the critical strike damage bonus of your Shadow spells, so crits matter more than their place in this list suggests.
+1. **Hit chance** up to 17%. A spell that misses deals nothing and lets the Shadow Weaving stacks run out.
+2. **Critical strike chance.** Shadowform doubles the critical strike damage bonus of your Shadow spells, so crit comes before spell damage.
+3. **Spell damage and Shadow spell damage.** A straight increase on every spell. Shadow spell damage counts the same for you.
 4. **Intellect** for a bigger mana pool and more critical strike chance with spells.
 5. **Spirit** comes with your gear. Do not look for it.
 

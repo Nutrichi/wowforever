@@ -3,7 +3,7 @@ title: "Fishing in WoW Forever: trainers, levelen en uitrusting"
 metaTitle: "WoW Forever Fishing-gids: trainers, levelen van 1 tot 225, zones en uitrusting"
 description: "Fishing in WoW Forever: elke trainer, levelen van 1 tot 225, de skill die elke zone vraagt, de Artisan-quest, hengels, lures, eten met een Fishing-buff, de nieuwe Fishing Extravaganza en de kampobjecten."
 short: "Fishing"
-updated: 2026-11-30
+updated: 2026-12-02
 video: 0Su2_6eVSpU
 lang: nl
 faq:
@@ -155,6 +155,8 @@ Sommige visgerechten uit Classic verhogen in Forever een tijdje je Fishing-skill
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=4594"><img class="wf-wh__icon" src="/wh/inv_misc_fish_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rockscale Cod</a> | +12 | 25 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13930"><img class="wf-wh__icon" src="/wh/inv_misc_fish_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filet of Redgill</a> | +18 | 35 |
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8957"><img class="wf-wh__icon" src="/wh/inv_misc_fish_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Spinefin Halibut</a> | +18 | 45 |
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=286732"><img class="wf-wh__icon" src="/wh/inv_misc_coin_18.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shiny Silver Coin</a> is geen eten, maar verhoogt je Fishing-skill ook een tijdje met 30, vanaf character level 1.
 
 ## De Fishing Extravaganza
 

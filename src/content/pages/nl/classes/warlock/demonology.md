@@ -3,7 +3,7 @@ title: "Demonology Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "De Demonology Warlock in WoW Forever: de build voor level 60 met Demonic Brand, Demonic Knowledge en Soul Link, de rotatie, threat, demons, Life Tap, stats en races."
 short: "Demonology Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: nl
 manual: true
 faq:
@@ -164,7 +164,7 @@ De enchants en consumables die het meest opleveren, per level. Geen ervan is nod
 
 ### Stats en gear
 
-**Spell Power, Shadow-schade en Fire-schade** eerst, dan **Stamina en Spirit**, dan **Intellect**. Spell Power maakt ook je demon sterker. Shadow-schade helpt Corruption en Bane of Agony, Fire-schade helpt Searing Pain. Stamina geeft meer health om te tappen, Spirit meer mana per Life Tap. Hit en crit zijn zeldzaam op gear op level 60, en deze build heeft geen Suppression, dus je mist vijanden van je eigen level 4% van de tijd.
+Op level 60 is de volgorde: **Spell Power met Fire- of Shadow-schade** (die bij je build past), dan **Hit** (17% uit gear, min 1% per punt in Suppression), **Crit**, **Haste**, **spell penetration**, **Intellect** en **Spirit**. Hit staat hoger dan bij de andere specs: je demon gebruikt jouw hitkans, dus elke miss minder helpt jullie allebei. Spell Power maakt ook je demon sterker. Fire-schade is voor de Shadow-build maar een vijfde van Spell Power waard, en Shadow-schade evenveel voor de Fire-build. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
 
 - **Tailoring** heeft nieuwe soulbound Shadow-stukken zoals <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, en Flame-stukken die Searing Pain versterken. Alleen de tailor zelf kan ze dragen.
 - **Wapens.** Je wapen is een stat stick, de Spell Power telt meer dan de schade. De Warlock-quest voor de Orb of Soran'ruk laat je kiezen tussen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> uit Razorfen Kraul heeft meer Shadow-schade, maar doet niets voor Searing Pain.

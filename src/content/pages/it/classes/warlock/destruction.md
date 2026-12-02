@@ -3,7 +3,7 @@ title: "Guida al Destruction Warlock in WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: build, Conflagrate, Hellfire"
 description: "Il Destruction Warlock in WoW Forever: la build di livello 60 con Bane, Aftermath, Shadowburn e Conflagrate, la rotazione, Hellfire nei dungeon, mana, minaccia, statistiche e razze."
 short: "Destruction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: it
 manual: true
 faq:
@@ -180,7 +180,7 @@ Gli incantamenti e i consumabili che rendono di più, per livello. Nessuno serve
 
 ### Statistiche ed equipaggiamento
 
-**Potere magico, danni da Fuoco e danni da Ombra** prima, poi **Intelletto e Spirito**, poi **Tempra**. I danni da Fuoco aiutano Immolate, Conflagrate e Hellfire, quelli da Ombra Shadow Bolt e Shadowburn. L’Intelletto conta più che per le altre spec, perché Destruction consuma più mana di tutte. Con Suppression a 5/5 non manchi più i nemici del tuo livello. Il critico aiuta Destruction più delle altre spec.
+Al livello 60 l’ordine è: **potere magico e danni da Fuoco**, poi **critico**, **colpire** (fino al 12% dall’equipaggiamento con 5/5 in Suppression), **celerità**, **penetrazione magica**, **Intelletto** e **Spirito**. Per te i danni da Fuoco valgono circa due terzi del potere magico, quelli da Ombra circa un terzo. Critico e colpire sono quasi alla pari, a circa 9 di potere magico per l’1%; oltre il tetto del colpire, sostituisci il colpire con potere magico o critico. Intelletto e Spirito aiutano solo il mana; lo Spirito ora rende anche più forte Life Tap.
 
 - **Tailoring** ha nuovi pezzi di Fiamma vincolati che potenziano Immolate, Conflagrate e Hellfire, e pezzi d’Ombra come <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Solo il sarto che li crea può indossarli.
 - **Armi.** La tua arma è un bastone di statistiche, il suo potere magico conta più dei danni. La missione Warlock dell’Orb of Soran'ruk ti fa scegliere tra <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

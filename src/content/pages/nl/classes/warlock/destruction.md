@@ -3,7 +3,7 @@ title: "Destruction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "De Destruction Warlock in WoW Forever: de build voor level 60 met Bane, Aftermath, Shadowburn en Conflagrate, de rotatie, Hellfire in dungeons, mana, threat, stats en races."
 short: "Destruction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: nl
 manual: true
 faq:
@@ -180,7 +180,7 @@ De enchants en consumables die het meest opleveren, per level. Geen ervan is nod
 
 ### Stats en gear
 
-**Spell Power, Fire-schade en Shadow-schade** eerst, dan **Intellect en Spirit**, dan **Stamina**. Fire-schade helpt Immolate, Conflagrate en Hellfire, Shadow-schade helpt Shadow Bolt en Shadowburn. Intellect telt meer dan bij de andere specs, want Destruction verbruikt de meeste mana. Met Suppression op 5/5 mis je vijanden van je eigen level niet meer. Crit helpt Destruction meer dan de andere specs.
+Op level 60 is de volgorde: **Spell Power en Fire-schade**, dan **Crit**, **Hit** (tot 12% uit gear met 5/5 Suppression), **Haste**, **spell penetration**, **Intellect** en **Spirit**. Fire-schade is voor jou ongeveer twee derde van Spell Power waard, Shadow-schade ongeveer een derde. Crit en Hit liggen bijna gelijk, op ongeveer 9 Spell Power per 1%; voorbij de hitcap ruil je Hit in voor Spell Power of Crit. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
 
 - **Tailoring** heeft nieuwe soulbound Flame-stukken die Immolate, Conflagrate en Hellfire versterken, en Shadow-stukken zoals <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Alleen de tailor zelf kan ze dragen.
 - **Wapens.** Je wapen is een stat stick, de Spell Power telt meer dan de schade. De Warlock-quest voor de Orb of Soran'ruk laat je kiezen tussen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

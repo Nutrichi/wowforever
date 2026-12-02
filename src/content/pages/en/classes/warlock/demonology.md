@@ -3,7 +3,7 @@ title: "Demonology Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "The Demonology Warlock in WoW Forever: the level 60 build with Demonic Brand, Demonic Knowledge and Soul Link, the rotation, threat, demons, Life Tap, stats and races."
 short: "Demonology Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: en
 faq:
   - q: "Can the Succubus tank in WoW Forever?"
@@ -163,7 +163,7 @@ The enchants and consumables that pay off most, by level. None of them are neede
 
 ### Stats and gear
 
-**Spell Power, Shadow damage and Fire damage** first, then **Stamina and Spirit**, then **Intellect**. Spell Power also makes your demon stronger. Shadow damage helps Corruption and Bane of Agony, Fire damage helps Searing Pain. Stamina gives more health to tap, Spirit more mana per Life Tap. Hit and crit are rare on gear at level 60, and this build has no Suppression, so you miss enemies of your level 4% of the time.
+At level 60 the order is: **Spell Power with Fire or Shadow damage** (matching your build), then **hit** (17% from gear, minus 1% per point in Suppression), **critical strike chance**, **haste**, **spell penetration**, **Intellect** and **Spirit**. Hit ranks higher than for the other specs: your demon uses your hit chance, so every miss you remove helps you both. Spell Power also makes your demon stronger. Fire damage is worth only about a fifth of Spell Power to the Shadow build, and Shadow damage the same to the Fire build. Intellect and Spirit only help your mana; Spirit now also makes Life Tap stronger.
 
 - **Tailoring** has new soulbound Shadow pieces such as <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, and Flame pieces that boost Searing Pain. Only the tailor can wear them.
 - **Weapons.** Your weapon is a stat stick, its Spell Power matters more than its damage. The Warlock quest for the Orb of Soran'ruk lets you choose between <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> from Razorfen Kraul has more Shadow damage, but does nothing for Searing Pain.

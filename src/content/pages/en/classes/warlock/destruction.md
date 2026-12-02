@@ -3,7 +3,7 @@ title: "Destruction Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "The Destruction Warlock in WoW Forever: the level 60 build with Bane, Aftermath, Shadowburn and Conflagrate, the rotation, Hellfire in dungeons, mana, threat, stats and races."
 short: "Destruction Warlock"
-updated: 2026-11-30
+updated: 2026-12-02
 lang: en
 faq:
   - q: "When does a Destruction Warlock get Conflagrate?"
@@ -179,7 +179,7 @@ The enchants and consumables that pay off most, by level. None of them are neede
 
 ### Stats and gear
 
-**Spell Power, Fire damage and Shadow damage** first, then **Intellect and Spirit**, then **Stamina**. Fire damage helps Immolate, Conflagrate and Hellfire, Shadow damage helps Shadow Bolt and Shadowburn. Intellect matters more than for the other specs, because Destruction spends the most mana. With Suppression at 5/5 you no longer miss enemies of your level. Crit helps Destruction more than the other specs.
+At level 60 the order is: **Spell Power and Fire damage**, then **critical strike chance**, **hit** (up to 12% from gear with 5/5 Suppression), **haste**, **spell penetration**, **Intellect** and **Spirit**. Fire damage is worth about two thirds of Spell Power for you, Shadow damage about a third. Crit and hit are nearly tied at about 9 Spell Power per 1%; past the hit cap, swap hit for Spell Power or crit. Intellect and Spirit only help your mana; Spirit now also makes Life Tap stronger.
 
 - **Tailoring** has new soulbound Flame pieces that boost Immolate, Conflagrate and Hellfire, and Shadow pieces such as <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Only the tailor can wear them.
 - **Weapons.** Your weapon is a stat stick, its Spell Power matters more than its damage. The Warlock quest for the Orb of Soran'ruk lets you choose between <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

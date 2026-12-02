@@ -3,7 +3,7 @@ title: "Shadow-Priest-Guide für WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: 14/3/34-Build, Rotation und Werte"
 description: "Der Shadow Priest in WoW Forever: der Build 14/3/34 für Level 60, Improved Mind Flay und Vampiric Embrace, die DoT-Rotation, Shadowform, Mana, Werte und Völker."
 short: "Shadow Priest"
-updated: 2026-12-01
+updated: 2026-12-02
 lang: de
 manual: true
 faq:
@@ -172,13 +172,13 @@ Die beste Verzauberung pro Platz. Verzaubere Ausrüstung, die du eine Weile beh�
 
 ### Werte und Ausrüstung
 
-Die Reihenfolge für einen Shadow Priest:
+Die Reihenfolge für einen Shadow Priest auf Level 60:
 
-1. **Trefferchance** bis zur Obergrenze. Ein Zauber, der verfehlt, macht nichts und lässt die Stapel von Shadow Weaving auslaufen.
-2. **Zaubermacht und Schattenzauberschaden.** Der größte Gewinn, sobald du die Trefferobergrenze erreicht hast. Schattenzauberschaden zählt für dich genauso.
-3. **Kritische Trefferchance.** Shadowform verdoppelt den Bonus auf kritischen Schaden deiner Schattenzauber, kritische Treffer sind also mehr wert, als ihr Platz in dieser Liste vermuten lässt.
-4. **Intelligenz** für einen größeren Manavorrat und mehr kritische Treffer mit Zaubern.
-5. **Willenskraft** kommt mit der Ausrüstung. Such nicht danach.
+1. **Trefferchance** bis 17 %. Ein Zauber, der verfehlt, macht nichts und lässt die Stapel von Shadow Weaving auslaufen.
+2. **Kritische Treffer.** Shadowform verdoppelt den kritischen Schadensbonus deiner Schattenzauber, also kommen kritische Treffer vor Zauberschaden.
+3. **Zauberschaden und Schattenzauberschaden.** Ein direkter Gewinn bei jedem Zauber. Schattenzauberschaden zählt für dich gleich.
+4. **Intelligenz** für mehr Mana und mehr kritische Treffer mit Zaubern.
+5. **Willenskraft** kommt mit deiner Ausrüstung. Such nicht danach.
 
 **Rüstung.** Stoff mit Zaubermacht oder Schattenzauberschaden passt zu dir. Stoff mit Stärke oder Beweglichkeit nicht.
 
