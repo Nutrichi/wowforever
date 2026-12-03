@@ -1,9 +1,9 @@
 ---
 title: "Survival Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Survival Hunter: level 60 build and melee weaving"
-description: "The Survival Hunter in WoW Forever: the 5/13/33 build for level 60 with Lone Wolf and Strider Kick, melee weaving, the rotation, mana with Resourcefulness, stats and races."
+description: "The Survival Hunter in WoW Forever: the melee and weaving builds for level 60 with Lone Wolf and Strider Kick, the rotation, mana with Resourcefulness, stats and races."
 short: "Survival Hunter"
-updated: 2026-12-02
+updated: 2026-12-03
 lang: en
 faq:
   - q: "Is Survival Hunter good in WoW Forever?"
@@ -13,7 +13,7 @@ faq:
   - q: "What does Strider Kick do?"
     a: "It is a new Survival talent: a kick that deals 100% of your melee weapon damage and gives you 30% movement speed for 3 seconds. It is the tool that makes melee weaving work."
   - q: "Does Survival play with a pet?"
-    a: "The level 60 build takes Lone Wolf, so you play without one for 20% more damage. Swap Lone Wolf for a point in Efficiency or Improved Stings if you want to keep your pet, for example while questing."
+    a: "The weaving build takes Lone Wolf, so you play without one for 20% more damage. The melee build keeps a pet and adds Summon Hawk. Swap Lone Wolf for a point in Efficiency or Improved Stings if you want to keep your pet, for example while questing."
   - q: "How does a Survival Hunter keep mana?"
     a: "Resourcefulness makes traps and melee abilities 60% cheaper, and your critical strikes let 50% of your mana regeneration continue while you cast for 30 seconds. Lethal Attacks and Savage Strikes give you more critical strikes, so the effect stays up."
   - q: "Which race is best for a Survival Hunter?"
@@ -31,7 +31,7 @@ The Survival Hunter in WoW Forever fights at range and in melee. You weave Rapto
 | | |
 |---|---|
 | Role | Ranged and melee damage, usually without a pet |
-| Build at level 60 | 5/13/33: Deadly Aspects, Marksmanship up to Lone Wolf, and Survival up to Lacerating Strikes |
+| Build at level 60 | 16/10/25 in melee, or 0/20/31 for melee weaving with Lone Wolf and Lacerating Strikes |
 | Key talents | Improved Tracking, Savage Strikes, Clever Traps, Predator's Edge, Resourcefulness, Expose Prey, Strider Kick, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a>, Lethal Attacks, Careful Aim, Lone Wolf |
 | Strength | Very high damage when played well, strong at range and in melee |
 | Weakness | A demanding rotation that depends on positioning |
@@ -79,7 +79,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-The weaving build mixes melee and ranged attacks and takes Marksmanship instead of Beast Mastery (0/20/31). [Open it in the talent calculator](/talents/hunter/?t=-00530501114-500230230050220151).
+The weaving build mixes melee and ranged attacks and takes Marksmanship instead of Beast Mastery (0/20/31). [Open it in the talent calculator](/talents/hunter/?t=-00530501114-500230230050220151). You weave with a two-handed weapon, so Lacerating Strikes is worth it here: Mongoose Bite hits harder with a big weapon. The melee build skips Lacerating Strikes and Lightning Reflexes and takes Summon Hawk as an extra button.
 
 ### Leveling build, 31/20/0
 
@@ -163,7 +163,7 @@ Survival uses a lot of mana, because the rotation has many abilities. Resourcefu
 
 ## With or without a pet
 
-The build takes Lone Wolf and plays without a pet. In dungeons and raids that is the most damage. In the open world, a pet that holds monsters off you is often worth more: swap Lone Wolf for a point in Efficiency or Improved Stings and keep your pet. Use **Stay** and **Move To** to keep it out of area damage. More about pets is in the [Beast Mastery Hunter guide](/classes/hunter/beast-mastery/).
+The weaving build takes Lone Wolf and plays without a pet. In dungeons and raids that is the most damage. In the open world, a pet that holds monsters off you is often worth more: swap Lone Wolf for a point in Efficiency or Improved Stings and keep your pet. Use **Stay** and **Move To** to keep it out of area damage. More about pets is in the [Beast Mastery Hunter guide](/classes/hunter/beast-mastery/).
 
 ## Enchants and consumables
 

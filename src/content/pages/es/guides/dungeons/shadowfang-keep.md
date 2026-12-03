@@ -3,7 +3,7 @@ title: "Shadowfang Keep"
 metaTitle: "Shadowfang Keep en WoW Forever: botín, jefes y objetos"
 description: "Todo el botín de Shadowfang Keep en WoW Forever: los objetos de los ocho jefes, de Rethilgore a Archmage Arugal, las Fel Steed Saddlebags, el botín del trash y las recompensas de las misiones."
 short: "Shadowfang Keep"
-updated: 2026-11-13
+updated: 2026-12-03
 lang: es
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "¿Dónde está la entrada de Shadowfang Keep?"
     a: "En Silverpine Forest, en las montañas justo al norte de Pyrewood Village, en /way 44.5 68.0."
   - q: "¿Tiene Shadowfang Keep misiones para la Alliance?"
-    a: "Solo para Paladins: The Test of Righteousness. Tres misiones son de la Horde, y The Orb of Soran'ruk es una misión de Warlock para las dos facciones."
+    a: "Solo para Paladins: The Test of Righteousness. Tres misiones son de la Horde, los Paladins de la Horde tienen A Moon-Kissed Blade, y The Orb of Soran'ruk es una misión de Warlock para las dos facciones."
   - q: "¿Ha cambiado el botín de Shadowfang Keep en WoW Forever?"
     a: "Sí. Casi todo lo que sueltan los jefes es azul ahora. Varios objetos ganaron un efecto, como Baron's Scepter, que cura al grupo, y Silverlaine's Family Seal, que te hace más rápido en Tirisfal Glades y Silverpine Forest."
 sources:

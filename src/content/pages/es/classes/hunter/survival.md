@@ -1,9 +1,9 @@
 ---
 title: "Survival Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Survival Hunter: build de nivel 60 y melee weaving"
-description: "El Survival Hunter en WoW Forever: la build 5/13/33 de nivel 60 con Lone Wolf y Strider Kick, el melee weaving, la rotación, el maná con Resourcefulness y las razas."
+description: "El Survival Hunter en WoW Forever: las builds cuerpo a cuerpo y de weaving de nivel 60 con Lone Wolf y Strider Kick, la rotación, el maná con Resourcefulness y las razas."
 short: "Survival Hunter"
-updated: 2026-12-02
+updated: 2026-12-03
 lang: es
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "¿Qué hace Strider Kick?"
     a: "Es un nuevo talento de Survival: una patada que hace el 100% del daño de tu arma cuerpo a cuerpo y te da un 30% de velocidad de movimiento durante 3 segundos. Es la herramienta que hace funcionar el melee weaving."
   - q: "¿Juega Survival con mascota?"
-    a: "La build de nivel 60 coge Lone Wolf, así que juegas sin mascota a cambio de un 20% más de daño. Cambia Lone Wolf por un punto en Efficiency o Improved Stings si quieres conservar la mascota, por ejemplo mientras haces misiones."
+    a: "La build de weaving coge Lone Wolf, así que juegas sin mascota a cambio de un 20% más de daño. La build cuerpo a cuerpo conserva la mascota y coge Summon Hawk. Cambia Lone Wolf por un punto en Efficiency o Improved Stings si quieres conservar la mascota, por ejemplo mientras haces misiones."
   - q: "¿Cómo mantiene el maná un Survival Hunter?"
     a: "Resourcefulness abarata un 60% las trampas y las habilidades cuerpo a cuerpo, y tus críticos dejan que el 50% de tu regeneración de maná siga mientras lanzas hechizos durante 30 segundos. Lethal Attacks y Savage Strikes te dan más críticos, así el efecto se mantiene."
   - q: "¿Qué raza es mejor para un Survival Hunter?"
@@ -32,7 +32,7 @@ El Survival Hunter de WoW Forever lucha a distancia y cuerpo a cuerpo. Intercala
 | | |
 |---|---|
 | Rol | Daño a distancia y cuerpo a cuerpo, casi siempre sin mascota |
-| Build de nivel 60 | 5/13/33: Deadly Aspects, Marksmanship hasta Lone Wolf, y Survival hasta Lacerating Strikes |
+| Build de nivel 60 | 16/10/25 cuerpo a cuerpo, o 0/20/31 para el melee weaving con Lone Wolf y Lacerating Strikes |
 | Talentos clave | Improved Tracking, Savage Strikes, Clever Traps, Predator's Edge, Resourcefulness, Expose Prey, Strider Kick, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a>, Lethal Attacks, Careful Aim, Lone Wolf |
 | Fortalezas | Daño muy alto bien jugado, fuerte a distancia y cuerpo a cuerpo |
 | Debilidades | Una rotación exigente que depende del posicionamiento |
@@ -80,7 +80,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-La build de weaving alterna ataques cuerpo a cuerpo y a distancia y coge Marksmanship en lugar de Beast Mastery (0/20/31). [Ábrela en la calculadora de talentos](/es/talents/hunter/?t=-00530501114-500230230050220151).
+La build de weaving alterna ataques cuerpo a cuerpo y a distancia y coge Marksmanship en lugar de Beast Mastery (0/20/31). [Ábrela en la calculadora de talentos](/es/talents/hunter/?t=-00530501114-500230230050220151). Haces weaving con un arma de dos manos, así que aquí Lacerating Strikes compensa: Mongoose Bite pega más fuerte con un arma grande. La build cuerpo a cuerpo se salta Lacerating Strikes y Lightning Reflexes y coge Summon Hawk como botón extra.
 
 ### Build para subir de nivel, 31/20/0
 
@@ -164,7 +164,7 @@ Survival gasta mucho maná, porque su rotación tiene muchas habilidades. Resour
 
 ## Con o sin mascota
 
-La build coge Lone Wolf y se juega sin mascota. En mazmorras y bandas es el mayor daño. En el mundo abierto, una mascota que te quita monstruos de encima suele valer más: cambia Lone Wolf por un punto en Efficiency o Improved Stings y conserva la mascota. Usa **Stay** y **Move To** para alejarla del daño de área. Más sobre mascotas en la [guía del Beast Mastery Hunter](/es/classes/hunter/beast-mastery/).
+La build de weaving coge Lone Wolf y se juega sin mascota. En mazmorras y bandas es el mayor daño. En el mundo abierto, una mascota que te quita monstruos de encima suele valer más: cambia Lone Wolf por un punto en Efficiency o Improved Stings y conserva la mascota. Usa **Stay** y **Move To** para alejarla del daño de área. Más sobre mascotas en la [guía del Beast Mastery Hunter](/es/classes/hunter/beast-mastery/).
 
 ## Encantamientos y consumibles
 

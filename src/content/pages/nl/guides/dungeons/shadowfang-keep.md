@@ -3,7 +3,7 @@ title: "Shadowfang Keep"
 metaTitle: "Shadowfang Keep in WoW Forever: loot, bazen en drops"
 description: "Elke drop in Shadowfang Keep in WoW Forever: de loot van alle acht de bazen van Rethilgore tot Archmage Arugal, de Fel Steed Saddlebags, de drops van de trash en de beloningen van de quests."
 short: "Shadowfang Keep"
-updated: 2026-11-13
+updated: 2026-12-03
 lang: nl
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Waar is de ingang van Shadowfang Keep?"
     a: "In Silverpine Forest, in de bergen net ten noorden van Pyrewood Village, op /way 44.5 68.0."
   - q: "Heeft Shadowfang Keep quests voor de Alliance?"
-    a: "Alleen voor Paladins: The Test of Righteousness. Drie quests zijn voor de Horde, en The Orb of Soran'ruk is een Warlock-quest voor beide facties."
+    a: "Alleen voor Paladins: The Test of Righteousness. Drie quests zijn voor de Horde, Paladins van de Horde hebben A Moon-Kissed Blade, en The Orb of Soran'ruk is een Warlock-quest voor beide facties."
   - q: "Is de loot van Shadowfang Keep veranderd in WoW Forever?"
     a: "Ja. Bijna elke drop van een baas is nu blauw. Verschillende kregen een effect, zoals Baron's Scepter, die de groep geneest, en Silverlaine's Family Seal, die je sneller maakt in Tirisfal Glades en Silverpine Forest."
 sources:

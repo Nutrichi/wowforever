@@ -203,6 +203,47 @@
    "choice": false
   },
   {
+   "id": 95036,
+   "name": "A Moon-Kissed Blade",
+   "level": 25,
+   "minLevel": 20,
+   "faction": "horde",
+   "classes": [
+    "paladin"
+   ],
+   "races": null,
+   "xp": null,
+   "rep": null,
+   "site": "inside",
+   "from": [
+    {
+     "name": "Lumina Windsinger",
+     "kind": "npc",
+     "npc": null,
+     "zone": "Silverpine Forest",
+     "place": "The Sepulcher",
+     "at": {
+      "x": 43.0,
+      "y": 40.0
+     }
+    }
+   ],
+   "to": [
+    {
+     "name": "Trevan Rol",
+     "kind": "npc",
+     "npc": 248840,
+     "zone": "Silverpine Forest",
+     "place": "The Sepulcher"
+    }
+   ],
+   "chain": [],
+   "next": [],
+   "rewards": [],
+   "choice": false,
+   "rewardsUnknown": true
+  },
+  {
    "id": 1098,
    "name": "Deathstalkers in Shadowfang",
    "level": 25,

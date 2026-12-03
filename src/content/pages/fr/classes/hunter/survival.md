@@ -1,9 +1,9 @@
 ---
 title: "Survival Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Survival Hunter : build niveau 60 et melee weaving"
-description: "Le Survival Hunter dans WoW Forever : le build 5/13/33 niveau 60 avec Lone Wolf et Strider Kick, le melee weaving, la rotation, le mana avec Resourcefulness et les races."
+description: "Le Survival Hunter dans WoW Forever : les builds mêlée et weaving niveau 60 avec Lone Wolf et Strider Kick, la rotation, le mana avec Resourcefulness et les races."
 short: "Survival Hunter"
-updated: 2026-12-02
+updated: 2026-12-03
 lang: fr
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Que fait Strider Kick ?"
     a: "C'est un nouveau talent Survival : un coup de pied qui inflige 100 % des dégâts de votre arme de mêlée et vous donne 30 % de vitesse de déplacement pendant 3 secondes. C'est l'outil qui fait fonctionner le melee weaving."
   - q: "Le Survival joue-t-il avec un familier ?"
-    a: "Le build niveau 60 prend Lone Wolf, vous jouez donc sans familier pour 20 % de dégâts en plus. Échangez Lone Wolf contre un point dans Efficiency ou Improved Stings si vous voulez garder votre familier, par exemple pendant les quêtes."
+    a: "Le build weaving prend Lone Wolf, vous jouez donc sans familier pour 20 % de dégâts en plus. Le build mêlée garde un familier et prend Summon Hawk. Échangez Lone Wolf contre un point dans Efficiency ou Improved Stings si vous voulez garder votre familier, par exemple pendant les quêtes."
   - q: "Comment un Survival Hunter garde-t-il son mana ?"
     a: "Resourcefulness rend les pièges et les techniques de mêlée 60 % moins chers, et vos coups critiques laissent 50 % de votre régénération de mana continuer pendant que vous lancez des sorts, pendant 30 secondes. Lethal Attacks et Savage Strikes vous donnent plus de coups critiques, pour garder l'effet actif."
   - q: "Quelle race est la meilleure pour un Survival Hunter ?"
@@ -32,7 +32,7 @@ Le Survival Hunter de WoW Forever combat à distance et en mêlée. Vous glissez
 | | |
 |---|---|
 | Rôle | Dégâts à distance et en mêlée, le plus souvent sans familier |
-| Build niveau 60 | 5/13/33 : Deadly Aspects, Marksmanship jusqu'à Lone Wolf, et Survival jusqu'à Lacerating Strikes |
+| Build niveau 60 | 16/10/25 en mêlée, ou 0/20/31 pour le melee weaving avec Lone Wolf et Lacerating Strikes |
 | Talents clés | Improved Tracking, Savage Strikes, Clever Traps, Predator's Edge, Resourcefulness, Expose Prey, Strider Kick, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a>, Lethal Attacks, Careful Aim, Lone Wolf |
 | Points forts | Dégâts très élevés bien joué, solide à distance et en mêlée |
 | Points faibles | Une rotation exigeante qui dépend du placement |
@@ -80,7 +80,7 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-Le build weaving alterne attaques en mêlée et à distance et prend Marksmanship au lieu de Beast Mastery (0/20/31). [L’ouvrir dans le calculateur de talents](/fr/talents/hunter/?t=-00530501114-500230230050220151).
+Le build weaving alterne attaques en mêlée et à distance et prend Marksmanship au lieu de Beast Mastery (0/20/31). [L’ouvrir dans le calculateur de talents](/fr/talents/hunter/?t=-00530501114-500230230050220151). Vous jouez le weaving avec une arme à deux mains, donc Lacerating Strikes vaut le coup ici : Mongoose Bite frappe plus fort avec une grosse arme. Le build mêlée laisse de côté Lacerating Strikes et Lightning Reflexes et prend Summon Hawk comme bouton en plus.
 
 ### Build de leveling, 31/20/0
 
@@ -164,7 +164,7 @@ Le Survival consomme beaucoup de mana, car sa rotation compte beaucoup de techni
 
 ## Avec ou sans familier
 
-Le build prend Lone Wolf et se joue sans familier. En donjon et en raid, c'est le plus de dégâts. En monde ouvert, un familier qui retient les monstres vaut souvent plus : échangez Lone Wolf contre un point dans Efficiency ou Improved Stings et gardez votre familier. Utilisez **Stay** et **Move To** pour le tenir hors des dégâts de zone. Plus d'infos sur les familiers dans le [guide du Beast Mastery Hunter](/fr/classes/hunter/beast-mastery/).
+Le build weaving prend Lone Wolf et se joue sans familier. En donjon et en raid, c'est le plus de dégâts. En monde ouvert, un familier qui retient les monstres vaut souvent plus : échangez Lone Wolf contre un point dans Efficiency ou Improved Stings et gardez votre familier. Utilisez **Stay** et **Move To** pour le tenir hors des dégâts de zone. Plus d'infos sur les familiers dans le [guide du Beast Mastery Hunter](/fr/classes/hunter/beast-mastery/).
 
 ## Enchantements et consommables
 

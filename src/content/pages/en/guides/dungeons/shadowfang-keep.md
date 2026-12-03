@@ -3,7 +3,7 @@ title: "Shadowfang Keep"
 metaTitle: "Shadowfang Keep in WoW Forever: loot, bosses and drops"
 description: "Every drop in Shadowfang Keep in WoW Forever: the loot of all eight bosses from Rethilgore to Archmage Arugal, the Fel Steed Saddlebags, the trash drops and the quest rewards."
 short: "Shadowfang Keep"
-updated: 2026-11-13
+updated: 2026-12-03
 lang: en
 faq:
   - q: "What level is Shadowfang Keep in WoW Forever?"
@@ -11,7 +11,7 @@ faq:
   - q: "Where is the entrance to Shadowfang Keep?"
     a: "In Silverpine Forest, in the mountains just north of Pyrewood Village, at /way 44.5 68.0."
   - q: "Does Shadowfang Keep have quests for the Alliance?"
-    a: "Only for Paladins: The Test of Righteousness. Three quests are for the Horde, and The Orb of Soran'ruk is a Warlock quest for both factions."
+    a: "Only for Paladins: The Test of Righteousness. Three quests are for the Horde, Horde Paladins have A Moon-Kissed Blade, and The Orb of Soran'ruk is a Warlock quest for both factions."
   - q: "Has the loot of Shadowfang Keep changed in WoW Forever?"
     a: "Yes. Almost every boss drop is blue now. Several gained an effect, such as Baron's Scepter, which heals the party, and Silverlaine's Family Seal, which makes you faster in Tirisfal Glades and Silverpine Forest."
 sources:

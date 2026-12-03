@@ -1,9 +1,9 @@
 ---
 title: "Survival Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Survival Hunter: Build für Level 60 und Melee Weaving"
-description: "Der Survival Hunter in WoW Forever: der Build 5/13/33 für Level 60 mit Lone Wolf und Strider Kick, Melee Weaving, die Rotation, Mana mit Resourcefulness, Werte und Völker."
+description: "Der Survival Hunter in WoW Forever: der Nahkampf- und der Weaving-Build für Level 60 mit Lone Wolf und Strider Kick, die Rotation, Mana mit Resourcefulness, Werte und Völker."
 short: "Survival Hunter"
-updated: 2026-12-02
+updated: 2026-12-03
 lang: de
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Was macht Strider Kick?"
     a: "Es ist ein neues Survival-Talent: ein Tritt, der 100 % deines Nahkampfwaffenschadens verursacht und dir 3 Sekunden lang 30 % Bewegungstempo gibt. Es ist das Werkzeug, das Melee Weaving möglich macht."
   - q: "Spielt Survival mit Begleiter?"
-    a: "Der Build für Level 60 nimmt Lone Wolf, du spielst also ohne Begleiter für 20 % mehr Schaden. Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings, wenn du deinen Begleiter behalten willst, zum Beispiel beim Questen."
+    a: "Der Weaving-Build nimmt Lone Wolf, du spielst also ohne Begleiter für 20 % mehr Schaden. Der Nahkampf-Build behält einen Begleiter und nimmt Summon Hawk. Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings, wenn du deinen Begleiter behalten willst, zum Beispiel beim Questen."
   - q: "Wie hält ein Survival Hunter sein Mana?"
     a: "Resourcefulness macht Fallen und Nahkampffähigkeiten 60 % billiger, und deine kritischen Treffer lassen 30 Sekunden lang 50 % deiner Manaregeneration beim Zaubern weiterlaufen. Lethal Attacks und Savage Strikes geben dir mehr kritische Treffer, damit der Effekt aktiv bleibt."
   - q: "Welches Volk ist das beste für einen Survival Hunter?"
@@ -32,7 +32,7 @@ Der Survival Hunter in WoW Forever kämpft auf Distanz und im Nahkampf. Du webst
 | | |
 |---|---|
 | Rolle | Fernkampf- und Nahkampfschaden, meist ohne Begleiter |
-| Build auf Level 60 | 5/13/33: Deadly Aspects, Marksmanship bis Lone Wolf, und Survival bis Lacerating Strikes |
+| Build auf Level 60 | 16/10/25 im Nahkampf oder 0/20/31 für Melee Weaving mit Lone Wolf und Lacerating Strikes |
 | Wichtigste Talente | Improved Tracking, Savage Strikes, Clever Traps, Predator's Edge, Resourcefulness, Expose Prey, Strider Kick, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a>, Lethal Attacks, Careful Aim, Lone Wolf |
 | Stärken | Sehr hoher Schaden, wenn gut gespielt, stark auf Distanz und im Nahkampf |
 | Schwächen | Eine anspruchsvolle Rotation, die von der Positionierung abhängt |
@@ -80,7 +80,7 @@ Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-Der Weaving-Build wechselt Nah- und Fernkampfangriffe ab und nimmt Marksmanship statt Beast Mastery (0/20/31). [Im Talentrechner öffnen](/de/talents/hunter/?t=-00530501114-500230230050220151).
+Der Weaving-Build wechselt Nah- und Fernkampfangriffe ab und nimmt Marksmanship statt Beast Mastery (0/20/31). [Im Talentrechner öffnen](/de/talents/hunter/?t=-00530501114-500230230050220151). Du webst mit einer Zweihandwaffe, deshalb lohnt sich Lacerating Strikes hier: Mongoose Bite trifft mit einer großen Waffe härter. Der Nahkampf-Build lässt Lacerating Strikes und Lightning Reflexes weg und nimmt Summon Hawk als zusätzliche Taste.
 
 ### Leveling-Build, 31/20/0
 
@@ -164,7 +164,7 @@ Survival verbraucht viel Mana, weil die Rotation viele Fähigkeiten hat. Resourc
 
 ## Mit oder ohne Begleiter
 
-Der Build nimmt Lone Wolf und spielt ohne Begleiter. In Dungeons und Raids ist das der meiste Schaden. In der offenen Welt ist ein Begleiter, der dir Monster vom Leib hält, oft mehr wert: Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings und behalte deinen Begleiter. Nutze **Stay** und **Move To**, um ihn aus Flächenschaden zu halten. Mehr über Begleiter steht im [Guide für den Beast Mastery Hunter](/de/classes/hunter/beast-mastery/).
+Der Weaving-Build nimmt Lone Wolf und spielt ohne Begleiter. In Dungeons und Raids ist das der meiste Schaden. In der offenen Welt ist ein Begleiter, der dir Monster vom Leib hält, oft mehr wert: Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings und behalte deinen Begleiter. Nutze **Stay** und **Move To**, um ihn aus Flächenschaden zu halten. Mehr über Begleiter steht im [Guide für den Beast Mastery Hunter](/de/classes/hunter/beast-mastery/).
 
 ## Verzauberungen und Verbrauchsgüter
 

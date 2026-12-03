@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-22",
+ "updated": "2026-12-02",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,16 +13,16 @@
    "slot": "Head",
    "items": [
     {
+     "name": "Living Crown",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Soulforge Crown",
+     "source": "Tier 0.5"
+    },
+    {
      "name": "Bad Hat",
      "source": "Reward from the quest Deadliest Catch"
-    },
-    {
-     "name": "Tribal War Feathers",
-     "source": "Gyth (Blackrock Spire)"
-    },
-    {
-     "name": "Insightful Hood",
-     "source": "Cho'Rush the Observer (Dire Maul)"
     }
    ]
   },
@@ -47,12 +47,12 @@
      "source": "PvP"
     },
     {
-     "name": "Royal Cap Spaulders",
-     "source": "Jandice Barov (Scholomance)"
+     "name": "Living Shoulders",
+     "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Mantle of the Scarlet Crusade",
-     "source": "Cannon Master Willey (Stratholme)"
+     "name": "Soulforge Epaulets",
+     "source": "Tier 0.5"
     }
    ]
   },
@@ -68,8 +68,8 @@
      "source": "Vendor"
     },
     {
-     "name": "Cloak of the Cosmos",
-     "source": "Immol'thar (Dire Maul)"
+     "name": "Caretaker's Cape",
+     "source": "Vendor"
     }
    ]
   },
@@ -85,8 +85,8 @@
      "source": "Baron Rivendare (Stratholme)"
     },
     {
-     "name": "Frostfang Mail Vest",
-     "source": "Tor'Rel (The Shaper's Terrace)"
+     "name": "Soulforge Embrace",
+     "source": "Tier 0.5"
     }
    ]
   },
@@ -111,12 +111,12 @@
      "source": "PvP"
     },
     {
-     "name": "Harmonious Gauntlets",
-     "source": "King Gordok (Dire Maul)"
+     "name": "Soulforge Fists",
+     "source": "Tier 0.5"
     },
     {
-     "name": "Gilded Gauntlets",
-     "source": "Mother Smolderweb (Blackrock Spire)"
+     "name": "Harmonious Gauntlets",
+     "source": "King Gordok (Dire Maul)"
     }
    ]
   },
@@ -124,16 +124,16 @@
    "slot": "Waist",
    "items": [
     {
+     "name": "Sash of Mercy",
+     "source": "World drop"
+    },
+    {
      "name": "Whipvine Cord",
      "source": "Alzzin the Wildshaper (Dire Maul)"
     },
     {
      "name": "Eyestalk Cord",
      "source": "Immol'thar (Dire Maul)"
-    },
-    {
-     "name": "Belt of the Ordained",
-     "source": "Zone Drop (Scholomance)"
     }
    ]
   },
@@ -141,16 +141,16 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Martyr's Legplates",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
      "name": "Padre's Trousers",
      "source": "Illyanna Ravenoak (Dire Maul)"
     },
     {
      "name": "Ghoul Skin Leggings",
      "source": "Scholomance"
-    },
-    {
-     "name": "Tanglemoss Leggings",
-     "source": "Tendris Warpwood (Dire Maul)"
     }
    ]
   },
@@ -162,12 +162,12 @@
      "source": "Stonespine (Stratholme)"
     },
     {
-     "name": "Boots of the Full Moon",
-     "source": "Captain Kromcrush (Dire Maul)"
+     "name": "Soulforge Treads",
+     "source": "Tier 0.5"
     },
     {
-     "name": "Ogreseer Tower Boots",
-     "source": "Spirestone Lord Magus (Blackrock Spire)"
+     "name": "Boots of the Full Moon",
+     "source": "Captain Kromcrush (Dire Maul)"
     }
    ]
   },
@@ -205,8 +205,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Dormant Heart of the Mountain",
-     "source": "Crafted with Enchanting"
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
     }
    ]
   },
@@ -214,12 +218,16 @@
    "slot": "Trinket 2",
    "items": [
     {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest The Light and How To Swing It"
+    },
+    {
      "name": "Second Wind",
      "source": "Golem Lord Argelmach (Blackrock Depths)"
     },
     {
-     "name": "Dormant Heart of the Mountain",
-     "source": "Crafted with Enchanting"
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
     }
    ]
   },
@@ -229,14 +237,6 @@
     {
      "name": "Masterwork Crimson Hammer",
      "source": "Crimson Hammersmith (Stratholme)"
-    },
-    {
-     "name": "Hammer of the Grand Crusader",
-     "source": "Grand Crusader Dathrohan (Stratholme)"
-    },
-    {
-     "name": "Hammer of Divine Might",
-     "source": "Kormok (Scholomance)"
     }
    ]
   },
@@ -252,8 +252,21 @@
      "source": "King Gordok (Dire Maul)"
     },
     {
-     "name": "Rattlecage Buckler",
-     "source": "Rattlegore (Scholomance)"
+     "name": "Backroom Bulwark",
+     "source": "Phalanx (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Hammer of the Grand Crusader",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    },
+    {
+     "name": "Hammer of Divine Might",
+     "source": "Kormok (Scholomance)"
     }
    ]
   },

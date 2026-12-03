@@ -1,9 +1,9 @@
 ---
 title: "Survival Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Survival Hunter: build voor level 60 en melee weaving"
-description: "De Survival Hunter in WoW Forever: de build 5/13/33 voor level 60 met Lone Wolf en Strider Kick, melee weaving, de rotatie, mana met Resourcefulness, stats en races."
+description: "De Survival Hunter in WoW Forever: de melee- en weavingbuild voor level 60 met Lone Wolf en Strider Kick, de rotatie, mana met Resourcefulness, stats en races."
 short: "Survival Hunter"
-updated: 2026-12-02
+updated: 2026-12-03
 lang: nl
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Wat doet Strider Kick?"
     a: "Het is een nieuw Survival-talent: een schop die 100% van je melee-wapenschade doet en je 3 seconden 30% bewegingssnelheid geeft. Het is het hulpmiddel dat melee weaving laat werken."
   - q: "Speelt Survival met een pet?"
-    a: "De build voor level 60 neemt Lone Wolf, dus je speelt zonder pet voor 20% meer schade. Ruil Lone Wolf voor een punt in Efficiency of Improved Stings als je je pet wilt houden, bijvoorbeeld tijdens het questen."
+    a: "De weavingbuild neemt Lone Wolf, dus je speelt zonder pet voor 20% meer schade. De meleebuild houdt een pet en neemt Summon Hawk. Ruil Lone Wolf voor een punt in Efficiency of Improved Stings als je je pet wilt houden, bijvoorbeeld tijdens het questen."
   - q: "Hoe houdt een Survival Hunter zijn mana op peil?"
     a: "Resourcefulness maakt traps en melee-abilities 60% goedkoper, en je critical strikes laten 30 seconden 50% van je manaregeneratie doorlopen terwijl je cast. Lethal Attacks en Savage Strikes geven je meer critical strikes, zodat het effect blijft staan."
   - q: "Welk ras is het beste voor een Survival Hunter?"
@@ -32,7 +32,7 @@ De Survival Hunter in WoW Forever vecht op afstand en in melee. Je weeft Raptor 
 | | |
 |---|---|
 | Rol | Ranged- en melee-schade, meestal zonder pet |
-| Build op level 60 | 5/13/33: Deadly Aspects, Marksmanship tot Lone Wolf, en Survival tot Lacerating Strikes |
+| Build op level 60 | 16/10/25 in melee, of 0/20/31 voor melee weaving met Lone Wolf en Lacerating Strikes |
 | Belangrijkste talenten | Improved Tracking, Savage Strikes, Clever Traps, Predator's Edge, Resourcefulness, Expose Prey, Strider Kick, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a>, Lethal Attacks, Careful Aim, Lone Wolf |
 | Sterk in | Heel hoge schade als je hem goed speelt, sterk op afstand en in melee |
 | Zwak in | Een veeleisende rotatie die van je positie afhangt |
@@ -80,7 +80,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-De weavingbuild wisselt melee- en afstandsaanvallen af en neemt Marksmanship in plaats van Beast Mastery (0/20/31). [Open hem in de talentcalculator](/nl/talents/hunter/?t=-00530501114-500230230050220151).
+De weavingbuild wisselt melee- en afstandsaanvallen af en neemt Marksmanship in plaats van Beast Mastery (0/20/31). [Open hem in de talentcalculator](/nl/talents/hunter/?t=-00530501114-500230230050220151). Je weeft met een tweehandig wapen, dus Lacerating Strikes loont hier: Mongoose Bite slaat harder met een groot wapen. De meleebuild slaat Lacerating Strikes en Lightning Reflexes over en neemt Summon Hawk als extra knop.
 
 ### Levelbuild, 31/20/0
 
@@ -164,7 +164,7 @@ Survival gebruikt veel mana, want de rotatie heeft veel abilities. Resourcefulne
 
 ## Met of zonder pet
 
-De build neemt Lone Wolf en speelt zonder pet. In dungeons en raids is dat de meeste schade. In de open wereld is een pet die monsters van je weghoudt vaak meer waard: ruil Lone Wolf voor een punt in Efficiency of Improved Stings en hou je pet. Gebruik **Stay** en **Move To** om hem uit area-schade te houden. Meer over pets staat in de [gids voor de Beast Mastery Hunter](/nl/classes/hunter/beast-mastery/).
+De weavingbuild neemt Lone Wolf en speelt zonder pet. In dungeons en raids is dat de meeste schade. In de open wereld is een pet die monsters van je weghoudt vaak meer waard: ruil Lone Wolf voor een punt in Efficiency of Improved Stings en hou je pet. Gebruik **Stay** en **Move To** om hem uit area-schade te houden. Meer over pets staat in de [gids voor de Beast Mastery Hunter](/nl/classes/hunter/beast-mastery/).
 
 ## Enchants en consumables
 

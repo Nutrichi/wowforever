@@ -3,7 +3,7 @@ title: "Shadowfang Keep"
 metaTitle: "Shadowfang Keep in WoW Forever: Beute, Bosse und Drops"
 description: "Alle Beute in Shadowfang Keep in WoW Forever: die Drops aller acht Bosse von Rethilgore bis Archmage Arugal, die Fel Steed Saddlebags, die Beute des Trashs und die Belohnungen der Quests."
 short: "Shadowfang Keep"
-updated: 2026-11-13
+updated: 2026-12-03
 lang: de
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Wo ist der Eingang von Shadowfang Keep?"
     a: "In Silverpine Forest, in den Bergen direkt nördlich von Pyrewood Village, bei /way 44.5 68.0."
   - q: "Hat Shadowfang Keep Quests für die Alliance?"
-    a: "Nur für Paladins: The Test of Righteousness. Drei Quests sind für die Horde, und The Orb of Soran'ruk ist eine Warlock-Quest für beide Fraktionen."
+    a: "Nur für Paladins: The Test of Righteousness. Drei Quests sind für die Horde, Paladins der Horde haben A Moon-Kissed Blade, und The Orb of Soran'ruk ist eine Warlock-Quest für beide Fraktionen."
   - q: "Hat sich die Beute von Shadowfang Keep in WoW Forever geändert?"
     a: "Ja. Fast jede Bossbeute ist jetzt blau. Einige bekamen einen Effekt, etwa Baron's Scepter, das die Gruppe heilt, und Silverlaine's Family Seal, das dich in Tirisfal Glades und Silverpine Forest schneller macht."
 sources:

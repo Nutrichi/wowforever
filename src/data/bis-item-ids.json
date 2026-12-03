@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18471,
+      "id": 18472,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -35439,6 +35439,84 @@
       "id": 10548,
       "icon": "inv_misc_spyglass_02",
       "quality": 1
+    },
+    "Raider Gloves": {
+      "kind": "item",
+      "id": 272099,
+      "icon": "inv_gauntlets_27",
+      "quality": 4
+    },
+    "Gordok's Gloves": {
+      "kind": "item",
+      "id": 18368,
+      "icon": "inv_gauntlets_01",
+      "quality": 3
+    },
+    "Beaststalker's Pants": {
+      "kind": "item",
+      "id": 16678,
+      "icon": "inv_pants_03",
+      "quality": 3
+    },
+    "Eagle's Head Signet": {
+      "kind": "item",
+      "id": 260217,
+      "icon": "inv_jewelry_ring_zulgurub_01",
+      "quality": 3
+    },
+    "Arcanite Reaper": {
+      "kind": "item",
+      "id": 12784,
+      "icon": "inv_axe_09",
+      "quality": 3
+    },
+    "Heartseeking Crossbow": {
+      "kind": "item",
+      "id": 13040,
+      "icon": "inv_weapon_crossbow_04",
+      "quality": 3
+    },
+    "Soulforge Crown": {
+      "kind": "item",
+      "id": 226981,
+      "icon": "inv_helmet_08",
+      "quality": 4
+    },
+    "Soulforge Epaulets": {
+      "kind": "item",
+      "id": 226979,
+      "icon": "inv_shoulder_10",
+      "quality": 3
+    },
+    "Caretaker's Cape": {
+      "kind": "item",
+      "id": 19530,
+      "icon": "inv_misc_cape_13",
+      "quality": 3
+    },
+    "Soulforge Embrace": {
+      "kind": "item",
+      "id": 226984,
+      "icon": "inv_chest_plate03",
+      "quality": 4
+    },
+    "Soulforge Fists": {
+      "kind": "item",
+      "id": 226982,
+      "icon": "inv_gauntlets_19",
+      "quality": 4
+    },
+    "Soulforge Treads": {
+      "kind": "item",
+      "id": 226983,
+      "icon": "inv_boots_plate_03",
+      "quality": 4
+    },
+    "Backroom Bulwark": {
+      "kind": "item",
+      "id": 276879,
+      "icon": "inv_shield_07",
+      "quality": 3
     }
   }
 }
