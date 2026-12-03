@@ -44,5 +44,6 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 ## Altre mascotte dalla stessa fonte
 
 - [Musical Gustjumper](/it/guides/pets/musical-gustjumper/)
+- [Wild Chicken](/it/guides/pets/wild-chicken/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

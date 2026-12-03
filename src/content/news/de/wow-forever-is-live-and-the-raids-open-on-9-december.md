@@ -24,7 +24,7 @@ World of Warcraft: Forever ist live. Die Realms öffneten am 4. November um 15:0
 
 ## Als Nächstes: die Raids am 9. Dezember
 
-Am 9. Dezember öffnen Barrow Deeps für 10 Spieler, Hyjal Summit für 20 und Onyxia's Lair für 40, siehe [die drei Raids vom 9. Dezember](/de/news/blizzard-details-the-three-raids-of-9-december/). Die Uhrzeit hat Blizzard noch nicht genannt. Für Onyxia brauchst du die [Attunement-Questreihe](/de/news/onyxias-lair-keeps-its-attunement-quest-chain/), und die [Tier-Teile brauchen eine Questreihe](/de/news/tier-pieces-need-a-quest-chain-with-group-steps/) mit Gruppenschritten. Hardcore folgt später in diesem Winter.
+Am 9. Dezember öffnen Barrow Deeps für 10 Spieler, Hyjal Summit für 20 und Onyxia's Lair für 40, siehe [die drei Raids vom 9. Dezember](/de/news/blizzard-details-the-three-raids-of-9-december/). Sie öffnen um 15:00 Uhr PST, 00:00 Uhr belgischer Zeit am 10. Dezember, siehe [die Uhrzeit pro Region](/de/news/the-raids-open-at-15-00-pst-on-9-december/). Für Onyxia brauchst du die [Attunement-Questreihe](/de/news/onyxias-lair-keeps-its-attunement-quest-chain/), und die [Tier-Teile brauchen eine Questreihe](/de/news/tier-pieces-need-a-quest-chain-with-group-steps/) mit Gruppenschritten. Hardcore folgt später in diesem Winter.
 
 ## Guides für die ersten Tage
 

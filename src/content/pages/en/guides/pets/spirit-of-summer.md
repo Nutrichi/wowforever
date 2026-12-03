@@ -42,6 +42,7 @@ The game data marks the pet as account-wide: learned once, it would be there for
 ## More pets from the same source
 
 - [Excitable Slime](/guides/pets/excitable-slime/)
+- [Frosty Lashling](/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/guides/pets/mechanical-chicken/)
 - [Poley](/guides/pets/poley/)
 - [Sprite Darter Hatchling](/guides/pets/sprite-darter-hatchling/)

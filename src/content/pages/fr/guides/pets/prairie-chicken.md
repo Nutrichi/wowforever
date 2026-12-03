@@ -44,5 +44,6 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 ## Autres mascottes de même source
 
 - [Musical Gustjumper](/fr/guides/pets/musical-gustjumper/)
+- [Wild Chicken](/fr/guides/pets/wild-chicken/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

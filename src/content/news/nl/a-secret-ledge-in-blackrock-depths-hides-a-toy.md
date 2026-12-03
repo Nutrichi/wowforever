@@ -35,6 +35,10 @@ Het vraagt wat parkour. Neem je tijd voor de sprongen, want wie misspringt, valt
 4. Loop naar het einde van het platform, nog altijd tegen de muur, en duw hard in de rotshoek.
 5. Draai je linkerschouder naar de muur en loop er voorzichtig langs tot je in de open hoek valt. Laat je zakken op het rotsuitsteeksel eronder. Dat is de richel.
 
+## Wees snel
+
+De dwerg is de Rugged Traveler, en hij geeft de quest Ever After vanaf level 48. Hij verdwijnt ongeveer 5 minuten nadat het eerste lid van je groep de dungeon binnengaat. Te laat? Reset de dungeon en probeer opnieuw.
+
 ## Een kortere weg naar Lord Incendius
 
 Op de richel staat ook een deur. Die brengt je naar een richel recht boven de cirkel van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9017">Lord Incendius</a>. Terug kan niet, dus neem hem alleen als je daar wilt zijn. Volg de richel tot het einde en spring voorzichtig op de brug eronder.

@@ -3,7 +3,7 @@ title: "Les biomes de WoW Forever : biomes, objets et zones"
 metaTitle: "Biomes de WoW Forever : les 10 biomes, leurs objets et chaque zone"
 description: "Ce que sont les biomes dans WoW Forever, quels bijoux et autres objets se renforcent dans quel biome, et le biome de chaque zone, donjon, raid et champ de bataille."
 short: "Biomes"
-updated: 2026-12-01
+updated: 2026-12-03
 lang: fr
 manual: true
 faq:
@@ -46,7 +46,7 @@ World of Warcraft: Forever donne à chaque zone, donjon, raid et champ de batail
 | **Mountainous** | 26 | 1 | Redridge Mountains, Loch Modan, Stonetalon Mountains |
 | **Haunted** | 27 | 3 | Duskwood, Tirisfal Glades, Scholomance |
 | **Cavernous or Underground** | 17 | 1 | The Deadmines, Ironforge, Molten Core |
-| **Stronghold or City** | 46 | 1 | Stormwind City, Orgrimmar, Booty Bay |
+| **Stronghold or City** | 46 | 2 | Stormwind City, Orgrimmar, Booty Bay |
 | **Volcanic** | Aucun lieu connu | 1 | Aucun lieu connu |
 
 ## Biomes et BiS
@@ -55,7 +55,7 @@ Les biomes et les types de créatures ont été ajoutés pour s’éloigner d’
 
 ## Objets par biome
 
-L’effet partout et l’effet renforcé dans le biome, tels que connus le 1er décembre 2026. Les objets en deux versions ont deux niveaux d’objet.
+L’effet partout et l’effet renforcé dans le biome, tels que connus le 3 décembre 2026. Les objets en deux versions ont deux niveaux d’objet.
 
 ### Forest and Grassland
 
@@ -132,6 +132,7 @@ L’effet partout et l’effet renforcé dans le biome, tels que connus le 1er d
 | Objet | Emplacement | Partout | Dans le biome |
 |---|---|---|---|
 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279863"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Black Horn Necklace</a> | Cou | +11 soins, +4 dégâts des sorts | Doublé |
+| <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19287"><img class="wf-wh__icon" src="/wh/inv_misc_ticket_tarot_heroism_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darkmoon Card: Heroism</a> | Bijou | Te soigne parfois de 158 à 238 quand tu touches en mêlée | Deux fois plus souvent |
 
 ### Volcanic
 

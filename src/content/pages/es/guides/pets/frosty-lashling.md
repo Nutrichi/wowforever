@@ -3,17 +3,19 @@ title: "Frosty Lashling: cómo conseguir la mascota en WoW Forever"
 metaTitle: "Cómo conseguir Frosty Lashling en WoW Forever"
 description: "Frosty Lashling es una mascota de compañía nueva en World of Warcraft: Forever."
 short: "Frosty Lashling"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: es
 manual: true
 faq:
   - q: "¿Cómo se consigue Frosty Lashling en WoW Forever?"
-    a: "Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren."
+    a: "Sale de un Regurgitated Seed Pod, la recompensa de la misión repetible Feeding Time! en [Blackmaw Hold](/es/guides/dungeons/blackmaw-hold/). Cerca del final de la mazmorra llevas Fel-Tainted Flesh de los sátiros Legashi al Flesh-Eating Lasher."
   - q: "¿Es Frosty Lashling nueva en WoW Forever?"
     a: "Sí. Frosty Lashling es nueva en WoW Forever y no estaba en Classic."
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/item=249895"
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/item=249900"
 ---
 Frosty Lashling es una mascota de compañía nueva en World of Warcraft: Forever. La aprendes con <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249895"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frosty Lashling Bud</a>.
 
@@ -26,13 +28,14 @@ Frosty Lashling es una mascota de compañía nueva en World of Warcraft: Forever
 | | |
 |---|---|
 | Objeto | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249895"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frosty Lashling Bud</a> |
-| Origen | Aún no se sabe |
+| Origen | Misión: Feeding Time! |
+| Dónde | Blackmaw Hold |
 | Nueva en Forever | sí |
 | Para toda la cuenta | sí, según los datos del juego |
 
 ## Cómo conseguirla
 
-Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren.
+Sale de un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a>, la recompensa de la misión repetible <a href="https://www.wowhead.com/forever/quest=92067">Feeding Time!</a> en [Blackmaw Hold](/es/guides/dungeons/blackmaw-hold/). Cerca del final de la mazmorra llevas Fel-Tainted Flesh de los sátiros Legashi al Flesh-Eating Lasher. La vaina suele traer hierbas; el Frosty Lashling Bud es raro, en 7 de las primeras 1026 vainas. El Wilted Lashling Bud sale mucho más a menudo de la misma vaina.
 
 ## Conviene saber
 
@@ -40,13 +43,12 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 
 ## Más mascotas del mismo origen
 
-- [Albino Snapjaw](/es/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/es/guides/pets/azure-whelpling/)
-- [Azurky](/es/guides/pets/azurky/)
-- [Baby Shark](/es/guides/pets/baby-shark/)
-- [Blossoming Ancient](/es/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/es/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/es/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/es/guides/pets/disgusting-oozeling/)
+- [Excitable Slime](/es/guides/pets/excitable-slime/)
+- [Mechanical Chicken](/es/guides/pets/mechanical-chicken/)
+- [Poley](/es/guides/pets/poley/)
+- [Spirit of Summer](/es/guides/pets/spirit-of-summer/)
+- [Sprite Darter Hatchling](/es/guides/pets/sprite-darter-hatchling/)
+- [Terky](/es/guides/pets/terky/)
+- [Weevil K. Neevil](/es/guides/pets/weevil-k-neevil/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

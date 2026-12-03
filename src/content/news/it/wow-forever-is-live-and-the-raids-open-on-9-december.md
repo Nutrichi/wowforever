@@ -24,7 +24,7 @@ World of Warcraft: Forever è uscito. I reami hanno aperto il 4 novembre alle 15
 
 ## Prossimo passo: le incursioni del 9 dicembre
 
-Il 9 dicembre aprono Barrow Deeps per 10 giocatori, Hyjal Summit per 20 e Onyxia's Lair per 40, vedi [le tre incursioni del 9 dicembre](/it/news/blizzard-details-the-three-raids-of-9-december/). Blizzard non ha ancora indicato l’ora. Per Onyxia serve la [catena di missioni di accesso](/it/news/onyxias-lair-keeps-its-attunement-quest-chain/), e i [pezzi del tier richiedono una catena di missioni](/it/news/tier-pieces-need-a-quest-chain-with-group-steps/) con passaggi di gruppo. L’Hardcore arriva più avanti quest’inverno.
+Il 9 dicembre aprono Barrow Deeps per 10 giocatori, Hyjal Summit per 20 e Onyxia's Lair per 40, vedi [le tre incursioni del 9 dicembre](/it/news/blizzard-details-the-three-raids-of-9-december/). Aprono alle 15:00 PST, le 00:00 ora belga del 10 dicembre, vedi [l’ora per regione](/it/news/the-raids-open-at-15-00-pst-on-9-december/). Per Onyxia serve la [catena di missioni di accesso](/it/news/onyxias-lair-keeps-its-attunement-quest-chain/), e i [pezzi del tier richiedono una catena di missioni](/it/news/tier-pieces-need-a-quest-chain-with-group-steps/) con passaggi di gruppo. L’Hardcore arriva più avanti quest’inverno.
 
 ## Guide per i primi giorni
 

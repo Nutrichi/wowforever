@@ -1,6 +1,6 @@
 ---
 title: "Shadowfang Keep"
-metaTitle: "Les quêtes de Shadowfang Keep dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes de Shadowfang Keep dans WoW Forever : départ et récompenses"
 description: "Les six quêtes de Shadowfang Keep dans WoW Forever : les trois quêtes de la Horde au Sepulcher et à l’Undercity, et les quêtes de classe des Paladins et des Warlocks."
 short: "Quêtes"
 updated: 2026-12-03

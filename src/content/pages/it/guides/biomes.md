@@ -3,7 +3,7 @@ title: "Biomi in WoW Forever: ogni bioma, oggetto e zona"
 metaTitle: "Biomi di WoW Forever: i 10 biomi, i loro oggetti e ogni zona"
 description: "Cosa sono i biomi in WoW Forever, quali monili e altri oggetti si rafforzano in quale bioma, e il bioma di ogni zona, dungeon, raid e campo di battaglia."
 short: "Biomi"
-updated: 2026-12-01
+updated: 2026-12-03
 lang: it
 manual: true
 faq:
@@ -46,7 +46,7 @@ World of Warcraft: Forever dà a ogni zona, dungeon, raid e campo di battaglia u
 | **Mountainous** | 26 | 1 | Redridge Mountains, Loch Modan, Stonetalon Mountains |
 | **Haunted** | 27 | 3 | Duskwood, Tirisfal Glades, Scholomance |
 | **Cavernous or Underground** | 17 | 1 | The Deadmines, Ironforge, Molten Core |
-| **Stronghold or City** | 46 | 1 | Stormwind City, Orgrimmar, Booty Bay |
+| **Stronghold or City** | 46 | 2 | Stormwind City, Orgrimmar, Booty Bay |
 | **Volcanic** | Nessun luogo noto | 1 | Nessun luogo noto |
 
 ## Biomi e BiS
@@ -55,7 +55,7 @@ I biomi e i tipi di creatura sono stati aggiunti per allontanarsi da un’unica 
 
 ## Oggetti per bioma
 
-L’effetto ovunque e l’effetto più forte nel bioma, come noto al 1 dicembre 2026. Gli oggetti con due versioni hanno due livelli oggetto.
+L’effetto ovunque e l’effetto più forte nel bioma, come noto al 3 dicembre 2026. Gli oggetti con due versioni hanno due livelli oggetto.
 
 ### Forest and Grassland
 
@@ -132,6 +132,7 @@ L’effetto ovunque e l’effetto più forte nel bioma, come noto al 1 dicembre 
 | Oggetto | Slot | Ovunque | Nel bioma |
 |---|---|---|---|
 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279863"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Black Horn Necklace</a> | Collo | +11 cure, +4 danni magici | Raddoppiato |
+| <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19287"><img class="wf-wh__icon" src="/wh/inv_misc_ticket_tarot_heroism_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darkmoon Card: Heroism</a> | Monile | A volte ti cura da 158 a 238 quando colpisci in mischia | Due volte più spesso |
 
 ### Volcanic
 

@@ -35,6 +35,10 @@ Es braucht etwas Parkour. Lass dir bei den Sprüngen Zeit, denn wer danebensprin
 4. Lauf ans Ende der Plattform, weiter an der Mauer, und drück dich fest in die Felsecke.
 5. Dreh die linke Schulter zur Mauer und lauf vorsichtig an ihr entlang, bis du in die offene Ecke fällst. Lass dich auf den Felsvorsprung darunter fallen. Das ist der Vorsprung.
 
+## Sei schnell
+
+Der Zwerg ist der Rugged Traveler, und er gibt die Quest Ever After ab Level 48. Er verschwindet etwa 5 Minuten, nachdem das erste Mitglied deiner Gruppe den Dungeon betritt. Zu spät? Setz den Dungeon zurück und versuch es noch einmal.
+
 ## Eine Abkürzung zu Lord Incendius
 
 Auf dem Vorsprung gibt es auch eine Tür. Sie bringt dich auf einen Vorsprung direkt über dem Kreis von <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9017">Lord Incendius</a>. Zurück geht es nicht, also nimm sie nur, wenn du dorthin willst. Folg dem Vorsprung bis zum Ende und spring vorsichtig auf die Brücke darunter.

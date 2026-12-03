@@ -3,7 +3,7 @@ title: "Biome in WoW Forever: jedes Biom, Item und Gebiet"
 metaTitle: "WoW Forever Biome: alle 10 Biome, Biom-Items und jedes Gebiet"
 description: "Was Biome in WoW Forever sind, welche Schmuckstücke und anderen Items in welchem Biom stärker werden, und das Biom jedes Gebiets, Dungeons, Raids und Schlachtfelds."
 short: "Biome"
-updated: 2026-12-01
+updated: 2026-12-03
 lang: de
 manual: true
 faq:
@@ -46,7 +46,7 @@ World of Warcraft: Forever gibt jedem Gebiet, Dungeon, Raid und Schlachtfeld ein
 | **Mountainous** | 26 | 1 | Redridge Mountains, Loch Modan, Stonetalon Mountains |
 | **Haunted** | 27 | 3 | Duskwood, Tirisfal Glades, Scholomance |
 | **Cavernous or Underground** | 17 | 1 | The Deadmines, Ironforge, Molten Core |
-| **Stronghold or City** | 46 | 1 | Stormwind City, Orgrimmar, Booty Bay |
+| **Stronghold or City** | 46 | 2 | Stormwind City, Orgrimmar, Booty Bay |
 | **Volcanic** | Noch kein Ort bekannt | 1 | Noch kein Ort bekannt |
 
 ## Biome und BiS
@@ -55,7 +55,7 @@ Biome und Kreaturentypen kamen hinzu, um von einer festen Best-in-Slot-Liste weg
 
 ## Items pro Biom
 
-Die Wirkung überall und die stärkere Wirkung im Biom, Stand 1. Dezember 2026. Items mit zwei Versionen haben zwei Itemlevel.
+Die Wirkung überall und die stärkere Wirkung im Biom, Stand 3. Dezember 2026. Items mit zwei Versionen haben zwei Itemlevel.
 
 ### Forest and Grassland
 
@@ -132,6 +132,7 @@ Die Wirkung überall und die stärkere Wirkung im Biom, Stand 1. Dezember 2026. 
 | Item | Platz | Überall | Im Biom |
 |---|---|---|---|
 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279863"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Black Horn Necklace</a> | Hals | +11 Heilung, +4 Zauberschaden | Verdoppelt |
+| <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19287"><img class="wf-wh__icon" src="/wh/inv_misc_ticket_tarot_heroism_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darkmoon Card: Heroism</a> | Schmuckstück | Heilt dich manchmal um 158 bis 238, wenn du im Nahkampf triffst | Doppelt so oft |
 
 ### Volcanic
 

@@ -1,14 +1,14 @@
 ---
 title: "Wild Chicken: cómo conseguir la mascota en WoW Forever"
 metaTitle: "Cómo conseguir Wild Chicken en WoW Forever"
-description: "Wild Chicken es una mascota de compañía nueva en World of Warcraft: Forever."
+description: "Wild Chicken es una mascota de compañía nueva en World of Warcraft: Forever. El huevo es un objeto de Mount Hyjal y siempre contiene la mascota."
 short: "Wild Chicken"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: es
 manual: true
 faq:
   - q: "¿Cómo se consigue Wild Chicken en WoW Forever?"
-    a: "Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren."
+    a: "El huevo es un objeto de Mount Hyjal y siempre contiene la mascota. Según los jugadores, funciona como la misión del pollo en Westfall: busca los pollos en el rincón de Elderwild en Mount Hyjal y usa /chicken con uno hasta que se vuelva amistoso y ofrezca una misión. Dale de comer y pondrá el huevo."
   - q: "¿Es Wild Chicken nueva en WoW Forever?"
     a: "Sí. Wild Chicken es nueva en WoW Forever y no estaba en Classic."
 sources:
@@ -26,13 +26,14 @@ Wild Chicken es una mascota de compañía nueva en World of Warcraft: Forever. L
 | | |
 |---|---|
 | Objeto | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=274956"><img class="wf-wh__icon" src="/wh/inv_egg_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild Chicken Egg</a> |
-| Origen | Aún no se sabe |
+| Origen | En el mundo: Wild Chicken Egg |
+| Dónde | Mount Hyjal |
 | Nueva en Forever | sí |
 | Para toda la cuenta | sí, según los datos del juego |
 
 ## Cómo conseguirla
 
-Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren.
+El huevo es un objeto de Mount Hyjal y siempre contiene la mascota. Según los jugadores, funciona como la misión del pollo en Westfall: busca los pollos en el rincón de Elderwild en Mount Hyjal y usa /chicken con uno hasta que se vuelva amistoso y ofrezca una misión. Dale de comer y pondrá el huevo. Las bayas azules de la misión crecen en un arbusto al pie de un árbol, en una pequeña colina hacia /way 13.5 44.3; los arbustos rojos de alrededor no son los buenos. Aún no se ha confirmado cada paso, y quizá haga falta un personaje de nivel 60.
 
 ## Conviene saber
 
@@ -40,13 +41,7 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 
 ## Más mascotas del mismo origen
 
-- [Albino Snapjaw](/es/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/es/guides/pets/azure-whelpling/)
-- [Azurky](/es/guides/pets/azurky/)
-- [Baby Shark](/es/guides/pets/baby-shark/)
-- [Blossoming Ancient](/es/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/es/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/es/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/es/guides/pets/disgusting-oozeling/)
+- [Musical Gustjumper](/es/guides/pets/musical-gustjumper/)
+- [Prairie Chicken](/es/guides/pets/prairie-chicken/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

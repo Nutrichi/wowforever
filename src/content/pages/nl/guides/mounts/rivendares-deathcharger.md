@@ -1,14 +1,14 @@
 ---
 title: "Rivendare's Deathcharger: zo krijg je de mount in WoW Forever"
 metaTitle: "Zo krijg je de mount Rivendare's Deathcharger in WoW Forever"
-description: "Rivendare's Deathcharger is een mount uit Classic die terugkomt in World of Warcraft: Forever. Bron: Nog niet bekend."
+description: "Rivendare's Deathcharger is een mount uit Classic die terugkomt in World of Warcraft: Forever. Bron: Drop: Baron Rivendare."
 short: "Rivendare's Deathcharger"
 updated: 2026-10-09
 lang: "nl"
 manual: true
 faq:
   - q: "Hoe krijg je Rivendare's Deathcharger in WoW Forever?"
-    a: "De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden. Rijden vraagt Journeyman Riding."
+    a: "Hij valt bij Baron Rivendare in Stratholme. Hij valt bij ongeveer 0,01% van de kills. Rijden vraagt Journeyman Riding."
   - q: "Is Rivendare's Deathcharger nieuw in WoW Forever?"
     a: "Nee. Rivendare's Deathcharger zat al in Classic en komt terug in WoW Forever."
 sources:
@@ -27,7 +27,9 @@ Rivendare's Deathcharger is een mount uit Classic die terugkomt in World of Warc
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> |
-| Bron | Nog niet bekend |
+| Bron | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> |
+| Waar | Stratholme |
+| Dropkans | 0,01% |
 | Level | 60 |
 | Rijden | Journeyman Riding |
 | Snelheid | zeer snel |
@@ -36,7 +38,7 @@ Rivendare's Deathcharger is een mount uit Classic die terugkomt in World of Warc
 
 ## Zo krijg je hem
 
-De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden.
+Hij valt bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> in Stratholme. Hij valt bij ongeveer 0,01% van de kills.
 
 Rijden vraagt Journeyman Riding.
 

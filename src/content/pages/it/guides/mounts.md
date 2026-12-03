@@ -22,7 +22,7 @@ World of Warcraft: Forever ha 133 cavalcature nei suoi file: 41 nuove e 92 da Cl
 
 In WoW Forever l'oggetto insegna la cavalcatura: diventa un incantesimo, non occupa più spazio nelle borse e vale per ogni personaggio dell'account, secondo le descrizioni. La maggior parte delle cavalcature richiede ancora l'abilità di monta della propria razza, come Ram Riding o la nuova Galestrider Riding degli Skyborne. La prima cavalcatura è gratis: dal livello 40 una missione della tua razza, come Your First Horse, te ne fa scegliere una. Costi, istruttori e la cavalcatura gratis per razza sono nella [guida all’equitazione](/it/guides/riding/).
 
-L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Per 51 cavalcature i file contengono la cavalcatura, ma non si sa ancora da dove venga; hanno una sezione propria e verranno aggiornate appena cambierà.
+L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Per 50 cavalcature i file contengono la cavalcatura, ma non si sa ancora da dove venga; hanno una sezione propria e verranno aggiornate appena cambierà.
 
 ## Nuove in WoW Forever
 
@@ -80,6 +80,7 @@ L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Pe
 | [Red Qiraji Battle Tank](/it/guides/mounts/red-qiraji-battle-tank/ "wh:item=21321:q3:inv_misc_qirajicrystal_02") | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=234814">Qiraji Warlord</a> (e altri 14) | Ahn'Qiraj |
 | [Red Skeletal Horse](/it/guides/mounts/red-skeletal-horse/ "wh:item=13331:q3:ability_mount_undeadhorse") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4731">Zachariah Post</a>, 20 d'oro | Tirisfal Glades |
 | [Red Skeletal Warhorse](/it/guides/mounts/red-skeletal-warhorse/ "wh:item=18248:q4:ability_mount_undeadhorse") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12796">Raider Bork</a>, 100 d'oro | Alterac Valley, Arathi Basin e Warsong Gulch |
+| [Rivendare's Deathcharger](/it/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> | Stratholme |
 | [Spotted Frostsaber](/it/guides/mounts/spotted-frostsaber/ "wh:item=8632:q3:ability_mount_whitetiger") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 d'oro | Darnassus |
 | [Stormpike Battle Charger](/it/guides/mounts/stormpike-battle-charger/ "wh:item=19030:q4:ability_mount_mountainram") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13216">Gaelden Hammersmith</a>, 800 d'oro | Alterac Mountains e Alterac Valley |
 | [Striped Frostsaber](/it/guides/mounts/striped-frostsaber/ "wh:item=8631:q3:ability_mount_whitetiger") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 d'oro | Darnassus |
@@ -159,7 +160,6 @@ L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Pe
 | [Regal Galestrider](/it/guides/mounts/regal-galestrider/ "wh:item=269682:q3:inv_craneskybornemount_c60_gray") | Non ancora noto |  |
 | [Riding Kodo](/it/guides/mounts/riding-kodo/ "wh:item=14062:q1:ability_mount_undeadhorse") | Non ancora noto |  |
 | [Riding Turtle](/it/guides/mounts/riding-turtle/ "wh:item=23720:q1:ability_hunter_pet_turtle") | Non ancora noto |  |
-| [Rivendare's Deathcharger](/it/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Non ancora noto |  |
 | [Skeletal Horse](/it/guides/mounts/skeletal-horse/ "wh:item=8583:q1:ability_mount_undeadhorse") | Non ancora noto |  |
 | [Spectral Bear](/it/guides/mounts/spectral-bear/ "wh:item=277718:q4:inv_bearmountblizzard") | Non ancora noto |  |
 | [Spectral Wolf Pack](/it/guides/mounts/spectral-wolf-pack/ "wh:item=286756:q4:8408196") | Non ancora noto |  |

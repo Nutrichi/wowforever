@@ -1,14 +1,14 @@
 ---
 title: "Rivendare's Deathcharger: so bekommst du das Reittier in WoW Forever"
 metaTitle: "So bekommst du das Reittier Rivendare's Deathcharger in WoW Forever"
-description: "Rivendare's Deathcharger ist ein Reittier aus Classic, das in World of Warcraft: Forever zurückkehrt. Quelle: Noch nicht bekannt."
+description: "Rivendare's Deathcharger ist ein Reittier aus Classic, das in World of Warcraft: Forever zurückkehrt. Quelle: Beute: Baron Rivendare."
 short: "Rivendare's Deathcharger"
 updated: 2026-10-09
 lang: "de"
 manual: true
 faq:
   - q: "Wie bekommt man Rivendare's Deathcharger in WoW Forever?"
-    a: "Die Spieldateien von WoW Forever enthalten dieses Reittier, aber woher es stammt, ist noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler es finden. Zum Reiten braucht es Journeyman Riding."
+    a: "Es droppt bei Baron Rivendare in Stratholme. Es droppt bei etwa 0,01 % der Kills. Zum Reiten braucht es Journeyman Riding."
   - q: "Ist Rivendare's Deathcharger neu in WoW Forever?"
     a: "Nein. Rivendare's Deathcharger gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -27,7 +27,9 @@ Rivendare's Deathcharger ist ein Reittier aus Classic, das in World of Warcraft:
 | | |
 |---|---|
 | Gegenstand | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> |
-| Quelle | Noch nicht bekannt |
+| Quelle | Beute: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> |
+| Wo | Stratholme |
+| Dropchance | 0,01 % |
 | Stufe | 60 |
 | Reiten | Journeyman Riding |
 | Tempo | sehr schnell |
@@ -36,7 +38,7 @@ Rivendare's Deathcharger ist ein Reittier aus Classic, das in World of Warcraft:
 
 ## So bekommst du es
 
-Die Spieldateien von WoW Forever enthalten dieses Reittier, aber woher es stammt, ist noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler es finden.
+Es droppt bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> in Stratholme. Es droppt bei etwa 0,01 % der Kills.
 
 Zum Reiten braucht es Journeyman Riding.
 

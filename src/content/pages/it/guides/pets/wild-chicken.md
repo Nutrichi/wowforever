@@ -1,14 +1,14 @@
 ---
 title: "Wild Chicken: come ottenere la mascotte in WoW Forever"
 metaTitle: "Come ottenere Wild Chicken in WoW Forever"
-description: "Wild Chicken è una mascotte da compagnia nuova in World of Warcraft: Forever."
+description: "Wild Chicken è una mascotte da compagnia nuova in World of Warcraft: Forever. L'uovo è un oggetto di Mount Hyjal e contiene sempre la mascotte."
 short: "Wild Chicken"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: it
 manual: true
 faq:
   - q: "Come si ottiene Wild Chicken in WoW Forever?"
-    a: "I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno."
+    a: "L'uovo è un oggetto di Mount Hyjal e contiene sempre la mascotte. Secondo i giocatori funziona come la missione del pollo a Westfall: trova i polli nell'angolo di Elderwild a Mount Hyjal e usa /chicken su uno finché non diventa amichevole e offre una missione. Dagli da mangiare e deporrà l'uovo."
   - q: "Wild Chicken è nuova in WoW Forever?"
     a: "Sì. Wild Chicken è nuova in WoW Forever e non c'era in Classic."
 sources:
@@ -26,13 +26,14 @@ Wild Chicken è una mascotte da compagnia nuova in World of Warcraft: Forever. L
 | | |
 |---|---|
 | Oggetto | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=274956"><img class="wf-wh__icon" src="/wh/inv_egg_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild Chicken Egg</a> |
-| Fonte | Non ancora noto |
+| Fonte | Nel mondo: Wild Chicken Egg |
+| Dove | Mount Hyjal |
 | Nuova in Forever | sì |
 | Per tutto l'account | sì, secondo i dati del gioco |
 
 ## Come ottenerla
 
-I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.
+L'uovo è un oggetto di Mount Hyjal e contiene sempre la mascotte. Secondo i giocatori funziona come la missione del pollo a Westfall: trova i polli nell'angolo di Elderwild a Mount Hyjal e usa /chicken su uno finché non diventa amichevole e offre una missione. Dagli da mangiare e deporrà l'uovo. Le bacche blu per la missione crescono su un cespuglio ai piedi di un albero, su una collinetta verso /way 13.5 44.3; i cespugli rossi lì intorno non sono quelli giusti. Non ogni passaggio è ancora confermato, e forse serve un personaggio di livello 60.
 
 ## Da sapere
 
@@ -40,13 +41,7 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 
 ## Altre mascotte dalla stessa fonte
 
-- [Albino Snapjaw](/it/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/it/guides/pets/azure-whelpling/)
-- [Azurky](/it/guides/pets/azurky/)
-- [Baby Shark](/it/guides/pets/baby-shark/)
-- [Blossoming Ancient](/it/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/it/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/it/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/it/guides/pets/disgusting-oozeling/)
+- [Musical Gustjumper](/it/guides/pets/musical-gustjumper/)
+- [Prairie Chicken](/it/guides/pets/prairie-chicken/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

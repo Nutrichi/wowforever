@@ -3,7 +3,7 @@ title: "Biomas en WoW Forever: cada bioma, objeto y zona"
 metaTitle: "Biomas de WoW Forever: los 10 biomas, sus objetos y cada zona"
 description: "Qué son los biomas en WoW Forever, qué abalorios y otros objetos se refuerzan en cada bioma, y el bioma de cada zona, mazmorra, banda y campo de batalla."
 short: "Biomas"
-updated: 2026-12-01
+updated: 2026-12-03
 lang: es
 manual: true
 faq:
@@ -46,7 +46,7 @@ World of Warcraft: Forever da a cada zona, mazmorra, banda y campo de batalla un
 | **Mountainous** | 26 | 1 | Redridge Mountains, Loch Modan, Stonetalon Mountains |
 | **Haunted** | 27 | 3 | Duskwood, Tirisfal Glades, Scholomance |
 | **Cavernous or Underground** | 17 | 1 | The Deadmines, Ironforge, Molten Core |
-| **Stronghold or City** | 46 | 1 | Stormwind City, Orgrimmar, Booty Bay |
+| **Stronghold or City** | 46 | 2 | Stormwind City, Orgrimmar, Booty Bay |
 | **Volcanic** | Aún sin lugar conocido | 1 | Aún sin lugar conocido |
 
 ## Biomas y BiS
@@ -55,7 +55,7 @@ Los biomas y los tipos de criatura se añadieron para alejarse de una única lis
 
 ## Objetos por bioma
 
-El efecto en todas partes y el efecto reforzado en el bioma, según lo conocido el 1 de diciembre de 2026. Los objetos con dos versiones tienen dos niveles de objeto.
+El efecto en todas partes y el efecto reforzado en el bioma, según lo conocido el 3 de diciembre de 2026. Los objetos con dos versiones tienen dos niveles de objeto.
 
 ### Forest and Grassland
 
@@ -132,6 +132,7 @@ El efecto en todas partes y el efecto reforzado en el bioma, según lo conocido 
 | Objeto | Hueco | En todas partes | En el bioma |
 |---|---|---|---|
 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279863"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Black Horn Necklace</a> | Cuello | +11 sanación, +4 daño de hechizos | Duplicado |
+| <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19287"><img class="wf-wh__icon" src="/wh/inv_misc_ticket_tarot_heroism_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darkmoon Card: Heroism</a> | Abalorio | A veces te sana de 158 a 238 al golpear cuerpo a cuerpo | El doble de a menudo |
 
 ### Volcanic
 

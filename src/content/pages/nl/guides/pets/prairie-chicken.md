@@ -44,5 +44,6 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 ## Meer pets uit dezelfde bron
 
 - [Musical Gustjumper](/nl/guides/pets/musical-gustjumper/)
+- [Wild Chicken](/nl/guides/pets/wild-chicken/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

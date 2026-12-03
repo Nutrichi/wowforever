@@ -41,6 +41,7 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 ## Autres mascottes de même source
 
 - [Excitable Slime](/fr/guides/pets/excitable-slime/)
+- [Frosty Lashling](/fr/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/fr/guides/pets/mechanical-chicken/)
 - [Spirit of Summer](/fr/guides/pets/spirit-of-summer/)
 - [Sprite Darter Hatchling](/fr/guides/pets/sprite-darter-hatchling/)

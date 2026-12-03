@@ -1,14 +1,14 @@
 ---
 title: "Wild Chicken: so bekommst du das Haustier in WoW Forever"
 metaTitle: "So bekommst du Wild Chicken in WoW Forever"
-description: "Wild Chicken ist ein Haustier, das neu in World of Warcraft: Forever ist."
+description: "Wild Chicken ist ein Haustier, das neu in World of Warcraft: Forever ist. Das Ei ist ein Objekt in Mount Hyjal, und darin steckt immer das Haustier."
 short: "Wild Chicken"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Wild Chicken in WoW Forever?"
-    a: "Die Spieldateien von WoW Forever enthalten dieses Haustier, aber woher es kommt, ist noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler es finden."
+    a: "Das Ei ist ein Objekt in Mount Hyjal, und darin steckt immer das Haustier. Laut Spielern funktioniert es wie die Hühnerquest in Westfall: Such die Hühner in der Ecke von Elderwild in Mount Hyjal und benutz /chicken bei einem, bis es freundlich wird und eine Quest anbietet."
   - q: "Ist Wild Chicken neu in WoW Forever?"
     a: "Ja. Wild Chicken ist neu in WoW Forever und gab es in Classic nicht."
 sources:
@@ -26,13 +26,14 @@ Wild Chicken ist ein Haustier, das neu in World of Warcraft: Forever ist. Du ler
 | | |
 |---|---|
 | Gegenstand | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=274956"><img class="wf-wh__icon" src="/wh/inv_egg_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild Chicken Egg</a> |
-| Quelle | Noch nicht bekannt |
+| Quelle | In der Welt: Wild Chicken Egg |
+| Wo | Mount Hyjal |
 | Neu in Forever | ja |
 | Accountweit | ja, laut Spieldaten |
 
 ## So bekommst du es
 
-Die Spieldateien von WoW Forever enthalten dieses Haustier, aber woher es kommt, ist noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler es finden.
+Das Ei ist ein Objekt in Mount Hyjal, und darin steckt immer das Haustier. Laut Spielern funktioniert es wie die Hühnerquest in Westfall: Such die Hühner in der Ecke von Elderwild in Mount Hyjal und benutz /chicken bei einem, bis es freundlich wird und eine Quest anbietet. Füttere es, dann legt es das Ei. Die blauen Beeren für die Quest wachsen an einem Strauch am Fuß eines Baums, auf einem kleinen Hügel bei /way 13.5 44.3; die roten Sträucher daneben sind die falschen. Noch ist nicht jeder Schritt bestätigt, und vielleicht brauchst du einen Charakter auf Stufe 60.
 
 ## Gut zu wissen
 
@@ -40,13 +41,7 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 
 ## Mehr Haustiere aus derselben Quelle
 
-- [Albino Snapjaw](/de/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/de/guides/pets/azure-whelpling/)
-- [Azurky](/de/guides/pets/azurky/)
-- [Baby Shark](/de/guides/pets/baby-shark/)
-- [Blossoming Ancient](/de/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/de/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/de/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/de/guides/pets/disgusting-oozeling/)
+- [Musical Gustjumper](/de/guides/pets/musical-gustjumper/)
+- [Prairie Chicken](/de/guides/pets/prairie-chicken/)
 
 Jedes Haustier von WoW Forever, mit seiner Herkunft, steht im [Haustier-Guide](/de/guides/pets/).

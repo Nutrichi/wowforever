@@ -13,10 +13,10 @@ export const ga4Id = 'G-66BFB2QS27';
 export const launchDate = '2026-11-04T23:00:00Z';
 
 /**
- * De eerste raids (Barrow Deeps, Hyjal Summit, Onyxia's Lair): 9 december 2026.
- * Blizzard noemt geen uur (stand 4 november 2026); tot dan rekenen we met
- * hetzelfde uur als de launch, 15.00 uur PST, 00.00 uur Belgische tijd op
- * 10 december. Na de launch rekent de aftelchip hierop.
+ * De eerste raids (Barrow Deeps, Hyjal Summit, Onyxia's Lair): 9 december 2026 om 15.00 uur PST,
+ * 00.00 uur Belgische tijd op 10 december, wereldwijd tegelijk. Bevestigd door Blizzard op 3 december
+ * 2026 (news 24320506, en-us "3:00 pm PST"; de en-gb-tekst zegt "23:00 pm PST", een tikfout, want de
+ * samenvatting zegt 23:00 GMT). Na de launch rekent de aftelchip hierop.
  */
 export const raidsDate = '2026-12-09T23:00:00Z';
 
@@ -24,7 +24,7 @@ export const raidsDate = '2026-12-09T23:00:00Z';
  * Regio's voor de timers in de balk (Nutri, 9 november 2026: "EU and US, switchable"). De
  * wekelijkse reset in UTC, vast het hele jaar: EU woensdag 04.00 (05.00 Belgische tijd in de
  * winter), US dinsdag 15.00 (16.00 Belgische tijd). `day` is de weekdag van getUTCDay (0 = zondag).
- * Blizzard zegt alleen dat elke raid wekelijks reset (podcast en blog, oktober 2026).
+ * Bevestigd door Blizzard op 3 december 2026: US dinsdag 07.00 PST, EU woensdag 04.00 GMT (news 24320506).
  */
 export const regions = {
   eu: { day: 3, hourUtc: 4, tz: 'Europe/Paris' },

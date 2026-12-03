@@ -1,6 +1,6 @@
 ---
 title: "Shadowfang Keep"
-metaTitle: "Las misiones de Shadowfang Keep en WoW Forever: inicio, pasos y recompensas"
+metaTitle: "Misiones de Shadowfang Keep en WoW Forever: inicio, pasos y premios"
 description: "Las seis misiones de Shadowfang Keep en WoW Forever: las tres de la Horde del Sepulcher y la Undercity, y las misiones de clase para Paladins y Warlocks."
 short: "Misiones"
 updated: 2026-12-03

@@ -35,6 +35,10 @@ Il faut un peu de parkour. Prenez votre temps pour les sauts, car un saut raté 
 4. Allez au bout de la plateforme, toujours contre le mur, et poussez fort dans le coin de roche.
 5. Tournez l'épaule gauche vers le mur et courez prudemment le long jusqu'à tomber dans le coin ouvert. Laissez-vous descendre sur l'avancée rocheuse en dessous. C'est la corniche.
 
+## Faites vite
+
+Le nain est le Rugged Traveler, et il donne la quête Ever After à partir du niveau 48. Il disparaît environ 5 minutes après l'entrée du premier membre de votre groupe dans le donjon. Trop tard ? Réinitialisez le donjon et réessayez.
+
 ## Un raccourci vers Lord Incendius
 
 La corniche a aussi une porte. Elle vous téléporte sur une corniche juste au-dessus du cercle de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9017">Lord Incendius</a>. Il n'y a pas de retour, alors ne la prenez que si vous voulez y aller. Suivez la corniche jusqu'au bout et sautez prudemment sur le pont en dessous.

@@ -24,7 +24,7 @@ World of Warcraft: Forever ya está aquí. Los reinos abrieron el 4 de noviembre
 
 ## Lo siguiente: las bandas del 9 de diciembre
 
-El 9 de diciembre abren Barrow Deeps para 10 jugadores, Hyjal Summit para 20 y Onyxia's Lair para 40, mira [las tres bandas del 9 de diciembre](/es/news/blizzard-details-the-three-raids-of-9-december/). Blizzard aún no ha dado la hora. Onyxia pide la [cadena de misiones de acceso](/es/news/onyxias-lair-keeps-its-attunement-quest-chain/), y las [piezas de tier piden una cadena de misiones](/es/news/tier-pieces-need-a-quest-chain-with-group-steps/) con pasos en grupo. El Hardcore llega más adelante este invierno.
+El 9 de diciembre abren Barrow Deeps para 10 jugadores, Hyjal Summit para 20 y Onyxia's Lair para 40, mira [las tres bandas del 9 de diciembre](/es/news/blizzard-details-the-three-raids-of-9-december/). Abren a las 15:00 PST, las 00:00 en Bélgica el 10 de diciembre, mira [la hora por región](/es/news/the-raids-open-at-15-00-pst-on-9-december/). Onyxia pide la [cadena de misiones de acceso](/es/news/onyxias-lair-keeps-its-attunement-quest-chain/), y las [piezas de tier piden una cadena de misiones](/es/news/tier-pieces-need-a-quest-chain-with-group-steps/) con pasos en grupo. El Hardcore llega más adelante este invierno.
 
 ## Guías para los primeros días
 

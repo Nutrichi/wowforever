@@ -34,6 +34,10 @@ It takes a little parkour. Take your time on the jumps, because a miss means a l
 4. Walk to the end of the platform, still against the wall, and push hard into the rock corner.
 5. Turn your left shoulder to the wall and run carefully along it until you drop into the open corner. Fall onto the rock outcrop below. That is the ledge.
 
+## Be quick
+
+The dwarf is the Rugged Traveler, and he gives the quest Ever After from level 48. He disappears about 5 minutes after the first member of your group enters the dungeon. Missed him? Reset the dungeon and try again.
+
 ## A shortcut to Lord Incendius
 
 The ledge also has a door. It ports you to a ledge right above the circle of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9017">Lord Incendius</a>. There is no way back, so only take it when you want to go there. Follow the ledge to its end and jump carefully onto the bridge below.

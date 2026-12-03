@@ -3,7 +3,7 @@ title: "Biomes in WoW Forever: every biome, item and zone"
 metaTitle: "WoW Forever biomes: all 10 biomes, biome items and every zone"
 description: "What biomes are in WoW Forever, which trinkets and other items grow stronger in which biome, and the biome of every zone, dungeon, raid and battleground."
 short: "Biomes"
-updated: 2026-12-01
+updated: 2026-12-03
 lang: en
 faq:
   - q: "What is a biome in WoW Forever?"
@@ -45,7 +45,7 @@ World of Warcraft: Forever gives every zone, dungeon, raid and battleground one 
 | **Mountainous** | 26 | 1 | Redridge Mountains, Loch Modan, Stonetalon Mountains |
 | **Haunted** | 27 | 3 | Duskwood, Tirisfal Glades, Scholomance |
 | **Cavernous or Underground** | 17 | 1 | The Deadmines, Ironforge, Molten Core |
-| **Stronghold or City** | 46 | 1 | Stormwind City, Orgrimmar, Booty Bay |
+| **Stronghold or City** | 46 | 2 | Stormwind City, Orgrimmar, Booty Bay |
 | **Volcanic** | No area known yet | 1 | No area known yet |
 
 ## Biomes and BiS
@@ -54,7 +54,7 @@ Biomes and creature types were added to move away from one fixed best in slot li
 
 ## Items per biome
 
-Effect everywhere and the stronger effect in the biome, as known on 1 December 2026. Items with two versions have two item levels.
+Effect everywhere and the stronger effect in the biome, as known on 3 December 2026. Items with two versions have two item levels.
 
 ### Forest and Grassland
 
@@ -131,6 +131,7 @@ Effect everywhere and the stronger effect in the biome, as known on 1 December 2
 | Item | Slot | Everywhere | In the biome |
 |---|---|---|---|
 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279863"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Black Horn Necklace</a> | Neck | +11 healing, +4 spell damage | Doubled |
+| <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19287"><img class="wf-wh__icon" src="/wh/inv_misc_ticket_tarot_heroism_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darkmoon Card: Heroism</a> | Trinket | Sometimes heals you for 158 to 238 when you hit in melee | Twice as often |
 
 ### Volcanic
 

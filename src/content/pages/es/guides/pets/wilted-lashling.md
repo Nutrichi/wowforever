@@ -3,7 +3,7 @@ title: "Wilted Lashling: cómo conseguir la mascota en WoW Forever"
 metaTitle: "Cómo conseguir Wilted Lashling en WoW Forever"
 description: "Wilted Lashling es una mascota de compañía nueva en World of Warcraft: Forever."
 short: "Wilted Lashling"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: es
 manual: true
 faq:
@@ -33,6 +33,8 @@ Wilted Lashling es una mascota de compañía nueva en World of Warcraft: Forever
 ## Cómo conseguirla
 
 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a> se vende en la casa de subastas del Mercado Negro, a cargo de Madam Swyndle en Powderfuse Port, en The Riverglades. El precio depende de las pujas; no se sabe cada cuánto vuelve el objeto. Más en la [guía del BMAH](/es/guides/bmah/).
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a> también sale del <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a> de la misión repetible <a href="https://www.wowhead.com/forever/quest=92067">Feeding Time!</a> en [Blackmaw Hold](/es/guides/dungeons/blackmaw-hold/), en 67 de las primeras 1026 vainas.
 
 ## Más mascotas en The Riverglades
 

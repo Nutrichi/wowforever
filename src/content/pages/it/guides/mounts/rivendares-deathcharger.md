@@ -1,14 +1,14 @@
 ---
 title: "Rivendare's Deathcharger: come ottenere la cavalcatura in WoW Forever"
 metaTitle: "Come ottenere la cavalcatura Rivendare's Deathcharger in WoW Forever"
-description: "Rivendare's Deathcharger è una cavalcatura di Classic che torna in World of Warcraft: Forever. Fonte: Non ancora noto."
+description: "Rivendare's Deathcharger è una cavalcatura di Classic che torna in World of Warcraft: Forever. Fonte: Bottino: Baron Rivendare."
 short: "Rivendare's Deathcharger"
 updated: 2026-10-09
 lang: "it"
 manual: true
 faq:
   - q: "Come si ottiene Rivendare's Deathcharger in WoW Forever?"
-    a: "I file di gioco di WoW Forever contengono questa cavalcatura, ma non si sa ancora da dove venga. Questa pagina verrà aggiornata appena i giocatori lo scopriranno. Cavalcarla richiede Journeyman Riding."
+    a: "La lascia Baron Rivendare a Stratholme. Cade in circa il 0,01% delle uccisioni. Cavalcarla richiede Journeyman Riding."
   - q: "Rivendare's Deathcharger è nuova in WoW Forever?"
     a: "No. Rivendare's Deathcharger c'era già in Classic e torna in WoW Forever."
 sources:
@@ -27,7 +27,9 @@ Rivendare's Deathcharger è una cavalcatura di Classic che torna in World of War
 | | |
 |---|---|
 | Oggetto | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> |
-| Fonte | Non ancora noto |
+| Fonte | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> |
+| Dove | Stratholme |
+| Probabilità | 0,01% |
 | Livello | 60 |
 | Cavalcare | Journeyman Riding |
 | Velocità | molto veloce |
@@ -36,7 +38,7 @@ Rivendare's Deathcharger è una cavalcatura di Classic che torna in World of War
 
 ## Come ottenerla
 
-I file di gioco di WoW Forever contengono questa cavalcatura, ma non si sa ancora da dove venga. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.
+La lascia <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> a Stratholme. Cade in circa il 0,01% delle uccisioni.
 
 Cavalcarla richiede Journeyman Riding.
 

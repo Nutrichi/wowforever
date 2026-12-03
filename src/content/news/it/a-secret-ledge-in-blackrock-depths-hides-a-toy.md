@@ -35,6 +35,10 @@ Serve un po' di parkour. Prenditi il tuo tempo con i salti, perché un salto sba
 4. Vai in fondo alla piattaforma, sempre contro il muro, e spingi forte nell'angolo di roccia.
 5. Gira la spalla sinistra verso il muro e corri con cautela lungo di esso finché cadi nell'angolo aperto. Lasciati scendere sullo sperone di roccia sottostante. Quella è la sporgenza.
 
+## Fai in fretta
+
+Il nano è il Rugged Traveler, e dà la missione Ever After dal livello 48. Sparisce circa 5 minuti dopo che il primo membro del tuo gruppo entra nel dungeon. Troppo tardi? Azzera il dungeon e riprova.
+
 ## Una scorciatoia per Lord Incendius
 
 Sulla sporgenza c'è anche una porta. Ti porta su una sporgenza proprio sopra il cerchio di <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9017">Lord Incendius</a>. Non si torna indietro, quindi prendila solo se vuoi andare lì. Segui la sporgenza fino alla fine e salta con cautela sul ponte sottostante.

@@ -43,6 +43,7 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 ## Más mascotas del mismo origen
 
 - [Excitable Slime](/es/guides/pets/excitable-slime/)
+- [Frosty Lashling](/es/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/es/guides/pets/mechanical-chicken/)
 - [Poley](/es/guides/pets/poley/)
 - [Sprite Darter Hatchling](/es/guides/pets/sprite-darter-hatchling/)

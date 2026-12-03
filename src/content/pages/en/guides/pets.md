@@ -40,7 +40,7 @@ The list comes from the game files and the item database of WoW Forever. For pet
 | [Excitable Slime](/guides/pets/excitable-slime/ "wh:item=275682:q1:inv_maldraxxusslime") | Quest: WRIGGLE. | Undercity |
 | [Festival Lantern](/guides/pets/festival-lantern/ "wh:item=74611:q2:achievement_worldevent_lunar") | Not known yet |  |
 | [Flowery Lashling](/guides/pets/flowery-lashling/ "wh:item=249897:q1:inv_10_herb_seed_magiccolor4") | Black Market: Madam Swyndle | The Riverglades |
-| [Frosty Lashling](/guides/pets/frosty-lashling/ "wh:item=249895:q1:inv_10_herb_seed_magiccolor1") | Not known yet |  |
+| [Frosty Lashling](/guides/pets/frosty-lashling/ "wh:item=249895:q1:inv_10_herb_seed_magiccolor1") | Quest: Feeding Time! | Blackmaw Hold |
 | [Galestrider Chick](/guides/pets/galestrider-chick/ "wh:item=280615:q1:inv_pet_babycrane") | Not known yet |  |
 | [Gill'el](/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Not known yet |  |
 | [Jungle Boa](/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 silver 63 copper | Orgrimmar |
@@ -57,13 +57,13 @@ The list comes from the game files and the item database of WoW Forever. For pet
 | [Shadowgale Squirrel](/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 silver 63 copper | Zephras Isle |
 | [Sinister Squashling](/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Not known yet |  |
 | [Snowy Wolf Pup](/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Not known yet |  |
-| [Spawn of Grubthor](/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Not known yet |  |
+| [Spawn of Grubthor](/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Drop: Grubthor | Silithus |
 | [Spectral Bear Cub](/guides/pets/spectral-bear-cub/ "wh:item=277714:q3:inv_pet_babyblizzardbear") | Legacy reward: 25 points |  |
 | [Tallstrider Hatchling](/guides/pets/tallstrider-hatchling/ "wh:item=284176:q2:ability_hunter_pet_tallstrider") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2172">Strider Clutchmother</a> | Darkshore |
 | [Undercity Cockroach](/guides/pets/undercity-cockroach/ "wh:item=280699:q1:spell_shadow_carrionswarm") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8403">Jeremiah Payson</a>, 52 silver 63 copper | Undercity |
 | [Viridian Lashling](/guides/pets/viridian-lashling/ "wh:item=249896:q1:inv_10_herb_seed_magiccolor2") | Not known yet |  |
 | [Weevil K. Neevil](/guides/pets/weevil-k-neevil/ "wh:item=280456:q1:inv_inscription_pigment_bug04") | Quest: <a href="https://www.wowhead.com/forever/quest=93176">My Little Friends</a> |  |
-| [Wild Chicken](/guides/pets/wild-chicken/ "wh:item=274956:q1:inv_egg_02") | Not known yet |  |
+| [Wild Chicken](/guides/pets/wild-chicken/ "wh:item=274956:q1:inv_egg_02") | Found in the world: Wild Chicken Egg | Mount Hyjal |
 | [Wilted Lashling](/guides/pets/wilted-lashling/ "wh:item=249898:q1:inv_10_herb_seed_magiccolor3") | Black Market: Madam Swyndle | The Riverglades |
 
 ## Back from Classic

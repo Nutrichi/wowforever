@@ -1,14 +1,14 @@
 ---
 title: "Rivendare's Deathcharger : comment obtenir la monture dans WoW Forever"
 metaTitle: "Comment obtenir la monture Rivendare's Deathcharger dans WoW Forever"
-description: "Rivendare's Deathcharger est une monture de Classic qui revient dans World of Warcraft: Forever. Source: Pas encore connue."
+description: "Rivendare's Deathcharger est une monture de Classic qui revient dans World of Warcraft: Forever. Source: Butin: Baron Rivendare."
 short: "Rivendare's Deathcharger"
 updated: 2026-10-09
 lang: "fr"
 manual: true
 faq:
   - q: "Comment obtenir Rivendare's Deathcharger dans WoW Forever ?"
-    a: "Les fichiers du jeu WoW Forever contiennent cette monture, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront. La monter demande Journeyman Riding."
+    a: "Elle tombe sur Baron Rivendare à Stratholme. Elle tombe dans environ 0,01 % des victoires. La monter demande Journeyman Riding."
   - q: "Rivendare's Deathcharger est-elle nouvelle dans WoW Forever ?"
     a: "Non. Rivendare's Deathcharger existait déjà dans Classic et revient dans WoW Forever."
 sources:
@@ -27,7 +27,9 @@ Rivendare's Deathcharger est une monture de Classic qui revient dans World of Wa
 | | |
 |---|---|
 | Objet | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> |
-| Source | Pas encore connue |
+| Source | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> |
+| Où | Stratholme |
+| Chance de butin | 0,01 % |
 | Niveau | 60 |
 | Monte | Journeyman Riding |
 | Vitesse | très rapide |
@@ -36,7 +38,7 @@ Rivendare's Deathcharger est une monture de Classic qui revient dans World of Wa
 
 ## Comment l'obtenir
 
-Les fichiers du jeu WoW Forever contiennent cette monture, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront.
+Elle tombe sur <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> à Stratholme. Elle tombe dans environ 0,01 % des victoires.
 
 La monter demande Journeyman Riding.
 

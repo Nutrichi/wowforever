@@ -22,7 +22,7 @@ World of Warcraft: Forever compte 133 montures dans ses fichiers : 41 nouvelles 
 
 Dans WoW Forever, l'objet apprend la monture : elle devient un sort, ne prend plus de place dans vos sacs et compte pour chaque personnage du compte, d'après les infobulles. La plupart des montures demandent toujours la compétence de monte de leur race, comme Ram Riding ou la nouvelle Galestrider Riding des Skyborne. Votre première monture est gratuite : dès le niveau 40, une quête de votre race, comme Your First Horse, vous en fait choisir une. Les coûts, les maîtres et la monture gratuite par race sont dans le [guide de l’équitation](/fr/guides/riding/).
 
-La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 51 montures, les fichiers contiennent la monture, mais on ne sait pas encore d'où elle vient ; elles ont leur propre section et seront mises à jour dès que cela change.
+La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 50 montures, les fichiers contiennent la monture, mais on ne sait pas encore d'où elle vient ; elles ont leur propre section et seront mises à jour dès que cela change.
 
 ## Nouvelles dans WoW Forever
 
@@ -80,6 +80,7 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 5
 | [Red Qiraji Battle Tank](/fr/guides/mounts/red-qiraji-battle-tank/ "wh:item=21321:q3:inv_misc_qirajicrystal_02") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=234814">Qiraji Warlord</a> (et 14 autres) | Ahn'Qiraj |
 | [Red Skeletal Horse](/fr/guides/mounts/red-skeletal-horse/ "wh:item=13331:q3:ability_mount_undeadhorse") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4731">Zachariah Post</a>, 20 po | Tirisfal Glades |
 | [Red Skeletal Warhorse](/fr/guides/mounts/red-skeletal-warhorse/ "wh:item=18248:q4:ability_mount_undeadhorse") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12796">Raider Bork</a>, 100 po | Alterac Valley, Arathi Basin et Warsong Gulch |
+| [Rivendare's Deathcharger](/fr/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> | Stratholme |
 | [Spotted Frostsaber](/fr/guides/mounts/spotted-frostsaber/ "wh:item=8632:q3:ability_mount_whitetiger") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 po | Darnassus |
 | [Stormpike Battle Charger](/fr/guides/mounts/stormpike-battle-charger/ "wh:item=19030:q4:ability_mount_mountainram") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13216">Gaelden Hammersmith</a>, 800 po | Alterac Mountains et Alterac Valley |
 | [Striped Frostsaber](/fr/guides/mounts/striped-frostsaber/ "wh:item=8631:q3:ability_mount_whitetiger") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 po | Darnassus |
@@ -159,7 +160,6 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 5
 | [Regal Galestrider](/fr/guides/mounts/regal-galestrider/ "wh:item=269682:q3:inv_craneskybornemount_c60_gray") | Pas encore connue |  |
 | [Riding Kodo](/fr/guides/mounts/riding-kodo/ "wh:item=14062:q1:ability_mount_undeadhorse") | Pas encore connue |  |
 | [Riding Turtle](/fr/guides/mounts/riding-turtle/ "wh:item=23720:q1:ability_hunter_pet_turtle") | Pas encore connue |  |
-| [Rivendare's Deathcharger](/fr/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Pas encore connue |  |
 | [Skeletal Horse](/fr/guides/mounts/skeletal-horse/ "wh:item=8583:q1:ability_mount_undeadhorse") | Pas encore connue |  |
 | [Spectral Bear](/fr/guides/mounts/spectral-bear/ "wh:item=277718:q4:inv_bearmountblizzard") | Pas encore connue |  |
 | [Spectral Wolf Pack](/fr/guides/mounts/spectral-wolf-pack/ "wh:item=286756:q4:8408196") | Pas encore connue |  |

@@ -3,7 +3,7 @@ title: "Wilted Lashling: zo krijg je de pet in WoW Forever"
 metaTitle: "Zo krijg je Wilted Lashling in WoW Forever"
 description: "Wilted Lashling is een companion pet die nieuw is in World of Warcraft: Forever."
 short: "Wilted Lashling"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: nl
 manual: true
 faq:
@@ -33,6 +33,8 @@ Wilted Lashling is een companion pet die nieuw is in World of Warcraft: Forever.
 ## Zo krijg je hem
 
 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a> wordt verkocht op het Black Market Auction House, door Madam Swyndle in Powderfuse Port in The Riverglades. De prijs hangt af van de biedingen; hoe vaak het item terugkomt, is niet bekend. Meer in de [BMAH-gids](/nl/guides/bmah/).
+
+<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a> komt ook uit de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a> van de herhaalbare quest <a href="https://www.wowhead.com/forever/quest=92067">Feeding Time!</a> in [Blackmaw Hold](/nl/guides/dungeons/blackmaw-hold/), in 67 van de eerste 1026 pods.
 
 ## Meer pets in The Riverglades
 

@@ -44,5 +44,6 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 ## Mehr Haustiere aus derselben Quelle
 
 - [Musical Gustjumper](/de/guides/pets/musical-gustjumper/)
+- [Wild Chicken](/de/guides/pets/wild-chicken/)
 
 Jedes Haustier von WoW Forever, mit seiner Herkunft, steht im [Haustier-Guide](/de/guides/pets/).

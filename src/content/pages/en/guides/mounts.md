@@ -21,7 +21,7 @@ World of Warcraft: Forever has 133 mounts in its files: 41 new ones and 92 from 
 
 In WoW Forever the item teaches the mount: it becomes a spell, no longer takes a spot in your bags and counts for every character on the account, according to the tooltips. Most mounts still need the riding skill of their race, such as Ram Riding or the new Galestrider Riding of the Skyborne. Your first mount is free: from level 40 a quest of your race, such as Your First Horse, lets you pick one. Costs, trainers and the free mount per race are in the [riding guide](/guides/riding/).
 
-The list comes from the game files and the item database of WoW Forever. For 51 mounts the files hold the mount, but where it comes from is not known yet; they have their own section and get updated as soon as that changes.
+The list comes from the game files and the item database of WoW Forever. For 50 mounts the files hold the mount, but where it comes from is not known yet; they have their own section and get updated as soon as that changes.
 
 ## New in WoW Forever
 
@@ -79,6 +79,7 @@ The list comes from the game files and the item database of WoW Forever. For 51 
 | [Red Qiraji Battle Tank](/guides/mounts/red-qiraji-battle-tank/ "wh:item=21321:q3:inv_misc_qirajicrystal_02") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=234814">Qiraji Warlord</a> (and 14 more) | Ahn'Qiraj |
 | [Red Skeletal Horse](/guides/mounts/red-skeletal-horse/ "wh:item=13331:q3:ability_mount_undeadhorse") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4731">Zachariah Post</a>, 20 gold | Tirisfal Glades |
 | [Red Skeletal Warhorse](/guides/mounts/red-skeletal-warhorse/ "wh:item=18248:q4:ability_mount_undeadhorse") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12796">Raider Bork</a>, 100 gold | Alterac Valley, Arathi Basin and Warsong Gulch |
+| [Rivendare's Deathcharger](/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> | Stratholme |
 | [Spotted Frostsaber](/guides/mounts/spotted-frostsaber/ "wh:item=8632:q3:ability_mount_whitetiger") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 gold | Darnassus |
 | [Stormpike Battle Charger](/guides/mounts/stormpike-battle-charger/ "wh:item=19030:q4:ability_mount_mountainram") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13216">Gaelden Hammersmith</a>, 800 gold | Alterac Mountains and Alterac Valley |
 | [Striped Frostsaber](/guides/mounts/striped-frostsaber/ "wh:item=8631:q3:ability_mount_whitetiger") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 gold | Darnassus |
@@ -158,7 +159,6 @@ The list comes from the game files and the item database of WoW Forever. For 51 
 | [Regal Galestrider](/guides/mounts/regal-galestrider/ "wh:item=269682:q3:inv_craneskybornemount_c60_gray") | Not known yet |  |
 | [Riding Kodo](/guides/mounts/riding-kodo/ "wh:item=14062:q1:ability_mount_undeadhorse") | Not known yet |  |
 | [Riding Turtle](/guides/mounts/riding-turtle/ "wh:item=23720:q1:ability_hunter_pet_turtle") | Not known yet |  |
-| [Rivendare's Deathcharger](/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Not known yet |  |
 | [Skeletal Horse](/guides/mounts/skeletal-horse/ "wh:item=8583:q1:ability_mount_undeadhorse") | Not known yet |  |
 | [Spectral Bear](/guides/mounts/spectral-bear/ "wh:item=277718:q4:inv_bearmountblizzard") | Not known yet |  |
 | [Spectral Wolf Pack](/guides/mounts/spectral-wolf-pack/ "wh:item=286756:q4:8408196") | Not known yet |  |

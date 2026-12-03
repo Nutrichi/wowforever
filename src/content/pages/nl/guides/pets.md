@@ -41,7 +41,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets 
 | [Excitable Slime](/nl/guides/pets/excitable-slime/ "wh:item=275682:q1:inv_maldraxxusslime") | Quest: WRIGGLE. | Undercity |
 | [Festival Lantern](/nl/guides/pets/festival-lantern/ "wh:item=74611:q2:achievement_worldevent_lunar") | Nog niet bekend |  |
 | [Flowery Lashling](/nl/guides/pets/flowery-lashling/ "wh:item=249897:q1:inv_10_herb_seed_magiccolor4") | Black Market: Madam Swyndle | The Riverglades |
-| [Frosty Lashling](/nl/guides/pets/frosty-lashling/ "wh:item=249895:q1:inv_10_herb_seed_magiccolor1") | Nog niet bekend |  |
+| [Frosty Lashling](/nl/guides/pets/frosty-lashling/ "wh:item=249895:q1:inv_10_herb_seed_magiccolor1") | Quest: Feeding Time! | Blackmaw Hold |
 | [Galestrider Chick](/nl/guides/pets/galestrider-chick/ "wh:item=280615:q1:inv_pet_babycrane") | Nog niet bekend |  |
 | [Gill'el](/nl/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Nog niet bekend |  |
 | [Jungle Boa](/nl/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 zilver en 63 koper | Orgrimmar |
@@ -58,13 +58,13 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets 
 | [Shadowgale Squirrel](/nl/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 zilver en 63 koper | Zephras Isle |
 | [Sinister Squashling](/nl/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Nog niet bekend |  |
 | [Snowy Wolf Pup](/nl/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Nog niet bekend |  |
-| [Spawn of Grubthor](/nl/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Nog niet bekend |  |
+| [Spawn of Grubthor](/nl/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Drop: Grubthor | Silithus |
 | [Spectral Bear Cub](/nl/guides/pets/spectral-bear-cub/ "wh:item=277714:q3:inv_pet_babyblizzardbear") | Legacy-beloning: 25 punten |  |
 | [Tallstrider Hatchling](/nl/guides/pets/tallstrider-hatchling/ "wh:item=284176:q2:ability_hunter_pet_tallstrider") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2172">Strider Clutchmother</a> | Darkshore |
 | [Undercity Cockroach](/nl/guides/pets/undercity-cockroach/ "wh:item=280699:q1:spell_shadow_carrionswarm") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8403">Jeremiah Payson</a>, 52 zilver en 63 koper | Undercity |
 | [Viridian Lashling](/nl/guides/pets/viridian-lashling/ "wh:item=249896:q1:inv_10_herb_seed_magiccolor2") | Nog niet bekend |  |
 | [Weevil K. Neevil](/nl/guides/pets/weevil-k-neevil/ "wh:item=280456:q1:inv_inscription_pigment_bug04") | Quest: <a href="https://www.wowhead.com/forever/quest=93176">My Little Friends</a> |  |
-| [Wild Chicken](/nl/guides/pets/wild-chicken/ "wh:item=274956:q1:inv_egg_02") | Nog niet bekend |  |
+| [Wild Chicken](/nl/guides/pets/wild-chicken/ "wh:item=274956:q1:inv_egg_02") | In de wereld: Wild Chicken Egg | Mount Hyjal |
 | [Wilted Lashling](/nl/guides/pets/wilted-lashling/ "wh:item=249898:q1:inv_10_herb_seed_magiccolor3") | Black Market: Madam Swyndle | The Riverglades |
 
 ## Terug uit Classic

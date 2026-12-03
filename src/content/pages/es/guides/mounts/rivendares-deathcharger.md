@@ -1,14 +1,14 @@
 ---
 title: "Rivendare's Deathcharger: cómo conseguir la montura en WoW Forever"
 metaTitle: "Cómo conseguir la montura Rivendare's Deathcharger en WoW Forever"
-description: "Rivendare's Deathcharger es una montura de Classic que vuelve en World of Warcraft: Forever. Fuente: Aún no se sabe."
+description: "Rivendare's Deathcharger es una montura de Classic que vuelve en World of Warcraft: Forever. Fuente: Botín: Baron Rivendare."
 short: "Rivendare's Deathcharger"
 updated: 2026-10-09
 lang: "es"
 manual: true
 faq:
   - q: "¿Cómo se consigue Rivendare's Deathcharger en WoW Forever?"
-    a: "Los archivos del juego WoW Forever contienen esta montura, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren. Montarla requiere Journeyman Riding."
+    a: "La suelta Baron Rivendare en Stratholme. Cae en alrededor del 0,01% de las muertes. Montarla requiere Journeyman Riding."
   - q: "¿Es Rivendare's Deathcharger nueva en WoW Forever?"
     a: "No. Rivendare's Deathcharger ya estaba en Classic y vuelve en WoW Forever."
 sources:
@@ -27,7 +27,9 @@ Rivendare's Deathcharger es una montura de Classic que vuelve en World of Warcra
 | | |
 |---|---|
 | Objeto | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> |
-| Fuente | Aún no se sabe |
+| Fuente | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> |
+| Dónde | Stratholme |
+| Probabilidad | 0,01% |
 | Nivel | 60 |
 | Equitación | Journeyman Riding |
 | Velocidad | muy rápida |
@@ -36,7 +38,7 @@ Rivendare's Deathcharger es una montura de Classic que vuelve en World of Warcra
 
 ## Cómo conseguirla
 
-Los archivos del juego WoW Forever contienen esta montura, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren.
+La suelta <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> en Stratholme. Cae en alrededor del 0,01% de las muertes.
 
 Montarla requiere Journeyman Riding.
 

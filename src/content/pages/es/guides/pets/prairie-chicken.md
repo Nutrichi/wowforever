@@ -44,5 +44,6 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 ## Más mascotas del mismo origen
 
 - [Musical Gustjumper](/es/guides/pets/musical-gustjumper/)
+- [Wild Chicken](/es/guides/pets/wild-chicken/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

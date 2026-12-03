@@ -1,13 +1,13 @@
 ---
 title: "Wild Chicken: how to get the pet in WoW Forever"
 metaTitle: "How to get Wild Chicken in WoW Forever"
-description: "Wild Chicken is a companion pet that is new in World of Warcraft: Forever."
+description: "Wild Chicken is a companion pet that is new in World of Warcraft: Forever. The egg is an object in Mount Hyjal, and it always holds the pet."
 short: "Wild Chicken"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: en
 faq:
   - q: "How do you get Wild Chicken in WoW Forever?"
-    a: "The game files of WoW Forever hold this pet, but where it comes from is not known yet. This page gets updated as soon as players find it."
+    a: "The egg is an object in Mount Hyjal, and it always holds the pet. Players say it works like the chicken quest in Westfall: find the chickens in the Elderwild corner of Mount Hyjal and use /chicken on one until it turns friendly and offers a quest. Feed it, and it lays the egg."
   - q: "Is Wild Chicken new in WoW Forever?"
     a: "Yes. Wild Chicken is new in WoW Forever and was not in Classic."
 sources:
@@ -25,13 +25,14 @@ Wild Chicken is a companion pet that is new in World of Warcraft: Forever. You l
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=274956"><img class="wf-wh__icon" src="/wh/inv_egg_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild Chicken Egg</a> |
-| Source | Not known yet |
+| Source | Found in the world: Wild Chicken Egg |
+| Where | Mount Hyjal |
 | New in Forever | yes |
 | Account-wide | yes, in the game data |
 
 ## How to get it
 
-The game files of WoW Forever hold this pet, but where it comes from is not known yet. This page gets updated as soon as players find it.
+The egg is an object in Mount Hyjal, and it always holds the pet. Players say it works like the chicken quest in Westfall: find the chickens in the Elderwild corner of Mount Hyjal and use /chicken on one until it turns friendly and offers a quest. Feed it, and it lays the egg. The blue berries for the quest grow on a bush at the foot of a tree, on a small hill around /way 13.5 44.3; the red bushes nearby are not the right ones. Not every step is confirmed yet, and a level 60 character may be needed.
 
 ## Good to know
 
@@ -39,13 +40,7 @@ The game data marks the pet as account-wide: learned once, it would be there for
 
 ## More pets from the same source
 
-- [Albino Snapjaw](/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/guides/pets/azure-whelpling/)
-- [Azurky](/guides/pets/azurky/)
-- [Baby Shark](/guides/pets/baby-shark/)
-- [Blossoming Ancient](/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/guides/pets/disgusting-oozeling/)
+- [Musical Gustjumper](/guides/pets/musical-gustjumper/)
+- [Prairie Chicken](/guides/pets/prairie-chicken/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

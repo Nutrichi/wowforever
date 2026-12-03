@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -80,13 +80,8 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
@@ -967,23 +962,13 @@
      "rank": 2
     },
     {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Crusader",
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
      "rank": 1
     },
     {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Agility",
-     "rank": 2
-    },
-    {
-     "slot": "Off-Hand",
-     "name": "Enchant Weapon - Crusader",
-     "rank": 1
-    },
-    {
-     "slot": "Off-Hand",
-     "name": "Enchant Weapon - Agility",
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Superior Impact",
      "rank": 2
     },
     {
@@ -1620,6 +1605,16 @@
      "slot": "Off-Hand",
      "name": "Enchant Off-Hand - Wisdom",
      "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Healing Power",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Insight",
+     "rank": 2
     }
    ],
    "consumables": [
@@ -1689,12 +1684,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Superior Defense",
+     "name": "Enchant Cloak - Agility",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Agility",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 2
     },
     {
@@ -1714,17 +1709,17 @@
     },
     {
      "slot": "Wrists",
-     "name": "Enchant Bracer - Superior Stamina",
+     "name": "Enchant Bracer - Greater Spellpower",
      "rank": 2
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Superior Strength",
+     "name": "Enchant Gloves - Holy Power",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Strength",
+     "name": "Enchant Gloves - Greater Agility",
      "rank": 2
     },
     {
@@ -1734,7 +1729,7 @@
     },
     {
      "slot": "Legs",
-     "name": "Rugged Armor Kit",
+     "name": "Arcanum of Focus",
      "rank": 2
     },
     {
@@ -1744,17 +1739,17 @@
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
+     "name": "Enchant Weapon - Agility",
      "rank": 1
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Revelation",
+     "name": "Enchant Weapon - Crusader",
      "rank": 2
     },
     {

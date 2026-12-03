@@ -41,7 +41,7 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour l
 | [Excitable Slime](/fr/guides/pets/excitable-slime/ "wh:item=275682:q1:inv_maldraxxusslime") | Quête: WRIGGLE. | Undercity |
 | [Festival Lantern](/fr/guides/pets/festival-lantern/ "wh:item=74611:q2:achievement_worldevent_lunar") | Pas encore connue |  |
 | [Flowery Lashling](/fr/guides/pets/flowery-lashling/ "wh:item=249897:q1:inv_10_herb_seed_magiccolor4") | Marché noir: Madam Swyndle | The Riverglades |
-| [Frosty Lashling](/fr/guides/pets/frosty-lashling/ "wh:item=249895:q1:inv_10_herb_seed_magiccolor1") | Pas encore connue |  |
+| [Frosty Lashling](/fr/guides/pets/frosty-lashling/ "wh:item=249895:q1:inv_10_herb_seed_magiccolor1") | Quête: Feeding Time! | Blackmaw Hold |
 | [Galestrider Chick](/fr/guides/pets/galestrider-chick/ "wh:item=280615:q1:inv_pet_babycrane") | Pas encore connue |  |
 | [Gill'el](/fr/guides/pets/gillel/ "wh:item=229368:q3:5834819") | Pas encore connue |  |
 | [Jungle Boa](/fr/guides/pets/jungle-boa/ "wh:item=280703:q1:spell_nature_guardianward") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a>, 52 pa 63 pc | Orgrimmar |
@@ -58,13 +58,13 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour l
 | [Shadowgale Squirrel](/fr/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 pa 63 pc | Zephras Isle |
 | [Sinister Squashling](/fr/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Pas encore connue |  |
 | [Snowy Wolf Pup](/fr/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Pas encore connue |  |
-| [Spawn of Grubthor](/fr/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Pas encore connue |  |
+| [Spawn of Grubthor](/fr/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Butin: Grubthor | Silithus |
 | [Spectral Bear Cub](/fr/guides/pets/spectral-bear-cub/ "wh:item=277714:q3:inv_pet_babyblizzardbear") | Récompense Legacy: 25 points |  |
 | [Tallstrider Hatchling](/fr/guides/pets/tallstrider-hatchling/ "wh:item=284176:q2:ability_hunter_pet_tallstrider") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2172">Strider Clutchmother</a> | Darkshore |
 | [Undercity Cockroach](/fr/guides/pets/undercity-cockroach/ "wh:item=280699:q1:spell_shadow_carrionswarm") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8403">Jeremiah Payson</a>, 52 pa 63 pc | Undercity |
 | [Viridian Lashling](/fr/guides/pets/viridian-lashling/ "wh:item=249896:q1:inv_10_herb_seed_magiccolor2") | Pas encore connue |  |
 | [Weevil K. Neevil](/fr/guides/pets/weevil-k-neevil/ "wh:item=280456:q1:inv_inscription_pigment_bug04") | Quête: <a href="https://www.wowhead.com/forever/quest=93176">My Little Friends</a> |  |
-| [Wild Chicken](/fr/guides/pets/wild-chicken/ "wh:item=274956:q1:inv_egg_02") | Pas encore connue |  |
+| [Wild Chicken](/fr/guides/pets/wild-chicken/ "wh:item=274956:q1:inv_egg_02") | Dans le monde: Wild Chicken Egg | Mount Hyjal |
 | [Wilted Lashling](/fr/guides/pets/wilted-lashling/ "wh:item=249898:q1:inv_10_herb_seed_magiccolor3") | Marché noir: Madam Swyndle | The Riverglades |
 
 ## De retour de Classic

@@ -22,7 +22,7 @@ World of Warcraft: Forever hat 133 Reittiere in seinen Dateien: 41 neue und 92 a
 
 In WoW Forever lehrt der Gegenstand das Reittier: Es wird ein Zauber, belegt keinen Platz mehr in den Taschen und gilt für jeden Charakter des Accounts, laut den Tooltips. Die meisten Reittiere verlangen weiter die Reitfertigkeit ihres Volkes, etwa Ram Riding oder die neue Galestrider Riding der Skyborne. Dein erstes Reittier ist gratis: Ab Stufe 40 lässt dich eine Quest deines Volkes, etwa Your First Horse, eines auswählen. Kosten, Lehrer und das Gratis-Reittier pro Volk stehen im [Reit-Guide](/de/guides/riding/).
 
-Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei 51 Reittieren enthalten die Dateien das Reittier, aber woher es stammt, ist noch nicht bekannt; sie haben einen eigenen Abschnitt und werden aktualisiert, sobald sich das ändert.
+Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei 50 Reittieren enthalten die Dateien das Reittier, aber woher es stammt, ist noch nicht bekannt; sie haben einen eigenen Abschnitt und werden aktualisiert, sobald sich das ändert.
 
 ## Neu in WoW Forever
 
@@ -80,6 +80,7 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 | [Red Qiraji Battle Tank](/de/guides/mounts/red-qiraji-battle-tank/ "wh:item=21321:q3:inv_misc_qirajicrystal_02") | Beute: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=234814">Qiraji Warlord</a> (und 14 weitere) | Ahn'Qiraj |
 | [Red Skeletal Horse](/de/guides/mounts/red-skeletal-horse/ "wh:item=13331:q3:ability_mount_undeadhorse") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4731">Zachariah Post</a>, 20 Gold | Tirisfal Glades |
 | [Red Skeletal Warhorse](/de/guides/mounts/red-skeletal-warhorse/ "wh:item=18248:q4:ability_mount_undeadhorse") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12796">Raider Bork</a>, 100 Gold | Alterac Valley, Arathi Basin und Warsong Gulch |
+| [Rivendare's Deathcharger](/de/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Beute: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> | Stratholme |
 | [Spotted Frostsaber](/de/guides/mounts/spotted-frostsaber/ "wh:item=8632:q3:ability_mount_whitetiger") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 Gold | Darnassus |
 | [Stormpike Battle Charger](/de/guides/mounts/stormpike-battle-charger/ "wh:item=19030:q4:ability_mount_mountainram") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13216">Gaelden Hammersmith</a>, 800 Gold | Alterac Mountains und Alterac Valley |
 | [Striped Frostsaber](/de/guides/mounts/striped-frostsaber/ "wh:item=8631:q3:ability_mount_whitetiger") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 Gold | Darnassus |
@@ -159,7 +160,6 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 | [Regal Galestrider](/de/guides/mounts/regal-galestrider/ "wh:item=269682:q3:inv_craneskybornemount_c60_gray") | Noch nicht bekannt |  |
 | [Riding Kodo](/de/guides/mounts/riding-kodo/ "wh:item=14062:q1:ability_mount_undeadhorse") | Noch nicht bekannt |  |
 | [Riding Turtle](/de/guides/mounts/riding-turtle/ "wh:item=23720:q1:ability_hunter_pet_turtle") | Noch nicht bekannt |  |
-| [Rivendare's Deathcharger](/de/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Noch nicht bekannt |  |
 | [Skeletal Horse](/de/guides/mounts/skeletal-horse/ "wh:item=8583:q1:ability_mount_undeadhorse") | Noch nicht bekannt |  |
 | [Spectral Bear](/de/guides/mounts/spectral-bear/ "wh:item=277718:q4:inv_bearmountblizzard") | Noch nicht bekannt |  |
 | [Spectral Wolf Pack](/de/guides/mounts/spectral-wolf-pack/ "wh:item=286756:q4:8408196") | Noch nicht bekannt |  |

@@ -43,5 +43,6 @@ The game data marks the pet as account-wide: learned once, it would be there for
 ## More pets from the same source
 
 - [Musical Gustjumper](/guides/pets/musical-gustjumper/)
+- [Wild Chicken](/guides/pets/wild-chicken/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

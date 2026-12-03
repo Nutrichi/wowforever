@@ -22,7 +22,7 @@ World of Warcraft: Forever heeft 133 mounts in zijn bestanden: 41 nieuwe en 92 u
 
 In WoW Forever leert het item je de mount: hij wordt een spreuk, neemt geen plaats meer in je tassen en telt voor elk personage op het account, volgens de tooltips. De meeste mounts vragen nog de rijvaardigheid van hun ras, zoals Ram Riding of de nieuwe Galestrider Riding van de Skyborne. Je eerste mount is gratis: vanaf level 40 laat een quest van je ras, zoals Your First Horse, je er een kiezen. Kosten, trainers en de gratis mount per ras staan in de [rijgids](/nl/guides/riding/).
 
-De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
+De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 50 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
 
 ## Nieuw in WoW Forever
 
@@ -80,6 +80,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 m
 | [Red Qiraji Battle Tank](/nl/guides/mounts/red-qiraji-battle-tank/ "wh:item=21321:q3:inv_misc_qirajicrystal_02") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=234814">Qiraji Warlord</a> (en nog 14) | Ahn'Qiraj |
 | [Red Skeletal Horse](/nl/guides/mounts/red-skeletal-horse/ "wh:item=13331:q3:ability_mount_undeadhorse") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4731">Zachariah Post</a>, 20 goud | Tirisfal Glades |
 | [Red Skeletal Warhorse](/nl/guides/mounts/red-skeletal-warhorse/ "wh:item=18248:q4:ability_mount_undeadhorse") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12796">Raider Bork</a>, 100 goud | Alterac Valley, Arathi Basin en Warsong Gulch |
+| [Rivendare's Deathcharger](/nl/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> | Stratholme |
 | [Spotted Frostsaber](/nl/guides/mounts/spotted-frostsaber/ "wh:item=8632:q3:ability_mount_whitetiger") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 goud | Darnassus |
 | [Stormpike Battle Charger](/nl/guides/mounts/stormpike-battle-charger/ "wh:item=19030:q4:ability_mount_mountainram") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13216">Gaelden Hammersmith</a>, 800 goud | Alterac Mountains en Alterac Valley |
 | [Striped Frostsaber](/nl/guides/mounts/striped-frostsaber/ "wh:item=8631:q3:ability_mount_whitetiger") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=4730">Lelanai</a>, 20 goud | Darnassus |
@@ -159,7 +160,6 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 m
 | [Regal Galestrider](/nl/guides/mounts/regal-galestrider/ "wh:item=269682:q3:inv_craneskybornemount_c60_gray") | Nog niet bekend |  |
 | [Riding Kodo](/nl/guides/mounts/riding-kodo/ "wh:item=14062:q1:ability_mount_undeadhorse") | Nog niet bekend |  |
 | [Riding Turtle](/nl/guides/mounts/riding-turtle/ "wh:item=23720:q1:ability_hunter_pet_turtle") | Nog niet bekend |  |
-| [Rivendare's Deathcharger](/nl/guides/mounts/rivendares-deathcharger/ "wh:item=13335:q3:ability_mount_undeadhorse") | Nog niet bekend |  |
 | [Skeletal Horse](/nl/guides/mounts/skeletal-horse/ "wh:item=8583:q1:ability_mount_undeadhorse") | Nog niet bekend |  |
 | [Spectral Bear](/nl/guides/mounts/spectral-bear/ "wh:item=277718:q4:inv_bearmountblizzard") | Nog niet bekend |  |
 | [Spectral Wolf Pack](/nl/guides/mounts/spectral-wolf-pack/ "wh:item=286756:q4:8408196") | Nog niet bekend |  |

@@ -24,7 +24,7 @@ World of Warcraft: Forever est sorti. Les royaumes ont ouvert le 4 novembre à 1
 
 ## Ensuite : les raids du 9 décembre
 
-Le 9 décembre ouvrent Barrow Deeps pour 10 joueurs, Hyjal Summit pour 20 et Onyxia's Lair pour 40, voir [les trois raids du 9 décembre](/fr/news/blizzard-details-the-three-raids-of-9-december/). Blizzard n’a pas encore donné l’heure. Onyxia demande la [chaîne de quêtes d’accès](/fr/news/onyxias-lair-keeps-its-attunement-quest-chain/), et les [pièces de set demandent une chaîne de quêtes](/fr/news/tier-pieces-need-a-quest-chain-with-group-steps/) avec des étapes en groupe. Le Hardcore suit plus tard cet hiver.
+Le 9 décembre ouvrent Barrow Deeps pour 10 joueurs, Hyjal Summit pour 20 et Onyxia's Lair pour 40, voir [les trois raids du 9 décembre](/fr/news/blizzard-details-the-three-raids-of-9-december/). Ils ouvrent à 15 h 00 PST, 00 h 00 heure belge le 10 décembre, voir [l’heure par région](/fr/news/the-raids-open-at-15-00-pst-on-9-december/). Onyxia demande la [chaîne de quêtes d’accès](/fr/news/onyxias-lair-keeps-its-attunement-quest-chain/), et les [pièces de set demandent une chaîne de quêtes](/fr/news/tier-pieces-need-a-quest-chain-with-group-steps/) avec des étapes en groupe. Le Hardcore suit plus tard cet hiver.
 
 ## Les guides pour les premiers jours
 

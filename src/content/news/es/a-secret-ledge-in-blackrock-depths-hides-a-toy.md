@@ -35,6 +35,10 @@ Hace falta algo de parkour. Tómate tu tiempo con los saltos, porque un fallo te
 4. Camina hasta el final de la plataforma, todavía contra el muro, y empuja fuerte hacia la esquina de roca.
 5. Gira el hombro izquierdo hacia el muro y corre con cuidado a lo largo de él hasta caer en la esquina abierta. Déjate caer sobre el saliente de roca de abajo. Esa es la cornisa.
 
+## Date prisa
+
+El enano es el Rugged Traveler, y da la misión Ever After desde el nivel 48. Desaparece unos 5 minutos después de que el primer miembro de tu grupo entre en la mazmorra. ¿Llegas tarde? Reinicia la mazmorra y vuelve a intentarlo.
+
 ## Un atajo hacia Lord Incendius
 
 La cornisa también tiene una puerta. Te lleva a una cornisa justo encima del círculo de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9017">Lord Incendius</a>. No hay vuelta atrás, así que tómala solo si quieres ir allí. Sigue la cornisa hasta el final y salta con cuidado al puente de abajo.

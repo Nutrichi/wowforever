@@ -1,6 +1,6 @@
 ---
 title: "Shadowfang Keep"
-metaTitle: "De quests van Shadowfang Keep in WoW Forever: start, stappen en beloningen"
+metaTitle: "Quests van Shadowfang Keep in WoW Forever: start, stappen, beloningen"
 description: "Alle zes de quests van Shadowfang Keep in WoW Forever: de drie quests van de Horde uit de Sepulcher en de Undercity, en de classquests voor Paladins en Warlocks."
 short: "Quests"
 updated: 2026-12-03

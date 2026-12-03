@@ -3,17 +3,19 @@ title: "Frosty Lashling: come ottenere la mascotte in WoW Forever"
 metaTitle: "Come ottenere Frosty Lashling in WoW Forever"
 description: "Frosty Lashling è una mascotte da compagnia nuova in World of Warcraft: Forever."
 short: "Frosty Lashling"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: it
 manual: true
 faq:
   - q: "Come si ottiene Frosty Lashling in WoW Forever?"
-    a: "I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno."
+    a: "Viene da un Regurgitated Seed Pod, la ricompensa della missione ripetibile Feeding Time! a [Blackmaw Hold](/it/guides/dungeons/blackmaw-hold/). Verso la fine del dungeon porti la Fel-Tainted Flesh dei satiri Legashi al Flesh-Eating Lasher."
   - q: "Frosty Lashling è nuova in WoW Forever?"
     a: "Sì. Frosty Lashling è nuova in WoW Forever e non c'era in Classic."
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/item=249895"
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/item=249900"
 ---
 Frosty Lashling è una mascotte da compagnia nuova in World of Warcraft: Forever. La impari con <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249895"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frosty Lashling Bud</a>.
 
@@ -26,13 +28,14 @@ Frosty Lashling è una mascotte da compagnia nuova in World of Warcraft: Forever
 | | |
 |---|---|
 | Oggetto | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249895"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frosty Lashling Bud</a> |
-| Fonte | Non ancora noto |
+| Fonte | Missione: Feeding Time! |
+| Dove | Blackmaw Hold |
 | Nuova in Forever | sì |
 | Per tutto l'account | sì, secondo i dati del gioco |
 
 ## Come ottenerla
 
-I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.
+Viene da un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a>, la ricompensa della missione ripetibile <a href="https://www.wowhead.com/forever/quest=92067">Feeding Time!</a> a [Blackmaw Hold](/it/guides/dungeons/blackmaw-hold/). Verso la fine del dungeon porti la Fel-Tainted Flesh dei satiri Legashi al Flesh-Eating Lasher. Il baccello contiene per lo più erbe; il Frosty Lashling Bud è raro, in 7 dei primi 1026 baccelli. Il Wilted Lashling Bud esce molto più spesso dallo stesso baccello.
 
 ## Da sapere
 
@@ -40,13 +43,12 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 
 ## Altre mascotte dalla stessa fonte
 
-- [Albino Snapjaw](/it/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/it/guides/pets/azure-whelpling/)
-- [Azurky](/it/guides/pets/azurky/)
-- [Baby Shark](/it/guides/pets/baby-shark/)
-- [Blossoming Ancient](/it/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/it/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/it/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/it/guides/pets/disgusting-oozeling/)
+- [Excitable Slime](/it/guides/pets/excitable-slime/)
+- [Mechanical Chicken](/it/guides/pets/mechanical-chicken/)
+- [Poley](/it/guides/pets/poley/)
+- [Spirit of Summer](/it/guides/pets/spirit-of-summer/)
+- [Sprite Darter Hatchling](/it/guides/pets/sprite-darter-hatchling/)
+- [Terky](/it/guides/pets/terky/)
+- [Weevil K. Neevil](/it/guides/pets/weevil-k-neevil/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

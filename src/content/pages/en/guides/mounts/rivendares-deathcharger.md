@@ -1,13 +1,13 @@
 ---
 title: "Rivendare's Deathcharger: how to get the mount in WoW Forever"
 metaTitle: "How to get the Rivendare's Deathcharger mount in WoW Forever"
-description: "Rivendare's Deathcharger is a mount from Classic that returns in World of Warcraft: Forever. Source: Not known yet."
+description: "Rivendare's Deathcharger is a mount from Classic that returns in World of Warcraft: Forever. Source: Drop: Baron Rivendare."
 short: "Rivendare's Deathcharger"
 updated: 2026-10-09
 lang: "en"
 faq:
   - q: "How do you get Rivendare's Deathcharger in WoW Forever?"
-    a: "The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it. Riding it needs Journeyman Riding."
+    a: "It drops from Baron Rivendare in Stratholme. It drops in about 0.01% of kills. Riding it needs Journeyman Riding."
   - q: "Is Rivendare's Deathcharger new in WoW Forever?"
     a: "No. Rivendare's Deathcharger was already in Classic and returns in WoW Forever."
 sources:
@@ -26,7 +26,9 @@ Rivendare's Deathcharger is a mount from Classic that returns in World of Warcra
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> |
-| Source | Not known yet |
+| Source | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> |
+| Where | Stratholme |
+| Drop chance | 0.01% |
 | Level | 60 |
 | Riding | Journeyman Riding |
 | Speed | very fast |
@@ -35,7 +37,7 @@ Rivendare's Deathcharger is a mount from Classic that returns in World of Warcra
 
 ## How to get it
 
-The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it.
+It drops from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10440">Baron Rivendare</a> in Stratholme. It drops in about 0.01% of kills.
 
 Riding it needs Journeyman Riding.
 

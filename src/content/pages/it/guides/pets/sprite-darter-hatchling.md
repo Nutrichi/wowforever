@@ -43,6 +43,7 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 ## Altre mascotte dalla stessa fonte
 
 - [Excitable Slime](/it/guides/pets/excitable-slime/)
+- [Frosty Lashling](/it/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/it/guides/pets/mechanical-chicken/)
 - [Poley](/it/guides/pets/poley/)
 - [Spirit of Summer](/it/guides/pets/spirit-of-summer/)

@@ -2292,26 +2292,28 @@
    "icon": "ability_mount_undeadhorse",
    "quality": 3,
    "new": false,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "drop",
+   "zones": [
+    "Stratholme"
+   ],
    "level": 60,
    "riding": "Journeyman Riding",
    "fast": true,
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Drop: Baron Rivendare",
+    "nl": "Drop: Baron Rivendare",
+    "fr": "Butin: Baron Rivendare",
+    "es": "Botín: Baron Rivendare",
+    "it": "Bottino: Baron Rivendare",
+    "de": "Beute: Baron Rivendare"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Stratholme",
+    "nl": "Stratholme",
+    "fr": "Stratholme",
+    "es": "Stratholme",
+    "it": "Stratholme",
+    "de": "Stratholme"
    }
   },
   {

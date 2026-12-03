@@ -3,7 +3,7 @@ title: "Biomes in WoW Forever: elk biome, item en zone"
 metaTitle: "WoW Forever biomes: alle 10 biomes, biome-items en elke zone"
 description: "Wat biomes zijn in WoW Forever, welke trinkets en andere items in welk biome sterker worden, en het biome van elke zone, dungeon, raid en battleground."
 short: "Biomes"
-updated: 2026-12-01
+updated: 2026-12-03
 lang: nl
 manual: true
 faq:
@@ -46,7 +46,7 @@ World of Warcraft: Forever geeft elke zone, dungeon, raid en battleground een of
 | **Mountainous** | 26 | 1 | Redridge Mountains, Loch Modan, Stonetalon Mountains |
 | **Haunted** | 27 | 3 | Duskwood, Tirisfal Glades, Scholomance |
 | **Cavernous or Underground** | 17 | 1 | The Deadmines, Ironforge, Molten Core |
-| **Stronghold or City** | 46 | 1 | Stormwind City, Orgrimmar, Booty Bay |
+| **Stronghold or City** | 46 | 2 | Stormwind City, Orgrimmar, Booty Bay |
 | **Volcanic** | Nog geen gebied bekend | 1 | Nog geen gebied bekend |
 
 ## Biomes en BiS
@@ -55,7 +55,7 @@ Biomes en soorten wezens kwamen erbij om af te stappen van één vaste best in s
 
 ## Items per biome
 
-Het effect overal en het sterkere effect in het biome, zoals bekend op 1 december 2026. Items met twee versies hebben twee itemlevels.
+Het effect overal en het sterkere effect in het biome, zoals bekend op 3 december 2026. Items met twee versies hebben twee itemlevels.
 
 ### Forest and Grassland
 
@@ -132,6 +132,7 @@ Het effect overal en het sterkere effect in het biome, zoals bekend op 1 decembe
 | Item | Slot | Overal | In het biome |
 |---|---|---|---|
 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279863"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Black Horn Necklace</a> | Nek | +11 healing, +4 spellschade | Verdubbeld |
+| <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19287"><img class="wf-wh__icon" src="/wh/inv_misc_ticket_tarot_heroism_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darkmoon Card: Heroism</a> | Trinket | Heelt je soms 158 tot 238 als je in melee raakt | Twee keer zo vaak |
 
 ### Volcanic
 

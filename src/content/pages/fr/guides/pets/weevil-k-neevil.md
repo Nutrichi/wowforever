@@ -3,7 +3,7 @@ title: "Weevil K. Neevil : comment obtenir la mascotte dans WoW Forever"
 metaTitle: "Comment obtenir Weevil K. Neevil dans WoW Forever"
 description: "Weevil K. Neevil est une mascotte de compagnie nouvelle dans World of Warcraft: Forever."
 short: "Weevil K. Neevil"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: fr
 manual: true
 faq:
@@ -14,6 +14,8 @@ faq:
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/item=280456"
+  - name: "Icy Veins"
+    url: "https://www.icy-veins.com/wow-forever/news/get-a-unique-new-companion-pet-with-this-easy-wow-forever-quest/"
 ---
 Weevil K. Neevil est une mascotte de compagnie nouvelle dans World of Warcraft: Forever. Vous l'apprenez avec <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=280456"><img class="wf-wh__icon" src="/wh/inv_inscription_pigment_bug04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Weevil K. Neevil</a>.
 
@@ -34,6 +36,8 @@ Weevil K. Neevil est une mascotte de compagnie nouvelle dans World of Warcraft: 
 
 C'est la récompense de la quête <a href="https://www.wowhead.com/forever/quest=93176">My Little Friends</a>, dès le niveau 25, pour les deux factions.
 
+Amaryllis Webb donne la quête dans le Swamp of Sorrows, vers /way 25.1 54.1. Tu peux la prendre dès le niveau 25, mais vas-y vers 35, car les insectes vivent dans des zones plus hautes. Achète-lui l'Entomology Starter Kit (50 pièces d'argent au plus, moins cher avec la réputation) et ouvre-le pour obtenir le Bug Catching Net et le Field Guide. Capture ensuite trois spécimens : une Arbor Tarantula dans Northern Stranglethorn (vers 44, 20), un Hay Weevil dans les Arathi Highlands (vers 31, 28, 54, 38 ou 61, 56) et un Flesh Picker dans Desolace (vers 51, 58). Rapporte-les à Amaryllis Webb pour la mascotte.
+
 ## Bon à savoir
 
 Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise une fois, elle serait là pour chaque personnage. Blizzard ne l'a pas confirmé.
@@ -41,6 +45,7 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 ## Autres mascottes de même source
 
 - [Excitable Slime](/fr/guides/pets/excitable-slime/)
+- [Frosty Lashling](/fr/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/fr/guides/pets/mechanical-chicken/)
 - [Poley](/fr/guides/pets/poley/)
 - [Spirit of Summer](/fr/guides/pets/spirit-of-summer/)

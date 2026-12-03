@@ -1,14 +1,14 @@
 ---
 title: "Wild Chicken : comment obtenir la mascotte dans WoW Forever"
 metaTitle: "Comment obtenir Wild Chicken dans WoW Forever"
-description: "Wild Chicken est une mascotte de compagnie nouvelle dans World of Warcraft: Forever."
+description: "Wild Chicken est une mascotte de compagnie nouvelle dans World of Warcraft: Forever. L'œuf est un objet de Mount Hyjal, et il contient toujours la mascotte."
 short: "Wild Chicken"
-updated: 2026-09-30
+updated: 2026-12-03
 lang: fr
 manual: true
 faq:
   - q: "Comment obtenir Wild Chicken dans WoW Forever ?"
-    a: "Les fichiers du jeu WoW Forever contiennent cette mascotte, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront."
+    a: "L'œuf est un objet de Mount Hyjal, et il contient toujours la mascotte. D'après les joueurs, cela marche comme la quête du poulet en Westfall : trouve les poulets dans le coin d'Elderwild à Mount Hyjal et fais /chicken sur l'un d'eux jusqu'à ce qu'il devienne amical et propose une quête."
   - q: "Wild Chicken est-elle nouvelle dans WoW Forever ?"
     a: "Oui. Wild Chicken est nouvelle dans WoW Forever et n'existait pas dans Classic."
 sources:
@@ -26,13 +26,14 @@ Wild Chicken est une mascotte de compagnie nouvelle dans World of Warcraft: Fore
 | | |
 |---|---|
 | Objet | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=274956"><img class="wf-wh__icon" src="/wh/inv_egg_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild Chicken Egg</a> |
-| Source | Pas encore connue |
+| Source | Dans le monde: Wild Chicken Egg |
+| Où | Mount Hyjal |
 | Nouvelle dans Forever | oui |
 | Pour tout le compte | oui, selon les données du jeu |
 
 ## Comment l'obtenir
 
-Les fichiers du jeu WoW Forever contiennent cette mascotte, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront.
+L'œuf est un objet de Mount Hyjal, et il contient toujours la mascotte. D'après les joueurs, cela marche comme la quête du poulet en Westfall : trouve les poulets dans le coin d'Elderwild à Mount Hyjal et fais /chicken sur l'un d'eux jusqu'à ce qu'il devienne amical et propose une quête. Nourris-le, et il pond l'œuf. Les baies bleues pour la quête poussent sur un buisson au pied d'un arbre, sur une petite colline vers /way 13.5 44.3 ; les buissons rouges autour ne sont pas les bons. Toutes les étapes ne sont pas encore confirmées, et il faut peut-être un personnage de niveau 60.
 
 ## Bon à savoir
 
@@ -40,13 +41,7 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 
 ## Autres mascottes de même source
 
-- [Albino Snapjaw](/fr/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/fr/guides/pets/azure-whelpling/)
-- [Azurky](/fr/guides/pets/azurky/)
-- [Baby Shark](/fr/guides/pets/baby-shark/)
-- [Blossoming Ancient](/fr/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/fr/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/fr/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/fr/guides/pets/disgusting-oozeling/)
+- [Musical Gustjumper](/fr/guides/pets/musical-gustjumper/)
+- [Prairie Chicken](/fr/guides/pets/prairie-chicken/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

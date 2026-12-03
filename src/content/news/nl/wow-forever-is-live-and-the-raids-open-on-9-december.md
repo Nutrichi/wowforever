@@ -24,7 +24,7 @@ World of Warcraft: Forever is live. De realms gingen open op 4 november om 15.00
 
 ## Volgende stap: de raids op 9 december
 
-Op 9 december gaan Barrow Deeps voor 10 spelers, Hyjal Summit voor 20 en Onyxia's Lair voor 40 open, zie [de drie raids van 9 december](/nl/news/blizzard-details-the-three-raids-of-9-december/). Het uur heeft Blizzard nog niet genoemd. Voor Onyxia heb je de [attunement-questreeks](/nl/news/onyxias-lair-keeps-its-attunement-quest-chain/) nodig, en voor de [tier-stukken een questreeks](/nl/news/tier-pieces-need-a-quest-chain-with-group-steps/) met groepsstappen. Hardcore volgt later deze winter.
+Op 9 december gaan Barrow Deeps voor 10 spelers, Hyjal Summit voor 20 en Onyxia's Lair voor 40 open, zie [de drie raids van 9 december](/nl/news/blizzard-details-the-three-raids-of-9-december/). Ze openen om 15.00 uur PST, 00.00 uur Belgische tijd op 10 december, zie [het uur per regio](/nl/news/the-raids-open-at-15-00-pst-on-9-december/). Voor Onyxia heb je de [attunement-questreeks](/nl/news/onyxias-lair-keeps-its-attunement-quest-chain/) nodig, en voor de [tier-stukken een questreeks](/nl/news/tier-pieces-need-a-quest-chain-with-group-steps/) met groepsstappen. Hardcore volgt later deze winter.
 
 ## Gidsen voor de eerste dagen
 
