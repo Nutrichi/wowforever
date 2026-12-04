@@ -13,6 +13,8 @@ tags: ["forever", "raid", "tradeskills"]
 featured: false
 draft: false
 ---
+> **Update 4 december:** een hotfix veranderde negen setbonussen van zeven sets, meer in [onze post](/nl/news/seven-tier-sets-get-new-bonuses-before-the-raids/).
+
 De gecraftte versies van de eerste tier sets in World of Warcraft: Forever tonen sinds een hotfix hun stats. Er zijn 18 sets, één per spec, telkens met een gecraftte broek, handschoenen, schouders en laarzen. Je kan maar één gecraft tier-stuk tegelijk dragen.
 
 ## Stats bewust, bonussen niet definitief

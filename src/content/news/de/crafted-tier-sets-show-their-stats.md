@@ -13,6 +13,8 @@ tags: ["forever", "raid", "tradeskills"]
 featured: false
 draft: false
 ---
+> **Update vom 4. Dezember:** Ein Hotfix hat neun Setboni von sieben Sets geändert, mehr in [unserem Beitrag](/de/news/seven-tier-sets-get-new-bonuses-before-the-raids/).
+
 Die hergestellten Versionen der ersten Tier-Sets in World of Warcraft: Forever zeigen seit einem Hotfix ihre Werte. Es gibt 18 Sets, eines pro Spezialisierung, jeweils mit hergestellten Beinen, Handschuhen, Schultern und Stiefeln. Du kannst nur ein hergestelltes Tier-Teil gleichzeitig tragen.
 
 ## Werte mit Absicht, Boni noch nicht fertig

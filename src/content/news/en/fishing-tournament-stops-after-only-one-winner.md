@@ -12,6 +12,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Update 4 December:** since the hotfixes of 3 December, Tastyfish schools keep spawning until the end of the event, also after all winners are known, more in [our post](/news/eye-for-an-eye-now-hits-whoever-struck-you/).
+
 > **Update 14 November:** since the hotfixes of 13 November, many more players per ruleset can win the weekly tournament, more in [our post](/news/dual-spec-no-longer-wipes-your-action-bars/).
 
 The fishing tournament in Stranglethorn Vale is bugged on the live servers of World of Warcraft: Forever. Only the first player who handed in 40 Speckled Tastyfish got the Master Angler title. After that, no more Tastyfish schools appeared.

@@ -12,6 +12,8 @@ tags: ["forever", "raid", "tradeskills"]
 featured: false
 draft: false
 ---
+> **Update 4 December:** a hotfix changed nine set bonuses of seven sets, more in [our post](/news/seven-tier-sets-get-new-bonuses-before-the-raids/).
+
 The crafted versions of the first tier sets in World of Warcraft: Forever show their stats since a hotfix. There are 18 sets, one for each spec, each with crafted legs, gloves, shoulders and boots. You can wear only one crafted tier piece at a time.
 
 ## Stats on purpose, bonuses not final

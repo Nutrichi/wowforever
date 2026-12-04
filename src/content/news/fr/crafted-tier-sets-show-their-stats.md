@@ -13,6 +13,8 @@ tags: ["forever", "raid", "tradeskills"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 4 décembre :** un correctif a modifié neuf bonus de sept sets, plus de détails dans [notre article](/fr/news/seven-tier-sets-get-new-bonuses-before-the-raids/).
+
 Les versions fabriquées des premiers sets de tier de World of Warcraft: Forever montrent leurs stats depuis un hotfix. Il y a 18 sets, un par spécialisation, chacun avec jambes, gants, épaules et bottes fabriqués. Vous ne pouvez porter qu'une seule pièce de tier fabriquée à la fois.
 
 ## Des stats voulues, des bonus provisoires

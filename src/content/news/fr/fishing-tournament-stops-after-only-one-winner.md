@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Mise à jour du 4 décembre :** depuis les correctifs du 3 décembre, les bancs de Tastyfish apparaissent jusqu'à la fin de l'événement, même quand tous les gagnants sont connus, plus de détails dans [notre article](/fr/news/eye-for-an-eye-now-hits-whoever-struck-you/).
+
 > **Mise à jour du 14 novembre :** depuis les correctifs du 13 novembre, beaucoup plus de joueurs par ruleset peuvent gagner le tournoi hebdomadaire, plus de détails dans [notre article](/fr/news/dual-spec-no-longer-wipes-your-action-bars/).
 
 Le tournoi de pêche de Stranglethorn Vale est bogué sur les serveurs live de World of Warcraft: Forever. Seul le premier joueur qui a rendu 40 Speckled Tastyfish a reçu le titre Master Angler. Ensuite, plus aucun banc de Tastyfish n'est apparu.

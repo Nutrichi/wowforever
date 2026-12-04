@@ -13,6 +13,8 @@ tags: ["forever", "raid", "tradeskills"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 4 dicembre:** una correzione ha cambiato nove bonus di sette set, di più nel [nostro articolo](/it/news/seven-tier-sets-get-new-bonuses-before-the-raids/).
+
 Le versioni craftate dei primi set tier di World of Warcraft: Forever mostrano le statistiche da un hotfix. Ci sono 18 set, uno per specializzazione, ognuno con gambali, guanti, spallacci e stivali craftati. Puoi indossare un solo pezzo tier craftato alla volta.
 
 ## Statistiche volute, bonus non definitivi
