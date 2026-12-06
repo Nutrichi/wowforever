@@ -26,7 +26,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Update 6 December:** on 7 December Shadow Weaving gives 3% Shadow damage per stack, and Improved Mind Flay raises each next tick by 18/25%. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December Shadow Weaving gives 3% Shadow damage per stack, and Improved Mind Flay raises each next tick by 18/25%. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 The Shadow Priest in WoW Forever deals Shadow damage with two damage over time spells, Mind Blast and Mind Flay, and heals the party at the same time through Vampiric Embrace. Mana is rarely a problem. Movement is: the Priest has almost no tools for it. This guide covers the build, rotation, Shadowform, mana, stats and gear.
 
@@ -42,7 +42,7 @@ The Shadow Priest in WoW Forever deals Shadow damage with two damage over time s
 
 ## What changes for Shadow
 
-- **Improved Mind Flay is new.** Every tick of Mind Flay deals 20% more than the tick before at 2/2, so the last tick is the strongest.
+- **Improved Mind Flay is new.** Every tick of Mind Flay deals 25% more than the tick before at 2/2, so the last tick is the strongest.
 - **Vampiric Embrace lasts 30 seconds.** It heals all party members for 10% of the Shadow damage you deal, and you for 20%, and can stay up for the whole fight. Until the maintenance of 17 November the party got 20% as well.
 - **Shadowform does more.** 10% more Shadow damage, 50% lower mana cost for Shadow spells, 100% more critical strike damage bonus for Shadow spells and 15% less physical damage taken.
 - **Silence also interrupts.** 5 seconds of silence and a 3 second interrupt in one button.
@@ -104,9 +104,9 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | Talent | What it does in Forever |
 |---|---|
 | **Mind Flay** | Your filler: Shadow damage over 3 seconds and a 50% slow |
-| **Improved Mind Flay** | Each tick of Mind Flay 20% stronger than the one before. Never cut a Mind Flay short |
+| **Improved Mind Flay** | Each tick of Mind Flay 25% stronger than the one before. Never cut a Mind Flay short |
 | **Vampiric Embrace** | 10% of your Shadow damage heals the whole party for 30 seconds, 20% heals you. The main reason a group brings you |
-| **Shadow Weaving** | Each Shadow spell makes the target take 2% more Shadow damage from you, up to 10% at 5 stacks |
+| **Shadow Weaving** | Each Shadow spell makes the target take 3% more Shadow damage from you, up to 15% at 5 stacks |
 | **Silence** | Silences for 5 seconds and interrupts for 3. Whether raids need it is not known yet |
 | **Darkness** | 10% more Shadow damage at 5/5 |
 | **Dark Inspiration** | 15% more Spirit for you and your party after Mind Blast or a full Mind Flay |

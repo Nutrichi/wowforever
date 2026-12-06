@@ -1,6 +1,6 @@
 ---
 title: "Ragefire Chasm"
-metaTitle: "De quests van Ragefire Chasm in WoW Forever: start, stappen en beloningen"
+metaTitle: "Quests van Ragefire Chasm in WoW Forever: stappen en beloning"
 description: "Alle vijf de quests van Ragefire Chasm in WoW Forever: waar elke quest begint in Orgrimmar, Thunder Bluff en de Undercity, wat je moet doen en de beloningen."
 short: "Quests"
 updated: 2026-10-19

@@ -1,6 +1,6 @@
 ---
 title: "Veteran Adventurer's Loyal Companion : comment obtenir la monture dans WoW Forever"
-metaTitle: "Comment obtenir la monture Veteran Adventurer's Loyal Companion dans WoW Forever"
+metaTitle: "Monture Veteran Adventurer's Loyal Companion dans WoW Forever"
 description: "Veteran Adventurer's Loyal Companion est une monture nouvelle dans World of Warcraft: Forever. Source: Pas encore connue."
 short: "Veteran Adventurer's Loyal Companion"
 updated: 2026-10-09

@@ -1,6 +1,6 @@
 ---
 title: "Veteran Adventurer's Loyal Companion: zo krijg je de mount in WoW Forever"
-metaTitle: "Zo krijg je de mount Veteran Adventurer's Loyal Companion in WoW Forever"
+metaTitle: "Mount Veteran Adventurer's Loyal Companion in WoW Forever"
 description: "Veteran Adventurer's Loyal Companion is een mount die nieuw is in World of Warcraft: Forever. Bron: Nog niet bekend."
 short: "Veteran Adventurer's Loyal Companion"
 updated: 2026-10-09

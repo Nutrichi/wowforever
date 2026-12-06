@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Cathedral"
-metaTitle: "Die Quests der Scarlet Monastery Cathedral in WoW Forever: Start, Schritte und Belohnungen"
+metaTitle: "Scarlet Monastery Cathedral: Quests in WoW Forever"
 description: "Die Quests der Cathedral von Scarlet Monastery in WoW Forever: Into The Scarlet Monastery, In the Name of the Light und Hearts of Zeal, wo sie beginnen und die Belohnungen."
 short: "Quests"
 updated: 2026-10-19

@@ -1,6 +1,6 @@
 ---
 title: "Paladin in WoW Forever"
-metaTitle: "WoW Forever Paladin: spec, talenti, rotazione, stats, BiS e livellamento"
+metaTitle: "WoW Forever Paladin: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sul Paladin di WoW Forever in una pagina: Holy, Protection e Retribution, talenti, rotazione, statistiche, liste BiS, livellamento, missioni di classe, razze e consigli."
 short: "Paladin"
 updated: 2026-11-18

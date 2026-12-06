@@ -12,7 +12,7 @@ faq:
   - q: "Que fait Death Mark ?"
     a: "C'est le dernier talent de l'arbre Subtlety depuis le 2 novembre : un coup de grâce qui stocke une partie de vos dégâts par point de combo, Garrote et Rupture deux fois plus vite, et les inflige après 6 secondes. 25 Énergie, 20 mètres, 10 secondes de recharge."
   - q: "Que fait Boot Knife ?"
-    a: "C'est nouveau au sixième rang : à 5/5, chaque Shank ajoute 2 points de combo. Shank est une frappe de main gauche peu chère que chaque Rogue apprend au niveau 24."
+    a: "C'est nouveau au sixième rang : à 5/5, chaque Shank ajoute 2 points de combo, et le coup de grâce suivant coûte 10 Énergie de moins. Shank est une frappe de main gauche peu chère que chaque Rogue apprend au niveau 24."
   - q: "Ambush ou saignements : quel build Subtlety choisir ?"
     a: "Le build Ambush demande des dagues et de se placer derrière la cible, il est donc idéal en donjon et en raid. Le build saignements ignore l'armure et marche partout, même seul face à un monstre, mais certains monstres sont immunisés aux saignements."
   - q: "Quelle race choisir pour un Subtlety Rogue ?"
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre les Rogues gagnent des dégâts (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Rupture et Garrote +18 %). Hemorrhage inflige 145 % des dégâts de l'arme, 210 % avec une dague, et augmente Rupture et Garrote de 40 %. Boot Knife réduit de 10 points d'Energy le prochain coup de grâce, et le plafond de Death Mark augmente de 50 %. Les tableaux ci-dessous suivront quand le correctif sera en ligne, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 6 décembre :** le 7 décembre les Rogues gagnent des dégâts (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Rupture et Garrote +18 %). Hemorrhage inflige 145 % des dégâts de l'arme, 210 % avec une dague, et augmente Rupture et Garrote de 40 %. Boot Knife réduit de 10 points d'Energy le prochain coup de grâce, et le plafond de Death Mark augmente de 50 %. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -116,9 +116,9 @@ Le build PvP, 16/14/21, est le même pour les trois spécialisations du Rogue : 
 | **Serrated Blades** | Vos attaques ignorent 9 % d'armure, et Rupture inflige 30 % de dégâts en plus |
 | **Premeditation** | Ajoute 2 points de combo à votre cible |
 | **Preparation** | Termine le temps de recharge de vos autres techniques de Rogue |
-| **Hemorrhage** | 145 % des dégâts de l'arme avec une dague, et 15 % de dégâts de Rupture en plus sur la cible pendant 15 secondes |
+| **Hemorrhage** | 210 % des dégâts de l'arme avec une dague, et 40 % de dégâts de Rupture en plus sur la cible pendant 15 secondes. Sans dague 145 %, et Garrote profite aussi des 40 % |
 | **Dirty Deeds** | Cheap Shot et Garrote coûtent 20 Énergie de moins, et Garrote ne demande plus d'être derrière la cible |
-| **Boot Knife** | À 5/5, chaque Shank ajoute 2 points de combo |
+| **Boot Knife** | À 5/5, chaque Shank ajoute 2 points de combo, et le coup de grâce suivant coûte 10 Énergie de moins |
 | **Death Mark** | Un coup de grâce qui stocke une partie de vos dégâts par point de combo, Garrote et Rupture deux fois plus vite, et les inflige après 6 secondes. 25 Énergie, 10 secondes de recharge |
 
 ## Rotation

@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Library"
-metaTitle: "Les quêtes de la Scarlet Monastery Library dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes de Scarlet Monastery Library dans WoW Forever"
 description: "Les huit quêtes de la Library de Scarlet Monastery dans WoW Forever : les livres de l’Athenaeum, la nouvelle quête Past Due, les grandes quêtes des deux factions et les récompenses."
 short: "Quêtes"
 updated: 2026-10-19

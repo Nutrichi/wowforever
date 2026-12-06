@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Aggiornamento del 6 dicembre:** il 7 dicembre gli orsi hanno Natural Reaction con il 2/4/6/8/10% di schivata, Thick Hide con 1/2/3 di armatura per livello e un Lacerate con il 20% dei danni dell'arma per accumulo, mentre Maul, Lacerate e Primal Bite generano meno minaccia per punto di danno. Le tabelle qui sotto seguiranno quando la correzione sarà attiva, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Aggiornamento del 6 dicembre:** il 7 dicembre gli orsi hanno Natural Reaction con il 2/4/6/8/10% di schivata, Thick Hide con 1/2/3 di armatura per livello e un Lacerate con il 20% dei danni dell'arma per accumulo, mentre Maul, Lacerate e Primal Bite generano meno minaccia per punto di danno. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Il Feral Druid di WoW Forever sono due spec in una: un felino che fa danni in mischia con energia e Combo Points, e un orso che tanka con la rabbia. Puoi costruire per uno dei due o tenerli entrambi. Il vecchio powershifting non c'è più, ma Shifting Power trasforma il mana in energia, e puoi usare i consumabili e parlare con la maggior parte dei PNG senza uscire dalla forma. Questa guida copre quattro build per il livello 60, i talenti chiave, le due rotazioni, le risorse, le stats e le razze.
 
@@ -109,7 +109,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **Primal Bite** | Un morso al 100% dei danni dell'arma più un bonus, con molta minaccia |
 | **Blood Frenzy** | 5 rabbia in più con un critico in Bear Form, un Combo Point in più con un critico in Cat Form |
 | **Leader of the Pack** | Il 3% di probabilità di critico in più in mischia e a distanza per il gruppo o il raid entro 45 metri |
-| **Natural Reaction** | Il 5% di schivata in più e 5 rabbia a ogni schivata |
+| **Natural Reaction** | Il 10% di schivata in più e 5 rabbia a ogni schivata |
 | **Rend and Tear** | Il 10% di danni in più con le abilità in mischia sui bersagli che sanguinano, anche sul sanguinamento di Pounce dall'11 novembre |
 | **Furor** | 10 rabbia entrando in Bear Form; Cat Form ti restituisce l'energia che avevi, più 10 energia per ogni secondo passato fuori da Bear Form |
 

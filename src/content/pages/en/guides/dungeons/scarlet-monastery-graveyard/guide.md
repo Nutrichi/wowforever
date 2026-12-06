@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Graveyard"
-metaTitle: "Scarlet Monastery Graveyard guide for WoW Forever: route, trash and bosses"
+metaTitle: "WoW Forever Scarlet Monastery Graveyard: route, trash and bosses"
 description: "How to run the Graveyard of Scarlet Monastery in WoW Forever: the way in through Tirisfal Glades, the route to Honor's Tomb, the three rares and the two bosses."
 short: "Guide"
 updated: 2026-10-19

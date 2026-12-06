@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Armory"
-metaTitle: "Guida alla Scarlet Monastery Armory per WoW Forever: percorso, trash e Herod"
+metaTitle: "WoW Forever Scarlet Monastery Armory: percorso, trash e Herod"
 description: "Come affrontare l’Armory di Scarlet Monastery in WoW Forever: la Scarlet Key, il percorso nei Training Grounds e nelle armerie, il trash e lo scontro con Herod."
 short: "Guida"
 updated: 2026-10-19

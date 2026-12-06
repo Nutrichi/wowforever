@@ -1,6 +1,6 @@
 ---
 title: "Bibliotheekboeken in WoW Forever: elke plek en beloning"
-metaTitle: "WoW Forever bibliotheekboeken: alle 39 plekken met /way, de beloningen en waar je ze inlevert"
+metaTitle: "WoW Forever bibliotheekboeken: alle 39 plekken, beloningen, inleveren"
 description: "Waar je elk bibliotheekboek in WoW Forever vindt: 39 boeken met /way in vier levelgroepen, waar de Alliance en de Horde ze inleveren, en de beloningen voor 10, 20, 25 en 35 boeken."
 short: "Bibliotheekboeken"
 updated: 2026-11-30

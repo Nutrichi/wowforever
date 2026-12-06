@@ -1,6 +1,6 @@
 ---
 title: "Warrior in WoW Forever"
-metaTitle: "WoW Forever Warrior: spec, talenti, rotazione, stats, BiS e livellamento"
+metaTitle: "WoW Forever Warrior: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sul Warrior di WoW Forever in una pagina: Arms, Fury e Protection, posture, talenti, rotazione, statistiche, liste BiS, livellamento, razze e consigli."
 short: "Warrior"
 updated: 2026-11-18

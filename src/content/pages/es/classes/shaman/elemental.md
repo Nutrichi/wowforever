@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre Call of Thunder también reduce a la mitad el coste de maná de Lightning Bolt y Chain Lightning, y Lightning Mastery tiene un tiempo de reutilización de 2 minutos. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre Call of Thunder también reduce a la mitad el coste de maná de Lightning Bolt y Chain Lightning, y Lightning Mastery tiene un tiempo de reutilización de 2 minutos. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/shamans-lose-lava-burst-before-the-launch/).
 
@@ -111,7 +111,7 @@ Una segunda build de PvP va a Restoration por Nature's Swiftness, para una sanac
 | **Trial by Fire** | A 2/2: Fire Nova hace un 20 % más de daño con un tiempo de reutilización 4 segundos menor, y Magma Totem dura 20 segundos más |
 | **Eye of the Storm** | Un 70 % de probabilidad de que el daño no retrase Lightning Bolt y Chain Lightning |
 | **Earthbound** | Earthbind Totem inmoviliza a los enemigos cercanos 5 segundos al ponerlo |
-| **Call of Thunder** | Un 5 % más de probabilidad de crítico para Lightning Bolt y Chain Lightning |
+| **Call of Thunder** | Un 5 % más de probabilidad de crítico para Lightning Bolt y Chain Lightning, y reduce a la mitad su coste de maná |
 | **Lightning Overload** | A 3/3: un 30 % de probabilidad de que Lightning Bolt y Chain Lightning lancen una segunda copia con la mitad del daño, gratis y sin amenaza |
 | **Elemental Fury** | A 1/5: un 20 % más de daño crítico para tus hechizos de fuego, escarcha y naturaleza y tus Searing y Magma Totems |
 

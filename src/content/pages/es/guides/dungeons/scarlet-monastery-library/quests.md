@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Library"
-metaTitle: "Las misiones de la Scarlet Monastery Library en WoW Forever: inicio, pasos y recompensas"
+metaTitle: "Misiones de Scarlet Monastery Library en WoW Forever"
 description: "Las ocho misiones de la Library de Scarlet Monastery en WoW Forever: los libros del Athenaeum, la nueva misión Past Due, las grandes misiones de las dos facciones y las recompensas."
 short: "Misiones"
 updated: 2026-10-19

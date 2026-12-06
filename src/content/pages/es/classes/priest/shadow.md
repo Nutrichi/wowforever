@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre Shadow Weaving da un 3% de daño de sombras por acumulación, e Improved Mind Flay aumenta cada tick siguiente un 18/25%. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre Shadow Weaving da un 3% de daño de sombras por acumulación, e Improved Mind Flay aumenta cada tick siguiente un 18/25%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 El Shadow Priest de WoW Forever hace daño de Sombra con dos hechizos de daño en el tiempo, Mind Blast y Mind Flay, y cura al grupo a la vez con Vampiric Embrace. El maná casi nunca es un problema. La movilidad sí: el Priest casi no tiene herramientas para moverse. Esta guía cubre la build, la rotación, Shadowform, el maná, los stats y el equipo.
 
@@ -43,7 +43,7 @@ El Shadow Priest de WoW Forever hace daño de Sombra con dos hechizos de daño e
 
 ## Qué cambia para Shadow
 
-- **Improved Mind Flay es nuevo.** A 2/2, cada tick de Mind Flay hace un 20% más que el anterior, así que el último tick es el más fuerte.
+- **Improved Mind Flay es nuevo.** A 2/2, cada tick de Mind Flay hace un 25% más que el anterior, así que el último tick es el más fuerte.
 - **Vampiric Embrace dura 30 segundos.** Cura a todos los miembros del grupo por el 10% del daño de Sombra que haces, y a ti por el 20%, y puede estar activo todo el combate. Hasta el mantenimiento del 17 de noviembre, el grupo también recibía el 20%.
 - **Shadowform hace más.** Un 10% más de daño de Sombra, un 50% menos de coste de maná en hechizos de Sombra, un 100% más de bonificación al daño crítico de los hechizos de Sombra y un 15% menos de daño físico recibido.
 - **Silence también interrumpe.** 5 segundos de silencio y 3 segundos de interrupción en un solo botón.
@@ -105,9 +105,9 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | Talento | Qué hace en Forever |
 |---|---|
 | **Mind Flay** | Tu relleno: daño de Sombra durante 3 segundos y un 50% de ralentización |
-| **Improved Mind Flay** | Cada tick de Mind Flay un 20% más fuerte que el anterior. Nunca cortes un Mind Flay |
+| **Improved Mind Flay** | Cada tick de Mind Flay un 25% más fuerte que el anterior. Nunca cortes un Mind Flay |
 | **Vampiric Embrace** | El 10% de tu daño de Sombra cura a todo el grupo durante 30 segundos, el 20% te cura a ti. La razón principal para llevarte |
-| **Shadow Weaving** | Cada hechizo de Sombra hace que el objetivo reciba un 2% más de tu daño de Sombra, hasta un 10% con 5 acumulaciones |
+| **Shadow Weaving** | Cada hechizo de Sombra hace que el objetivo reciba un 3% más de tu daño de Sombra, hasta un 15% con 5 acumulaciones |
 | **Silence** | 5 segundos de silencio y 3 de interrupción. Aún no se sabe si las bandas lo necesitarán |
 | **Darkness** | Un 10% más de daño de Sombra a 5/5 |
 | **Dark Inspiration** | Un 15% más de Espíritu para ti y tu grupo tras Mind Blast o un Mind Flay completo |

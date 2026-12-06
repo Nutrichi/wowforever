@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre Holy Shock cura un 20% más antes de modificadores, y Oath of Light da un 50% más. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre Holy Shock cura un 20% más antes de modificadores, y Oath of Light da un 50% más. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 El Holy Paladin de WoW Forever es el sanador más sencillo del juego. Lanzas curas con tiempo de lanzamiento, curas por cifras grandes y vives de los críticos, que te devuelven maná gracias a Illumination. No tienes curación en el tiempo ni escudos: curas lo que está herido. Esta guía cubre la build de nivel 60, Holy Shock y Light's Vigil, la prioridad de curación, el maná, los sellos, los stats y las razas.
 

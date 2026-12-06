@@ -1,6 +1,6 @@
 ---
 title: "Veteran Adventurer's Loyal Companion: how to get the mount in WoW Forever"
-metaTitle: "How to get the Veteran Adventurer's Loyal Companion mount in WoW Forever"
+metaTitle: "Veteran Adventurer's Loyal Companion mount in WoW Forever"
 description: "Veteran Adventurer's Loyal Companion is a mount that is new in World of Warcraft: Forever. Source: Not known yet."
 short: "Veteran Adventurer's Loyal Companion"
 updated: 2026-10-09

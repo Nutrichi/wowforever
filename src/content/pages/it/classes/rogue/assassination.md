@@ -10,7 +10,7 @@ faq:
   - q: "L’Assassination Rogue è forte in WoW Forever?"
     a: "Sì. Venom e Shank mettono i veleni al centro della spec, e Mutilate dà ai pugnali un generatore tutto loro dal livello 40. Ora i veleni possono fare critici e scalano con il potere d’attacco, quindi la spec cresce bene con equipaggiamento e livelli. La rotazione è intensa e serve un buon equipaggiamento per brillare."
   - q: "Cosa fa Mutilate?"
-    a: "Mutilate è un nuovo talento nella settima riga: un attacco istantaneo con entrambe le armi per il 90% dei danni dell’arma più un bonus, il 20% più forte contro i bersagli avvelenati, che dà 2 punti combo. Richiede pugnali e 30 punti in Assassination, quindi lo ottieni al livello 40."
+    a: "Mutilate è un nuovo talento nella settima riga: un attacco istantaneo con entrambe le armi per il 100% dei danni dell’arma più un bonus, il 50% più forte contro i bersagli avvelenati, che dà 2 punti combo. Richiede pugnali e 30 punti in Assassination, quindi lo ottieni al livello 40."
   - q: "Cosa fa Venom?"
     a: "Dal 2 novembre Venom è un talento passivo nella quinta riga: Shank aumenta i tuoi danni da veleno del 30% e la probabilità di applicare i veleni del 20% per 6 secondi. Shank è un colpo economico con la mano secondaria che ogni Rogue impara al livello 24."
   - q: "Quali veleni uso?"
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/assassination/"
 ---
-> **Aggiornamento del 6 dicembre:** il 7 dicembre i Rogue guadagnano danni (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture e Garrote +18%), e Mutilate fa il 100% dei danni dell'arma e il 50% in più ai bersagli avvelenati. Le tabelle qui sotto seguiranno quando la correzione sarà attiva, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Aggiornamento del 6 dicembre:** il 7 dicembre i Rogue guadagnano danni (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture e Garrote +18%), e Mutilate fa il 100% dei danni dell'arma e il 50% in più ai bersagli avvelenati. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Aggiornamento del 4 novembre:** le build e i talenti qui sotto seguono i nuovi alberi delle note di sviluppo del 2 novembre, di più nel [nostro articolo](/it/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -46,7 +46,7 @@ L’Assassination Rogue di WoW Forever è l’avvelenatore. Venom rafforza i tuo
 
 ## Cosa cambia per Assassination
 
-- **Mutilate è nuovo.** Attacca con entrambi i pugnali per 2 punti combo, il 20% più forte contro i bersagli avvelenati. Dal 2 novembre è nella settima riga, quindi lo ottieni al livello 40.
+- **Mutilate è nuovo.** Attacca con entrambi i pugnali per 2 punti combo, il 50% più forte contro i bersagli avvelenati. Dal 2 novembre è nella settima riga, quindi lo ottieni al livello 40.
 - **Venom è nuovo.** Un talento passivo nella quinta riga: ogni Shank dà per 6 secondi il 30% di danni da veleno in più e il 20% di probabilità in più di applicare i veleni. Shank stesso è nuovo per ogni Rogue al livello 24: un colpo economico con la mano secondaria che restituisce 15 di energia.
 - **I veleni fanno critici** e diventano più forti con il potere d’attacco. Ora Malice conta anche per i veleni.
 - **Improved Poisons fa di più.** Il 10% di probabilità in più di applicare i veleni e il 50% di probabilità di conservare la carica a 5/5.

@@ -1,6 +1,6 @@
 ---
 title: "Gnomeregan"
-metaTitle: "Les quêtes de Gnomeregan dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes de Gnomeregan dans WoW Forever : étapes, récompenses"
 description: "Les douze quêtes de Gnomeregan dans WoW Forever : celles de l’Alliance à Tinker Town et Kharanos, Rig Wars pour la Horde, les trois quêtes de l’intérieur et les récompenses."
 short: "Quêtes"
 updated: 2026-11-22

@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember gibt Shadow Weaving 3% Schattenschaden pro Stapel, und Improved Mind Flay erhöht jeden weiteren Tick um 18/25%. Die Tabellen unten folgen, sobald der Hotfix live ist, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 6. Dezember:** Am 7. Dezember gibt Shadow Weaving 3% Schattenschaden pro Stapel, und Improved Mind Flay erhöht jeden weiteren Tick um 18/25%. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Der Shadow Priest in WoW Forever macht Schattenschaden mit zwei Zaubern, die Schaden über Zeit verursachen, Mind Blast und Mind Flay, und heilt gleichzeitig die Gruppe mit Vampiric Embrace. Mana ist selten ein Problem. Mobilität schon: Der Priest hat dafür kaum Mittel. Dieser Guide behandelt den Build, die Rotation, Shadowform, Mana, Werte und Ausrüstung.
 
@@ -43,7 +43,7 @@ Der Shadow Priest in WoW Forever macht Schattenschaden mit zwei Zaubern, die Sch
 
 ## Was sich für Shadow ändert
 
-- **Improved Mind Flay ist neu.** Bei 2/2 macht jeder Tick von Mind Flay 20 % mehr als der vorige, der letzte Tick ist also der stärkste.
+- **Improved Mind Flay ist neu.** Bei 2/2 macht jeder Tick von Mind Flay 25 % mehr als der vorige, der letzte Tick ist also der stärkste.
 - **Vampiric Embrace hält 30 Sekunden.** Es heilt alle Gruppenmitglieder um 10 % des Schattenschadens, den du machst, dich selbst um 20 %, und kann den ganzen Kampf aktiv bleiben. Bis zur Wartung am 17. November bekam auch die Gruppe 20 %.
 - **Shadowform kann mehr.** 10 % mehr Schattenschaden, 50 % weniger Manakosten für Schattenzauber, 100 % mehr Bonus auf kritischen Schaden von Schattenzaubern und 15 % weniger erlittener körperlicher Schaden.
 - **Silence unterbricht jetzt auch.** 5 Sekunden Stille und 3 Sekunden Unterbrechung auf einer Taste.
@@ -105,9 +105,9 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 | Talent | Was es in Forever tut |
 |---|---|
 | **Mind Flay** | Dein Füller: Schattenschaden über 3 Sekunden und 50 % Verlangsamung |
-| **Improved Mind Flay** | Jeder Tick von Mind Flay 20 % stärker als der vorige. Brich Mind Flay nie ab |
+| **Improved Mind Flay** | Jeder Tick von Mind Flay 25 % stärker als der vorige. Brich Mind Flay nie ab |
 | **Vampiric Embrace** | 10 % deines Schattenschadens heilen 30 Sekunden lang die ganze Gruppe, 20 % heilen dich. Der Hauptgrund, dich mitzunehmen |
-| **Shadow Weaving** | Jeder Schattenzauber lässt das Ziel 2 % mehr Schattenschaden von dir erleiden, bis 10 % bei 5 Stapeln |
+| **Shadow Weaving** | Jeder Schattenzauber lässt das Ziel 3 % mehr Schattenschaden von dir erleiden, bis 15 % bei 5 Stapeln |
 | **Silence** | 5 Sekunden Stille und 3 Sekunden Unterbrechung. Ob Schlachtzüge es brauchen, ist noch offen |
 | **Darkness** | 10 % mehr Schattenschaden bei 5/5 |
 | **Dark Inspiration** | 15 % mehr Willenskraft für dich und deine Gruppe nach Mind Blast oder einem vollen Mind Flay |

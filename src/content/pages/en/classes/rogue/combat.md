@@ -26,7 +26,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/combat/"
 ---
-> **Update 6 December:** on 7 December Rogues get more damage (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%), and Aggression raises Eviscerate and Sinister Strike by 10/20/30%. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December Rogues get more damage (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%), and Aggression raises Eviscerate and Sinister Strike by 10/20/30%. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -116,7 +116,7 @@ The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Pre
 | **Hack and Slash** | Swords and axes: 5% chance for an extra swing. Daggers and fist weapons: more critical strike chance. Maces: 15% armor penetration |
 | **Blade Flurry** | 20% more attack speed, and your attacks also hit a nearby enemy, for 15 seconds |
 | **Weapon Expertise** | Your attacks are dodged and parried 2% less often |
-| **Aggression** | Sinister Strike and Eviscerate deal 15% more damage |
+| **Aggression** | Sinister Strike and Eviscerate deal 30% more damage |
 | **Flash of Steel** | Shank gives up to 15 more Energy and its cooldown drops by up to 2 seconds |
 | **Adrenaline Rush** | Energy regenerates 100% faster for 15 seconds |
 

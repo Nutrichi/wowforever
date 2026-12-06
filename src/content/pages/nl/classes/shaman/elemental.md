@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Update 6 december:** op 7 december halveert Call of Thunder ook de manakost van Lightning Bolt en Chain Lightning, en heeft Lightning Mastery een cooldown van 2 minuten. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december halveert Call of Thunder ook de manakost van Lightning Bolt en Chain Lightning, en heeft Lightning Mastery een cooldown van 2 minuten. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/shamans-lose-lava-burst-before-the-launch/).
 
@@ -111,7 +111,7 @@ Een tweede PvP-build gaat in Restoration voor Nature's Swiftness, voor een insta
 | **Trial by Fire** | Op 2/2: Fire Nova doet 20% meer schade met een cooldown die 4 seconden korter is, en Magma Totem blijft 20 seconden langer staan |
 | **Eye of the Storm** | 70% kans dat schade Lightning Bolt en Chain Lightning niet vertraagt |
 | **Earthbound** | Earthbind Totem houdt vijanden in de buurt 5 seconden vast wanneer je hem neerzet |
-| **Call of Thunder** | 5% meer kans op een critical hit voor Lightning Bolt en Chain Lightning |
+| **Call of Thunder** | 5% meer kans op een critical hit voor Lightning Bolt en Chain Lightning, en halveert hun manakost |
 | **Lightning Overload** | Op 3/3: 30% kans dat Lightning Bolt en Chain Lightning een tweede exemplaar casten voor de helft van de schade, gratis en zonder threat |
 | **Elemental Fury** | Op 1/5: 20% meer critical damage voor je vuur-, vorst- en natuurspells en je Searing en Magma Totems |
 

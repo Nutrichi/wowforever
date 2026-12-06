@@ -1,6 +1,6 @@
 ---
 title: "Gnomeregan"
-metaTitle: "Le missioni di Gnomeregan in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di Gnomeregan in WoW Forever: passaggi e premi"
 description: "Le dodici missioni di Gnomeregan in WoW Forever: quelle dell’Alliance da Tinker Town e Kharanos, Rig Wars per la Horde, le tre missioni interne e le ricompense."
 short: "Missioni"
 updated: 2026-11-22

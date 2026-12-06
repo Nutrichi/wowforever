@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember halbiert Call of Thunder auch die Manakosten von Lightning Bolt und Chain Lightning, und Lightning Mastery hat 2 Minuten Abklingzeit. Die Tabellen unten folgen, sobald der Hotfix live ist, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 6. Dezember:** Am 7. Dezember halbiert Call of Thunder auch die Manakosten von Lightning Bolt und Chain Lightning, und Lightning Mastery hat 2 Minuten Abklingzeit. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update vom 4. November:** Builds und Talente unten folgen den neuen Bäumen aus den Entwicklungsnotizen vom 2. November, mehr in [unserem Beitrag](/de/news/shamans-lose-lava-burst-before-the-launch/).
 
@@ -111,7 +111,7 @@ Ein zweiter PvP-Build geht in Restoration für Nature's Swiftness, für eine sof
 | **Trial by Fire** | Auf 2/2: Fire Nova macht 20 % mehr Schaden mit einer um 4 Sekunden kürzeren Abklingzeit, und Magma Totem hält 20 Sekunden länger |
 | **Eye of the Storm** | 70 % Chance, dass Schaden Lightning Bolt und Chain Lightning nicht verzögert |
 | **Earthbound** | Earthbind Totem hält nahe Gegner beim Setzen 5 Sekunden fest |
-| **Call of Thunder** | 5 % mehr kritische Trefferchance für Lightning Bolt und Chain Lightning |
+| **Call of Thunder** | 5 % mehr kritische Trefferchance für Lightning Bolt und Chain Lightning, und halbiert ihre Manakosten |
 | **Lightning Overload** | Auf 3/3: 30 % Chance, dass Lightning Bolt und Chain Lightning eine zweite Kopie mit halbem Schaden wirken, kostenlos und ohne Bedrohung |
 | **Elemental Fury** | Auf 1/5: 20 % mehr kritischer Schaden für deine Feuer-, Frost- und Naturzauber und deine Searing und Magma Totems |
 

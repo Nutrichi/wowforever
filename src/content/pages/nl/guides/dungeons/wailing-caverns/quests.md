@@ -1,6 +1,6 @@
 ---
 title: "Wailing Caverns"
-metaTitle: "De quests van Wailing Caverns in WoW Forever: start, stappen en beloningen"
+metaTitle: "Quests van Wailing Caverns in WoW Forever: stappen en beloning"
 description: "Alle zeven de quests van Wailing Caverns in WoW Forever: waar elke quest begint, van de grot boven de ingang tot Ratchet en Thunder Bluff, wat je moet doen en de beloningen."
 short: "Quests"
 updated: 2026-10-19

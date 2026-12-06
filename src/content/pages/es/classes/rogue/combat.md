@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/combat/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Aggression aumenta Eviscerate y Sinister Strike un 10/20/30%. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Aggression aumenta Eviscerate y Sinister Strike un 10/20/30%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -117,7 +117,7 @@ La build de PvP, 16/14/21, es la misma para las tres especializaciones del Rogue
 | **Hack and Slash** | Espadas y hachas: un 5% de probabilidad de golpe extra. Dagas y armas de puño: más crítico. Mazas: un 15% de penetración de armadura |
 | **Blade Flurry** | Un 20% más de velocidad de ataque, y tus ataques golpean también a un enemigo cercano, durante 15 segundos |
 | **Weapon Expertise** | Tus ataques se esquivan y paran un 2% menos |
-| **Aggression** | Sinister Strike y Eviscerate infligen un 15% más de daño |
+| **Aggression** | Sinister Strike y Eviscerate infligen un 30% más de daño |
 | **Flash of Steel** | Shank devuelve hasta 15 de energía más y su tiempo de reutilización baja hasta 2 segundos |
 | **Adrenaline Rush** | La energía vuelve un 100% más rápido durante 15 segundos |
 

@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre Holy Shock soigne 20 % de plus avant modificateurs, et Oath of Light donne environ 50 % de plus. Les tableaux ci-dessous suivront quand le correctif sera en ligne, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 6 décembre :** le 7 décembre Holy Shock soigne 20 % de plus avant modificateurs, et Oath of Light donne environ 50 % de plus. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Le Holy Paladin de WoW Forever est le soigneur le plus simple du jeu. Vous lancez des soins avec temps d'incantation, soignez pour de gros chiffres et vivez des coups critiques, qui vous rendent du mana grâce à Illumination. Pas de soins sur la durée, pas de boucliers : vous soignez ce qui est blessé. Ce guide couvre le build niveau 60, Holy Shock et Light's Vigil, la priorité de soins, le mana, les sceaux, les stats et les races.
 

@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember gibt Maelstrom Weapon auch 1/3/5/7/9% Zaubertrefferchance, und Lightning Bolt macht pro Stapel 3/6/9/12/15% mehr Schaden. Die Tabellen unten folgen, sobald der Hotfix live ist, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 6. Dezember:** Am 7. Dezember gibt Maelstrom Weapon auch 1/3/5/7/9% Zaubertrefferchance, und Lightning Bolt macht pro Stapel 3/6/9/12/15% mehr Schaden. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update vom 12. November:** Nach einer Verzögerung kam der Hotfix vom 10. November erst am 12. November um 19.45 Uhr belgischer Zeit auf die Realms. Er hat Stormstrike, Mental Dexterity und Maelstrom Weapon geändert, und eine Waffenverzauberung wirkt jetzt neben einem Waffentotem. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/enhancement-changes-go-live-two-days-late/).
 
@@ -121,7 +121,7 @@ Ein zweiter PvP-Build geht tief in Restoration und spielt sich wie ein Heiler, d
 | **Stormstrike** | Sofortiger Schlag mit 100% Waffenschaden. Dein nächster Lightning Bolt, Chain Lightning oder Earth Shock verursacht innerhalb von 12 Sekunden 20% mehr Schaden. Cooldown 8 Sekunden |
 | **Mental Quickness** | Zauberschaden und Heilung in Höhe von 30% deines Intellect |
 | **Improved Stormstrike** | Stormstrike gibt 15 Sekunden lang 50% Manaregeneration beim Zaubern. Ein Ausweichen oder Parieren setzt den Cooldown zurück |
-| **Maelstrom Weapon** | Nahkampftreffer können deinen nächsten Lightning Bolt pro Stapel 20% schneller und billiger machen, bis zu 5 Stapel. Mehr Punkte, mehr Procs: 6 pro Minute bei 1/5, 10 bei 5/5 |
+| **Maelstrom Weapon** | Nahkampftreffer können deinen nächsten Lightning Bolt pro Stapel 20% schneller und billiger machen, bis zu 5 Stapel. Mehr Punkte, mehr Procs: 6 pro Minute bei 1/5, 10 bei 5/5. Auf 5/5 gibt jeder Stapel auch 9 % Zaubertrefferchance und 15 % mehr Schaden für Lightning Bolt |
 | **Rage of the Farseer** | Das unterste Talent des Baums: 25 Sekunden lang 30% mehr Angriffstempo, Cooldown 3 Minuten |
 
 Jeder Stapel ist auf jedem Rang 20% wert, aber mit weniger Punkten procct er seltener. Eine langsame Waffe gibt eine höhere Chance pro Schlag: mit 5 Punkten 60% bei Tempo 3.6 und 33% bei 2.0.

@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Aggiornamento del 6 dicembre:** il 7 dicembre Maelstrom Weapon dà anche l'1/3/5/7/9% di colpo con gli incantesimi, e Lightning Bolt fa il 3/6/9/12/15% di danni in più per accumulo. Le tabelle qui sotto seguiranno quando la correzione sarà attiva, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Aggiornamento del 6 dicembre:** il 7 dicembre Maelstrom Weapon dà anche l'1/3/5/7/9% di colpo con gli incantesimi, e Lightning Bolt fa il 3/6/9/12/15% di danni in più per accumulo. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Aggiornamento del 12 novembre:** dopo un ritardo, l'hotfix del 10 novembre è arrivato sui reami solo il 12 novembre alle 19.45 ora belga. Ha cambiato Stormstrike, Mental Dexterity e Maelstrom Weapon, e un incantamento dell'arma ora funziona insieme a un totem dell'arma. Questa guida segue i nuovi valori, di più nel [nostro articolo](/it/news/enhancement-changes-go-live-two-days-late/).
 
@@ -121,7 +121,7 @@ Una seconda build PvP va a fondo in Restoration e si gioca come un guaritore che
 | **Stormstrike** | Colpo istantaneo con il 100% dei danni dell'arma. Il tuo prossimo Lightning Bolt, Chain Lightning o Earth Shock infligge il 20% di danni in più entro 12 secondi. Cooldown di 8 secondi |
 | **Mental Quickness** | Danni magici e cure pari al 30% del tuo Intellect |
 | **Improved Stormstrike** | Stormstrike dà il 50% di rigenerazione del mana durante il lancio per 15 secondi. Una schivata o una parata azzera il cooldown |
-| **Maelstrom Weapon** | I colpi in mischia possono rendere il prossimo Lightning Bolt più veloce ed economico del 20% per carica, fino a 5 cariche. Più punti, più attivazioni: 6 al minuto a 1/5, 10 a 5/5 |
+| **Maelstrom Weapon** | I colpi in mischia possono rendere il prossimo Lightning Bolt più veloce ed economico del 20% per carica, fino a 5 cariche. Più punti, più attivazioni: 6 al minuto a 1/5, 10 a 5/5. A 5/5 ogni carica dà anche il 9% di colpo magico e il 15% di danni in più a Lightning Bolt |
 | **Rage of the Farseer** | Il talento in fondo all'albero: 30% di velocità d'attacco in più per 25 secondi, cooldown di 3 minuti |
 
 Ogni carica vale il 20% a ogni grado, ma con meno punti si attiva meno spesso. Un'arma lenta dà più probabilità per colpo: con 5 punti, 60% a velocità 3.6 e 33% a 2.0.

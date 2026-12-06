@@ -1,6 +1,6 @@
 ---
 title: "Consecration profite moitié moins du spell power"
-metaTitle: "Paladin Protection dans WoW Forever : Consecration, Salvation, Reckoning"
+metaTitle: "Paladin Protection, WoW Forever : Consecration, Salvation, Reckoning"
 description: "Les derniers changements de la beta touchent le Paladin Protection : Consecration tire bien moins du spell power, Righteous Fury génère plus de menace, Salvation n’est plus une bénédiction et Reckoning stocke des charges."
 date: 2026-10-21T21:55:00+02:00
 category: forever

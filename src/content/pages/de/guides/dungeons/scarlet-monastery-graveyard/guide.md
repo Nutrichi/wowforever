@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Graveyard"
-metaTitle: "Guide zum Scarlet Monastery Graveyard für WoW Forever: Route, Trash und Bosse"
+metaTitle: "WoW Forever Scarlet Monastery Graveyard: Route, Trash und Bosse"
 description: "So spielst du den Graveyard von Scarlet Monastery in WoW Forever: der Weg hinein durch Tirisfal Glades, die Route bis Honor's Tomb, die drei Rares und die zwei Bosse."
 short: "Guide"
 updated: 2026-10-19

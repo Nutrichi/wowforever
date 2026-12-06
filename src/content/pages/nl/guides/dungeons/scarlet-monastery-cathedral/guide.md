@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Cathedral"
-metaTitle: "De gids van de Scarlet Monastery Cathedral voor WoW Forever: route, trash en bazen"
+metaTitle: "WoW Forever Scarlet Monastery Cathedral: route, trash en bazen"
 description: "Zo speel je de Cathedral van Scarlet Monastery in WoW Forever: de Scarlet Key, de Chapel Gardens, het gevecht met Mograine en Whitemane en High Inquisitor Fairbanks."
 short: "Gids"
 updated: 2026-10-19

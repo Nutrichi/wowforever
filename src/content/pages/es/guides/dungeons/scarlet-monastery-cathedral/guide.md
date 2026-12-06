@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Cathedral"
-metaTitle: "Guía de la Scarlet Monastery Cathedral para WoW Forever: ruta, trash y jefes"
+metaTitle: "WoW Forever Scarlet Monastery Cathedral: ruta, trash y jefes"
 description: "Cómo hacer la Cathedral de Scarlet Monastery en WoW Forever: la Scarlet Key, los Chapel Gardens, el combate contra Mograine y Whitemane y High Inquisitor Fairbanks."
 short: "Guía"
 updated: 2026-10-19

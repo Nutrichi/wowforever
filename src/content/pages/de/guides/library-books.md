@@ -1,6 +1,6 @@
 ---
 title: "Bibliotheksbücher in WoW Forever: alle Fundorte und Belohnungen"
-metaTitle: "WoW Forever Bibliotheksbücher: alle 39 Fundorte mit /way, die Belohnungen und wo man sie abgibt"
+metaTitle: "WoW Forever Bibliotheksbücher: alle 39 Fundorte und Belohnungen"
 description: "Wo jedes Bibliotheksbuch in WoW Forever liegt: 39 Bücher mit /way in vier Levelstufen, wo Alliance und Horde sie abgeben, und die Belohnungen für 10, 20, 25 und 35 Bücher."
 short: "Bibliotheksbücher"
 updated: 2026-11-30

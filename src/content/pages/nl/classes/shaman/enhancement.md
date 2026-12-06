@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update 6 december:** op 7 december geeft Maelstrom Weapon ook 1/3/5/7/9% spell hit, en doet Lightning Bolt 3/6/9/12/15% meer schade per stack. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december geeft Maelstrom Weapon ook 1/3/5/7/9% spell hit, en doet Lightning Bolt 3/6/9/12/15% meer schade per stack. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 12 november:** door een vertraging kwam de hotfix van 10 november pas op 12 november om 19.45 Belgische tijd op de realms. Hij veranderde Stormstrike, Mental Dexterity en Maelstrom Weapon, en een weapon imbue werkt nu naast een wapentotem. Deze gids volgt de nieuwe waarden, meer in [onze post](/nl/news/enhancement-changes-go-live-two-days-late/).
 
@@ -121,7 +121,7 @@ Een tweede PvP-build gaat diep in Restoration en speelt als een healer die nog k
 | **Stormstrike** | Instant slag met 100% wapenschade. Je volgende Lightning Bolt, Chain Lightning of Earth Shock doet binnen 12 seconden 20% meer damage. Cooldown 8 seconden |
 | **Mental Quickness** | Spell damage en healing gelijk aan 30% van je Intellect |
 | **Improved Stormstrike** | Stormstrike geeft 15 seconden 50% manaregeneratie tijdens het casten. Een dodge of parry zet de cooldown terug |
-| **Maelstrom Weapon** | Meleeslagen kunnen je volgende Lightning Bolt 20% sneller en goedkoper maken per stack, tot 5 stacks. Meer punten geven meer procs: 6 per minuut op 1/5, 10 op 5/5 |
+| **Maelstrom Weapon** | Meleeslagen kunnen je volgende Lightning Bolt 20% sneller en goedkoper maken per stack, tot 5 stacks. Meer punten geven meer procs: 6 per minuut op 1/5, 10 op 5/5. Op 5/5 geeft elke stack ook 9% spell hit en 15% meer schade voor Lightning Bolt |
 | **Rage of the Farseer** | Het onderste talent van de boom: 25 seconden 30% meer attack speed, cooldown 3 minuten |
 
 Elke stack is op elke rank 20% waard, maar met minder punten procct hij minder vaak. Een traag wapen geeft een hogere kans per slag: met 5 punten 60% bij snelheid 3.6 en 33% bij 2.0.

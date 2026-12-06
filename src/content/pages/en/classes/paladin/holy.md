@@ -28,7 +28,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Update 6 December:** on 7 December Holy Shock heals 20% more before modifiers, and Oath of Light gives about 50% more. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December Holy Shock heals 20% more before modifiers, and Oath of Light gives about 50% more. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 The Holy Paladin in WoW Forever is the most straightforward healer in the game. You cast heals with a cast time, heal for big numbers and live off critical strikes, which give you mana back through Illumination. You have no healing over time and no shields: you heal what is hurt. This guide covers the level 60 build, Holy Shock and Light's Vigil, the healing priority, mana, seals, stats and races.
 

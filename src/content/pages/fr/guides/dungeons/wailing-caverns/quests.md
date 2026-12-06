@@ -1,6 +1,6 @@
 ---
 title: "Wailing Caverns"
-metaTitle: "Les quêtes de Wailing Caverns dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes de Wailing Caverns dans WoW Forever : étapes, récompenses"
 description: "Les sept quêtes de Wailing Caverns dans WoW Forever : où chacune commence, de la grotte au-dessus de l’entrée à Ratchet et Thunder Bluff, ce qu’il faut faire et les récompenses."
 short: "Quêtes"
 updated: 2026-10-19

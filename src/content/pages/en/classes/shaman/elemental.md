@@ -28,7 +28,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Update 6 December:** on 7 December Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning, and Lightning Mastery has a 2 minute cooldown. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning, and Lightning Mastery has a 2 minute cooldown. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/shamans-lose-lava-burst-before-the-launch/).
 
@@ -110,7 +110,7 @@ A second PvP build goes into Restoration for Nature's Swiftness, for an instant 
 | **Trial by Fire** | At 2/2: Fire Nova deals 20% more damage with a 4 seconds shorter cooldown, and Magma Totem lasts 20 seconds longer |
 | **Eye of the Storm** | 70% chance that damage does not push back Lightning Bolt and Chain Lightning |
 | **Earthbound** | Earthbind Totem roots nearby enemies for 5 seconds when you drop it |
-| **Call of Thunder** | 5% more critical strike chance for Lightning Bolt and Chain Lightning |
+| **Call of Thunder** | 5% more critical strike chance for Lightning Bolt and Chain Lightning, and halves their mana cost |
 | **Lightning Overload** | At 3/3: 30% chance that Lightning Bolt and Chain Lightning cast a second copy for half damage, free and without threat |
 | **Elemental Fury** | At 1/5: 20% more critical strike damage for your fire, frost and nature spells and your Searing and Magma Totems |
 

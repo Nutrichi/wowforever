@@ -1,6 +1,6 @@
 ---
 title: "Veteran Adventurer's Loyal Companion: come ottenere la cavalcatura in WoW Forever"
-metaTitle: "Come ottenere la cavalcatura Veteran Adventurer's Loyal Companion in WoW Forever"
+metaTitle: "Cavalcatura Veteran Adventurer's Loyal Companion in WoW Forever"
 description: "Veteran Adventurer's Loyal Companion è una cavalcatura nuova in World of Warcraft: Forever. Fonte: Non ancora noto."
 short: "Veteran Adventurer's Loyal Companion"
 updated: 2026-10-09

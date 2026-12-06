@@ -1,6 +1,6 @@
 ---
 title: "Razorfen Kraul"
-metaTitle: "Las misiones de Razorfen Kraul en WoW Forever: inicio, pasos y recompensas"
+metaTitle: "Misiones de Razorfen Kraul en WoW Forever: pasos y recompensas"
 description: "Las ocho misiones de Razorfen Kraul en WoW Forever: Blueleaf Tubers y la escolta de Willix, las misiones de cada facción, las misiones de clase de los Warriors y las recompensas."
 short: "Misiones"
 updated: 2026-10-19

@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre Call of Thunder réduit aussi de moitié le coût en mana de Lightning Bolt et Chain Lightning, et Lightning Mastery a un temps de recharge de 2 minutes. Les tableaux ci-dessous suivront quand le correctif sera en ligne, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 6 décembre :** le 7 décembre Call of Thunder réduit aussi de moitié le coût en mana de Lightning Bolt et Chain Lightning, et Lightning Mastery a un temps de recharge de 2 minutes. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/shamans-lose-lava-burst-before-the-launch/).
 
@@ -111,7 +111,7 @@ Un deuxième build PvP va en Restoration pour Nature's Swiftness, pour un soin o
 | **Trial by Fire** | À 2/2 : Fire Nova fait 20 % de dégâts en plus avec un temps de recharge réduit de 4 secondes, et Magma Totem dure 20 secondes de plus |
 | **Eye of the Storm** | 70 % de chances que les dégâts ne repoussent pas Lightning Bolt et Chain Lightning |
 | **Earthbound** | Earthbind Totem immobilise les ennemis proches pendant 5 secondes quand vous le posez |
-| **Call of Thunder** | 5 % de chances de coup critique en plus pour Lightning Bolt et Chain Lightning |
+| **Call of Thunder** | 5 % de chances de coup critique en plus pour Lightning Bolt et Chain Lightning, et divise leur coût en mana par deux |
 | **Lightning Overload** | À 3/3 : 30 % de chances que Lightning Bolt et Chain Lightning lancent une seconde copie à moitié des dégâts, gratuite et sans menace |
 | **Elemental Fury** | À 1/5 : 20 % de dégâts critiques en plus pour vos sorts de feu, de givre et de nature et vos Searing et Magma Totems |
 

@@ -1,6 +1,6 @@
 ---
 title: "Razorfen Kraul"
-metaTitle: "Les quêtes de Razorfen Kraul dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes de Razorfen Kraul dans WoW Forever : étapes, récompenses"
 description: "Les huit quêtes de Razorfen Kraul dans WoW Forever : Blueleaf Tubers et l’escorte de Willix, les quêtes de chaque faction, les quêtes de classe des Warriors et les récompenses."
 short: "Quêtes"
 updated: 2026-10-19

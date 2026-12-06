@@ -1,6 +1,6 @@
 ---
 title: "Ragefire Chasm"
-metaTitle: "Las misiones de Ragefire Chasm en WoW Forever: inicio, pasos y recompensas"
+metaTitle: "Misiones de Ragefire Chasm en WoW Forever: pasos y recompensas"
 description: "Las cinco misiones de Ragefire Chasm en WoW Forever: dónde empieza cada una en Orgrimmar, Thunder Bluff y la Undercity, qué hay que hacer y las recompensas."
 short: "Misiones"
 updated: 2026-10-19

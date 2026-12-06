@@ -1,6 +1,6 @@
 ---
 title: "Excavation Site: Wetlands"
-metaTitle: "Le missioni dell’Excavation Site in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di Excavation Site in WoW Forever: passaggi e premi"
 description: "Tutte le missioni dell’Excavation Site in WoW Forever: dove inizia ciascuna nelle Wetlands, a Lakeshire, Orgrimmar e Hammerfall, cosa fare, i seguiti e le ricompense."
 short: "Missioni"
 updated: 2026-10-19

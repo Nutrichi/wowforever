@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Cathedral"
-metaTitle: "Le missioni della Scarlet Monastery Cathedral in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di Scarlet Monastery Cathedral in WoW Forever"
 description: "Le missioni della Cathedral di Scarlet Monastery in WoW Forever: Into The Scarlet Monastery, In the Name of the Light e Hearts of Zeal, dove iniziano e le ricompense."
 short: "Missioni"
 updated: 2026-10-19

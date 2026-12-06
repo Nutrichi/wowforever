@@ -1,6 +1,6 @@
 ---
 title: "Consecration scales less than half as well"
-metaTitle: "Protection Paladin changes in WoW Forever: Consecration, Salvation, Reckoning"
+metaTitle: "Protection Paladin in WoW Forever: Consecration, Salvation, Reckoning"
 description: "The latest beta changes hit the Protection Paladin: Consecration gets far less from spell power, Righteous Fury makes more threat, Salvation is no longer a blessing and Reckoning stores charges."
 date: 2026-10-21T21:55:00+02:00
 category: forever

@@ -1,6 +1,6 @@
 ---
 title: "Hunter in WoW Forever"
-metaTitle: "WoW Forever Hunter: spec, talenti, rotazione, stats, BiS e livellamento"
+metaTitle: "WoW Forever Hunter: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sullo Hunter di WoW Forever in una pagina: Beast Mastery, Marksmanship e Survival, talenti, rotazione, statistiche, liste BiS, livellamento, famigli, razze e consigli."
 short: "Hunter"
 updated: 2026-11-18

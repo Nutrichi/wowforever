@@ -1,6 +1,6 @@
 ---
 title: "Swift Yellow Mechanostrider : comment obtenir la monture dans WoW Forever"
-metaTitle: "Comment obtenir la monture Swift Yellow Mechanostrider dans WoW Forever"
+metaTitle: "Obtenir la monture Swift Yellow Mechanostrider dans WoW Forever"
 description: "Swift Yellow Mechanostrider est une monture de Classic qui revient dans World of Warcraft: Forever. Source: Marchand: Milli Featherwhistle, 200 po."
 short: "Swift Yellow Mechanostrider"
 updated: 2026-11-27

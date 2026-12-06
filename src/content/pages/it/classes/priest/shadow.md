@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Aggiornamento del 6 dicembre:** il 7 dicembre Shadow Weaving dà il 3% di danni da ombra per accumulo, e Improved Mind Flay aumenta ogni tick successivo del 18/25%. Le tabelle qui sotto seguiranno quando la correzione sarà attiva, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Aggiornamento del 6 dicembre:** il 7 dicembre Shadow Weaving dà il 3% di danni da ombra per accumulo, e Improved Mind Flay aumenta ogni tick successivo del 18/25%. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Lo Shadow Priest di WoW Forever infligge danni d’Ombra con due incantesimi di danno nel tempo, Mind Blast e Mind Flay, e intanto cura il gruppo con Vampiric Embrace. Il mana è raramente un problema. La mobilità sì: il Priest non ha quasi strumenti per muoversi. Questa guida tratta la build, la rotazione, Shadowform, il mana, le stats e l’equipaggiamento.
 
@@ -43,7 +43,7 @@ Lo Shadow Priest di WoW Forever infligge danni d’Ombra con due incantesimi di 
 
 ## Cosa cambia per Shadow
 
-- **Improved Mind Flay è nuovo.** A 2/2 ogni tick di Mind Flay infligge il 20% in più del precedente, quindi l’ultimo tick è il più forte.
+- **Improved Mind Flay è nuovo.** A 2/2 ogni tick di Mind Flay infligge il 25% in più del precedente, quindi l’ultimo tick è il più forte.
 - **Vampiric Embrace dura 30 secondi.** Cura tutti i membri del gruppo per il 10% dei danni d’Ombra che infliggi, e te per il 20%, e può restare attivo per tutto lo scontro. Fino alla manutenzione del 17 novembre anche il gruppo riceveva il 20%.
 - **Shadowform fa di più.** Il 10% di danni d’Ombra in più, il 50% di costo in mana in meno per gli incantesimi d’Ombra, il 100% di bonus in più ai danni critici degli incantesimi d’Ombra e il 15% di danni fisici subiti in meno.
 - **Silence interrompe anche.** 5 secondi di silenzio e 3 secondi di interruzione in un solo tasto.
@@ -105,9 +105,9 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | Talento | Cosa fa in Forever |
 |---|---|
 | **Mind Flay** | Il tuo riempitivo: danni d’Ombra in 3 secondi e un rallentamento del 50% |
-| **Improved Mind Flay** | Ogni tick di Mind Flay il 20% più forte del precedente. Non interrompere mai un Mind Flay |
+| **Improved Mind Flay** | Ogni tick di Mind Flay il 25% più forte del precedente. Non interrompere mai un Mind Flay |
 | **Vampiric Embrace** | Il 10% dei tuoi danni d’Ombra cura tutto il gruppo per 30 secondi, il 20% cura te. Il motivo principale per portarti |
-| **Shadow Weaving** | Ogni incantesimo d’Ombra fa subire al bersaglio il 2% di danni d’Ombra in più da te, fino al 10% con 5 accumuli |
+| **Shadow Weaving** | Ogni incantesimo d’Ombra fa subire al bersaglio il 3% di danni d’Ombra in più da te, fino al 15% con 5 accumuli |
 | **Silence** | 5 secondi di silenzio e 3 di interruzione. Non si sa ancora se le incursioni ne avranno bisogno |
 | **Darkness** | Il 10% di danni d’Ombra in più a 5/5 |
 | **Dark Inspiration** | Il 15% di Spirito in più per te e il gruppo dopo Mind Blast o un Mind Flay completo |

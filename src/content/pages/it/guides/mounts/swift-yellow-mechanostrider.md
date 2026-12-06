@@ -1,6 +1,6 @@
 ---
 title: "Swift Yellow Mechanostrider: come ottenere la cavalcatura in WoW Forever"
-metaTitle: "Come ottenere la cavalcatura Swift Yellow Mechanostrider in WoW Forever"
+metaTitle: "Ottenere la cavalcatura Swift Yellow Mechanostrider in WoW Forever"
 description: "Swift Yellow Mechanostrider è una cavalcatura di Classic che torna in World of Warcraft: Forever. Fonte: Mercante: Milli Featherwhistle, 200 d'oro."
 short: "Swift Yellow Mechanostrider"
 updated: 2026-11-27

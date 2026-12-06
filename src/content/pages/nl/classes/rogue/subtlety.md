@@ -12,7 +12,7 @@ faq:
   - q: "Wat doet Death Mark?"
     a: "Het is sinds 2 november het laatste talent van de Subtlety-boom: een finishing move die per Combo Point een deel van je schade opslaat, Garrote en Rupture dubbel zo snel, en die na 6 seconden uitdeelt. 25 Energy, 20 meter, 10 seconden cooldown."
   - q: "Wat doet Boot Knife?"
-    a: "Het is nieuw in de zesde rij: op 5/5 geeft elke Shank 2 Combo Points. Shank is een goedkope off-hand-slag die elke Rogue leert op level 24."
+    a: "Het is nieuw in de zesde rij: op 5/5 geeft elke Shank 2 Combo Points, en de volgende finishing move kost 10 Energy minder. Shank is een goedkope off-hand-slag die elke Rogue leert op level 24."
   - q: "Ambush of bleed: welke Subtlety-build kies ik?"
     a: "De Ambush-build heeft dolken nodig en moet achter het doelwit staan, dus hij is het best in dungeons en raids. De bleedbuild negeert armor en werkt overal, ook als je een monster alleen bevecht, maar sommige monsters zijn immuun voor bleeds."
   - q: "Welk ras is het beste voor een Subtlety Rogue?"
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%). Hemorrhage doet 145% wapenschade, 210% met een dagger, en verhoogt Rupture en Garrote met 40%. Boot Knife maakt de volgende finisher 10 Energy goedkoper, en het plafond van Death Mark gaat 50% omhoog. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%). Hemorrhage doet 145% wapenschade, 210% met een dagger, en verhoogt Rupture en Garrote met 40%. Boot Knife maakt de volgende finisher 10 Energy goedkoper, en het plafond van Death Mark gaat 50% omhoog. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -116,9 +116,9 @@ De PvP-build, 16/14/21, is dezelfde voor alle drie de specs van de Rogue: Subtle
 | **Serrated Blades** | Je aanvallen negeren 9% armor, en Rupture doet 30% meer schade |
 | **Premeditation** | Voegt 2 Combo Points toe aan je doelwit |
 | **Preparation** | Rondt de cooldown van je andere Rogue-abilities meteen af |
-| **Hemorrhage** | 145% wapenschade met een dolk, en 15 seconden 15% meer Rupture-schade op het doelwit |
+| **Hemorrhage** | 210% wapenschade met een dolk, en 15 seconden 40% meer Rupture-schade op het doelwit. Zonder dolk 145%, en ook Garrote krijgt de 40% |
 | **Dirty Deeds** | Cheap Shot en Garrote kosten 20 Energy minder, en Garrote hoeft niet meer van achteren |
-| **Boot Knife** | Op 5/5 geeft elke Shank 2 Combo Points |
+| **Boot Knife** | Op 5/5 geeft elke Shank 2 Combo Points, en de volgende finishing move kost 10 Energy minder |
 | **Death Mark** | Een finishing move die per Combo Point een deel van je schade opslaat, Garrote en Rupture dubbel zo snel, en die na 6 seconden uitdeelt. 25 Energy, 10 seconden cooldown |
 
 ## Rotatie

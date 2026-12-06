@@ -1,6 +1,6 @@
 ---
 title: "Warlock in WoW Forever"
-metaTitle: "WoW Forever Warlock: spec, talenti, rotazione, stats, BiS e livellamento"
+metaTitle: "WoW Forever Warlock: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sul Warlock di WoW Forever in una pagina: Affliction, Demonology e Destruction, demoni, talenti, rotazione, statistiche, liste BiS, livellamento, razze e consigli."
 short: "Warlock"
 updated: 2026-11-18

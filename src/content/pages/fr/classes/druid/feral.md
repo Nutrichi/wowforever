@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre les ours ont Natural Reaction avec 2/4/6/8/10 % d'esquive, Thick Hide avec 1/2/3 d'armure par niveau et un Lacerate à 20 % des dégâts de l'arme par cumul, tandis que Maul, Lacerate et Primal Bite génèrent moins de menace par point de dégâts. Les tableaux ci-dessous suivront quand le correctif sera en ligne, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 6 décembre :** le 7 décembre les ours ont Natural Reaction avec 2/4/6/8/10 % d'esquive, Thick Hide avec 1/2/3 d'armure par niveau et un Lacerate à 20 % des dégâts de l'arme par cumul, tandis que Maul, Lacerate et Primal Bite génèrent moins de menace par point de dégâts. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Le Feral Druid de WoW Forever, ce sont deux specs en une : un félin qui fait des dégâts en mêlée avec l'Énergie et les Combo Points, et un ours qui tanke avec la Rage. Vous pouvez construire pour l'un des deux ou garder les deux. Le vieux powershifting a disparu, mais Shifting Power transforme le mana en Énergie, et vous pouvez utiliser des consommables et parler à la plupart des PNJ sans quitter votre forme. Ce guide couvre quatre builds niveau 60, les talents clés, les deux rotations, les ressources, les stats et les races.
 
@@ -109,7 +109,7 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Primal Bite** | Une morsure à 100 % des dégâts de l'arme plus un bonus, avec beaucoup de menace |
 | **Blood Frenzy** | 5 Rage en plus sur un coup critique en Bear Form, un Combo Point en plus sur un coup critique en Cat Form |
 | **Leader of the Pack** | 3 % de chances de critique en plus en mêlée et à distance pour le groupe ou le raid à 45 mètres |
-| **Natural Reaction** | 5 % d'esquive en plus et 5 Rage à chaque esquive |
+| **Natural Reaction** | 10 % d'esquive en plus et 5 Rage à chaque esquive |
 | **Rend and Tear** | 10 % de dégâts en plus avec les techniques de mêlée sur les cibles qui saignent, aussi sur le saignement de Pounce depuis le 11 novembre |
 | **Furor** | 10 Rage en passant en Bear Form ; Cat Form rend l'Énergie que vous aviez, plus 10 Énergie par seconde passée hors de Bear Form |
 

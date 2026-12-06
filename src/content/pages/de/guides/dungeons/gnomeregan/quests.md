@@ -1,6 +1,6 @@
 ---
 title: "Gnomeregan"
-metaTitle: "Die Quests von Gnomeregan in WoW Forever: Start, Schritte und Belohnungen"
+metaTitle: "Gnomeregan: Quests in WoW Forever, Schritte und Belohnung"
 description: "Alle zwölf Quests von Gnomeregan in WoW Forever: die Quests der Alliance aus Tinker Town und Kharanos, Rig Wars für die Horde, die drei Quests im Inneren und die Belohnungen."
 short: "Quests"
 updated: 2026-11-22

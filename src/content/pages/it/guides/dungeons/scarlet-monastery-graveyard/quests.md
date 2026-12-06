@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Graveyard"
-metaTitle: "Le missioni dello Scarlet Monastery Graveyard in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di Scarlet Monastery Graveyard in WoW Forever"
 description: "Le missioni del Graveyard di Scarlet Monastery in WoW Forever: Vorrel's Revenge e Hearts of Zeal per la Horde, dove iniziano e le ricompense."
 short: "Missioni"
 updated: 2026-10-19

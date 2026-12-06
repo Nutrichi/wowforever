@@ -1,6 +1,6 @@
 ---
 title: "Priest in WoW Forever"
-metaTitle: "WoW Forever Priest: spec, talenti, rotazione, stats, BiS e livellamento"
+metaTitle: "WoW Forever Priest: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sul Priest di WoW Forever in una pagina: Discipline, Holy e Shadow, talenti, rotazione, statistiche, liste BiS, livellamento, incantesimi razziali e consigli."
 short: "Priest"
 updated: 2026-11-18

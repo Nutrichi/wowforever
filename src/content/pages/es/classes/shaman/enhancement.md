@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre Maelstrom Weapon también da un 1/3/5/7/9% de golpe con hechizos, y Lightning Bolt hace un 3/6/9/12/15% más de daño por acumulación. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre Maelstrom Weapon también da un 1/3/5/7/9% de golpe con hechizos, y Lightning Bolt hace un 3/6/9/12/15% más de daño por acumulación. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Actualización del 12 de noviembre:** tras un retraso, el hotfix del 10 de noviembre no llegó a los reinos hasta el 12 de noviembre a las 19.45, hora belga. Cambió Stormstrike, Mental Dexterity y Maelstrom Weapon, y un encantamiento de arma ya funciona junto a un tótem de arma. Esta guía sigue los nuevos valores, más en [nuestra noticia](/es/news/enhancement-changes-go-live-two-days-late/).
 
@@ -121,7 +121,7 @@ Una segunda build de PvP va a fondo en Restoration y se juega como un sanador qu
 | **Stormstrike** | Golpe instantáneo con el 100% del daño de arma. Tu siguiente Lightning Bolt, Chain Lightning o Earth Shock hace un 20% más de daño durante 12 segundos. Enfriamiento de 8 segundos |
 | **Mental Quickness** | Daño de hechizos y curación igual al 30% de tu Intellect |
 | **Improved Stormstrike** | Stormstrike da un 50% de regeneración de maná al lanzar durante 15 segundos. Una esquiva o parada reinicia su enfriamiento |
-| **Maelstrom Weapon** | Los golpes cuerpo a cuerpo pueden hacer tu siguiente Lightning Bolt un 20% más rápido y barato por acumulación, hasta 5 acumulaciones. Más puntos, más activaciones: 6 por minuto a 1/5, 10 a 5/5 |
+| **Maelstrom Weapon** | Los golpes cuerpo a cuerpo pueden hacer tu siguiente Lightning Bolt un 20% más rápido y barato por acumulación, hasta 5 acumulaciones. Más puntos, más activaciones: 6 por minuto a 1/5, 10 a 5/5. A 5/5 cada acumulación da también un 9% de golpe con hechizos y un 15% más de daño a Lightning Bolt |
 | **Rage of the Farseer** | El talento inferior del árbol: 30% más de velocidad de ataque durante 25 segundos, enfriamiento de 3 minutos |
 
 Cada acumulación vale un 20% en todos los rangos, pero con menos puntos salta menos a menudo. Un arma lenta da más probabilidad por golpe: con 5 puntos, 60% con velocidad 3.6 y 33% con 2.0.

@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Graveyard"
-metaTitle: "De quests van de Scarlet Monastery Graveyard in WoW Forever: start, stappen en beloningen"
+metaTitle: "Quests van Scarlet Monastery Graveyard in WoW Forever"
 description: "De quests van de Graveyard van Scarlet Monastery in WoW Forever: Vorrel's Revenge en Hearts of Zeal voor de Horde, waar ze beginnen en de beloningen."
 short: "Quests"
 updated: 2026-10-19

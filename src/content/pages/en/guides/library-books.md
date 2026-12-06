@@ -1,6 +1,6 @@
 ---
 title: "Library books in WoW Forever: every location and reward"
-metaTitle: "WoW Forever library books: all 39 locations with /way, the rewards and where to hand them in"
+metaTitle: "WoW Forever library books: all 39 locations, rewards and hand-ins"
 description: "Where to find every library book in WoW Forever: 39 books with /way coordinates in four level bands, where the Alliance and the Horde hand them in, and the rewards for 10, 20, 25 and 35 books."
 short: "Library books"
 updated: 2026-11-30

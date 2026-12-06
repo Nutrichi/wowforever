@@ -1,6 +1,6 @@
 ---
 title: "City of Dalaran"
-metaTitle: "Le missioni della City of Dalaran in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di City of Dalaran in WoW Forever: passaggi e premi"
 description: "Le otto missioni della City of Dalaran in WoW Forever: Heart of Disruption per la chiave, le altre missioni da Stormwind, Undercity e Tarren Mill, cosa fare e le ricompense."
 short: "Missioni"
 updated: 2026-10-24

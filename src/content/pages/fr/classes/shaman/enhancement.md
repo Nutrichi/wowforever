@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre Maelstrom Weapon donne aussi 1/3/5/7/9 % de toucher des sorts, et Lightning Bolt inflige 3/6/9/12/15 % de dégâts en plus par cumul. Les tableaux ci-dessous suivront quand le correctif sera en ligne, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 6 décembre :** le 7 décembre Maelstrom Weapon donne aussi 1/3/5/7/9 % de toucher des sorts, et Lightning Bolt inflige 3/6/9/12/15 % de dégâts en plus par cumul. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Mise à jour du 12 novembre :** après un retard, le hotfix du 10 novembre n'est arrivé sur les royaumes que le 12 novembre à 19 h 45, heure belge. Il a modifié Stormstrike, Mental Dexterity et Maelstrom Weapon, et un enchantement d'arme fonctionne maintenant avec un totem d'arme. Ce guide suit les nouvelles valeurs, plus de détails dans [notre article](/fr/news/enhancement-changes-go-live-two-days-late/).
 
@@ -121,7 +121,7 @@ Un deuxième build PvP va loin en Restoration et se joue comme un soigneur qui p
 | **Stormstrike** | Frappe instantanée à 100 % des dégâts de l'arme. Votre prochain Lightning Bolt, Chain Lightning ou Earth Shock inflige 20 % de dégâts en plus pendant 12 secondes. Temps de recharge 8 secondes |
 | **Mental Quickness** | Dégâts des sorts et soins égaux à 30 % de votre Intellect |
 | **Improved Stormstrike** | Stormstrike donne 50 % de régénération de mana en incantation pendant 15 secondes. Une esquive ou une parade réinitialise son temps de recharge |
-| **Maelstrom Weapon** | Les coups au corps à corps peuvent rendre votre prochain Lightning Bolt 20 % plus rapide et moins cher par charge, jusqu'à 5 charges. Plus de points, plus de déclenchements : 6 par minute à 1/5, 10 à 5/5 |
+| **Maelstrom Weapon** | Les coups au corps à corps peuvent rendre votre prochain Lightning Bolt 20 % plus rapide et moins cher par charge, jusqu'à 5 charges. Plus de points, plus de déclenchements : 6 par minute à 1/5, 10 à 5/5. À 5/5, chaque charge donne aussi 9 % de toucher des sorts et 15 % de dégâts en plus à Lightning Bolt |
 | **Rage of the Farseer** | Le talent du bas de l'arbre : 30 % de vitesse d'attaque en plus pendant 25 secondes, temps de recharge 3 minutes |
 
 Chaque charge vaut 20 % à tous les rangs, mais avec moins de points elle se déclenche moins souvent. Une arme lente donne plus de chances par coup : avec 5 points, 60 % à une vitesse de 3.6 et 33 % à 2.0.

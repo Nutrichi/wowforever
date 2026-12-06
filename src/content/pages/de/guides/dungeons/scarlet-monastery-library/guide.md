@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Library"
-metaTitle: "Guide zur Scarlet Monastery Library für WoW Forever: Route, Trash und Bosse"
+metaTitle: "WoW Forever Scarlet Monastery Library: Route, Trash und Bosse"
 description: "So spielst du die Library von Scarlet Monastery in WoW Forever: die Route durch den Huntsman's Cloister und das Athenaeum, die Bücher für die Quests und die zwei Bosse."
 short: "Guide"
 updated: 2026-10-19

@@ -10,7 +10,7 @@ faq:
   - q: "Is de Assassination Rogue goed in WoW Forever?"
     a: "Ja. Venom en Shank zetten poisons in het hart van de spec, en Mutilate geeft dolken vanaf level 40 een eigen generator. Poisons kunnen nu critical strikes landen en schalen met attack power, dus de spec groeit goed met gear en levels. De rotatie is druk en de spec heeft goede gear nodig om te schitteren."
   - q: "Wat doet Mutilate?"
-    a: "Mutilate is een nieuw talent in de zevende rij: een instant aanval met beide wapens voor 90% wapenschade plus een bonus, 20% sterker tegen vergiftigde doelwitten, die 2 Combo Points geeft. Het vraagt dolken en 30 punten in Assassination, dus je krijgt het op level 40."
+    a: "Mutilate is een nieuw talent in de zevende rij: een instant aanval met beide wapens voor 100% wapenschade plus een bonus, 50% sterker tegen vergiftigde doelwitten, die 2 Combo Points geeft. Het vraagt dolken en 30 punten in Assassination, dus je krijgt het op level 40."
   - q: "Wat doet Venom?"
     a: "Sinds 2 november is Venom een passief talent in de vijfde rij: Shank verhoogt je poison-schade met 30% en je kans om poisons aan te brengen met 20%, 6 seconden lang. Shank is een goedkope off-hand-slag die elke Rogue leert op level 24."
   - q: "Welke poisons gebruik ik?"
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/assassination/"
 ---
-> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en doet Mutilate 100% wapenschade en 50% meer tegen vergiftigde doelen. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en doet Mutilate 100% wapenschade en 50% meer tegen vergiftigde doelen. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -46,7 +46,7 @@ De Assassination Rogue in WoW Forever is de gifmenger. Venom maakt je poisons st
 
 ## Wat er verandert voor Assassination
 
-- **Mutilate is nieuw.** Valt aan met beide dolken voor 2 Combo Points, 20% sterker tegen vergiftigde doelwitten. Sinds 2 november staat het in de zevende rij, dus je krijgt het op level 40.
+- **Mutilate is nieuw.** Valt aan met beide dolken voor 2 Combo Points, 50% sterker tegen vergiftigde doelwitten. Sinds 2 november staat het in de zevende rij, dus je krijgt het op level 40.
 - **Venom is nieuw.** Een passief talent in de vijfde rij: elke Shank geeft 6 seconden 30% meer poison-schade en 20% meer kans om poisons aan te brengen. Shank zelf is nieuw voor elke Rogue op level 24: een goedkope off-hand-slag die 15 Energy teruggeeft.
 - **Poisons landen critical strikes** en worden sterker met attack power. Malice telt nu ook voor poisons.
 - **Improved Poisons doet meer.** 10% meer kans om poisons aan te brengen en 50% kans om de charge te houden bij 5/5.

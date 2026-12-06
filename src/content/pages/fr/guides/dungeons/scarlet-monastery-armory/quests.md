@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Armory"
-metaTitle: "Les quêtes de la Scarlet Monastery Armory dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes de Scarlet Monastery Armory dans WoW Forever"
 description: "Les quêtes de l’Armory de Scarlet Monastery dans WoW Forever : Into The Scarlet Monastery, In the Name of the Light et Hearts of Zeal, où elles commencent et les récompenses."
 short: "Quêtes"
 updated: 2026-10-19

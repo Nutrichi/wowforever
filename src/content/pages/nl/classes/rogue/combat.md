@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/combat/"
 ---
-> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en verhoogt Aggression Eviscerate en Sinister Strike met 10/20/30%. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en verhoogt Aggression Eviscerate en Sinister Strike met 10/20/30%. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -117,7 +117,7 @@ De PvP-build, 16/14/21, is dezelfde voor alle drie de specs van de Rogue: Subtle
 | **Hack and Slash** | Zwaarden en bijlen: 5% kans op een extra slag. Dolken en vuistwapens: meer critical strike chance. Maces: 15% armor penetration |
 | **Blade Flurry** | 15 seconden 20% meer attack speed, en je aanvallen raken ook een vijand in de buurt |
 | **Weapon Expertise** | Je aanvallen worden 2% minder vaak ontweken en gepareerd |
-| **Aggression** | Sinister Strike en Eviscerate doen 15% meer schade |
+| **Aggression** | Sinister Strike en Eviscerate doen 30% meer schade |
 | **Flash of Steel** | Shank geeft tot 15 extra Energy en zijn cooldown zakt tot 2 seconden |
 | **Adrenaline Rush** | Energy komt 15 seconden 100% sneller terug |
 

@@ -1,6 +1,6 @@
 ---
 title: "Razorfen Kraul"
-metaTitle: "Die Quests von Razorfen Kraul in WoW Forever: Start, Schritte und Belohnungen"
+metaTitle: "Razorfen Kraul: Quests in WoW Forever, Schritte und Belohnung"
 description: "Alle acht Quests von Razorfen Kraul in WoW Forever: Blueleaf Tubers und die Eskorte von Willix, die Quests jeder Fraktion, die Klassenquests für Warriors und die Belohnungen."
 short: "Quests"
 updated: 2026-10-19

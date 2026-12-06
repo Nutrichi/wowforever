@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Graveyard"
-metaTitle: "De gids van de Scarlet Monastery Graveyard voor WoW Forever: route, trash en bazen"
+metaTitle: "WoW Forever Scarlet Monastery Graveyard: route, trash en bazen"
 description: "Zo speel je de Graveyard van Scarlet Monastery in WoW Forever: de weg erheen door Tirisfal Glades, de route naar Honor's Tomb, de drie rares en de twee bazen."
 short: "Gids"
 updated: 2026-10-19

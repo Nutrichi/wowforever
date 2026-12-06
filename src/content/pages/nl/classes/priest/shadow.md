@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Update 6 december:** op 7 december geeft Shadow Weaving 3% Shadow-schade per stack, en verhoogt Improved Mind Flay elke volgende tick met 18/25%. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december geeft Shadow Weaving 3% Shadow-schade per stack, en verhoogt Improved Mind Flay elke volgende tick met 18/25%. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 De Shadow Priest in WoW Forever doet Shadow-schade met twee spells die schade over tijd doen, Mind Blast en Mind Flay, en heelt tegelijk de groep met Vampiric Embrace. Mana is zelden een probleem. Beweging wel: de Priest heeft daar bijna geen middelen voor. Deze gids behandelt de build, de rotatie, Shadowform, mana, stats en gear.
 
@@ -43,7 +43,7 @@ De Shadow Priest in WoW Forever doet Shadow-schade met twee spells die schade ov
 
 ## Wat er verandert voor Shadow
 
-- **Improved Mind Flay is nieuw.** Elke tik van Mind Flay doet bij 2/2 20% meer dan de tik ervoor, dus de laatste tik is de sterkste.
+- **Improved Mind Flay is nieuw.** Elke tik van Mind Flay doet bij 2/2 25% meer dan de tik ervoor, dus de laatste tik is de sterkste.
 - **Vampiric Embrace duurt 30 seconden.** Het heelt alle groepsleden voor 10% van de Shadow-schade die je doet, en jezelf voor 20%, en kan het hele gevecht blijven staan. Tot het onderhoud van 17 november kreeg de groep ook 20%.
 - **Shadowform doet meer.** 10% meer Shadow-schade, 50% minder manakost voor Shadow-spells, 100% meer bonus op critical strike-schade voor Shadow-spells en 15% minder fysieke schade.
 - **Silence onderbreekt ook.** 5 seconden stilte en 3 seconden interrupt in één knop.
@@ -105,9 +105,9 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | Talent | Wat het doet in Forever |
 |---|---|
 | **Mind Flay** | Je filler: Shadow-schade over 3 seconden en 50% vertraging |
-| **Improved Mind Flay** | Elke tik van Mind Flay 20% sterker dan de vorige. Breek een Mind Flay nooit af |
+| **Improved Mind Flay** | Elke tik van Mind Flay 25% sterker dan de vorige. Breek een Mind Flay nooit af |
 | **Vampiric Embrace** | 10% van je Shadow-schade heelt 30 seconden lang de hele groep, 20% heelt jezelf. De hoofdreden om je mee te nemen |
-| **Shadow Weaving** | Elke Shadow-spell laat het doelwit 2% meer Shadow-schade van jou nemen, tot 10% bij 5 stacks |
+| **Shadow Weaving** | Elke Shadow-spell laat het doelwit 3% meer Shadow-schade van jou nemen, tot 15% bij 5 stacks |
 | **Silence** | 5 seconden stilte en 3 seconden interrupt. Of raids het nodig hebben, is nog niet bekend |
 | **Darkness** | 10% meer Shadow-schade bij 5/5 |
 | **Dark Inspiration** | 15% meer Spirit voor jou en je groep na Mind Blast of een volledige Mind Flay |

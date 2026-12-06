@@ -1,6 +1,6 @@
 ---
 title: "Scarlet Monastery: Armory"
-metaTitle: "Le missioni della Scarlet Monastery Armory in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di Scarlet Monastery Armory in WoW Forever: passaggi e premi"
 description: "Le missioni dell’Armory di Scarlet Monastery in WoW Forever: Into The Scarlet Monastery, In the Name of the Light e Hearts of Zeal, dove iniziano e le ricompense."
 short: "Missioni"
 updated: 2026-10-19

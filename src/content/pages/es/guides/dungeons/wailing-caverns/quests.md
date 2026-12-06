@@ -1,6 +1,6 @@
 ---
 title: "Wailing Caverns"
-metaTitle: "Las misiones de Wailing Caverns en WoW Forever: inicio, pasos y recompensas"
+metaTitle: "Misiones de Wailing Caverns en WoW Forever: pasos y recompensas"
 description: "Las siete misiones de Wailing Caverns en WoW Forever: dónde empieza cada una, desde la cueva sobre la entrada hasta Ratchet y Thunder Bluff, qué hay que hacer y las recompensas."
 short: "Misiones"
 updated: 2026-10-19

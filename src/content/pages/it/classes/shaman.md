@@ -1,6 +1,6 @@
 ---
 title: "Shaman in WoW Forever"
-metaTitle: "WoW Forever Shaman: spec, talenti, rotazione, stats, BiS e livellamento"
+metaTitle: "WoW Forever Shaman: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sullo Shaman di WoW Forever in una pagina: Elemental, Enhancement e Restoration, totem, talenti, rotazione, statistiche, liste BiS, livellamento, razze e consigli."
 short: "Shaman"
 updated: 2026-11-18

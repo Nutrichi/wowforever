@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember bekommen Bären Natural Reaction mit 2/4/6/8/10% Ausweichen, Thick Hide mit 1/2/3 Rüstung pro Level und ein Lacerate mit 20% Waffenschaden pro Stapel, während Maul, Lacerate und Primal Bite weniger Bedrohung pro Schadenspunkt erzeugen. Die Tabellen unten folgen, sobald der Hotfix live ist, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 6. Dezember:** Am 7. Dezember bekommen Bären Natural Reaction mit 2/4/6/8/10% Ausweichen, Thick Hide mit 1/2/3 Rüstung pro Level und ein Lacerate mit 20% Waffenschaden pro Stapel, während Maul, Lacerate und Primal Bite weniger Bedrohung pro Schadenspunkt erzeugen. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Der Feral Druid in WoW Forever ist zwei Specs in einer: eine Katze, die mit Energie und Combo Points Nahkampfschaden macht, und ein Bär, der mit Wut tankt. Du kannst für eine der beiden bauen oder beide behalten. Das alte Powershifting ist weg, aber Shifting Power wandelt Mana in Energie um, und du kannst Verbrauchsgüter nutzen und mit den meisten NPCs sprechen, ohne die Form zu verlassen. Dieser Guide behandelt vier Builds für Level 60, die wichtigsten Talente, beide Rotationen, Ressourcen, Werte und Völker.
 
@@ -109,7 +109,7 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 | **Primal Bite** | Ein Biss für 100 % Waffenschaden plus Bonus, mit viel Bedrohung |
 | **Blood Frenzy** | 5 Wut extra bei einem kritischen Treffer in Bear Form, ein Combo Point extra bei einem kritischen Treffer in Cat Form |
 | **Leader of the Pack** | 3 % mehr kritische Trefferchance im Nah- und Fernkampf für Gruppe oder Raid im Umkreis von 45 Metern |
-| **Natural Reaction** | 5 % mehr Ausweichen und 5 Wut bei jedem Ausweichen |
+| **Natural Reaction** | 10 % mehr Ausweichen und 5 Wut bei jedem Ausweichen |
 | **Rend and Tear** | 10 % mehr Schaden mit Nahkampffähigkeiten gegen blutende Ziele, seit dem 11. November auch auf die Blutung von Pounce |
 | **Furor** | 10 Wut beim Wechsel in Bear Form; Cat Form gibt die Energie zurück, die du hattest, plus 10 Energie pro Sekunde außerhalb der Bear Form |
 

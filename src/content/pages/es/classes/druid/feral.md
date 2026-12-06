@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre los osos tienen Natural Reaction con un 2/4/6/8/10% de esquiva, Thick Hide con 1/2/3 de armadura por nivel y un Lacerate con un 20% del daño del arma por acumulación, mientras que Maul, Lacerate y Primal Bite generan menos amenaza por punto de daño. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre los osos tienen Natural Reaction con un 2/4/6/8/10% de esquiva, Thick Hide con 1/2/3 de armadura por nivel y un Lacerate con un 20% del daño del arma por acumulación, mientras que Maul, Lacerate y Primal Bite generan menos amenaza por punto de daño. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 El Feral Druid de WoW Forever son dos specs en una: un felino que hace daño cuerpo a cuerpo con energía y Combo Points, y un oso que tanquea con ira. Puedes construir para uno de los dos o quedarte con ambos. El viejo powershifting ha desaparecido, pero Shifting Power convierte maná en energía, y puedes usar consumibles y hablar con la mayoría de los PNJ sin salir de tu forma. Esta guía cubre cuatro builds de nivel 60, los talentos clave, las dos rotaciones, los recursos, los stats y las razas.
 
@@ -109,7 +109,7 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | **Primal Bite** | Un mordisco por el 100 % del daño del arma más un bonus, con mucha amenaza |
 | **Blood Frenzy** | 5 de ira extra con un crítico en Bear Form, un Combo Point extra con un crítico en Cat Form |
 | **Leader of the Pack** | Un 3 % más de probabilidad de crítico cuerpo a cuerpo y a distancia para el grupo o la banda a 45 metros |
-| **Natural Reaction** | Un 5 % más de esquiva y 5 de ira con cada esquiva |
+| **Natural Reaction** | Un 10 % más de esquiva y 5 de ira con cada esquiva |
 | **Rend and Tear** | Un 10 % más de daño con las habilidades cuerpo a cuerpo contra objetivos que sangran, también con el sangrado de Pounce desde el 11 de noviembre |
 | **Furor** | 10 de ira al pasar a Bear Form; Cat Form te devuelve la energía que tenías, más 10 de energía por segundo pasado fuera de Bear Form |
 

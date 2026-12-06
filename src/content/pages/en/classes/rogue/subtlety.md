@@ -11,7 +11,7 @@ faq:
   - q: "What does Death Mark do?"
     a: "It is the last talent of the Subtlety tree since 2 November: a finishing move that stores part of your damage per Combo Point, Garrote and Rupture at twice the rate, and deals it after 6 seconds. 25 Energy, 20 yards, 10 second cooldown."
   - q: "What does Boot Knife do?"
-    a: "It is new in the sixth row: at 5/5 every Shank adds 2 Combo Points. Shank is a cheap off-hand strike that every Rogue learns at level 24."
+    a: "It is new in the sixth row: at 5/5 every Shank adds 2 Combo Points, and the next finishing move costs 10 Energy less. Shank is a cheap off-hand strike that every Rogue learns at level 24."
   - q: "Ambush or bleed: which Subtlety build should I pick?"
     a: "The Ambush build needs daggers and needs to stand behind the target, so it is best in dungeons and raids. The bleed build ignores armor and works anywhere, also when you fight a monster alone, but some monsters are immune to bleeds."
   - q: "Which race is best for a Subtlety Rogue?"
@@ -26,7 +26,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Update 6 December:** on 7 December Rogues get more damage (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%). Hemorrhage deals 145% weapon damage, 210% with a dagger, and raises Rupture and Garrote by 40%. Boot Knife makes the next finisher 10 Energy cheaper, and the cap of Death Mark goes up by 50%. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December Rogues get more damage (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%). Hemorrhage deals 145% weapon damage, 210% with a dagger, and raises Rupture and Garrote by 40%. Boot Knife makes the next finisher 10 Energy cheaper, and the cap of Death Mark goes up by 50%. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -115,9 +115,9 @@ The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Pre
 | **Serrated Blades** | Your attacks ignore 9% armor, and Rupture deals 30% more damage |
 | **Premeditation** | Adds 2 Combo Points to your target |
 | **Preparation** | Finishes the cooldown of your other Rogue abilities |
-| **Hemorrhage** | 145% weapon damage with a dagger, and 15% more Rupture damage on the target for 15 seconds |
+| **Hemorrhage** | 210% weapon damage with a dagger, and 40% more Rupture damage on the target for 15 seconds. Without a dagger 145%, and Garrote also gains the 40% |
 | **Dirty Deeds** | Cheap Shot and Garrote cost 20 Energy less, and Garrote no longer needs you behind the target |
-| **Boot Knife** | At 5/5 every Shank adds 2 Combo Points |
+| **Boot Knife** | At 5/5 every Shank adds 2 Combo Points, and the next finishing move costs 10 Energy less |
 | **Death Mark** | A finishing move that stores part of your damage per Combo Point, Garrote and Rupture at twice the rate, and deals it after 6 seconds. 25 Energy, 10 second cooldown |
 
 ## Rotation

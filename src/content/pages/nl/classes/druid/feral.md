@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Update 6 december:** op 7 december krijgen beren Natural Reaction met 2/4/6/8/10% dodge, Thick Hide met 1/2/3 armor per level en een Lacerate met 20% wapenschade per stack, terwijl Maul, Lacerate en Primal Bite minder threat per punt schade maken. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 december:** op 7 december krijgen beren Natural Reaction met 2/4/6/8/10% dodge, Thick Hide met 1/2/3 armor per level en een Lacerate met 20% wapenschade per stack, terwijl Maul, Lacerate en Primal Bite minder threat per punt schade maken. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 De Feral Druid in WoW Forever is twee specs in één: een cat die melee-schade doet met Energy en Combo Points, en een bear die tankt met Rage. Je kunt voor één van de twee bouwen of beide houden. Het oude powershifting is weg, maar Shifting Power zet mana om in Energy, en je kunt consumables gebruiken en met de meeste NPC's praten zonder je vorm te verlaten. Deze gids behandelt vier builds voor level 60, de belangrijkste talenten, beide rotaties, resources, stats en races.
 
@@ -109,7 +109,7 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | **Primal Bite** | Een beet voor 100% wapenschade plus een bonus, met veel threat |
 | **Blood Frenzy** | 5 extra Rage bij een critical strike in Bear Form, een extra Combo Point bij een critical strike in Cat Form |
 | **Leader of the Pack** | 3% meer critical strike chance voor melee en ranged voor de party of raid binnen 45 yards |
-| **Natural Reaction** | 5% meer kans om te ontwijken en 5 Rage bij elke dodge |
+| **Natural Reaction** | 10% meer kans om te ontwijken en 5 Rage bij elke dodge |
 | **Rend and Tear** | 10% meer schade met melee-abilities op bloedende doelwitten, sinds 11 november ook op de bleed van Pounce |
 | **Furor** | 10 Rage als je naar Bear Form shift; Cat Form geeft de Energy terug die je had, plus 10 Energy per seconde buiten Bear Form |
 

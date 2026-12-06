@@ -30,7 +30,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update 6 December:** on 7 December Maelstrom Weapon also gives 1/3/5/7/9% spell hit, and Lightning Bolt deals 3/6/9/12/15% more damage per stack. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December Maelstrom Weapon also gives 1/3/5/7/9% spell hit, and Lightning Bolt deals 3/6/9/12/15% more damage per stack. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 12 November:** after a delay, the hotfix of 10 November only reached the realms on 12 November at 19.45 Belgian time. It changed Stormstrike, Mental Dexterity and Maelstrom Weapon, and a weapon imbue now works next to a weapon totem. This guide follows the new values, more in [our post](/news/enhancement-changes-go-live-two-days-late/).
 
@@ -120,7 +120,7 @@ A second PvP build goes deep into Restoration and plays as a healer who can stil
 | **Stormstrike** | Instant strike for 100% weapon damage. Your next Lightning Bolt, Chain Lightning or Earth Shock deals 20% more damage within 12 seconds. 8 second cooldown |
 | **Mental Quickness** | Spell damage and healing equal to 30% of your Intellect |
 | **Improved Stormstrike** | Stormstrike gives 50% mana regeneration while casting for 15 seconds. A dodge or parry resets its cooldown |
-| **Maelstrom Weapon** | Melee hits can make your next Lightning Bolt 20% faster and cheaper per stack, up to 5 stacks. More points mean more procs: 6 per minute at 1/5, 10 at 5/5 |
+| **Maelstrom Weapon** | Melee hits can make your next Lightning Bolt 20% faster and cheaper per stack, up to 5 stacks. More points mean more procs: 6 per minute at 1/5, 10 at 5/5. At 5/5 each stack also gives 9% spell hit and 15% more Lightning Bolt damage |
 | **Rage of the Farseer** | The bottom talent of the tree: 30% more attack speed for 25 seconds, 3 minute cooldown |
 
 Every stack is worth 20% at every rank, but with fewer points it procs less often. A slow weapon gives a higher chance per swing: with 5 points, 60% at 3.6 speed and 33% at 2.0.

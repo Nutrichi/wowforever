@@ -1,6 +1,6 @@
 ---
 title: "Libros de biblioteca en WoW Forever: ubicaciones y recompensas"
-metaTitle: "Libros de biblioteca de WoW Forever: las 39 ubicaciones con /way, las recompensas y dónde entregarlos"
+metaTitle: "Libros de biblioteca de WoW Forever: los 39 lugares y recompensas"
 description: "Dónde encontrar cada libro de biblioteca en WoW Forever: 39 libros con /way en cuatro franjas de nivel, dónde los entregan la Alliance y la Horde, y las recompensas por 10, 20, 25 y 35 libros."
 short: "Libros de biblioteca"
 updated: 2026-11-30

@@ -10,7 +10,7 @@ faq:
   - q: "Ist der Assassination Rogue gut in WoW Forever?"
     a: "Ja. Venom und Shank stellen Gifte ins Zentrum der Spezialisierung, und Mutilate gibt Dolchen ab Level 40 einen eigenen Generator. Gifte können jetzt kritisch treffen und skalieren mit der Angriffskraft, die Spezialisierung wächst also gut mit Ausrüstung und Level. Die Rotation ist anspruchsvoll, und die Spezialisierung braucht gute Ausrüstung, um zu glänzen."
   - q: "Was macht Mutilate?"
-    a: "Mutilate ist ein neues Talent in der siebten Reihe: ein Sofortangriff mit beiden Waffen für 90 % Waffenschaden plus einen Bonus, 20 % stärker gegen vergiftete Ziele, der 2 Combopunkte gibt. Es braucht Dolche und 30 Punkte in Assassination, du bekommst es also auf Level 40."
+    a: "Mutilate ist ein neues Talent in der siebten Reihe: ein Sofortangriff mit beiden Waffen für 100 % Waffenschaden plus einen Bonus, 50 % stärker gegen vergiftete Ziele, der 2 Combopunkte gibt. Es braucht Dolche und 30 Punkte in Assassination, du bekommst es also auf Level 40."
   - q: "Was macht Venom?"
     a: "Seit dem 2. November ist Venom ein passives Talent in der fünften Reihe: Shank erhöht deinen Giftschaden um 30 % und deine Chance, Gifte aufzutragen, um 20 %, für 6 Sekunden. Shank ist ein günstiger Schlag mit der Nebenhand, den jeder Rogue auf Level 24 lernt."
   - q: "Welche Gifte nutze ich?"
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/assassination/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember bekommen Rogues mehr Schaden (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture und Garrote +18%), und Mutilate macht 100% Waffenschaden und 50% mehr gegen vergiftete Ziele. Die Tabellen unten folgen, sobald der Hotfix live ist, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 6. Dezember:** Am 7. Dezember bekommen Rogues mehr Schaden (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture und Garrote +18%), und Mutilate macht 100% Waffenschaden und 50% mehr gegen vergiftete Ziele. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update vom 4. November:** Builds und Talente unten folgen den neuen Bäumen aus den Entwicklungsnotizen vom 2. November, mehr in [unserem Beitrag](/de/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -46,7 +46,7 @@ Der Assassination Rogue in WoW Forever ist der Giftmischer. Venom macht deine Gi
 
 ## Was sich für Assassination ändert
 
-- **Mutilate ist neu.** Greift mit beiden Dolchen für 2 Combopunkte an, 20 % stärker gegen vergiftete Ziele. Seit dem 2. November steht es in der siebten Reihe, du bekommst es also auf Level 40.
+- **Mutilate ist neu.** Greift mit beiden Dolchen für 2 Combopunkte an, 50 % stärker gegen vergiftete Ziele. Seit dem 2. November steht es in der siebten Reihe, du bekommst es also auf Level 40.
 - **Venom ist neu.** Ein passives Talent in der fünften Reihe: Jeder Shank gibt 6 Sekunden lang 30 % mehr Giftschaden und 20 % mehr Chance, Gifte aufzutragen. Shank selbst ist für jeden Rogue neu auf Level 24: ein günstiger Schlag mit der Nebenhand, der 15 Energie zurückgibt.
 - **Gifte treffen kritisch** und werden mit der Angriffskraft stärker. Malice zählt jetzt auch für Gifte.
 - **Improved Poisons kann mehr.** Bei 5/5 10 % mehr Chance, Gifte aufzutragen, und eine Chance von 50 %, die Ladung zu behalten.

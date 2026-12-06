@@ -28,7 +28,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Update 6 December:** on 7 December bears get Natural Reaction with 2/4/6/8/10% dodge, Thick Hide with 1/2/3 armor per level and a Lacerate with 20% weapon damage per stack, while Maul, Lacerate and Primal Bite make less threat per point of damage. The tables below follow once the hotfix is live, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 6 December:** on 7 December bears get Natural Reaction with 2/4/6/8/10% dodge, Thick Hide with 1/2/3 armor per level and a Lacerate with 20% weapon damage per stack, while Maul, Lacerate and Primal Bite make less threat per point of damage. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 The Feral Druid in WoW Forever is two specs in one: a cat that deals melee damage with Energy and Combo Points, and a bear that tanks with Rage. You can build for one of them or keep both. The old powershifting is gone, but Shifting Power turns mana into Energy, and you can use consumables and talk to most NPCs without leaving form. This guide covers four builds for level 60, the key talents, both rotations, resources, stats and races.
 
@@ -108,7 +108,7 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | **Primal Bite** | A bite for 100% weapon damage plus a bonus, with a lot of threat |
 | **Blood Frenzy** | 5 extra Rage on a critical strike in Bear Form, an extra Combo Point on a critical strike in Cat Form |
 | **Leader of the Pack** | 3% more melee and ranged critical strike chance for the party or raid within 45 yards |
-| **Natural Reaction** | 5% more dodge chance and 5 Rage every time you dodge |
+| **Natural Reaction** | 10% more dodge chance and 5 Rage every time you dodge |
 | **Rend and Tear** | 10% more damage with melee abilities on bleeding targets, also on the bleed of Pounce since 11 November |
 | **Furor** | 10 Rage when you shift into Bear Form; Cat Form gives back the Energy you had, plus 10 Energy per second spent outside Bear Form |
 

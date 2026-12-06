@@ -10,7 +10,7 @@ faq:
   - q: "¿Es bueno el Assassination Rogue en WoW Forever?"
     a: "Sí. Venom y Shank ponen los venenos en el centro de la spec, y Mutilate da a las dagas su propio generador desde el nivel 40. Los venenos ahora pueden hacer críticos y escalan con el poder de ataque, así que la spec crece bien con el equipo y los niveles. La rotación es intensa y la spec necesita buen equipo para brillar."
   - q: "¿Qué hace Mutilate?"
-    a: "Mutilate es un talento nuevo en la séptima fila: un ataque instantáneo con las dos armas por el 90% del daño del arma más una bonificación, un 20% más fuerte contra objetivos envenenados, que da 2 puntos de combo. Necesita dagas y 30 puntos en Assassination, así que lo consigues en el nivel 40."
+    a: "Mutilate es un talento nuevo en la séptima fila: un ataque instantáneo con las dos armas por el 100% del daño del arma más una bonificación, un 50% más fuerte contra objetivos envenenados, que da 2 puntos de combo. Necesita dagas y 30 puntos en Assassination, así que lo consigues en el nivel 40."
   - q: "¿Qué hace Venom?"
     a: "Desde el 2 de noviembre Venom es un talento pasivo en la quinta fila: Shank sube tu daño de veneno un 30% y tu probabilidad de aplicar venenos un 20% durante 6 segundos. Shank es un golpe barato con la mano izquierda que todo Rogue aprende en el nivel 24."
   - q: "¿Qué venenos uso?"
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/assassination/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Mutilate hace un 100% del daño del arma y un 50% más a objetivos envenenados. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 6 de diciembre:** el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Mutilate hace un 100% del daño del arma y un 50% más a objetivos envenenados. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 
@@ -46,7 +46,7 @@ El Assassination Rogue de WoW Forever es el envenenador. Venom refuerza tus vene
 
 ## Qué cambia para Assassination
 
-- **Mutilate es nuevo.** Ataca con las dos dagas por 2 puntos de combo, un 20% más fuerte contra objetivos envenenados. Desde el 2 de noviembre está en la séptima fila, así que lo consigues en el nivel 40.
+- **Mutilate es nuevo.** Ataca con las dos dagas por 2 puntos de combo, un 50% más fuerte contra objetivos envenenados. Desde el 2 de noviembre está en la séptima fila, así que lo consigues en el nivel 40.
 - **Venom es nuevo.** Un talento pasivo en la quinta fila: cada Shank da durante 6 segundos un 30% más de daño de veneno y un 20% más de probabilidad de aplicar venenos. Shank en sí es nuevo para todo Rogue en el nivel 24: un golpe barato con la mano izquierda que devuelve 15 de energía.
 - **Los venenos hacen críticos** y se refuerzan con el poder de ataque. Malice ahora también cuenta para los venenos.
 - **Improved Poisons hace más.** Un 10% más de probabilidad de aplicar venenos y un 50% de probabilidad de conservar la carga a 5/5.
