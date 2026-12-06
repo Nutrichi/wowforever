@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Aggiornamento del 6 dicembre:** dalle correzioni del 4 dicembre Trueshot Aura dà 90 di potere d'attacco a distanza, e Arcane Shot, Hunter's Mark, Lone Wolf, Volley e Summon Hawk sono più deboli, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Gli Hunter di World of Warcraft: Forever riprendono quasi tutto ciò che hanno perso la settimana scorsa, e anche di più. Alcuni hotfix sui server live avevano [tagliato Aspect of the Hawk e Trueshot Aura circa a metà](/it/news/hunters-lose-half-of-trueshot-aura-in-a-hotfix/). Ora salgono entrambi, quasi ai valori di prima del taglio, e diversi tiri fanno più danni. Blizzard conferma le modifiche nelle note di sviluppo del 2 novembre.
 
 ## Aspect of the Hawk e Trueshot Aura

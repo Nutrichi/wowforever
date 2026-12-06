@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Gids voor Blackmaw Hold in WoW Forever: ingang, trash, bazen"
 description: "Hoe je Blackmaw Hold in Azshara in WoW Forever bereikt, op welke trash je moet letten en hoe je de zeven bazen en vier rares verslaat, tot Varrox Bleakhoof."
 short: "Gids"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: nl
 manual: true
 sources:
@@ -69,7 +69,7 @@ Zeven bazen en vier rares. Varrox Bleakhoof is de laatste, onderaan een gat in d
 
 ### 6. Elder Shaman Bloodmane
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> is niet moeilijk. Bij het begin roept hij twee Feral Spirits op, hij haalt je buffs weg met Purge en gebruikt Chain Lightning. Dood eerst de baas en dan de wolven: die blijven als hij sterft. Hij laat de Blackmaw Ritual Totem vallen voor de quest Blackmaw Magic.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> is niet moeilijk. Bij het begin roept hij twee Feral Spirits op, hij gebruikt Purge en Chain Lightning. Sinds de hotfixes van 4 december haalt zijn Purge geen buffs meer weg bij spelers. Dood eerst de baas en dan de wolven: die blijven als hij sterft. Hij laat de Blackmaw Ritual Totem vallen voor de quest Blackmaw Magic.
 
 ### 7. Varrox Bleakhoof
 

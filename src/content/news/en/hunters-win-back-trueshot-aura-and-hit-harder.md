@@ -12,6 +12,8 @@ tags: ["forever", "classes", "talents"]
 featured: false
 draft: false
 ---
+> **Update 6 December:** since the hotfixes of 4 December, Trueshot Aura gives 90 ranged attack power, and Arcane Shot, Hunter's Mark, Lone Wolf, Volley and Summon Hawk are weaker, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Hunters in World of Warcraft: Forever get back most of what they lost last week, and more. Hotfixes on the live servers [cut Aspect of the Hawk and Trueshot Aura by about half](/news/hunters-lose-half-of-trueshot-aura-in-a-hotfix/). Now both go up again, close to their values before the cut, and several shots deal more damage. Blizzard confirms the changes in the development notes of 2 November.
 
 ## Aspect of the Hawk and Trueshot Aura

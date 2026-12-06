@@ -3,14 +3,14 @@ title: "Marksmanship Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Marksmanship Hunter : build niveau 60 et rotation"
 description: "Le Marksmanship Hunter dans WoW Forever : le build 5/46/0 pour le niveau 60 avec Lone Wolf et Sniper Shot, la rotation, le mana avec Rapid Recuperation, les stats et les races."
 short: "Marksmanship Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: fr
 manual: true
 faq:
   - q: "Le Marksmanship Hunter est-il bon dans WoW Forever ?"
     a: "Oui. C'est l'une des spécialisations les plus fortes en dégâts, surtout sans familier grâce à Lone Wolf, et sa rotation est facile à apprendre. Vous gardez tous les outils du Hunter pour les pulls, le contrôle et Feign Death."
   - q: "Que fait Lone Wolf ?"
-    a: "C'est un nouveau talent Marksmanship : vous infligez 20 % de dégâts en plus avec toutes les attaques tant que vous n'avez pas de familier actif. Vous échangez la protection et l'utilité d'un familier contre plus de dégâts personnels."
+    a: "C'est un nouveau talent Marksmanship : vous infligez 15 % de dégâts en plus avec toutes les attaques tant que vous n'avez pas de familier actif. Vous échangez la protection et l'utilité d'un familier contre plus de dégâts personnels."
   - q: "Qu'est-ce que Sniper Shot ?"
     a: "Le nouveau dernier talent de l'arbre Marksmanship : un tir à longue portée avec 4 secondes d'incantation et 15 secondes de temps de recharge, jusqu'à 45 mètres, qui donne aussi 10 mètres de portée en plus à vos trois tirs suivants."
   - q: "Peut-on jouer Marksmanship avec un familier ?"
@@ -27,7 +27,9 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-Le Marksmanship Hunter de WoW Forever est le tireur d'élite. Vous pouvez jouer avec un familier ou le renvoyer : Lone Wolf vous donne 20 % de dégâts en plus sans lui, et Sniper Shot est un nouveau tir à longue portée en bas de l'arbre. Vous gardez tous les outils du Hunter pour les pulls, le contrôle et Feign Death, mais l'accent est mis sur vos propres dégâts à distance. Ce guide couvre le build niveau 60, la rotation, le mana, les stats et les races.
+> **Mise à jour du 6 décembre :** depuis les correctifs du 4 décembre, Arcane Shot inflige environ 30 % de dégâts en moins, Hunter's Mark et Trueshot Aura donnent 90 de puissance d'attaque à distance, Lone Wolf donne 15 %, Volley a un temps de recharge de 30 secondes, Summon Hawk inflige environ 25 % de moins et Strider Kick partage son temps de recharge avec Aimed Shot et Multi-Shot. Ce guide suit les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+
+Le Marksmanship Hunter de WoW Forever est le tireur d'élite. Vous pouvez jouer avec un familier ou le renvoyer : Lone Wolf vous donne 15 % de dégâts en plus sans lui, et Sniper Shot est un nouveau tir à longue portée en bas de l'arbre. Vous gardez tous les outils du Hunter pour les pulls, le contrôle et Feign Death, mais l'accent est mis sur vos propres dégâts à distance. Ce guide couvre le build niveau 60, la rotation, le mana, les stats et les races.
 
 | | |
 |---|---|
@@ -97,8 +99,8 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Careful Aim** | Une puissance d'attaque égale à 100 % de votre Intelligence |
 | **Rapid Killing** | Rapid Fire revient 2 minutes plus tôt, et une mise à mort ou une mort sous votre Serpent Sting donne plus de dégâts à votre tir suivant |
 | **Improved Arcane Shot** | Arcane Shot revient 1,5 seconde plus tôt |
-| **Lone Wolf** | 20 % de dégâts en plus avec toutes les attaques sans familier actif |
-| **Trueshot Aura** | 20 de puissance d'attaque à distance pour votre groupe ou raid, 35 dès le rang 2 au niveau 32 |
+| **Lone Wolf** | 15 % de dégâts en plus avec toutes les attaques sans familier actif |
+| **Trueshot Aura** | Puissance d'attaque à distance pour votre groupe ou raid : 90 au rang maximum depuis le 4 décembre (au lieu de 100), moins aux rangs inférieurs |
 | **Mortal Shots** | Les coups critiques des techniques à distance infligent 30 % de dégâts supplémentaires en plus |
 | **Rapid Recuperation** | Serpent Sting laisse 50 % de votre régénération de mana continuer pendant l'incantation pendant 15 secondes, 100 % après Rapid Killing |
 | **Barrage** | Multi-Shot, Aimed Shot et Volley infligent 10 % de dégâts en plus |

@@ -3,7 +3,7 @@ title: "Feral Druid en WoW Forever: la guía"
 metaTitle: "WoW Forever Feral Druid: builds de felino y oso, rotación, stats"
 description: "El Feral Druid en WoW Forever: builds de nivel 60 para bandas, subir de nivel y PvP, Shifting Power y Primal Bite, las rotaciones de felino y de oso, los stats y las razas."
 short: "Feral Druid"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: es
 manual: true
 faq:
@@ -29,6 +29,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
+> **Actualización del 6 de diciembre:** el 7 de diciembre los osos tienen Natural Reaction con un 2/4/6/8/10% de esquiva, Thick Hide con 1/2/3 de armadura por nivel y un Lacerate con un 20% del daño del arma por acumulación, mientras que Maul, Lacerate y Primal Bite generan menos amenaza por punto de daño. Las tablas de abajo se actualizarán cuando el hotfix esté activo, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 El Feral Druid de WoW Forever son dos specs en una: un felino que hace daño cuerpo a cuerpo con energía y Combo Points, y un oso que tanquea con ira. Puedes construir para uno de los dos o quedarte con ambos. El viejo powershifting ha desaparecido, pero Shifting Power convierte maná en energía, y puedes usar consumibles y hablar con la mayoría de los PNJ sin salir de tu forma. Esta guía cubre cuatro builds de nivel 60, los talentos clave, las dos rotaciones, los recursos, los stats y las razas.
 
 | | |
@@ -168,11 +170,16 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 
 | Hueco | Mejor opción |
 |---|---|
-| **Arma** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248760"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Recovery</a> |
-| **Manos** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252453"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forceful Heavy Armor Kit</a> o un kit parecido a tu nivel |
-| **Pecho** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252453"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forceful Heavy Armor Kit</a> o un kit parecido a tu nivel |
-| **Piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252453"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forceful Heavy Armor Kit</a> o un kit parecido a tu nivel |
-| **Pies** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252453"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forceful Heavy Armor Kit</a> o un kit parecido a tu nivel |
+| **Arma** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20030"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Superior Impact</a> |
+| **Cabeza** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11647"><img class="wf-wh__icon" src="/wh/inv_misc_gem_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcanum of Voracity</a> |
+| **Cuello** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249059"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Agility</a> |
+| **Hombros** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18182"><img class="wf-wh__icon" src="/wh/inv_misc_gem_variety_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Chromatic Mantle of the Dawn</a> |
+| **Capa** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219587"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Agility</a> |
+| **Pecho** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20025"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Chest - Greater Stats</a> |
+| **Muñecas** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248599"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Bracer - Superior Agility</a> |
+| **Manos** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20012"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Greater Agility</a> |
+| **Piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11647"><img class="wf-wh__icon" src="/wh/inv_misc_gem_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcanum of Voracity</a> |
+| **Pies** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20023"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Greater Agility</a> |
 
 ### Oso
 

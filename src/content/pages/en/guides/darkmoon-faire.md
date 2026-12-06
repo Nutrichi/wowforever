@@ -3,7 +3,7 @@ title: "Darkmoon Faire guide for WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: dates, Sayge buffs, tickets, decks"
 description: "Everything about the Darkmoon Faire in WoW Forever: when and where it opens, Sayge's buffs and answers, every ticket turn-in, the rewards, the frog pets, the Darkmoon decks and the mini-games."
 short: "Darkmoon Faire"
-updated: 2026-11-11
+updated: 2026-12-06
 lang: en
 faq:
   - q: "When is the Darkmoon Faire in WoW Forever?"
@@ -15,7 +15,7 @@ faq:
   - q: "What does the Darkmoon Storage Box cost?"
     a: "50 tickets at Gelvas Grimegate. It is a bag with 14 slots, unique, and you can trade it until you equip it."
   - q: "Where do I turn in a Darkmoon deck?"
-    a: "At Professor Thaddeus Paleo at the Faire. Each of the four decks gives an epic trinket, such as Darkmoon Card: Blue Dragon for the Beasts Deck."
+    a: "At Professor Thaddeus Paleo at the Faire. Each of the four decks gives an epic trinket, such as Darkmoon Card: Blue Dragon for the Beasts Deck. Decks cannot be completed yet: that is intended, says Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
@@ -149,6 +149,8 @@ Flik is the orc boy who chases a frog around the fairgrounds. Both frog boxes ca
 For the Jubling, buy two <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11325"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Iron Ale Mug</a> from Plugger Spazzring in the Grim Guzzler of [Blackrock Depths](/guides/dungeons/blackrock-depths/). Take them to Morja by the wagons and put one mug on the ground next to her. Her frog Jubjub hops to it, and she offers Spawn of Jubjub. Hand in the second mug for an <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19462"><img class="wf-wh__icon" src="/wh/inv_egg_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unhatched Jubling Egg</a>, which hatches after seven days into <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19450"><img class="wf-wh__icon" src="/wh/inv_egg_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">A Jubling's Tiny Home</a>. For a short time after the first mug is down, everyone nearby can take the quest.
 
 ## Darkmoon decks and trinkets
+
+> **Update 6 December:** decks cannot be completed yet. The cards drop, but the quest for a full deck does not start. That is intended, says a Blizzard game master; when the decks arrive is not known, more in [our post](/news/darkmoon-decks-are-not-available-yet/).
 
 Darkmoon cards drop from enemies of level 45 to 60 across Azeroth. A deck needs the Ace and the cards 2 to 8. The numbered cards drop from humanoids and undead, the Ace from a few set enemies. Cards and decks can be traded; the trinket cannot. Turn the deck in at <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 

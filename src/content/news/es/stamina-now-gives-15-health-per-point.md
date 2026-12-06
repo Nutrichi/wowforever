@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pvp"]
 featured: false
 draft: false
 ---
+> **Actualización del 6 de diciembre:** los jugadores señalan lo que el cambio dejó atrás. Las mascotas de Hunters y Warlocks mantienen su salud, mientras que Mend Pet, Health Funnel, las curas y la regeneración no subieron. Los personajes con menos de 20 de Aguante no ganan nada, pero sí reciben golpes más fuertes. Si Blizzard lo cambiará, todavía no se sabe.
+
 Desde los hotfixes del 1 de diciembre, la Stamina da 15 de salud por punto en vez de 10 en World of Warcraft: Forever. Vendas, comida y pociones de curación curan un 25 % más, y las bebidas, un 25 % más de maná. Los monstruos pegan más fuerte.
 
 ## Más salud para cada personaje

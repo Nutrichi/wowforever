@@ -3,14 +3,14 @@ title: "Marksmanship Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Marksmanship Hunter: Build für Level 60 und Rotation"
 description: "Der Marksmanship Hunter in WoW Forever: der Build 5/46/0 für Level 60 mit Lone Wolf und Sniper Shot, die Rotation, Mana mit Rapid Recuperation, Werte und Völker."
 short: "Marksmanship Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: de
 manual: true
 faq:
   - q: "Ist der Marksmanship Hunter in WoW Forever gut?"
     a: "Ja. Er ist eine der stärksten Schadensspezialisierungen im Spiel, vor allem ohne Begleiter dank Lone Wolf, und die Rotation ist leicht zu lernen. Du behältst jedes Werkzeug des Hunter für Pulls, Kontrolle und Feign Death."
   - q: "Was macht Lone Wolf?"
-    a: "Es ist ein neues Talent in Marksmanship: Du verursachst mit allen Angriffen 20 % mehr Schaden, solange du keinen aktiven Begleiter hast. Du tauschst den Schutz und Nutzen eines Begleiters gegen mehr eigenen Schaden."
+    a: "Es ist ein neues Talent in Marksmanship: Du verursachst mit allen Angriffen 15 % mehr Schaden, solange du keinen aktiven Begleiter hast. Du tauschst den Schutz und Nutzen eines Begleiters gegen mehr eigenen Schaden."
   - q: "Was ist Sniper Shot?"
     a: "Das neue letzte Talent des Marksmanship-Baums: ein Schuss auf große Distanz mit 4 Sekunden Zauberzeit und 15 Sekunden Abklingzeit, bis 45 Meter, der deinen nächsten drei Schüssen außerdem 10 Meter mehr Reichweite gibt."
   - q: "Kann ich Marksmanship mit Begleiter spielen?"
@@ -27,7 +27,9 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-Der Marksmanship Hunter in WoW Forever ist der Scharfschütze. Du kannst mit Begleiter spielen oder ihn wegschicken: Lone Wolf gibt dir ohne Begleiter 20 % mehr Schaden, und Sniper Shot ist ein neuer Schuss auf große Distanz unten im Baum. Du behältst jedes Werkzeug des Hunter für Pulls, Kontrolle und Feign Death, aber der Fokus liegt auf deinem eigenen Fernkampfschaden. Dieser Guide behandelt den Build für Level 60, die Rotation, Mana, Werte und Völker.
+> **Update vom 6. Dezember:** Seit den Hotfixes vom 4. Dezember macht Arcane Shot etwa 30% weniger Schaden, Hunter's Mark und Trueshot Aura geben 90 Distanzangriffskraft, Lone Wolf gibt 15%, Volley hat 30 Sekunden Abklingzeit, Summon Hawk macht etwa 25% weniger, und Strider Kick teilt seine Abklingzeit mit Aimed Shot und Multi-Shot. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+
+Der Marksmanship Hunter in WoW Forever ist der Scharfschütze. Du kannst mit Begleiter spielen oder ihn wegschicken: Lone Wolf gibt dir ohne Begleiter 15 % mehr Schaden, und Sniper Shot ist ein neuer Schuss auf große Distanz unten im Baum. Du behältst jedes Werkzeug des Hunter für Pulls, Kontrolle und Feign Death, aber der Fokus liegt auf deinem eigenen Fernkampfschaden. Dieser Guide behandelt den Build für Level 60, die Rotation, Mana, Werte und Völker.
 
 | | |
 |---|---|
@@ -97,8 +99,8 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 | **Careful Aim** | Angriffskraft in Höhe von 100 % deiner Intelligenz |
 | **Rapid Killing** | Rapid Fire ist 2 Minuten früher bereit, und ein Kill oder ein Tod unter deinem Serpent Sting gibt deinem nächsten Schuss mehr Schaden |
 | **Improved Arcane Shot** | Arcane Shot ist 1,5 Sekunden früher bereit |
-| **Lone Wolf** | 20 % mehr Schaden mit allen Angriffen ohne aktiven Begleiter |
-| **Trueshot Aura** | 20 Fernkampfangriffskraft für deine Gruppe oder deinen Schlachtzug, 35 ab Rang 2 auf Level 32 |
+| **Lone Wolf** | 15 % mehr Schaden mit allen Angriffen ohne aktiven Begleiter |
+| **Trueshot Aura** | Fernkampfangriffskraft für deine Gruppe oder deinen Schlachtzug: 90 auf dem höchsten Rang seit dem 4. Dezember (vorher 100), weniger auf niedrigeren Rängen |
 | **Mortal Shots** | Kritische Treffer von Fernkampffähigkeiten verursachen 30 % mehr Zusatzschaden |
 | **Rapid Recuperation** | Serpent Sting lässt 15 Sekunden lang 50 % deiner Manaregeneration beim Wirken weiterlaufen, 100 % nach Rapid Killing |
 | **Barrage** | Multi-Shot, Aimed Shot und Volley verursachen 10 % mehr Schaden |

@@ -1,9 +1,9 @@
 ---
 title: "Fishing en WoW Forever: instructores, subida y equipo"
-metaTitle: "Guía de Fishing de WoW Forever: instructores, subida de 1 a 225, zonas y equipo"
+metaTitle: "Guía de Fishing de WoW Forever: instructores, 1 a 225, zonas y equipo"
 description: "Fishing en WoW Forever: cada instructor, cómo subir de 1 a 225, la habilidad que pide cada zona, la misión Artisan, cañas, cebos, comida con un buff de Fishing, la nueva Fishing Extravaganza y los objetos de campamento."
 short: "Fishing"
-updated: 2026-12-02
+updated: 2026-12-06
 video: 0Su2_6eVSpU
 lang: es
 faq:
@@ -183,6 +183,6 @@ Cómo funciona un campamento está en la [guía de camping](/es/guides/camping/)
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Más probabilidad de un punto de habilidad en cualquier profesión |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225455"><img class="wf-wh__icon" src="/wh/inv_misc_basket_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Luremaster</a> | Probabilidad de un pez extra al usar un cebo |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Una vez al día, un punto gratis en tu profesión más baja |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Una vez al día, un punto gratis en tu profesión más baja; con las cinco profesiones a 300, 2 a 4 Elemental Essences al azar en su lugar |
 
 Los perks están en la [calculadora Legacy](/es/talents/legacy/).

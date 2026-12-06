@@ -3,7 +3,7 @@ title: "Experience and rested XP in WoW Forever"
 metaTitle: "WoW Forever experience guide: XP per level, rested XP, food and camps"
 description: "How experience works in WoW Forever: the XP for every level to 60, quests, kills, dungeons and exploration, groups, rested XP and the bonuses from camps, food and the Cozy Sleeping Bag."
 short: "Experience and rested XP"
-updated: 2026-11-14
+updated: 2026-12-06
 lang: en
 faq:
   - q: "How much experience do you need to reach level 60 in WoW Forever?"
@@ -20,9 +20,13 @@ faq:
     a: "Not efficiently. Forever gives much less experience when a much higher player is in the group. Dungeons work best with players of your own level range."
   - q: "Do the bonuses stack?"
     a: "Yes. Rested XP, Well Fed and the Well-Rested buff of the Cozy Sleeping Bag all work at the same time."
+  - q: "How long does it take to reach level 60 in WoW Forever?"
+    a: "About 187 hours of /played for a typical player, or 7.8 days. Half of the players need between 163 and 216 hours. Measured in time, level 42 is the halfway point."
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
+  - name: "Icy Veins, time to level 60"
+    url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
 ---
 Experience in WoW Forever works much like Classic, with the same amount needed per level and the same cap at 60. What changed are the sources: dungeons pay differently, green mobs give less, and camps, food and the Cozy Sleeping Bag add bonuses on top. This guide covers it all.
 
@@ -114,6 +118,12 @@ Every level asks for more experience than the one before. In total you need 4,08
 | 58 | 202,300 | 3,672,600 |
 | 59 | 209,800 | 3,874,900 |
 | 60 | - | 4,084,700 |
+
+### How long 1 to 60 takes
+
+A typical player needs 187 hours of /played to reach level 60, or 7.8 days. Half of the players need between 163 and 216 hours. That comes from players who leveled with a tracking app between 4 November and 2 December.
+
+Measured in time, level 42 is halfway. Measured in experience, you only pass half of the 4,084,700 in level 48, because higher levels give more experience per hour. The levels 50 to 59 take about 30% of the time, more in [our post](/news/level-42-is-halfway-to-60-in-hours-played/).
 
 ## Quests and kills
 

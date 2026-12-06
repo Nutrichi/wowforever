@@ -3,14 +3,14 @@ title: "Marksmanship Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Marksmanship Hunter: build voor level 60 en rotatie"
 description: "De Marksmanship Hunter in WoW Forever: de build 5/46/0 voor level 60 met Lone Wolf en Sniper Shot, de rotatie, mana met Rapid Recuperation, stats en races."
 short: "Marksmanship Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: nl
 manual: true
 faq:
   - q: "Is de Marksmanship Hunter goed in WoW Forever?"
     a: "Ja. Het is een van de sterkste schade-specs van het spel, vooral zonder pet dankzij Lone Wolf, en de rotatie is makkelijk te leren. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death."
   - q: "Wat doet Lone Wolf?"
-    a: "Het is een nieuw talent in Marksmanship: je doet 20% meer schade met alle aanvallen zolang je geen actieve pet hebt. Je ruilt de bescherming en utility van een pet in voor meer eigen schade."
+    a: "Het is een nieuw talent in Marksmanship: je doet 15% meer schade met alle aanvallen zolang je geen actieve pet hebt. Je ruilt de bescherming en utility van een pet in voor meer eigen schade."
   - q: "Wat is Sniper Shot?"
     a: "Het nieuwe laatste talent van de Marksmanship-boom: een shot op lange afstand met een casttijd van 4 seconden en een cooldown van 15 seconden, tot 45 meter, die je volgende drie shots ook 10 meter meer bereik geeft."
   - q: "Kan ik Marksmanship met een pet spelen?"
@@ -27,7 +27,9 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet spelen of hem wegsturen: Lone Wolf geeft je zonder pet 20% meer schade, en Sniper Shot is een nieuw shot op lange afstand onderaan de boom. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death, maar de focus ligt op je eigen ranged-schade. Deze gids behandelt de build voor level 60, de rotatie, mana, stats en races.
+> **Update 6 december:** sinds de hotfixes van 4 december doet Arcane Shot ongeveer 30% minder schade, geven Hunter's Mark en Trueshot Aura 90 ranged attack power, geeft Lone Wolf 15%, heeft Volley een cooldown van 30 seconden, doet Summon Hawk ongeveer 25% minder en deelt Strider Kick zijn cooldown met Aimed Shot en Multi-Shot. Deze gids volgt de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
+De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet spelen of hem wegsturen: Lone Wolf geeft je zonder pet 15% meer schade, en Sniper Shot is een nieuw shot op lange afstand onderaan de boom. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death, maar de focus ligt op je eigen ranged-schade. Deze gids behandelt de build voor level 60, de rotatie, mana, stats en races.
 
 | | |
 |---|---|
@@ -97,8 +99,8 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | **Careful Aim** | Attack power gelijk aan 100% van je Intellect |
 | **Rapid Killing** | Rapid Fire komt 2 minuten sneller terug, en een kill of een dood onder je Serpent Sting geeft je volgende shot meer schade |
 | **Improved Arcane Shot** | Arcane Shot komt 1,5 seconde sneller terug |
-| **Lone Wolf** | 20% meer schade met alle aanvallen zolang je geen actieve pet hebt |
-| **Trueshot Aura** | 20 ranged attack power voor je party of raid, 35 vanaf rang 2 op level 32 |
+| **Lone Wolf** | 15% meer schade met alle aanvallen zolang je geen actieve pet hebt |
+| **Trueshot Aura** | Ranged attack power voor je party of raid: 90 op de hoogste rang sinds 4 december (was 100), minder op lagere rangen |
 | **Mortal Shots** | Critical strikes met ranged-abilities doen 30% meer extra schade |
 | **Rapid Recuperation** | Serpent Sting laat 15 seconden 50% van je manaregeneratie doorlopen terwijl je cast, 100% na Rapid Killing |
 | **Barrage** | Multi-Shot, Aimed Shot en Volley doen 10% meer schade |

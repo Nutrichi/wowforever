@@ -3,7 +3,7 @@ title: "Guide de l'Elemental Shaman pour WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman : build, Lightning Overload, totems, mana"
 description: "L'Elemental Shaman dans WoW Forever : le build niveau 60, Call of Thunder et Lightning Overload, la rotation, les totems, le mana, les stats et les races."
 short: "Elemental Shaman"
-updated: 2026-11-26
+updated: 2026-12-06
 lang: fr
 manual: true
 faq:
@@ -29,6 +29,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
+> **Mise à jour du 6 décembre :** le 7 décembre Call of Thunder réduit aussi de moitié le coût en mana de Lightning Bolt et Chain Lightning, et Lightning Mastery a un temps de recharge de 2 minutes. Les tableaux ci-dessous suivront quand le correctif sera en ligne, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 > **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/shamans-lose-lava-burst-before-the-launch/).
 
 L'Elemental Shaman de WoW Forever combat à distance avec la foudre et le feu. La spé démarre lentement, mais une fois Call of Thunder et Lightning Overload dans votre build, les gros coups critiques et les Lightning Bolt en plus de Lightning Overload s'enchaînent vite. Vos totems vous ouvrent tous les groupes. Ce guide couvre le build niveau 60, les talents clés, la rotation, les totems, le mana, les stats et les races.
@@ -178,6 +180,7 @@ Le meilleur enchantement par emplacement. Mettez-les sur l’équipement que vou
 | Emplacement | Meilleur choix |
 |---|---|
 | **Arme** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248805"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Revelation</a> (une main), <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219580"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Spellblasting</a> (deux mains) |
+| **Main gauche** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219579"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Off-Hand - Wisdom</a> |
 | **Tête** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
 | **Cou** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
 | **Cape** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=20735"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Formula: Enchant Cloak - Subtlety</a> |

@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Guía de Blackmaw Hold para WoW Forever: entrada, trash, jefes"
 description: "Cómo llegar a Blackmaw Hold en Azshara en WoW Forever, los enemigos a vigilar y cómo vencer a sus siete jefes y cuatro raros, hasta Varrox Bleakhoof."
 short: "Guía"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: es
 manual: true
 sources:
@@ -69,7 +69,7 @@ Siete jefes y cuatro raros. Varrox Bleakhoof es el último, al fondo de un aguje
 
 ### 6. Elder Shaman Bloodmane
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> no es difícil. Al principio invoca dos Feral Spirits, te quita los beneficios con Purge y lanza Chain Lightning. Mata primero al jefe y luego a los lobos: se quedan cuando él muere. Suelta el Blackmaw Ritual Totem para la misión Blackmaw Magic.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> no es difícil. Al principio invoca dos Feral Spirits, lanza Purge y Chain Lightning. Desde los hotfixes del 4 de diciembre, su Purge ya no quita los beneficios de los jugadores. Mata primero al jefe y luego a los lobos: se quedan cuando él muere. Suelta el Blackmaw Ritual Totem para la misión Blackmaw Magic.
 
 ### 7. Varrox Bleakhoof
 

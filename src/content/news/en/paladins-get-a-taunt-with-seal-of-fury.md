@@ -12,6 +12,8 @@ tags: ["forever", "beta", "classes", "talents"]
 featured: false
 draft: false
 ---
+> **Update 6 December:** from 7 December Seal of Fury deals about 18% less damage but turns all of it into an absorb, and Righteous Fury adds 80% threat, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Paladins in World of Warcraft: Forever get a taunt. Seal of Fury lets Judgement pull an enemy back, Blizzard shows in a new video. The second part of its Class Highlights series also covers Hunters and Mages.
 
 The video lasts 7 minutes and appeared on 3 October at 19.00 Belgian time on the World of Warcraft channel. The [first part](https://www.youtube.com/watch?v=Cb8r05IXiyI), about the Warrior, the Shaman and the Rogue, came out on 30 September. The third part covers the Priest, the Warlock and the Druid.

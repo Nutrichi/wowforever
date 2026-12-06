@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: la guida"
 metaTitle: "WoW Forever Survival Hunter: build di livello 60 e melee weaving"
 description: "Il Survival Hunter in WoW Forever: le build da mischia e da weaving di livello 60 con Lone Wolf e Strider Kick, la rotazione, il mana con Resourcefulness e le razze."
 short: "Survival Hunter"
-updated: 2026-12-03
+updated: 2026-12-06
 lang: it
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Cosa fa Strider Kick?"
     a: "È un nuovo talento Survival: un calcio che infligge il 100% dei danni della tua arma da mischia e ti dà il 30% di velocità di movimento per 3 secondi. È lo strumento che fa funzionare il melee weaving."
   - q: "Il Survival gioca con un famiglio?"
-    a: "La build weaving prende Lone Wolf, quindi giochi senza famiglio per il 20% di danni in più. La build da mischia tiene il famiglio e prende Summon Hawk. Scambia Lone Wolf con un punto in Efficiency o Improved Stings se vuoi tenere il famiglio, per esempio durante le missioni."
+    a: "La build weaving prende Lone Wolf, quindi giochi senza famiglio per il 15% di danni in più. La build da mischia tiene il famiglio e prende Summon Hawk. Scambia Lone Wolf con un punto in Efficiency o Improved Stings se vuoi tenere il famiglio, per esempio durante le missioni."
   - q: "Come mantiene il mana un Survival Hunter?"
     a: "Resourcefulness rende trappole e abilità in mischia il 60% più economiche, e i tuoi critici lasciano continuare il 50% della rigenerazione del mana mentre lanci, per 30 secondi. Lethal Attacks e Savage Strikes ti danno più critici, così l'effetto resta attivo."
   - q: "Qual è la razza migliore per un Survival Hunter?"
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
+> **Aggiornamento del 6 dicembre:** dalle correzioni del 4 dicembre Arcane Shot fa circa il 30% di danni in meno, Hunter's Mark e Trueshot Aura danno 90 di potere d'attacco a distanza, Lone Wolf dà il 15%, Volley ha un tempo di recupero di 30 secondi, Summon Hawk fa circa il 25% in meno e Strider Kick condivide il tempo di recupero con Aimed Shot e Multi-Shot. Questa guida segue i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Il Survival Hunter di WoW Forever combatte a distanza e in mischia. Inserisci Raptor Strike, Mongoose Bite e il nuovo Strider Kick tra i tuoi colpi, oppure resti in mischia per tutto il combattimento. I nuovi talenti rafforzano molto gli attacchi in mischia e le trappole, e Lone Wolf aggiunge danni senza famiglio. Questa guida copre la build di livello 60, la rotazione, il melee weaving, il mana, le stats e le razze.
 
 | | |
@@ -80,7 +82,7 @@ Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon,
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-La build weaving alterna attacchi in mischia e a distanza e prende Marksmanship invece di Beast Mastery (0/20/31). [Aprila nel calcolatore di talenti](/it/talents/hunter/?t=-00530501114-500230230050220151). Fai weaving con un'arma a due mani, quindi qui Lacerating Strikes conviene: Mongoose Bite colpisce più forte con un'arma grande. La build da mischia salta Lacerating Strikes e Lightning Reflexes e prende Summon Hawk come tasto in più.
+La build weaving alterna attacchi in mischia e a distanza e prende Marksmanship invece di Beast Mastery (0/20/31). [Aprila nel calcolatore di talenti](/it/talents/hunter/?t=-00530501114-500230230050221051). Fai weaving con un'arma a due mani, quindi qui Lacerating Strikes conviene: Mongoose Bite colpisce più forte con un'arma grande. La build da mischia salta Lacerating Strikes e Lightning Reflexes e prende Summon Hawk come tasto in più. Dal 6 dicembre la build weaving lascia Strider Kick per un punto in Survivalist's Discipline: Strider Kick ora condivide il tempo di recupero con Aimed Shot e Multi-Shot.
 
 ### Build per livellare, 31/20/0
 
@@ -107,7 +109,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **Lacerating Strikes** | Mongoose Bite fa anche sanguinare il bersaglio per il 40% dei suoi danni in 21 secondi |
 | **Lethal Attacks** | Il 5% di probabilità di critico in più con tutti gli attacchi |
 | **Careful Aim** | Potere d'attacco pari al 100% del tuo Intellect |
-| **Lone Wolf** | Il 20% di danni in più con tutti gli attacchi finché non hai un famiglio attivo |
+| **Lone Wolf** | Il 15% di danni in più con tutti gli attacchi finché non hai un famiglio attivo |
 
 ## Rotazione
 

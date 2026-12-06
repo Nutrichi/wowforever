@@ -1,9 +1,9 @@
 ---
 title: "Fishing in WoW Forever: trainers, levelen en uitrusting"
-metaTitle: "WoW Forever Fishing-gids: trainers, levelen van 1 tot 225, zones en uitrusting"
+metaTitle: "WoW Forever Fishing-gids: trainers, tot 225, zones en uitrusting"
 description: "Fishing in WoW Forever: elke trainer, levelen van 1 tot 225, de skill die elke zone vraagt, de Artisan-quest, hengels, lures, eten met een Fishing-buff, de nieuwe Fishing Extravaganza en de kampobjecten."
 short: "Fishing"
-updated: 2026-12-02
+updated: 2026-12-06
 video: 0Su2_6eVSpU
 lang: nl
 faq:
@@ -183,6 +183,6 @@ Hoe een kampplaats werkt, staat in de [gids over camping](/nl/guides/camping/). 
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Meer kans op een skillpunt in elk beroep |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225455"><img class="wf-wh__icon" src="/wh/inv_misc_basket_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Luremaster</a> | Kans op een extra vis als je een lure gebruikt |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Eén keer per dag een gratis skillpunt in je laagste beroep |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Eén keer per dag een gratis skillpunt in je laagste beroep; met alle vijf beroepen op 300 in de plaats 2 tot 4 willekeurige Elemental Essences |
 
 De perks staan in de [Legacy-calculator](/nl/talents/legacy/).

@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update 6 december:** vanaf 7 december doet Seal of Fury ongeveer 18% minder schade maar zet het alles om in een absorb, en geeft Righteous Fury 80% extra threat, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Paladins in World of Warcraft: Forever krijgen een taunt. Met Seal of Fury trekt Judgement een vijand terug, laat Blizzard zien in een nieuwe video. Het tweede deel van de reeks Class Highlights gaat ook over Hunters en Mages.
 
 De video duurt 7 minuten en verscheen op 3 oktober om 19.00 uur Belgische tijd op het kanaal van World of Warcraft. Het [eerste deel](https://www.youtube.com/watch?v=Cb8r05IXiyI), over de Warrior, de Shaman en de Rogue, kwam uit op 30 september. Het derde deel gaat over de Priest, de Warlock en de Druid.

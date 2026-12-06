@@ -3,7 +3,7 @@ title: "Guía de la Darkmoon Faire para WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: fechas, buffs de Sayge, tickets"
 description: "Todo sobre la Darkmoon Faire en WoW Forever: cuándo y dónde abre, los buffs y respuestas de Sayge, cada entrega de tickets, las recompensas, las ranas, los mazos Darkmoon y los minijuegos."
 short: "Darkmoon Faire"
-updated: 2026-11-11
+updated: 2026-12-06
 lang: es
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "¿Cuánto cuesta la Darkmoon Storage Box?"
     a: "50 tickets en Gelvas Grimegate. Es una bolsa de 14 casillas, única, y se puede comerciar hasta que la equipas."
   - q: "¿Dónde entrego un mazo Darkmoon?"
-    a: "A Professor Thaddeus Paleo, en la Faire. Cada uno de los cuatro mazos da un abalorio épico, como Darkmoon Card: Blue Dragon por el Beasts Deck."
+    a: "A Professor Thaddeus Paleo, en la Faire. Cada uno de los cuatro mazos da un abalorio épico, como Darkmoon Card: Blue Dragon por el Beasts Deck. Los mazos todavía no se pueden completar: es intencionado, dice Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
@@ -150,6 +150,8 @@ Flik es el niño orco que persigue una rana por el recinto. Las dos cajas de ran
 Para el Jubling, compra dos <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11325"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Iron Ale Mug</a> a Plugger Spazzring en el Grim Guzzler de [Blackrock Depths](/es/guides/dungeons/blackrock-depths/). Llévalas a Morja junto a los carros y deja una jarra en el suelo a su lado. Su rana Jubjub salta hacia ella, y Morja ofrece Spawn of Jubjub. Entrega la segunda jarra por un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19462"><img class="wf-wh__icon" src="/wh/inv_egg_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unhatched Jubling Egg</a>, que eclosiona a los siete días en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19450"><img class="wf-wh__icon" src="/wh/inv_egg_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">A Jubling's Tiny Home</a>. Poco después de dejar la primera jarra, cualquiera cerca puede coger la misión.
 
 ## Mazos Darkmoon y abalorios
+
+> **Actualización del 6 de diciembre:** los mazos todavía no se pueden completar. Las cartas caen, pero la misión para un mazo completo no empieza. Es intencionado, dice un maestro de juego de Blizzard; cuándo llegarán los mazos no se sabe, más en [nuestro artículo](/es/news/darkmoon-decks-are-not-available-yet/).
 
 Las cartas Darkmoon caen de enemigos de nivel 45 a 60 por todo Azeroth. Un mazo pide el As y las cartas 2 a 8. Las cartas numeradas caen de humanoides y no-muertos, el As de unos pocos enemigos concretos. Cartas y mazos se pueden comerciar; el abalorio no. Entrega el mazo a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 

@@ -3,7 +3,7 @@ title: "Survival Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Survival Hunter: build de nivel 60 y melee weaving"
 description: "El Survival Hunter en WoW Forever: las builds cuerpo a cuerpo y de weaving de nivel 60 con Lone Wolf y Strider Kick, la rotación, el maná con Resourcefulness y las razas."
 short: "Survival Hunter"
-updated: 2026-12-03
+updated: 2026-12-06
 lang: es
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "¿Qué hace Strider Kick?"
     a: "Es un nuevo talento de Survival: una patada que hace el 100% del daño de tu arma cuerpo a cuerpo y te da un 30% de velocidad de movimiento durante 3 segundos. Es la herramienta que hace funcionar el melee weaving."
   - q: "¿Juega Survival con mascota?"
-    a: "La build de weaving coge Lone Wolf, así que juegas sin mascota a cambio de un 20% más de daño. La build cuerpo a cuerpo conserva la mascota y coge Summon Hawk. Cambia Lone Wolf por un punto en Efficiency o Improved Stings si quieres conservar la mascota, por ejemplo mientras haces misiones."
+    a: "La build de weaving coge Lone Wolf, así que juegas sin mascota a cambio de un 15% más de daño. La build cuerpo a cuerpo conserva la mascota y coge Summon Hawk. Cambia Lone Wolf por un punto en Efficiency o Improved Stings si quieres conservar la mascota, por ejemplo mientras haces misiones."
   - q: "¿Cómo mantiene el maná un Survival Hunter?"
     a: "Resourcefulness abarata un 60% las trampas y las habilidades cuerpo a cuerpo, y tus críticos dejan que el 50% de tu regeneración de maná siga mientras lanzas hechizos durante 30 segundos. Lethal Attacks y Savage Strikes te dan más críticos, así el efecto se mantiene."
   - q: "¿Qué raza es mejor para un Survival Hunter?"
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
+> **Actualización del 6 de diciembre:** desde los hotfixes del 4 de diciembre, Arcane Shot hace un 30% menos de daño, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia, Lone Wolf da un 15%, Volley tiene un tiempo de reutilización de 30 segundos, Summon Hawk hace un 25% menos y Strider Kick comparte su tiempo de reutilización con Aimed Shot y Multi-Shot. Esta guía sigue los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 El Survival Hunter de WoW Forever lucha a distancia y cuerpo a cuerpo. Intercalas Raptor Strike, Mongoose Bite y el nuevo Strider Kick entre tus disparos, o te quedas cuerpo a cuerpo todo el combate. Los nuevos talentos refuerzan mucho los ataques cuerpo a cuerpo y las trampas, y Lone Wolf suma daño sin mascota. Esta guía cubre la build de nivel 60, la rotación, el melee weaving, el maná, los stats y las razas.
 
 | | |
@@ -80,7 +82,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-La build de weaving alterna ataques cuerpo a cuerpo y a distancia y coge Marksmanship en lugar de Beast Mastery (0/20/31). [Ábrela en la calculadora de talentos](/es/talents/hunter/?t=-00530501114-500230230050220151). Haces weaving con un arma de dos manos, así que aquí Lacerating Strikes compensa: Mongoose Bite pega más fuerte con un arma grande. La build cuerpo a cuerpo se salta Lacerating Strikes y Lightning Reflexes y coge Summon Hawk como botón extra.
+La build de weaving alterna ataques cuerpo a cuerpo y a distancia y coge Marksmanship en lugar de Beast Mastery (0/20/31). [Ábrela en la calculadora de talentos](/es/talents/hunter/?t=-00530501114-500230230050221051). Haces weaving con un arma de dos manos, así que aquí Lacerating Strikes compensa: Mongoose Bite pega más fuerte con un arma grande. La build cuerpo a cuerpo se salta Lacerating Strikes y Lightning Reflexes y coge Summon Hawk como botón extra. Desde el 6 de diciembre, la build de weaving deja Strider Kick por un punto en Survivalist's Discipline: Strider Kick comparte ahora su tiempo de reutilización con Aimed Shot y Multi-Shot.
 
 ### Build para subir de nivel, 31/20/0
 
@@ -107,7 +109,7 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | **Lacerating Strikes** | Mongoose Bite también hace sangrar al objetivo por el 40% de su daño durante 21 segundos |
 | **Lethal Attacks** | Un 5% más de probabilidad de crítico con todos los ataques |
 | **Careful Aim** | Poder de ataque igual al 100% de tu Intellect |
-| **Lone Wolf** | Un 20% más de daño con todos los ataques mientras no tengas una mascota activa |
+| **Lone Wolf** | Un 15% más de daño con todos los ataques mientras no tengas una mascota activa |
 
 ## Rotación
 

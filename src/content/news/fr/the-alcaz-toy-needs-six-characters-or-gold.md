@@ -31,7 +31,7 @@ State Secrets se rend à trois endroits :
 |---|---|---|
 | Alliance | Renzik "The Shiv" | SI:7 dans Old Town, Stormwind (/way 75.8 60.2) |
 | Horde | Nazgrel | À côté de Thrall dans la Valley of Wisdom, Orgrimmar (/way 32.4 36.0) |
-| Les deux | Pix Xizzix | Booty Bay (/way 28.4 75.8), avec en prime 150 points de réputation auprès du Steamwheedle Cartel |
+| Les deux | Rix Xizzix | Booty Bay (/way 28.4 75.8), avec en prime 150 points de réputation auprès du Steamwheedle Cartel |
 
 Vous pouvez aussi vendre la Document Box à un marchand pour 25 pièces d'or.
 

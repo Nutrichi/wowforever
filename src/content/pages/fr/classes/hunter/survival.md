@@ -3,7 +3,7 @@ title: "Survival Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Survival Hunter : build niveau 60 et melee weaving"
 description: "Le Survival Hunter dans WoW Forever : les builds mêlée et weaving niveau 60 avec Lone Wolf et Strider Kick, la rotation, le mana avec Resourcefulness et les races."
 short: "Survival Hunter"
-updated: 2026-12-03
+updated: 2026-12-06
 lang: fr
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Que fait Strider Kick ?"
     a: "C'est un nouveau talent Survival : un coup de pied qui inflige 100 % des dégâts de votre arme de mêlée et vous donne 30 % de vitesse de déplacement pendant 3 secondes. C'est l'outil qui fait fonctionner le melee weaving."
   - q: "Le Survival joue-t-il avec un familier ?"
-    a: "Le build weaving prend Lone Wolf, vous jouez donc sans familier pour 20 % de dégâts en plus. Le build mêlée garde un familier et prend Summon Hawk. Échangez Lone Wolf contre un point dans Efficiency ou Improved Stings si vous voulez garder votre familier, par exemple pendant les quêtes."
+    a: "Le build weaving prend Lone Wolf, vous jouez donc sans familier pour 15 % de dégâts en plus. Le build mêlée garde un familier et prend Summon Hawk. Échangez Lone Wolf contre un point dans Efficiency ou Improved Stings si vous voulez garder votre familier, par exemple pendant les quêtes."
   - q: "Comment un Survival Hunter garde-t-il son mana ?"
     a: "Resourcefulness rend les pièges et les techniques de mêlée 60 % moins chers, et vos coups critiques laissent 50 % de votre régénération de mana continuer pendant que vous lancez des sorts, pendant 30 secondes. Lethal Attacks et Savage Strikes vous donnent plus de coups critiques, pour garder l'effet actif."
   - q: "Quelle race est la meilleure pour un Survival Hunter ?"
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
+> **Mise à jour du 6 décembre :** depuis les correctifs du 4 décembre, Arcane Shot inflige environ 30 % de dégâts en moins, Hunter's Mark et Trueshot Aura donnent 90 de puissance d'attaque à distance, Lone Wolf donne 15 %, Volley a un temps de recharge de 30 secondes, Summon Hawk inflige environ 25 % de moins et Strider Kick partage son temps de recharge avec Aimed Shot et Multi-Shot. Ce guide suit les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Le Survival Hunter de WoW Forever combat à distance et en mêlée. Vous glissez Raptor Strike, Mongoose Bite et le nouveau Strider Kick entre vos tirs, ou vous restez en mêlée tout le combat. De nouveaux talents renforcent nettement les attaques de mêlée et les pièges, et Lone Wolf ajoute des dégâts sans familier. Ce guide couvre le build niveau 60, la rotation, le melee weaving, le mana, les stats et les races.
 
 | | |
@@ -80,7 +82,7 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-Le build weaving alterne attaques en mêlée et à distance et prend Marksmanship au lieu de Beast Mastery (0/20/31). [L’ouvrir dans le calculateur de talents](/fr/talents/hunter/?t=-00530501114-500230230050220151). Vous jouez le weaving avec une arme à deux mains, donc Lacerating Strikes vaut le coup ici : Mongoose Bite frappe plus fort avec une grosse arme. Le build mêlée laisse de côté Lacerating Strikes et Lightning Reflexes et prend Summon Hawk comme bouton en plus.
+Le build weaving alterne attaques en mêlée et à distance et prend Marksmanship au lieu de Beast Mastery (0/20/31). [L’ouvrir dans le calculateur de talents](/fr/talents/hunter/?t=-00530501114-500230230050221051). Vous jouez le weaving avec une arme à deux mains, donc Lacerating Strikes vaut le coup ici : Mongoose Bite frappe plus fort avec une grosse arme. Le build mêlée laisse de côté Lacerating Strikes et Lightning Reflexes et prend Summon Hawk comme bouton en plus. Depuis le 6 décembre, le build weaving laisse Strider Kick pour un point dans Survivalist's Discipline : Strider Kick partage maintenant son temps de recharge avec Aimed Shot et Multi-Shot.
 
 ### Build de leveling, 31/20/0
 
@@ -107,7 +109,7 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Lacerating Strikes** | Mongoose Bite fait aussi saigner la cible pour 40 % de ses dégâts sur 21 secondes |
 | **Lethal Attacks** | 5 % de chances de critique en plus avec toutes les attaques |
 | **Careful Aim** | Une puissance d'attaque égale à 100 % de votre Intellect |
-| **Lone Wolf** | 20 % de dégâts en plus avec toutes les attaques tant que vous n'avez pas de familier actif |
+| **Lone Wolf** | 15 % de dégâts en plus avec toutes les attaques tant que vous n'avez pas de familier actif |
 
 ## Rotation
 

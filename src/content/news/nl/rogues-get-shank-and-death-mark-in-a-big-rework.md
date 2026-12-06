@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update 6 december:** op 7 december krijgen alle Rogue-specs meer schade, maakt Boot Knife de volgende finisher goedkoper en gaat het plafond van Death Mark 50% omhoog, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 De Rogue verandert het meest in de ontwikkelnotities die Blizzard op 2 november postte. Elke Rogue krijgt Shank, een goedkope slag met de off-hand die Energy teruggeeft. Subtlety eindigt in Death Mark, een finisher die je schade opspaart en later loslaat. En een nieuwe passieve vaardigheid, Poised, maakt de eerste slag na een rustpauze goedkoper, voor Rogues en voor Druids.
 
 ## Twee nieuwe vaardigheden

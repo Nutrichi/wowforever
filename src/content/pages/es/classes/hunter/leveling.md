@@ -12,7 +12,7 @@ faq:
   - q: "¿Cuándo consigue mascota un Hunter?"
     a: "A nivel 10, con la misión de clase Taming the Beast. Enseña Tame Beast y Beast Training, y tu primer punto de talento llega al mismo nivel."
   - q: "¿Cojo Lone Wolf mientras subo?"
-    a: "No. Lone Wolf da un 20% más de daño sin mascota, pero la mascota es justo lo que hace fluida la subida del Hunter: retiene la amenaza y aleja a los monstruos de ti."
+    a: "No. Lone Wolf da un 15% más de daño sin mascota, pero la mascota es justo lo que hace fluida la subida del Hunter: retiene la amenaza y aleja a los monstruos de ti."
   - q: "¿Qué hay de nuevo para los Hunters en WoW Forever?"
     a: "Summon Hawk en Beast Mastery, Lone Wolf, Careful Aim, Rapid Killing y Rapid Recuperation en Marksmanship, y Strider Kick, Expose Prey, Predator's Edge y Lacerating Strikes en Survival. Aimed Shot se aprende ahora en el instructor a nivel 20. Las mascotas también reciben los buffs de Camping."
   - q: "¿Qué profesiones le van a un Hunter?"

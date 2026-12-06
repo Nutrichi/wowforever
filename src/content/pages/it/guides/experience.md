@@ -1,9 +1,9 @@
 ---
 title: "Esperienza ed esperienza riposata in WoW Forever"
-metaTitle: "Guida all'esperienza di WoW Forever: XP per livello, riposo, cibo e campi"
+metaTitle: "WoW Forever: esperienza per livello, riposo, cibo e accampamenti"
 description: "Come funziona l'esperienza in WoW Forever: la XP di ogni livello fino al 60, missioni, uccisioni, dungeon ed esplorazione, gruppi, esperienza riposata e i bonus di campi, cibo e Cozy Sleeping Bag."
 short: "Esperienza e riposo"
-updated: 2026-11-14
+updated: 2026-12-06
 lang: it
 manual: true
 faq:
@@ -21,9 +21,13 @@ faq:
     a: "Non in modo efficiente. Forever dà molta meno esperienza se nel gruppo c'è un giocatore di livello molto più alto. I dungeon funzionano meglio con giocatori della tua fascia di livello."
   - q: "I bonus si sommano?"
     a: "Sì. Esperienza riposata, Well Fed e il buff Well-Rested del Cozy Sleeping Bag funzionano tutti insieme."
+  - q: "Quanto ci vuole per arrivare al livello 60 in WoW Forever?"
+    a: "Circa 187 ore di /played per un giocatore tipico, cioè 7,8 giorni. Metà dei giocatori ha bisogno di 163-216 ore. Misurato in tempo, il livello 42 è a metà strada."
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
+  - name: "Icy Veins, time to level 60"
+    url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
 ---
 L'esperienza in WoW Forever funziona in gran parte come in Classic, con gli stessi valori per livello e lo stesso tetto al 60. Cambiano le fonti: i dungeon pagano in modo diverso, i mostri verdi danno meno, e campi, cibo e Cozy Sleeping Bag aggiungono bonus. Questa guida copre tutto.
 
@@ -115,6 +119,12 @@ Ogni livello chiede più esperienza del precedente. In totale servono 4.084.700 
 | 58 | 202.300 | 3.672.600 |
 | 59 | 209.800 | 3.874.900 |
 | 60 | - | 4.084.700 |
+
+### Quanto dura da 1 a 60
+
+Un giocatore tipico ha bisogno di 187 ore di /played per il livello 60, cioè 7,8 giorni. Metà dei giocatori ha bisogno di 163-216 ore. I dati vengono da giocatori seguiti da un'app di monitoraggio tra il 4 novembre e il 2 dicembre.
+
+Misurato in tempo, il livello 42 è a metà. Misurato in esperienza, superi la metà di 4.084.700 solo al livello 48, perché i livelli alti danno più esperienza all'ora. I livelli dal 50 al 59 prendono circa il 30% del tempo, di più nel [nostro articolo](/it/news/level-42-is-halfway-to-60-in-hours-played/).
 
 ## Missioni e uccisioni
 

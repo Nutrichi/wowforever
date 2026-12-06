@@ -1,9 +1,9 @@
 ---
 title: "Cooking in WoW Forever: experience food, campfires and recipes"
-metaTitle: "WoW Forever Cooking guide: experience bonus, changed recipes and campfires"
+metaTitle: "WoW Forever Cooking guide: XP bonus, changed recipes and campfires"
 description: "Cooking in WoW Forever: 5% bonus experience from food, every trainer, the Expert book and Artisan quest, leveling from 1 to 300, all new recipes with their source, the campfires and the Legacy perks."
 short: "Cooking"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: en
 faq:
   - q: "Does cooked food give experience in WoW Forever?"
@@ -217,7 +217,7 @@ The Horde gets them from <a class="wf-wh wf-plain" href="https://www.wowhead.com
 | Perk | Effect |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Higher chance on a skill point in any profession |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Once a day a free skill point in your lowest profession |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Once a day a free skill point in your lowest profession; with all five professions at 300, 2 to 4 random Elemental Essences instead |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225457"><img class="wf-wh__icon" src="/wh/achievement_profession_chefhat.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Master Chef</a> | A chance to cook one extra |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225499"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gourmand</a> | Food buffs last longer |
 

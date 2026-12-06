@@ -12,7 +12,7 @@ faq:
   - q: "Quand un Hunter reçoit-il un familier ?"
     a: "Au niveau 10, avec la quête de classe Taming the Beast. Elle apprend Tame Beast et Beast Training, et votre premier point de talent arrive au même niveau."
   - q: "Faut-il prendre Lone Wolf en montant ?"
-    a: "Non. Lone Wolf donne 20 % de dégâts en plus sans familier, mais c’est justement le familier qui rend le leveling du Hunter fluide : il garde la menace et tient les monstres loin de vous."
+    a: "Non. Lone Wolf donne 15 % de dégâts en plus sans familier, mais c’est justement le familier qui rend le leveling du Hunter fluide : il garde la menace et tient les monstres loin de vous."
   - q: "Qu’est-ce qui change pour les Hunters dans WoW Forever ?"
     a: "Summon Hawk en Beast Mastery, Lone Wolf, Careful Aim, Rapid Killing et Rapid Recuperation en Marksmanship, et Strider Kick, Expose Prey, Predator's Edge et Lacerating Strikes en Survival. Aimed Shot s’apprend maintenant au niveau 20 chez le maître. Les familiers profitent aussi des buffs de Camping."
   - q: "Quels métiers pour un Hunter ?"

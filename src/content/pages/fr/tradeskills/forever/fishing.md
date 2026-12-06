@@ -1,9 +1,9 @@
 ---
 title: "Fishing dans WoW Forever : maîtres, progression et équipement"
-metaTitle: "Guide Fishing de WoW Forever : maîtres, progression de 1 à 225, zones et équipement"
+metaTitle: "Guide Fishing de WoW Forever : maîtres, 1 à 225, zones, équipement"
 description: "Fishing dans WoW Forever : chaque maître, la progression de 1 à 225, la compétence que demande chaque zone, la quête Artisan, cannes, leurres, plats avec un buff de Fishing, la nouvelle Fishing Extravaganza et les objets de camp."
 short: "Fishing"
-updated: 2026-12-02
+updated: 2026-12-06
 video: 0Su2_6eVSpU
 lang: fr
 faq:
@@ -183,6 +183,6 @@ Le fonctionnement d’un campement est dans le [guide du camping](/fr/guides/cam
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Plus de chances d'un point de compétence dans chaque métier |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225455"><img class="wf-wh__icon" src="/wh/inv_misc_basket_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Luremaster</a> | Une chance d'un poisson en plus quand vous utilisez un leurre |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Une fois par jour, un point gratuit dans votre métier le plus bas |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Une fois par jour, un point gratuit dans votre métier le plus bas ; avec les cinq métiers à 300, 2 à 4 Elemental Essences au hasard à la place |
 
 Les perks sont dans le [calculateur Legacy](/fr/talents/legacy/).

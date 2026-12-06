@@ -1,9 +1,9 @@
 ---
 title: "Fishing in WoW Forever: Lehrer, Skillen und Ausrüstung"
-metaTitle: "WoW Forever Fishing-Guide: Lehrer, Skillen von 1 bis 225, Zonen und Ausrüstung"
+metaTitle: "WoW Forever Fishing-Guide: Lehrer, bis 225, Zonen und Ausrüstung"
 description: "Fishing in WoW Forever: jeder Lehrer, Skillen von 1 bis 225, der Skill, den jede Zone verlangt, die Artisan-Quest, Angeln, Köder, Essen mit Fishing-Buff, die neue Fishing Extravaganza und die Lagerobjekte."
 short: "Fishing"
-updated: 2026-12-02
+updated: 2026-12-06
 video: 0Su2_6eVSpU
 lang: de
 faq:
@@ -183,6 +183,6 @@ Wie ein Lagerplatz funktioniert, steht im [Camping-Guide](/de/guides/camping/). 
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Höhere Chance auf einen Skillpunkt in jedem Beruf |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225455"><img class="wf-wh__icon" src="/wh/inv_misc_basket_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Luremaster</a> | Chance auf einen zusätzlichen Fisch, wenn du einen Köder benutzt |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Einmal am Tag ein freier Skillpunkt in deinem niedrigsten Beruf |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Einmal am Tag ein freier Skillpunkt in deinem niedrigsten Beruf; mit allen fünf Berufen auf 300 stattdessen 2 bis 4 zufällige Elemental Essences |
 
 Die Perks stehen im [Legacy-Rechner](/de/talents/legacy/).

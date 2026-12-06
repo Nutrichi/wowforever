@@ -30,7 +30,7 @@ There are three places to hand in State Secrets:
 |---|---|---|
 | Alliance | Renzik "The Shiv" | SI:7 in Old Town, Stormwind (/way 75.8 60.2) |
 | Horde | Nazgrel | Next to Thrall in the Valley of Wisdom, Orgrimmar (/way 32.4 36.0) |
-| Both | Pix Xizzix | Booty Bay (/way 28.4 75.8), with 150 reputation with the Steamwheedle Cartel on top |
+| Both | Rix Xizzix | Booty Bay (/way 28.4 75.8), with 150 reputation with the Steamwheedle Cartel on top |
 
 You can also sell the Document Box to a vendor for 25 gold instead.
 

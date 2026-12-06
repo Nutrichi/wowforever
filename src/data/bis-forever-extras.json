@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -150,12 +150,12 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Arcanum of Rapidity",
+     "name": "Lesser Arcanum of Voracity (Agility)",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Agility)",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
@@ -180,7 +180,7 @@
     },
     {
      "slot": "Chest",
-     "name": "Forceful Rugged Armor Kit",
+     "name": "Enchant Chest - Stats",
      "rank": 2
     },
     {
@@ -190,7 +190,7 @@
     },
     {
      "slot": "Wrists",
-     "name": "Enchant Bracer - Superior Strength",
+     "name": "Enchant Bracer - Greater Agility",
      "rank": 2
     },
     {
@@ -200,17 +200,17 @@
     },
     {
      "slot": "Hands",
-     "name": "Forceful Rugged Armor Kit",
+     "name": "Enchant Gloves - Agility",
      "rank": 2
     },
     {
      "slot": "Legs",
-     "name": "Forceful Rugged Armor Kit",
+     "name": "Lesser Arcanum of Voracity (Agility)",
      "rank": 1
     },
     {
      "slot": "Legs",
-     "name": "Lesser Arcanum of Voracity (Agility)",
+     "name": "Forceful Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -220,17 +220,17 @@
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Enchant Boots - Agility",
      "rank": 2
     },
     {
      "slot": "Two-Hand",
-     "name": "Enchant Weapon - Crusader",
+     "name": "Enchant 2H Weapon - Superior Impact",
      "rank": 1
     },
     {
      "slot": "Two-Hand",
-     "name": "Enchant 2H Weapon - Agility",
+     "name": "Enchant Weapon - Crusader",
      "rank": 2
     }
    ],
@@ -446,7 +446,7 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 2
     },
     {
@@ -1112,13 +1112,8 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
@@ -1274,13 +1269,8 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
@@ -1396,12 +1386,12 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Arcane Power",
+     "name": "Enchant Gloves - Frost Power",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Frost Power",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -1426,13 +1416,8 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
-     "rank": 2
+     "rank": 1
     },
     {
      "slot": "Off-Hand",
@@ -1664,22 +1649,22 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "name": "Arcanum of Focus",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Arcanum of Focus",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
      "rank": 2
     },
     {
      "slot": "Neck",
-     "name": "Enchant Necklace - Deflection",
+     "name": "Enchant Necklace - Spell Power",
      "rank": 1
     },
     {
      "slot": "Neck",
-     "name": "Enchant Necklace - Spell Power",
+     "name": "Enchant Necklace - Deflection",
      "rank": 2
     },
     {
@@ -1694,22 +1679,22 @@
     },
     {
      "slot": "Chest",
-     "name": "Enchant Chest - Major Stamina",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 1
     },
     {
      "slot": "Chest",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Chest - Greater Stats",
      "rank": 2
     },
     {
      "slot": "Wrists",
-     "name": "Enchant Bracer - Superior Deflection",
+     "name": "Enchant Bracer - Greater Spellpower",
      "rank": 1
     },
     {
      "slot": "Wrists",
-     "name": "Enchant Bracer - Greater Spellpower",
+     "name": "Enchant Bracer - Superior Strength",
      "rank": 2
     },
     {
@@ -1719,47 +1704,47 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Agility",
+     "name": "Enchant Gloves - Superior Strength",
      "rank": 2
-    },
-    {
-     "slot": "Legs",
-     "name": "Lesser Arcanum of Voracity (Stamina)",
-     "rank": 1
     },
     {
      "slot": "Legs",
      "name": "Arcanum of Focus",
-     "rank": 2
-    },
-    {
-     "slot": "Feet",
-     "name": "Enchant Boots - Greater Stamina",
      "rank": 1
     },
     {
-     "slot": "Feet",
+     "slot": "Legs",
      "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Agility",
+     "slot": "Feet",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 1
+    },
+    {
+     "slot": "Feet",
+     "name": "Enchant Boots - Speed",
+     "rank": 2
     },
     {
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Fiery Weapon",
      "rank": 2
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Shield - Greater Stamina",
+     "name": "Thorium Shield Spike",
      "rank": 1
     },
     {
      "slot": "Off-Hand",
-     "name": "Thorium Shield Spike",
+     "name": "Mithril Shield Spike",
      "rank": 2
     }
    ],
@@ -2124,22 +2109,22 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Greater Defense",
      "rank": 2
     },
     {
      "slot": "Chest",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Chest - Greater Stats",
      "rank": 1
     },
     {
      "slot": "Chest",
-     "name": "Enchant Chest - Greater Stats",
+     "name": "Enchant Chest - Major Intellect",
      "rank": 2
     },
     {
@@ -2174,17 +2159,17 @@
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Speed",
+     "name": "Enchant Boots - Spirit",
      "rank": 2
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Healing Power",
+     "name": "Enchant Weapon - Insight",
      "rank": 1
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Insight",
+     "name": "Enchant Weapon - Healing Power",
      "rank": 2
     },
     {
@@ -2270,7 +2255,7 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Lesser Shadow Resistance",
      "rank": 2
     },
     {
@@ -2327,11 +2312,6 @@
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Insight",
      "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 2
     },
     {
      "slot": "Off-Hand",
@@ -2412,12 +2392,12 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Arcanum of Rapidity",
+     "name": "Lesser Arcanum of Voracity (Agility)",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Agility)",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
@@ -2457,32 +2437,32 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Minor Haste",
+     "name": "Enchant Gloves - Greater Agility",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Agility",
+     "name": "Enchant Gloves - Minor Haste",
      "rank": 2
-    },
-    {
-     "slot": "Legs",
-     "name": "Forceful Rugged Armor Kit",
-     "rank": 1
     },
     {
      "slot": "Legs",
      "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Greater Agility",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Enchant Boots - Greater Agility",
      "rank": 2
     },
     {
@@ -2571,12 +2551,12 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Arcanum of Rapidity",
+     "name": "Lesser Arcanum of Voracity (Agility)",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Agility)",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
@@ -2616,32 +2596,32 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Minor Haste",
+     "name": "Enchant Gloves - Greater Agility",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Agility",
+     "name": "Enchant Gloves - Minor Haste",
      "rank": 2
-    },
-    {
-     "slot": "Legs",
-     "name": "Forceful Rugged Armor Kit",
-     "rank": 1
     },
     {
      "slot": "Legs",
      "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Greater Agility",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Enchant Boots - Greater Agility",
      "rank": 2
     },
     {
@@ -2730,12 +2710,12 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Arcanum of Rapidity",
+     "name": "Lesser Arcanum of Voracity (Agility)",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Agility)",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
@@ -2775,32 +2755,32 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Minor Haste",
+     "name": "Enchant Gloves - Greater Agility",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Agility",
+     "name": "Enchant Gloves - Minor Haste",
      "rank": 2
-    },
-    {
-     "slot": "Legs",
-     "name": "Forceful Rugged Armor Kit",
-     "rank": 1
     },
     {
      "slot": "Legs",
      "name": "Lesser Arcanum of Voracity (Agility)",
+     "rank": 1
+    },
+    {
+     "slot": "Legs",
+     "name": "Arcanum of Rapidity",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Greater Agility",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Enchant Boots - Greater Agility",
      "rank": 2
     },
     {
@@ -2966,11 +2946,6 @@
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Revelation",
      "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Spell Power",
-     "rank": 2
     },
     {
      "slot": "Off-Hand",
@@ -3199,22 +3174,22 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 2
     },
     {
      "slot": "Chest",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Chest - Greater Stats",
      "rank": 1
     },
     {
      "slot": "Chest",
-     "name": "Enchant Chest - Greater Stats",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -3244,22 +3219,22 @@
     },
     {
      "slot": "Feet",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Speed",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Healing Power",
+     "name": "Enchant Weapon - Insight",
      "rank": 1
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Insight",
+     "name": "Enchant Weapon - Healing Power",
      "rank": 2
     },
     {
@@ -3997,12 +3972,12 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Superior Strength",
+     "name": "Enchant Gloves - Greater Strength",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Strength",
+     "name": "Enchant Gloves - Superior Strength",
      "rank": 2
     },
     {
@@ -4017,12 +3992,12 @@
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Greater Agility",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Enchant Boots - Greater Agility",
      "rank": 2
     },
     {
@@ -4111,52 +4086,52 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "name": "Lesser Arcanum of Voracity (Strength)",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Strength)",
+     "name": "Lesser Arcanum of Voracity (Stamina)",
      "rank": 2
-    },
-    {
-     "slot": "Neck",
-     "name": "Enchant Necklace - Deflection",
-     "rank": 1
     },
     {
      "slot": "Neck",
      "name": "Enchant Necklace - Strength",
-     "rank": 2
+     "rank": 1
     },
     {
-     "slot": "Back",
-     "name": "Enchant Cloak - Superior Defense",
-     "rank": 1
+     "slot": "Neck",
+     "name": "Enchant Necklace - Deflection",
+     "rank": 2
     },
     {
      "slot": "Back",
      "name": "Enchant Cloak - Agility",
-     "rank": 2
+     "rank": 1
     },
     {
-     "slot": "Chest",
-     "name": "Enchant Chest - Major Stamina",
-     "rank": 1
+     "slot": "Back",
+     "name": "Enchant Cloak - Superior Defense",
+     "rank": 2
     },
     {
      "slot": "Chest",
      "name": "Enchant Chest - Greater Stats",
+     "rank": 1
+    },
+    {
+     "slot": "Chest",
+     "name": "Forceful Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Wrists",
-     "name": "Enchant Bracer - Superior Deflection",
+     "name": "Enchant Bracer - Superior Strength",
      "rank": 1
     },
     {
      "slot": "Wrists",
-     "name": "Enchant Bracer - Superior Stamina",
+     "name": "Enchant Bracer - Superior Agility",
      "rank": 2
     },
     {
@@ -4166,27 +4141,27 @@
     },
     {
      "slot": "Hands",
-     "name": "Enchant Gloves - Greater Strength",
+     "name": "Forceful Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Legs",
-     "name": "Lesser Arcanum of Voracity (Stamina)",
+     "name": "Lesser Arcanum of Voracity (Strength)",
      "rank": 1
     },
     {
      "slot": "Legs",
-     "name": "Rugged Armor Kit",
+     "name": "Forceful Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Greater Stamina",
+     "name": "Enchant Boots - Greater Agility",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Forceful Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -4196,17 +4171,17 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Recovery",
+     "name": "Enchant Weapon - Fiery Weapon",
      "rank": 2
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Shield - Greater Stamina",
+     "name": "Thorium Shield Spike",
      "rank": 1
     },
     {
      "slot": "Off-Hand",
-     "name": "Thorium Shield Spike",
+     "name": "Mithril Shield Spike",
      "rank": 2
     }
    ],

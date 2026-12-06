@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update 6 december:** sinds de hotfixes van 4 december geeft Trueshot Aura 90 ranged attack power, en zijn Arcane Shot, Hunter's Mark, Lone Wolf, Volley en Summon Hawk zwakker, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Hunters in World of Warcraft: Forever krijgen het meeste terug van wat ze vorige week verloren, en meer. Hotfixes op de live servers [haalden Aspect of the Hawk en Trueshot Aura ongeveer door de helft](/nl/news/hunters-lose-half-of-trueshot-aura-in-a-hotfix/). Nu gaan ze allebei weer omhoog, tot bijna hun waarden van voor de verlaging, en verschillende schoten doen meer schade. Blizzard bevestigt de wijzigingen in de ontwikkelnotities van 2 november.
 
 ## Aspect of the Hawk en Trueshot Aura

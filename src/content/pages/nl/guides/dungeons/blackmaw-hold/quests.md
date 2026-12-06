@@ -1,9 +1,9 @@
 ---
 title: "Blackmaw Hold"
 metaTitle: "Quests van Blackmaw Hold in WoW Forever: gevers, taken, beloning"
-description: "De negen quests van Blackmaw Hold in WoW Forever: vijf voor beide facties van de Timbermaw in Ursolan, en Blackmaw Magic en Get to the Roots of It per factie."
+description: "De tien quests van Blackmaw Hold in WoW Forever: vijf voor beide facties van de Timbermaw in Ursolan, en Blackmaw Magic en Get to the Roots of It per factie."
 short: "Quests"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: nl
 manual: true
 sources:
@@ -15,10 +15,12 @@ dungeon:
   slug: "blackmaw-hold"
   tab: "quests"
 ---
-Blackmaw Hold heeft negen quests, dus zeven per personage. Vijf zijn er voor beide facties en komen van de Timbermaw in Azshara, de meeste in Ursolan, ten noorden van de Ruins of Eldarath. Ze geven allemaal reputatie bij Timbermaw Hold. Elke factie krijgt daarnaast Blackmaw Magic uit Dalaran of Thunder Bluff en Get to the Roots of It uit Darnassus of Thunder Bluff.
+Blackmaw Hold heeft tien quests, dus acht per personage. Vijf zijn er voor beide facties en komen van de Timbermaw in Azshara, de meeste in Ursolan, ten noorden van de Ruins of Eldarath. Ze geven allemaal reputatie bij Timbermaw Hold. Elke factie krijgt daarnaast Blackmaw Magic uit Dalaran of Thunder Bluff en Get to the Roots of It uit Darnassus of Thunder Bluff.
 
 De beste beloning komt van Blackmaw Reclamation: een keuze uit vier ringen voor het hoofd van Varrox Bleakhoof. Gatekeeper Rageroar geeft die pas na zijn eigen reeks, die Neutral bij Timbermaw Hold vraagt en begint met The Legashi Threat van Ekkal. Doe die reeks voor je eerste run.
 
 A Lost Memento begint met de Feathered Charm Necklace, die willekeurige monsters binnen laten vallen. Die drop wordt niet gedeeld: maar één speler kan hem oppakken.
+
+Feeding Time! begint binnen. Monsters in de hele dungeon laten <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249695"><img class="wf-wh__icon" src="/wh/inv_misc_food_83_talbuksteak.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fel-Tainted Flesh</a> vallen, en de Flesh-Eating Lasher bij de vijver tussen Elder Shaman Bloodmane en de Blackmaw Behemoth neemt het aan. Je kunt hem herhalen: elke <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a> bevat kruiden en soms een <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a>, die het huisdier Wilted Lashling leert.
 
 Bazen, trash en de ingang staan in de [gids](/nl/guides/dungeons/blackmaw-hold/guide/).

@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20069,
+      "id": 20220,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18472,
+      "id": 18471,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 226885,
+      "id": 22011,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -35517,6 +35517,90 @@
       "id": 276879,
       "icon": "inv_shield_07",
       "quality": 3
+    },
+    "Legionnaire's Band": {
+      "kind": "item",
+      "id": 19510,
+      "icon": "inv_jewelry_ring_21",
+      "quality": 3
+    },
+    "Sentinel's Lizardhide Pants": {
+      "kind": "item",
+      "id": 22750,
+      "icon": "inv_pants_06",
+      "quality": 4
+    },
+    "Talisman of Arathor": {
+      "kind": "item",
+      "id": 20071,
+      "icon": "inv_jewelry_talisman_05",
+      "quality": 3
+    },
+    "Sash of the Grand Hunt": {
+      "kind": "item",
+      "id": 22207,
+      "icon": "inv_belt_28",
+      "quality": 3
+    },
+    "Bear Poking Stick": {
+      "kind": "item",
+      "id": 274419,
+      "icon": "inv_staff_21",
+      "quality": 3
+    },
+    "Dark Phantom Cape": {
+      "kind": "item",
+      "id": 13122,
+      "icon": "inv_misc_cape_21",
+      "quality": 3
+    },
+    "Infernal Trickster Leggings": {
+      "kind": "item",
+      "id": 17754,
+      "icon": "inv_pants_wolf",
+      "quality": 3
+    },
+    "Premier Knight-Captain's Plate Girdle": {
+      "kind": "item",
+      "id": 272791,
+      "icon": "inv_belt_27",
+      "quality": 4
+    },
+    "Enchant Chest - Stats": {
+      "kind": "spell",
+      "id": 13941,
+      "icon": "spell_holy_greaterheal",
+      "quality": null
+    },
+    "Enchant Bracer - Greater Agility": {
+      "kind": "spell",
+      "id": 1248500,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Enchant Boots - Agility": {
+      "kind": "spell",
+      "id": 13935,
+      "icon": "spell_holy_greaterheal",
+      "quality": null
+    },
+    "Enchant Weapon - Fiery Weapon": {
+      "kind": "spell",
+      "id": 13898,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
+    },
+    "Mithril Shield Spike": {
+      "kind": "item",
+      "id": 7967,
+      "icon": "inv_misc_armorkit_02",
+      "quality": 2
+    },
+    "Enchant Cloak - Lesser Shadow Resistance": {
+      "kind": "spell",
+      "id": 13522,
+      "icon": "inv_enchant_formulagood_01",
+      "quality": null
     }
   }
 }

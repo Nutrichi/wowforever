@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Actualización del 6 de diciembre:** el 7 de diciembre todas las especializaciones del Rogue ganan daño, Boot Knife abarata el siguiente remate y el límite de Death Mark sube un 50%, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 El Rogue es la clase que más cambia en las notas de desarrollo que Blizzard publicó el 2 de noviembre. Todos los Rogues reciben Shank, un golpe barato con la mano izquierda que devuelve Energy. Subtlety termina en Death Mark, un remate que guarda tu daño y lo suelta más tarde. Y una nueva pasiva, Poised, abarata el primer golpe tras un descanso, para Rogues y para Druids.
 
 ## Dos habilidades nuevas

@@ -1,9 +1,9 @@
 ---
 title: "Cooking dans WoW Forever : plats d’expérience, feux de camp et recettes"
-metaTitle: "Guide Cooking de WoW Forever : bonus d’expérience, recettes modifiées et feux de camp"
+metaTitle: "Guide Cooking de WoW Forever : bonus d’XP, recettes, feux de camp"
 description: "Cooking dans WoW Forever : 5 % d’expérience en plus grâce aux plats, chaque maître, le livre Expert et la quête Artisan, la progression de 1 à 300, toutes les nouvelles recettes et leur source, les feux de camp et les talents Legacy."
 short: "Cooking"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: fr
 faq:
   - q: "Les plats cuisinés donnent-ils de l’expérience dans WoW Forever ?"
@@ -218,7 +218,7 @@ La Horde les achète chez <a class="wf-wh wf-plain" href="https://www.wowhead.co
 | Perk | Effet |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Plus de chances de gagner un point dans chaque métier |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un point gratuit par jour dans votre métier le plus bas |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un point gratuit par jour dans votre métier le plus bas ; avec les cinq métiers à 300, 2 à 4 Elemental Essences au hasard à la place |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225457"><img class="wf-wh__icon" src="/wh/achievement_profession_chefhat.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Master Chef</a> | Une chance de cuisiner un plat en plus |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225499"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gourmand</a> | Les buffs de nourriture durent plus longtemps |
 

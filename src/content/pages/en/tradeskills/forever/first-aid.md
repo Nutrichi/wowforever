@@ -3,7 +3,7 @@ title: "First Aid in WoW Forever: potions, curatives and trainers"
 metaTitle: "WoW Forever First Aid guide: healing potions, trainers, 1 to 300"
 description: "First Aid in WoW Forever crafts bandages, healing potions and curatives for poison, disease and bleeding. The trainers, the book and quest for Expert and Artisan, and every new recipe."
 short: "First Aid"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: en
 faq:
   - q: "Does Alchemy still make healing potions in WoW Forever?"
@@ -38,11 +38,11 @@ First Aid is a secondary profession, so it never takes one of your two main slot
 | Expert | to 225 | 125 | The book <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16084"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Expert First Aid - Under Wraps</a> |
 | Artisan | to 300 | 225 | The quest Triage, from character level 35 |
 
-**The Expert book** is sold by <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2805">Deneb Walker</a> in Stromgarde Keep, Arathi Highlands (/way 27.0 58.8), for the Alliance, and by <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13476">Balai Lok'Wein</a> in Brackenwall Village, Dustwallow Marsh (/way 36.4 30.4), for the Horde. It is not soulbound, so it also shows up at the Auction House.
+**The Expert book** is sold by <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2805">Deneb Walker</a> in Stromgarde Keep, Arathi Highlands (/way 27.0 58.8), for the Alliance, and by <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13476">Balai Lok'Wein</a> in Brackenwall Village, Dustwallow Marsh (/way 36.4 30.4), for the Horde. It is not soulbound, so it also shows up at the Auction House. The same vendors sell <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16112"><img class="wf-wh__icon" src="/wh/inv_misc_book_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Manual: Heavy Silk Bandage</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16113"><img class="wf-wh__icon" src="/wh/inv_misc_book_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Manual: Mageweave Bandage</a> for the bandage route.
 
 **Artisan** comes from the quest Triage. The Alliance gets <a href="https://www.wowhead.com/forever/quest=6624">Triage</a> from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12939">Doctor Gustaf VanHowzen</a> on Theramore Isle (/way 67.6 48.8), the Horde <a href="https://www.wowhead.com/forever/quest=6622">Triage</a> from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12920">Doctor Gregory Victor</a> in Hammerfall (/way 73.4 36.8). The breadcrumbs <a href="https://www.wowhead.com/forever/quest=6625">Alliance Trauma</a> and <a href="https://www.wowhead.com/forever/quest=6623">Horde Trauma</a> start with the trainers in Ironforge and Orgrimmar, but you can skip them.
 
-**How Triage works.** The quest starts an event in a field hospital. You get a Triage Bandage and have to save 15 wounded soldiers before 6 of them die. The worse the wound, the faster a patient dies, so treat Critically Injured first, then Badly Injured, then Injured, and do not leave anyone waiting too long.
+**How Triage works.** The quest starts an event in a field hospital. You get a Triage Bandage and have to save 15 wounded soldiers before 6 of them die. The worse the wound, the faster a patient dies, so treat Critically Injured first, then Badly Injured, then Injured, and do not leave anyone waiting too long. Only one player can run the event at a time: if someone else is on it, wait until they finish.
 
 ## Trainers
 
@@ -169,7 +169,7 @@ Where the cloth drops:
 | Perk | Effect |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Higher chance on a skill point in any profession |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Once a day a free skill point in your lowest profession |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Once a day a free skill point in your lowest profession; with all five professions at 300, 2 to 4 random Elemental Essences instead |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225475"><img class="wf-wh__icon" src="/wh/inv_misc_bandage_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Field Medicine</a> | Shorter Recently Bandaged, in the open world only |
 
 The perks are in the [Legacy calculator](/talents/legacy/).

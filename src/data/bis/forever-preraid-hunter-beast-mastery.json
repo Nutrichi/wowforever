@@ -5,7 +5,7 @@
  "spec": "beast-mastery",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-01",
+ "updated": "2026-12-06",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -30,16 +30,16 @@
    "slot": "Neck",
    "items": [
     {
-     "name": "Pendant of Celerity",
-     "source": "Lord Valthalak (Blackrock Spire)"
-    },
-    {
-     "name": "Beads of Ogre Might",
-     "source": "Reward from the quest Falrin's Vendetta"
-    },
-    {
      "name": "Mark of Fordring",
      "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Amulet of the Darkmoon",
+     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate"
+    },
+    {
+     "name": "Prismatic Pendant",
+     "source": "Baron Rivendare (Stratholme)"
     }
    ]
   },
@@ -48,11 +48,11 @@
    "items": [
     {
      "name": "Theramore Epaulets",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted) 19g 17s 78c"
     },
     {
      "name": "Darkspear Epaulets",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
+     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted) 19g 95s 95c"
     },
     {
      "name": "Stratholme Militia Shoulderguard",
@@ -68,12 +68,12 @@
      "source": "Baron Rivendare (Stratholme)"
     },
     {
-     "name": "Shifting Cloak",
-     "source": "Crafted with Leatherworking"
+     "name": "Heliotrope Cloak",
+     "source": "Zone Drop (Dire Maul)"
     },
     {
-     "name": "Shadow Prowler's Cloak",
-     "source": "General Drakkisath (Blackrock Spire)"
+     "name": "Shifting Cloak",
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -113,14 +113,6 @@
     {
      "name": "Devilsaur Gauntlets",
      "source": "Crafted with Leatherworking"
-    },
-    {
-     "name": "Gauntlets of Accuracy",
-     "source": "Illyanna Ravenoak (Dire Maul)"
-    },
-    {
-     "name": "Voone's Vice Grips",
-     "source": "Quest (Blackrock Spire)"
     }
    ]
   },
@@ -136,8 +128,8 @@
      "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Warpwood Binding",
-     "source": "Tendris Warpwood (Dire Maul)"
+     "name": "Sash of the Grand Hunt",
+     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
     }
    ]
   },
@@ -159,15 +151,7 @@
    "items": [
     {
      "name": "Beastmaster's Treads",
-     "source": "Quest Vendor"
-    },
-    {
-     "name": "Mongoose Boots",
-     "source": "Crafted with Leatherworking"
-    },
-    {
-     "name": "Beaststalker's Boots",
-     "source": "Nerub'enkan (Stratholme) Black Market"
+     "source": "Quest Vendor: 50g"
     }
    ]
   },
@@ -176,7 +160,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted) Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), 75g 55s 55c Frostwolf Clan (Horde) (Exalted), 75g 55s 55c"
     },
     {
      "name": "Tarnished Elven Ring",
@@ -249,6 +233,10 @@
     {
      "name": "Beastslayer's Trident",
      "source": "Reward from the quest Mapping the Way Forward or The Dark Crystal"
+    },
+    {
+     "name": "Bear Poking Stick",
+     "source": "Dala Fairmaw (Mount Hyjal), reputation (Revered),"
     }
    ]
   },

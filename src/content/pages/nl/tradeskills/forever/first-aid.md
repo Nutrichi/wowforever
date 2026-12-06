@@ -3,7 +3,7 @@ title: "First Aid in WoW Forever: potions, geneesmiddelen en trainers"
 metaTitle: "WoW Forever First Aid-gids: healing potions, trainers, 1 tot 300"
 description: "First Aid in WoW Forever maakt verband, healing potions en middelen tegen gif, ziekte en bloedingen. De trainers, het boek en de quest voor Expert en Artisan, en elk nieuw recept."
 short: "First Aid"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: nl
 faq:
   - q: "Maakt Alchemy in WoW Forever nog healing potions?"
@@ -39,11 +39,11 @@ First Aid is een secundair beroep, dus het neemt nooit een van je twee hoofdplaa
 | Expert | tot 225 | 125 | Het boek <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16084"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Expert First Aid - Under Wraps</a> |
 | Artisan | tot 300 | 225 | De quest Triage, vanaf level 35 |
 
-**Het Expert-boek** verkoopt <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2805">Deneb Walker</a> in Stromgarde Keep, Arathi Highlands (/way 27.0 58.8), voor de Alliance, en <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13476">Balai Lok'Wein</a> in Brackenwall Village, Dustwallow Marsh (/way 36.4 30.4), voor de Horde. Het is niet soulbound, dus je vindt het ook in het Auction House.
+**Het Expert-boek** verkoopt <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2805">Deneb Walker</a> in Stromgarde Keep, Arathi Highlands (/way 27.0 58.8), voor de Alliance, en <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13476">Balai Lok'Wein</a> in Brackenwall Village, Dustwallow Marsh (/way 36.4 30.4), voor de Horde. Het is niet soulbound, dus je vindt het ook in het Auction House. Dezelfde verkopers hebben ook <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16112"><img class="wf-wh__icon" src="/wh/inv_misc_book_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Manual: Heavy Silk Bandage</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16113"><img class="wf-wh__icon" src="/wh/inv_misc_book_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Manual: Mageweave Bandage</a> voor de verbandroute.
 
 **Artisan** komt van de quest Triage. De Alliance krijgt <a href="https://www.wowhead.com/forever/quest=6624">Triage</a> van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12939">Doctor Gustaf VanHowzen</a> op Theramore Isle (/way 67.6 48.8), de Horde <a href="https://www.wowhead.com/forever/quest=6622">Triage</a> van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12920">Doctor Gregory Victor</a> in Hammerfall (/way 73.4 36.8). De voorquests <a href="https://www.wowhead.com/forever/quest=6625">Alliance Trauma</a> en <a href="https://www.wowhead.com/forever/quest=6623">Horde Trauma</a> beginnen bij de trainers in Ironforge en Orgrimmar, maar je mag ze overslaan.
 
-**Zo werkt Triage.** De quest start een event in een veldhospitaal. Je krijgt een Triage Bandage en moet 15 gewonde soldaten redden voordat er 6 sterven. Hoe zwaarder de wonde, hoe sneller een patiënt sterft, dus help eerst Critically Injured, dan Badly Injured, dan Injured, en laat niemand te lang wachten.
+**Zo werkt Triage.** De quest start een event in een veldhospitaal. Je krijgt een Triage Bandage en moet 15 gewonde soldaten redden voordat er 6 sterven. Hoe zwaarder de wonde, hoe sneller een patiënt sterft, dus help eerst Critically Injured, dan Badly Injured, dan Injured, en laat niemand te lang wachten. Er kan maar één speler tegelijk aan het event bezig zijn: is iemand anders bezig, wacht dan tot die klaar is.
 
 ## Trainers
 
@@ -170,7 +170,7 @@ Waar de stof valt:
 | Perk | Effect |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Meer kans op een skillpunt in elk beroep |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Een keer per dag een gratis skillpunt in je laagste beroep |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Een keer per dag een gratis skillpunt in je laagste beroep; met alle vijf beroepen op 300 in de plaats 2 tot 4 willekeurige Elemental Essences |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225475"><img class="wf-wh__icon" src="/wh/inv_misc_bandage_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Field Medicine</a> | Kortere Recently Bandaged, alleen in de open wereld |
 
 De perks staan in de [Legacy-calculator](/nl/talents/legacy/).

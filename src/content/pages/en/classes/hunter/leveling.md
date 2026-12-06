@@ -11,7 +11,7 @@ faq:
   - q: "When does a Hunter get a pet?"
     a: "At level 10, from the class quest Taming the Beast. It teaches Tame Beast and Beast Training, and your first talent point comes at the same level."
   - q: "Should I take Lone Wolf while leveling?"
-    a: "No. Lone Wolf gives 20% more damage without a pet, but the pet is what makes Hunter leveling smooth: it holds threat and keeps monsters away from you."
+    a: "No. Lone Wolf gives 15% more damage without a pet, but the pet is what makes Hunter leveling smooth: it holds threat and keeps monsters away from you."
   - q: "What is new for Hunters in WoW Forever?"
     a: "Summon Hawk in Beast Mastery, Lone Wolf, Careful Aim, Rapid Killing and Rapid Recuperation in Marksmanship, and Strider Kick, Expose Prey, Predator's Edge and Lacerating Strikes in Survival. Aimed Shot is now trained at level 20. Pets also get Camping buffs."
   - q: "Which professions suit a Hunter?"

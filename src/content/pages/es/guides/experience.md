@@ -1,9 +1,9 @@
 ---
 title: "Experiencia y XP de descanso en WoW Forever"
-metaTitle: "Guía de experiencia de WoW Forever: XP por nivel, descanso, comida y campamentos"
+metaTitle: "WoW Forever: experiencia por nivel, descanso, comida y campamentos"
 description: "Cómo funciona la experiencia en WoW Forever: la XP de cada nivel hasta el 60, misiones, muertes, mazmorras y exploración, grupos, la experiencia de descanso y los bonus de campamentos, comida y el Cozy Sleeping Bag."
 short: "Experiencia y XP de descanso"
-updated: 2026-11-14
+updated: 2026-12-06
 lang: es
 manual: true
 faq:
@@ -21,9 +21,13 @@ faq:
     a: "No de forma eficiente. Forever da mucha menos experiencia si en el grupo hay un jugador de nivel mucho más alto. Las mazmorras funcionan mejor con jugadores de tu rango de nivel."
   - q: "¿Se acumulan los bonus?"
     a: "Sí. La experiencia de descanso, Well Fed y el bufo Well-Rested del Cozy Sleeping Bag funcionan a la vez."
+  - q: "¿Cuánto se tarda en llegar al nivel 60 en WoW Forever?"
+    a: "Unas 187 horas de /played para un jugador típico, o 7,8 días. La mitad de los jugadores necesita entre 163 y 216 horas. Medido en tiempo, el nivel 42 es la mitad del camino."
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
+  - name: "Icy Veins, time to level 60"
+    url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
 ---
 La experiencia en WoW Forever funciona casi como en Classic, con la misma cantidad por nivel y el mismo tope en el 60. Lo que cambia son las fuentes: las mazmorras pagan distinto, los enemigos verdes dan menos, y los campamentos, la comida y el Cozy Sleeping Bag suman bonus. Esta guía lo cubre todo.
 
@@ -115,6 +119,12 @@ Cada nivel pide más experiencia que el anterior. En total necesitas 4.084.700 p
 | 58 | 202.300 | 3.672.600 |
 | 59 | 209.800 | 3.874.900 |
 | 60 | - | 4.084.700 |
+
+### Cuánto se tarda del 1 al 60
+
+Un jugador típico necesita 187 horas de /played para llegar al nivel 60, o 7,8 días. La mitad de los jugadores necesita entre 163 y 216 horas. Las cifras vienen de jugadores que subieron con una aplicación de seguimiento entre el 4 de noviembre y el 2 de diciembre.
+
+Medido en tiempo, el nivel 42 es la mitad. Medido en experiencia, no pasas la mitad de 4.084.700 hasta el nivel 48, porque los niveles altos dan más experiencia por hora. Los niveles 50 a 59 se llevan cerca del 30% del tiempo, más en [nuestro artículo](/es/news/level-42-is-halfway-to-60-in-hours-played/).
 
 ## Misiones y muertes
 

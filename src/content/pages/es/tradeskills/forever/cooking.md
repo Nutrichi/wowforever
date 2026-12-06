@@ -1,9 +1,9 @@
 ---
 title: "Cooking en WoW Forever: comida con experiencia, hogueras y recetas"
-metaTitle: "Guía de Cooking de WoW Forever: bonus de experiencia, recetas cambiadas y hogueras"
+metaTitle: "Guía de Cooking de WoW Forever: bonus de XP, recetas y hogueras"
 description: "Cooking en WoW Forever: un 5 % más de experiencia con la comida, cada instructor, el libro Expert y la misión Artisan, cómo subir de 1 a 300, todas las recetas nuevas con su origen, las hogueras y los talentos de Legacy."
 short: "Cooking"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: es
 faq:
   - q: "¿La comida cocinada da experiencia en WoW Forever?"
@@ -218,7 +218,7 @@ La Horda las compra a <a class="wf-wh wf-plain" href="https://www.wowhead.com/fo
 | Perk | Efecto |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Más probabilidad de subir un punto en cualquier profesión |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un punto gratis al día en tu profesión más baja |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un punto gratis al día en tu profesión más baja; con las cinco profesiones a 300, 2 a 4 Elemental Essences al azar en su lugar |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225457"><img class="wf-wh__icon" src="/wh/achievement_profession_chefhat.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Master Chef</a> | Probabilidad de cocinar uno de más |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225499"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gourmand</a> | Los buffs de comida duran más |
 

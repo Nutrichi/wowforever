@@ -3,7 +3,7 @@ title: "Holy Paladin in WoW Forever: la guida"
 metaTitle: "WoW Forever Holy Paladin: build da guaritore, magie e mana"
 description: "L'Holy Paladin in WoW Forever: la build da guaritore di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze."
 short: "Holy Paladin"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: it
 manual: true
 faq:
@@ -29,6 +29,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
+> **Aggiornamento del 6 dicembre:** il 7 dicembre Holy Shock cura il 20% in più prima dei modificatori, e Oath of Light dà circa il 50% in più. Le tabelle qui sotto seguiranno quando la correzione sarà attiva, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 L'Holy Paladin di WoW Forever è il guaritore più semplice del gioco. Lanci cure con tempo di lancio, curi per numeri grandi e vivi di critici, che ti restituiscono mana grazie a Illumination. Niente cure nel tempo, niente scudi: curi ciò che è ferito. Questa guida copre la build di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze.
 
 | | |

@@ -163,6 +163,8 @@ export const hubCategories: HubCategory[] = [
     key: 'items',
     cards: [
       // Biomes: wat ze doen, de items en het biome van elk gebied (Nutri, 1 december 2026).
+      // Raidconsumables: wat stapelt, elixirgroepen, cooldowns (6 december 2026).
+      { key: 'raid-consumables', image: '2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg', isNew: true },
       { key: 'biomes', image: '2026-09-17-wow-forever-dustwallow-marsh.jpg', isNew: true },
       { key: 'library-books', image: '2026-10-06-wow-forever-library-reading-table.jpg' },
       { key: 'night-watchmans-torch', image: '2026-10-09-wow-forever-night-watchmans-torch.jpg' },

@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Guide zu Blackmaw Hold für WoW Forever: Eingang, Trash, Bosse"
 description: "Wie du Blackmaw Hold in Azshara in WoW Forever erreichst, auf welchen Trash du achten musst und wie du die sieben Bosse und vier Rares besiegst, bis Varrox Bleakhoof."
 short: "Guide"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: de
 manual: true
 sources:
@@ -69,7 +69,7 @@ Sieben Bosse und vier Rares. Varrox Bleakhoof ist der letzte, unten in einem Loc
 
 ### 6. Elder Shaman Bloodmane
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> ist nicht schwer. Zu Beginn beschwört er zwei Feral Spirits, entfernt mit Purge deine Buffs und wirkt Chain Lightning. Töte zuerst den Boss, dann die Wölfe: Sie bleiben, wenn er stirbt. Er lässt den Blackmaw Ritual Totem für die Quest Blackmaw Magic fallen.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> ist nicht schwer. Zu Beginn beschwört er zwei Feral Spirits, wirkt Purge und Chain Lightning. Seit den Hotfixes vom 4. Dezember entfernt sein Purge keine Buffs der Spieler mehr. Töte zuerst den Boss, dann die Wölfe: Sie bleiben, wenn er stirbt. Er lässt den Blackmaw Ritual Totem für die Quest Blackmaw Magic fallen.
 
 ### 7. Varrox Bleakhoof
 

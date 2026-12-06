@@ -1,9 +1,9 @@
 ---
 title: "Expérience et XP reposée dans WoW Forever"
-metaTitle: "Guide de l'expérience WoW Forever : XP par niveau, XP reposée, nourriture et camps"
+metaTitle: "WoW Forever : XP par niveau, XP reposée, nourriture et camps"
 description: "Comment fonctionne l'expérience dans WoW Forever : l'XP de chaque niveau jusqu'au 60, quêtes, kills, donjons et exploration, groupes, XP reposée et les bonus des camps, de la nourriture et du Cozy Sleeping Bag."
 short: "Expérience et XP reposée"
-updated: 2026-11-14
+updated: 2026-12-06
 lang: fr
 manual: true
 faq:
@@ -21,9 +21,13 @@ faq:
     a: "Pas efficacement. Forever donne beaucoup moins d'expérience quand un joueur bien plus haut est dans le groupe. Les donjons se font mieux avec des joueurs de votre tranche de niveau."
   - q: "Les bonus se cumulent-ils ?"
     a: "Oui. L'XP reposée, Well Fed et le buff Well-Rested du Cozy Sleeping Bag fonctionnent en même temps."
+  - q: "Combien de temps faut-il pour atteindre le niveau 60 dans WoW Forever ?"
+    a: "Environ 187 heures de /played pour un joueur typique, soit 7,8 jours. La moitié des joueurs a besoin de 163 à 216 heures. En temps, le niveau 42 marque la moitié du chemin."
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
+  - name: "Icy Veins, time to level 60"
+    url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
 ---
 L'expérience dans WoW Forever fonctionne en grande partie comme dans Classic, avec le même montant par niveau et le même plafond au 60. Ce qui change, ce sont les sources : les donjons paient autrement, les monstres verts donnent moins, et les camps, la nourriture et le Cozy Sleeping Bag ajoutent des bonus. Ce guide couvre tout.
 
@@ -115,6 +119,12 @@ Chaque niveau demande plus d'expérience que le précédent. Au total, il faut 4
 | 58 | 202 300 | 3 672 600 |
 | 59 | 209 800 | 3 874 900 |
 | 60 | - | 4 084 700 |
+
+### Combien de temps prend 1 à 60
+
+Un joueur typique a besoin de 187 heures de /played pour atteindre le niveau 60, soit 7,8 jours. La moitié des joueurs a besoin de 163 à 216 heures. Ces chiffres viennent de joueurs suivis par une application entre le 4 novembre et le 2 décembre.
+
+En temps, le niveau 42 marque la moitié du chemin. En expérience, on ne passe la moitié des 4 084 700 qu'au niveau 48, car les niveaux élevés rapportent plus d'expérience par heure. Les niveaux 50 à 59 prennent environ 30 % du temps, plus de détails dans [notre article](/fr/news/level-42-is-halfway-to-60-in-hours-played/).
 
 ## Quêtes et ennemis tués
 

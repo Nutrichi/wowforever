@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Mise à jour du 6 décembre :** le 7 décembre, toutes les spécialisations du Rogue gagnent des dégâts, Boot Knife réduit le coût du prochain coup de grâce et le plafond de Death Mark augmente de 50 %, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Le Rogue est la classe qui change le plus dans les notes de développement publiées par Blizzard le 2 novembre. Chaque Rogue reçoit Shank, un coup de main gauche bon marché qui rend de l'Energy. Subtlety se termine par Death Mark, un coup de grâce qui stocke vos dégâts et les libère plus tard. Et une nouvelle capacité passive, Poised, rend le premier coup après une pause moins cher, pour les Rogues et pour les Druids.
 
 ## Deux nouvelles capacités

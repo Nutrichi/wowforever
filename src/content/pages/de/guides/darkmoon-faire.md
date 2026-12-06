@@ -3,7 +3,7 @@ title: "Darkmoon-Faire-Guide für WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: Termine, Sayge-Buffs, Lose, Decks"
 description: "Alles zur Darkmoon Faire in WoW Forever: wann und wo sie öffnet, die Buffs und Antworten von Sayge, jede Abgabe für Lose, die Belohnungen, die Frösche, die Darkmoon-Decks und die Minispiele."
 short: "Darkmoon Faire"
-updated: 2026-11-11
+updated: 2026-12-06
 lang: de
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "Was kostet die Darkmoon Storage Box?"
     a: "50 Lose bei Gelvas Grimegate. Es ist eine Tasche mit 14 Plätzen, einzigartig und handelbar, bis du sie anlegst."
   - q: "Wo gebe ich ein Darkmoon-Deck ab?"
-    a: "Bei Professor Thaddeus Paleo auf der Faire. Jedes der vier Decks gibt ein episches Schmuckstück, etwa Darkmoon Card: Blue Dragon für das Beasts Deck."
+    a: "Bei Professor Thaddeus Paleo auf der Faire. Jedes der vier Decks gibt ein episches Schmuckstück, etwa Darkmoon Card: Blue Dragon für das Beasts Deck. Decks lassen sich noch nicht vervollständigen: Das ist so gewollt, sagt Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
@@ -150,6 +150,8 @@ Flik ist der Orkjunge, der auf dem Festplatz einem Frosch hinterherjagt. Beide F
 Für den Jubling kaufst du zwei <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11325"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Iron Ale Mug</a> bei Plugger Spazzring im Grim Guzzler von [Blackrock Depths](/de/guides/dungeons/blackrock-depths/). Bring sie zu Morja bei den Wagen und stell einen Krug neben ihr auf den Boden. Ihr Frosch Jubjub hüpft hin, und sie bietet Spawn of Jubjub an. Gib den zweiten Krug ab für ein <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19462"><img class="wf-wh__icon" src="/wh/inv_egg_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unhatched Jubling Egg</a>, das nach sieben Tagen zu <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19450"><img class="wf-wh__icon" src="/wh/inv_egg_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">A Jubling's Tiny Home</a> schlüpft. Kurz nachdem der erste Krug steht, können alle Spieler in der Nähe die Quest annehmen.
 
 ## Darkmoon-Decks und Schmuckstücke
+
+> **Update vom 6. Dezember:** Decks lassen sich noch nicht vervollständigen. Die Karten droppen, aber die Quest für ein volles Deck startet nicht. Das ist so gewollt, sagt ein Game Master von Blizzard; wann die Decks kommen, ist nicht bekannt, mehr in [unserem Beitrag](/de/news/darkmoon-decks-are-not-available-yet/).
 
 Darkmoon-Karten fallen bei Gegnern der Stufe 45 bis 60 überall in Azeroth. Ein Deck braucht das Ass und die Karten 2 bis 8. Die nummerierten Karten fallen bei Humanoiden und Untoten, das Ass bei ein paar festen Gegnern. Karten und Decks sind handelbar, das Schmuckstück nicht. Gib das Deck bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a> ab.
 

@@ -1,9 +1,9 @@
 ---
 title: "Cooking in WoW Forever: eten met experience, kampvuren en recepten"
-metaTitle: "WoW Forever Cooking-gids: experiencebonus, gewijzigde recepten en kampvuren"
+metaTitle: "WoW Forever Cooking-gids: XP-bonus, gewijzigde recepten en kampvuren"
 description: "Cooking in WoW Forever: 5% extra experience uit eten, elke trainer, het Expert-boek en de Artisan-quest, levelen van 1 tot 300, alle nieuwe recepten met hun bron, de kampvuren en de Legacy-perks."
 short: "Cooking"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: nl
 faq:
   - q: "Geeft gekookt eten experience in WoW Forever?"
@@ -218,7 +218,7 @@ De Horde koopt ze bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/fo
 | Perk | Effect |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Meer kans op een skillpunt in elk beroep |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Een keer per dag een gratis skillpunt in je laagste beroep |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Een keer per dag een gratis skillpunt in je laagste beroep; met alle vijf beroepen op 300 in de plaats 2 tot 4 willekeurige Elemental Essences |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225457"><img class="wf-wh__icon" src="/wh/achievement_profession_chefhat.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Master Chef</a> | Kans om er een extra te koken |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225499"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gourmand</a> | Voedselbuffs duren langer |
 

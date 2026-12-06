@@ -31,7 +31,7 @@ State Secrets lever je op drie plekken in:
 |---|---|---|
 | Alliance | Renzik "The Shiv" | SI:7 in Old Town, Stormwind (/way 75.8 60.2) |
 | Horde | Nazgrel | Naast Thrall in de Valley of Wisdom, Orgrimmar (/way 32.4 36.0) |
-| Beide | Pix Xizzix | Booty Bay (/way 28.4 75.8), met daarbovenop 150 reputatie bij het Steamwheedle Cartel |
+| Beide | Rix Xizzix | Booty Bay (/way 28.4 75.8), met daarbovenop 150 reputatie bij het Steamwheedle Cartel |
 
 Je kunt de Document Box ook voor 25 goud aan een verkoper kwijt.
 

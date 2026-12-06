@@ -3,7 +3,7 @@ title: "Ervaring en rested XP in WoW Forever"
 metaTitle: "WoW Forever ervaringsgids: XP per level, rested XP, eten en kampen"
 description: "Zo werkt ervaring in WoW Forever: de XP voor elk level tot 60, quests, kills, dungeons en verkennen, groepen, rested XP en de bonussen van kampen, eten en de Cozy Sleeping Bag."
 short: "Ervaring en rested XP"
-updated: 2026-11-14
+updated: 2026-12-06
 lang: nl
 manual: true
 faq:
@@ -21,9 +21,13 @@ faq:
     a: "Niet efficiënt. Forever geeft veel minder ervaring als er een veel hogere speler in de groep zit. Dungeons gaan het best met spelers uit je eigen levelbereik."
   - q: "Stapelen de bonussen?"
     a: "Ja. Rested XP, Well Fed en de Well-Rested-buff van de Cozy Sleeping Bag werken allemaal tegelijk."
+  - q: "Hoe lang duurt het om level 60 te halen in WoW Forever?"
+    a: "Ongeveer 187 uur /played voor een typische speler, of 7,8 dagen. De helft van de spelers heeft tussen 163 en 216 uur nodig. Gemeten in tijd is level 42 halverwege."
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
+  - name: "Icy Veins, time to level 60"
+    url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
 ---
 Ervaring in WoW Forever werkt grotendeels zoals in Classic, met evenveel ervaring per level en hetzelfde maximum op 60. Wat veranderde, zijn de bronnen: dungeons betalen anders, groene mobs geven minder, en kampen, eten en de Cozy Sleeping Bag geven er bonussen bovenop. Deze gids behandelt het allemaal.
 
@@ -115,6 +119,12 @@ Elk level vraagt meer ervaring dan het vorige. In totaal heb je 4.084.700 nodig 
 | 58 | 202.300 | 3.672.600 |
 | 59 | 209.800 | 3.874.900 |
 | 60 | - | 4.084.700 |
+
+### Hoe lang 1 tot 60 duurt
+
+Een typische speler heeft 187 uur /played nodig voor level 60, of 7,8 dagen. De helft van de spelers heeft tussen 163 en 216 uur nodig. Dat blijkt uit spelers die tussen 4 november en 2 december levelden met een app die hun tijd bijhield.
+
+Gemeten in tijd is level 42 halverwege. Gemeten in experience passeer je de helft van 4.084.700 pas in level 48, omdat hogere levels meer experience per uur geven. De levels 50 tot 59 nemen ongeveer 30% van de tijd, meer in [onze post](/nl/news/level-42-is-halfway-to-60-in-hours-played/).
 
 ## Questen en kills
 

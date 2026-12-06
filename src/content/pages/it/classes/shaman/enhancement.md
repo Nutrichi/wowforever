@@ -3,7 +3,7 @@ title: "Guida all'Enhancement Shaman in WoW Forever"
 metaTitle: "WoW Forever Enhancement Shaman: build, Stormstrike, totem"
 description: "L'Enhancement Shaman in WoW Forever: la build di livello 60, Stormstrike e Maelstrom Weapon, la rotazione, i totem, il mana, il tanking, le stats e le razze."
 short: "Enhancement Shaman"
-updated: 2026-11-27
+updated: 2026-12-06
 lang: it
 manual: true
 faq:
@@ -31,6 +31,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
+> **Aggiornamento del 6 dicembre:** il 7 dicembre Maelstrom Weapon dà anche l'1/3/5/7/9% di colpo con gli incantesimi, e Lightning Bolt fa il 3/6/9/12/15% di danni in più per accumulo. Le tabelle qui sotto seguiranno quando la correzione sarà attiva, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 > **Aggiornamento del 12 novembre:** dopo un ritardo, l'hotfix del 10 novembre è arrivato sui reami solo il 12 novembre alle 19.45 ora belga. Ha cambiato Stormstrike, Mental Dexterity e Maelstrom Weapon, e un incantamento dell'arma ora funziona insieme a un totem dell'arma. Questa guida segue i nuovi valori, di più nel [nostro articolo](/it/news/enhancement-changes-go-live-two-days-late/).
 
 > **Aggiornamento del 4 novembre:** le build e i talenti qui sotto seguono i nuovi alberi delle note di sviluppo del 2 novembre, di più nel [nostro articolo](/it/news/shamans-lose-lava-burst-before-the-launch/).

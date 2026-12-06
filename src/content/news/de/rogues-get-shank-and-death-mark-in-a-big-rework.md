@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update vom 6. Dezember:** Am 7. Dezember bekommen alle Rogue-Spezialisierungen mehr Schaden, Boot Knife verbilligt den nächsten Finisher, und die Obergrenze von Death Mark steigt um 50%, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Der Rogue ändert sich am stärksten in den Entwicklungsnotizen, die Blizzard am 2. November veröffentlicht hat. Jeder Rogue bekommt Shank, einen günstigen Schlag mit der Nebenhand, der Energy zurückgibt. Subtlety endet in Death Mark, einem Finisher, der deinen Schaden speichert und später freisetzt. Und eine neue passive Fähigkeit, Poised, macht den ersten Schlag nach einer Pause billiger, für Rogues und für Druids.
 
 ## Zwei neue Fähigkeiten

@@ -12,7 +12,7 @@ faq:
   - q: "Quando ottiene un famiglio l’Hunter?"
     a: "Al livello 10, con la missione di classe Taming the Beast. Insegna Tame Beast e Beast Training, e allo stesso livello arriva il tuo primo punto talento."
   - q: "Prendo Lone Wolf mentre livello?"
-    a: "No. Lone Wolf dà il 20% di danni in più senza famiglio, ma è proprio il famiglio a rendere fluido il leveling dell’Hunter: tiene la minaccia e tiene lontani i mostri."
+    a: "No. Lone Wolf dà il 15% di danni in più senza famiglio, ma è proprio il famiglio a rendere fluido il leveling dell’Hunter: tiene la minaccia e tiene lontani i mostri."
   - q: "Cosa c’è di nuovo per gli Hunter in WoW Forever?"
     a: "Summon Hawk in Beast Mastery, Lone Wolf, Careful Aim, Rapid Killing e Rapid Recuperation in Marksmanship, e Strider Kick, Expose Prey, Predator's Edge e Lacerating Strikes in Survival. Aimed Shot ora si impara dall’istruttore al livello 20. Anche i famigli ricevono i buff del Camping."
   - q: "Quali professioni per un Hunter?"

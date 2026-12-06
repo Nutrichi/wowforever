@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter in WoW Forever: la guida"
 metaTitle: "WoW Forever Beast Mastery Hunter: build di livello 60 e rotazione"
 description: "Il Beast Mastery Hunter in WoW Forever: la build 31/20/0 per il livello 60, Summon Hawk e Bestial Wrath, la rotazione su un bersaglio e ad area, i famigli, il mana, le stats e le razze."
 short: "Beast Mastery Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: it
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
 ---
+> **Aggiornamento del 6 dicembre:** dalle correzioni del 4 dicembre Arcane Shot fa circa il 30% di danni in meno, Hunter's Mark e Trueshot Aura danno 90 di potere d'attacco a distanza, Lone Wolf dà il 15%, Volley ha un tempo di recupero di 30 secondi, Summon Hawk fa circa il 25% in meno e Strider Kick condivide il tempo di recupero con Aimed Shot e Multi-Shot. Questa guida segue i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Con il Beast Mastery Hunter di WoW Forever sono le tue bestie a fare buona parte del lavoro. Il famiglio trattiene il mostro mentre spari, Summon Hawk aggiunge due falchi allo scontro, e Bestial Wrath rende il famiglio inarrestabile per 18 secondi. Per questo la specializzazione è ottima in solitaria e facile da imparare, con profondità nella gestione del famiglio. Questa guida copre la build di livello 60, la rotazione, i famigli, il mana, le stats e le razze.
 
 | | |

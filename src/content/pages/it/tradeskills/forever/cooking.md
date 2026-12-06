@@ -1,9 +1,9 @@
 ---
 title: "Cooking in WoW Forever: cibo con esperienza, fuochi da campo e ricette"
-metaTitle: "Guida a Cooking di WoW Forever: bonus di esperienza, ricette cambiate e fuochi da campo"
+metaTitle: "Guida a Cooking di WoW Forever: bonus di XP, ricette e fuochi"
 description: "Cooking in WoW Forever: il 5% di esperienza in più dal cibo, ogni istruttore, il libro Expert e la missione Artisan, come salire da 1 a 300, tutte le nuove ricette con la fonte, i fuochi da campo e i talenti Legacy."
 short: "Cooking"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: it
 faq:
   - q: "Il cibo cucinato dà esperienza in WoW Forever?"
@@ -218,7 +218,7 @@ L’Orda le compra da <a class="wf-wh wf-plain" href="https://www.wowhead.com/fo
 | Perk | Effetto |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Più probabilità di un punto in qualunque professione |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un punto gratis al giorno nella professione più bassa |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un punto gratis al giorno nella professione più bassa; con tutte e cinque le professioni a 300, 2-4 Elemental Essences casuali al loro posto |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225457"><img class="wf-wh__icon" src="/wh/achievement_profession_chefhat.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Master Chef</a> | Probabilità di cucinarne uno in più |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225499"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gourmand</a> | I buff del cibo durano di più |
 

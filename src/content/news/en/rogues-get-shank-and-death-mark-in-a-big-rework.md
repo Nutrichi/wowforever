@@ -12,6 +12,8 @@ tags: ["forever", "classes", "talents"]
 featured: false
 draft: false
 ---
+> **Update 6 December:** on 7 December all Rogue specs get more damage, Boot Knife makes the next finisher cheaper and the cap of Death Mark goes up by 50%, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 The Rogue changes the most in the development notes Blizzard posted on 2 November. Every Rogue gets Shank, a cheap off-hand strike that gives Energy back. Subtlety ends in Death Mark, a finisher that stores your damage and releases it later. And a new passive, Poised, makes the first hit after a rest cheaper, for Rogues and for Druids.
 
 ## Two new abilities

@@ -3,14 +3,14 @@ title: "Marksmanship Hunter in WoW Forever: la guida"
 metaTitle: "WoW Forever Marksmanship Hunter: build di livello 60 e rotazione"
 description: "Il Marksmanship Hunter in WoW Forever: la build 5/46/0 per il livello 60 con Lone Wolf e Sniper Shot, la rotazione, il mana con Rapid Recuperation, le stats e le razze."
 short: "Marksmanship Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: it
 manual: true
 faq:
   - q: "Il Marksmanship Hunter è forte in WoW Forever?"
     a: "Sì. È una delle specializzazioni con più danni del gioco, soprattutto senza famiglio grazie a Lone Wolf, e la rotazione è facile da imparare. Mantieni tutti gli strumenti del Hunter per pull, controllo e Feign Death."
   - q: "Cosa fa Lone Wolf?"
-    a: "È un nuovo talento di Marksmanship: infliggi il 20% di danni in più con tutti gli attacchi finché non hai un famiglio attivo. Scambi la protezione e l'utilità di un famiglio con più danni tuoi."
+    a: "È un nuovo talento di Marksmanship: infliggi il 15% di danni in più con tutti gli attacchi finché non hai un famiglio attivo. Scambi la protezione e l'utilità di un famiglio con più danni tuoi."
   - q: "Cos'è Sniper Shot?"
     a: "Il nuovo ultimo talento dell'albero Marksmanship: un colpo a lunga distanza con 4 secondi di lancio e 15 di tempo di recupero, fino a 45 metri, che dà anche 10 metri di portata in più ai tuoi tre colpi successivi."
   - q: "Si può giocare Marksmanship con un famiglio?"
@@ -27,7 +27,9 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-Il Marksmanship Hunter di WoW Forever è il tiratore scelto. Puoi giocare con un famiglio o mandarlo via: Lone Wolf ti dà il 20% di danni in più senza, e Sniper Shot è un nuovo colpo a lunga distanza in fondo all'albero. Mantieni tutti gli strumenti del Hunter per pull, controllo e Feign Death, ma il punto sono i tuoi danni a distanza. Questa guida copre la build di livello 60, la rotazione, il mana, le stats e le razze.
+> **Aggiornamento del 6 dicembre:** dalle correzioni del 4 dicembre Arcane Shot fa circa il 30% di danni in meno, Hunter's Mark e Trueshot Aura danno 90 di potere d'attacco a distanza, Lone Wolf dà il 15%, Volley ha un tempo di recupero di 30 secondi, Summon Hawk fa circa il 25% in meno e Strider Kick condivide il tempo di recupero con Aimed Shot e Multi-Shot. Questa guida segue i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
+Il Marksmanship Hunter di WoW Forever è il tiratore scelto. Puoi giocare con un famiglio o mandarlo via: Lone Wolf ti dà il 15% di danni in più senza, e Sniper Shot è un nuovo colpo a lunga distanza in fondo all'albero. Mantieni tutti gli strumenti del Hunter per pull, controllo e Feign Death, ma il punto sono i tuoi danni a distanza. Questa guida copre la build di livello 60, la rotazione, il mana, le stats e le razze.
 
 | | |
 |---|---|
@@ -97,8 +99,8 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **Careful Aim** | Potere d'attacco pari al 100% del tuo Intelletto |
 | **Rapid Killing** | Rapid Fire torna 2 minuti prima, e un'uccisione o una morte sotto il tuo Serpent Sting dà più danni al colpo successivo |
 | **Improved Arcane Shot** | Arcane Shot torna 1,5 secondi prima |
-| **Lone Wolf** | Il 20% di danni in più con tutti gli attacchi senza famiglio attivo |
-| **Trueshot Aura** | 20 di potere d'attacco a distanza per il gruppo o l'incursione, 35 dal grado 2 al livello 32 |
+| **Lone Wolf** | Il 15% di danni in più con tutti gli attacchi senza famiglio attivo |
+| **Trueshot Aura** | Potere d'attacco a distanza per il gruppo o l'incursione: 90 al grado massimo dal 4 dicembre (prima 100), meno ai gradi inferiori |
 | **Mortal Shots** | I critici delle abilità a distanza infliggono il 30% di danni extra in più |
 | **Rapid Recuperation** | Serpent Sting fa continuare il 50% della rigenerazione di mana mentre lanci per 15 secondi, il 100% dopo Rapid Killing |
 | **Barrage** | Multi-Shot, Aimed Shot e Volley infliggono il 10% di danni in più |

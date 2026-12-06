@@ -3,7 +3,7 @@ title: "Erfahrung und Erholungs-EP in WoW Forever"
 metaTitle: "WoW Forever Erfahrungsguide: EP pro Level, Erholung, Essen und Lager"
 description: "So funktioniert Erfahrung in WoW Forever: die EP für jedes Level bis 60, Quests, Kills, Dungeons und Erkundung, Gruppen, Erholungs-EP und die Boni von Lagern, Essen und dem Cozy Sleeping Bag."
 short: "Erfahrung und Erholung"
-updated: 2026-11-14
+updated: 2026-12-06
 lang: de
 manual: true
 faq:
@@ -21,9 +21,13 @@ faq:
     a: "Nicht effizient. Forever gibt deutlich weniger Erfahrung, wenn ein viel höherer Spieler in der Gruppe ist. Dungeons laufen am besten mit Spielern aus deinem Levelbereich."
   - q: "Lassen sich die Boni kombinieren?"
     a: "Ja. Erholungs-EP, Well Fed und der Buff Well-Rested des Cozy Sleeping Bag wirken alle gleichzeitig."
+  - q: "Wie lange dauert es bis Level 60 in WoW Forever?"
+    a: "Etwa 187 Stunden /played für einen typischen Spieler, also 7,8 Tage. Die Hälfte der Spieler braucht 163 bis 216 Stunden. Nach Zeit ist Level 42 die Hälfte."
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
+  - name: "Icy Veins, time to level 60"
+    url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
 ---
 Erfahrung funktioniert in WoW Forever weitgehend wie in Classic, mit gleich viel Erfahrung pro Level und derselben Grenze bei 60. Anders sind die Quellen: Dungeons zahlen anders, grüne Mobs geben weniger, und Lager, Essen und der Cozy Sleeping Bag legen Boni obendrauf. Dieser Guide erklärt alles.
 
@@ -115,6 +119,12 @@ Jedes Level verlangt mehr Erfahrung als das vorige. Insgesamt brauchst du 4.084.
 | 58 | 202.300 | 3.672.600 |
 | 59 | 209.800 | 3.874.900 |
 | 60 | - | 4.084.700 |
+
+### Wie lange 1 bis 60 dauert
+
+Ein typischer Spieler braucht 187 Stunden /played bis Level 60, also 7,8 Tage. Die Hälfte der Spieler braucht 163 bis 216 Stunden. Das zeigen Spieler, die zwischen dem 4. November und dem 2. Dezember mit einer Tracking-App gelevelt haben.
+
+Nach Zeit ist Level 42 die Hälfte. Nach Erfahrung überschreitest du die Hälfte von 4.084.700 erst in Level 48, weil höhere Level mehr Erfahrung pro Stunde geben. Die Level 50 bis 59 nehmen etwa 30% der Zeit, mehr in [unserem Beitrag](/de/news/level-42-is-halfway-to-60-in-hours-played/).
 
 ## Quests und Kills
 

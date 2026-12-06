@@ -3,14 +3,14 @@ title: "Marksmanship Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Marksmanship Hunter: build de nivel 60 y rotación"
 description: "El Marksmanship Hunter en WoW Forever: la build 5/46/0 para el nivel 60 con Lone Wolf y Sniper Shot, la rotación, el maná con Rapid Recuperation, los stats y las razas."
 short: "Marksmanship Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: es
 manual: true
 faq:
   - q: "¿Es bueno el Marksmanship Hunter en WoW Forever?"
     a: "Sí. Es de las especializaciones con más daño del juego, sobre todo sin mascota gracias a Lone Wolf, y su rotación es fácil de aprender. Conservas todas las herramientas del Hunter para pulls, control y Feign Death."
   - q: "¿Qué hace Lone Wolf?"
-    a: "Es un talento nuevo de Marksmanship: infliges un 20% más de daño con todos los ataques mientras no tengas una mascota activa. Cambias la protección y la utilidad de una mascota por más daño propio."
+    a: "Es un talento nuevo de Marksmanship: infliges un 15% más de daño con todos los ataques mientras no tengas una mascota activa. Cambias la protección y la utilidad de una mascota por más daño propio."
   - q: "¿Qué es Sniper Shot?"
     a: "El nuevo último talento del árbol Marksmanship: un disparo de largo alcance con 4 segundos de lanzamiento y 15 de reutilización, hasta 45 metros, que además da 10 metros más de alcance a tus tres disparos siguientes."
   - q: "¿Se puede jugar Marksmanship con mascota?"
@@ -27,7 +27,9 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 20% más de daño sin ella, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
+> **Actualización del 6 de diciembre:** desde los hotfixes del 4 de diciembre, Arcane Shot hace un 30% menos de daño, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia, Lone Wolf da un 15%, Volley tiene un tiempo de reutilización de 30 segundos, Summon Hawk hace un 25% menos y Strider Kick comparte su tiempo de reutilización con Aimed Shot y Multi-Shot. Esta guía sigue los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+
+El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 15% más de daño sin ella, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
 
 | | |
 |---|---|
@@ -97,8 +99,8 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | **Careful Aim** | Poder de ataque igual al 100% de tu Intelecto |
 | **Rapid Killing** | Rapid Fire vuelve 2 minutos antes, y una muerte bajo tu Serpent Sting da más daño a tu siguiente disparo |
 | **Improved Arcane Shot** | Arcane Shot vuelve 1,5 segundos antes |
-| **Lone Wolf** | Un 20% más de daño con todos los ataques sin mascota activa |
-| **Trueshot Aura** | 20 de poder de ataque a distancia para tu grupo o banda, 35 desde el rango 2 a nivel 32 |
+| **Lone Wolf** | Un 15% más de daño con todos los ataques sin mascota activa |
+| **Trueshot Aura** | Poder de ataque a distancia para tu grupo o banda: 90 en el rango máximo desde el 4 de diciembre (antes 100), menos en rangos inferiores |
 | **Mortal Shots** | Los críticos de las habilidades a distancia infligen un 30% más de daño extra |
 | **Rapid Recuperation** | Serpent Sting deja que el 50% de tu regeneración de maná siga mientras lanzas durante 15 segundos, el 100% tras Rapid Killing |
 | **Barrage** | Multi-Shot, Aimed Shot y Volley infligen un 10% más de daño |

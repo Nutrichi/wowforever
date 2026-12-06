@@ -1,5 +1,30 @@
 {
  "location": "Un'Goro Crater, su una collina sopra Marshal's Refuge",
  "entrance": "Su una collina sopra Marshal's Refuge, nel nord di Un'Goro Crater, a /way 48.1 6.1.",
- "quests": {}
+ "quests": {
+  "95790": {
+   "objective": "Raccogli 15 Partially Digested Journal Pages dai dinosauri all'interno.",
+   "note": "Inizia dal Torn Field Journal: salta dal balcone dell'ingresso nella pozza, il diario è nell'accampamento sulla riva. Non condivisibile. Si consegna a Curator Thorius nella Hall of Explorers, /way 71.4 16.0."
+  },
+  "95925": {
+   "objective": "Usa l'Explorers' League Cartographer's Kit in cinque punti: Pillar of Assimilation, Achromatic Crystal, Western Gates, Regrowth Vestibule e Unearthed Stone Watcher.",
+   "note": "Il Pillar of Assimilation è all'ultimo boss, l'Achromatic Crystal nella fossa di catrame a sud, la Regrowth Vestibule nella grotta dei power crystal verdi. Non condivisibile."
+  },
+  "95924": {
+   "objective": "Uccidi 6 Ravasaur Matriarch, 9 Ironhide Ravasaur e Venomridge.",
+   "note": "Condivisibile. Dà anche 90 d'argento."
+  },
+  "95928": {
+   "objective": "Porta a Mayena Earthseeker un Moist, un Charged, un Noxious e un Fiery Crystal.",
+   "note": "Ogni cristallo si trova dove inserisci il power crystal dello stesso colore e combatti il boss raptor che evoca. Mayena è sullo Skywatcher Plateau a Mulgore, /way 34.9 22.0."
+  },
+  "97049": {
+   "objective": "Raccogli 8 Seeping Slime Essence.",
+   "note": "La lasciano i piccoli Seeping Slime delle fosse di catrame a sud. Dà anche 90 d'argento."
+  },
+  "95926": {
+   "objective": "Raccogli un Drained Crystal Fragment vicino all'Achromatic Crystal.",
+   "note": "Il frammento è accanto al grande cristallo, nella fossa di catrame a sud."
+  }
+ }
 }

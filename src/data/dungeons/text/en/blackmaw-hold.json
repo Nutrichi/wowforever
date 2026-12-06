@@ -36,6 +36,10 @@
   "92343": {
    "objective": "Gather 10 Nordrassil Root Caps inside Blackmaw Hold.",
    "note": "Starts with Beneath Nordrassil from Jediga in Azshara, /way 22.4 51.4."
+  },
+  "92067": {
+   "objective": "Bring Fel-Tainted Flesh to the Flesh-Eating Lasher.",
+   "note": "Monsters throughout the dungeon drop the flesh. The Lasher stands by the pond between Elder Shaman Bloodmane and the Blackmaw Behemoth. Repeatable: every Regurgitated Seed Pod holds herbs and sometimes a Wilted Lashling Bud, which teaches the Wilted Lashling pet."
   }
  }
 }

@@ -3,7 +3,7 @@ title: "Gids voor de Protection Paladin in WoW Forever"
 metaTitle: "WoW Forever Protection Paladin: builds, rotatie en stats"
 description: "De Protection Paladin in WoW Forever: de nieuwe Seal of Fury en Templar's Bulwark, zes builds voor level 60, de rotatie, cooldowns, seals, stats en races."
 short: "Protection Paladin"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: nl
 manual: true
 faq:
@@ -23,6 +23,8 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
 ---
+> **Update 6 december:** op 7 december geeft Righteous Fury 80% extra threat, doen Seal of Fury, Judgement of Fury en Holy Shield ongeveer 18% minder schade, zet Seal of Fury 100% van zijn schade om in een absorb en verlaagt Improved Righteous Fury de schade die je krijgt met 4/8/12%. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 De Protection Paladin in WoW Forever is de tank met een schild, een manabalk en Holy-schade. Jarenlang miste de spec één ding om welkom te zijn in raids: een taunt. Forever lost dat op met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, en de talentbomen voegen schadeverlaging en hulp met mana toe. Deze gids behandelt de veranderingen, zes builds voor level 60, de rotatie, cooldowns, seals, stats en races.
 
 | | |

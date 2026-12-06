@@ -1,5 +1,30 @@
 {
  "location": "Un'Goro Crater, auf einem Hügel über Marshal's Refuge",
  "entrance": "Auf einem Hügel über Marshal's Refuge im Norden von Un'Goro Crater, bei /way 48.1 6.1.",
- "quests": {}
+ "quests": {
+  "95790": {
+   "objective": "Sammle 15 Partially Digested Journal Pages von den Dinosauriern im Inneren.",
+   "note": "Beginnt am Torn Field Journal: Spring vom Balkon am Eingang in den Teich, das Tagebuch liegt im Lager am Ufer. Nicht teilbar. Abgabe bei Curator Thorius in der Hall of Explorers, /way 71.4 16.0."
+  },
+  "95925": {
+   "objective": "Benutze das Explorers' League Cartographer's Kit an fünf Orten: Pillar of Assimilation, Achromatic Crystal, Western Gates, Regrowth Vestibule und Unearthed Stone Watcher.",
+   "note": "Die Pillar of Assimilation steht beim letzten Boss, der Achromatic Crystal in der Teergrube im Süden, die Regrowth Vestibule in der Höhle mit den grünen Power Crystals. Nicht teilbar."
+  },
+  "95924": {
+   "objective": "Töte 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs und Venomridge.",
+   "note": "Teilbar. Gibt auch 90 Silber."
+  },
+  "95928": {
+   "objective": "Bring Mayena Earthseeker einen Moist, einen Charged, einen Noxious und einen Fiery Crystal.",
+   "note": "Jeder Kristall liegt dort, wo du den Power Crystal derselben Farbe einsetzt und den Raptorboss bekämpft, den er ruft. Mayena steht auf dem Skywatcher Plateau in Mulgore, /way 34.9 22.0."
+  },
+  "97049": {
+   "objective": "Sammle 8 Seeping Slime Essence.",
+   "note": "Die kleinen Seeping Slimes an den Teergruben im Süden lassen sie fallen. Gibt auch 90 Silber."
+  },
+  "95926": {
+   "objective": "Heb ein Drained Crystal Fragment beim Achromatic Crystal auf.",
+   "note": "Das Fragment liegt beim großen Kristall in der Teergrube im Süden."
+  }
+ }
 }

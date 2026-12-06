@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Survival Hunter: Build für Level 60 und Melee Weaving"
 description: "Der Survival Hunter in WoW Forever: der Nahkampf- und der Weaving-Build für Level 60 mit Lone Wolf und Strider Kick, die Rotation, Mana mit Resourcefulness, Werte und Völker."
 short: "Survival Hunter"
-updated: 2026-12-03
+updated: 2026-12-06
 lang: de
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Was macht Strider Kick?"
     a: "Es ist ein neues Survival-Talent: ein Tritt, der 100 % deines Nahkampfwaffenschadens verursacht und dir 3 Sekunden lang 30 % Bewegungstempo gibt. Es ist das Werkzeug, das Melee Weaving möglich macht."
   - q: "Spielt Survival mit Begleiter?"
-    a: "Der Weaving-Build nimmt Lone Wolf, du spielst also ohne Begleiter für 20 % mehr Schaden. Der Nahkampf-Build behält einen Begleiter und nimmt Summon Hawk. Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings, wenn du deinen Begleiter behalten willst, zum Beispiel beim Questen."
+    a: "Der Weaving-Build nimmt Lone Wolf, du spielst also ohne Begleiter für 15 % mehr Schaden. Der Nahkampf-Build behält einen Begleiter und nimmt Summon Hawk. Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings, wenn du deinen Begleiter behalten willst, zum Beispiel beim Questen."
   - q: "Wie hält ein Survival Hunter sein Mana?"
     a: "Resourcefulness macht Fallen und Nahkampffähigkeiten 60 % billiger, und deine kritischen Treffer lassen 30 Sekunden lang 50 % deiner Manaregeneration beim Zaubern weiterlaufen. Lethal Attacks und Savage Strikes geben dir mehr kritische Treffer, damit der Effekt aktiv bleibt."
   - q: "Welches Volk ist das beste für einen Survival Hunter?"
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
+> **Update vom 6. Dezember:** Seit den Hotfixes vom 4. Dezember macht Arcane Shot etwa 30% weniger Schaden, Hunter's Mark und Trueshot Aura geben 90 Distanzangriffskraft, Lone Wolf gibt 15%, Volley hat 30 Sekunden Abklingzeit, Summon Hawk macht etwa 25% weniger, und Strider Kick teilt seine Abklingzeit mit Aimed Shot und Multi-Shot. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Der Survival Hunter in WoW Forever kämpft auf Distanz und im Nahkampf. Du webst Raptor Strike, Mongoose Bite und den neuen Strider Kick zwischen deine Schüsse, oder du bleibst den ganzen Kampf im Nahkampf. Neue Talente machen Nahkampfangriffe und Fallen deutlich stärker, und Lone Wolf bringt Schaden ohne Begleiter. Dieser Guide behandelt den Build für Level 60, die Rotation, Melee Weaving, Mana, Werte und Völker.
 
 | | |
@@ -80,7 +82,7 @@ Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-Der Weaving-Build wechselt Nah- und Fernkampfangriffe ab und nimmt Marksmanship statt Beast Mastery (0/20/31). [Im Talentrechner öffnen](/de/talents/hunter/?t=-00530501114-500230230050220151). Du webst mit einer Zweihandwaffe, deshalb lohnt sich Lacerating Strikes hier: Mongoose Bite trifft mit einer großen Waffe härter. Der Nahkampf-Build lässt Lacerating Strikes und Lightning Reflexes weg und nimmt Summon Hawk als zusätzliche Taste.
+Der Weaving-Build wechselt Nah- und Fernkampfangriffe ab und nimmt Marksmanship statt Beast Mastery (0/20/31). [Im Talentrechner öffnen](/de/talents/hunter/?t=-00530501114-500230230050221051). Du webst mit einer Zweihandwaffe, deshalb lohnt sich Lacerating Strikes hier: Mongoose Bite trifft mit einer großen Waffe härter. Der Nahkampf-Build lässt Lacerating Strikes und Lightning Reflexes weg und nimmt Summon Hawk als zusätzliche Taste. Seit dem 6. Dezember verzichtet der Weaving-Build auf Strider Kick und nimmt einen Punkt in Survivalist's Discipline: Strider Kick teilt jetzt seine Abklingzeit mit Aimed Shot und Multi-Shot.
 
 ### Leveling-Build, 31/20/0
 
@@ -107,7 +109,7 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 | **Lacerating Strikes** | Mongoose Bite lässt das Ziel außerdem 21 Sekunden lang für 40 % seines Schadens bluten |
 | **Lethal Attacks** | 5 % mehr kritische Trefferchance mit allen Angriffen |
 | **Careful Aim** | Angriffskraft in Höhe von 100 % deines Intellect |
-| **Lone Wolf** | 20 % mehr Schaden mit allen Angriffen, solange du keinen aktiven Begleiter hast |
+| **Lone Wolf** | 15 % mehr Schaden mit allen Angriffen, solange du keinen aktiven Begleiter hast |
 
 ## Rotation
 

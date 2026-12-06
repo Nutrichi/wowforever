@@ -1,9 +1,9 @@
 ---
 title: "Blackmaw Hold"
 metaTitle: "Quests in Blackmaw Hold in WoW Forever: Geber, Ziele, Belohnung"
-description: "Die neun Quests von Blackmaw Hold in WoW Forever: fünf für beide Fraktionen von den Timbermaw in Ursolan, dazu Blackmaw Magic und Get to the Roots of It je Fraktion."
+description: "Die zehn Quests von Blackmaw Hold in WoW Forever: fünf für beide Fraktionen von den Timbermaw in Ursolan, dazu Blackmaw Magic und Get to the Roots of It je Fraktion."
 short: "Quests"
-updated: 2026-11-22
+updated: 2026-12-06
 lang: de
 manual: true
 sources:
@@ -15,10 +15,12 @@ dungeon:
   slug: "blackmaw-hold"
   tab: "quests"
 ---
-Blackmaw Hold hat neun Quests, also sieben pro Charakter. Fünf gibt es für beide Fraktionen, von den Timbermaw in Azshara, die meisten in Ursolan, nördlich der Ruins of Eldarath. Alle geben Ruf bei Timbermaw Hold. Jede Fraktion bekommt außerdem Blackmaw Magic aus Dalaran oder Thunder Bluff und Get to the Roots of It aus Darnassus oder Thunder Bluff.
+Blackmaw Hold hat zehn Quests, also acht pro Charakter. Fünf gibt es für beide Fraktionen, von den Timbermaw in Azshara, die meisten in Ursolan, nördlich der Ruins of Eldarath. Alle geben Ruf bei Timbermaw Hold. Jede Fraktion bekommt außerdem Blackmaw Magic aus Dalaran oder Thunder Bluff und Get to the Roots of It aus Darnassus oder Thunder Bluff.
 
 Die beste Belohnung gibt Blackmaw Reclamation: einen von vier Ringen für den Kopf von Varrox Bleakhoof. Gatekeeper Rageroar gibt sie erst nach seiner eigenen Reihe, die Neutral bei Timbermaw Hold braucht und mit The Legashi Threat von Ekkal beginnt. Erledige diese Reihe vor deinem ersten Run.
 
 A Lost Memento beginnt mit der Feathered Charm Necklace, die zufällige Monster drinnen fallen lassen. Sie wird nicht geteilt: Nur ein Spieler kann sie aufheben.
+
+Feeding Time! beginnt im Inneren. Gegner im ganzen Dungeon lassen <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249695"><img class="wf-wh__icon" src="/wh/inv_misc_food_83_talbuksteak.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fel-Tainted Flesh</a> fallen, und der Flesh-Eating Lasher am Teich zwischen Elder Shaman Bloodmane und dem Blackmaw Behemoth nimmt es an. Die Quest ist wiederholbar: Jede <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a> enthält Kräuter und manchmal eine <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a>, die das Haustier Wilted Lashling beibringt.
 
 Bosse, Trash und der Eingang stehen im [Guide](/de/guides/dungeons/blackmaw-hold/guide/).

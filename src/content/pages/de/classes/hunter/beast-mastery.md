@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Beast Mastery Hunter: Build für Level 60 und Rotation"
 description: "Der Beast Mastery Hunter in WoW Forever: der Build 31/20/0 für Level 60, Summon Hawk und Bestial Wrath, die Rotation gegen ein Ziel und mehrere, Begleiter, Mana, Werte und Völker."
 short: "Beast Mastery Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: de
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
 ---
+> **Update vom 6. Dezember:** Seit den Hotfixes vom 4. Dezember macht Arcane Shot etwa 30% weniger Schaden, Hunter's Mark und Trueshot Aura geben 90 Distanzangriffskraft, Lone Wolf gibt 15%, Volley hat 30 Sekunden Abklingzeit, Summon Hawk macht etwa 25% weniger, und Strider Kick teilt seine Abklingzeit mit Aimed Shot und Multi-Shot. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Mit dem Beast Mastery Hunter in WoW Forever erledigen deine Tiere einen großen Teil der Arbeit. Dein Begleiter hält das Monster fest, während du schießt, Summon Hawk bringt zwei Falken in den Kampf, und Bestial Wrath macht deinen Begleiter 18 Sekunden lang unaufhaltsam. Deshalb ist die Spezialisierung solo hervorragend und leicht zu lernen, mit Tiefe im Umgang mit dem Begleiter. Dieser Guide behandelt den Build für Level 60, die Rotation, Begleiter, Mana, Werte und Völker.
 
 | | |

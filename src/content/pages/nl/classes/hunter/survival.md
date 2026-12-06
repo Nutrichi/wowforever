@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Survival Hunter: build voor level 60 en melee weaving"
 description: "De Survival Hunter in WoW Forever: de melee- en weavingbuild voor level 60 met Lone Wolf en Strider Kick, de rotatie, mana met Resourcefulness, stats en races."
 short: "Survival Hunter"
-updated: 2026-12-03
+updated: 2026-12-06
 lang: nl
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Wat doet Strider Kick?"
     a: "Het is een nieuw Survival-talent: een schop die 100% van je melee-wapenschade doet en je 3 seconden 30% bewegingssnelheid geeft. Het is het hulpmiddel dat melee weaving laat werken."
   - q: "Speelt Survival met een pet?"
-    a: "De weavingbuild neemt Lone Wolf, dus je speelt zonder pet voor 20% meer schade. De meleebuild houdt een pet en neemt Summon Hawk. Ruil Lone Wolf voor een punt in Efficiency of Improved Stings als je je pet wilt houden, bijvoorbeeld tijdens het questen."
+    a: "De weavingbuild neemt Lone Wolf, dus je speelt zonder pet voor 15% meer schade. De meleebuild houdt een pet en neemt Summon Hawk. Ruil Lone Wolf voor een punt in Efficiency of Improved Stings als je je pet wilt houden, bijvoorbeeld tijdens het questen."
   - q: "Hoe houdt een Survival Hunter zijn mana op peil?"
     a: "Resourcefulness maakt traps en melee-abilities 60% goedkoper, en je critical strikes laten 30 seconden 50% van je manaregeneratie doorlopen terwijl je cast. Lethal Attacks en Savage Strikes geven je meer critical strikes, zodat het effect blijft staan."
   - q: "Welk ras is het beste voor een Survival Hunter?"
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
+> **Update 6 december:** sinds de hotfixes van 4 december doet Arcane Shot ongeveer 30% minder schade, geven Hunter's Mark en Trueshot Aura 90 ranged attack power, geeft Lone Wolf 15%, heeft Volley een cooldown van 30 seconden, doet Summon Hawk ongeveer 25% minder en deelt Strider Kick zijn cooldown met Aimed Shot en Multi-Shot. Deze gids volgt de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 De Survival Hunter in WoW Forever vecht op afstand en in melee. Je weeft Raptor Strike, Mongoose Bite en de nieuwe Strider Kick tussen je shots, of je blijft het hele gevecht in melee. Nieuwe talenten maken melee-aanvallen en traps veel sterker, en Lone Wolf geeft extra schade zonder pet. Deze gids behandelt de build voor level 60, de rotatie, melee weaving, mana, stats en races.
 
 | | |
@@ -80,7 +82,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-De weavingbuild wisselt melee- en afstandsaanvallen af en neemt Marksmanship in plaats van Beast Mastery (0/20/31). [Open hem in de talentcalculator](/nl/talents/hunter/?t=-00530501114-500230230050220151). Je weeft met een tweehandig wapen, dus Lacerating Strikes loont hier: Mongoose Bite slaat harder met een groot wapen. De meleebuild slaat Lacerating Strikes en Lightning Reflexes over en neemt Summon Hawk als extra knop.
+De weavingbuild wisselt melee- en afstandsaanvallen af en neemt Marksmanship in plaats van Beast Mastery (0/20/31). [Open hem in de talentcalculator](/nl/talents/hunter/?t=-00530501114-500230230050221051). Je weeft met een tweehandig wapen, dus Lacerating Strikes loont hier: Mongoose Bite slaat harder met een groot wapen. De meleebuild slaat Lacerating Strikes en Lightning Reflexes over en neemt Summon Hawk als extra knop. Sinds 6 december laat de weavingbuild Strider Kick vallen voor een punt in Survivalist's Discipline: Strider Kick deelt nu zijn cooldown met Aimed Shot en Multi-Shot.
 
 ### Levelbuild, 31/20/0
 
@@ -107,7 +109,7 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | **Lacerating Strikes** | Mongoose Bite laat het doelwit ook 21 seconden bloeden voor 40% van zijn schade |
 | **Lethal Attacks** | 5% meer critical strike chance met alle aanvallen |
 | **Careful Aim** | Attack power gelijk aan 100% van je Intellect |
-| **Lone Wolf** | 20% meer schade met alle aanvallen zolang je geen actieve pet hebt |
+| **Lone Wolf** | 15% meer schade met alle aanvallen zolang je geen actieve pet hebt |
 
 ## Rotatie
 

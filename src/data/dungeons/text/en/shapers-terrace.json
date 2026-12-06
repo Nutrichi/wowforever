@@ -1,5 +1,30 @@
 {
  "location": "Un'Goro Crater, on a hill above Marshal's Refuge",
  "entrance": "On a hill above Marshal's Refuge in the north of Un'Goro Crater, at /way 48.1 6.1.",
- "quests": {}
+ "quests": {
+  "95790": {
+   "objective": "Collect 15 Partially Digested Journal Pages from the dinosaurs inside.",
+   "note": "Starts from the Torn Field Journal: jump from the entrance balcony into the pool, the journal lies at the camp on the shore. Not shareable. Hand it in at Curator Thorius in the Hall of Explorers, /way 71.4 16.0."
+  },
+  "95925": {
+   "objective": "Use the Explorers' League Cartographer's Kit at five landmarks: the Pillar of Assimilation, the Achromatic Crystal, the Western Gates, the Regrowth Vestibule and the Unearthed Stone Watcher.",
+   "note": "Pillar of Assimilation is at the last boss, the Achromatic Crystal in the tar pit in the south, the Regrowth Vestibule in the cave with the green power crystals. Not shareable."
+  },
+  "95924": {
+   "objective": "Slay 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs and Venomridge.",
+   "note": "Shareable. Also gives 90 silver."
+  },
+  "95928": {
+   "objective": "Bring Mayena Earthseeker a Moist, a Charged, a Noxious and a Fiery Crystal.",
+   "note": "Each crystal lies where you place the power crystal of the same colour and fight the raptor boss it calls. Mayena is at Skywatcher Plateau in Mulgore, /way 34.9 22.0."
+  },
+  "97049": {
+   "objective": "Gather 8 Seeping Slime Essence.",
+   "note": "The small Seeping Slimes at the tar pits in the south drop it. Also gives 90 silver."
+  },
+  "95926": {
+   "objective": "Pick up a Drained Crystal Fragment near the Achromatic Crystal.",
+   "note": "The fragment lies by the big crystal in the tar pit in the south."
+  }
+ }
 }

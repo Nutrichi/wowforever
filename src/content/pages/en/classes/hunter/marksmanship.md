@@ -3,13 +3,13 @@ title: "Marksmanship Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Marksmanship Hunter: level 60 build and rotation"
 description: "The Marksmanship Hunter in WoW Forever: the 5/46/0 build for level 60 with Lone Wolf and Sniper Shot, the rotation, mana with Rapid Recuperation, stats and races."
 short: "Marksmanship Hunter"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: en
 faq:
   - q: "Is Marksmanship Hunter good in WoW Forever?"
     a: "Yes. It is one of the strongest damage specs in the game, especially without a pet thanks to Lone Wolf, and the rotation is easy to learn. You keep every Hunter tool for pulls, crowd control and Feign Death."
   - q: "What does Lone Wolf do?"
-    a: "It is a new Marksmanship talent: you deal 20% more damage with all attacks while you have no active pet. You give up the protection and utility of a pet for more damage of your own."
+    a: "It is a new Marksmanship talent: you deal 15% more damage with all attacks while you have no active pet. You give up the protection and utility of a pet for more damage of your own."
   - q: "What is Sniper Shot?"
     a: "The new last talent of the Marksmanship tree: a long-range shot with a 4 second cast and a 15 second cooldown, up to 45 yards, that also gives your next three shots 10 yards more range."
   - q: "Can I play Marksmanship with a pet?"
@@ -26,7 +26,9 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a pet or send it away: Lone Wolf gives you 20% more damage without one, and Sniper Shot is a new long-range shot at the bottom of the tree. You keep every Hunter tool for pulls, crowd control and Feign Death, but the focus is your own ranged damage. This guide covers the level 60 build, the rotation, mana, stats and races.
+> **Update 6 December:** since the hotfixes of 4 December, Arcane Shot deals about 30% less damage, Hunter's Mark and Trueshot Aura give 90 ranged attack power, Lone Wolf gives 15%, Volley has a 30 second cooldown, Summon Hawk deals about 25% less and Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. This guide follows the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+
+The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a pet or send it away: Lone Wolf gives you 15% more damage without one, and Sniper Shot is a new long-range shot at the bottom of the tree. You keep every Hunter tool for pulls, crowd control and Feign Death, but the focus is your own ranged damage. This guide covers the level 60 build, the rotation, mana, stats and races.
 
 | | |
 |---|---|
@@ -96,8 +98,8 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | **Careful Aim** | Attack power equal to 100% of your Intellect |
 | **Rapid Killing** | Rapid Fire comes back 2 minutes sooner, and a kill or a death under your Serpent Sting gives your next shot more damage |
 | **Improved Arcane Shot** | Arcane Shot comes back 1.5 seconds sooner |
-| **Lone Wolf** | 20% more damage with all attacks while you have no active pet |
-| **Trueshot Aura** | 20 ranged attack power for your party or raid, 35 from rank 2 at level 32 |
+| **Lone Wolf** | 15% more damage with all attacks while you have no active pet |
+| **Trueshot Aura** | Ranged attack power for your party or raid: 90 at the highest rank since 4 December (was 100), less at lower ranks |
 | **Mortal Shots** | Critical strikes with ranged abilities deal 30% more extra damage |
 | **Rapid Recuperation** | Serpent Sting lets 50% of your mana regeneration continue while you cast for 15 seconds, 100% after Rapid Killing |
 | **Barrage** | Multi-Shot, Aimed Shot and Volley deal 10% more damage |

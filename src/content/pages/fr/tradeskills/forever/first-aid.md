@@ -3,7 +3,7 @@ title: "First Aid dans WoW Forever : potions, remèdes et maîtres"
 metaTitle: "Guide First Aid WoW Forever : potions de soins, maîtres, 1 à 300"
 description: "First Aid dans WoW Forever fabrique des bandages, des potions de soins et des remèdes contre le poison, la maladie et les saignements. Les maîtres, le livre et la quête pour Expert et Artisan, et chaque nouvelle recette."
 short: "First Aid"
-updated: 2026-11-24
+updated: 2026-12-06
 lang: fr
 faq:
   - q: "Alchemy fabrique-t-il encore des potions de soins dans WoW Forever ?"
@@ -39,11 +39,11 @@ First Aid est un métier secondaire, il ne prend donc jamais l’une de vos deux
 | Expert | jusqu’à 225 | 125 | Le livre <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16084"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Expert First Aid - Under Wraps</a> |
 | Artisan | jusqu’à 300 | 225 | La quête Triage, dès le niveau 35 |
 
-**Le livre Expert** est vendu par <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2805">Deneb Walker</a> à Stromgarde Keep, Arathi Highlands (/way 27.0 58.8), pour l’Alliance, et par <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13476">Balai Lok'Wein</a> à Brackenwall Village, Dustwallow Marsh (/way 36.4 30.4), pour la Horde. Il n’est pas lié, donc on le trouve aussi à l’hôtel des ventes.
+**Le livre Expert** est vendu par <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2805">Deneb Walker</a> à Stromgarde Keep, Arathi Highlands (/way 27.0 58.8), pour l’Alliance, et par <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13476">Balai Lok'Wein</a> à Brackenwall Village, Dustwallow Marsh (/way 36.4 30.4), pour la Horde. Il n’est pas lié, donc on le trouve aussi à l’hôtel des ventes. Les mêmes marchands vendent aussi <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16112"><img class="wf-wh__icon" src="/wh/inv_misc_book_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Manual: Heavy Silk Bandage</a> et <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=16113"><img class="wf-wh__icon" src="/wh/inv_misc_book_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Manual: Mageweave Bandage</a> pour la route des bandages.
 
 **Artisan** vient de la quête Triage. L’Alliance reçoit <a href="https://www.wowhead.com/forever/quest=6624">Triage</a> de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12939">Doctor Gustaf VanHowzen</a> sur Theramore Isle (/way 67.6 48.8), la Horde <a href="https://www.wowhead.com/forever/quest=6622">Triage</a> de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=12920">Doctor Gregory Victor</a> à Hammerfall (/way 73.4 36.8). Les quêtes d’approche <a href="https://www.wowhead.com/forever/quest=6625">Alliance Trauma</a> et <a href="https://www.wowhead.com/forever/quest=6623">Horde Trauma</a> commencent chez les maîtres d’Ironforge et d’Orgrimmar, mais on peut les sauter.
 
-**Comment fonctionne Triage.** La quête lance un événement dans un hôpital de campagne. Vous recevez un Triage Bandage et devez sauver 15 soldats blessés avant que 6 ne meurent. Plus la blessure est grave, plus le patient meurt vite : soignez d'abord les Critically Injured, puis les Badly Injured, puis les Injured, sans laisser personne attendre trop longtemps.
+**Comment fonctionne Triage.** La quête lance un événement dans un hôpital de campagne. Vous recevez un Triage Bandage et devez sauver 15 soldats blessés avant que 6 ne meurent. Plus la blessure est grave, plus le patient meurt vite : soignez d'abord les Critically Injured, puis les Badly Injured, puis les Injured, sans laisser personne attendre trop longtemps. Un seul joueur à la fois peut faire l'événement : si quelqu'un d'autre est dessus, attendez qu'il ait fini.
 
 ## Maîtres
 
@@ -170,7 +170,7 @@ Où tombe le tissu :
 | Perk | Effet |
 |---|---|
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225451"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Working Overtime</a> | Plus de chances de gagner un point dans chaque métier |
-| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un point gratuit par jour dans votre métier le plus bas |
+| <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225469"><img class="wf-wh__icon" src="/wh/inv_misc_book_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dedicated Study</a> | Un point gratuit par jour dans votre métier le plus bas ; avec les cinq métiers à 300, 2 à 4 Elemental Essences au hasard à la place |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1225475"><img class="wf-wh__icon" src="/wh/inv_misc_bandage_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Field Medicine</a> | Recently Bandaged plus court, en monde ouvert seulement |
 
 Les perks sont dans le [calculateur Legacy](/fr/talents/legacy/).

@@ -3,7 +3,7 @@ title: "Shadow Priest in WoW Forever: de gids"
 metaTitle: "WoW Forever Shadow Priest: 14/3/34-build, rotatie en stats"
 description: "De Shadow Priest in WoW Forever: de build 14/3/34 voor level 60, Improved Mind Flay en Vampiric Embrace, de DoT-rotatie, Shadowform, mana, stats en races."
 short: "Shadow Priest"
-updated: 2026-12-02
+updated: 2026-12-06
 lang: nl
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
+> **Update 6 december:** op 7 december geeft Shadow Weaving 3% Shadow-schade per stack, en verhoogt Improved Mind Flay elke volgende tick met 18/25%. De tabellen hieronder volgen zodra de hotfix live is, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 De Shadow Priest in WoW Forever doet Shadow-schade met twee spells die schade over tijd doen, Mind Blast en Mind Flay, en heelt tegelijk de groep met Vampiric Embrace. Mana is zelden een probleem. Beweging wel: de Priest heeft daar bijna geen middelen voor. Deze gids behandelt de build, de rotatie, Shadowform, mana, stats en gear.
 
 | | |

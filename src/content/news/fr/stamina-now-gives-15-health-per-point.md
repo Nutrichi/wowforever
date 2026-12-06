@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pvp"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 6 décembre :** des joueurs pointent ce que le changement a oublié. Les familiers des Hunters et des Warlocks ont gardé leur santé, et Mend Pet, Health Funnel, les soins et la régénération n'ont pas été augmentés. Les personnages sous 20 d'Endurance ne gagnent rien mais prennent quand même des coups plus durs. On ne sait pas encore si Blizzard va corriger cela.
+
 Depuis les hotfixes du 1er décembre, la Stamina donne 15 points de vie par point au lieu de 10 dans World of Warcraft: Forever. Bandages, nourriture et potions de soin rendent 25 % de plus, et les boissons 25 % de mana en plus. En échange, les monstres frappent plus fort.
 
 ## Plus de points de vie pour chaque personnage

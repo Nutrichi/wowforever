@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pvp"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 6 dicembre:** i giocatori indicano cosa la modifica ha lasciato indietro. I famigli di Hunter e Warlock hanno mantenuto la loro salute, mentre Mend Pet, Health Funnel, le cure e la rigenerazione non sono aumentati. I personaggi sotto i 20 di Stamina non guadagnano nulla ma subiscono comunque colpi più forti. Se Blizzard lo cambierà, non si sa ancora.
+
 Dagli hotfix del 1° dicembre la Stamina dà 15 punti salute per punto invece di 10 in World of Warcraft: Forever. Bende, cibo e pozioni di cura curano il 25% in più, e le bevande ridanno il 25% di mana in più. I mostri colpiscono più forte per compensare.
 
 ## Più salute per ogni personaggio

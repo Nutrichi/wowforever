@@ -3,7 +3,7 @@ title: "Survival Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Survival Hunter: level 60 build and melee weaving"
 description: "The Survival Hunter in WoW Forever: the melee and weaving builds for level 60 with Lone Wolf and Strider Kick, the rotation, mana with Resourcefulness, stats and races."
 short: "Survival Hunter"
-updated: 2026-12-03
+updated: 2026-12-06
 lang: en
 faq:
   - q: "Is Survival Hunter good in WoW Forever?"
@@ -13,7 +13,7 @@ faq:
   - q: "What does Strider Kick do?"
     a: "It is a new Survival talent: a kick that deals 100% of your melee weapon damage and gives you 30% movement speed for 3 seconds. It is the tool that makes melee weaving work."
   - q: "Does Survival play with a pet?"
-    a: "The weaving build takes Lone Wolf, so you play without one for 20% more damage. The melee build keeps a pet and adds Summon Hawk. Swap Lone Wolf for a point in Efficiency or Improved Stings if you want to keep your pet, for example while questing."
+    a: "The weaving build takes Lone Wolf, so you play without one for 15% more damage. The melee build keeps a pet and adds Summon Hawk. Swap Lone Wolf for a point in Efficiency or Improved Stings if you want to keep your pet, for example while questing."
   - q: "How does a Survival Hunter keep mana?"
     a: "Resourcefulness makes traps and melee abilities 60% cheaper, and your critical strikes let 50% of your mana regeneration continue while you cast for 30 seconds. Lethal Attacks and Savage Strikes give you more critical strikes, so the effect stays up."
   - q: "Which race is best for a Survival Hunter?"
@@ -26,6 +26,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
+> **Update 6 December:** since the hotfixes of 4 December, Arcane Shot deals about 30% less damage, Hunter's Mark and Trueshot Aura give 90 ranged attack power, Lone Wolf gives 15%, Volley has a 30 second cooldown, Summon Hawk deals about 25% less and Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. This guide follows the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 The Survival Hunter in WoW Forever fights at range and in melee. You weave Raptor Strike, Mongoose Bite and the new Strider Kick into your shots, or you stay in melee the whole fight. New talents make melee attacks and traps much stronger, and Lone Wolf adds damage without a pet. This guide covers the level 60 build, the rotation, melee weaving, mana, stats and races.
 
 | | |
@@ -79,7 +81,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Expose Prey** | 2/2 |
 | **Strider Kick** | 1/1 |
 
-The weaving build mixes melee and ranged attacks and takes Marksmanship instead of Beast Mastery (0/20/31). [Open it in the talent calculator](/talents/hunter/?t=-00530501114-500230230050220151). You weave with a two-handed weapon, so Lacerating Strikes is worth it here: Mongoose Bite hits harder with a big weapon. The melee build skips Lacerating Strikes and Lightning Reflexes and takes Summon Hawk as an extra button.
+The weaving build mixes melee and ranged attacks and takes Marksmanship instead of Beast Mastery (0/20/31). [Open it in the talent calculator](/talents/hunter/?t=-00530501114-500230230050221051). You weave with a two-handed weapon, so Lacerating Strikes is worth it here: Mongoose Bite hits harder with a big weapon. The melee build skips Lacerating Strikes and Lightning Reflexes and takes Summon Hawk as an extra button. Since 6 December the weaving build skips Strider Kick for a point in Survivalist's Discipline: Strider Kick now shares its cooldown with Aimed Shot and Multi-Shot.
 
 ### Leveling build, 31/20/0
 
@@ -106,7 +108,7 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | **Lacerating Strikes** | Mongoose Bite also makes the target bleed for 40% of its damage over 21 seconds |
 | **Lethal Attacks** | 5% more critical strike chance with all attacks |
 | **Careful Aim** | Attack power equal to 100% of your Intellect |
-| **Lone Wolf** | 20% more damage with all attacks while you have no active pet |
+| **Lone Wolf** | 15% more damage with all attacks while you have no active pet |
 
 ## Rotation
 

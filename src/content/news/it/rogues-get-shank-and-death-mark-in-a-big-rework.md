@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Aggiornamento del 6 dicembre:** il 7 dicembre tutte le specializzazioni del Rogue guadagnano danni, Boot Knife rende più economica la prossima mossa finale e il limite di Death Mark sale del 50%, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
+
 Il Rogue è la classe che cambia di più nelle note di sviluppo pubblicate da Blizzard il 2 novembre. Ogni Rogue riceve Shank, un colpo economico con la mano secondaria che restituisce Energy. Subtlety finisce con Death Mark, una mossa finale che accumula i tuoi danni e li rilascia più tardi. E una nuova passiva, Poised, rende più economico il primo colpo dopo una pausa, per Rogue e per Druid.
 
 ## Due nuove abilità

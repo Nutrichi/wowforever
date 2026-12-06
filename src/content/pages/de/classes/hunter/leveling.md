@@ -12,7 +12,7 @@ faq:
   - q: "Wann bekommt ein Hunter einen Begleiter?"
     a: "Auf Level 10, mit der Klassenquest Taming the Beast. Sie lehrt Tame Beast und Beast Training, und auf demselben Level kommt dein erster Talentpunkt."
   - q: "Nehme ich Lone Wolf beim Leveln?"
-    a: "Nein. Lone Wolf gibt 20 % mehr Schaden ohne Begleiter, aber gerade der Begleiter macht das Leveln als Hunter flüssig: Er hält die Bedrohung und Monster von dir fern."
+    a: "Nein. Lone Wolf gibt 15 % mehr Schaden ohne Begleiter, aber gerade der Begleiter macht das Leveln als Hunter flüssig: Er hält die Bedrohung und Monster von dir fern."
   - q: "Was ist neu für Hunter in WoW Forever?"
     a: "Summon Hawk in Beast Mastery, Lone Wolf, Careful Aim, Rapid Killing und Rapid Recuperation in Marksmanship, und Strider Kick, Expose Prey, Predator's Edge und Lacerating Strikes in Survival. Aimed Shot lernst du jetzt auf Level 20 beim Lehrer. Begleiter bekommen auch die Buffs vom Camping."
   - q: "Welche Berufe passen zu einem Hunter?"
