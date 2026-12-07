@@ -1,6 +1,6 @@
 ---
 title: "BMAH: la Black Market Auction House en WoW Forever"
-metaTitle: "BMAH en WoW Forever: ubicación, agentes, objetos y bonificaciones de set"
+metaTitle: "BMAH en WoW Forever: ubicación, agentes, objetos y bonos de set"
 description: "Dónde está la Black Market Auction House de WoW Forever, quién vende qué, los objetos encontrados en la beta y en qué se diferencia el Dungeon Set 1 de Classic."
 short: "BMAH"
 updated: 2026-12-07
