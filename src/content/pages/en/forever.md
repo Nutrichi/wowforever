@@ -3,7 +3,7 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: launch, raids, roadmap, Skyborne and editions"
 description: "Everything Blizzard has announced about World of Warcraft: Forever: the dates, the roadmap, the new zones, dungeons and raids, the Skyborne, the Legacy system and the editions."
 short: "WoW Forever"
-updated: 2026-11-14
+updated: 2026-12-07
 lang: en
 faq:
   - q: "What is World of Warcraft: Forever?"
@@ -289,7 +289,7 @@ Racials were redesigned as well. Every race now has four racials and the resista
 
 ### New systems
 
-- **Optional transmog.** Transmog exists, but every player chooses whether to see it. With the option off, everyone shows their real gear.
+- **Optional transmog.** Transmog exists, but every player chooses whether to see it. With the option off, everyone shows their real gear. Uncommon and Rare items that bind on pickup unlock their look for the whole group, whoever wins the roll; Epics only for the player who gets them. You can only use looks of items your level allows, and only of the same armor type: leather shows as leather.
 - **HD or SD graphics.** Characters, models and the world can switch between the original look and updated visuals, with better lighting, fog and water.
 - **Layers with familiar faces.** How many players fit on a layer is set per zone. Layering also tries to put players with the people they grouped with, their guild and their friends list, says Josh Greenfield. On the beta, leaving a group also moves the group leader to another layer, and bordering zones can sit on different layers ([more](/news/leaving-a-group-moves-the-leader-to-a-new-layer/)).
 - **Recent Allies.** A pane next to the Friends List saves every player a character grouped with, with level, class, place and activity, and invites them again in one click. Favourites can be pinned to the top ([more](/news/recent-allies-remembers-every-player-from-a-group/)).

@@ -3,7 +3,7 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: launch, raids, roadmap, Skyborne en edities"
 description: "Alles wat Blizzard heeft aangekondigd over World of Warcraft: Forever: de datums, de roadmap, de nieuwe zones, dungeons en raids, de Skyborne, het Legacy-systeem en de edities."
 short: "WoW Forever"
-updated: 2026-11-14
+updated: 2026-12-07
 lang: nl
 manual: true
 faq:
@@ -290,7 +290,7 @@ Ook de racials zijn herwerkt. Elk ras heeft nu vier racials en de resistance-rac
 
 ### Nieuwe systemen
 
-- **Optionele transmog.** Transmog bestaat, maar elke speler kiest of hij het ziet. Met de optie uit toont iedereen zijn echte gear.
+- **Optionele transmog.** Transmog bestaat, maar elke speler kiest of hij het ziet. Met de optie uit toont iedereen zijn echte gear. Uncommon en Rare items die binden bij oppakken ontgrendelen hun uiterlijk voor de hele groep, wie de roll ook wint; Epics alleen voor de speler die ze krijgt. Je gebruikt alleen het uiterlijk van items die je level toelaat, en alleen van hetzelfde type armor: leather blijft leather.
 - **HD- of SD-graphics.** Personages, modellen en de wereld wisselen tussen de originele look en vernieuwde beelden, met beter licht, betere mist en beter water.
 - **Layers met bekende gezichten.** Hoeveel spelers er op een layer passen, ligt per zone vast. Layering probeert spelers ook bij de mensen te zetten met wie ze groepten, hun guild en hun vriendenlijst, zegt Josh Greenfield. Op de beta gaat bij het verlaten van een groep ook de groepsleider naar een andere layer, en aangrenzende zones kunnen op verschillende layers liggen ([meer](/nl/news/leaving-a-group-moves-the-leader-to-a-new-layer/)).
 - **Recent Allies.** Een venster naast de Friends List bewaart elke speler met wie een personage in een groep zat, met level, class, plaats en activiteit, en nodigt hem met één klik opnieuw uit. Wie vaak terugkomt, is bovenaan vast te pinnen ([meer](/nl/news/recent-allies-remembers-every-player-from-a-group/)).

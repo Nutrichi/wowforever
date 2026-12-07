@@ -43,8 +43,82 @@ export function identity(): string | null {
  */
 const MAX_LIST = 7000; // tekens van de gecodeerde lijst per verzoek
 
-export async function likeCounts(postIds: string[]): Promise<Record<string, number>> {
+/*
+ * Log Ingestion (Nutri, 7 december 2026): Supabase bewaart de volledige URL in
+ * elke logregel, en de homepage en de nieuwslijst stuurden honderden slugs
+ * mee (tot 7.000 tekens per verzoek). Vanaf ALL_FROM posts komen daarom alle
+ * tellingen in één verzoek met een korte URL, en die blijven CACHE_MS in de
+ * browser: een volgende pagina binnen die tijd stuurt geen verzoek meer.
+ */
+const ALL_FROM = 20;
+const CACHE_KEY = 'wf-like-counts';
+const CACHE_MS = 10 * 60 * 1000;
+
+type CountMap = Record<string, number>;
+
+function readCache(): CountMap | null {
+  try {
+    const raw = localStorage.getItem(CACHE_KEY);
+    if (!raw) return null;
+    const { t, c } = JSON.parse(raw) as { t: number; c: CountMap };
+    return Date.now() - t < CACHE_MS ? c : null;
+  } catch (error) {
+    return null;
+  }
+}
+
+function writeCache(counts: CountMap) {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), c: counts }));
+  } catch (error) {
+    // Geen opslag: dan gewoon zonder cache.
+  }
+}
+
+/** Na een eigen like: het getal in de cache bijwerken, zodat het niet terugspringt. */
+function updateCache(postId: string, count: number) {
+  try {
+    const raw = localStorage.getItem(CACHE_KEY);
+    if (!raw) return;
+    const data = JSON.parse(raw) as { t: number; c: CountMap };
+    data.c[postId] = count;
+    localStorage.setItem(CACHE_KEY, JSON.stringify(data));
+  } catch (error) {
+    // Niets aan te doen.
+  }
+}
+
+const pick = (counts: CountMap, ids: string[]): CountMap =>
+  Object.fromEntries(ids.filter((id) => id in counts).map((id) => [id, counts[id]]));
+
+export async function likeCounts(postIds: string[]): Promise<CountMap> {
   if (!supabaseEnabled || postIds.length === 0) return {};
+
+  // Staat alles al in een verse cache, dan geen verzoek.
+  const cached = readCache();
+  if (cached && postIds.every((id) => id in cached)) return pick(cached, postIds);
+
+  // De sleutel in de URL en geen eigen headers: dan is het een "simple
+  // request" en stuurt de browser geen OPTIONS vooraf. Dat halveert de
+  // logregels in Supabase (Nutri, 16 november 2026, Log Ingestion 1,77 van
+  // 1 GB). De publishable key staat toch al in de broncode van de pagina.
+  const key = `apikey=${encodeURIComponent(supabaseKey)}`;
+
+  if (postIds.length >= ALL_FROM) {
+    try {
+      const response = await fetch(`${supabaseUrl}/rest/v1/post_stats?select=post_id,like_count&${key}`);
+      if (!response.ok) return {};
+      const rows = (await response.json()) as { post_id: string; like_count: number }[];
+      const all: CountMap = Object.fromEntries(rows.map((row) => [row.post_id, row.like_count]));
+      // Een post zonder rij heeft nog geen likes. Zit het antwoord tegen de
+      // limiet van PostgREST (standaard 1.000 rijen), dan klopt dat niet meer.
+      if (rows.length < 1000) postIds.forEach((id) => { if (!(id in all)) all[id] = 0; });
+      writeCache(all);
+      return pick(all, postIds);
+    } catch (error) {
+      return {};
+    }
+  }
 
   // PostgREST wil de lijst tussen haakjes; elk item tussen aanhalingstekens.
   const lists: string[] = [];
@@ -61,12 +135,8 @@ export async function likeCounts(postIds: string[]): Promise<Record<string, numb
   }
   if (current) lists.push(current);
 
-  // De sleutel in de URL en geen eigen headers: dan is het een "simple
-  // request" en stuurt de browser geen OPTIONS vooraf. Dat halveert de
-  // logregels in Supabase (Nutri, 16 november 2026, Log Ingestion 1,77 van
-  // 1 GB). De publishable key staat toch al in de broncode van de pagina.
   const parts = await Promise.all(lists.map(async (list) => {
-    const url = `${supabaseUrl}/rest/v1/post_stats?select=post_id,like_count&post_id=in.(${list})&apikey=${encodeURIComponent(supabaseKey)}`;
+    const url = `${supabaseUrl}/rest/v1/post_stats?select=post_id,like_count&post_id=in.(${list})&${key}`;
     try {
       const response = await fetch(url);
       if (!response.ok) return [];
@@ -95,7 +165,9 @@ export async function addLike(postId: string): Promise<number | null> {
     });
     if (!response.ok) return null;
     const count = await response.json();
-    return typeof count === 'number' ? count : null;
+    if (typeof count !== 'number') return null;
+    updateCache(postId, count);
+    return count;
   } catch (error) {
     return null;
   }

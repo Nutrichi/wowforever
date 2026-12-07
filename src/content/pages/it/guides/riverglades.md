@@ -3,7 +3,7 @@ title: "Le Riverglades in WoW Forever: guida alla zona"
 metaTitle: "Guida alle Riverglades di WoW Forever: arrivo, missioni, arena"
 description: "Le Riverglades in WoW Forever: come arrivarci a piedi o in nave, Farholde Keep, Rog'mar e Powderfuse Port, punti di volo, missioni, il Bloodmaster's Ring e Krol'dok Stronghold."
 short: "Le Riverglades"
-updated: 2026-11-27
+updated: 2026-12-07
 lang: it
 manual: true
 faq:
@@ -31,7 +31,7 @@ Le Riverglades sono una nuova zona di WoW Forever, sulla costa est dei Regni Ori
 |---|---|
 | Livelli | Circa da 36 a 44, meglio dal 40 |
 | Confina con | Redridge Mountains, Burning Steppes, Badlands |
-| Alleanza | Farholde Keep, Brotherhood of the Horse |
+| Alleanza | Farholde Keep, [Brotherhood of the Horse](/it/reputations/brotherhood-of-the-horse/) |
 | Orda | Rog'mar, Bolder'ok Clan |
 | Neutrale | Powderfuse Port, una città goblin |
 | Spedizione | [Krol'dok Stronghold](/it/guides/dungeons/kroldok-stronghold/), livelli da 40 a 45 |

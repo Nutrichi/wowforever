@@ -3,7 +3,7 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: lancio, raid, roadmap, Skyborne ed edizioni"
 description: "Tutto ciò che Blizzard ha annunciato su World of Warcraft: Forever: le date, la roadmap, le nuove zone, i dungeon e le incursioni, gli Skyborne, il sistema Legacy e le edizioni."
 short: "WoW Forever"
-updated: 2026-11-14
+updated: 2026-12-07
 lang: it
 manual: true
 faq:
@@ -290,7 +290,7 @@ Anche i racials sono stati ripensati. Ogni razza ha ora quattro racials e i raci
 
 ### Nuovi sistemi
 
-- **Trasmogrificazione facoltativa.** Esiste, ma ogni giocatore sceglie se vederla. Con l’opzione disattivata, tutti mostrano il loro vero equipaggiamento.
+- **Trasmogrificazione facoltativa.** Esiste, ma ogni giocatore sceglie se vederla. Con l’opzione disattivata, tutti mostrano il loro vero equipaggiamento. Gli oggetti Uncommon e Rare che si vincolano alla raccolta sbloccano il loro aspetto per tutto il gruppo, chiunque vinca il tiro; gli Epic solo per chi li ottiene. Puoi usare solo l’aspetto di oggetti che il tuo livello consente, e dello stesso tipo di armatura: il cuoio resta cuoio.
 - **Grafica HD o SD.** Personaggi, modelli e mondo passano dall’aspetto originale a una grafica rinnovata, con luci, nebbia e acqua migliori.
 - **Layer con volti noti.** Quanti giocatori stanno in un layer si decide zona per zona. Il layering prova anche a mettere i giocatori con le persone con cui hanno fatto gruppo, la gilda e la lista amici, dice Josh Greenfield. Sulla beta, lasciare un gruppo sposta anche il leader su un altro layer, e zone confinanti possono stare su layer diversi ([altro](/it/news/leaving-a-group-moves-the-leader-to-a-new-layer/)).
 - **Recent Allies.** Una finestra accanto alla Friends List salva ogni giocatore con cui un personaggio ha fatto gruppo, con livello, classe, luogo e attività, e lo reinvita con un clic. I compagni abituali si possono fissare in cima ([altro](/it/news/recent-allies-remembers-every-player-from-a-group/)).

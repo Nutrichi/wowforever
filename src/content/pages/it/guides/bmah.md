@@ -3,7 +3,7 @@ title: "BMAH: la Black Market Auction House in WoW Forever"
 metaTitle: "BMAH in WoW Forever: posizione, agenti, oggetti e bonus dei set"
 description: "Dove si trova la Black Market Auction House di WoW Forever, chi vende cosa, gli oggetti trovati sulla beta e in cosa il Dungeon Set 1 differisce da Classic."
 short: "BMAH"
-updated: 2026-11-30
+updated: 2026-12-07
 lang: it
 manual: true
 faq:
@@ -16,8 +16,10 @@ faq:
   - q: "Il Dungeon Set 1 è uguale a Classic?"
     a: "No. In Forever ogni pezzo ha una propria spell power, i bonus dei set si fermano a sei pezzi invece di otto e il bonus di +200 Armor sparisce."
   - q: "Si fanno offerte come sul Black Market di retail?"
-    a: "Non si sa ancora. Per ora si sa solo che l'equipaggiamento costa 100 oro o più."
+    a: "Sì. Si offre almeno il 5% in più dell’offerta attuale. Un’offerta negli ultimi 30 minuti allunga un po’ l’asta, così nessuno vince all’ultimo secondo. Se vinci, l’oggetto arriva per posta; se qualcuno ti supera, l’oro torna subito per posta."
 sources:
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/guide/black-market-auction-house-overview-guide"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
@@ -45,9 +47,19 @@ The Riverglades si trovano a nord di Redridge Mountains. Una biforcazione di Red
 | PNG | Cosa vendono |
 |---|---|
 | [Madam Swyndle](https://www.wowhead.com/forever/npc=263326) | Il Black Market vero e proprio: equipaggiamento, mascotte e oggetti da collezione |
-| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Materiali da artigianato e altre merci |
+| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Materiali Scarce e gli oggetti più rari delle professioni di raccolta, più [Gift of Galloping](https://www.wowhead.com/forever/item=271871) per 150 oro |
 
 Sono due goblin di livello 60 con il titolo Agent of the Black Market. Forever ha "ancora più agenti" del Black Market, ma non si sa dove si trovano gli altri.
+
+## Come funzionano le offerte
+
+- Madam Swyndle mette in vendita ogni giorno una nuova selezione a caso. I giocatori non possono mettere in vendita nulla.
+- L’offerta iniziale dipende dall’oggetto; i più economici partono da 100 oro.
+- Ogni offerta supera quella attuale di almeno il 5%. Un’offerta quando il tempo rimasto è Short (meno di 30 minuti) aggiunge un po’ di tempo, così nessuno vince all’ultimo secondo.
+- Come alla normale casa d’aste, l’oggetto arriva per posta se vinci, e l’oro torna subito per posta se qualcuno ti supera.
+- Mister Graphed vende a prezzo fisso, e i suoi prezzi sono molto alti: compra da lui solo se non c’è altro modo. Il suo [Gift of Galloping](https://www.wowhead.com/forever/item=271871) aumenta per un po’ la velocità della cavalcatura e si somma agli altri bonus.
+
+Visti in vendita anche dal lancio: [Breastplate of Valor](https://www.wowhead.com/forever/item=16730), [Lightforge Spaulders](https://www.wowhead.com/forever/item=16729), [Tiny Bronze Whelpling](https://www.wowhead.com/forever/item=268502), [White Tiger Cub](https://www.wowhead.com/forever/item=23712), [Perpetual Purple Firework](https://www.wowhead.com/forever/item=23714). L’offerta cambia ogni giorno, quindi un oggetto già visto potrebbe non tornare.
 
 ## Equipaggiamento: il Dungeon Set 1
 
@@ -112,10 +124,7 @@ Secondo i giocatori, il talento Legacy Bartering funziona anche al Mercato Nero:
 
 ## Cosa non si sa ancora
 
-- Se i giocatori fanno offerte come sul Black Market di retail o pagano un prezzo fisso.
-- Ogni quanto cambia l'assortimento e se compaiono altri pezzi del Dungeon Set 1 o cavalcature.
 - Dove si trovano gli altri agenti del Black Market.
-- Cosa vende esattamente Mister Graphed.
-- Se i prezzi reggeranno al lancio del 4 novembre.
+- Se compaiono anche cavalcature.
 
 La notizia sul Black Market è nel post [Il Black Market vende il Dungeon Set 1 da 100 oro](/it/news/black-market-sells-dungeon-set-1-from-100-gold/).

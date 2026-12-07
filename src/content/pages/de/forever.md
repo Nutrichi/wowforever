@@ -3,7 +3,7 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: Start, Raids, Roadmap, Skyborne und Editionen"
 description: "Alles, was Blizzard zu World of Warcraft: Forever angekündigt hat: die Termine, die Roadmap, die neuen Zonen, Dungeons und Raids, die Skyborne, das Legacy-System und die Editionen."
 short: "WoW Forever"
-updated: 2026-11-14
+updated: 2026-12-07
 lang: de
 manual: true
 faq:
@@ -290,7 +290,7 @@ Auch die Racials wurden neu gestaltet. Jedes Volk hat jetzt vier Racials, und di
 
 ### Neue Systeme
 
-- **Optionales Transmog.** Transmog gibt es, aber jeder Spieler entscheidet, ob er es sieht. Ist die Option aus, zeigt jeder seine echte Ausrüstung.
+- **Optionales Transmog.** Transmog gibt es, aber jeder Spieler entscheidet, ob er es sieht. Ist die Option aus, zeigt jeder seine echte Ausrüstung. Uncommon- und Rare-Gegenstände, die beim Aufheben gebunden werden, schalten ihr Aussehen für die ganze Gruppe frei, egal wer den Wurf gewinnt; Epics nur für den, der sie bekommt. Du nutzt nur das Aussehen von Gegenständen, die dein Level erlaubt, und nur vom selben Rüstungstyp: Leder bleibt Leder.
 - **HD- oder SD-Grafik.** Charaktere, Modelle und die Welt wechseln zwischen dem ursprünglichen Look und erneuerter Grafik, mit besserem Licht, Nebel und Wasser.
 - **Layer mit bekannten Gesichtern.** Wie viele Spieler auf einen Layer passen, ist pro Zone festgelegt. Layering versucht außerdem, Spieler zu den Leuten zu bringen, mit denen sie in einer Gruppe waren, zu ihrer Gilde und ihrer Freundesliste, sagt Josh Greenfield. Auf der Beta wechselt beim Verlassen einer Gruppe auch der Gruppenleiter den Layer, und benachbarte Zonen können auf verschiedenen Layern liegen ([mehr](/de/news/leaving-a-group-moves-the-leader-to-a-new-layer/)).
 - **Recent Allies.** Ein Fenster neben der Friends List speichert jeden Spieler, mit dem ein Charakter in einer Gruppe war, mit Level, Klasse, Ort und Aktivität, und lädt ihn mit einem Klick wieder ein. Häufige Mitspieler lassen sich oben anheften ([mehr](/de/news/recent-allies-remembers-every-player-from-a-group/)).

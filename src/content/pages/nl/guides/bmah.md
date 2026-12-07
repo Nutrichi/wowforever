@@ -3,7 +3,7 @@ title: "BMAH: het Black Market Auction House in WoW Forever"
 metaTitle: "BMAH in WoW Forever: locatie, agenten, items en setbonussen"
 description: "Waar het Black Market Auction House van WoW Forever staat, wie wat verkoopt, de items die op de beta gevonden zijn, en hoe Dungeon Set 1 verschilt van Classic."
 short: "BMAH"
-updated: 2026-11-30
+updated: 2026-12-07
 lang: nl
 manual: true
 faq:
@@ -16,8 +16,10 @@ faq:
   - q: "Is Dungeon Set 1 hetzelfde als in Classic?"
     a: "Nee. In Forever heeft elk stuk eigen spell power, de setbonussen stoppen bij zes stukken in plaats van acht, en de bonus van +200 Armor is weg."
   - q: "Bied je op items zoals op de Black Market van retail?"
-    a: "Dat is nog niet bekend. Tot nu toe is alleen bekend dat het gear 100 goud of meer kost."
+    a: "Ja. Je biedt minstens 5% boven het huidige bod. Een bod in de laatste 30 minuten verlengt de veiling een beetje, zodat niemand op de valreep wint. Win je, dan komt het item met de post; word je overboden, dan krijg je je goud meteen terug met de post."
 sources:
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/guide/black-market-auction-house-overview-guide"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
@@ -45,9 +47,19 @@ The Riverglades liggen ten noorden van Redridge Mountains. Een splitsing in Redr
 | NPC | Wat ze verkopen |
 |---|---|
 | [Madam Swyndle](https://www.wowhead.com/forever/npc=263326) | De Black Market zelf: gear, pets en verzamelobjecten |
-| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Crafting reagents en andere spullen |
+| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Scarce materials en de zeldzaamste items van de verzamelberoepen, plus [Gift of Galloping](https://www.wowhead.com/forever/item=271871) voor 150 goud |
 
 Beiden zijn goblins van level 60 met de titel Agent of the Black Market. Forever heeft "nog meer agenten" van de Black Market, maar waar de andere staan, is niet bekend.
+
+## Zo werkt het bieden
+
+- Madam Swyndle zet elke dag een nieuwe willekeurige selectie te koop. Spelers kunnen zelf niets aanbieden.
+- Het startbod hangt af van het item; de goedkoopste beginnen op 100 goud.
+- Elk bod ligt minstens 5% boven het huidige bod. Een bod als de resterende tijd op Short staat (minder dan 30 minuten) voegt wat tijd toe, zodat niemand in de laatste seconde wint.
+- Net als bij het gewone Auction House komt het item met de post als je wint, en krijg je je goud meteen terug met de post als iemand je overbiedt.
+- Mister Graphed verkoopt tegen vaste prijzen, en die zijn erg hoog: koop alleen bij hem als het niet anders kan. Zijn [Gift of Galloping](https://www.wowhead.com/forever/item=271871) maakt je mount een tijdje sneller en telt op bij andere bonussen.
+
+Sinds de launch ook te koop gezien: [Breastplate of Valor](https://www.wowhead.com/forever/item=16730), [Lightforge Spaulders](https://www.wowhead.com/forever/item=16729), [Tiny Bronze Whelpling](https://www.wowhead.com/forever/item=268502), [White Tiger Cub](https://www.wowhead.com/forever/item=23712), [Perpetual Purple Firework](https://www.wowhead.com/forever/item=23714). Het aanbod wisselt elke dag, dus een item dat er ooit was, komt misschien niet terug.
 
 ## Gear: Dungeon Set 1
 
@@ -112,10 +124,7 @@ Volgens spelers werkt het Legacy-talent Bartering ook in de Black Market: 5% kor
 
 ## Wat nog niet bekend is
 
-- Of spelers op items bieden zoals op de Black Market van retail, of een vaste prijs betalen.
-- Hoe vaak het aanbod wisselt, en of er andere stukken van Dungeon Set 1 of mounts opduiken.
 - Waar de andere agenten van de Black Market staan.
-- Wat Mister Graphed precies verkoopt.
-- Of de prijzen blijven bij de launch op 4 november.
+- Of er ook mounts opduiken.
 
 Het nieuws over de Black Market staat in de post [De Black Market verkoopt Dungeon Set 1 vanaf 100 goud](/nl/news/black-market-sells-dungeon-set-1-from-100-gold/).

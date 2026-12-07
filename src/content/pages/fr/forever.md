@@ -3,7 +3,7 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever : lancement, raids, feuille de route, Skyborne et éditions"
 description: "Tout ce que Blizzard a annoncé sur World of Warcraft: Forever : les dates, la feuille de route, les nouvelles zones, donjons et raids, les Skyborne, le système Legacy et les éditions."
 short: "WoW Forever"
-updated: 2026-11-14
+updated: 2026-12-07
 lang: fr
 manual: true
 faq:
@@ -290,7 +290,7 @@ Les racials ont aussi été revus. Chaque race a désormais quatre racials et le
 
 ### Nouveaux systèmes
 
-- **Transmogrification facultative.** Elle existe, mais chaque joueur choisit de la voir. Option désactivée, chacun montre son véritable équipement.
+- **Transmogrification facultative.** Elle existe, mais chaque joueur choisit de la voir. Option désactivée, chacun montre son véritable équipement. Les objets Uncommon et Rare liés quand ramassés débloquent leur apparence pour tout le groupe, quel que soit le gagnant du jet ; les Epics seulement pour le joueur qui les obtient. On n’utilise que l’apparence d’objets permis par son niveau, et du même type d’armure : le cuir reste du cuir.
 - **Graphismes HD ou SD.** Personnages, modèles et monde passent du style d’origine à des visuels modernisés, avec un meilleur éclairage, un meilleur brouillard et une meilleure eau.
 - **Des layers avec des visages familiers.** Le nombre de joueurs par layer est fixé zone par zone. Le layering essaie aussi de placer les joueurs avec les gens avec qui ils ont groupé, leur guilde et leur liste d’amis, dit Josh Greenfield. Sur la bêta, quitter un groupe envoie aussi le chef de groupe sur un autre layer, et des zones voisines peuvent avoir des layers différents ([plus](/fr/news/leaving-a-group-moves-the-leader-to-a-new-layer/)).
 - **Recent Allies.** Une fenêtre à côté de la Friends List garde chaque joueur avec qui un personnage a groupé, avec niveau, classe, lieu et activité, et le réinvite en un clic. Les habitués peuvent être épinglés en haut ([plus](/fr/news/recent-allies-remembers-every-player-from-a-group/)).

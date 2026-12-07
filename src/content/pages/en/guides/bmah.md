@@ -3,7 +3,7 @@ title: "BMAH: the Black Market Auction House in WoW Forever"
 metaTitle: "BMAH in WoW Forever: location, agents, items and set bonuses"
 description: "Where the Black Market Auction House of WoW Forever is, who sells what, the items found on the beta, and how Dungeon Set 1 differs from Classic."
 short: "BMAH"
-updated: 2026-11-30
+updated: 2026-12-07
 lang: en
 faq:
   - q: "Where is the Black Market Auction House in WoW Forever?"
@@ -15,8 +15,10 @@ faq:
   - q: "Is Dungeon Set 1 the same as in Classic?"
     a: "No. In Forever every piece has spell power of its own, the set bonuses stop at six pieces instead of eight, and the +200 Armor bonus is gone."
   - q: "Do you bid on items like on the retail Black Market?"
-    a: "That is not known yet. So far it is only known that the gear goes for 100 gold or more."
+    a: "Yes. You bid at least 5% above the current bid. A bid in the last 30 minutes extends the auction a little, so nobody can snipe it. The item comes by mail if you win; if someone outbids you, your gold comes back by mail at once."
 sources:
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/guide/black-market-auction-house-overview-guide"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
@@ -44,9 +46,19 @@ The Riverglades lie north of Redridge Mountains. A fork in Redridge that used to
 | NPC | What they sell |
 |---|---|
 | [Madam Swyndle](https://www.wowhead.com/forever/npc=263326) | The Black Market itself: gear, pets and collectibles |
-| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Crafting reagents and other goods |
+| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Scarce materials and the rarest items of the gathering professions, plus [Gift of Galloping](https://www.wowhead.com/forever/item=271871) for 150 gold |
 
 Both are level 60 goblins with the title Agent of the Black Market. Forever has "even more agents" of the Black Market, but where the others stand is not known.
+
+## How bidding works
+
+- Madam Swyndle puts a new random selection up every day. Players cannot list anything themselves.
+- Starting bids depend on the item; the cheapest start at 100 gold.
+- Every bid is at least 5% above the current bid. A bid while the time left is Short (under 30 minutes) adds a little time, so nobody wins in the last second.
+- As at the normal Auction House, the item comes by mail if you win, and your gold comes back by mail at once if someone outbids you.
+- Mister Graphed sells at fixed prices, and they are very high: buy from him only if there is no other way. His [Gift of Galloping](https://www.wowhead.com/forever/item=271871) raises mount speed for a while and stacks with other bonuses.
+
+Also seen on sale since the launch: [Breastplate of Valor](https://www.wowhead.com/forever/item=16730), [Lightforge Spaulders](https://www.wowhead.com/forever/item=16729), [Tiny Bronze Whelpling](https://www.wowhead.com/forever/item=268502), [White Tiger Cub](https://www.wowhead.com/forever/item=23712), [Perpetual Purple Firework](https://www.wowhead.com/forever/item=23714). The stock changes every day, so an item that was there once may not come back.
 
 ## Gear: Dungeon Set 1
 
@@ -111,10 +123,7 @@ Players report that the Legacy talent Bartering also works at the Black Market: 
 
 ## What is not known yet
 
-- Whether players bid on items as on the retail Black Market, or pay a fixed price.
-- How often the stock changes, and whether other Dungeon Set 1 pieces or mounts show up.
 - Where the other agents of the Black Market stand.
-- What Mister Graphed sells exactly.
-- Whether the prices hold at launch on 4 November.
+- Whether mounts show up as well.
 
 The news about the Black Market is in the post [The Black Market sells Dungeon Set 1 for 100 gold or more](/news/black-market-sells-dungeon-set-1-from-100-gold/).

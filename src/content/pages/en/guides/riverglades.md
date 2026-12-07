@@ -3,7 +3,7 @@ title: "The Riverglades zone guide for WoW Forever"
 metaTitle: "WoW Forever Riverglades guide: how to get there, quests, ring"
 description: "The Riverglades in WoW Forever: how to get there on foot or by boat, Farholde Keep, Rog'mar and Powderfuse Port, flight paths, quests, the Bloodmaster's Ring and Krol'dok Stronghold."
 short: "The Riverglades"
-updated: 2026-11-27
+updated: 2026-12-07
 lang: en
 faq:
   - q: "How do you get to the Riverglades in WoW Forever?"
@@ -30,7 +30,7 @@ The Riverglades is a new zone in WoW Forever, on the east coast of the Eastern K
 |---|---|
 | Levels | About 36 to 44, best from 40 |
 | Borders | Redridge Mountains, Burning Steppes, Badlands |
-| Alliance | Farholde Keep, Brotherhood of the Horse |
+| Alliance | Farholde Keep, [Brotherhood of the Horse](/reputations/brotherhood-of-the-horse/) |
 | Horde | Rog'mar, Bolder'ok Clan |
 | Neutral | Powderfuse Port, a goblin town |
 | Dungeon | [Krol'dok Stronghold](/guides/dungeons/kroldok-stronghold/), level 40 to 45 |

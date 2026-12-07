@@ -3,7 +3,7 @@ title: "BMAH: das Black Market Auction House in WoW Forever"
 metaTitle: "BMAH in WoW Forever: Ort, Agenten, Gegenstände und Setboni"
 description: "Wo das Black Market Auction House von WoW Forever steht, wer was verkauft, die in der Beta gefundenen Gegenstände und wie sich Dungeon Set 1 von Classic unterscheidet."
 short: "BMAH"
-updated: 2026-11-30
+updated: 2026-12-07
 lang: de
 manual: true
 faq:
@@ -16,8 +16,10 @@ faq:
   - q: "Ist Dungeon Set 1 dasselbe wie in Classic?"
     a: "Nein. In Forever hat jedes Teil eigene Spell Power, die Setboni enden bei sechs statt acht Teilen, und der Bonus von +200 Armor fällt weg."
   - q: "Bietet man wie auf dem Black Market von Retail?"
-    a: "Das ist noch nicht bekannt. Bisher ist nur bekannt, dass die Ausrüstung 100 Gold oder mehr kostet."
+    a: "Ja. Man bietet mindestens 5 % über dem aktuellen Gebot. Ein Gebot in den letzten 30 Minuten verlängert die Auktion etwas, damit niemand in letzter Sekunde gewinnt. Wer gewinnt, bekommt den Gegenstand per Post; wer überboten wird, bekommt sein Gold sofort per Post zurück."
 sources:
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/guide/black-market-auction-house-overview-guide"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
@@ -45,9 +47,19 @@ The Riverglades liegen nördlich von Redridge Mountains. Eine Abzweigung in Redr
 | NPC | Was sie verkaufen |
 |---|---|
 | [Madam Swyndle](https://www.wowhead.com/forever/npc=263326) | Den Black Market selbst: Ausrüstung, Haustiere und Sammelobjekte |
-| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Handwerksmaterialien und andere Waren |
+| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Scarce-Materialien und die seltensten Gegenstände der Sammelberufe, dazu [Gift of Galloping](https://www.wowhead.com/forever/item=271871) für 150 Gold |
 
 Beide sind Goblins auf Level 60 mit dem Titel Agent of the Black Market. Forever hat "noch mehr Agenten" des Black Market, aber wo die anderen stehen, ist nicht bekannt.
+
+## So funktioniert das Bieten
+
+- Madam Swyndle stellt jeden Tag eine neue zufällige Auswahl ein. Spieler können selbst nichts einstellen.
+- Das Startgebot hängt vom Gegenstand ab; die günstigsten starten bei 100 Gold.
+- Jedes Gebot liegt mindestens 5 % über dem aktuellen. Ein Gebot bei der Restzeit Short (unter 30 Minuten) verlängert etwas, damit niemand in letzter Sekunde gewinnt.
+- Wie im normalen Auktionshaus kommt der Gegenstand per Post, wenn du gewinnst, und dein Gold sofort per Post zurück, wenn dich jemand überbietet.
+- Mister Graphed verkauft zu festen Preisen, und die sind sehr hoch: Kauf bei ihm nur, wenn es nicht anders geht. Sein [Gift of Galloping](https://www.wowhead.com/forever/item=271871) macht dein Reittier eine Weile schneller und stapelt mit anderen Boni.
+
+Seit dem Launch ebenfalls im Angebot gesehen: [Breastplate of Valor](https://www.wowhead.com/forever/item=16730), [Lightforge Spaulders](https://www.wowhead.com/forever/item=16729), [Tiny Bronze Whelpling](https://www.wowhead.com/forever/item=268502), [White Tiger Cub](https://www.wowhead.com/forever/item=23712), [Perpetual Purple Firework](https://www.wowhead.com/forever/item=23714). Das Angebot wechselt jeden Tag, ein Gegenstand von früher kommt also vielleicht nicht wieder.
 
 ## Ausrüstung: Dungeon Set 1
 
@@ -112,10 +124,7 @@ Laut Spielern wirkt das Legacy-Talent Bartering auch auf dem Schwarzmarkt: 5 % R
 
 ## Was noch nicht bekannt ist
 
-- Ob Spieler wie auf dem Black Market von Retail bieten oder einen festen Preis zahlen.
-- Wie oft das Angebot wechselt und ob andere Teile von Dungeon Set 1 oder Reittiere auftauchen.
 - Wo die anderen Agenten des Black Market stehen.
-- Was Mister Graphed genau verkauft.
-- Ob die Preise zum Launch am 4. November halten.
+- Ob auch Reittiere auftauchen.
 
 Die Nachricht zum Black Market steht im Beitrag [Der Black Market verkauft Dungeon Set 1 ab 100 Gold](/de/news/black-market-sells-dungeon-set-1-from-100-gold/).

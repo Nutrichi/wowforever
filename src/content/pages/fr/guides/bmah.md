@@ -3,7 +3,7 @@ title: "BMAH : le Black Market Auction House dans WoW Forever"
 metaTitle: "BMAH dans WoW Forever : emplacement, agents, objets et bonus de set"
 description: "Où se trouve le Black Market Auction House de WoW Forever, qui vend quoi, les objets trouvés sur la bêta, et en quoi le Dungeon Set 1 diffère de Classic."
 short: "BMAH"
-updated: 2026-11-30
+updated: 2026-12-07
 lang: fr
 manual: true
 faq:
@@ -16,8 +16,10 @@ faq:
   - q: "Le Dungeon Set 1 est-il le même que dans Classic ?"
     a: "Non. Dans Forever, chaque pièce a sa propre spell power, les bonus de set s'arrêtent à six pièces au lieu de huit, et le bonus de +200 Armor disparaît."
   - q: "Faut-il enchérir comme sur le Black Market de retail ?"
-    a: "On ne le sait pas encore. On sait seulement que l'équipement coûte 100 pièces d'or ou plus."
+    a: "Oui. On enchérit d’au moins 5 % au-dessus de l’offre en cours. Une offre dans les 30 dernières minutes prolonge un peu la vente, pour que personne ne gagne à la dernière seconde. L’objet arrive par courrier si vous gagnez ; si quelqu’un surenchérit, votre or revient aussitôt par courrier."
 sources:
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/guide/black-market-auction-house-overview-guide"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/"
   - name: "Wowhead"
@@ -45,9 +47,19 @@ The Riverglades se trouvent au nord de Redridge Mountains. Un embranchement de R
 | PNJ | Ce qu'ils vendent |
 |---|---|
 | [Madam Swyndle](https://www.wowhead.com/forever/npc=263326) | Le Black Market lui-même : équipement, mascottes et objets de collection |
-| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Composants d'artisanat et autres marchandises |
+| [Mister Graphed](https://www.wowhead.com/forever/npc=263384) | Des matériaux Scarce et les objets les plus rares des métiers de récolte, plus [Gift of Galloping](https://www.wowhead.com/forever/item=271871) pour 150 pièces d’or |
 
 Ce sont deux gobelins de niveau 60 portant le titre Agent of the Black Market. Forever compte « encore plus d'agents » du Black Market, mais on ne sait pas où se trouvent les autres.
+
+## Comment fonctionnent les enchères
+
+- Madam Swyndle met chaque jour en vente une nouvelle sélection au hasard. Les joueurs ne peuvent rien mettre en vente eux-mêmes.
+- L’offre de départ dépend de l’objet ; les moins chers commencent à 100 pièces d’or.
+- Chaque offre dépasse l’offre en cours d’au moins 5 %. Une offre quand le temps restant est Short (moins de 30 minutes) ajoute un peu de temps, pour que personne ne gagne à la dernière seconde.
+- Comme à l’hôtel des ventes normal, l’objet arrive par courrier si vous gagnez, et votre or revient aussitôt par courrier si quelqu’un surenchérit.
+- Mister Graphed vend à prix fixe, et ses prix sont très élevés : n’achetez chez lui que s’il n’y a pas d’autre moyen. Son [Gift of Galloping](https://www.wowhead.com/forever/item=271871) augmente un moment la vitesse de la monture et se cumule avec les autres bonus.
+
+Aussi vus en vente depuis le lancement : [Breastplate of Valor](https://www.wowhead.com/forever/item=16730), [Lightforge Spaulders](https://www.wowhead.com/forever/item=16729), [Tiny Bronze Whelpling](https://www.wowhead.com/forever/item=268502), [White Tiger Cub](https://www.wowhead.com/forever/item=23712), [Perpetual Purple Firework](https://www.wowhead.com/forever/item=23714). Le stock change chaque jour, un objet déjà vu peut donc ne pas revenir.
 
 ## Équipement : le Dungeon Set 1
 
@@ -112,10 +124,7 @@ Selon des joueurs, le talent Legacy Bartering marche aussi au marché noir : 5 %
 
 ## Ce qu'on ne sait pas encore
 
-- Si l'on enchérit comme sur le Black Market de retail, ou si l'on paie un prix fixe.
-- À quelle fréquence le stock change, et si d'autres pièces du Dungeon Set 1 ou des montures apparaissent.
 - Où se trouvent les autres agents du Black Market.
-- Ce que vend exactement Mister Graphed.
-- Si les prix tiendront au lancement le 4 novembre.
+- Si des montures apparaissent aussi.
 
 L'actualité du Black Market est dans l'article [Le Black Market vend le Dungeon Set 1 dès 100 pièces d'or](/fr/news/black-market-sells-dungeon-set-1-from-100-gold/).

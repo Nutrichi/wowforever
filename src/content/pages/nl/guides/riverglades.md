@@ -3,7 +3,7 @@ title: "De Riverglades in WoW Forever: gids voor de zone"
 metaTitle: "WoW Forever Riverglades-gids: erheen gaan, quests, de ring"
 description: "De Riverglades in WoW Forever: te voet of met de boot erheen, Farholde Keep, Rog'mar en Powderfuse Port, vliegpunten, quests, de Bloodmaster's Ring en Krol'dok Stronghold."
 short: "De Riverglades"
-updated: 2026-11-27
+updated: 2026-12-07
 lang: nl
 manual: true
 faq:
@@ -31,7 +31,7 @@ De Riverglades is een nieuwe zone in WoW Forever, aan de oostkust van de Eastern
 |---|---|
 | Levels | Ongeveer 36 tot 44, best vanaf 40 |
 | Grenst aan | Redridge Mountains, Burning Steppes, Badlands |
-| Alliance | Farholde Keep, Brotherhood of the Horse |
+| Alliance | Farholde Keep, [Brotherhood of the Horse](/nl/reputations/brotherhood-of-the-horse/) |
 | Horde | Rog'mar, Bolder'ok Clan |
 | Neutraal | Powderfuse Port, een goblinstadje |
 | Dungeon | [Krol'dok Stronghold](/nl/guides/dungeons/kroldok-stronghold/), level 40 tot 45 |
