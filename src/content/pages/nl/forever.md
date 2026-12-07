@@ -10,7 +10,7 @@ faq:
   - q: "Wat is World of Warcraft: Forever?"
     a: "De Classic+ van Blizzard: het originele World of Warcraft dat voorgoed op level 60 blijft en nieuwe inhoud blijft krijgen in plaats van door te gaan naar The Burning Crusade. Er komen nieuwe en uitgebreide zones bij, meer dan 1.000 quests, 9 dungeons, nieuwe raids voor 10 en 20 spelers, het ras Skyborne en vernieuwde classes. Blizzard kondigde het aan op BlizzCon 2026."
   - q: "Wanneer verschijnt WoW Forever?"
-    a: "WoW Forever verscheen op 4 november 2026 om 15.00 uur Pacific time, dat is 00.00 uur Belgische tijd op 5 november. De beta liep van 17 september tot 23 oktober 2026. De eerste raids gaan open op 9 december 2026; het uur heeft Blizzard nog niet genoemd."
+    a: "WoW Forever verscheen op 4 november 2026 om 15.00 uur Pacific time, dat is 00.00 uur Belgische tijd op 5 november. De beta liep van 17 september tot 23 oktober 2026. De eerste raids gaan open op 9 december 2026; ze openen om 15.00 uur PST, 00.00 uur Belgische tijd op 10 december."
   - q: "Kost WoW Forever extra?"
     a: "Nee. Forever zit in een abonnement op World of Warcraft of in Game Time, net als WoW Classic. De betaalde edities zijn optioneel. De enige inhoud achter een aankoop is het ras Skyborne met Zephras Isle, waarvoor je het Skyborne Heroic Pack of een hogere editie nodig hebt."
   - q: "Hoeveel kosten de edities?"
@@ -73,7 +73,7 @@ World of Warcraft: Forever is de Classic+ die Blizzard op 12 september aankondig
 | Beta | 17 september tot 23 oktober 2026, levelgrens 20, en 30 vanaf 1 oktober |
 | Maximaal level | 60, voorgoed |
 | Bij de lancering | Meer dan 1.000 nieuwe quests, 9 nieuwe dungeons, nieuwe zones en het ras Skyborne |
-| Eerste raids | 9 december 2026: Barrow Deeps, Hyjal Summit en Onyxia's Lair (uur nog niet bekend) |
+| Eerste raids | 9 december 2026: Barrow Deeps, Hyjal Summit en Onyxia's Lair om 15.00 uur PST, 00.00 uur Belgische tijd op 10 december |
 | Prijs | In een abonnement of Game Time; optionele edities vanaf 29,99 euro |
 
 ## Wat Forever is
@@ -236,15 +236,15 @@ De levelbereiken komen van Blizzard, dat de volledige lijst op 14 september 2026
 
 ### Barrow Deeps, 10 spelers
 
-De eerste raid voor 10 spelers, de oude gevangenis van Illidan Stormrage onder Kalimdor, met acht bazen. Drie ingangen leiden naar binnen: via Mount Hyjal, Winterspring en Blackmaw Hold. De raid opent op 9 december. De eerste vijf bazen laten fragmenten van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen die samenvoegen, en de broche opent een deur naar de rest van de raid.
+De eerste raid voor 10 spelers, de oude gevangenis van Illidan Stormrage onder Kalimdor, met acht bazen. Drie ingangen leiden naar binnen: via Mount Hyjal, Winterspring en Blackmaw Hold. De raid opent op 9 december. De eerste vijf bazen laten fragmenten van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen die samenvoegen, en de broche opent een deur naar de rest van de raid. [Onze gids](/nl/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 spelers
 
-De kracht van de top wordt weggezogen. De raid telt 13 bazen, begint met een oude bewaker en laat de groep daarna kiezen tussen meerdere wegen over de berg. Hij opent op 9 december, samen met Onyxia's Lair.
+De kracht van de top wordt weggezogen. De raid telt 13 bazen, begint met een oude bewaker en laat de groep daarna kiezen tussen meerdere wegen over de berg. Hij opent op 9 december, samen met Onyxia's Lair. [Onze gids](/nl/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 spelers
 
-De originele raid, die op 9 december samen met de twee nieuwe opent. Onyxia vecht in drie fases met zware vuurschade, dus fire resistance helpt. Elke speler heeft de Drakefire Amulet in zijn tassen nodig, uit een aparte attunement-reeks per factie ([elke stap](/nl/news/blizzard-details-the-three-raids-of-9-december/)).
+De originele raid, die op 9 december samen met de twee nieuwe opent. Onyxia vecht in drie fases met zware vuurschade, dus fire resistance helpt. Elke speler heeft de Drakefire Amulet in zijn tassen nodig, uit een aparte attunement-reeks per factie ([elke stap](/nl/news/blizzard-details-the-three-raids-of-9-december/)). [Onze gids](/nl/guides/raids/onyxias-lair/).
 
 Elke raidboss laat een chase item vallen, zei Blizzard in een interview met The Sun. Daarbovenop komen nieuwe legendary quests, nieuwe tier sets en honderden nieuwe items, veel met een effect bij gebruik. Bestaande items worden bijgesteld om "a little stronger, a little more unique and a little more useful" te zijn, zegt Blizzard.
 

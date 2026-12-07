@@ -3,7 +3,7 @@ title: "Guía del Enhancement Shaman en WoW Forever"
 metaTitle: "WoW Forever Enhancement Shaman: build, Stormstrike, tótems"
 description: "El Enhancement Shaman en WoW Forever: la build de nivel 60, Stormstrike y Maelstrom Weapon, la rotación, los tótems, el maná, tanquear, los stats y las razas."
 short: "Enhancement Shaman"
-updated: 2026-12-06
+updated: 2026-12-07
 lang: es
 manual: true
 faq:
@@ -94,9 +94,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Maelstrom Weapon** | 5/5 |
 | **Rage of the Farseer** | 1/1 |
 
-Para mazmorras, una variante mueve puntos a Restoration para más sanación y maná (17/26/8). [Ábrela en la calculadora de talentos](/es/talents/shaman/?t=053303102-05303031002121221-053).
-
-Para mazmorras, una variante mueve unos puntos: [abre la build de mazmorra](/es/talents/shaman/?t=05330310201-0530303100212122-053).
+Para mazmorras, una variante mantiene casi toda la build de banda y pone tres puntos libres en Restoration, porque allí el Hit cuenta menos (17/31/3). [Ábrela en la calculadora de talentos](/es/talents/shaman/?t=053303102-053030310031202251-03).
 
 ### Build para subir de nivel, 19/32/0
 
@@ -216,10 +214,13 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 | Tipo | Mejor opción |
 |---|---|
 | **Frasco** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13512"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Supreme Power</a> |
-| **Elixires** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250351"><img class="wf-wh__icon" src="/wh/inv_potion_160.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Grizzly</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9187"><img class="wf-wh__icon" src="/wh/inv_potion_94.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Agility</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a> |
+| **Elixires** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250351"><img class="wf-wh__icon" src="/wh/inv_potion_160.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Grizzly</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9187"><img class="wf-wh__icon" src="/wh/inv_potion_94.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Agility</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a> |
 | **Pociones** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> |
+| **Attack Power** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12820"><img class="wf-wh__icon" src="/wh/inv_potion_92.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Winterfall Firewater</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=246948"><img class="wf-wh__icon" src="/wh/inv_potion_92.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Distilled Firewater</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a> |
+| **Strength** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a> |
+| **Maná** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a> |
 | **Mejora de arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> |
-| **Comida** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13928"><img class="wf-wh__icon" src="/wh/inv_misc_fish_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grilled Squid</a> |
+| **Comida** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13928"><img class="wf-wh__icon" src="/wh/inv_misc_fish_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grilled Squid</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250067"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
 
 ## Razas y profesiones
 

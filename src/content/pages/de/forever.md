@@ -10,7 +10,7 @@ faq:
   - q: "Was ist World of Warcraft: Forever?"
     a: "Das Classic+ von Blizzard: das ursprüngliche World of Warcraft, das für immer auf Stufe 60 bleibt und weiter neue Inhalte bekommt, statt zu The Burning Crusade weiterzuziehen. Es bringt neue und erweiterte Zonen, mehr als 1.000 Quests, 9 Dungeons, neue Raids für 10 und 20 Spieler, das Volk der Skyborne und überarbeitete Klassen. Blizzard kündigte es auf der BlizzCon 2026 an."
   - q: "Wann erscheint WoW Forever?"
-    a: "WoW Forever erschien am 4. November 2026 um 15:00 Uhr pazifischer Zeit, das ist 00:00 Uhr belgischer Zeit am 5. November. Die Beta lief vom 17. September bis 23. Oktober 2026. Die ersten Raids öffnen am 9. Dezember 2026; die Uhrzeit hat Blizzard noch nicht genannt."
+    a: "WoW Forever erschien am 4. November 2026 um 15:00 Uhr pazifischer Zeit, das ist 00:00 Uhr belgischer Zeit am 5. November. Die Beta lief vom 17. September bis 23. Oktober 2026. Die ersten Raids öffnen am 9. Dezember 2026; sie öffnen um 15.00 Uhr PST, 00.00 Uhr belgischer Zeit am 10. Dezember."
   - q: "Kostet WoW Forever extra?"
     a: "Nein. Forever ist in einem Abonnement für World of Warcraft oder in Game Time enthalten, genau wie WoW Classic. Die kostenpflichtigen Editionen sind optional. Der einzige kostenpflichtige Inhalt ist das Volk der Skyborne mit Zephras Isle, dafür braucht es das Skyborne Heroic Pack oder eine höhere Edition."
   - q: "Was kosten die Editionen?"
@@ -73,7 +73,7 @@ World of Warcraft: Forever ist das Classic+, das Blizzard am 12. September auf d
 | Beta | 17. September bis 23. Oktober 2026, Stufengrenze 20, ab 1. Oktober 30 |
 | Höchststufe | 60, für immer |
 | Zum Launch | Mehr als 1.000 neue Quests, 9 neue Dungeons, neue Zonen und das Volk der Skyborne |
-| Erste Raids | 9. Dezember 2026: Barrow Deeps, Hyjal Summit und Onyxia's Lair (Uhrzeit noch nicht bekannt) |
+| Erste Raids | 9. Dezember 2026: Barrow Deeps, Hyjal Summit und Onyxia's Lair um 15.00 Uhr PST, 00.00 Uhr belgischer Zeit am 10. Dezember |
 | Preis | Im Abonnement oder in Game Time enthalten; optionale Editionen ab 29,99 Euro |
 
 ## Was Forever ist
@@ -236,15 +236,15 @@ Die Stufenbereiche stammen von Blizzard, das die vollständige Liste am 14. Sept
 
 ### Barrow Deeps, 10 Spieler
 
-Der erste Raid für 10 Spieler, das alte Gefängnis von Illidan Stormrage unter Kalimdor, mit acht Bossen. Drei Eingänge führen hinein: über Mount Hyjal, Winterspring und Blackmaw Hold. Er öffnet am 9. Dezember. Die ersten fünf Bosse lassen Fragmente der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie zusammensetzen, und die Brosche öffnet eine Tür zum Rest des Raids.
+Der erste Raid für 10 Spieler, das alte Gefängnis von Illidan Stormrage unter Kalimdor, mit acht Bossen. Drei Eingänge führen hinein: über Mount Hyjal, Winterspring und Blackmaw Hold. Er öffnet am 9. Dezember. Die ersten fünf Bosse lassen Fragmente der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie zusammensetzen, und die Brosche öffnet eine Tür zum Rest des Raids. [Unser Guide](/de/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 Spieler
 
-Die Kraft des Gipfels wird abgesaugt. Der Raid hat 13 Bosse, beginnt mit einem uralten Wächter und lässt die Gruppe danach zwischen mehreren Wegen über den Berg wählen. Er öffnet am 9. Dezember, zusammen mit Onyxia's Lair.
+Die Kraft des Gipfels wird abgesaugt. Der Raid hat 13 Bosse, beginnt mit einem uralten Wächter und lässt die Gruppe danach zwischen mehreren Wegen über den Berg wählen. Er öffnet am 9. Dezember, zusammen mit Onyxia's Lair. [Unser Guide](/de/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 Spieler
 
-Der ursprüngliche Raid, der am 9. Dezember zusammen mit den beiden neuen öffnet. Onyxia kämpft in drei Phasen mit schwerem Feuerschaden, Fire Resistance hilft also. Jeder Spieler braucht das Drakefire Amulet in den Taschen, aus einer eigenen Attunement-Reihe je Fraktion ([jeder Schritt](/de/news/blizzard-details-the-three-raids-of-9-december/)).
+Der ursprüngliche Raid, der am 9. Dezember zusammen mit den beiden neuen öffnet. Onyxia kämpft in drei Phasen mit schwerem Feuerschaden, Fire Resistance hilft also. Jeder Spieler braucht das Drakefire Amulet in den Taschen, aus einer eigenen Attunement-Reihe je Fraktion ([jeder Schritt](/de/news/blizzard-details-the-three-raids-of-9-december/)). [Unser Guide](/de/guides/raids/onyxias-lair/).
 
 Jeder Raidboss lässt ein Chase Item fallen, sagte Blizzard in einem Interview mit The Sun. Dazu kommen neue legendäre Quests, neue Tier-Sets und Hunderte neue Gegenstände, viele mit einem Effekt bei Benutzung. Bestehende Gegenstände werden angepasst, um „a little stronger, a little more unique and a little more useful“ zu sein, sagt Blizzard.
 

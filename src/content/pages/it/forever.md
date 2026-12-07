@@ -10,7 +10,7 @@ faq:
   - q: "Che cos’è World of Warcraft: Forever?"
     a: "Il Classic+ di Blizzard: il World of Warcraft originale che resta al livello 60 per sempre e continua a ricevere contenuti invece di passare a The Burning Crusade. Aggiunge zone nuove e ampliate, più di 1.000 missioni, 9 dungeon, nuove incursioni per 10 e 20 giocatori, la razza Skyborne e classi rinnovate. Blizzard lo ha annunciato alla BlizzCon 2026."
   - q: "Quando esce WoW Forever?"
-    a: "WoW Forever è uscito il 4 novembre 2026 alle 15:00, ora del Pacifico, cioè alle 00:00, ora belga, del 5 novembre. La beta è andata dal 17 settembre al 23 ottobre 2026. Le prime incursioni aprono il 9 dicembre 2026; Blizzard non ha ancora indicato l’ora."
+    a: "WoW Forever è uscito il 4 novembre 2026 alle 15:00, ora del Pacifico, cioè alle 00:00, ora belga, del 5 novembre. La beta è andata dal 17 settembre al 23 ottobre 2026. Le prime incursioni aprono il 9 dicembre 2026; aprono alle 15.00 PST, le 00.00 ora belga del 10 dicembre."
   - q: "WoW Forever costa qualcosa in più?"
     a: "No. Forever è incluso nell’abbonamento a World of Warcraft o nel Game Time, come WoW Classic. Le edizioni a pagamento sono facoltative. L’unico contenuto a pagamento è la razza Skyborne con Zephras Isle, che richiede lo Skyborne Heroic Pack o un’edizione superiore."
   - q: "Quanto costano le edizioni?"
@@ -73,7 +73,7 @@ World of Warcraft: Forever è il Classic+ che Blizzard ha annunciato alla BlizzC
 | Beta | Dal 17 settembre al 23 ottobre 2026, limite al livello 20, e 30 dal 1° ottobre |
 | Livello massimo | 60, per sempre |
 | Al lancio | Più di 1.000 nuove missioni, 9 nuovi dungeon, nuove zone e la razza Skyborne |
-| Prime incursioni | 9 dicembre 2026: Barrow Deeps, Hyjal Summit e Onyxia's Lair (ora non ancora annunciata) |
+| Prime incursioni | 9 dicembre 2026: Barrow Deeps, Hyjal Summit e Onyxia's Lair alle 15.00 PST, 00.00 ora belga del 10 dicembre |
 | Prezzo | Incluso nell’abbonamento o nel Game Time; edizioni facoltative da 29,99 euro |
 
 ## Che cos’è Forever
@@ -236,15 +236,15 @@ Le fasce di livello vengono da Blizzard, che ha pubblicato l'elenco completo il 
 
 ### Barrow Deeps, 10 giocatori
 
-La prima incursione per 10 giocatori, l’antica prigione di Illidan Stormrage sotto Kalimdor, con otto boss. Tre ingressi portano dentro: da Mount Hyjal, da Winterspring e da Blackmaw Hold. Apre il 9 dicembre. I primi cinque boss lasciano frammenti della Brooch of the Wardens. Solo i giocatori con abbastanza reputazione presso The Watchers possono assemblarla, e la spilla apre una porta verso il resto del raid.
+La prima incursione per 10 giocatori, l’antica prigione di Illidan Stormrage sotto Kalimdor, con otto boss. Tre ingressi portano dentro: da Mount Hyjal, da Winterspring e da Blackmaw Hold. Apre il 9 dicembre. I primi cinque boss lasciano frammenti della Brooch of the Wardens. Solo i giocatori con abbastanza reputazione presso The Watchers possono assemblarla, e la spilla apre una porta verso il resto del raid. [La nostra guida](/it/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 giocatori
 
-Il potere della vetta viene prosciugato. L’incursione ha 13 boss, inizia con un antico guardiano e poi lascia scegliere al gruppo tra più percorsi sulla montagna. Apre il 9 dicembre, insieme a Onyxia's Lair.
+Il potere della vetta viene prosciugato. L’incursione ha 13 boss, inizia con un antico guardiano e poi lascia scegliere al gruppo tra più percorsi sulla montagna. Apre il 9 dicembre, insieme a Onyxia's Lair. [La nostra guida](/it/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 giocatori
 
-L’incursione originale, che apre il 9 dicembre insieme alle due nuove. Onyxia combatte in tre fasi con pesanti danni da fuoco, quindi la Fire Resistance aiuta. Ogni giocatore deve avere la Drakefire Amulet nelle borse, da una catena di attunement diversa per ogni fazione ([ogni passo](/it/news/blizzard-details-the-three-raids-of-9-december/)).
+L’incursione originale, che apre il 9 dicembre insieme alle due nuove. Onyxia combatte in tre fasi con pesanti danni da fuoco, quindi la Fire Resistance aiuta. Ogni giocatore deve avere la Drakefire Amulet nelle borse, da una catena di attunement diversa per ogni fazione ([ogni passo](/it/news/blizzard-details-the-three-raids-of-9-december/)). [La nostra guida](/it/guides/raids/onyxias-lair/).
 
 Ogni boss di raid lascia cadere un chase item, ha detto Blizzard in un'intervista con The Sun. In più arrivano nuove missioni leggendarie, nuovi set di tier e centinaia di nuovi oggetti, molti con un effetto all’uso. Gli oggetti esistenti vengono ritoccati per essere «a little stronger, a little more unique and a little more useful», dice Blizzard.
 

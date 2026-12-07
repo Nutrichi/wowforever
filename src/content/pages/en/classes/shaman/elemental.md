@@ -3,7 +3,7 @@ title: "Elemental Shaman guide for WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman: build, Lightning Overload, totems, mana"
 description: "The Elemental Shaman in WoW Forever: the level 60 build, Call of Thunder and Lightning Overload, the rotation, totems, mana, stats and races."
 short: "Elemental Shaman"
-updated: 2026-12-06
+updated: 2026-12-07
 lang: en
 faq:
   - q: "Is Elemental Shaman good in WoW Forever?"
@@ -191,11 +191,12 @@ The best enchant per slot. Put them on gear you will keep for a while; while you
 
 | Type | Best |
 |---|---|
-| **Potion** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> |
+| **Potion** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a> |
 | **Flask** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13512"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Supreme Power</a> |
-| **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9179"><img class="wf-wh__icon" src="/wh/inv_potion_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Intellect</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250347"><img class="wf-wh__icon" src="/wh/inv_potion_116.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Spirit</a> |
+| **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9179"><img class="wf-wh__icon" src="/wh/inv_potion_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Intellect</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250347"><img class="wf-wh__icon" src="/wh/inv_potion_116.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Spirit</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250343"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Nature Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=6373"><img class="wf-wh__icon" src="/wh/inv_potion_55.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Fire Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a> |
 | **Weapon buff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> |
 | **Food** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13935"><img class="wf-wh__icon" src="/wh/inv_misc_fish_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Baked Salmon</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13933"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lobster Stew</a> |
+| **Mana** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> |
 | **Zanza** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8423"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cerebral Cortex Compound</a> |
 
 The stat elixirs do not stack with Arcane Intellect and Divine Spirit; skip them when you have those buffs.

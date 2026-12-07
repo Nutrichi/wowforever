@@ -9,7 +9,7 @@ faq:
   - q: "What is World of Warcraft: Forever?"
     a: "The Classic+ from Blizzard: original World of Warcraft that stays at level 60 for good and keeps getting new content instead of moving on to The Burning Crusade. It adds new and expanded zones, more than 1,000 quests, 9 dungeons, new raids for 10 and 20 players, the Skyborne race and reworked classes. Blizzard announced it at BlizzCon 2026."
   - q: "When does WoW Forever launch?"
-    a: "WoW Forever launched on 4 November 2026 at 15:00 Pacific time, which is 00:00 Belgian time on 5 November. The beta ran from 17 September to 23 October 2026. The first raids open on 9 December 2026; Blizzard has not named the hour yet."
+    a: "WoW Forever launched on 4 November 2026 at 15:00 Pacific time, which is 00:00 Belgian time on 5 November. The beta ran from 17 September to 23 October 2026. The first raids open on 9 December 2026, at 15.00 PST, 00.00 Belgian time on 10 December."
   - q: "Does WoW Forever cost extra?"
     a: "No. Forever is included in a World of Warcraft subscription or Game Time, just like WoW Classic. The paid editions are optional. The only content behind a purchase is the Skyborne race with Zephras Isle, which requires the Skyborne Heroic Pack or a higher edition."
   - q: "How much do the editions cost?"
@@ -72,7 +72,7 @@ World of Warcraft: Forever is the Classic+ that Blizzard announced at BlizzCon 2
 | Beta | 17 September to 23 October 2026, level cap 20, and 30 from 1 October |
 | Level cap | 60, permanently |
 | At launch | More than 1,000 new quests, 9 new dungeons, new zones and the Skyborne race |
-| First raids | 9 December 2026: Barrow Deeps, Hyjal Summit and Onyxia's Lair (hour not announced yet) |
+| First raids | 9 December 2026: Barrow Deeps, Hyjal Summit and Onyxia's Lair at 15.00 PST, 00.00 Belgian time on 10 December |
 | Price | Included in a subscription or Game Time; optional editions from 29.99 euro |
 
 ## What Forever is
@@ -235,15 +235,15 @@ The level ranges come from Blizzard, which published the full list on 14 Septemb
 
 ### Barrow Deeps, 10 players
 
-The first raid for 10 players, the old prison of Illidan Stormrage beneath Kalimdor, with eight bosses. Three entrances lead in: through Mount Hyjal, Winterspring and Blackmaw Hold. It opens on 9 December. The first five bosses drop fragments of the Brooch of the Wardens. Only players with enough reputation with The Watchers can put it together, and the brooch opens a door to the rest of the raid.
+The first raid for 10 players, the old prison of Illidan Stormrage beneath Kalimdor, with eight bosses. Three entrances lead in: through Mount Hyjal, Winterspring and Blackmaw Hold. It opens on 9 December. The first five bosses drop fragments of the Brooch of the Wardens. Only players with enough reputation with The Watchers can put it together, and the brooch opens a door to the rest of the raid. [Our guide](/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 players
 
-The power of the summit is being drained. The raid has 13 bosses, starts with an ancient guardian and then lets the group choose between several paths across the mountain. It opens on 9 December, together with Onyxia's Lair.
+The power of the summit is being drained. The raid has 13 bosses, starts with an ancient guardian and then lets the group choose between several paths across the mountain. It opens on 9 December, together with Onyxia's Lair. [Our guide](/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 players
 
-The original raid, which opens on 9 December together with the two new ones. Onyxia fights in three phases with heavy fire damage, so fire resistance helps. Every player needs the Drakefire Amulet in their bags, from a separate attunement chain for each faction ([every step](/news/blizzard-details-the-three-raids-of-9-december/)).
+The original raid, which opens on 9 December together with the two new ones. Onyxia fights in three phases with heavy fire damage, so fire resistance helps. Every player needs the Drakefire Amulet in their bags, from a separate attunement chain for each faction ([every step](/news/blizzard-details-the-three-raids-of-9-december/)). [Our guide](/guides/raids/onyxias-lair/).
 
 Every raid boss drops a chase item, Blizzard said in an interview with The Sun. On top of that come new legendary quests, new tier sets and hundreds of new items, many with an effect on use. Existing items are tuned to be "a little stronger, a little more unique and a little more useful", says Blizzard.
 
