@@ -3,7 +3,7 @@ title: "El PvP de WoW Forever explicado: Rank Points, Honor y cada rango"
 metaTitle: "PvP en WoW Forever: Rank Points (RP), Honor y los 14 rangos"
 description: "Cómo funciona el PvP en WoW Forever: Rank Points (RP) y el tope semanal, Honor, Marks of Honor, los 14 rangos y sus recompensas, campos de batalla y Darkspear Islands."
 short: "PvP"
-updated: 2026-11-29
+updated: 2026-12-07
 lang: es
 manual: true
 faq:
@@ -42,7 +42,7 @@ El PvP de WoW Forever se apoya en dos cifras: los Rank Points (RP) y el Honor. L
 
 Los Rank Points se ganan en campos de batalla y misiones PvP, con un bonus para el campo de batalla de la semana festiva. Te llevan por los rangos, hasta Grand Marshal en la Alianza y High Warlord en la Horda. El Rank 1 pide 750 puntos.
 
-Hay un tope. Sube cada semana, para que nadie corra a la cima en los primeros días. El último escalón, el Rank 14, está en 24.750 Rank Points. Tu rango y tus puntos aparecen en la ventana de PvP: pulsa H. ¿Te saltaste una semana o empiezas un personaje nuevo? Siempre puedes alcanzar el tope actual: puedes tener lo mismo que alguien que llegó al tope cada semana. Los jugadores cuentan que no pasan del Rank 3 antes del nivel 40; no se sabe si es intencionado.
+Hay un tope. Sube cada semana, para que nadie corra a la cima en los primeros días. El último escalón, el Rank 14, está en 24.750 Rank Points. Tu rango y tus puntos aparecen en la ventana de PvP: pulsa H. ¿Te saltaste una semana o empiezas un personaje nuevo? Siempre puedes alcanzar el tope actual: puedes tener lo mismo que alguien que llegó al tope cada semana. Los jugadores cuentan que no pasan del Rank 3 antes del nivel 40, ni del Rank 7 antes del nivel 60; no se sabe si es intencionado.
 
 El PvP va por temporadas. Cada temporada trae tareas semanales que dan Honor y Rank Points, y tres de ellas dan además un [Legacy Point](/es/news/legacy-points-one-per-challenge/). Se espera que la clasificación se reinicie cada pocos meses.
 

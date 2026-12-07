@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-29",
+ "updated": "2026-12-07",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -14,11 +14,11 @@
    "items": [
     {
      "name": "Virtuous Crown",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ( 100g)"
     },
     {
      "name": "Bad Hat",
-     "source": "Quest reward"
+     "source": "Reward from the quest Deadliest Catch"
     },
     {
      "name": "Mooncloth Circlet",
@@ -48,7 +48,7 @@
    "items": [
     {
      "name": "Virtuous Mantle",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ( 25g)"
     },
     {
      "name": "Mooncloth Shoulders",
@@ -69,11 +69,11 @@
     },
     {
      "name": "Drape of Recovery",
-     "source": "Pix Xizzix (Tarnished Undermine Real)"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Heliotrope Cloak",
-     "source": "Illyanna Ravenoak (Dire Maul)"
+     "name": "Soulwoven Drape",
+     "source": "Vectus (Scholomance)"
     }
    ]
   },
@@ -90,7 +90,7 @@
     },
     {
      "name": "Virtuous Robe",
-     "source": "Tier 0.5 questline"
+     "source": "T0.5 Questline ( 100g)"
     }
    ]
   },
@@ -102,8 +102,8 @@
      "source": "Reward from the quest An Earnest Proposition"
     },
     {
-     "name": "Ironweave Bracers",
-     "source": "Reward from the quest General Drakkisath's Command or General Drakkisath's Demise"
+     "name": "Wyrmthalak's Shackles",
+     "source": "Reward from the quest Warlord's Command or Maxwell's Mission"
     },
     {
      "name": "Devout Bracers",
@@ -116,15 +116,15 @@
    "items": [
     {
      "name": "Virtuous Mitts",
-     "source": "Reward from the quest Dawn Gloves and Belt Set (Tier 0.5 quest chain)"
+     "source": "Dawn Gloves and Belt Set Vendor: 50g"
     },
     {
      "name": "Hands of the Exalted Herald",
      "source": "Princess Moira Bronzebeard (Blackrock Depths)"
     },
     {
-     "name": "Gloves of Spell Mastery",
-     "source": "Crafted (Tailoring)"
+     "name": "Mooncloth Gloves",
+     "source": "Crafted"
     }
    ]
   },
@@ -133,7 +133,7 @@
    "items": [
     {
      "name": "Penitent's Cinch",
-     "source": "Reals vendor in Booty Bay (100 Reals)"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
      "name": "Wisdom of the Timbermaw",
@@ -150,7 +150,7 @@
    "items": [
     {
      "name": "Virtuous Skirt",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ( 50g)"
     },
     {
      "name": "Padre's Trousers",
@@ -167,7 +167,7 @@
    "items": [
     {
      "name": "Virtuous Sandals",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ( 50g)"
     },
     {
      "name": "Ogreseer Tower Boots",
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Blessed Band of Light",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
      "name": "Band of Mending",
@@ -235,7 +235,7 @@
    "items": [
     {
      "name": "Serenity Field",
-     "source": "Pix Xizzix"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
      "name": "Second Wind",
@@ -252,11 +252,15 @@
    "items": [
     {
      "name": "Gift of the Elven Magi",
-     "source": "Zone Drop (Stratholme)"
+     "source": "Balnazzar (Stratholme)"
     },
     {
      "name": "Hammer of Revitalization",
-     "source": "Dungeon Drop"
+     "source": "Isalien (Dire Maul)"
+    },
+    {
+     "name": "Masterwork Crimson Hammer",
+     "source": "Crimson Hammersmith (Stratholme)"
     }
    ]
   },
@@ -266,6 +270,14 @@
     {
      "name": "Penelope's Rose",
      "source": "Reward from the quest Kirtonos the Herald"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Stormpike Guard (Exalted) or Frostwolf Clan (Alterac Valley)"
+    },
+    {
+     "name": "Thaurissan's Royal Scepter",
+     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
     }
    ]
   },
@@ -275,6 +287,14 @@
     {
      "name": "Glowing Brightwood Staff",
      "source": "World drop"
+    },
+    {
+     "name": "Staff of Metanoia",
+     "source": "Jandice Barov (Scholomance)"
+    },
+    {
+     "name": "Redemption",
+     "source": "Cannon Master Willey (Stratholme)"
     }
    ]
   },
@@ -287,11 +307,11 @@
     },
     {
      "name": "Bonecreeper Stylus",
-     "source": "Kirtonos the Herald (Scholomance)"
+     "source": "Darkmaster Gandling (Scholomance)"
     },
     {
-     "name": "Noxious Shooter",
-     "source": "Crafted (Enchanting)"
+     "name": "Oblivion's Touch",
+     "source": "Death Knight Darkreaver (Scholomance)"
     }
    ]
   }

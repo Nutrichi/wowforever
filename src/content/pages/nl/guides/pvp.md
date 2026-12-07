@@ -3,7 +3,7 @@ title: "PvP in WoW Forever uitgelegd: Rank Points, Honor en elke rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor en alle 14 ranks"
 description: "Zo werkt PvP in WoW Forever: Rank Points (RP) en de weeklimiet, Honor, Marks of Honor, alle 14 ranks met hun beloningen, battlegrounds, brackets en Darkspear Islands."
 short: "PvP"
-updated: 2026-11-29
+updated: 2026-12-07
 lang: nl
 manual: true
 faq:
@@ -42,7 +42,7 @@ PvP in WoW Forever draait om twee getallen: Rank Points (RP) en Honor. Met Rank 
 
 Rank Points verdien je in battlegrounds en PvP-quests, met een bonus voor de battleground van de feestweek. Ze brengen je door de ranks, tot Grand Marshal bij de Alliance en High Warlord bij de Horde. Voor Rank 1 heb je 750 punten nodig.
 
-Er is een limiet. Die stijgt elke week, zodat niemand in de eerste dagen naar de top kan racen. De laatste stap, Rank 14, ligt op 24.750 Rank Points. Je rank en punten zie je in het PvP-venster: druk op H. Een week gemist, of een nieuw personage? Je kunt altijd bijbenen tot de huidige limiet: je kunt evenveel hebben als iemand die elke week aan de limiet zat. Spelers melden dat ze voor level 40 niet voorbij Rank 3 raken; of dat zo bedoeld is, is niet bekend.
+Er is een limiet. Die stijgt elke week, zodat niemand in de eerste dagen naar de top kan racen. De laatste stap, Rank 14, ligt op 24.750 Rank Points. Je rank en punten zie je in het PvP-venster: druk op H. Een week gemist, of een nieuw personage? Je kunt altijd bijbenen tot de huidige limiet: je kunt evenveel hebben als iemand die elke week aan de limiet zat. Spelers melden dat ze voor level 40 niet voorbij Rank 3 raken, en voor level 60 niet voorbij Rank 7; of dat zo bedoeld is, is niet bekend.
 
 PvP loopt in seizoenen. Elk seizoen heeft wekelijkse taken die Honor en Rank Points geven, en drie ervan geven ook een [Legacy Point](/nl/news/legacy-points-one-per-challenge/). De ranking wordt naar verwachting om de paar maanden gereset.
 

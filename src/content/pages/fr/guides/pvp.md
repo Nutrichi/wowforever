@@ -3,7 +3,7 @@ title: "Le PvP de WoW Forever expliqué : Rank Points, Honor et chaque rang"
 metaTitle: "PvP WoW Forever : Rank Points (RP), Honor et les 14 rangs"
 description: "Comment marche le PvP dans WoW Forever : Rank Points (RP) et plafond hebdo, Honor, Marks of Honor, les 14 rangs et leurs récompenses, champs de bataille et Darkspear Islands."
 short: "PvP"
-updated: 2026-11-29
+updated: 2026-12-07
 lang: fr
 manual: true
 faq:
@@ -42,7 +42,7 @@ Le PvP de WoW Forever repose sur deux chiffres : les Rank Points (RP) et l'Honor
 
 Les Rank Points se gagnent en champ de bataille et en quêtes PvP, avec un bonus pour le champ de bataille de la semaine spéciale. Ils vous font passer les rangs, jusqu'à Grand Marshal pour l'Alliance et High Warlord pour la Horde. Le Rank 1 demande 750 points.
 
-Il y a un plafond. Il monte chaque semaine, pour que personne ne fonce au sommet dès les premiers jours. La dernière marche, le Rank 14, est à 24 750 Rank Points. Votre rang et vos points s'affichent dans la fenêtre PvP : appuyez sur H. Vous avez raté une semaine, ou commencé un nouveau personnage ? Vous pouvez toujours rattraper le plafond actuel : vous pouvez en avoir autant que quelqu'un qui l'a atteint chaque semaine. Des joueurs signalent qu'ils ne dépassent pas le Rank 3 avant le niveau 40 ; on ne sait pas si c'est voulu.
+Il y a un plafond. Il monte chaque semaine, pour que personne ne fonce au sommet dès les premiers jours. La dernière marche, le Rank 14, est à 24 750 Rank Points. Votre rang et vos points s'affichent dans la fenêtre PvP : appuyez sur H. Vous avez raté une semaine, ou commencé un nouveau personnage ? Vous pouvez toujours rattraper le plafond actuel : vous pouvez en avoir autant que quelqu'un qui l'a atteint chaque semaine. Des joueurs signalent qu'ils ne dépassent pas le Rank 3 avant le niveau 40, ni le Rank 7 avant le niveau 60 ; on ne sait pas si c'est voulu.
 
 Le PvP fonctionne en saisons. Chaque saison a des tâches hebdomadaires qui donnent de l'Honor et des Rank Points, et trois d'entre elles donnent aussi un [Legacy Point](/fr/news/legacy-points-one-per-challenge/). Le classement devrait être remis à zéro tous les quelques mois.
 

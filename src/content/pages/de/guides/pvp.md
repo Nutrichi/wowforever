@@ -3,7 +3,7 @@ title: "PvP in WoW Forever erklärt: Rank Points, Honor und jeder Rang"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor und alle 14 Ränge"
 description: "So funktioniert PvP in WoW Forever: Rank Points (RP) und Wochenlimit, Honor, Marks of Honor, alle 14 Ränge mit Belohnungen, Schlachtfelder, Stufenbereiche und Darkspear Islands."
 short: "PvP"
-updated: 2026-11-29
+updated: 2026-12-07
 lang: de
 manual: true
 faq:
@@ -42,7 +42,7 @@ PvP in WoW Forever dreht sich um zwei Zahlen: Rank Points (RP) und Honor. Mit Ra
 
 Rank Points bekommst du auf Schlachtfeldern und in PvP-Quests, mit einem Bonus für das Schlachtfeld der Feiertagswoche. Sie bringen dich durch die Ränge, bis Grand Marshal bei der Allianz und High Warlord bei der Horde. Rank 1 verlangt 750 Punkte.
 
-Es gibt ein Limit. Es steigt jede Woche, damit niemand in den ersten Tagen an die Spitze rast. Die letzte Stufe, Rank 14, liegt bei 24.750 Rank Points. Rang und Punkte siehst du im PvP-Fenster: Drück H. Eine Woche verpasst oder einen neuen Charakter? Du kannst immer bis zum aktuellen Limit aufholen: Du kannst genauso viel haben wie jemand, der jede Woche am Limit war. Spieler berichten, dass sie vor Level 40 nicht über Rank 3 hinauskommen; ob das so gewollt ist, ist nicht bekannt.
+Es gibt ein Limit. Es steigt jede Woche, damit niemand in den ersten Tagen an die Spitze rast. Die letzte Stufe, Rank 14, liegt bei 24.750 Rank Points. Rang und Punkte siehst du im PvP-Fenster: Drück H. Eine Woche verpasst oder einen neuen Charakter? Du kannst immer bis zum aktuellen Limit aufholen: Du kannst genauso viel haben wie jemand, der jede Woche am Limit war. Spieler berichten, dass sie vor Level 40 nicht über Rank 3 hinauskommen und vor Level 60 nicht über Rank 7; ob das so gewollt ist, ist nicht bekannt.
 
 PvP läuft in Saisons. Jede Saison hat wöchentliche Aufgaben, die Honor und Rank Points geben, und drei davon geben auch einen [Legacy Point](/de/news/legacy-points-one-per-challenge/). Die Rangliste wird voraussichtlich alle paar Monate zurückgesetzt.
 

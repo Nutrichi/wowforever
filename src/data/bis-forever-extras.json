@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -706,6 +706,14 @@
      "name": "Juju Might"
     },
     {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Fortitude"
+    },
+    {
      "type": "zanza",
      "name": "Ground Scorpok Assay"
     },
@@ -730,8 +738,16 @@
      "name": "Swiftstrike Steak"
     },
     {
+     "type": "food",
+     "name": "Dragonbreath Chili"
+    },
+    {
      "type": "explosive",
      "name": "Goblin Sapper Charge"
+    },
+    {
+     "type": "explosive",
+     "name": "Ez-Thro Dynamite II"
     }
    ]
   },
@@ -860,6 +876,14 @@
      "name": "Juju Might"
     },
     {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Fortitude"
+    },
+    {
      "type": "zanza",
      "name": "Ground Scorpok Assay"
     },
@@ -884,8 +908,16 @@
      "name": "Swiftstrike Steak"
     },
     {
+     "type": "food",
+     "name": "Dragonbreath Chili"
+    },
+    {
      "type": "explosive",
      "name": "Goblin Sapper Charge"
+    },
+    {
+     "type": "explosive",
+     "name": "Ez-Thro Dynamite II"
     }
    ]
   },
@@ -962,13 +994,23 @@
      "rank": 2
     },
     {
-     "slot": "Two-Hand",
-     "name": "Enchant 2H Weapon - Agility",
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Crusader",
      "rank": 1
     },
     {
-     "slot": "Two-Hand",
-     "name": "Enchant 2H Weapon - Superior Impact",
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Agility",
+     "rank": 2
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Crusader",
+     "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Weapon - Agility",
      "rank": 2
     },
     {
@@ -996,12 +1038,28 @@
      "name": "Flask of Natural Aggression"
     },
     {
+     "type": "flask",
+     "name": "Flask of Natural Precision"
+    },
+    {
      "type": "elixir",
      "name": "Elixir of the Mongoose"
     },
     {
      "type": "elixir",
      "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
+     "name": "Greater Mageblood Elixir"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Fortitude"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Strength"
     },
     {
      "type": "zanza",
@@ -1024,12 +1082,24 @@
      "name": "Elemental Sharpening Stone"
     },
     {
+     "type": "stone",
+     "name": "Dense Sharpening Stone"
+    },
+    {
      "type": "food",
      "name": "Swiftstrike Steak"
     },
     {
+     "type": "food",
+     "name": "Dragonbreath Chili"
+    },
+    {
      "type": "explosive",
      "name": "Goblin Sapper Charge"
+    },
+    {
+     "type": "explosive",
+     "name": "Ez-Thro Dynamite II"
     }
    ]
   },
@@ -3818,7 +3888,7 @@
     },
     {
      "slot": "Chest",
-     "name": "Forceful Rugged Armor Kit",
+     "name": "Enchant Chest - Stats",
      "rank": 2
     },
     {
@@ -3848,17 +3918,17 @@
     },
     {
      "slot": "Legs",
-     "name": "Forceful Rugged Armor Kit",
+     "name": "Lesser Arcanum of Voracity (Strength)",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Greater Agility",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Minor Speed",
+     "name": "Enchant Boots - Greater Agility",
      "rank": 2
     },
     {
@@ -3878,6 +3948,10 @@
      "name": "Flask of Natural Aggression"
     },
     {
+     "type": "flask",
+     "name": "Flask of the Titans"
+    },
+    {
      "type": "elixir",
      "name": "Elixir of the Grizzly"
     },
@@ -3892,6 +3966,10 @@
     {
      "type": "elixir",
      "name": "Winterfall Firewater"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Mongoose"
     },
     {
      "type": "zanza",
@@ -3914,8 +3992,16 @@
      "name": "Elemental Sharpening Stone"
     },
     {
+     "type": "stone",
+     "name": "Dense Weightstone"
+    },
+    {
      "type": "food",
      "name": "Bear Bruscitti"
+    },
+    {
+     "type": "food",
+     "name": "Smoked Desert Dumplings"
     },
     {
      "type": "explosive",

@@ -5,7 +5,7 @@
  "spec": "survival",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -19,6 +19,10 @@
     {
      "name": "Backwood Helm",
      "source": "Quest (Dire Maul)"
+    },
+    {
+     "name": "Beastmaster's Cap",
+     "source": "Quest"
     }
    ]
   },
@@ -31,11 +35,11 @@
     },
     {
      "name": "Amulet of the Darkmoon",
-     "source": "Darkmoon Faire (1200 tickets)"
+     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate"
     },
     {
-     "name": "Prismatic Pendant",
-     "source": "Baron Rivendare (Stratholme)"
+     "name": "Beads of Ogre Might",
+     "source": "Reward from the quest Falrin's Vendetta"
     }
    ]
   },
@@ -44,15 +48,15 @@
    "items": [
     {
      "name": "Darkspear Epaulets",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
+     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted) 18g 96s 16c"
     },
     {
      "name": "Theramore Epaulets",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), 17g 26s 1c"
     },
     {
-     "name": "Stratholme Militia Shoulderguard",
-     "source": "Zone Drop (Stratholme)"
+     "name": "Death's Clutch",
+     "source": "Ras Frostwhisper (Scholomance)"
     }
    ]
   },
@@ -64,12 +68,12 @@
      "source": "Baron Rivendare (Stratholme)"
     },
     {
-     "name": "Shifting Cloak",
-     "source": "Crafted with Leatherworking"
+     "name": "Howler's Furs",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Shadow Prowler's Cloak",
-     "source": "General Drakkisath (Blackrock Spire)"
+     "name": "Heliotrope Cloak",
+     "source": "Zone Drop (Dire Maul)"
     }
    ]
   },
@@ -91,11 +95,11 @@
     },
     {
      "name": "Beastmaster's Bindings",
-     "source": "Quest"
+     "source": "Quest Vendor: 25g"
     },
     {
-     "name": "Satyrhide Armbands",
-     "source": "Reward from the quest Lethtendris's Web"
+     "name": "Slashclaw Bracers",
+     "source": "Halycon (Blackrock Spire)"
     }
    ]
   },
@@ -103,16 +107,8 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Raider Gloves",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
-    },
-    {
-     "name": "Theramore Gloves",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
-    },
-    {
-     "name": "Gordok's Gloves",
-     "source": "Reward from the quest Unfinished Gordok Business"
+     "name": "Devilsaur Gauntlets",
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -121,7 +117,7 @@
    "items": [
     {
      "name": "Ranger's Belt",
-     "source": "Reals vendor in Booty Bay (100 Reals)"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
      "name": "Warpwood Binding",
@@ -129,7 +125,7 @@
     },
     {
      "name": "Defiler's Chain Girdle",
-     "source": "Rutherford Twing (Arathi Highlands), The Defilers (Honored)"
+     "source": "Rutherford Twing (Arathi Highlands), The Defilers (Honored), 7g 96s 84c"
     }
    ]
   },
@@ -137,16 +133,16 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
      "name": "Plaguehound Leggings",
      "source": "Trash in Stratholme"
     },
     {
-     "name": "Legguards of the Chromatic Defier",
-     "source": "Reward from the quest Legplates of the Chromatic Defier"
-    },
-    {
-     "name": "Beaststalker's Pants",
-     "source": "Baron Rivendare (Stratholme) Black Market"
+     "name": "Blademaster Leggings",
+     "source": "The Beast (Blackrock Spire)"
     }
    ]
   },
@@ -154,16 +150,16 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Windreaver Greaves",
-     "source": "Kirtonos the Herald (Scholomance)"
-    },
-    {
      "name": "Beastmaster's Boots",
      "source": "Quest"
     },
     {
-     "name": "Shadowcraft Boots",
-     "source": "Rattlegore (Scholomance) Black Market"
+     "name": "Windreaver Greaves",
+     "source": "Kirtonos the Herald (Scholomance)"
+    },
+    {
+     "name": "Bloodmail Boots",
+     "source": "Zone Drop (Scholomance)"
     }
    ]
   },
@@ -172,15 +168,15 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted) Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), 75g 55s 55c Frostwolf Clan (Horde) (Exalted), 75g 55s 55c"
     },
     {
-     "name": "Tarnished Elven Ring",
-     "source": "Zone Drop (Dire Maul)"
+     "name": "Amalgam's Band",
+     "source": "Kormok (Scholomance)"
     },
     {
-     "name": "Eagle's Head Signet",
-     "source": "Reward from the quest Blackmaw Reclamation"
+     "name": "Cutthroat's Signet",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     }
    ]
   },
@@ -188,16 +184,16 @@
    "slot": "Ring 2",
    "items": [
     {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath (Blackrock Spire)"
+    },
+    {
+     "name": "Amalgam's Band",
+     "source": "Kormok (Scholomance)"
+    },
+    {
      "name": "Cutthroat's Signet",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
-     "name": "Tarnished Elven Ring",
-     "source": "Zone Drop (Dire Maul)"
-    },
-    {
-     "name": "Eagle's Head Signet",
-     "source": "Reward from the quest Blackmaw Reclamation"
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     }
    ]
   },
@@ -209,8 +205,8 @@
      "source": "Overlord Wyrmthalak (Blackrock Spire)"
     },
     {
-     "name": "Highborne Research Tablet",
-     "source": "Reward from the quest Your Final Reward"
+     "name": "Blackhand's Breadth",
+     "source": "Quest (Blackrock Spire)"
     }
    ]
   },
@@ -218,25 +214,46 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Blackhand's Breadth",
-     "source": "Quest (Blackrock Spire)"
-    },
-    {
      "name": "Highborne Research Tablet",
      "source": "Reward from the quest Your Final Reward"
+    },
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Quest (Blackrock Spire)"
     }
    ]
   },
   {
-   "slot": "Two-Hand",
+   "slot": "Main-Hand",
    "items": [
     {
-     "name": "The Blackrock Slicer",
-     "source": "Spirestone Battle Lord (Blackrock Spire)"
+     "name": "Teebu's Blazing Longsword",
+     "source": "World drop"
     },
     {
-     "name": "Arcanite Reaper",
-     "source": "Crafted with Blacksmithing"
+     "name": "Sword of Zeal",
+     "source": "World drop"
+    },
+    {
+     "name": "Dal'Rend's Sacred Charge",
+     "source": "Warchief Rend Blackhand (Blackrock Spire)"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Distracting Dagger",
+     "source": "Prince Tortheldrin (Dire Maul)"
+    },
+    {
+     "name": "Alcor's Sunrazor",
+     "source": "Blackhand Assassin (Blackrock Spire)"
+    },
+    {
+     "name": "Bonescraper",
+     "source": "Baron Rivendare (Stratholme)"
     }
    ]
   },
@@ -244,16 +261,16 @@
    "slot": "Ranged",
    "items": [
     {
-     "name": "Bloodseeker",
-     "source": "Quest (Alterac Valley)"
+     "name": "Satyr's Bow",
+     "source": "Zevrim Thornhoof (Dire Maul)"
+    },
+    {
+     "name": "Blackcrow",
+     "source": "Shadow Hunter Vosh'gajin (Blackrock Spire)"
     },
     {
      "name": "Deep Jungle Rifle",
      "source": "Thunderhoof (The Shaper's Terrace)"
-    },
-    {
-     "name": "Heartseeking Crossbow",
-     "source": "World drop"
     }
    ]
   }

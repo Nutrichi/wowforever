@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18471,
+      "id": 18469,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 22011,
+      "id": 226885,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -35601,6 +35601,48 @@
       "id": 13522,
       "icon": "inv_enchant_formulagood_01",
       "quality": null
+    },
+    "Mooncloth Gloves": {
+      "kind": "item",
+      "id": 18409,
+      "icon": "inv_gauntlets_17",
+      "quality": 3
+    },
+    "Dragonbreath Chili": {
+      "kind": "item",
+      "id": 12217,
+      "icon": "inv_drink_17",
+      "quality": 1
+    },
+    "Ez-Thro Dynamite II": {
+      "kind": "item",
+      "id": 18588,
+      "icon": "inv_misc_bomb_03",
+      "quality": 1
+    },
+    "Flask of Natural Precision": {
+      "kind": "item",
+      "id": 274275,
+      "icon": "inv_potionc_3",
+      "quality": 2
+    },
+    "Elixir of Greater Strength": {
+      "kind": "item",
+      "id": 9206,
+      "icon": "inv_potion_59",
+      "quality": 1
+    },
+    "Dense Weightstone": {
+      "kind": "item",
+      "id": 12643,
+      "icon": "inv_stone_weightstone_05",
+      "quality": 1
+    },
+    "Smoked Desert Dumplings": {
+      "kind": "item",
+      "id": 20452,
+      "icon": "inv_misc_food_64",
+      "quality": 1
     }
   }
 }
