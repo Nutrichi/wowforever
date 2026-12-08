@@ -141,6 +141,9 @@ export default function whAutolink(fctx) {
         if (p.tagName === 'blockquote') inQuote = true;
         const cls = p.properties?.className;
         if (Array.isArray(cls) && cls.some((c) => String(c).startsWith('wf-embed'))) return;
+        // Opt-out per stuk tekst (8 december 2026): <strong class="wf-nolink">of Holy Wrath</strong>,
+        // een suffix is geen spell, ook al heet hij zo.
+        if (String(Array.isArray(cls) ? cls.join(' ') : cls ?? p.properties?.class ?? '').split(/\s+/).includes('wf-nolink')) return;
         if (p.tagName === 'td') inCell = true;
       }
       /*
@@ -152,13 +155,16 @@ export default function whAutolink(fctx) {
       const parent = ctx.parent(node);
       if (parent?.children) {
         let open = 0;
+        let nolink = 0;
         for (const sibling of parent.children) {
           // De knopen zijn kopieën, dus vergelijken op soort en tekst, niet op identiteit.
           if (sibling === node || (sibling.type === 'text' && sibling.value === node.value)) break;
           if (sibling.type === 'raw' && typeof sibling.value === 'string') {
             open += (sibling.value.match(/<a[\s>]/g) ?? []).length - (sibling.value.match(/<\/a>/g) ?? []).length;
+            nolink += (sibling.value.match(/<strong class="wf-nolink">/g) ?? []).length - (sibling.value.match(/<\/strong>/g) ?? []).length;
           }
         }
+        if (nolink > 0) return;
         if (open > 0) {
           // Die naam is hier al een link: telt als eerste vermelding in de lopende tekst.
           re.lastIndex = 0;

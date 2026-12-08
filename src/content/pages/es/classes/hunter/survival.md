@@ -3,7 +3,7 @@ title: "Survival Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Survival Hunter: build de nivel 60 y melee weaving"
 description: "El Survival Hunter en WoW Forever: las builds cuerpo a cuerpo y de weaving de nivel 60 con Lone Wolf y Strider Kick, la rotación, el maná con Resourcefulness y las razas."
 short: "Survival Hunter"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: es
 manual: true
 faq:
@@ -202,7 +202,7 @@ Para una banda a nivel 60:
 
 ### Stats y equipo
 
-A nivel 60 el orden es: golpe, probabilidad de crítico, celeridad, Agilidad, Fuerza, poder de ataque, Intelecto, Espíritu, Aguante. Lo que hace cada stat:
+A nivel 60 el orden es: golpe, probabilidad de crítico, celeridad, Agilidad, Intelecto, Fuerza, poder de ataque, Espíritu, Aguante. Lo que hace cada stat:
 
 - **Agility**: 2 de poder de ataque a distancia y 1 cuerpo a cuerpo por punto, y crítico, más o menos un 1% por cada 53 de Agility en el nivel 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> suma un 10%.
 - **Hit**: contra un jefe de nivel 63 necesitas un 9% con 300 de habilidad con armas, o un 6% con 305. Vale para los ataques a distancia y las armas cuerpo a cuerpo de dos manos. Surefooted ya da un 3%.

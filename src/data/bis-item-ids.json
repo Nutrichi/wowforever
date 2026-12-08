@@ -35673,6 +35673,36 @@
       "id": 13353,
       "icon": "inv_misc_book_06",
       "quality": 4
+    },
+    "Elixir of Greater Intellect": {
+      "kind": "item",
+      "id": 9179,
+      "icon": "inv_potion_10",
+      "quality": 1
+    },
+    "Lesser Arcanum of Voracity": {
+      "kind": "item",
+      "id": 11649,
+      "icon": "inv_misc_gem_03",
+      "quality": 2
+    },
+    "Whipper Root Tuber": {
+      "kind": "item",
+      "id": 11951,
+      "icon": "inv_misc_food_55",
+      "quality": 1
+    },
+    "Steaming Stag Steak": {
+      "kind": "item",
+      "id": 250071,
+      "icon": "inv_misc_food_meat_cooked_01",
+      "quality": 1
+    },
+    "Dense Dynamite": {
+      "kind": "item",
+      "id": 18641,
+      "icon": "inv_misc_bomb_06",
+      "quality": 1
     }
   }
 }

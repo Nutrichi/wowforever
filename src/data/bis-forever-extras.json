@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -714,6 +714,10 @@
      "name": "Flask of Natural Aggression"
     },
     {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
      "type": "elixir",
      "name": "Elixir of the Mongoose"
     },
@@ -728,6 +732,14 @@
     {
      "type": "elixir",
      "name": "Elixir of Greater Fortitude"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Intellect"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Sages"
     },
     {
      "type": "zanza",
@@ -747,7 +759,7 @@
     },
     {
      "type": "oil",
-     "name": "Brilliant Mana Oil"
+     "name": "Lesser Mana Oil"
     },
     {
      "type": "food",
@@ -884,6 +896,10 @@
      "name": "Flask of Natural Aggression"
     },
     {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
      "type": "elixir",
      "name": "Elixir of the Mongoose"
     },
@@ -898,6 +914,14 @@
     {
      "type": "elixir",
      "name": "Elixir of Greater Fortitude"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Greater Intellect"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Sages"
     },
     {
      "type": "zanza",
@@ -917,7 +941,7 @@
     },
     {
      "type": "oil",
-     "name": "Brilliant Mana Oil"
+     "name": "Lesser Mana Oil"
     },
     {
      "type": "food",
@@ -2175,12 +2199,12 @@
    "enchants": [
     {
      "slot": "Head",
-     "name": "Arcanum of Focus",
+     "name": "Lesser Arcanum of Voracity",
      "rank": 1
     },
     {
      "slot": "Head",
-     "name": "Lesser Arcanum of Voracity (Intellect)",
+     "name": "Arcanum of Focus",
      "rank": 2
     },
     {
@@ -2195,13 +2219,8 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Superior Defense",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 1
-    },
-    {
-     "slot": "Back",
-     "name": "Enchant Cloak - Greater Defense",
-     "rank": 2
     },
     {
      "slot": "Chest",
@@ -2210,7 +2229,7 @@
     },
     {
      "slot": "Chest",
-     "name": "Enchant Chest - Major Intellect",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -2225,38 +2244,38 @@
     },
     {
      "slot": "Hands",
+     "name": "Enchant Gloves - Minor Haste",
+     "rank": 1
+    },
+    {
+     "slot": "Hands",
      "name": "Mystic Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Legs",
+     "name": "Lesser Arcanum of Voracity",
      "rank": 1
     },
     {
      "slot": "Legs",
      "name": "Arcanum of Focus",
-     "rank": 1
-    },
-    {
-     "slot": "Legs",
-     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Boots - Speed",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Spirit",
+     "name": "Mystic Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Main-Hand",
      "name": "Enchant Weapon - Insight",
      "rank": 1
-    },
-    {
-     "slot": "Main-Hand",
-     "name": "Enchant Weapon - Healing Power",
-     "rank": 2
     },
     {
      "slot": "Off-Hand",
@@ -2265,12 +2284,12 @@
     },
     {
      "slot": "Two-Hand",
-     "name": "Enchant 2H Weapon - Mighty Healing Power",
+     "name": "Enchant Weapon - Insight",
      "rank": 1
     },
     {
      "slot": "Two-Hand",
-     "name": "Enchant Weapon - Insight",
+     "name": "Enchant 2H Weapon - Mighty Healing Power",
      "rank": 2
     }
    ],
@@ -2304,12 +2323,16 @@
      "name": "Dark Rune"
     },
     {
+     "type": "rune",
+     "name": "Demonic Rune"
+    },
+    {
      "type": "oil",
-     "name": "Brilliant Mana Oil"
+     "name": "Lesser Mana Oil"
     },
     {
      "type": "food",
-     "name": "Sunrise Omelette"
+     "name": "Sage's Tea"
     },
     {
      "type": "alcohol",
@@ -4140,11 +4163,7 @@
    "consumables": [
     {
      "type": "flask",
-     "name": "Flask of Natural Aggression"
-    },
-    {
-     "type": "elixir",
-     "name": "Elixir of the Grizzly"
+     "name": "Flask of the Titans"
     },
     {
      "type": "elixir",
@@ -4152,11 +4171,19 @@
     },
     {
      "type": "elixir",
+     "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
      "name": "Juju Might"
     },
     {
      "type": "elixir",
-     "name": "Winterfall Firewater"
+     "name": "Elixir of the Phalanx"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Minor Force"
     },
     {
      "type": "zanza",
@@ -4164,23 +4191,35 @@
     },
     {
      "type": "potion",
-     "name": "Major Frenzy Potion"
-    },
-    {
-     "type": "potion",
-     "name": "Major Healing Potion"
-    },
-    {
-     "type": "potion",
      "name": "Mighty Rage Potion"
     },
     {
+     "type": "potion",
+     "name": "Whipper Root Tuber"
+    },
+    {
      "type": "stone",
-     "name": "Elemental Sharpening Stone"
+     "name": "Dense Sharpening Stone"
+    },
+    {
+     "type": "food",
+     "name": "Smoked Desert Dumplings"
+    },
+    {
+     "type": "food",
+     "name": "Steaming Stag Steak"
     },
     {
      "type": "food",
      "name": "Bear Bruscitti"
+    },
+    {
+     "type": "food",
+     "name": "Dragonbreath Chili"
+    },
+    {
+     "type": "explosive",
+     "name": "Dense Dynamite"
     },
     {
      "type": "explosive",

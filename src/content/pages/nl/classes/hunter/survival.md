@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Survival Hunter: build voor level 60 en melee weaving"
 description: "De Survival Hunter in WoW Forever: de melee- en weavingbuild voor level 60 met Lone Wolf en Strider Kick, de rotatie, mana met Resourcefulness, stats en races."
 short: "Survival Hunter"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -202,7 +202,7 @@ Voor een raid op level 60:
 
 ### Stats en gear
 
-Op level 60 is de volgorde: hit, critical strike chance, haste, Agility, Strength, attack power, Intellect, Spirit, Stamina. Wat elke stat doet:
+Op level 60 is de volgorde: hit, critical strike chance, haste, Agility, Intellect, Strength, attack power, Spirit, Stamina. Wat elke stat doet:
 
 - **Agility**: 2 ranged en 1 melee attack power per punt, en critical strike chance, ongeveer 1% per 53 Agility op level 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> geeft er 10% bij.
 - **Hit**: tegen een boss van level 63 heb je 9% nodig met 300 weapon skill, of 6% met 305. Dat geldt voor ranged-aanvallen en tweehandige melee-wapens. Surefooted geeft al 3%.

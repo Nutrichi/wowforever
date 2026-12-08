@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Survival Hunter: Build für Level 60 und Melee Weaving"
 description: "Der Survival Hunter in WoW Forever: der Nahkampf- und der Weaving-Build für Level 60 mit Lone Wolf und Strider Kick, die Rotation, Mana mit Resourcefulness, Werte und Völker."
 short: "Survival Hunter"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: de
 manual: true
 faq:
@@ -202,7 +202,7 @@ Für einen Raid auf Level 60:
 
 ### Werte und Ausrüstung
 
-Auf Level 60 ist die Reihenfolge: Trefferchance, kritische Trefferchance, Tempo, Beweglichkeit, Stärke, Angriffskraft, Intelligenz, Willenskraft, Ausdauer. Was jeder Wert bringt:
+Auf Level 60 ist die Reihenfolge: Trefferchance, kritische Trefferchance, Tempo, Beweglichkeit, Intelligenz, Stärke, Angriffskraft, Willenskraft, Ausdauer. Was jeder Wert bringt:
 
 - **Agility**: 2 Fernkampf- und 1 Nahkampfangriffskraft pro Punkt und kritische Trefferchance, etwa 1 % pro 53 Agility auf Level 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> gibt 10 % dazu.
 - **Hit**: Gegen einen Boss auf Level 63 brauchst du 9 % mit 300 Waffenfertigkeit oder 6 % mit 305. Das gilt für Fernkampfangriffe und Zweihand-Nahkampfwaffen. Surefooted gibt schon 3 %.

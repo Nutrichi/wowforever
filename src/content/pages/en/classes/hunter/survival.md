@@ -3,7 +3,7 @@ title: "Survival Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Survival Hunter: level 60 build and melee weaving"
 description: "The Survival Hunter in WoW Forever: the melee and weaving builds for level 60 with Lone Wolf and Strider Kick, the rotation, mana with Resourcefulness, stats and races."
 short: "Survival Hunter"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: en
 faq:
   - q: "Is Survival Hunter good in WoW Forever?"
@@ -201,7 +201,7 @@ For a raid at level 60:
 
 ### Stats and gear
 
-At level 60 the priority is: hit, critical strike chance, haste, Agility, Strength, attack power, Intellect, Spirit, Stamina. What each stat does:
+At level 60 the priority is: hit, critical strike chance, haste, Agility, Intellect, Strength, attack power, Spirit, Stamina. What each stat does:
 
 - **Agility**: 2 ranged and 1 melee attack power per point, and critical strike chance, about 1% per 53 Agility at level 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> adds 10%.
 - **Hit**: against a level 63 boss you need 9% with 300 weapon skill, or 6% with 305. That goes for ranged attacks and two-handed melee weapons. Surefooted already gives 3%.
