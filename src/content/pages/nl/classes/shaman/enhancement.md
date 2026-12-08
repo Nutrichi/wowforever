@@ -3,7 +3,7 @@ title: "Gids voor de Enhancement Shaman in WoW Forever"
 metaTitle: "WoW Forever Enhancement Shaman: build, Stormstrike, totems"
 description: "De Enhancement Shaman in WoW Forever: de build voor level 60, Stormstrike en Maelstrom Weapon, de rotatie, totems, mana, tanken, stats en races."
 short: "Enhancement Shaman"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update 6 december:** op 7 december geeft Maelstrom Weapon ook 1/3/5/7/9% spell hit, en doet Lightning Bolt 3/6/9/12/15% meer schade per stack. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 7 december:** sinds 7 december geeft Maelstrom Weapon ook 1/3/5/7/9% spell hit, en doet Lightning Bolt 3/6/9/12/15% meer schade per stack. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 12 november:** door een vertraging kwam de hotfix van 10 november pas op 12 november om 19.45 Belgische tijd op de realms. Hij veranderde Stormstrike, Mental Dexterity en Maelstrom Weapon, en een weapon imbue werkt nu naast een wapentotem. Deze gids volgt de nieuwe waarden, meer in [onze post](/nl/news/enhancement-changes-go-live-two-days-late/).
 

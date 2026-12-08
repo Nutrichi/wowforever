@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "De gids van Dire Maul North voor WoW Forever: route en bazen"
 description: "Zo speel je Dire Maul North in WoW Forever: de sleutels en deuren, de Tribute Run met het Gordok Ogre Suit en de val voor Slip'kik, de buff King of the Gordok en elke baas."
 short: "Gids"
-updated: 2026-10-28
+updated: 2026-12-08
 lang: nl
 manual: true
 sources:
@@ -53,6 +53,8 @@ In een Tribute Run sterft alleen King Gordok. De wachters, Captain Kromcrush en 
 5. **Gordok.** Dood King Gordok en houd Cho'Rush in leven: één speler blijft Cho'Rush onderbreken.
 
 De kist Gordok Tribute verschijnt naast de troon. Leven alle wachters nog, dan zitten er de meeste zeldzame items in; is er een wachter gestorven, alleen ongewone. Daarna verschijnt Mizzle the Crafty, die de buff King of the Gordok geeft. Daarmee verkoopt Stomper Kreeg drank en geven de drie wachters elk een buff van twee uur: Mol'dar's Moxie (Stamina), Fengus' Ferocity (Attack Power) en Slip'kik's Savvy (spell crit). De buffs verdwijnen als je sterft.
+
+Sinds de hotfixes van 7 december gaat buit die bindt bij oppakken, ook de Gordok Tribute-kist, alleen naar spelers die erbij waren toen de baas stierf.
 
 ## De bazen
 

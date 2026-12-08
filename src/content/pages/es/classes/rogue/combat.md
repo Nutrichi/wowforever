@@ -3,7 +3,7 @@ title: "Combat Rogue en WoW Forever: la guía"
 metaTitle: "WoW Forever Combat Rogue: builds de Hack and Slash hasta el 60"
 description: "El Combat Rogue en WoW Forever: Hack and Slash para cada tipo de arma, dos builds de nivel 60 (estándar y dagas), Blade Flurry, Adrenaline Rush, energía, venenos y razas."
 short: "Combat Rogue"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: es
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/combat/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Aggression aumenta Eviscerate y Sinister Strike un 10/20/30%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 7 de diciembre:** desde el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Aggression aumenta Eviscerate y Sinister Strike un 10/20/30%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 

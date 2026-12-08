@@ -25,6 +25,8 @@ Einige Talente, die Blizzard aus den Bäumen von World of Warcraft: Forever entf
   </button>
 </figure>
 
+> **Update vom 8. Dezember:** Blizzard hat den Bug mit den Hotfixes vom 7. Dezember behoben. Die Talente lassen sich nicht mehr lernen, und die Punkte darin wurden erstattet. Mehr in [unserem Beitrag](/de/news/hidden-talents-fixed-and-points-refunded/).
+
 ## Improved Serpent Sting ist zurück
 
 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19464"><img class="wf-wh__icon" src="/wh/ability_hunter_quickshot.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Serpent Sting</a> war in Classic ein Talent mit fünf Punkten und steht nicht mehr im sichtbaren Baum von Forever. Sobald genug Punkte für die Talentschwelle ausgegeben sind, lernt das Makro alle fünf. Der Tooltip von <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1232979"><img class="wf-wh__icon" src="/wh/ability_hunter_quickshot.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Serpent Sting</a> ändert sich mit, und die freien Talentpunkte sinken.

@@ -5,7 +5,7 @@
  "spec": "shadow",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -17,12 +17,12 @@
      "source": "General Drakkisath (Upper Black Rock Spire)"
     },
     {
-     "name": "Master's Hat",
-     "source": "World drop"
+     "name": "Virtuous Cowl",
+     "source": "Tier 0.5 Quest"
     },
     {
-     "name": "Green Lens",
-     "source": "Crafted with Engineering"
+     "name": "Master's Hat",
+     "source": "World drop"
     }
    ]
   },
@@ -183,22 +183,9 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Songstone of Ironforge",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Don Rodrigo's Band",
+     "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
     },
-    {
-     "name": "Don Mauricio's Band of Domination",
-     "source": "Darkmaster Gandling (Scholomance)"
-    },
-    {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
-    }
-   ]
-  },
-  {
-   "slot": "Ring 2",
-   "items": [
     {
      "name": "Rune Band of Wizardry",
      "source": "Lord Valthalak (Upper Blackrock Spire)"
@@ -206,10 +193,23 @@
     {
      "name": "Don Mauricio's Band of Domination",
      "source": "Darkmaster Gandling (Scholomance)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak (Upper Blackrock Spire)"
+    },
+    {
+     "name": "Don Mauricio's Band of Domination",
+     "source": "Darkmaster Gandling (Scholomance)"
     }
    ]
   },
@@ -268,16 +268,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Book of the Dead",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    },
+    {
      "name": "Tome of Shadow Force",
      "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
     },
     {
      "name": "Obsidian Bauble",
      "source": "Pusillin (Dire Maul)"
-    },
-    {
-     "name": "Master's Rod",
-     "source": "World drop"
     }
    ]
   },
@@ -293,8 +293,8 @@
      "source": "Darkmaster Gandling (Scholomance)"
     },
     {
-     "name": "Rod of the Ogre Magi",
-     "source": "Mizzle the Crafty (Dire Maul)"
+     "name": "Nanaya's Control Spire",
+     "source": "Nanaya (The Shaper's Terrace)"
     }
    ]
   },
@@ -325,12 +325,12 @@
      "source": "General Drakkisath (Upper Black Rock Spire)"
     },
     {
-     "name": "Master's Hat",
-     "source": "World drop"
+     "name": "Virtuous Cowl",
+     "source": "Tier 0.5 Quest"
     },
     {
-     "name": "Green Lens",
-     "source": "Crafted with Engineering"
+     "name": "Master's Hat",
+     "source": "World drop"
     }
    ]
   },
@@ -491,22 +491,9 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Eye of Orgrimmar",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Don Rodrigo's Band",
+     "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
     },
-    {
-     "name": "Don Mauricio's Band of Domination",
-     "source": "Darkmaster Gandling (Scholomance)"
-    },
-    {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
-    }
-   ]
-  },
-  {
-   "slot": "Ring 2",
-   "items": [
     {
      "name": "Rune Band of Wizardry",
      "source": "Lord Valthalak (Upper Blackrock Spire)"
@@ -514,10 +501,23 @@
     {
      "name": "Don Mauricio's Band of Domination",
      "source": "Darkmaster Gandling (Scholomance)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak (Upper Blackrock Spire)"
+    },
+    {
+     "name": "Don Mauricio's Band of Domination",
+     "source": "Darkmaster Gandling (Scholomance)"
     }
    ]
   },
@@ -576,16 +576,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Book of the Dead",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    },
+    {
      "name": "Tome of Shadow Force",
      "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
     },
     {
      "name": "Obsidian Bauble",
      "source": "Pusillin (Dire Maul)"
-    },
-    {
-     "name": "Master's Rod",
-     "source": "World drop"
     }
    ]
   },
@@ -601,8 +601,8 @@
      "source": "Darkmaster Gandling (Scholomance)"
     },
     {
-     "name": "Rod of the Ogre Magi",
-     "source": "Mizzle the Crafty (Dire Maul)"
+     "name": "Nanaya's Control Spire",
+     "source": "Nanaya (The Shaper's Terrace)"
     }
    ]
   },

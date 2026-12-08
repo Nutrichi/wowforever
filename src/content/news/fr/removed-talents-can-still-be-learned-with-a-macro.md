@@ -25,6 +25,8 @@ Certains talents que Blizzard a retirés des arbres de World of Warcraft: Foreve
   </button>
 </figure>
 
+> **Mise à jour du 8 décembre :** Blizzard a corrigé le bug dans les correctifs du 7 décembre. Ces talents ne s’apprennent plus, et les points dépensés ont été remboursés. Plus dans [notre article](/fr/news/hidden-talents-fixed-and-points-refunded/).
+
 ## Improved Serpent Sting est de retour
 
 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19464"><img class="wf-wh__icon" src="/wh/ability_hunter_quickshot.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Serpent Sting</a> était un talent à cinq points dans Classic et ne figure plus dans l’arbre visible de Forever. Dès que assez de points sont dépensés pour passer le palier de talents, la macro apprend les cinq. L’infobulle de <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1232979"><img class="wf-wh__icon" src="/wh/ability_hunter_quickshot.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Serpent Sting</a> change avec, et le nombre de points de talent libres diminue.

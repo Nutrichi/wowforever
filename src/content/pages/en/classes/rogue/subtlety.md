@@ -3,7 +3,7 @@ title: "Subtlety Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Subtlety Rogue: Ambush and bleed builds to 60"
 description: "The Subtlety Rogue in WoW Forever: an Ambush build and a bleed build, both with Death Mark, for level 60, with rotations, Energy, Shank, poisons and races."
 short: "Subtlety Rogue"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: en
 faq:
   - q: "Is Subtlety Rogue good in PvE in WoW Forever?"
@@ -26,7 +26,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Update 6 December:** on 7 December Rogues get more damage (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%). Hemorrhage deals 145% weapon damage, 210% with a dagger, and raises Rupture and Garrote by 40%. Boot Knife makes the next finisher 10 Energy cheaper, and the cap of Death Mark goes up by 50%. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 7 December:** since 7 December Rogues get more damage (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%). Hemorrhage deals 145% weapon damage, 210% with a dagger, and raises Rupture and Garrote by 40%. Boot Knife makes the next finisher 10 Energy cheaper, and the cap of Death Mark goes up by 50%. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 

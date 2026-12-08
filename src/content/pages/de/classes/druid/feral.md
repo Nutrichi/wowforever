@@ -3,7 +3,7 @@ title: "Feral Druid in WoW Forever: der Guide"
 metaTitle: "WoW Forever Feral Druid: Katzen- und Bärenbuilds, Rotation, Werte"
 description: "Der Feral Druid in WoW Forever: Builds für Level 60 für Raids, Leveln und PvP, Shifting Power und Primal Bite, die Rotationen als Katze und Bär, Werte und Völker."
 short: "Feral Druid"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: de
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember bekommen Bären Natural Reaction mit 2/4/6/8/10% Ausweichen, Thick Hide mit 1/2/3 Rüstung pro Level und ein Lacerate mit 20% Waffenschaden pro Stapel, während Maul, Lacerate und Primal Bite weniger Bedrohung pro Schadenspunkt erzeugen. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 7. Dezember:** Seit dem 7. Dezember bekommen Bären Natural Reaction mit 2/4/6/8/10% Ausweichen, Thick Hide mit 1/2/3 Rüstung pro Level und ein Lacerate mit 20% Waffenschaden pro Stapel, während Maul, Lacerate und Primal Bite weniger Bedrohung pro Schadenspunkt erzeugen. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Der Feral Druid in WoW Forever ist zwei Specs in einer: eine Katze, die mit Energie und Combo Points Nahkampfschaden macht, und ein Bär, der mit Wut tankt. Du kannst für eine der beiden bauen oder beide behalten. Das alte Powershifting ist weg, aber Shifting Power wandelt Mana in Energie um, und du kannst Verbrauchsgüter nutzen und mit den meisten NPCs sprechen, ohne die Form zu verlassen. Dieser Guide behandelt vier Builds für Level 60, die wichtigsten Talente, beide Rotationen, Ressourcen, Werte und Völker.
 

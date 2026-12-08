@@ -3,7 +3,7 @@ title: "Subtlety Rogue dans WoW Forever : le guide"
 metaTitle: "WoW Forever Subtlety Rogue : builds Ambush et saignements"
 description: "Le Subtlety Rogue dans WoW Forever : un build Ambush et un build saignements, tous deux avec Death Mark, au niveau 60, avec rotations, Énergie, Shank, poisons et races."
 short: "Subtlety Rogue"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: fr
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre les Rogues gagnent des dégâts (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Rupture et Garrote +18 %). Hemorrhage inflige 145 % des dégâts de l'arme, 210 % avec une dague, et augmente Rupture et Garrote de 40 %. Boot Knife réduit de 10 points d'Energy le prochain coup de grâce, et le plafond de Death Mark augmente de 50 %. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 7 décembre :** depuis le 7 décembre les Rogues gagnent des dégâts (Eviscerate +11 %, Deadly Poison +35 %, Instant Poison +20 %, Rupture et Garrote +18 %). Hemorrhage inflige 145 % des dégâts de l'arme, 210 % avec une dague, et augmente Rupture et Garrote de 40 %. Boot Knife réduit de 10 points d'Energy le prochain coup de grâce, et le plafond de Death Mark augmente de 50 %. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 

@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Guía de Dire Maul North para WoW Forever: Tribute Run, ruta y jefes"
 description: "Cómo hacer Dire Maul North en WoW Forever: las llaves y puertas, el Tribute Run con el Gordok Ogre Suit y la trampa para Slip'kik, el beneficio King of the Gordok y cada jefe."
 short: "Guía"
-updated: 2026-10-28
+updated: 2026-12-08
 lang: es
 manual: true
 sources:
@@ -53,6 +53,8 @@ En un Tribute Run solo muere King Gordok. Los guardias, Captain Kromcrush y Cho'
 5. **Gordok.** Mata a King Gordok y mantén vivo a Cho'Rush: un jugador lo interrumpe sin parar.
 
 El cofre Gordok Tribute aparece junto al trono. Con todos los guardias vivos tiene más objetos raros; si murió algún guardia, solo poco comunes. Después aparece Mizzle the Crafty, que da el beneficio King of the Gordok. Con él, Stomper Kreeg vende bebidas y los tres guardias dan un beneficio de dos horas cada uno: Mol'dar's Moxie (Stamina), Fengus' Ferocity (Attack Power) y Slip'kik's Savvy (crítico de hechizos). Los beneficios se pierden al morir.
+
+Desde los hotfixes del 7 de diciembre, el botín que se liga al recogerlo, también el cofre Gordok Tribute, solo va a los jugadores presentes cuando murió el jefe.
 
 ## Los jefes
 

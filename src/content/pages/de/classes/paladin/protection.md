@@ -3,7 +3,7 @@ title: "Guide zum Protection Paladin für WoW Forever"
 metaTitle: "WoW Forever Protection Paladin: Builds, Rotation und Werte"
 description: "Der Protection Paladin in WoW Forever: das neue Seal of Fury und Templar's Bulwark, sechs Builds für Level 60, Rotation, Abklingzeiten, Siegel, Werte und Völker."
 short: "Protection Paladin"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: de
 manual: true
 faq:
@@ -23,7 +23,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember gibt Righteous Fury 80% mehr Bedrohung, Seal of Fury, Judgement of Fury und Holy Shield machen etwa 18% weniger Schaden, Seal of Fury wandelt 100% seines Schadens in eine Absorption um, und Improved Righteous Fury senkt den erlittenen Schaden um 4/8/12%. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 7. Dezember:** Seit dem 7. Dezember gibt Righteous Fury 80% mehr Bedrohung, Seal of Fury, Judgement of Fury und Holy Shield machen etwa 18% weniger Schaden, Seal of Fury wandelt 100% seines Schadens in eine Absorption um, und Improved Righteous Fury senkt den erlittenen Schaden um 4/8/12%. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Der Protection Paladin in WoW Forever ist der Tank mit Schild, Manabalken und Heiligschaden. Jahrelang fehlte der Spezialisierung eins, um in Raids willkommen zu sein: ein Spott. Forever löst das mit <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, und die Talentbäume bringen Schadensminderung und Hilfe beim Mana. Dieser Guide behandelt die Änderungen, sechs Builds für Level 60, die Rotation, Abklingzeiten, Siegel, Werte und Völker.
 

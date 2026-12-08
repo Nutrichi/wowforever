@@ -392,6 +392,14 @@
      "name": "Juju Might"
     },
     {
+     "type": "elixir",
+     "name": "Gift of Arthas"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Minor Force"
+    },
+    {
      "type": "zanza",
      "name": "Lung Juice Cocktail"
     },
@@ -402,6 +410,14 @@
     {
      "type": "potion",
      "name": "Major Healing Potion"
+    },
+    {
+     "type": "potion",
+     "name": "Mighty Rage Potion"
+    },
+    {
+     "type": "stone",
+     "name": "Dense Weightstone"
     },
     {
      "type": "food",
@@ -3970,6 +3986,10 @@
     {
      "type": "elixir",
      "name": "Elixir of the Mongoose"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Minor Force"
     },
     {
      "type": "zanza",

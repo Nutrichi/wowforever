@@ -3,7 +3,7 @@ title: "Assassination Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Assassination Rogue: poison-builds, Venom en rotatie"
 description: "De Assassination Rogue in WoW Forever: Venom en Shank, Mutilate vanaf level 40, de levelbuild voor de Rogue, de rotatie, Energy en poisons."
 short: "Assassination Rogue"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/assassination/"
 ---
-> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en doet Mutilate 100% wapenschade en 50% meer tegen vergiftigde doelen. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 7 december:** sinds 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en doet Mutilate 100% wapenschade en 50% meer tegen vergiftigde doelen. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 

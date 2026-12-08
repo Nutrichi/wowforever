@@ -3,7 +3,7 @@ title: "Subtlety Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Subtlety Rogue: Ambush- en bleedbuilds tot 60"
 description: "De Subtlety Rogue in WoW Forever: een Ambush-build en een bleedbuild, allebei met Death Mark, voor level 60, met rotaties, Energy, Shank, poisons en races."
 short: "Subtlety Rogue"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%). Hemorrhage doet 145% wapenschade, 210% met een dagger, en verhoogt Rupture en Garrote met 40%. Boot Knife maakt de volgende finisher 10 Energy goedkoper, en het plafond van Death Mark gaat 50% omhoog. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 7 december:** sinds 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%). Hemorrhage doet 145% wapenschade, 210% met een dagger, en verhoogt Rupture en Garrote met 40%. Boot Knife maakt de volgende finisher 10 Energy goedkoper, en het plafond van Death Mark gaat 50% omhoog. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 

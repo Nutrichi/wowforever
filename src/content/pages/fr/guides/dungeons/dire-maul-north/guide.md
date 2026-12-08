@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Guide de Dire Maul North pour WoW Forever : parcours et boss"
 description: "Comment faire Dire Maul North dans WoW Forever : les clés et les portes, le Tribute Run avec le Gordok Ogre Suit et le piège pour Slip'kik, le buff King of the Gordok et chaque boss."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-08
 lang: fr
 manual: true
 sources:
@@ -53,6 +53,8 @@ Dans un Tribute Run, seul King Gordok meurt. Les gardes, Captain Kromcrush et Ch
 5. **Gordok.** Tuez King Gordok et gardez Cho'Rush en vie : un joueur interrompt Cho'Rush sans arrêt.
 
 Le coffre Gordok Tribute apparaît à côté du trône. Si tous les gardes sont en vie, il contient le plus d’objets rares ; si un garde est mort, seulement des objets peu communs. Ensuite apparaît Mizzle the Crafty, qui donne le buff King of the Gordok. Avec lui, Stomper Kreeg vend des boissons et les trois gardes donnent chacun un buff de deux heures : Mol'dar's Moxie (Stamina), Fengus' Ferocity (Attack Power) et Slip'kik's Savvy (critique des sorts). Les buffs disparaissent à la mort.
+
+Depuis les correctifs du 7 décembre, le butin lié quand ramassé, coffre Gordok Tribute compris, ne va qu’aux joueurs présents à la mort du boss.
 
 ## Les boss
 

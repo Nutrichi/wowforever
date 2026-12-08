@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20220,
+      "id": 20069,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31632,7 +31632,7 @@
     },
     "Dryad's Wrist Bindings": {
       "kind": "item",
-      "id": 19595,
+      "id": 19596,
       "icon": "inv_bracer_13",
       "quality": 4
     },
@@ -35643,6 +35643,36 @@
       "id": 20452,
       "icon": "inv_misc_food_64",
       "quality": 1
+    },
+    "Gift of Arthas": {
+      "kind": "item",
+      "id": 9088,
+      "icon": "inv_potion_28",
+      "quality": 1
+    },
+    "Elixir of Minor Force": {
+      "kind": "item",
+      "id": 247755,
+      "icon": "inv_potion_77",
+      "quality": 1
+    },
+    "Virtuous Cowl": {
+      "kind": "item",
+      "id": 226957,
+      "icon": "inv_crown_01",
+      "quality": 4
+    },
+    "Don Rodrigo's Band": {
+      "kind": "item",
+      "id": 21563,
+      "icon": "inv_jewelry_ring_34",
+      "quality": 4
+    },
+    "Book of the Dead": {
+      "kind": "item",
+      "id": 13353,
+      "icon": "inv_misc_book_06",
+      "quality": 4
     }
   }
 }

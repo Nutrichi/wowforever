@@ -3,7 +3,7 @@ title: "Feral Druid en WoW Forever: la guía"
 metaTitle: "WoW Forever Feral Druid: builds de felino y oso, rotación, stats"
 description: "El Feral Druid en WoW Forever: builds de nivel 60 para bandas, subir de nivel y PvP, Shifting Power y Primal Bite, las rotaciones de felino y de oso, los stats y las razas."
 short: "Feral Druid"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: es
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre los osos tienen Natural Reaction con un 2/4/6/8/10% de esquiva, Thick Hide con 1/2/3 de armadura por nivel y un Lacerate con un 20% del daño del arma por acumulación, mientras que Maul, Lacerate y Primal Bite generan menos amenaza por punto de daño. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 7 de diciembre:** desde el 7 de diciembre los osos tienen Natural Reaction con un 2/4/6/8/10% de esquiva, Thick Hide con 1/2/3 de armadura por nivel y un Lacerate con un 20% del daño del arma por acumulación, mientras que Maul, Lacerate y Primal Bite generan menos amenaza por punto de daño. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 El Feral Druid de WoW Forever son dos specs en una: un felino que hace daño cuerpo a cuerpo con energía y Combo Points, y un oso que tanquea con ira. Puedes construir para uno de los dos o quedarte con ambos. El viejo powershifting ha desaparecido, pero Shifting Power convierte maná en energía, y puedes usar consumibles y hablar con la mayoría de los PNJ sin salir de tu forma. Esta guía cubre cuatro builds de nivel 60, los talentos clave, las dos rotaciones, los recursos, los stats y las razas.
 

@@ -3,7 +3,7 @@ title: "Combat Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Combat Rogue: Hack and Slash-builds tot level 60"
 description: "De Combat Rogue in WoW Forever: Hack and Slash voor elk wapentype, twee builds voor level 60 (standaard en dolken), Blade Flurry, Adrenaline Rush, Energy, poisons en races."
 short: "Combat Rogue"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/combat/"
 ---
-> **Update 6 december:** op 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en verhoogt Aggression Eviscerate en Sinister Strike met 10/20/30%. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update 7 december:** sinds 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%), en verhoogt Aggression Eviscerate en Sinister Strike met 10/20/30%. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
 

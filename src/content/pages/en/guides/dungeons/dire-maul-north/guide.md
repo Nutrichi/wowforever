@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Dire Maul North guide for WoW Forever: Tribute Run, route and bosses"
 description: "How to run Dire Maul North in WoW Forever: the keys and doors, the Tribute Run with the Gordok Ogre Suit and the trap for Slip'kik, the King of the Gordok buff and every boss."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-08
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -52,6 +52,8 @@ In a Tribute Run only King Gordok dies. The guards, Captain Kromcrush and Cho'Ru
 5. **Gordok.** Kill King Gordok and keep Cho'Rush alive: one player keeps interrupting Cho'Rush.
 
 The Gordok Tribute chest appears next to the throne. With every guard alive it holds the most rare items; if any guard died, only uncommon ones. Then Mizzle the Crafty appears and gives the King of the Gordok buff. With it, Stomper Kreeg sells drinks and the three guards give a buff of two hours each: Mol'dar's Moxie (Stamina), Fengus' Ferocity (Attack Power) and Slip'kik's Savvy (spell crit). The buffs disappear when you die.
+
+Since the hotfixes of 7 December, loot that binds on pickup, the Gordok Tribute chest included, only goes to players who were there when the boss died.
 
 ## The bosses
 

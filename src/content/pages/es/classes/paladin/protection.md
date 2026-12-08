@@ -3,7 +3,7 @@ title: "Guía del Protection Paladin para WoW Forever"
 metaTitle: "WoW Forever Protection Paladin: builds, rotación y stats"
 description: "El Protection Paladin en WoW Forever: el nuevo Seal of Fury y Templar's Bulwark, seis builds para nivel 60, la rotación, los cooldowns, los sellos, los stats y las razas."
 short: "Protection Paladin"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: es
 manual: true
 faq:
@@ -23,7 +23,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
 ---
-> **Actualización del 6 de diciembre:** el 7 de diciembre Righteous Fury añade un 80% de amenaza, Seal of Fury, Judgement of Fury y Holy Shield hacen un 18% menos de daño, Seal of Fury convierte el 100% de su daño en absorción e Improved Righteous Fury reduce el daño recibido un 4/8/12%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Actualización del 7 de diciembre:** desde el 7 de diciembre Righteous Fury añade un 80% de amenaza, Seal of Fury, Judgement of Fury y Holy Shield hacen un 18% menos de daño, Seal of Fury convierte el 100% de su daño en absorción e Improved Righteous Fury reduce el daño recibido un 4/8/12%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 El Protection Paladin de WoW Forever es el tanque con escudo, barra de maná y daño Sagrado. Durante años a la especialización le faltó una cosa para ser bienvenida en las bandas: una provocación. Forever lo arregla con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, y los árboles de talentos añaden reducción de daño y ayuda con el maná. Esta guía trata los cambios, seis builds para nivel 60, la rotación, los cooldowns, los sellos, los stats y las razas.
 

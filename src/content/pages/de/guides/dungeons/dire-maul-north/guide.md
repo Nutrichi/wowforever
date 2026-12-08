@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Guide zu Dire Maul North für WoW Forever: Tribute Run, Route und Bosse"
 description: "So spielst du Dire Maul North in WoW Forever: Schlüssel und Türen, der Tribute Run mit dem Gordok Ogre Suit und der Falle für Slip'kik, der Buff King of the Gordok und jeder Boss."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-08
 lang: de
 manual: true
 sources:
@@ -53,6 +53,8 @@ Im Tribute Run stirbt nur King Gordok. Die Wachen, Captain Kromcrush und Cho'Rus
 5. **Gordok.** Töte King Gordok und halte Cho'Rush am Leben: Ein Spieler unterbricht Cho'Rush ständig.
 
 Die Truhe Gordok Tribute erscheint neben dem Thron. Leben alle Wachen noch, liegen die meisten seltenen Gegenstände darin; ist eine Wache gestorben, nur ungewöhnliche. Danach erscheint Mizzle the Crafty und gibt den Buff King of the Gordok. Damit verkauft Stomper Kreeg Getränke, und die drei Wachen geben je einen Buff für zwei Stunden: Mol'dar's Moxie (Stamina), Fengus' Ferocity (Attack Power) und Slip'kik's Savvy (Zauberkrit). Die Buffs verschwinden beim Tod.
+
+Seit den Hotfixes vom 7. Dezember geht beim Aufheben gebundene Beute, auch die Gordok-Tribute-Truhe, nur an Spieler, die beim Tod des Bosses da waren.
 
 ## Die Bosse
 

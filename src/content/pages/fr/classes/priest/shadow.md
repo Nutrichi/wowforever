@@ -3,7 +3,7 @@ title: "Guide du Shadow Priest dans WoW Forever"
 metaTitle: "WoW Forever Shadow Priest : build 14/3/34, rotation et stats"
 description: "Le Shadow Priest dans WoW Forever : le build 14/3/34 pour le niveau 60, Improved Mind Flay et Vampiric Embrace, la rotation des DoT, Shadowform, le mana, les stats et les races."
 short: "Shadow Priest"
-updated: 2026-12-06
+updated: 2026-12-08
 lang: fr
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Mise à jour du 6 décembre :** le 7 décembre Shadow Weaving donne 3 % de dégâts d'ombre par cumul, et Improved Mind Flay augmente chaque tick suivant de 18/25 %. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Mise à jour du 7 décembre :** depuis le 7 décembre Shadow Weaving donne 3 % de dégâts d'ombre par cumul, et Improved Mind Flay augmente chaque tick suivant de 18/25 %. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 Le Shadow Priest de WoW Forever inflige des dégâts d’ombre avec deux sorts de dégâts sur la durée, Mind Blast et Mind Flay, et soigne en même temps le groupe grâce à Vampiric Embrace. Le mana pose rarement problème. La mobilité, si : le Priest n’a presque aucun outil pour se déplacer. Ce guide couvre le build, la rotation, Shadowform, le mana, les stats et l’équipement.
 

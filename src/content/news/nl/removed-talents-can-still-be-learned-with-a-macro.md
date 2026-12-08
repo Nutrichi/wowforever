@@ -25,6 +25,8 @@ Sommige talenten die Blizzard uit de bomen van World of Warcraft: Forever haalde
   </button>
 </figure>
 
+> **Update 8 december:** Blizzard heeft de bug gefixt in de hotfixes van 7 december. De talenten kun je niet meer leren, en de punten erin zijn teruggegeven. Meer in [onze post](/nl/news/hidden-talents-fixed-and-points-refunded/).
+
 ## Improved Serpent Sting is terug
 
 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19464"><img class="wf-wh__icon" src="/wh/ability_hunter_quickshot.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Serpent Sting</a> was in Classic een talent van vijf punten en staat niet meer in de zichtbare boom van Forever. Zodra er genoeg punten zijn uitgegeven om de talentdrempel te passeren, leert de macro alle vijf. De tooltip van <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1232979"><img class="wf-wh__icon" src="/wh/ability_hunter_quickshot.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Serpent Sting</a> verandert mee, en het aantal vrije talentpunten daalt.

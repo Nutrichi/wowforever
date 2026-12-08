@@ -3,7 +3,7 @@ title: "Guide zum Enhancement Shaman in WoW Forever"
 metaTitle: "WoW Forever Enhancement Shaman: Build, Stormstrike, Totems"
 description: "Der Enhancement Shaman in WoW Forever: der Build für Level 60, Stormstrike und Maelstrom Weapon, Rotation, Totems, Mana, Tanken, Werte und Völker."
 short: "Enhancement Shaman"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: de
 manual: true
 faq:
@@ -31,7 +31,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update vom 6. Dezember:** Am 7. Dezember gibt Maelstrom Weapon auch 1/3/5/7/9% Zaubertrefferchance, und Lightning Bolt macht pro Stapel 3/6/9/12/15% mehr Schaden. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
+> **Update vom 7. Dezember:** Seit dem 7. Dezember gibt Maelstrom Weapon auch 1/3/5/7/9% Zaubertrefferchance, und Lightning Bolt macht pro Stapel 3/6/9/12/15% mehr Schaden. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 > **Update vom 12. November:** Nach einer Verzögerung kam der Hotfix vom 10. November erst am 12. November um 19.45 Uhr belgischer Zeit auf die Realms. Er hat Stormstrike, Mental Dexterity und Maelstrom Weapon geändert, und eine Waffenverzauberung wirkt jetzt neben einem Waffentotem. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/enhancement-changes-go-live-two-days-late/).
 
