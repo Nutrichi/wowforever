@@ -3,7 +3,7 @@ title: "Guide zu Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: Zugang, 13 Bosse, Pfade, Taldramir"
 description: "Hyjal Summit in WoW Forever: wo der Raid für 20 liegt, der Flugpunkt, die 13 Bosse und drei Pfade, die Natural-Fläschchen und der legendäre Stab Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: de
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, Übersicht zu Hyjal Summit"
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
+  - name: "Warcraft Tavern, Hyjal Summit"
+    url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
 ---
 Hyjal Summit ist der erste Raid für 20 Spieler in WoW Forever und komplett neu. Er liegt auf dem Gipfel von Mount Hyjal, beim Weltenbaum Nordrassil, wo die Kraft des Gipfels abgezogen wird. Niemand hat das Innere schon gesehen, dieser Guide wächst also, sobald der Raid öffnet.
 
@@ -53,7 +55,7 @@ Hyjal Summit beginnt mit einem Kampf gegen einen uralten Wächter. Danach wählt
 | **Drei Pfade** | Durch Ruinen über und unter der Erde, in beliebiger Reihenfolge |
 | **Letzte Kämpfe** | Öffnen sich, wenn alle drei Pfade geschafft sind |
 
-Die Namen der 13 Bosse und ihre Fähigkeiten sind noch nicht bekannt. Kein Raidboss vom 9. Dezember ist gegen Schaden immun, sagte Blizzard in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+Die Namen der 13 Bosse sind bekannt: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound und The Wild King. Welcher Boss auf welchem Pfad wartet und was sie können, ist noch nicht bekannt. Kein Raidboss vom 9. Dezember ist gegen Schaden immun, sagte Blizzard in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
 
 ## Taldramir, the Whispering Wood
 

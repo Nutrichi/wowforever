@@ -3,7 +3,7 @@ title: "Guida a Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: accesso, 13 boss, percorsi, Taldramir"
 description: "Hyjal Summit in WoW Forever: dove si trova l’incursione da 20, il punto di volo, i 13 boss e i tre percorsi, le fiale Natural e il bastone leggendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: it
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, panoramica di Hyjal Summit"
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
+  - name: "Warcraft Tavern, Hyjal Summit"
+    url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
 ---
 Hyjal Summit è la prima incursione per 20 giocatori di WoW Forever ed è del tutto nuova. Si trova in cima a Mount Hyjal, vicino all’Albero del Mondo Nordrassil, dove il potere della vetta viene prosciugato. Nessuno ha ancora visto l’interno, quindi questa guida crescerà all’apertura dell’incursione.
 
@@ -53,7 +55,7 @@ Hyjal Summit si apre con uno scontro contro un antico guardiano. Poi l’incursi
 | **Tre percorsi** | Tra rovine in superficie e sottoterra, in qualsiasi ordine |
 | **Ultimi scontri** | Si aprono una volta completati i tre percorsi |
 
-I nomi dei 13 boss e le loro abilità non sono ancora noti. Nessun boss delle incursioni del 9 dicembre è immune ai danni, ha detto Blizzard nell’[episodio 9 del podcast](/it/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+I nomi dei 13 boss sono noti: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound e The Wild King. Quale boss si trova su quale percorso, e cosa fanno, non è ancora noto. Nessun boss delle incursioni del 9 dicembre è immune ai danni, ha detto Blizzard nell’[episodio 9 del podcast](/it/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
 
 ## Taldramir, the Whispering Wood
 

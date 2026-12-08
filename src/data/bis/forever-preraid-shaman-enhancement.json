@@ -5,7 +5,7 @@
  "spec": "enhancement",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,7 +13,7 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Coif of The Five Thunders",
+     "name": "Face of The Five Thunders",
      "source": "T0.5 Questline"
     },
     {
@@ -30,16 +30,16 @@
    "slot": "Neck",
    "items": [
     {
-     "name": "Mark of Fordring",
-     "source": "Reward from the quest In Dreams"
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey"
     },
     {
      "name": "Beads of Ogre Might",
      "source": "Reward from the quest Falrin's Vendetta"
     },
     {
-     "name": "Nacreous Shell Necklace",
-     "source": "Cannon Master Willey"
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
     }
    ]
   },
@@ -111,7 +111,7 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Fists of The Five Thunders",
+     "name": "Gauntlets of The Five Thunders",
      "source": "T0.5 Questline"
     },
     {
@@ -248,12 +248,16 @@
    "slot": "Totem",
    "items": [
     {
-     "name": "Totem of Rage",
-     "source": "Magmus"
+     "name": "Totem of the Storm",
+     "source": "Pix Xizzix"
     },
     {
      "name": "Totem of the Storm",
      "source": "World drop"
+    },
+    {
+     "name": "Totem of Rage",
+     "source": "Magmus"
     }
    ]
   }

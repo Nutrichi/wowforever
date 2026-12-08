@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, overzicht van Hyjal Summit"
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
+  - name: "Warcraft Tavern, Hyjal Summit"
+    url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
 ---
 Hyjal Summit is de eerste raid voor 20 spelers in WoW Forever en is volledig nieuw. Hij ligt op de top van Mount Hyjal, bij de World Tree Nordrassil, waar de kracht van de top wordt weggezogen. Niemand heeft de binnenkant al gezien, dus deze gids groeit zodra de raid opent.
 
@@ -53,7 +55,7 @@ Hyjal Summit opent met een gevecht tegen een oude bewaker. Daarna kiest de raid 
 | **Drie paden** | Door ruïnes boven en onder de grond, in elke volgorde |
 | **Laatste gevechten** | Open zodra alle drie de paden vrij zijn |
 
-De namen van de 13 bazen en hun abilities zijn nog niet bekend. Geen enkele raidbaas van 9 december is immuun voor schade, zei Blizzard in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+De namen van de 13 bazen zijn bekend: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound en The Wild King. Welke baas op welk pad staat en wat ze doen, is nog niet bekend. Geen enkele raidbaas van 9 december is immuun voor schade, zei Blizzard in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
 
 ## Taldramir, the Whispering Wood
 

@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los ocho jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: es
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, resumen de las Barrow Deeps"
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
+  - name: "Warcraft Tavern, Barrow Deeps"
+    url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
 Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 10.000 años encerraron a Illidan Stormrage; ahora sus galerías bajo Mount Hyjal están abiertas. The Watchers, los carceleros y marshals de los elfos de la noche, vigilan los túneles. Nadie ha visto aún el interior, así que esta guía crecerá cuando abra la banda.
 
@@ -41,7 +43,7 @@ Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 
 
 ## Las tres entradas
 
-La banda tiene tres entradas: en Mount Hyjal en `/way 70.0 62.0`, en Winterspring y por [Blackmaw Hold](/es/guides/dungeons/blackmaw-hold/), la mazmorra de Azshara. Cada entrada lleva a una parte distinta de la banda, dijo Blizzard en una entrevista. The Watchers y su intendente están fuera de los túneles de Winterspring. El lugar exacto de las otras dos entradas aún no se conoce.
+La banda tiene tres entradas: en Mount Hyjal en `/way 70.0 62.0`, en Winterspring y por [Blackmaw Hold](/es/guides/dungeons/blackmaw-hold/), la mazmorra de Azshara. Cada entrada lleva a una parte distinta de la banda, dijo Blizzard en una entrevista. The Watchers y su intendente están fuera de los túneles de Winterspring. La entrada de Winterspring está en las Ruins of Kel'Theril, justo al sur del Lake Kel'Theril, en `/way 51.0 47.0`. En Blackmaw Hold el portal está justo detrás del último jefe, Varrox Bleakhoof.
 
 ## Los jefes y la puerta
 

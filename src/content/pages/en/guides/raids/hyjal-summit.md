@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -21,6 +21,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, Hyjal Summit overview"
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
+  - name: "Warcraft Tavern, Hyjal Summit"
+    url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
 ---
 Hyjal Summit is the first raid for 20 players in WoW Forever and is completely new. It lies at the peak of Mount Hyjal, near the World Tree Nordrassil, where the power of the summit is being drained. Nobody has seen the inside yet, so this guide grows once the raid opens.
 
@@ -52,7 +54,7 @@ Hyjal Summit opens with a fight against an ancient guardian. After that, the rai
 | **Three paths** | Through ruins above and below ground, in any order |
 | **Final encounters** | Open once all three paths are cleared |
 
-The names of the 13 bosses and their abilities are not known yet. No raid boss of 9 December is immune to damage, Blizzard said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+The 13 bosses are known by name: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound and The Wild King. Which boss waits on which path, and what they do, is not known yet. No raid boss of 9 December is immune to damage, Blizzard said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
 
 ## Taldramir, the Whispering Wood
 

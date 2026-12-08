@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: nl
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, overzicht van de Barrow Deeps"
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
+  - name: "Warcraft Tavern, Barrow Deeps"
+    url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
 De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend jaar lang zat Illidan Stormrage hier gevangen; nu liggen de gangen onder Mount Hyjal open. The Watchers, de cipiers en marshals van de night elves, bewaken de tunnels. Niemand heeft de binnenkant al gezien, dus deze gids groeit zodra de raid opent.
 
@@ -41,7 +43,7 @@ De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend ja
 
 ## De drie ingangen
 
-De raid heeft drie ingangen: op Mount Hyjal op `/way 70.0 62.0`, in Winterspring en via [Blackmaw Hold](/nl/guides/dungeons/blackmaw-hold/), de dungeon in Azshara. Elke ingang leidt naar een ander deel van de raid, zei Blizzard in een interview. The Watchers en hun quartermaster staan buiten de tunnels in Winterspring. Waar de andere twee ingangen precies liggen, is nog niet bekend.
+De raid heeft drie ingangen: op Mount Hyjal op `/way 70.0 62.0`, in Winterspring en via [Blackmaw Hold](/nl/guides/dungeons/blackmaw-hold/), de dungeon in Azshara. Elke ingang leidt naar een ander deel van de raid, zei Blizzard in een interview. The Watchers en hun quartermaster staan buiten de tunnels in Winterspring. De ingang in Winterspring ligt bij de Ruins of Kel'Theril, net ten zuiden van Lake Kel'Theril, op `/way 51.0 47.0`. In Blackmaw Hold staat het portaal vlak achter de laatste baas, Varrox Bleakhoof.
 
 ## De bazen en de deur
 

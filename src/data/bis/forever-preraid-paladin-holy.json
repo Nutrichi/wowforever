@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -34,6 +34,10 @@
      "source": "Ramstein the Gorger (Stratholme)"
     },
     {
+     "name": "Jeweled Amulet of Cainwyn",
+     "source": "World drop"
+    },
+    {
      "name": "Heart of the Fiend",
      "source": "Kirtonos the Herald (Scholomance)"
     }
@@ -47,12 +51,12 @@
      "source": "PvP"
     },
     {
-     "name": "Living Shoulders",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Soulforge Epaulets",
      "source": "Tier 0.5"
+    },
+    {
+     "name": "Theramore Mantle",
+     "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
     }
    ]
   },
@@ -60,16 +64,16 @@
    "slot": "Back",
    "items": [
     {
+     "name": "Hide of the Wild",
+     "source": "Crafted with Leatherworking"
+    },
+    {
      "name": "Drape of Recovery",
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Battle Healer's Cloak",
-     "source": "Vendor"
-    },
-    {
      "name": "Caretaker's Cape",
-     "source": "Vendor"
+     "source": "Warsong Outriders/Silverwing Sentinels (Honored)"
     }
    ]
   },
@@ -77,16 +81,16 @@
    "slot": "Chest",
    "items": [
     {
+     "name": "Breastplate of Salvation",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
      "name": "Crownroar Chestplate",
-     "source": "King Op, Snowtalon or Vitrix"
+     "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
     },
     {
      "name": "Robes of the Exalted",
      "source": "Baron Rivendare (Stratholme)"
-    },
-    {
-     "name": "Soulforge Embrace",
-     "source": "Tier 0.5"
     }
    ]
   },
@@ -96,6 +100,10 @@
     {
      "name": "Loomguard Armbraces",
      "source": "Kirtonos the Herald (Scholomance)"
+    },
+    {
+     "name": "Soulforge Bindings",
+     "source": "Tier 0.5"
     },
     {
      "name": "Bracers of Prosperity",
@@ -111,12 +119,12 @@
      "source": "PvP"
     },
     {
-     "name": "Soulforge Fists",
-     "source": "Tier 0.5"
-    },
-    {
      "name": "Harmonious Gauntlets",
      "source": "King Gordok (Dire Maul)"
+    },
+    {
+     "name": "Soulforge Fists",
+     "source": "Tier 0.5"
     }
    ]
   },
@@ -128,12 +136,12 @@
      "source": "World drop"
     },
     {
-     "name": "Whipvine Cord",
-     "source": "Alzzin the Wildshaper (Dire Maul)"
+     "name": "Soulforge Cord",
+     "source": "Tier 0.5"
     },
     {
-     "name": "Eyestalk Cord",
-     "source": "Immol'thar (Dire Maul)"
+     "name": "Redeemer's Waistcord",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
     }
    ]
   },
@@ -175,12 +183,16 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Band of Mending",
-     "source": "Zone Drop (Stratholme)"
+     "name": "Fordring's Seal",
+     "source": "Reward from the quest In Dreams"
     },
     {
      "name": "Blessed Band of Light",
      "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Rosewine Circle",
+     "source": "Urok Doomhowl (Blackrock Spire)"
     }
    ]
   },
@@ -188,12 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Fordring's Seal",
-     "source": "Reward from the quest In Dreams"
+     "name": "Band of Mending",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
     },
     {
      "name": "Blessed Band of Light",
      "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Rosewine Circle",
+     "source": "Urok Doomhowl (Blackrock Spire)"
     }
    ]
   },
@@ -245,15 +261,15 @@
    "items": [
     {
      "name": "Lei of the Lifegiver",
-     "source": "Vendor"
+     "source": "Frostwolf Clan / Stormpike Guard (Exalted)"
     },
     {
-     "name": "Brightly Glowing Stone",
-     "source": "King Gordok (Dire Maul)"
+     "name": "Penelope's Rose",
+     "source": "Reward from the quest Kirtonos the Herald"
     },
     {
-     "name": "Backroom Bulwark",
-     "source": "Phalanx (Blackrock Depths)"
+     "name": "Thaurissan's Royal Scepter",
+     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
     }
    ]
   },
@@ -276,6 +292,306 @@
     {
      "name": "Libram of Economy",
      "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Libram of Holy Alacrity",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Libram of Divinity",
+     "source": "Scholomance"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Living Crown",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Soulforge Crown",
+     "source": "Tier 0.5"
+    },
+    {
+     "name": "Bad Hat",
+     "source": "Reward from the quest Deadliest Catch"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Animated Chain Necklace",
+     "source": "Ramstein the Gorger (Stratholme)"
+    },
+    {
+     "name": "Jeweled Amulet of Cainwyn",
+     "source": "World drop"
+    },
+    {
+     "name": "Heart of the Fiend",
+     "source": "Kirtonos the Herald (Scholomance)"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Premier Luminous Shoulders",
+     "source": "PvP"
+    },
+    {
+     "name": "Soulforge Epaulets",
+     "source": "Tier 0.5"
+    },
+    {
+     "name": "Darkspear Mantle",
+     "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Hide of the Wild",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Drape of Recovery",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Battle Healer's Cloak",
+     "source": "Warsong Outriders/Silverwing Sentinels (Honored)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Breastplate of Salvation",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Crownroar Chestplate",
+     "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
+    },
+    {
+     "name": "Robes of the Exalted",
+     "source": "Baron Rivendare (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Loomguard Armbraces",
+     "source": "Kirtonos the Herald (Scholomance)"
+    },
+    {
+     "name": "Soulforge Bindings",
+     "source": "Tier 0.5"
+    },
+    {
+     "name": "Bracers of Prosperity",
+     "source": "King Gordok (Dire Maul)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Premier Luminous Gauntlets",
+     "source": "PvP"
+    },
+    {
+     "name": "Harmonious Gauntlets",
+     "source": "King Gordok (Dire Maul)"
+    },
+    {
+     "name": "Soulforge Fists",
+     "source": "Tier 0.5"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Sash of Mercy",
+     "source": "World drop"
+    },
+    {
+     "name": "Soulforge Cord",
+     "source": "Tier 0.5"
+    },
+    {
+     "name": "Redeemer's Waistcord",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Martyr's Legplates",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Padre's Trousers",
+     "source": "Illyanna Ravenoak (Dire Maul)"
+    },
+    {
+     "name": "Ghoul Skin Leggings",
+     "source": "Scholomance"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Verdant Footpads",
+     "source": "Stonespine (Stratholme)"
+    },
+    {
+     "name": "Soulforge Treads",
+     "source": "Tier 0.5"
+    },
+    {
+     "name": "Boots of the Full Moon",
+     "source": "Captain Kromcrush (Dire Maul)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Fordring's Seal",
+     "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Blessed Band of Light",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Rosewine Circle",
+     "source": "Urok Doomhowl (Blackrock Spire)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of Mending",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    },
+    {
+     "name": "Blessed Band of Light",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Rosewine Circle",
+     "source": "Urok Doomhowl (Blackrock Spire)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest The Light and How To Swing It"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Masterwork Crimson Hammer",
+     "source": "Crimson Hammersmith (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Frostwolf Clan / Stormpike Guard (Exalted)"
+    },
+    {
+     "name": "Penelope's Rose",
+     "source": "Reward from the quest Kirtonos the Herald"
+    },
+    {
+     "name": "Thaurissan's Royal Scepter",
+     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Hammer of the Grand Crusader",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    },
+    {
+     "name": "Hammer of Divine Might",
+     "source": "Kormok (Scholomance)"
+    }
+   ]
+  },
+  {
+   "slot": "Libram",
+   "items": [
+    {
+     "name": "Libram of Economy",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Libram of Holy Alacrity",
+     "source": "Crafted with Enchanting"
     },
     {
      "name": "Libram of Divinity",

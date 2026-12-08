@@ -3,7 +3,7 @@ title: "Guide des Barrow Deeps dans WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps : entrées, boss, The Watchers, porte"
 description: "Le raid Barrow Deeps dans WoW Forever : les trois entrées, les huit boss, la porte verrouillée et la Brooch of the Wardens, la réputation auprès de The Watchers et leurs anneaux."
 short: "Barrow Deeps"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: fr
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, présentation des Barrow Deeps"
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
+  - name: "Warcraft Tavern, Barrow Deeps"
+    url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
 Les Barrow Deeps sont le premier raid pour 10 joueurs de WoW Forever. Pendant 10 000 ans, Illidan Stormrage y était prisonnier ; aujourd’hui, ses galeries sous Mount Hyjal sont ouvertes. The Watchers, les geôliers et marshals des elfes de la nuit, gardent les tunnels. Personne n’a encore vu l’intérieur, donc ce guide s’enrichira à l’ouverture du raid.
 
@@ -41,7 +43,7 @@ Les Barrow Deeps sont le premier raid pour 10 joueurs de WoW Forever. Pendant 10
 
 ## Les trois entrées
 
-Le raid a trois entrées : sur Mount Hyjal en `/way 70.0 62.0`, à Winterspring et par [Blackmaw Hold](/fr/guides/dungeons/blackmaw-hold/), le donjon d’Azshara. Chaque entrée mène à une autre partie du raid, a dit Blizzard dans une interview. The Watchers et leur intendant se tiennent devant les tunnels de Winterspring. L’emplacement exact des deux autres entrées n’est pas encore connu.
+Le raid a trois entrées : sur Mount Hyjal en `/way 70.0 62.0`, à Winterspring et par [Blackmaw Hold](/fr/guides/dungeons/blackmaw-hold/), le donjon d’Azshara. Chaque entrée mène à une autre partie du raid, a dit Blizzard dans une interview. The Watchers et leur intendant se tiennent devant les tunnels de Winterspring. L’entrée de Winterspring se trouve aux Ruins of Kel'Theril, juste au sud du Lake Kel'Theril, en `/way 51.0 47.0`. Dans Blackmaw Hold, le portail se dresse juste derrière le dernier boss, Varrox Bleakhoof.
 
 ## Les boss et la porte
 

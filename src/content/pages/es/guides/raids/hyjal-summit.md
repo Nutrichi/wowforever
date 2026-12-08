@@ -3,7 +3,7 @@ title: "Guía de Hyjal Summit en WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: acceso, 13 jefes, caminos, Taldramir"
 description: "Hyjal Summit en WoW Forever: dónde está la banda para 20, el punto de vuelo, los 13 jefes y tres caminos, los frascos Natural y el bastón legendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: es
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, resumen de Hyjal Summit"
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
+  - name: "Warcraft Tavern, Hyjal Summit"
+    url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
 ---
 Hyjal Summit es la primera banda para 20 jugadores de WoW Forever y es totalmente nueva. Está en la cima de Mount Hyjal, junto al Árbol del Mundo Nordrassil, donde el poder de la cumbre se está drenando. Nadie ha visto aún el interior, así que esta guía crecerá cuando abra la banda.
 
@@ -53,7 +55,7 @@ Hyjal Summit empieza con un combate contra un antiguo guardián. Después, la ba
 | **Tres caminos** | Entre ruinas en la superficie y bajo tierra, en cualquier orden |
 | **Últimos combates** | Se abren al completar los tres caminos |
 
-Los nombres de los 13 jefes y sus habilidades aún no se conocen. Ningún jefe de las bandas del 9 de diciembre es inmune al daño, dijo Blizzard en [el episodio 9 del pódcast](/es/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+Ya se conocen los nombres de los 13 jefes: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound y The Wild King. Qué jefe espera en qué camino, y qué hacen, aún no se sabe. Ningún jefe de las bandas del 9 de diciembre es inmune al daño, dijo Blizzard en [el episodio 9 del pódcast](/es/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
 
 ## Taldramir, the Whispering Wood
 

@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18469,
+      "id": 18472,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -35703,6 +35703,36 @@
       "id": 18641,
       "icon": "inv_misc_bomb_06",
       "quality": 1
+    },
+    "Soulforge Bindings": {
+      "kind": "item",
+      "id": 226977,
+      "icon": "inv_bracer_14",
+      "quality": 3
+    },
+    "Soulforge Cord": {
+      "kind": "item",
+      "id": 226978,
+      "icon": "inv_belt_11",
+      "quality": 3
+    },
+    "Redeemer's Waistcord": {
+      "kind": "item",
+      "id": 272405,
+      "icon": "inv_belt_11",
+      "quality": 4
+    },
+    "Libram of Holy Alacrity": {
+      "kind": "item",
+      "id": 228175,
+      "icon": "inv_relics_libramofhope",
+      "quality": 3
+    },
+    "Face of The Five Thunders": {
+      "kind": "item",
+      "id": 227021,
+      "icon": "inv_helmet_04",
+      "quality": 4
     }
   }
 }

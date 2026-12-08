@@ -3,7 +3,7 @@ title: "Guide de Hyjal Summit dans WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit : accès, 13 boss, chemins, Taldramir"
 description: "Hyjal Summit dans WoW Forever : où se trouve le raid à 20, le point de vol, les 13 boss et les trois chemins, les flacons Natural et le bâton légendaire Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: fr
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, présentation de Hyjal Summit"
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
+  - name: "Warcraft Tavern, Hyjal Summit"
+    url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
 ---
 Hyjal Summit est le premier raid pour 20 joueurs de WoW Forever, et il est entièrement nouveau. Il se trouve au sommet de Mount Hyjal, près de l’arbre-monde Nordrassil, dont le pouvoir est en train d’être drainé. Personne n’a encore vu l’intérieur, donc ce guide s’enrichira à l’ouverture du raid.
 
@@ -53,7 +55,7 @@ Hyjal Summit s’ouvre sur un combat contre un ancien gardien. Ensuite, le raid 
 | **Trois chemins** | Dans des ruines en surface et sous terre, dans n’importe quel ordre |
 | **Derniers combats** | Ouverts une fois les trois chemins terminés |
 
-Les noms des 13 boss et leurs techniques ne sont pas encore connus. Aucun boss des raids du 9 décembre n’est immunisé contre les dégâts, a dit Blizzard dans [l’épisode 9 du podcast](/fr/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+Les noms des 13 boss sont connus : Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound et The Wild King. Quel boss attend sur quel chemin, et ce qu’ils font, n’est pas encore connu. Aucun boss des raids du 9 décembre n’est immunisé contre les dégâts, a dit Blizzard dans [l’épisode 9 du podcast](/fr/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
 
 ## Taldramir, the Whispering Wood
 

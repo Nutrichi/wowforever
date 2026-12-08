@@ -1628,22 +1628,17 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Subtlety",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 1
     },
     {
-     "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
-     "rank": 2
+     "slot": "Chest",
+     "name": "Enchant Chest - Major Intellect",
+     "rank": 1
     },
     {
      "slot": "Chest",
      "name": "Mystic Rugged Armor Kit",
-     "rank": 1
-    },
-    {
-     "slot": "Chest",
-     "name": "Enchant Chest - Greater Stats",
      "rank": 2
     },
     {
@@ -3984,15 +3979,7 @@
    "consumables": [
     {
      "type": "flask",
-     "name": "Flask of Natural Aggression"
-    },
-    {
-     "type": "flask",
      "name": "Flask of the Titans"
-    },
-    {
-     "type": "elixir",
-     "name": "Elixir of the Grizzly"
     },
     {
      "type": "elixir",
@@ -4000,19 +3987,19 @@
     },
     {
      "type": "elixir",
-     "name": "Juju Might"
-    },
-    {
-     "type": "elixir",
-     "name": "Winterfall Firewater"
-    },
-    {
-     "type": "elixir",
      "name": "Elixir of the Mongoose"
     },
     {
      "type": "elixir",
+     "name": "Juju Might"
+    },
+    {
+     "type": "elixir",
      "name": "Elixir of Minor Force"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of the Phalanx"
     },
     {
      "type": "zanza",
@@ -4020,23 +4007,23 @@
     },
     {
      "type": "potion",
-     "name": "Major Frenzy Potion"
-    },
-    {
-     "type": "potion",
-     "name": "Major Healing Potion"
-    },
-    {
-     "type": "potion",
      "name": "Mighty Rage Potion"
     },
     {
-     "type": "stone",
-     "name": "Elemental Sharpening Stone"
+     "type": "potion",
+     "name": "Major Frenzy Potion"
     },
     {
      "type": "stone",
      "name": "Dense Weightstone"
+    },
+    {
+     "type": "stone",
+     "name": "Dense Sharpening Stone"
+    },
+    {
+     "type": "food",
+     "name": "Smoked Desert Dumplings"
     },
     {
      "type": "food",
@@ -4044,11 +4031,15 @@
     },
     {
      "type": "food",
-     "name": "Smoked Desert Dumplings"
+     "name": "Steaming Stag Steak"
     },
     {
      "type": "explosive",
      "name": "Goblin Sapper Charge"
+    },
+    {
+     "type": "explosive",
+     "name": "Dense Dynamite"
     }
    ]
   },

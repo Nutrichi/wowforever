@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-07
+updated: 2026-12-08
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -21,6 +21,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
   - name: "Wowhead, Barrow Deeps overview"
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
+  - name: "Warcraft Tavern, Barrow Deeps"
+    url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
 The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 years it held Illidan Stormrage; now its passages beneath Mount Hyjal are open. The Watchers, the jailers and marshals of the night elves, guard the tunnels. Nobody has seen the inside yet, so this guide grows once the raid opens.
 
@@ -40,7 +42,7 @@ The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 yea
 
 ## The three entrances
 
-The raid has three ways in: on Mount Hyjal at `/way 70.0 62.0`, in Winterspring and through [Blackmaw Hold](/guides/dungeons/blackmaw-hold/), the dungeon in Azshara. Each entrance leads to a different part of the raid, Blizzard said in an interview. The Watchers and their quartermaster stand outside the tunnels in Winterspring. The exact spots of the other two entrances are not known yet.
+The raid has three ways in: on Mount Hyjal at `/way 70.0 62.0`, in Winterspring and through [Blackmaw Hold](/guides/dungeons/blackmaw-hold/), the dungeon in Azshara. Each entrance leads to a different part of the raid, Blizzard said in an interview. The Watchers and their quartermaster stand outside the tunnels in Winterspring. The Winterspring entrance lies at the Ruins of Kel'Theril, just south of Lake Kel'Theril, at `/way 51.0 47.0`. In Blackmaw Hold the portal stands right behind the last boss, Varrox Bleakhoof.
 
 ## The bosses and the door
 
