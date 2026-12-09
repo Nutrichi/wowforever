@@ -3,7 +3,7 @@ title: "Guida alla reputazione con l'Azeroth Commerce Authority"
 description: "Azeroth Commerce Authority in WoW Forever: l’accampamento di rifornimento dell’Alleanza a Three Corners, casse per Merchant's Favor, ricette per sette professioni, il Pack Kodo, titoli e tabarda."
 lang: it
 manual: true
-updated: 2026-12-08
+updated: 2026-12-09
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -109,13 +109,13 @@ Sotto Neutral la scala segue anch'essa l'abitudine: Hated è largo 36.000, Hosti
 | Sealed Journeyman Crate | Common (bianca) | 10 |
 | Sealed Journeyman Crate | Uncommon (verde) | 20 |
 
-Casse e Shipping Label si consegnano come missioni: A Sealed Crate dà Merchant's Favor, Shipping Label dà Merchant's Favor e 660 punti esperienza.
+Casse e Shipping Label si consegnano come missioni: A Sealed Crate dà Merchant's Favor, Shipping Label dà Merchant's Favor e 660 punti esperienza. Dall’8 dicembre una cassa riempita con Wool, Silk, Mageweave o Runecloth o con Golden Power Cores dà il livello di cassa giusto; prima ne dava uno più basso.
 
 ## La via più rapida per Honored
 
 - **La prima cassa** consegnata dà 2.000 di reputazione e 50 Merchant's Favor in più.
 - **I Craftsman's Writs** danno 175 di reputazione (Journeyman), 225 (Expert, dal livello 20) o 300 (Artisan, dal livello 35), più fino a 1, 2,5 o 6 monete d’oro. Dall’8 dicembre ogni writ conta una sola volta, non più ogni giorno. Fino a Friendly dopo la prima cassa: 4 writ Artisan, 5 Expert o 6 Journeyman.
-- **Due missioni uniche** da Marcy Baker, nuove dall’8 dicembre: You're Hired!, dopo Shipping Label, chiede altre 3 Waylaid Crates piene per 3.000 di reputazione e 25 Merchant's Favor. Special Deliveries, subito dopo, chiede 3 Craftsman's Writs per 4.000 di reputazione, 30 Merchant's Favor e un Sealed Writ a scelta.
+- **Due missioni uniche** da Marcy Baker, nuove dall’8 dicembre: You're Hired!, dopo Shipping Label, chiede altre 3 Waylaid Crates piene per 3.000 di reputazione e 25 Merchant's Favor. Special Deliveries, subito dopo, chiede 3 Craftsman's Writs per 4.000 di reputazione, 30 Merchant's Favor e un Sealed Writ a scelta. I writ completati dopo l’hotfix contano già per Special Deliveries, quindi non serve conservarli.
 - **Da Friendly**, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> vende la <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> per 15 Merchant's Favor. Applicala a una Waylaid Crate vuota e consegnala a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> per 50 di reputazione. Da Friendly a Honored servono 6.000 di reputazione, quindi 120 ricevute o 1.800 Merchant's Favor. Le casse che nessuno vuole si trovano spesso a pochi pezzi d’argento alla casa d’aste.
 - **Legacy:** cinque punti in Diplomat danno il 10 % di reputazione in più. Sono 2.200 per la prima cassa, da 3 a 5 writ fino a Friendly e 110 ricevute fino a Honored. Vedi il [calcolatore Legacy](/it/talents/legacy/).
 

@@ -1082,6 +1082,10 @@
      "name": "Flask of Natural Precision"
     },
     {
+     "type": "flask",
+     "name": "Flask of Distilled Wisdom"
+    },
+    {
      "type": "elixir",
      "name": "Elixir of the Mongoose"
     },
@@ -1102,6 +1106,14 @@
      "name": "Elixir of Greater Strength"
     },
     {
+     "type": "elixir",
+     "name": "Elixir of Greater Intellect"
+    },
+    {
+     "type": "elixir",
+     "name": "Elixir of Sages"
+    },
+    {
      "type": "zanza",
      "name": "Ground Scorpok Assay"
     },
@@ -1116,10 +1128,6 @@
     {
      "type": "rune",
      "name": "Demonic Rune"
-    },
-    {
-     "type": "stone",
-     "name": "Elemental Sharpening Stone"
     },
     {
      "type": "stone",

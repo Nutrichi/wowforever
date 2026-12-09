@@ -3,7 +3,7 @@ title: "Guide de réputation Azeroth Commerce Authority"
 description: "Azeroth Commerce Authority dans WoW Forever : le camp de ravitaillement de l’Alliance à Three Corners, des caisses contre du Merchant's Favor, des recettes pour sept métiers, le Pack Kodo, des titres et le tabard."
 lang: fr
 manual: true
-updated: 2026-12-08
+updated: 2026-12-09
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -109,13 +109,13 @@ Sous Neutral, l’échelle suit aussi l’habitude : Hated fait 36 000, Hostile 
 | Sealed Journeyman Crate | Common (blanche) | 10 |
 | Sealed Journeyman Crate | Uncommon (verte) | 20 |
 
-Les caisses et les Shipping Labels se rendent sous forme de quêtes : A Sealed Crate donne des Merchant's Favor, Shipping Label donne des Merchant's Favor et 660 points d'expérience.
+Les caisses et les Shipping Labels se rendent sous forme de quêtes : A Sealed Crate donne des Merchant's Favor, Shipping Label donne des Merchant's Favor et 660 points d'expérience. Depuis le 8 décembre, une caisse remplie de Wool, Silk, Mageweave ou Runecloth ou de Golden Power Cores donne le bon palier de caisse ; avant, elle en donnait un plus bas.
 
 ## Le chemin le plus rapide vers Honored
 
 - **La première caisse** rendue donne 2 000 de réputation et 50 Merchant's Favor en plus.
 - **Les Craftsman's Writs** donnent 175 de réputation (Journeyman), 225 (Expert, dès le niveau 20) ou 300 (Artisan, dès le niveau 35), plus jusqu’à 1, 2,5 ou 6 pièces d’or. Depuis le 8 décembre, chaque writ ne compte qu’une fois, plus chaque jour. Jusqu’à Friendly après la première caisse : 4 writs Artisan, 5 Expert ou 6 Journeyman.
-- **Deux quêtes uniques** chez Marcy Baker, nouvelles depuis le 8 décembre : You're Hired!, après Shipping Label, demande 3 Waylaid Crates remplies de plus pour 3 000 de réputation et 25 Merchant's Favor. Special Deliveries, ensuite, demande 3 Craftsman's Writs pour 4 000 de réputation, 30 Merchant's Favor et un Sealed Writ au choix.
+- **Deux quêtes uniques** chez Marcy Baker, nouvelles depuis le 8 décembre : You're Hired!, après Shipping Label, demande 3 Waylaid Crates remplies de plus pour 3 000 de réputation et 25 Merchant's Favor. Special Deliveries, ensuite, demande 3 Craftsman's Writs pour 4 000 de réputation, 30 Merchant's Favor et un Sealed Writ au choix. Les writs terminés après le correctif comptent déjà pour Special Deliveries, inutile donc de les garder.
 - **Dès Friendly**, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> vend le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> pour 15 Merchant's Favor. Collez-le sur une Waylaid Crate vide et rendez-la à <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> pour 50 de réputation. De Friendly à Honored, il faut 6 000 de réputation, soit 120 reçus ou 1 800 Merchant's Favor. Les caisses dont personne ne veut partent souvent pour quelques pièces d’argent à l’hôtel des ventes.
 - **Legacy :** cinq points dans Diplomat donnent 10 % de réputation en plus. Cela fait 2 200 pour la première caisse, 3 à 5 writs jusqu’à Friendly et 110 reçus jusqu’à Honored. Voir le [calculateur Legacy](/fr/talents/legacy/).
 

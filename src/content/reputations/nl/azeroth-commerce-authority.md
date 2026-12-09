@@ -3,7 +3,7 @@ title: "Reputatiegids voor de Azeroth Commerce Authority"
 description: "Azeroth Commerce Authority in WoW Forever: het bevoorradingskamp van de Alliance bij Three Corners, kisten voor Merchant's Favor, recepten voor zeven beroepen, de Pack Kodo, titels en tabard."
 lang: nl
 manual: true
-updated: 2026-12-08
+updated: 2026-12-09
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -109,13 +109,13 @@ Onder Neutral loopt de schaal ook zoals gewoonlijk: Hated is 36.000 breed, Hosti
 | Sealed Journeyman Crate | Common (wit) | 10 |
 | Sealed Journeyman Crate | Uncommon (groen) | 20 |
 
-Kratten en Shipping Labels lever je in als quest: A Sealed Crate geeft Merchant's Favor, Shipping Label geeft Merchant's Favor en 660 ervaring.
+Kratten en Shipping Labels lever je in als quest: A Sealed Crate geeft Merchant's Favor, Shipping Label geeft Merchant's Favor en 660 ervaring. Sinds 8 december geeft een krat met Wool, Silk, Mageweave of Runecloth of met Golden Power Cores de juiste soort krat; vroeger was dat een lagere.
 
 ## De snelste weg naar Honored
 
 - **De eerste kist** die je inlevert, geeft 2.000 reputatie en 50 extra Merchant's Favor.
 - **Craftsman's Writs** geven 175 reputatie (Journeyman), 225 (Expert, vanaf level 20) of 300 (Artisan, vanaf level 35), plus tot 1, 2,5 of 6 goud. Sinds 8 december telt elke writ één keer, niet meer elke dag. Naar Friendly na de eerste kist: 4 Artisan-, 5 Expert- of 6 Journeyman-writs.
-- **Twee eenmalige quests** bij Marcy Baker, nieuw sinds 8 december: You're Hired!, na Shipping Label, vraagt nog 3 gevulde Waylaid Crates voor 3.000 reputatie en 25 Merchant's Favor. Special Deliveries, daarna, vraagt 3 Craftsman's Writs voor 4.000 reputatie, 30 Merchant's Favor en een Sealed Writ naar keuze.
+- **Twee eenmalige quests** bij Marcy Baker, nieuw sinds 8 december: You're Hired!, na Shipping Label, vraagt nog 3 gevulde Waylaid Crates voor 3.000 reputatie en 25 Merchant's Favor. Special Deliveries, daarna, vraagt 3 Craftsman's Writs voor 4.000 reputatie, 30 Merchant's Favor en een Sealed Writ naar keuze. Writs die je na de hotfix afwerkt, tellen al mee voor Special Deliveries, dus je hoeft ze niet op te sparen.
 - **Vanaf Friendly** verkoopt <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> voor 15 Merchant's Favor. Plak hem op een lege Waylaid Crate en lever die in bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> voor 50 reputatie. Van Friendly naar Honored is 6.000 reputatie, dus 120 bonnen of 1.800 Merchant's Favor. Ongewilde kisten gaan in het Auction House vaak weg voor een paar zilver.
 - **Legacy:** vijf punten in Diplomat geven 10 procent meer reputatie. Dat is 2.200 voor de eerste kist, 3 tot 5 writs naar Friendly en 110 bonnen naar Honored. Zie de [Legacy-calculator](/nl/talents/legacy/).
 

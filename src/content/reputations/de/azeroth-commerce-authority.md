@@ -3,7 +3,7 @@ title: "Ruf-Guide für die Azeroth Commerce Authority"
 description: "Azeroth Commerce Authority in WoW Forever: das Nachschublager der Allianz bei Three Corners, Kisten für Merchant's Favor, Rezepte für sieben Berufe, der Pack Kodo, Titel und Wappenrock."
 lang: de
 manual: true
-updated: 2026-12-08
+updated: 2026-12-09
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -109,13 +109,13 @@ Unter Neutral läuft die Skala ebenfalls wie üblich: Hated ist 36.000 breit, Ho
 | Sealed Journeyman Crate | Common (weiß) | 10 |
 | Sealed Journeyman Crate | Uncommon (grün) | 20 |
 
-Kisten und Shipping Labels gibst du als Quest ab: A Sealed Crate bringt Merchant's Favor, Shipping Label bringt Merchant's Favor und 660 Erfahrung.
+Kisten und Shipping Labels gibst du als Quest ab: A Sealed Crate bringt Merchant's Favor, Shipping Label bringt Merchant's Favor und 660 Erfahrung. Seit dem 8. Dezember gibt eine Kiste mit Wool, Silk, Mageweave oder Runecloth oder mit Golden Power Cores die richtige Stufe; vorher war es eine niedrigere.
 
 ## Der schnellste Weg zu Honored
 
 - **Die erste Kiste**, die du abgibst, bringt 2.000 Ruf und 50 zusätzliches Merchant's Favor.
 - **Craftsman's Writs** bringen 175 Ruf (Journeyman), 225 (Expert, ab Level 20) oder 300 (Artisan, ab Level 35), dazu bis zu 1, 2,5 oder 6 Gold. Seit dem 8. Dezember zählt jeder Writ nur einmal, nicht mehr jeden Tag. Bis Friendly nach der ersten Kiste: 4 Artisan-, 5 Expert- oder 6 Journeyman-Writs.
-- **Zwei einmalige Quests** bei Marcy Baker, neu seit dem 8. Dezember: You're Hired!, nach Shipping Label, verlangt 3 weitere gefüllte Waylaid Crates für 3.000 Ruf und 25 Merchant's Favor. Special Deliveries, danach, verlangt 3 Craftsman's Writs für 4.000 Ruf, 30 Merchant's Favor und einen Sealed Writ nach Wahl.
+- **Zwei einmalige Quests** bei Marcy Baker, neu seit dem 8. Dezember: You're Hired!, nach Shipping Label, verlangt 3 weitere gefüllte Waylaid Crates für 3.000 Ruf und 25 Merchant's Favor. Special Deliveries, danach, verlangt 3 Craftsman's Writs für 4.000 Ruf, 30 Merchant's Favor und einen Sealed Writ nach Wahl. Writs, die du nach dem Hotfix abschließt, zählen schon für Special Deliveries, du musst sie also nicht aufsparen.
 - **Ab Friendly** verkauft <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> die <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> für 15 Merchant's Favor. Klebe sie auf eine leere Waylaid Crate und gib sie bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> für 50 Ruf ab. Von Friendly bis Honored sind es 6.000 Ruf, also 120 Belege oder 1.800 Merchant's Favor. Ungewollte Kisten gibt es im Auktionshaus oft für ein paar Silber.
 - **Legacy:** fünf Punkte in Diplomat bringen 10 Prozent mehr Ruf. Das sind 2.200 für die erste Kiste, 3 bis 5 Writs bis Friendly und 110 Belege bis Honored. Siehe den [Legacy-Rechner](/de/talents/legacy/).
 

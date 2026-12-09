@@ -2,7 +2,7 @@
 title: "Durotar Supply and Logistics reputation guide"
 description: "Durotar Supply and Logistics in WoW Forever: the Horde supply camp outside the Crossroads, crates for Merchant's Favor, recipes for seven professions, the Pack Kodo, titles and tabard."
 lang: en
-updated: 2026-12-08
+updated: 2026-12-09
 faction: "Durotar Supply and Logistics"
 zone: "Outside the Crossroads, The Barrens"
 side: horde
@@ -108,13 +108,13 @@ Below Neutral the scale runs the usual way as well: Hated is 36,000 wide, Hostil
 | Sealed Journeyman Crate | Common (white) | 10 |
 | Sealed Journeyman Crate | Uncommon (green) | 20 |
 
-Crates and Shipping Labels are handed in as quests: A Sealed Crate gives Merchant's Favor, and Shipping Label gives Merchant's Favor plus 660 experience.
+Crates and Shipping Labels are handed in as quests: A Sealed Crate gives Merchant's Favor, and Shipping Label gives Merchant's Favor plus 660 experience. Since 8 December a crate stocked with Wool, Silk, Mageweave or Runecloth or with Golden Power Cores gives the right tier of crate; before, it gave a lower one.
 
 ## The fastest way to Honored
 
 - **The first crate** you hand in gives 2,000 reputation and 50 extra Merchant's Favor.
 - **Craftsman's Writs** give 175 reputation (Journeyman), 225 (Expert, from level 20) or 300 (Artisan, from level 35), plus up to 1, 2.5 or 6 gold. Since 8 December each writ counts once, no longer every day. To Friendly after the first crate: 4 Artisan, 5 Expert or 6 Journeyman writs.
-- **Two one-time quests** at Dokimi, new since 8 December: You're Hired!, after Shipping Label, asks 3 more stocked Waylaid Crates for 3,000 reputation and 25 Merchant's Favor. Special Deliveries, after that, asks 3 Craftsman's Writs for 4,000 reputation, 30 Merchant's Favor and a Sealed Writ of your choice.
+- **Two one-time quests** at Dokimi, new since 8 December: You're Hired!, after Shipping Label, asks 3 more stocked Waylaid Crates for 3,000 reputation and 25 Merchant's Favor. Special Deliveries, after that, asks 3 Craftsman's Writs for 4,000 reputation, 30 Merchant's Favor and a Sealed Writ of your choice. Writs you complete after the hotfix already count toward Special Deliveries, so you do not have to save them.
 - **From Friendly**, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256672">Kurvelk Shadowhoof</a> sells the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> for 15 Merchant's Favor. Put it on an empty Waylaid Crate and hand it in to <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256386">Dokimi</a> for 50 reputation. Friendly to Honored is 6,000 reputation, so 120 receipts or 1,800 Merchant's Favor. Unwanted crates often sell for a few silver on the Auction House.
 - **Legacy:** five points in Diplomat give 10 percent more reputation. That is 2,200 for the first crate, 3 to 5 writs to Friendly and 110 receipts to Honored. See the [Legacy calculator](/talents/legacy/).
 
