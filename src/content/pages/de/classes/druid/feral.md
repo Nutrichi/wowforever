@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 > **Update vom 7. Dezember:** Seit dem 7. Dezember bekommen Bären Natural Reaction mit 2/4/6/8/10% Ausweichen, Thick Hide mit 1/2/3 Rüstung pro Level und ein Lacerate mit 20% Waffenschaden pro Stapel, während Maul, Lacerate und Primal Bite weniger Bedrohung pro Schadenspunkt erzeugen. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 

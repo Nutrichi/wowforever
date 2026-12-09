@@ -21,6 +21,8 @@ sources:
     url: "https://wago.tools/db2/TaxiNodes?build=1.60.1.70862"
   - name: "Wowhead, the world map"
     url: "https://www.wowhead.com/forever/world-map"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 Flight masters carry players between the towns of Azeroth for a handful of silver. WoW Forever keeps every flight route of Classic and adds four flight points, in The Riverglades and on Mount Hyjal. This guide lists every flight point with its flight master, the coordinates and where it flies to.
 

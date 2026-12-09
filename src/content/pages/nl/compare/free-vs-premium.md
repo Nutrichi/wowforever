@@ -15,6 +15,8 @@ faq:
     a: "Voor sommige spelers is zelf de weg zoeken het leuke deel, voor anderen begint het plezier op het maximale level. Een gids spaart planning, maar neemt ook het ontdekken weg. Beide keuzes zijn prima."
   - q: "Dekken betaalde gidsen elke versie van WoW Classic?"
     a: "Dat verschilt per gids en per versie. Kijk in de winkel van de addon welke versies en facties een aankoop bevat."
+video: "JKTxADt85l0"
+videoTitle: "Full CINEMA drama on paid addons (RXP / Journey) in WoW Forever"
 ---
 Levelhulp voor WoW Classic bestaat in twee soorten. Gratis addons tonen quests en doelen, of volgen routes die andere spelers schreven. Betaalde gidsen geven een volledige route, stap voor stap, en houden die bij. De juiste keuze hangt af van hoeveel planning je zelf wilt doen.
 

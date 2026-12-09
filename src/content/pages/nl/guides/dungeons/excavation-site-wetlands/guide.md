@@ -13,6 +13,16 @@ dungeon:
   slug: "excavation-site-wetlands"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 25 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De weg erheen
 
 Het portaal staat op de heuvel ten zuidoosten van Whelgar's Excavation Site in de Wetlands, op /way 47.8 56.3. Nieuwe wegen leiden de heuvel op; in Classic kon je dit deel van de Wetlands niet bereiken.

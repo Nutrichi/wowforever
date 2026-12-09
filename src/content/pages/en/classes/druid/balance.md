@@ -27,6 +27,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/balance/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 The Balance Druid in WoW Forever is a caster with two damage over time spells, two hard casts and a large bag of utility. In Classic it was known as the Druid who ran out of mana. In Forever new talents fix that and give the spec a real rotation. This guide covers the builds, rotation, stats, races and professions.
 

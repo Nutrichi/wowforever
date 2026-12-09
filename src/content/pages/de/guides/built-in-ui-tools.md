@@ -20,6 +20,8 @@ faq:
 sources:
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/no-weakauras-in-wow-forever-heres-what-to-use-instead/"
+video: "PYwPrHi3YXY"
+videoTitle: "Get Launch Ready: Setup, UI & Addons for WoW Forever"
 ---
 WoW Forever hat dieselben Addon-Beschränkungen wie das moderne Spiel seit Midnight. Addons sehen weniger und können im Kampf weniger, und WeakAuras funktioniert nicht mehr. Dafür hat das Spiel mehrere Werkzeuge eingebaut: einen Cooldown Manager, einen Damage Meter, einen Swing Timer, Edit Mode und Click Casting. Dieser Guide zeigt, wo du sie einschaltest.
 

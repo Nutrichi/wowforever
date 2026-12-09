@@ -26,6 +26,8 @@ sources:
     url: "https://www.joanasworld.com/"
   - name: "Zygor"
     url: "https://zygorguides.com/ref/Nutri/"
+video: "UK0mZIoy9X0"
+videoTitle: "The only 5 addons I use in WoW Forever"
 ---
 World of Warcraft: Forever esce il 4 novembre 2026, e quattro addon di livellamento a pagamento saranno pronti: RestedXP, Journey, Joana's Guides e Zygor. Tutti e quattro mostrano in gioco il passo successivo di un percorso, con una freccia verso l'obiettivo successivo. Si differenziano per prezzo, per quanta parte del percorso è pronta al lancio e per ciò che fanno oltre al livellamento.
 

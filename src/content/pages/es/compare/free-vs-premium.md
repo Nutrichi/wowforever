@@ -15,6 +15,8 @@ faq:
     a: "Para algunos jugadores, encontrar el camino es lo divertido; para otros, la diversión empieza en el nivel máximo. Una guía ahorra planificación, pero también quita exploración. Las dos opciones valen."
   - q: "¿Las guías de pago cubren todas las versiones de WoW Classic?"
     a: "Depende de la guía y de la versión. Comprueba en la tienda del addon qué versiones y facciones incluye una compra."
+video: "JKTxADt85l0"
+videoTitle: "Full CINEMA drama on paid addons (RXP / Journey) in WoW Forever"
 ---
 La ayuda para subir de nivel en WoW Classic viene de dos tipos. Los addons gratuitos muestran misiones y objetivos, o siguen rutas que escribieron otros jugadores. Las guías de pago dan una ruta completa, paso a paso, y la mantienen al día. La elección correcta depende de cuánta planificación quieras hacer tú.
 

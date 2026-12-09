@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 > **Aggiornamento del 7 dicembre:** dal 7 dicembre gli orsi hanno Natural Reaction con il 2/4/6/8/10% di schivata, Thick Hide con 1/2/3 di armatura per livello e un Lacerate con il 20% dei danni dell'arma per accumulo, mentre Maul, Lacerate e Primal Bite generano meno minaccia per punto di danno. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
 

@@ -15,6 +15,16 @@ dungeon:
   slug: "kroldok-stronghold"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 80 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De weg ernaartoe
 
 Krol'dok Stronghold is een nieuwe dungeon in World of Warcraft: Forever, voor level 40 tot 45, in het nieuwe gebied de Riverglades. Het ogrefort staat op een heuvel boven Sunnyglade aan de noordkant van het gebied. De ingang is een verstopte grot net ten westen van de grote poorten, op /way 37.5 37.5.

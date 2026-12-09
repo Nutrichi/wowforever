@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 > **Mise à jour du 7 décembre :** depuis le 7 décembre les ours ont Natural Reaction avec 2/4/6/8/10 % d'esquive, Thick Hide avec 1/2/3 d'armure par niveau et un Lacerate à 20 % des dégâts de l'arme par cumul, tandis que Maul, Lacerate et Primal Bite génèrent moins de menace par point de dégâts. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 

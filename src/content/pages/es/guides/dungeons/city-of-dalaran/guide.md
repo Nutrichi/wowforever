@@ -15,6 +15,16 @@ dungeon:
   slug: "city-of-dalaran"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 44 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo llegar
 
 **Alliance.** La primera vez es un largo viaje desde Hillsbrad Foothills hasta la ciudad. En Dalaran, ve a Cantrips & Crows en las Dalaran Sewers, abre la reja y sigue la tubería hasta el portal. Más sobre la ciudad en el [artículo sobre Dalaran en la beta](/es/news/dalaran-opens-on-the-beta-for-the-alliance-only/).

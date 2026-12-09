@@ -15,6 +15,16 @@ dungeon:
   slug: "kroldok-stronghold"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 80 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo llegar
 
 Krol'dok Stronghold es una mazmorra nueva de World of Warcraft: Forever, para los niveles 40 a 45, en la nueva zona de los Riverglades. La fortaleza de los ogros está en una colina sobre Sunnyglade, al norte de la zona. La entrada es una cueva escondida justo al oeste de las grandes puertas, en /way 37.5 37.5.

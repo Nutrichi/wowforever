@@ -15,6 +15,16 @@ dungeon:
 ---
 Esta guía sigue la mazmorra tal como era en Classic, con los niveles de los jefes sacados de los datos de Forever. Blizzard no ha dicho si la mazmorra cambia para Forever.
 
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 76 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo llegar
 
 Zul'Farrak está en la esquina noroeste de Tanaris, en /way 39 20. Vuela a Gadgetzan y cabalga hacia el noroeste por el desierto; el portal está al final de un cañón. Gadgetzan tiene tres de las misiones, así que para allí primero.

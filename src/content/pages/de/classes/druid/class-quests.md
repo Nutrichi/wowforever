@@ -14,6 +14,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/druid-aquatic-form-cure-poison-quests/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 Druiden lernen Cure Poison und Aquatic Form über zwei Klassenquestreihen. Sie führen in dieselben Zonen, mach sie also zusammen: Nimm beide auf 16 an, oder beginne Cure Poison auf 14 und nimm Aquatic Form dazu, sobald du 16 bist. Beide starten bei deinem Druidenlehrer und führen nach Moonglade, das du mit Teleport: Moonglade erreichst.
 

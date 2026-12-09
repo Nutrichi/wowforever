@@ -30,6 +30,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/restoration/enchants-consumables-pve-healer"
   - name: "Mobalytics"
     url: "https://mobalytics.gg/wow-forever/classes/restoration-druid-guide-progress"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 El Restoration Druid de WoW Forever sigue siendo un sanador que se adelanta al daño, con HoTs sobre muchos jugadores a la vez. Nuevas herramientas le permiten también reaccionar: Wild Growth, un Swiftmend que deja el HoT y un Omen of Clarity gratuito. Esta guía cubre los cambios, la build estándar, las macros y las preguntas más frecuentes.
 

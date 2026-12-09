@@ -15,6 +15,16 @@ dungeon:
   slug: "the-deadmines"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 54 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Come arrivarci
 
 L’ingresso è la Defias Hideout, il grande edificio nell’angolo sud-ovest di Moonbrook, a /way 42 72. Scendi nel labirinto di grotte sottostante fino al portale, in fondo. Sulla strada per Moonbrook girano élite Defias, quindi datevi appuntamento all’ingresso.

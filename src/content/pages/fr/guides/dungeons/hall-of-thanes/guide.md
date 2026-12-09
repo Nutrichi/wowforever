@@ -15,6 +15,16 @@ dungeon:
   slug: "hall-of-thanes"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 25 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## L’accès
 
 **Alliance.** Entrez dans la High Seat d’Ironforge, où siège King Magni Bronzebeard. Un passage couvert de toiles d’araignée s’ouvre sur la gauche, en /way 43.5 52.0. Suivez-le jusqu’en bas, jusqu’au portail. Le chemin passe au-dessus de la lave, et une chute est mortelle.

@@ -24,6 +24,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
   - name: "Warcraft Tavern, Hyjal Summit"
     url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+video: "oBYBrhAdIfI"
+videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
 Hyjal Summit es la primera banda para 20 jugadores de WoW Forever y es totalmente nueva. Está en la cima de Mount Hyjal, junto al Árbol del Mundo Nordrassil, donde el poder de la cumbre se está drenando. Nadie ha visto aún el interior, así que esta guía crecerá cuando abra la banda.
 

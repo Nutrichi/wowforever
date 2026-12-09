@@ -6,6 +6,8 @@ short: "Routes de leveling"
 updated: 2026-09-15
 lang: fr
 manual: true
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Une route de leveling est l'ordre des zones et des quêtes qui amène un personnage au niveau maximum en perdant le moins de temps possible. Chaque extension de WoW Classic a sa propre route, et chaque route a sa page avec les zones par faction, les donjons qui valent un passage et les habitudes qui font gagner le plus de temps.
 

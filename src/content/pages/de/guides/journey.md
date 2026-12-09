@@ -24,6 +24,8 @@ sources:
     url: "https://getjourney.gg/?code=nutri"
   - name: "CurseForge"
     url: "https://www.curseforge.com/wow/addons/journey"
+video: "rqPdJwVbzcI"
+videoTitle: "Journey: Review of the Leveling Addon for WoW Forever"
 ---
 Journey ist ein Leveling-Guide-Addon für World of Warcraft: Forever. Level 1 bis 30 ist für alle kostenlos, auch nach dem Launch. Die volle Route bis Level 60 ist ein einmaliger Kauf, der am 4. November mit dem Start von Forever freigeschaltet wird. Der Code NUTRI gibt 10 % Rabatt.
 

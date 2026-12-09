@@ -15,6 +15,16 @@ dungeon:
 ---
 Ce guide suit le donjon tel qu’il était dans Classic, avec les niveaux des boss tirés des données de Forever. Blizzard n’a pas dit si le donjon change pour Forever.
 
+<figure class="wf-embed" data-wf-video="BnZLxHrbM6g">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Sunken Temple: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 62 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## L’accès
 
 Le temple est à moitié sous l’eau, dans le lac au milieu du Swamp of Sorrows. Stonard est tout près pour la Horde ; l’Alliance arrive par Deadwind Pass ou par le nord depuis Nethergarde Keep. Traversez le Broken Hall à la nage, suivez le chemin jusqu’au Hall of Masks et sortez par la porte sud. Gardez la gauche, passez le coin jusqu’au Den of the Caller et prenez la porte au masque. Par le Hall of Ritual, vous descendez au Hall of Bones ; le portail est dans la large porte en face. Attendez-vous à des élites de niveau 46 à 48 dans l’eau.

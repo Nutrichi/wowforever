@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/leveling/"
+video: "SH5-6wVLB64"
+videoTitle: "Skyborne Druid Speed Leveling Guide (WoW Forever)"
 ---
 El Druid lo puede hacer casi todo en WoW Forever: tanquear como oso, hacer daño como gato o a distancia, y sanar. También se mueve por el mundo más rápido que cualquier otra clase. Subes como Feral, con una sola build del nivel 10 al 60. Esta guía cubre la build, la rotación, los niveles clave, las misiones de clase, las armas y las profesiones.
 

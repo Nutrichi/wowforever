@@ -24,6 +24,8 @@ sources:
     url: "https://www.method.gg/wow-forever/how-to-get-a-torch-in-wow-forever-night-watchmans-torch"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/druids-can-now-hold-torches-with-their-mouths-wow-forever/"
+video: "haorJBTayC8"
+videoTitle: "How to Get the Night Watchman's Torch in WoW Forever"
 ---
 Die [Night Watchman's Torch](https://www.wowhead.com/forever/item=280612/night-watchmans-torch) ist eine Fackel, die dein Charakter hält, um die Dunkelheit zu erhellen. Durch die neue Beleuchtung von WoW Forever werden manche Zonen nachts richtig dunkel, und dort hilft dieser Gegenstand. Sie stammt von einem toten Wächter in Duskwood, der nur nachts erscheint. Spieler fanden sie in der Beta.
 

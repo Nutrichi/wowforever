@@ -20,6 +20,8 @@ sources:
     url: "https://shop.restedxp.com/ref/nutri/"
   - name: "Journey"
     url: "https://getjourney.gg/?code=nutri"
+video: "rqPdJwVbzcI"
+videoTitle: "Journey: Review of the Leveling Addon for WoW Forever"
 ---
 RestedXP en Journey zijn allebei level-addons met routes van speedrunners. Beide tonen de volgende stap in een klein venster, wijzen met een pijl naar het volgende doel en kosten een eenmalige prijs. Het verschil zit in leeftijd en focus: RestedXP is de gevestigde naam voor elke versie van WoW Classic, Journey is nieuw en gemaakt voor World of Warcraft: Forever.
 

@@ -26,6 +26,8 @@ sources:
     url: "https://www.joanasworld.com/"
   - name: "Zygor"
     url: "https://zygorguides.com/ref/Nutri/"
+video: "UK0mZIoy9X0"
+videoTitle: "The only 5 addons I use in WoW Forever"
 ---
 World of Warcraft: Forever sale el 4 de noviembre de 2026, y cuatro addons de pago para subir de nivel estarán listos: RestedXP, Journey, Joana's Guides y Zygor. Los cuatro muestran en el juego el siguiente paso de una ruta, con una flecha hacia el siguiente objetivo. Se diferencian en el precio, en cuánta ruta tienen lista en el lanzamiento y en lo que hacen además de subir de nivel.
 

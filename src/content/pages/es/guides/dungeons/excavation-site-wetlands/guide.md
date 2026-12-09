@@ -13,6 +13,16 @@ dungeon:
   slug: "excavation-site-wetlands"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 25 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo llegar
 
 El portal está en la colina al sureste de Whelgar's Excavation Site, en los Wetlands, en /way 47.8 56.3. Caminos nuevos suben la colina; en Classic no se podía llegar a esta parte de los Wetlands.

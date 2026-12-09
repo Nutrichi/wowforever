@@ -15,6 +15,8 @@ faq:
     a: "Pour certains joueurs, trouver son chemin est justement le plaisir ; pour d'autres, le plaisir commence au niveau maximum. Un guide épargne la planification, mais retire aussi l'exploration. Les deux choix se valent."
   - q: "Les guides payants couvrent-ils toutes les versions de WoW Classic ?"
     a: "Cela dépend du guide et de la version. Vérifiez sur la boutique de l'addon quelles versions et quelles factions un achat comprend."
+video: "JKTxADt85l0"
+videoTitle: "Full CINEMA drama on paid addons (RXP / Journey) in WoW Forever"
 ---
 L'aide au leveling pour WoW Classic existe sous deux formes. Les addons gratuits affichent les quêtes et les objectifs, ou suivent des routes écrites par d'autres joueurs. Les guides payants donnent une route complète, étape par étape, et la tiennent à jour. Le bon choix dépend de la part de planification que vous voulez faire vous-même.
 

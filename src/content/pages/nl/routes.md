@@ -6,6 +6,8 @@ short: "Levelroutes"
 updated: 2026-09-15
 lang: nl
 manual: true
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Een levelroute is de volgorde van zones en quests die een personage met zo weinig mogelijk tijdverlies naar het maximale level brengt. Elke uitbreiding van WoW Classic heeft een eigen route, en elke route heeft een eigen pagina met de zones per factie, de dungeons die een run waard zijn en de gewoontes die de meeste tijd sparen.
 

@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 > **Actualización del 7 de diciembre:** desde el 7 de diciembre los osos tienen Natural Reaction con un 2/4/6/8/10% de esquiva, Thick Hide con 1/2/3 de armadura por nivel y un Lacerate con un 20% del daño del arma por acumulación, mientras que Maul, Lacerate y Primal Bite generan menos amenaza por punto de daño. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
 

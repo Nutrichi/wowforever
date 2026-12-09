@@ -14,6 +14,16 @@ dungeon:
   slug: "blackfathom-deeps"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="H5OXez1tHE4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Blackfathom Deeps: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 69 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Getting there
 
 The entrance lies in the sunken Night Elf ruins on the Zoram Strand, in the northwest corner of Ashenvale, at /way 14.5 14.6. Dive into the pool at the bottom of the ruins and follow the narrow, winding cave behind it. It is full of elite naga, so go in as a group.

@@ -28,6 +28,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
   - name: "Icy Veins, time to level 60"
     url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Erfahrung funktioniert in WoW Forever weitgehend wie in Classic, mit gleich viel Erfahrung pro Level und derselben Grenze bei 60. Anders sind die Quellen: Dungeons zahlen anders, grüne Mobs geben weniger, und Lager, Essen und der Cozy Sleeping Bag legen Boni obendrauf. Dieser Guide erklärt alles.
 

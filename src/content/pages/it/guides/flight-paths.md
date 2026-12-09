@@ -22,6 +22,8 @@ sources:
     url: "https://wago.tools/db2/TaxiNodes?build=1.60.1.70862"
   - name: "Wowhead, la mappa del mondo"
     url: "https://www.wowhead.com/forever/world-map"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 I maestri di volo portano i giocatori da una città di Azeroth all'altra per una manciata d'argento. WoW Forever mantiene ogni rotta di volo di Classic e aggiunge quattro punti di volo, in The Riverglades e sul Mount Hyjal. Questa guida elenca ogni punto di volo con il suo maestro di volo, le coordinate e le destinazioni.
 

@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/balance/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 Der Balance Druid in WoW Forever ist ein Zauberwirker mit zwei Zaubern für Schaden über Zeit, zwei Zaubern mit Zauberzeit und einem großen Werkzeugkasten. In Classic war er der Druid ohne Mana. In Forever lösen neue Talente das Problem und geben dem Spec eine echte Rotation. Dieser Guide behandelt Builds, Rotation, Werte, Völker und Berufe.
 

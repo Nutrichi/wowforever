@@ -22,6 +22,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/zephras-isle-walkthrough/"
+video: "SH5-6wVLB64"
+videoTitle: "Skyborne Druid Speed Leveling Guide (WoW Forever)"
 ---
 Jeder Skyborne in WoW Forever beginnt auf Zephras Isle, einer Insel in Skywall, der Elementarebene der Luft. Die Quests reichen von Level 1 bis etwa 13 und folgen einer Geschichte: Der Al'Aketh-Kult will die Insel losreißen, und High Order und Windshapers müssen zusammenarbeiten, um ihn aufzuhalten. Dieser Guide folgt jeder Quest der Reihe nach, mit Koordinaten, Lehrern und allem, was du unterwegs findest.
 

@@ -13,6 +13,16 @@ dungeon:
   slug: "razorfen-downs"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## L’accès
 
 **Horde.** Volez jusqu’à Camp Taurajo et filez vers le sud. Tournez vers l’est juste avant le Great Lift vers Thousand Needles ; l’entrée se trouve en /way 50.8 92.8.

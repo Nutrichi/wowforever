@@ -22,6 +22,8 @@ sources:
     url: "https://wago.tools/db2/TaxiNodes?build=1.60.1.70862"
   - name: "Wowhead, die Weltkarte"
     url: "https://www.wowhead.com/forever/world-map"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 Flugmeister bringen Spieler für eine Handvoll Silber von einer Stadt Azeroths zur nächsten. WoW Forever behält jede Flugroute aus Classic und fügt vier Flugpunkte hinzu, in The Riverglades und auf Mount Hyjal. Dieser Guide listet jeden Flugpunkt mit seinem Flugmeister, den Koordinaten und den Zielen.
 

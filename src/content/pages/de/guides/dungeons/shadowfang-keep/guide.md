@@ -13,6 +13,16 @@ dungeon:
   slug: "shadowfang-keep"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="4WPJMSj7Q7o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Shadowfang Keep: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Das Video abspielen. Nutri auf YouTube, 36 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Anreise
 
 Die Burg steht in den Bergen direkt nördlich von Pyrewood Village in Silverpine Forest, bei /way 44.5 68.0. Für die Horde liegt das Sepulcher mit allen drei Questgebern einen kurzen Ritt entfernt.

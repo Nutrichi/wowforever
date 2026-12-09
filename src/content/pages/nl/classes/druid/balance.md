@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/balance/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 De Balance Druid in WoW Forever is een caster met twee spells voor schade over tijd, twee spells die je moet casten en een grote zak utility. In Classic stond hij bekend als de Druid zonder mana. In Forever lossen nieuwe talenten dat op en krijgt de spec een echte rotatie. Deze gids behandelt de builds, de rotatie, stats, races en beroepen.
 

@@ -21,6 +21,8 @@ sources:
     url: "https://www.method.gg/wow-forever/dungeon-tier-sets-and-full-tier-dungeon-set-quest-chain-guide-in-wow-forever"
   - name: "Warcraft Tavern, Dungeon Set 2 Quests"
     url: "https://www.warcrafttavern.com/forever/guides/dungeon-set-2-quests/"
+video: "O7LIcTVI2wk"
+videoTitle: "Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever"
 ---
 Dungeon Set 2, also called Tier 0.5, is a long quest chain that upgrades your Dungeon Set 1 piece by piece. In WoW Forever every spec gets its own set, and most pieces are pre-raid best in slot. This guide walks through the chain in four parts.
 

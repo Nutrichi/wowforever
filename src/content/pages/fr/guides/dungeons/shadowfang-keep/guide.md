@@ -13,6 +13,16 @@ dungeon:
   slug: "shadowfang-keep"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="4WPJMSj7Q7o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Shadowfang Keep: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 36 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## L’accès
 
 Le donjon se dresse dans les montagnes juste au nord de Pyrewood Village, dans Silverpine Forest, en /way 44.5 68.0. Pour la Horde, le Sepulcher et ses trois donneurs de quêtes sont à deux pas.

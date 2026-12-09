@@ -26,6 +26,8 @@ sources:
     url: "https://www.joanasworld.com/"
   - name: "Zygor"
     url: "https://zygorguides.com/ref/Nutri/"
+video: "UK0mZIoy9X0"
+videoTitle: "The only 5 addons I use in WoW Forever"
 ---
 World of Warcraft: Forever start op 4 november 2026, en vier betaalde level-addons staan dan klaar: RestedXP, Journey, Joana's Guides en Zygor. Alle vier tonen ze in het spel de volgende stap van een route, met een pijl naar het volgende doel. Ze verschillen in prijs, in hoeveel van de route klaar is bij de launch en in wat ze naast leveling doen.
 

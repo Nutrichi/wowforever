@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 > **Update 7 december:** sinds 7 december krijgen beren Natural Reaction met 2/4/6/8/10% dodge, Thick Hide met 1/2/3 armor per level en een Lacerate met 20% wapenschade per stack, terwijl Maul, Lacerate en Primal Bite minder threat per punt schade maken. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 

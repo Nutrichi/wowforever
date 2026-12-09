@@ -15,6 +15,16 @@ dungeon:
 ---
 Ce guide suit le donjon tel qu’il était dans Classic, avec les niveaux des boss tirés des données de Forever. Blizzard n’a pas dit si le donjon change pour Forever.
 
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 76 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## L’accès
 
 Zul'Farrak se trouve dans le coin nord-ouest de Tanaris, en /way 39 20. Volez jusqu’à Gadgetzan et partez vers le nord-ouest à travers le désert ; le portail est au bout d’un canyon. Gadgetzan a trois des quêtes, arrêtez-vous donc là d’abord.

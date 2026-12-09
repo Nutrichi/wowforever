@@ -13,6 +13,16 @@ dungeon:
   slug: "razorfen-downs"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Das Video abspielen. Nutri auf YouTube, 3 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Anreise
 
 **Horde.** Flieg nach Camp Taurajo und reite nach Süden. Bieg kurz vor dem Great Lift nach Thousand Needles nach Osten ab; der Eingang liegt bei /way 50.8 92.8.

@@ -23,6 +23,8 @@ sources:
     url: "https://www.wowhead.com/forever/news/riverglades-is-one-of-the-best-leveling-zones-in-wow-forever-383849"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/wow-forever-hunters-have-new-rare-pets-to-track-down-in-riverglades/"
+video: "JYy08rjb3K4"
+videoTitle: "How to get to the Riverglades in WoW Forever"
 ---
 The Riverglades is a new zone in WoW Forever, on the east coast of the Eastern Kingdoms. Rivers, grasslands and ruined keeps lie between Redridge Mountains, the Burning Steppes and the Badlands. Many players call it the best leveling zone of Forever. This guide covers how to get there, the towns, the quests, the Bloodmaster's Ring and the dungeon.
 

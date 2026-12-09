@@ -14,6 +14,8 @@ faq:
     a: "For some players, finding their own way is the fun part; for others, the fun starts at the level cap. A guide saves planning, but it also takes away exploring. Both choices are fine."
   - q: "Do paid guides cover every version of WoW Classic?"
     a: "It differs per guide and per version. Check the store of the addon for which versions and factions a purchase includes."
+video: "JKTxADt85l0"
+videoTitle: "Full CINEMA drama on paid addons (RXP / Journey) in WoW Forever"
 ---
 Leveling help for WoW Classic comes in two kinds. Free addons show quests and objectives, or follow routes that other players wrote. Paid guides give a complete route, step by step, and keep it up to date. The right choice depends on how much planning you want to do yourself.
 

@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/leveling/"
+video: "SH5-6wVLB64"
+videoTitle: "Skyborne Druid Speed Leveling Guide (WoW Forever)"
 ---
 Le Druid sait presque tout faire dans WoW Forever : tanker en ours, faire des dégâts en chat ou à distance, et soigner. Il se déplace aussi plus vite dans le monde que toute autre classe. Vous montez en Feral, avec un seul build du niveau 10 au 60. Ce guide couvre le build, la rotation, les niveaux clés, les quêtes de classe, les armes et les métiers.
 

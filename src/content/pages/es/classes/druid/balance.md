@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/balance/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 El Balance Druid de WoW Forever es un lanzador con dos hechizos de daño en el tiempo, dos hechizos de lanzamiento y una gran caja de utilidades. En Classic era el Druid que se quedaba sin maná. En Forever, nuevos talentos lo solucionan y dan a la spec una rotación de verdad. Esta guía cubre las builds, la rotación, los stats, las razas y las profesiones.
 

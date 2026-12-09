@@ -15,6 +15,16 @@ dungeon:
   slug: "hall-of-thanes"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 25 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De weg erheen
 
 **Alliance.** Loop de High Seat van Ironforge in, waar King Magni Bronzebeard zit. Links gaat een gang met spinnenwebben open, op /way 43.5 52.0. Volg die helemaal naar beneden tot het portaal. Het pad loopt boven lava, en wie valt, is dood.

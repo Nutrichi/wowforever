@@ -13,6 +13,16 @@ dungeon:
   slug: "the-stockade"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="PDyFg0pRA5U">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Stockade: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 17 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De weg erheen
 
 De ingang ligt in de kanalen van Stormwind City, bij de Mage Quarter, op /way 41.0 57.0. Warden Thelwater staat er net buiten en geeft twee van de quests. Voor de Horde is een gevangenis midden in Stormwind op dit level bijna onbereikbaar.

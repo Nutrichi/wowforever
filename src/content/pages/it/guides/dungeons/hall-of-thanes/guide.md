@@ -15,6 +15,16 @@ dungeon:
   slug: "hall-of-thanes"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 25 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Come arrivarci
 
 **Alliance.** Entra nella High Seat di Ironforge, dove siede King Magni Bronzebeard. A sinistra si apre un passaggio pieno di ragnatele, a /way 43.5 52.0. Seguilo fino in fondo, al portale. Il sentiero passa sopra la lava, e una caduta è mortale.

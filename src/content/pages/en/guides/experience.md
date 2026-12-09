@@ -27,6 +27,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/experience/"
   - name: "Icy Veins, time to level 60"
     url: "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Experience in WoW Forever works much like Classic, with the same amount needed per level and the same cap at 60. What changed are the sources: dungeons pay differently, green mobs give less, and camps, food and the Cozy Sleeping Bag add bonuses on top. This guide covers it all.
 

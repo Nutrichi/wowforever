@@ -15,6 +15,8 @@ faq:
     a: "Für manche Spieler ist gerade das Wegfinden der Spaß, für andere beginnt der Spaß auf der Höchststufe. Ein Guide spart Planung, nimmt aber auch das Entdecken weg. Beide Entscheidungen sind in Ordnung."
   - q: "Decken kostenpflichtige Guides jede Version von WoW Classic ab?"
     a: "Das ist je nach Guide und Version verschieden. Prüfe im Shop des Addons, welche Versionen und Fraktionen ein Kauf enthält."
+video: "JKTxADt85l0"
+videoTitle: "Full CINEMA drama on paid addons (RXP / Journey) in WoW Forever"
 ---
 Levelhilfe für WoW Classic gibt es in zwei Arten. Kostenlose Addons zeigen Quests und Ziele oder folgen Routen, die andere Spieler geschrieben haben. Kostenpflichtige Guides liefern eine vollständige Route, Schritt für Schritt, und halten sie aktuell. Die richtige Wahl hängt davon ab, wie viel Planung du selbst übernehmen willst.
 

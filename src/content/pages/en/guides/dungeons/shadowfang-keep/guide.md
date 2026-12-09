@@ -14,6 +14,16 @@ dungeon:
   slug: "shadowfang-keep"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="4WPJMSj7Q7o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Shadowfang Keep: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 36 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Getting there
 
 The keep stands in the mountains just north of Pyrewood Village in Silverpine Forest, at /way 44.5 68.0. For the Horde, the Sepulcher with all three quest givers is a short ride away.

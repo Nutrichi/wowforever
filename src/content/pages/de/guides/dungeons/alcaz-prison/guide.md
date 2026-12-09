@@ -15,6 +15,16 @@ dungeon:
   slug: "alcaz-prison"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Das Video abspielen. Nutri auf YouTube, 34 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Der Weg dorthin
 
 Alcaz Prison ist ein neuer Dungeon in World of Warcraft: Forever, für Level 48 bis 53, auf Alcaz Island im Nordosten von Dustwallow Marsh. Du kommst auf der Westseite der Insel an; die Festung steht auf der Nordseite. Folge dem Weg den Hügel hinauf zum großen Gebäude. Das Portal ist im Keller, bei etwa /way 75 15. Der Geistheiler steht direkt davor, ein Wipe kostet also nur einen kurzen Weg.

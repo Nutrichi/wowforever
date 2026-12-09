@@ -13,6 +13,16 @@ dungeon:
   slug: "shadowfang-keep"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="4WPJMSj7Q7o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Shadowfang Keep: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 36 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo llegar
 
 El castillo está en las montañas justo al norte de Pyrewood Village, en Silverpine Forest, en /way 44.5 68.0. Para la Horde, el Sepulcher con los tres que dan las misiones está a un paso.

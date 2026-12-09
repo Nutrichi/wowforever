@@ -22,6 +22,8 @@ sources:
     url: "https://wago.tools/db2/TaxiNodes?build=1.60.1.70862"
   - name: "Wowhead, de wereldkaart"
     url: "https://www.wowhead.com/forever/world-map"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 Flight masters brengen spelers voor een handvol zilver van de ene stad van Azeroth naar de andere. WoW Forever houdt elke vluchtroute van Classic en voegt vier vluchtpunten toe, in The Riverglades en op Mount Hyjal. Deze gids zet elk vluchtpunt op een rij, met zijn flight master, de coördinaten en de plaatsen waar hij naartoe vliegt.
 

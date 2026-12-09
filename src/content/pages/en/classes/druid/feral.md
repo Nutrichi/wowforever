@@ -27,6 +27,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/feral/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 > **Update 7 December:** since 7 December bears get Natural Reaction with 2/4/6/8/10% dodge, Thick Hide with 1/2/3 armor per level and a Lacerate with 20% weapon damage per stack, while Maul, Lacerate and Primal Bite make less threat per point of damage. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
 

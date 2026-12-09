@@ -24,6 +24,8 @@ sources:
     url: "https://www.method.gg/wow-forever/how-to-get-a-torch-in-wow-forever-night-watchmans-torch"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/druids-can-now-hold-torches-with-their-mouths-wow-forever/"
+video: "haorJBTayC8"
+videoTitle: "How to Get the Night Watchman's Torch in WoW Forever"
 ---
 La [Night Watchman's Torch](https://www.wowhead.com/forever/item=280612/night-watchmans-torch) è una torcia che il tuo personaggio tiene in mano per illuminare il buio. Con la nuova illuminazione di WoW Forever alcune zone diventano davvero buie di notte, e qui questo oggetto aiuta. Viene da una guardia morta a Duskwood che appare solo di notte. I giocatori l'hanno trovata nella beta.
 

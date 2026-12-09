@@ -6,6 +6,8 @@ short: "Percorsi di livellamento"
 updated: 2026-09-15
 lang: it
 manual: true
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Un percorso di livellamento è l'ordine di zone e missioni che porta un personaggio al livello massimo perdendo meno tempo possibile. Ogni espansione di WoW Classic ha il suo percorso, e ogni percorso ha la sua pagina con le zone per fazione, i dungeon che valgono un giro e le abitudini che fanno risparmiare più tempo.
 

@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/druid/balance/"
+video: "fki2RRDQKVE"
+videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
 Il Balance Druid di WoW Forever è un incantatore con due incantesimi di danni nel tempo, due incantesimi da lanciare e una grande cassetta di utilità. In Classic era il Druid sempre senza mana. In Forever nuovi talenti risolvono il problema e danno alla spec una vera rotazione. Questa guida copre build, rotazione, stats, razze e professioni.
 

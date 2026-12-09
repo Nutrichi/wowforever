@@ -15,6 +15,8 @@ faq:
     a: "Per alcuni giocatori trovare la strada è la parte divertente; per altri il divertimento comincia al livello massimo. Una guida risparmia pianificazione, ma toglie anche l'esplorazione. Entrambe le scelte vanno bene."
   - q: "Le guide a pagamento coprono ogni versione di WoW Classic?"
     a: "Dipende dalla guida e dalla versione. Controlla sul negozio dell'addon quali versioni e fazioni comprende un acquisto."
+video: "JKTxADt85l0"
+videoTitle: "Full CINEMA drama on paid addons (RXP / Journey) in WoW Forever"
 ---
 L'aiuto al livellamento per WoW Classic esiste in due tipi. Gli addon gratuiti mostrano missioni e obiettivi, oppure seguono percorsi scritti da altri giocatori. Le guide a pagamento danno un percorso completo, passo per passo, e lo tengono aggiornato. La scelta giusta dipende da quanta pianificazione vuoi fare da solo.
 

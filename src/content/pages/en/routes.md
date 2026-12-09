@@ -5,6 +5,8 @@ description: "Leveling routes for every expansion of WoW Classic: Classic Era 1-
 short: "Leveling routes"
 updated: 2026-09-15
 lang: en
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 A leveling route is the order of zones and quests that gets a character to the level cap with the least wasted time. Every expansion of WoW Classic has its own route, and each route has its own page with the zones per faction, the dungeons worth a run and the habits that save the most time.
 

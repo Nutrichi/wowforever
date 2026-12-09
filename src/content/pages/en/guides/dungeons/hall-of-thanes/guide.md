@@ -14,6 +14,16 @@ dungeon:
   slug: "hall-of-thanes"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 25 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Getting there
 
 **Alliance.** Walk into the High Seat of Ironforge, where King Magni Bronzebeard sits. A cobwebbed passage opens on the left at /way 43.5 52.0. Follow it all the way down to the portal. The path runs above lava, and a fall is lethal.

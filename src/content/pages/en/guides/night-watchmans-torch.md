@@ -23,6 +23,8 @@ sources:
     url: "https://www.method.gg/wow-forever/how-to-get-a-torch-in-wow-forever-night-watchmans-torch"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-forever/news/druids-can-now-hold-torches-with-their-mouths-wow-forever/"
+video: "haorJBTayC8"
+videoTitle: "How to Get the Night Watchman's Torch in WoW Forever"
 ---
 The [Night Watchman's Torch](https://www.wowhead.com/forever/item=280612/night-watchmans-torch) is a torch your character holds to light up the dark. The new lighting of WoW Forever makes some zones truly dark at night, and this item helps there. It comes from a dead guard in Duskwood who only appears at night. Players found it on the beta.
 

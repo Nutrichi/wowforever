@@ -6,6 +6,8 @@ short: "Rutas de subida"
 updated: 2026-09-15
 lang: es
 manual: true
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Una ruta de subida es el orden de zonas y misiones que lleva a un personaje al nivel máximo perdiendo el menor tiempo posible. Cada expansión de WoW Classic tiene su propia ruta, y cada ruta tiene su página con las zonas por facción, las mazmorras que merecen una visita y los hábitos que más tiempo ahorran.
 

@@ -15,6 +15,16 @@ dungeon:
   slug: "the-deadmines"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 54 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De weg erheen
 
 De ingang is de Defias Hideout, het grote gebouw in de zuidwesthoek van Moonbrook op /way 42 72. Ga naar beneden door het doolhof van grotten eronder tot je onderaan bij het portaal komt. Op de weg naar Moonbrook lopen elites van de Defias, dus spreek af aan de ingang.

@@ -13,6 +13,16 @@ dungeon:
   slug: "shadowfang-keep"
   tab: "guide"
 ---
+<figure class="wf-embed" data-wf-video="4WPJMSj7Q7o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Shadowfang Keep: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 36 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De weg erheen
 
 Het kasteel staat in de bergen net ten noorden van Pyrewood Village in Silverpine Forest, op /way 44.5 68.0. Voor de Horde ligt de Sepulcher met alle drie de questgevers op een kort ritje.

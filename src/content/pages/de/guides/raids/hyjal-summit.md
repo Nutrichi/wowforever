@@ -24,6 +24,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
   - name: "Warcraft Tavern, Hyjal Summit"
     url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+video: "oBYBrhAdIfI"
+videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
 Hyjal Summit ist der erste Raid für 20 Spieler in WoW Forever und komplett neu. Er liegt auf dem Gipfel von Mount Hyjal, beim Weltenbaum Nordrassil, wo die Kraft des Gipfels abgezogen wird. Niemand hat das Innere schon gesehen, dieser Guide wächst also, sobald der Raid öffnet.
 
