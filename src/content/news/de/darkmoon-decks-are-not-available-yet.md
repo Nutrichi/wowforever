@@ -13,6 +13,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Update vom 9. Dezember:** Decks funktionieren ab dem 9. Dezember, etwa zwei Stunden bevor die Raids öffnen, sagt Blizzard. Das ist gegen 13.00 Uhr PST, 22.00 Uhr belgischer Zeit, mehr in [unserem Beitrag](/de/news/darkmoon-decks-open-two-hours-before-the-raids/).
+
 Darkmoon-Decks lassen sich in World of Warcraft: Forever noch nicht vervollständigen. Das ist so gewollt, sagt ein Game Master von Blizzard in den Foren. Die Karten droppen, aber die Quest für ein volles Deck startet nicht. Der Jahrmarkt kommt am 7. Dezember nach Mulgore.
 
 ## Karten ja, Schmuckstücke noch nicht

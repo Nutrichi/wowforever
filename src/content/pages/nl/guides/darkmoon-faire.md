@@ -3,7 +3,7 @@ title: "Darkmoon Faire-gids voor WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: data, Sayge-buffs, tickets, decks"
 description: "Alles over de Darkmoon Faire in WoW Forever: wanneer en waar hij opent, de buffs en antwoorden van Sayge, elke ticketinlevering, de beloningen, de kikkers, de Darkmoon-decks en de minigames."
 short: "Darkmoon Faire"
-updated: 2026-12-06
+updated: 2026-12-09
 lang: nl
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "Wat kost de Darkmoon Storage Box?"
     a: "50 tickets bij Gelvas Grimegate. Het is een tas met 14 vakjes, uniek, en je kunt hem verhandelen tot je hem aandoet."
   - q: "Waar lever ik een Darkmoon-deck in?"
-    a: "Bij Professor Thaddeus Paleo op de Faire. Elk van de vier decks geeft een epische trinket, zoals Darkmoon Card: Blue Dragon voor het Beasts Deck. Decks kan je nog niet vervolledigen: dat is de bedoeling, zegt Blizzard."
+    a: "Bij Professor Thaddeus Paleo op de Faire. Elk van de vier decks geeft een epische trinket, zoals Darkmoon Card: Blue Dragon voor het Beasts Deck. Decks werken vanaf 9 december, zo'n twee uur voor de raids openen, zegt Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
@@ -150,6 +150,8 @@ Flik is de orcjongen die een kikker achternazit over het terrein. Beide kikkerdo
 Voor de Jubling koop je twee <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11325"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Iron Ale Mug</a> bij Plugger Spazzring in de Grim Guzzler van [Blackrock Depths](/nl/guides/dungeons/blackrock-depths/). Breng ze naar Morja bij de wagens en zet één mok naast haar op de grond. Haar kikker Jubjub springt erheen, en zij biedt Spawn of Jubjub aan. Lever de tweede mok in voor een <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19462"><img class="wf-wh__icon" src="/wh/inv_egg_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unhatched Jubling Egg</a>, dat na zeven dagen uitkomt tot <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19450"><img class="wf-wh__icon" src="/wh/inv_egg_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">A Jubling's Tiny Home</a>. Kort nadat de eerste mok staat, kan iedereen in de buurt de quest nemen.
 
 ## Darkmoon-decks en trinkets
+
+> **Update 9 december:** decks werken vanaf 9 december, zo'n twee uur voor de raids openen, zegt Blizzard. Dat is rond 13.00 uur PST, 22.00 uur Belgische tijd, meer in [onze post](/nl/news/darkmoon-decks-open-two-hours-before-the-raids/).
 
 > **Update 6 december:** decks kan je nog niet vervolledigen. De kaarten vallen, maar de quest voor een volledig deck start niet. Dat is de bedoeling, zegt een game master van Blizzard; wanneer de decks komen, is niet bekend, meer in [onze post](/nl/news/darkmoon-decks-are-not-available-yet/).
 

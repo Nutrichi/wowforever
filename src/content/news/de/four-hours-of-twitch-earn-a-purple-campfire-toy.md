@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update vom 9. Dezember:** Die Launch Celebration ist vorbei, und der Pouch of Violet Dust wurde aus jeder Toy Box entfernt. Lager-Buffs dauern wieder eine Stunde, mehr in [unserem Beitrag](/de/news/the-purple-campfire-toy-is-gone/).
+
 Schau in der Launchwoche vier Stunden World of Warcraft auf Twitch, und du bekommst den Pouch of Violet Dust. Das Spielzeug färbt ein Lagerfeuer lila und lässt jeden Lagerbuff zwei Stunden statt einer halten, für alle, die an diesem Lager rasten.
 
 ## Was das Spielzeug macht

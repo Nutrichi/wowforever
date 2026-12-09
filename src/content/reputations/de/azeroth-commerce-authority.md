@@ -3,7 +3,7 @@ title: "Ruf-Guide für die Azeroth Commerce Authority"
 description: "Azeroth Commerce Authority in WoW Forever: das Nachschublager der Allianz bei Three Corners, Kisten für Merchant's Favor, Rezepte für sieben Berufe, der Pack Kodo, Titel und Wappenrock."
 lang: de
 manual: true
-updated: 2026-11-26
+updated: 2026-12-08
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -97,7 +97,7 @@ Unter Neutral läuft die Skala ebenfalls wie üblich: Hated ist 36.000 breit, Ho
 
 ## Woher der Ruf kommt
 
-**Craftsman's Writs bringen den Ruf.** Ein Writ ist ein Gegenstand, der eine tägliche Quest startet: Du bringst einen hergestellten Gegenstand zu einem NPC irgendwo in Azeroth. Ein besserer Gegenstand bringt mehr Ruf. Writs lassen sich im Auktionshaus handeln, also wählst du die, die du selbst herstellen kannst.
+**Craftsman's Writs bringen den Ruf.** Ein Writ ist ein Gegenstand, der eine Quest startet, die du einmal abschließen kannst: Du bringst einen hergestellten Gegenstand zu einem NPC irgendwo in Azeroth. Ein besserer Gegenstand bringt mehr Ruf. Writs lassen sich im Auktionshaus handeln, also wählst du die, die du selbst herstellen kannst.
 
 **Kisten bringen Merchant's Favor.** Eine Waylaid Supply Crate wie die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=248549"><img class="wf-wh__icon" src="/wh/inv_crate_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Waylaid Crate</a> fällt zufällig in Dungeons und in der offenen Welt, passend zu deiner Stufe und der Zone. Du füllst sie mit einem der Bündel, die auf der Kiste stehen, und gibst sie bei Marcy Baker ab. Der Legacy-Perk Performance Bonus gibt 5, 10 oder 15 Prozent Chance auf doppeltes Merchant's Favor pro Kiste; siehe den [Legacy-Rechner](/de/talents/legacy/).
 
@@ -114,9 +114,10 @@ Kisten und Shipping Labels gibst du als Quest ab: A Sealed Crate bringt Merchant
 ## Der schnellste Weg zu Honored
 
 - **Die erste Kiste**, die du abgibst, bringt 2.000 Ruf und 50 zusätzliches Merchant's Favor.
-- **Craftsman's Writs** bringen 75 Ruf (Journeyman), 125 (Expert) oder 200 (Artisan), dazu etwas Silber. Derselbe Writ hat 24 Stunden Abklingzeit, verschiedene Writs gehen aber am selben Tag. Bis Friendly nach der ersten Kiste: 5 Artisan-, 8 Expert- oder 14 Journeyman-Writs.
+- **Craftsman's Writs** bringen 175 Ruf (Journeyman), 225 (Expert, ab Level 20) oder 300 (Artisan, ab Level 35), dazu bis zu 1, 2,5 oder 6 Gold. Seit dem 8. Dezember zählt jeder Writ nur einmal, nicht mehr jeden Tag. Bis Friendly nach der ersten Kiste: 4 Artisan-, 5 Expert- oder 6 Journeyman-Writs.
+- **Zwei einmalige Quests** bei Marcy Baker, neu seit dem 8. Dezember: You're Hired!, nach Shipping Label, verlangt 3 weitere gefüllte Waylaid Crates für 3.000 Ruf und 25 Merchant's Favor. Special Deliveries, danach, verlangt 3 Craftsman's Writs für 4.000 Ruf, 30 Merchant's Favor und einen Sealed Writ nach Wahl.
 - **Ab Friendly** verkauft <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> die <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> für 15 Merchant's Favor. Klebe sie auf eine leere Waylaid Crate und gib sie bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> für 50 Ruf ab. Von Friendly bis Honored sind es 6.000 Ruf, also 120 Belege oder 1.800 Merchant's Favor. Ungewollte Kisten gibt es im Auktionshaus oft für ein paar Silber.
-- **Legacy:** fünf Punkte in Diplomat bringen 10 Prozent mehr Ruf. Das sind 2.200 für die erste Kiste, 4 bis 10 Writs bis Friendly und 110 Belege bis Honored. Siehe den [Legacy-Rechner](/de/talents/legacy/).
+- **Legacy:** fünf Punkte in Diplomat bringen 10 Prozent mehr Ruf. Das sind 2.200 für die erste Kiste, 3 bis 5 Writs bis Friendly und 110 Belege bis Honored. Siehe den [Legacy-Rechner](/de/talents/legacy/).
 
 ## Was noch nicht bekannt ist
 

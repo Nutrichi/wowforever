@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pvp"]
 featured: false
 draft: false
 ---
+> **Update vom 9. Dezember:** Mit den Hotfixes vom 8. Dezember haben Begleiter von Hunters und Warlocks 25 % mehr Gesundheit, und Healthstones, Mend Pet, Health Funnel und viele Heilgegenstände heilen 25 % mehr. Mehr in [unserem Beitrag](/de/news/pets-get-25-percent-more-health/).
+
 > **Update vom 6. Dezember:** Spieler zeigen, was die Änderung zurückließ. Begleiter von Huntern und Warlocks behielten ihre Gesundheit, während Mend Pet, Health Funnel, Heilungen und Regeneration nicht stiegen. Charaktere unter 20 Ausdauer gewinnen nichts, bekommen aber die härteren Treffer. Ob Blizzard das ändert, ist noch nicht bekannt.
 
 Seit den Hotfixes vom 1. Dezember gibt Stamina in World of Warcraft: Forever 15 Gesundheit pro Punkt statt 10. Verbände, Essen und Heiltränke heilen 25 % mehr, und Getränke geben 25 % mehr Mana zurück. Als Ausgleich schlagen Monster härter zu.

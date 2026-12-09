@@ -3,7 +3,7 @@ title: "Guide zum Elemental Shaman für WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman: Build, Lightning Overload, Totems, Mana"
 description: "Der Elemental Shaman in WoW Forever: der Build für Level 60, Call of Thunder und Lightning Overload, Rotation, Totems, Mana, Werte und Völker."
 short: "Elemental Shaman"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: de
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Gibt es einen Build für Level 60?"
     a: "Ja. Dieser Guide hat drei Builds für Level 60: einen für Raids und Dungeons, einen zum Leveln und einen für PvP. Jeder öffnet sich in unserem Talentrechner."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/enchants-consumables-pve-dps"
   - name: "Wowhead, Talent-Builds"
@@ -121,17 +123,20 @@ Lightning Overload ist das Talent, das die Spezialisierung in Forever spaßig ma
 
 ### Ein Ziel
 
-1. Halte Searing Totem unten. Sei zuerst im Kampf, damit das Totem keine Zeit verschwendet.
-2. Pulle mit Lightning Bolt.
-3. Wirke Flame Shock und halte ihn auf dem Ziel.
-4. Fülle mit Lightning Bolt.
+1. Stell die Buff-Totems für deine Gruppe auf, etwa Strength of Earth Totem und Windfury Totem.
+2. Halte Searing Totem unten. Sei zuerst im Kampf, damit das Totem keine Zeit verschwendet. Magma Totem macht etwas mehr Schaden, kostet aber viel mehr Mana.
+3. Pulle mit Lightning Bolt.
+4. Wirke Flame Shock und halte ihn auf dem Ziel. Erneuere ihn direkt, wenn er ausläuft.
+5. Nutze Lightning Mastery zusammen mit deinen Schmuckstücken, Tränken und Blood Fury.
+6. Fülle mit Lightning Bolt. Chain Lightning außerhalb von Lightning Mastery bringt weniger als 1 % Schaden, wirk es also nur, wenn dein Mana es erlaubt.
 
 ### Gruppen
 
 1. Halte Magma Totem in Reichweite der Gegner.
 2. Pulle mit Lightning Bolt, danach Flame Shock.
-3. Wirke Fire Nova, sobald es abgeklungen ist.
-4. Wirke Chain Lightning, solange dein Mana es erlaubt.
+3. Nutze Lightning Mastery und deine anderen Abklingzeiten.
+4. Wirke Fire Nova, sobald es abgeklungen ist.
+5. Wirke Chain Lightning, und halte Flame Shock auf bis zu 3 Gegnern, solange dein Mana es erlaubt.
 
 ## Mana
 

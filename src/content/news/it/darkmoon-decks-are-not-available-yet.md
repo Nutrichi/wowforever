@@ -13,6 +13,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 9 dicembre:** i mazzi funzionano dal 9 dicembre, circa due ore prima che aprano le incursioni, dice Blizzard. Cioè verso le 13.00 PST, le 22.00 ora belga, di più nel [nostro articolo](/it/news/darkmoon-decks-open-two-hours-before-the-raids/).
+
 I mazzi Darkmoon non si possono ancora completare in World of Warcraft: Forever. È voluto, dice un game master di Blizzard sui forum. Le carte cadono, ma la missione per un mazzo completo non parte. La Fiera torna il 7 dicembre a Mulgore.
 
 ## Carte sì, monili non ancora

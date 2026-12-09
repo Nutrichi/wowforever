@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pvp"]
 featured: false
 draft: false
 ---
+> **Update 9 december:** met de hotfixes van 8 december kregen pets van Hunters en Warlocks 25% meer health, en helen Healthstones, Mend Pet, Health Funnel en veel helende items 25% meer. Meer in [onze post](/nl/news/pets-get-25-percent-more-health/).
+
 > **Update 6 december:** spelers wijzen op wat de wijziging achterliet. Pets van Hunters en Warlocks hielden hun gezondheid, terwijl Mend Pet, Health Funnel, heals en regeneratie niet omhoog gingen. Personages onder 20 Stamina winnen niets, maar krijgen wel de hardere klappen. Of Blizzard dat aanpast, is nog niet bekend.
 
 Stamina geeft sinds de hotfixes van 1 december 15 health per punt in plaats van 10 in World of Warcraft: Forever. Bandages, eten en healing potions helen 25% meer, en drinken geeft 25% meer mana terug. Monsters slaan harder als compensatie.

@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Aggiornamento del 9 dicembre:** la Launch Celebration è finita e il Pouch of Violet Dust è stato tolto da ogni Toy Box. I bonus del campo durano di nuovo un'ora, di più nel [nostro articolo](/it/news/the-purple-campfire-toy-is-gone/).
+
 Guarda quattro ore di World of Warcraft su Twitch durante la settimana del lancio e ricevi il Pouch of Violet Dust. Il giocattolo rende viola un falò e fa durare ogni buff del campo due ore invece di una, per tutti quelli che riposano a quel campo.
 
 ## Cosa fa il giocattolo

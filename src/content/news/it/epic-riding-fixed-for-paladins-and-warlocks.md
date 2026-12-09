@@ -13,6 +13,8 @@ tags: ["forever", "classes"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 9 dicembre:** alcuni Paladin e Warlock non hanno mai imparato Apprentice Riding con la cavalcatura di classe del livello 40. Dalle correzioni dell'8 dicembre, evocare quella cavalcatura lo insegna. Di più nel [nostro articolo](/it/news/pets-get-25-percent-more-health/).
+
 Paladins e Warlocks in World of Warcraft: Forever ora ottengono la cavalcatura epica con la loro cavalcatura di classe al livello 60. Blizzard ha corretto il bug negli hotfix del 25 novembre. Chi ha già finito la missione impara Journeyman Riding gratis da un PNG.
 
 ## Journeyman Riding gratis

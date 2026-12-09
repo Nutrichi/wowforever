@@ -3,7 +3,7 @@ title: "Guida allo Shadow Priest in WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: build 14/3/34, rotazione e stats"
 description: "Lo Shadow Priest in WoW Forever: la build 14/3/34 per il livello 60, Improved Mind Flay e Vampiric Embrace, la rotazione dei DoT, Shadowform, mana, stats e razze."
 short: "Shadow Priest"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: it
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Questa build è definitiva?"
     a: "No."
 sources:
+  - name: "Wowhead, stat priority"
+    url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/enchants-consumables-pve-dps"
   - name: "Wowhead, build dei talenti"
@@ -179,8 +181,10 @@ L’ordine per uno Shadow Priest al livello 60:
 1. **Probabilità di colpire** fino al 17%. Un incantesimo che manca non fa nulla e lascia scadere le cariche di Shadow Weaving.
 2. **Critico.** Shadowform raddoppia il bonus ai danni critici dei tuoi incantesimi d’Ombra, quindi il critico viene prima dei danni magici.
 3. **Danni magici e danni magici d’Ombra.** Un aumento diretto su ogni incantesimo. I danni d’Ombra contano allo stesso modo per te.
-4. **Intelletto** per una riserva di mana più grande e più critici con gli incantesimi.
-5. **Spirito** arriva con l’equipaggiamento. Non cercarlo.
+4. **Penetrazione degli incantesimi** da 6 punti in su. Sotto non fa nulla contro un nemico senza resistenza all’Ombra, e Shadow Word: Pain non ne trae mai vantaggio, quindi resta dietro alle statistiche sopra.
+5. **Intelletto** per una riserva di mana più grande e più critici con gli incantesimi.
+6. **Spirito** arriva con l’equipaggiamento. Non cercarlo.
+7. **Tempra** ti tiene solo in vita.
 
 **Armatura.** La stoffa con potere magico o danni d’Ombra va bene per te. La stoffa con Forza o Agilità no.
 

@@ -3,7 +3,7 @@ title: "Guida alla Darkmoon Faire per WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: date, buff di Sayge, biglietti"
 description: "Tutto sulla Darkmoon Faire in WoW Forever: quando e dove apre, i buff e le risposte di Sayge, ogni consegna di biglietti, le ricompense, le rane, i mazzi Darkmoon e i minigiochi."
 short: "Darkmoon Faire"
-updated: 2026-12-06
+updated: 2026-12-09
 lang: it
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "Quanto costa la Darkmoon Storage Box?"
     a: "50 biglietti da Gelvas Grimegate. È una borsa da 14 posti, unica, e si può scambiare finché non la equipaggi."
   - q: "Dove si consegna un mazzo Darkmoon?"
-    a: "A Professor Thaddeus Paleo, alla Faire. Ognuno dei quattro mazzi dà un monile epico, come Darkmoon Card: Blue Dragon per il Beasts Deck. I mazzi non si possono ancora completare: è voluto, dice Blizzard."
+    a: "A Professor Thaddeus Paleo, alla Faire. Ognuno dei quattro mazzi dà un monile epico, come Darkmoon Card: Blue Dragon per il Beasts Deck. I mazzi funzionano dal 9 dicembre, circa due ore prima che aprano le incursioni, dice Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
@@ -150,6 +150,8 @@ Flik è il ragazzino orco che insegue una rana nell'area della fiera. Le due sca
 Per il Jubling, compra due <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11325"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Iron Ale Mug</a> da Plugger Spazzring nel Grim Guzzler di [Blackrock Depths](/it/guides/dungeons/blackrock-depths/). Portali a Morja vicino ai carri e posa un boccale a terra accanto a lei. La sua rana Jubjub ci salta sopra, e lei offre Spawn of Jubjub. Consegna il secondo boccale per un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19462"><img class="wf-wh__icon" src="/wh/inv_egg_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unhatched Jubling Egg</a>, che dopo sette giorni si schiude in <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19450"><img class="wf-wh__icon" src="/wh/inv_egg_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">A Jubling's Tiny Home</a>. Per poco tempo dopo il primo boccale, chiunque nei paraggi può prendere la missione.
 
 ## Mazzi Darkmoon e monili
+
+> **Aggiornamento del 9 dicembre:** i mazzi funzionano dal 9 dicembre, circa due ore prima che aprano le incursioni, dice Blizzard. Cioè verso le 13.00 PST, le 22.00 ora belga, di più nel [nostro articolo](/it/news/darkmoon-decks-open-two-hours-before-the-raids/).
 
 > **Aggiornamento del 6 dicembre:** i mazzi non si possono ancora completare. Le carte cadono, ma la missione per un mazzo completo non parte. È voluto, dice un game master di Blizzard; quando arriveranno i mazzi non si sa, di più nel [nostro articolo](/it/news/darkmoon-decks-are-not-available-yet/).
 

@@ -2,7 +2,7 @@
 title: "Azeroth Commerce Authority reputation guide"
 description: "Azeroth Commerce Authority in WoW Forever: the Alliance supply camp at Three Corners, crates for Merchant's Favor, recipes for seven professions, the Pack Kodo, titles and tabard."
 lang: en
-updated: 2026-11-26
+updated: 2026-12-08
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -94,7 +94,7 @@ The scale is the standard one, so from Neutral to Exalted is 42,000 reputation.
 
 ## Where the reputation comes from
 
-**Craftsman's Writs give the reputation.** A writ is an item that starts a daily quest: you bring a crafted item to an NPC somewhere in Azeroth. A better item gives more reputation. Writs can be traded on the Auction House, so you can pick the ones you can make.
+**Craftsman's Writs give the reputation.** A writ is an item that starts a quest you can complete once: you bring a crafted item to an NPC somewhere in Azeroth. A better item gives more reputation. Writs can be traded on the Auction House, so you can pick the ones you can make.
 
 **Crates give Merchant's Favor.** A Waylaid Supply Crate such as the <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=248549"><img class="wf-wh__icon" src="/wh/inv_crate_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Waylaid Crate</a> is a random drop in dungeons and in the open world, matching your level and the zone. You fill it with one of the bundles listed on the crate and hand it in to Marcy Baker. The Legacy perk Performance Bonus gives a 5, 10 or 15 percent chance on double Merchant's Favor per crate; see the [Legacy calculator](/talents/legacy/).
 
@@ -111,9 +111,10 @@ Crates and Shipping Labels are handed in as quests: A Sealed Crate gives Merchan
 ## The fastest way to Honored
 
 - **The first crate** you hand in gives 2,000 reputation and 50 extra Merchant's Favor.
-- **Craftsman's Writs** give 75 reputation (Journeyman), 125 (Expert) or 200 (Artisan), plus some silver. The same writ has a 24-hour cooldown, but different writs can be done on the same day. To Friendly after the first crate: 5 Artisan, 8 Expert or 14 Journeyman writs.
+- **Craftsman's Writs** give 175 reputation (Journeyman), 225 (Expert, from level 20) or 300 (Artisan, from level 35), plus up to 1, 2.5 or 6 gold. Since 8 December each writ counts once, no longer every day. To Friendly after the first crate: 4 Artisan, 5 Expert or 6 Journeyman writs.
+- **Two one-time quests** at Marcy Baker, new since 8 December: You're Hired!, after Shipping Label, asks 3 more stocked Waylaid Crates for 3,000 reputation and 25 Merchant's Favor. Special Deliveries, after that, asks 3 Craftsman's Writs for 4,000 reputation, 30 Merchant's Favor and a Sealed Writ of your choice.
 - **From Friendly**, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> sells the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> for 15 Merchant's Favor. Put it on an empty Waylaid Crate and hand it in to <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> for 50 reputation. Friendly to Honored is 6,000 reputation, so 120 receipts or 1,800 Merchant's Favor. Unwanted crates often sell for a few silver on the Auction House.
-- **Legacy:** five points in Diplomat give 10 percent more reputation. That is 2,200 for the first crate, 4 to 10 writs to Friendly and 110 receipts to Honored. See the [Legacy calculator](/talents/legacy/).
+- **Legacy:** five points in Diplomat give 10 percent more reputation. That is 2,200 for the first crate, 3 to 5 writs to Friendly and 110 receipts to Honored. See the [Legacy calculator](/talents/legacy/).
 
 ## What is not known yet
 

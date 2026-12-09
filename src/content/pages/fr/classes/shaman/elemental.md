@@ -3,7 +3,7 @@ title: "Guide de l'Elemental Shaman pour WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman : build, Lightning Overload, totems, mana"
 description: "L'Elemental Shaman dans WoW Forever : le build niveau 60, Call of Thunder et Lightning Overload, la rotation, les totems, le mana, les stats et les races."
 short: "Elemental Shaman"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: fr
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Existe-t-il un build pour le niveau 60 ?"
     a: "Oui. Ce guide propose trois builds pour le niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chacun s’ouvre dans notre calculateur de talents."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talents"
@@ -121,17 +123,20 @@ Lightning Overload est le talent qui rend la spé amusante dans Forever : le sor
 
 ### Une cible
 
-1. Gardez Searing Totem posé. Soyez d'abord en combat, pour ne pas gaspiller le totem.
-2. Engagez avec Lightning Bolt.
-3. Lancez Flame Shock et gardez-le sur la cible.
-4. Comblez avec Lightning Bolt.
+1. Posez les totems de buff pour votre groupe, comme Strength of Earth Totem et Windfury Totem.
+2. Gardez Searing Totem posé. Soyez d'abord en combat, pour ne pas gaspiller le totem. Magma Totem fait un peu plus de dégâts, mais coûte bien plus de mana.
+3. Engagez avec Lightning Bolt.
+4. Lancez Flame Shock et gardez-le sur la cible. Relancez-le dès qu'il se termine.
+5. Utilisez Lightning Mastery avec vos bijoux, potions et Blood Fury.
+6. Comblez avec Lightning Bolt. Chain Lightning hors de Lightning Mastery ajoute moins de 1 % de dégâts, lancez-le seulement si votre mana le permet.
 
 ### Groupes
 
 1. Gardez Magma Totem posé à portée des ennemis.
 2. Engagez avec Lightning Bolt, puis Flame Shock.
-3. Lancez Fire Nova dès qu'il est rechargé.
-4. Lancez Chain Lightning tant que votre mana le permet.
+3. Utilisez Lightning Mastery et vos autres temps de recharge.
+4. Lancez Fire Nova dès qu'il est rechargé.
+5. Lancez Chain Lightning, et gardez Flame Shock sur 3 ennemis au plus, tant que votre mana le permet.
 
 ## Le mana
 

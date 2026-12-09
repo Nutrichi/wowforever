@@ -3,7 +3,7 @@ title: "Guida all'Elemental Shaman per WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman: build, Lightning Overload, totem, mana"
 description: "L'Elemental Shaman in WoW Forever: la build di livello 60, Call of Thunder e Lightning Overload, la rotazione, i totem, il mana, le stats e le razze."
 short: "Elemental Shaman"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: it
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "C'è una build per il livello 60?"
     a: "Sì. Questa guida ha tre build per il livello 60: una per raid e dungeon, una per livellare e una per il PvP. Ognuna si apre nel nostro calcolatore di talenti."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/enchants-consumables-pve-dps"
   - name: "Wowhead, build dei talenti"
@@ -121,17 +123,20 @@ Lightning Overload è il talento che rende divertente la spec in Forever: l'inca
 
 ### Un bersaglio
 
-1. Tieni giù Searing Totem. Entra prima in combattimento, per non sprecare il totem.
-2. Attacca con Lightning Bolt.
-3. Lancia Flame Shock e tienilo sul bersaglio.
-4. Riempi con Lightning Bolt.
+1. Metti giù i totem di potenziamento per il gruppo, come Strength of Earth Totem e Windfury Totem.
+2. Tieni giù Searing Totem. Entra prima in combattimento, per non sprecare il totem. Magma Totem fa un po' più di danni, ma costa molto più mana.
+3. Attacca con Lightning Bolt.
+4. Lancia Flame Shock e tienilo sul bersaglio. Rinnovalo subito quando finisce.
+5. Usa Lightning Mastery insieme ai monili, alle pozioni e a Blood Fury.
+6. Riempi con Lightning Bolt. Chain Lightning fuori da Lightning Mastery aggiunge meno dell'1% di danni, quindi lancialo solo se il mana lo permette.
 
 ### Gruppi
 
 1. Tieni giù Magma Totem a portata dei nemici.
 2. Attacca con Lightning Bolt, poi Flame Shock.
-3. Lancia Fire Nova appena è pronto.
-4. Lancia Chain Lightning finché il mana lo permette.
+3. Usa Lightning Mastery e gli altri tempi di recupero.
+4. Lancia Fire Nova appena è pronto.
+5. Lancia Chain Lightning, e tieni Flame Shock su un massimo di 3 nemici, finché il mana lo permette.
 
 ## Il mana
 

@@ -13,6 +13,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Actualización del 9 de diciembre:** los mazos funcionan desde el 9 de diciembre, unas dos horas antes de que abran las bandas, dice Blizzard. Es hacia las 13.00 PST, las 22.00 hora belga, más en [nuestra noticia](/es/news/darkmoon-decks-open-two-hours-before-the-raids/).
+
 Los mazos de Darkmoon todavía no se pueden completar en World of Warcraft: Forever. Es intencionado, dice un maestro de juego de Blizzard en los foros. Las cartas caen, pero la misión para un mazo completo no empieza. La Feria vuelve el 7 de diciembre a Mulgore.
 
 ## Cartas sí, abalorios todavía no

@@ -3,7 +3,7 @@ title: "Shadow Priest guide for WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: 14/3/34 build, rotation and stats"
 description: "The Shadow Priest in WoW Forever: the 14/3/34 build for level 60, Improved Mind Flay and Vampiric Embrace, the DoT rotation, Shadowform, mana, stats and races."
 short: "Shadow Priest"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: en
 faq:
   - q: "Is Shadow Priest good in WoW Forever?"
@@ -19,6 +19,8 @@ faq:
   - q: "Is this build final?"
     a: "No."
 sources:
+  - name: "Wowhead, stat priority"
+    url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/enchants-consumables-pve-dps"
   - name: "Wowhead, talent builds"
@@ -178,8 +180,10 @@ The order for a Shadow Priest at level 60:
 1. **Hit chance** up to 17%. A spell that misses deals nothing and lets the Shadow Weaving stacks run out.
 2. **Critical strike chance.** Shadowform doubles the critical strike damage bonus of your Shadow spells, so crit comes before spell damage.
 3. **Spell damage and Shadow spell damage.** A straight increase on every spell. Shadow spell damage counts the same for you.
-4. **Intellect** for a bigger mana pool and more critical strike chance with spells.
-5. **Spirit** comes with your gear. Do not look for it.
+4. **Spell Pierce** from 6 points on. Below that it does nothing against an enemy without Shadow Resistance, and Shadow Word: Pain never gains from it, so it stays behind the stats above.
+5. **Intellect** for a bigger mana pool and more critical strike chance with spells.
+6. **Spirit** comes with your gear. Do not look for it.
+7. **Stamina** only keeps you alive.
 
 **Armor.** Cloth with spell damage or Shadow spell damage is good for you. Cloth with Strength or Agility is not.
 

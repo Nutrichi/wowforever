@@ -3,7 +3,7 @@ title: "Elemental Shaman guide for WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman: build, Lightning Overload, totems, mana"
 description: "The Elemental Shaman in WoW Forever: the level 60 build, Call of Thunder and Lightning Overload, the rotation, totems, mana, stats and races."
 short: "Elemental Shaman"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: en
 faq:
   - q: "Is Elemental Shaman good in WoW Forever?"
@@ -21,6 +21,8 @@ faq:
   - q: "Is there a level 60 build?"
     a: "Yes. This guide has three builds for level 60: one for raids and dungeons, one for leveling and one for PvP. Each opens in our talent calculator."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/enchants-consumables-pve-dps"
   - name: "Wowhead, talent builds"
@@ -120,17 +122,20 @@ Lightning Overload is the talent that makes the spec fun in Forever: the extra s
 
 ### One target
 
-1. Keep Searing Totem down. Be in combat first, so the totem does not waste time.
-2. Pull with Lightning Bolt.
-3. Cast Flame Shock and keep it on the target.
-4. Fill with Lightning Bolt.
+1. Drop the buff totems for your group, such as Strength of Earth Totem and Windfury Totem.
+2. Keep Searing Totem down. Be in combat first, so the totem does not waste time. Magma Totem deals a little more, but costs far more mana.
+3. Pull with Lightning Bolt.
+4. Cast Flame Shock and keep it on the target. Refresh it right after it runs out.
+5. Use Lightning Mastery together with your trinkets, potions and Blood Fury.
+6. Fill with Lightning Bolt. Chain Lightning outside Lightning Mastery adds less than 1% damage, so only cast it when your mana allows.
 
 ### Groups
 
 1. Keep Magma Totem down in range of the enemies.
 2. Pull with Lightning Bolt, then Flame Shock.
-3. Cast Fire Nova whenever it is off cooldown.
-4. Cast Chain Lightning as long as your mana allows.
+3. Use Lightning Mastery and your other cooldowns.
+4. Cast Fire Nova whenever it is off cooldown.
+5. Cast Chain Lightning, and keep Flame Shock on up to 3 enemies, as long as your mana allows.
 
 ## Mana
 

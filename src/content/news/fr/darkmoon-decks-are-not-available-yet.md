@@ -13,6 +13,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 9 décembre :** les decks fonctionnent à partir du 9 décembre, environ deux heures avant l'ouverture des raids, dit Blizzard. Soit vers 13 h PST, 22 h heure belge, plus dans [notre article](/fr/news/darkmoon-decks-open-two-hours-before-the-raids/).
+
 Les decks Darkmoon ne peuvent pas encore être complétés dans World of Warcraft: Forever. C'est voulu, dit un maître de jeu de Blizzard sur les forums. Les cartes tombent, mais la quête pour un deck complet ne démarre pas. La foire revient le 7 décembre à Mulgore.
 
 ## Les cartes oui, les bijoux pas encore

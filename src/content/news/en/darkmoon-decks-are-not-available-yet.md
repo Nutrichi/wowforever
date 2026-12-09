@@ -12,6 +12,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Update 9 December:** decks work from 9 December, about two hours before the raids open, says Blizzard. That is about 13.00 PST, 22.00 Belgian time, more in [our post](/news/darkmoon-decks-open-two-hours-before-the-raids/).
+
 Darkmoon decks cannot be completed yet in World of Warcraft: Forever. That is intended, says a game master of Blizzard on the forums. The cards drop, but the quest for a full deck does not start. The Faire itself returns on 7 December in Mulgore.
 
 ## Cards yes, trinkets not yet

@@ -3,7 +3,7 @@ title: "Gids voor de Elemental Shaman in WoW Forever"
 metaTitle: "WoW Forever Elemental Shaman: build, Lightning Overload, totems, mana"
 description: "De Elemental Shaman in WoW Forever: de build voor level 60, Call of Thunder en Lightning Overload, de rotatie, totems, mana, stats en races."
 short: "Elemental Shaman"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: nl
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Is er een build voor level 60?"
     a: "Ja. Deze gids heeft drie builds voor level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -121,17 +123,20 @@ Lightning Overload is het talent dat de spec in Forever leuk maakt: de extra spe
 
 ### Eén doelwit
 
-1. Hou Searing Totem neer. Zit eerst in het gevecht, zodat de totem geen tijd verliest.
-2. Pull met Lightning Bolt.
-3. Cast Flame Shock en hou die op het doelwit.
-4. Vul aan met Lightning Bolt.
+1. Zet de buff-totems voor je groep neer, zoals Strength of Earth Totem en Windfury Totem.
+2. Hou Searing Totem neer. Zit eerst in het gevecht, zodat de totem geen tijd verliest. Magma Totem doet iets meer schade, maar kost veel meer mana.
+3. Pull met Lightning Bolt.
+4. Cast Flame Shock en hou die op het doelwit. Ververs hem meteen als hij afloopt.
+5. Gebruik Lightning Mastery samen met je trinkets, potions en Blood Fury.
+6. Vul aan met Lightning Bolt. Chain Lightning buiten Lightning Mastery levert minder dan 1% schade op, dus cast het alleen als je mana het toelaat.
 
 ### Groepen
 
 1. Hou Magma Totem neer binnen bereik van de vijanden.
 2. Pull met Lightning Bolt, daarna Flame Shock.
-3. Cast Fire Nova zodra die van de cooldown af is.
-4. Cast Chain Lightning zolang je mana het toelaat.
+3. Gebruik Lightning Mastery en je andere cooldowns.
+4. Cast Fire Nova zodra die van de cooldown af is.
+5. Cast Chain Lightning, en hou Flame Shock op tot 3 vijanden, zolang je mana het toelaat.
 
 ## Mana
 

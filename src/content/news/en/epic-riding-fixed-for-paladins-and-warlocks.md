@@ -12,6 +12,8 @@ tags: ["forever", "classes"]
 featured: false
 draft: false
 ---
+> **Update 9 December:** some Paladins and Warlocks never learned Apprentice Riding with their level 40 class mount. Since the hotfixes of 8 December, summoning that mount teaches it. More in [our post](/news/pets-get-25-percent-more-health/).
+
 Paladins and Warlocks in World of Warcraft: Forever now get epic riding with their level 60 class mount. Blizzard fixed the bug in the hotfixes of 25 November. Players who already finished the quest can learn Journeyman Riding for free from one NPC.
 
 ## Free Journeyman Riding

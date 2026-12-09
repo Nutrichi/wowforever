@@ -12,6 +12,8 @@ tags: ["forever", "tradeskills"]
 featured: false
 draft: false
 ---
+> **Update 9 December:** the Launch Celebration is over and the Pouch of Violet Dust is removed from every toy box. Camp buffs last one hour again, more in [our post](/news/the-purple-campfire-toy-is-gone/).
+
 Watch four hours of World of Warcraft on Twitch during launch week and you get the Pouch of Violet Dust. The toy turns a campfire purple and makes every camp buff last two hours instead of one, for everyone resting at that camp.
 
 ## What the toy does

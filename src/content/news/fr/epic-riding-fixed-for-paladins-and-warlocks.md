@@ -13,6 +13,8 @@ tags: ["forever", "classes"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 9 décembre :** certains Paladins et Warlocks n'ont jamais appris Apprentice Riding avec leur monture de classe du niveau 40. Depuis les correctifs du 8 décembre, invoquer cette monture l'apprend. Plus dans [notre article](/fr/news/pets-get-25-percent-more-health/).
+
 Les Paladins et les Warlocks de World of Warcraft: Forever reçoivent maintenant la monte épique avec leur monture de classe du niveau 60. Blizzard a corrigé le bug dans les hotfixes du 25 novembre. Ceux qui ont déjà fini la quête apprennent Journeyman Riding gratuitement auprès d'un PNJ.
 
 ## Journeyman Riding gratuit

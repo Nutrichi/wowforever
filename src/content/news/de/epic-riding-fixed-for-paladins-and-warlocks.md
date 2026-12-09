@@ -13,6 +13,8 @@ tags: ["forever", "classes"]
 featured: false
 draft: false
 ---
+> **Update vom 9. Dezember:** Manche Paladins und Warlocks haben mit ihrem Klassenreittier auf Level 40 nie Apprentice Riding gelernt. Seit den Hotfixes vom 8. Dezember lernst du es, wenn du dieses Reittier rufst. Mehr in [unserem Beitrag](/de/news/pets-get-25-percent-more-health/).
+
 Paladins und Warlocks in World of Warcraft: Forever bekommen mit ihrem Klassenmount auf Level 60 jetzt auch episches Reiten. Blizzard hat den Fehler mit den Hotfixes vom 25. November behoben. Wer die Quest schon erledigt hat, lernt Journeyman Riding kostenlos bei einem NPC.
 
 ## Kostenloses Journeyman Riding

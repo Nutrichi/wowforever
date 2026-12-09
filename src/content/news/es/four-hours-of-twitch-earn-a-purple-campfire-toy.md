@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Actualización del 9 de diciembre:** la Launch Celebration ha terminado y el Pouch of Violet Dust se ha retirado de cada Toy Box. Los bonus de campamento vuelven a durar una hora, más en [nuestra noticia](/es/news/the-purple-campfire-toy-is-gone/).
+
 Mira cuatro horas de World of Warcraft en Twitch durante la semana del lanzamiento y consigues el Pouch of Violet Dust. El juguete vuelve morada una hoguera y hace que cada buff de campamento dure dos horas en lugar de una, para todos los que descansan en ese campamento.
 
 ## Qué hace el juguete

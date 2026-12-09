@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update 9 december:** de Launch Celebration is voorbij en de Pouch of Violet Dust is uit elke Toy Box gehaald. Kampbuffs duren weer één uur, meer in [onze post](/nl/news/the-purple-campfire-toy-is-gone/).
+
 Kijk tijdens de launchweek vier uur World of Warcraft op Twitch en je krijgt de Pouch of Violet Dust. Dat speelgoed kleurt een kampvuur paars en laat elke kampbuff twee uur duren in plaats van één, voor iedereen die bij dat kamp rust.
 
 ## Wat het speelgoed doet

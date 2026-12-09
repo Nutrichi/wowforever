@@ -3,7 +3,7 @@ title: "Guide de la Darkmoon Faire pour WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire : dates, buffs de Sayge, tickets"
 description: "Tout sur la Darkmoon Faire dans WoW Forever : quand et où elle ouvre, les buffs et réponses de Sayge, chaque remise de tickets, les récompenses, les grenouilles, les decks Darkmoon et les mini-jeux."
 short: "Darkmoon Faire"
-updated: 2026-12-06
+updated: 2026-12-09
 lang: fr
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "Combien coûte la Darkmoon Storage Box ?"
     a: "50 tickets chez Gelvas Grimegate. C'est un sac de 14 emplacements, unique, échangeable tant que vous ne l'avez pas équipé."
   - q: "Où remettre un deck Darkmoon ?"
-    a: "Au Professor Thaddeus Paleo, à la Faire. Chacun des quatre decks donne un bijou épique, comme Darkmoon Card: Blue Dragon pour le Beasts Deck. Les decks ne peuvent pas encore être complétés : c'est voulu, dit Blizzard."
+    a: "Au Professor Thaddeus Paleo, à la Faire. Chacun des quatre decks donne un bijou épique, comme Darkmoon Card: Blue Dragon pour le Beasts Deck. Les decks fonctionnent à partir du 9 décembre, environ deux heures avant l'ouverture des raids, dit Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"
@@ -150,6 +150,8 @@ Flik est le jeune orc qui poursuit une grenouille sur le champ de foire. Les deu
 Pour le Jubling, achetez deux <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11325"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Iron Ale Mug</a> à Plugger Spazzring dans le Grim Guzzler de [Blackrock Depths](/fr/guides/dungeons/blackrock-depths/). Apportez-les à Morja près des chariots et posez une chope au sol à côté d'elle. Sa grenouille Jubjub saute dessus, et elle propose Spawn of Jubjub. Rendez la seconde chope pour un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19462"><img class="wf-wh__icon" src="/wh/inv_egg_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unhatched Jubling Egg</a>, qui éclot après sept jours en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=19450"><img class="wf-wh__icon" src="/wh/inv_egg_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">A Jubling's Tiny Home</a>. Peu après la pose de la première chope, tous les joueurs proches peuvent prendre la quête.
 
 ## Decks Darkmoon et bijoux
+
+> **Mise à jour du 9 décembre :** les decks fonctionnent à partir du 9 décembre, environ deux heures avant l'ouverture des raids, dit Blizzard. Soit vers 13 h PST, 22 h heure belge, plus dans [notre article](/fr/news/darkmoon-decks-open-two-hours-before-the-raids/).
 
 > **Mise à jour du 6 décembre :** les decks ne peuvent pas encore être complétés. Les cartes tombent, mais la quête pour un deck complet ne démarre pas. C'est voulu, dit un maître de jeu de Blizzard ; on ne sait pas quand les decks arriveront, plus de détails dans [notre article](/fr/news/darkmoon-decks-are-not-available-yet/).
 

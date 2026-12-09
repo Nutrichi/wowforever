@@ -3,7 +3,7 @@ title: "Shadow Priest in WoW Forever: de gids"
 metaTitle: "WoW Forever Shadow Priest: 14/3/34-build, rotatie en stats"
 description: "De Shadow Priest in WoW Forever: de build 14/3/34 voor level 60, Improved Mind Flay en Vampiric Embrace, de DoT-rotatie, Shadowform, mana, stats en races."
 short: "Shadow Priest"
-updated: 2026-12-08
+updated: 2026-12-09
 lang: nl
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Is deze build definitief?"
     a: "Nee."
 sources:
+  - name: "Wowhead, stat priority"
+    url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -179,8 +181,10 @@ De volgorde voor een Shadow Priest op level 60:
 1. **Hitkans** tot 17%. Een spell die mist doet niets en laat de stacks van Shadow Weaving aflopen.
 2. **Crit.** Shadowform verdubbelt de bonus op critical strike-schade van je Shadow-spells, dus Crit komt voor spell damage.
 3. **Spell damage en Shadow spell damage.** Rechtstreeks meer schade op elke spell. Shadow spell damage telt voor jou hetzelfde.
-4. **Intellect** voor een grotere manapool en meer kans op critical strikes met spells.
-5. **Spirit** komt met je gear mee. Zoek er niet naar.
+4. **Spell Pierce** vanaf 6 punten. Daaronder doet het niets tegen een vijand zonder Shadow Resistance, en Shadow Word: Pain heeft er nooit iets aan, dus het blijft achter de stats hierboven.
+5. **Intellect** voor een grotere manapool en meer kans op critical strikes met spells.
+6. **Spirit** komt met je gear mee. Zoek er niet naar.
+7. **Stamina** houdt je alleen in leven.
 
 **Armor.** Cloth met spell damage of Shadow spell damage is goed voor jou. Cloth met Strength of Agility niet.
 

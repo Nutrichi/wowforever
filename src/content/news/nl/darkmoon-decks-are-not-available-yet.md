@@ -13,6 +13,8 @@ tags: ["forever"]
 featured: false
 draft: false
 ---
+> **Update 9 december:** decks werken vanaf 9 december, zo'n twee uur voor de raids openen, zegt Blizzard. Dat is rond 13.00 uur PST, 22.00 uur Belgische tijd, meer in [onze post](/nl/news/darkmoon-decks-open-two-hours-before-the-raids/).
+
 Darkmoon-decks kan je nog niet vervolledigen in World of Warcraft: Forever. Dat is de bedoeling, zegt een game master van Blizzard op de forums. De kaarten vallen wel, maar de quest voor een volledig deck start niet. De Faire zelf komt op 7 december terug in Mulgore.
 
 ## Kaarten wel, trinkets nog niet

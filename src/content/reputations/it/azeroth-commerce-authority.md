@@ -3,7 +3,7 @@ title: "Guida alla reputazione con l'Azeroth Commerce Authority"
 description: "Azeroth Commerce Authority in WoW Forever: l’accampamento di rifornimento dell’Alleanza a Three Corners, casse per Merchant's Favor, ricette per sette professioni, il Pack Kodo, titoli e tabarda."
 lang: it
 manual: true
-updated: 2026-11-26
+updated: 2026-12-08
 faction: "Azeroth Commerce Authority"
 zone: "Three Corners, Redridge Mountains"
 side: alliance
@@ -97,7 +97,7 @@ Sotto Neutral la scala segue anch'essa l'abitudine: Hated è largo 36.000, Hosti
 
 ## Da dove viene la reputazione
 
-**I Craftsman's Writs danno la reputazione.** Un writ è un oggetto che avvia una missione giornaliera: porti un oggetto creato a un PNG da qualche parte in Azeroth. Un oggetto migliore dà più reputazione. I writ si possono scambiare alla casa d’aste, quindi scegli quelli che sai creare.
+**I Craftsman's Writs danno la reputazione.** Un writ è un oggetto che avvia una missione che puoi completare una sola volta: porti un oggetto creato a un PNG da qualche parte in Azeroth. Un oggetto migliore dà più reputazione. I writ si possono scambiare alla casa d’aste, quindi scegli quelli che sai creare.
 
 **Le casse danno Merchant's Favor.** Una Waylaid Supply Crate come la <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=248549"><img class="wf-wh__icon" src="/wh/inv_crate_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Waylaid Crate</a> cade a caso nei dungeon e nel mondo aperto, in base al tuo livello e alla zona. La riempi con uno dei pacchi indicati sulla cassa e la consegni a Marcy Baker. Il perk Legacy Performance Bonus dà il 5, 10 o 15% di probabilità di Merchant's Favor doppio per cassa; vedi il [calcolatore Legacy](/it/talents/legacy/).
 
@@ -114,9 +114,10 @@ Casse e Shipping Label si consegnano come missioni: A Sealed Crate dà Merchant'
 ## La via più rapida per Honored
 
 - **La prima cassa** consegnata dà 2.000 di reputazione e 50 Merchant's Favor in più.
-- **I Craftsman's Writs** danno 75 di reputazione (Journeyman), 125 (Expert) o 200 (Artisan), più un po’ d’argento. Lo stesso writ ha un tempo di recupero di 24 ore, ma writ diversi si possono fare nello stesso giorno. Fino a Friendly dopo la prima cassa: 5 writ Artisan, 8 Expert o 14 Journeyman.
+- **I Craftsman's Writs** danno 175 di reputazione (Journeyman), 225 (Expert, dal livello 20) o 300 (Artisan, dal livello 35), più fino a 1, 2,5 o 6 monete d’oro. Dall’8 dicembre ogni writ conta una sola volta, non più ogni giorno. Fino a Friendly dopo la prima cassa: 4 writ Artisan, 5 Expert o 6 Journeyman.
+- **Due missioni uniche** da Marcy Baker, nuove dall’8 dicembre: You're Hired!, dopo Shipping Label, chiede altre 3 Waylaid Crates piene per 3.000 di reputazione e 25 Merchant's Favor. Special Deliveries, subito dopo, chiede 3 Craftsman's Writs per 4.000 di reputazione, 30 Merchant's Favor e un Sealed Writ a scelta.
 - **Da Friendly**, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256742">Dianne Softstep</a> vende la <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=262902"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Forged Delivery Receipt</a> per 15 Merchant's Favor. Applicala a una Waylaid Crate vuota e consegnala a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256390">Marcy Baker</a> per 50 di reputazione. Da Friendly a Honored servono 6.000 di reputazione, quindi 120 ricevute o 1.800 Merchant's Favor. Le casse che nessuno vuole si trovano spesso a pochi pezzi d’argento alla casa d’aste.
-- **Legacy:** cinque punti in Diplomat danno il 10 % di reputazione in più. Sono 2.200 per la prima cassa, da 4 a 10 writ fino a Friendly e 110 ricevute fino a Honored. Vedi il [calcolatore Legacy](/it/talents/legacy/).
+- **Legacy:** cinque punti in Diplomat danno il 10 % di reputazione in più. Sono 2.200 per la prima cassa, da 3 a 5 writ fino a Friendly e 110 ricevute fino a Honored. Vedi il [calcolatore Legacy](/it/talents/legacy/).
 
 ## Cosa non si sa ancora
 
