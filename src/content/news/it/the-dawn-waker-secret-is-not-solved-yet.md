@@ -13,6 +13,8 @@ tags: ["forever", "skyborne", "secret"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 10 dicembre:** i giocatori hanno completato il segreto: uno scontro da 40 nella tana di Altairus forgia Eluvi'tor e dà la mascotte Shen'dorei Wisp. Di più nel [nostro nuovo articolo](/it/news/the-dawn-waker-secret-ends-with-eluvitor/).
+
 I giocatori di World of Warcraft: Forever stanno seguendo una catena nascosta: il segreto Dawn Waker. Parte da un anello su Zephras Isle e passa per Darkshore, Feralas, Azshara, Winterspring, Hyjal e Dire Maul. Si conoscono sei parti. L'ultimo passaggio è ancora in prova e nessuno ha trovato la ricompensa finale.
 
 ## La ricompensa finora

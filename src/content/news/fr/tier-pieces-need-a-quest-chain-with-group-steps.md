@@ -13,6 +13,8 @@ tags: ["forever", "raids"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 10 décembre :** la chaîne commence chez Loren Ravenlock sur Mount Hyjal, et chaque token demande deux butins d'Upper Blackrock Spire ou de Stratholme. Plus dans [notre nouvel article](/fr/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 Dans World of Warcraft: Forever, les boss de raid lâchent des Tier Tokens, pas les Tier Pieces elles-mêmes. Un token lance une suite de quêtes qui se termine par une pièce de votre set de classe. Certaines étapes demandent un groupe, explique Blizzard dans la vidéo de présentation du lancement.
 
 ## Ce que dit Blizzard

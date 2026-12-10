@@ -52,7 +52,7 @@ Nettoyez les trash avant les boss : vous atteignez ainsi Friendly dès vos premi
 
 ## Récompenses
 
-Chaque anneau est unique : on porte un seul Watcher's Ring à la fois. À Friendly, l'anneau vient de la quête <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, qui échange 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> contre un anneau au choix. Selon des joueurs, on peut acheter un second anneau pour l'autre spécialisation à Honored.
+Chaque anneau est unique : on porte un seul Watcher's Ring à la fois. À Friendly, l'anneau vient de la quête <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, qui échange 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> contre un anneau au choix. Selon des joueurs, on peut acheter un second anneau pour l'autre spécialisation à Honored. À Exalted, le <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a> coûte 180 po ([notre article](/fr/news/gray-warden-saber-costs-180-gold-at-exalted/)).
 
 | Rang | Anneaux | Autres |
 |---|---|---|

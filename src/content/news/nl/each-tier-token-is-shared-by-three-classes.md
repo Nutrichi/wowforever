@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 10 december, namiddag:** de borsttokens vallen bij The Wild King in Hyjal Summit, en je levert elke token in bij Loren Ravenlock met twee dungeondrops. Meer in [onze nieuwe post](/nl/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 De Tier 1-set van World of Warcraft: Forever valt als tokens, en elke token is van drie classes samen. Dat toonde de eerste raidavond. De helm komt van Onyxia, de schouders en laarzen uit Hyjal Summit, allemaal met item level 65.
 
 ## Drie groepen

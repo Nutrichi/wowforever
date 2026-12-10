@@ -22,7 +22,7 @@ World of Warcraft: Forever heeft 133 mounts in zijn bestanden: 41 nieuwe en 92 u
 
 In WoW Forever leert het item je de mount: hij wordt een spreuk, neemt geen plaats meer in je tassen en telt voor elk personage op het account, volgens de tooltips. De meeste mounts vragen nog de rijvaardigheid van hun ras, zoals Ram Riding of de nieuwe Galestrider Riding van de Skyborne. Je eerste mount is gratis: vanaf level 40 laat een quest van je ras, zoals Your First Horse, je er een kiezen. Kosten, trainers en de gratis mount per ras staan in de [rijgids](/nl/guides/riding/).
 
-De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 50 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
+De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 49 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
 
 ## Nieuw in WoW Forever
 
@@ -30,6 +30,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 50 m
 |---|---|---|
 | [Black Skeletal Horse](/nl/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Quest: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/nl/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 goud | Zephras Isle |
+| [Gray Warden Saber](/nl/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 goud | Winterspring |
 | [Lavender Kodo](/nl/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Quest: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/nl/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains en The Barrens |
 | [Stormy Galestrider](/nl/guides/mounts/stormy-galestrider/ "wh:item=269683:q3:inv_craneskybornemount_c60_blue") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 goud | Zephras Isle |
@@ -142,7 +143,6 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 50 m
 | [Frostsaber](/nl/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Nog niet bekend |  |
 | [Golden Sabercat](/nl/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Nog niet bekend |  |
 | [Gray Druid Moose](/nl/guides/mounts/gray-druid-moose/) | Nog niet bekend |  |
-| [Gray Warden Saber](/nl/guides/mounts/gray-warden-saber/) | Nog niet bekend |  |
 | [Gray Wolf](/nl/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Nog niet bekend |  |
 | [Green Devilsaur](/nl/guides/mounts/green-devilsaur/) | Nog niet bekend |  |
 | [Green Druid Moose](/nl/guides/mounts/green-druid-moose/) | Nog niet bekend |  |

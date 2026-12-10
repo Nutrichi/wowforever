@@ -22,7 +22,7 @@ World of Warcraft: Forever tiene 133 monturas en sus archivos: 41 nuevas y 92 de
 
 En WoW Forever el objeto enseña la montura: se convierte en un hechizo, ya no ocupa espacio en las bolsas y vale para cada personaje de la cuenta, según las descripciones. La mayoría de las monturas siguen pidiendo la equitación de su raza, como Ram Riding o la nueva Galestrider Riding de los Skyborne. Tu primera montura es gratis: desde el nivel 40, una misión de tu raza, como Your First Horse, te deja elegir una. Los costes, los instructores y la montura gratis por raza están en la [guía de equitación](/es/guides/riding/).
 
-La lista sale de los archivos del juego y de la base de objetos de WoW Forever. En 50 monturas los archivos contienen la montura, pero aún no se sabe de dónde sale; tienen su propia sección y se actualizarán en cuanto cambie.
+La lista sale de los archivos del juego y de la base de objetos de WoW Forever. En 49 monturas los archivos contienen la montura, pero aún no se sabe de dónde sale; tienen su propia sección y se actualizarán en cuanto cambie.
 
 ## Nuevas en WoW Forever
 
@@ -30,6 +30,7 @@ La lista sale de los archivos del juego y de la base de objetos de WoW Forever. 
 |---|---|---|
 | [Black Skeletal Horse](/es/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Misión: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/es/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 de oro | Zephras Isle |
+| [Gray Warden Saber](/es/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 de oro | Winterspring |
 | [Lavender Kodo](/es/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Misión: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/es/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains y The Barrens |
 | [Stormy Galestrider](/es/guides/mounts/stormy-galestrider/ "wh:item=269683:q3:inv_craneskybornemount_c60_blue") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 de oro | Zephras Isle |
@@ -142,7 +143,6 @@ La lista sale de los archivos del juego y de la base de objetos de WoW Forever. 
 | [Frostsaber](/es/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Aún no se sabe |  |
 | [Golden Sabercat](/es/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Aún no se sabe |  |
 | [Gray Druid Moose](/es/guides/mounts/gray-druid-moose/) | Aún no se sabe |  |
-| [Gray Warden Saber](/es/guides/mounts/gray-warden-saber/) | Aún no se sabe |  |
 | [Gray Wolf](/es/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Aún no se sabe |  |
 | [Green Devilsaur](/es/guides/mounts/green-devilsaur/) | Aún no se sabe |  |
 | [Green Druid Moose](/es/guides/mounts/green-druid-moose/) | Aún no se sabe |  |

@@ -52,7 +52,7 @@ Limpia el trash antes de los jefes: así llegas a Friendly en tus primeras visit
 
 ## Recompensas
 
-Cada anillo es único: llevas un solo Watcher's Ring a la vez. En Friendly el anillo viene de la misión <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, que cambia 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> por un anillo a elegir. Según jugadores, en Honored puedes comprar un segundo anillo para tu otra especialización.
+Cada anillo es único: llevas un solo Watcher's Ring a la vez. En Friendly el anillo viene de la misión <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, que cambia 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> por un anillo a elegir. Según jugadores, en Honored puedes comprar un segundo anillo para tu otra especialización. En Exalted, el <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a> cuesta 180 de oro ([nuestra noticia](/es/news/gray-warden-saber-costs-180-gold-at-exalted/)).
 
 | Nivel | Anillos | Otros |
 |---|---|---|

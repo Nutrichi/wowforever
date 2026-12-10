@@ -13,6 +13,8 @@ tags: ["forever", "raids"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 10 dicembre:** la catena inizia da Loren Ravenlock su Mount Hyjal, e ogni token chiede due bottini da Upper Blackrock Spire o Stratholme. Di più nel [nostro nuovo articolo](/it/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 In World of Warcraft: Forever i boss dei raid lasciano Tier Token, non i Tier Piece veri e propri. Un token avvia una catena di missioni che finisce con un pezzo del set della tua classe. Alcuni passaggi richiedono un gruppo, dice Blizzard nel video di presentazione del lancio.
 
 ## Cosa dice Blizzard

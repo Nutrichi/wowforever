@@ -13,6 +13,8 @@ tags: ["forever", "skyborne", "secret"]
 featured: false
 draft: false
 ---
+> **Update 10 December:** players have now finished the secret: a 40-player fight at the lair of Altairus forges Eluvi'tor and gives a Shen'dorei Wisp pet. More in [our new post](/news/the-dawn-waker-secret-ends-with-eluvitor/).
+
 Players in World of Warcraft: Forever are working through a hidden chain called the Dawn Waker secret. It starts with a ring on Zephras Isle and leads through Darkshore, Feralas, Azshara, Winterspring, Hyjal and Dire Maul. Six parts are known. The last step is still being tested, and nobody has found the final reward.
 
 ## The reward so far

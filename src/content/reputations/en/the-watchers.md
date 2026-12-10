@@ -51,7 +51,7 @@ Clear the trash before the bosses: then you reach Friendly in your first runs. T
 
 ## Rewards
 
-Every ring is unique: you wear one Watcher's Ring at a time. At Friendly the ring comes from the quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, which trades 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> for one ring of your choice. Players report that you can buy a second ring for your other spec at Honored.
+Every ring is unique: you wear one Watcher's Ring at a time. At Friendly the ring comes from the quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, which trades 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> for one ring of your choice. Players report that you can buy a second ring for your other spec at Honored. At Exalted the <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a> costs 180 gold ([our post](/news/gray-warden-saber-costs-180-gold-at-exalted/)).
 
 | Standing | Rings | Other |
 |---|---|---|

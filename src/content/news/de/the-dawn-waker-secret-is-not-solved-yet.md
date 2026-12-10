@@ -13,6 +13,8 @@ tags: ["forever", "skyborne", "secret"]
 featured: false
 draft: false
 ---
+> **Update vom 10. Dezember:** Spieler haben das Geheimnis jetzt gelöst: Ein Kampf mit 40 im Hort von Altairus schmiedet Eluvi'tor und gibt einen Shen'dorei Wisp als Haustier. Mehr in [unserem neuen Beitrag](/de/news/the-dawn-waker-secret-ends-with-eluvitor/).
+
 Spieler in World of Warcraft: Forever arbeiten sich durch eine versteckte Reihe: das Dawn-Waker-Geheimnis. Sie beginnt mit einem Ring auf Zephras Isle und führt über Darkshore, Feralas, Azshara, Winterspring, Hyjal und Dire Maul. Sechs Teile sind bekannt. Der letzte Schritt wird noch getestet, und die Endbelohnung hat noch niemand gefunden.
 
 ## Die Belohnung bisher

@@ -1331,29 +1331,31 @@
   {
    "slug": "gray-warden-saber",
    "name": "Gray Warden Saber",
-   "icon": null,
-   "quality": 1,
+   "icon": "7967614",
+   "quality": 4,
    "new": true,
-   "kind": "unknown",
-   "zones": [],
-   "level": null,
-   "riding": null,
+   "kind": "vendor",
+   "zones": [
+    "Winterspring"
+   ],
+   "level": 60,
+   "riding": "Journeyman Riding",
    "fast": false,
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Vendor: Nelanna Keeneye, 180 gold",
+    "nl": "Verkoper: Nelanna Keeneye, 180 goud",
+    "fr": "Marchand: Nelanna Keeneye, 180 po",
+    "es": "Vendedor: Nelanna Keeneye, 180 de oro",
+    "it": "Mercante: Nelanna Keeneye, 180 d'oro",
+    "de": "Händler: Nelanna Keeneye, 180 Gold"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Winterspring",
+    "nl": "Winterspring",
+    "fr": "Winterspring",
+    "es": "Winterspring",
+    "it": "Winterspring",
+    "de": "Winterspring"
    }
   },
   {

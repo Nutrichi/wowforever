@@ -52,7 +52,7 @@ Ruim de trash op voor de bazen: dan ben je in je eerste runs al Friendly. De ont
 
 ## Beloningen
 
-Elke ring is uniek: je draagt één Watcher's Ring tegelijk. Op Friendly komt de ring uit de quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, die 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> ruilt voor één ring naar keuze. Volgens spelers koop je op Honored een tweede ring voor je andere spec.
+Elke ring is uniek: je draagt één Watcher's Ring tegelijk. Op Friendly komt de ring uit de quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, die 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> ruilt voor één ring naar keuze. Volgens spelers koop je op Honored een tweede ring voor je andere spec. Op Exalted kost de <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a> 180 goud ([onze post](/nl/news/gray-warden-saber-costs-180-gold-at-exalted/)).
 
 | Stand | Ringen | Andere |
 |---|---|---|

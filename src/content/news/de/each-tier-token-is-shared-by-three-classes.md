@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update vom 10. Dezember, Nachmittag:** die Brust-Token droppen bei The Wild King in Hyjal Summit, und jeden Token gibst du bei Loren Ravenlock mit zwei Dungeondrops ab. Mehr in [unserem neuen Beitrag](/de/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 Das Tier-1-Set von World of Warcraft: Forever droppt als Token, und jeder Token gehört drei Klassen zusammen. Das zeigte der erste Raidabend. Der Helm kommt von Onyxia, Schultern und Stiefel aus Hyjal Summit, alle mit Itemlevel 65.
 
 ## Drei Gruppen

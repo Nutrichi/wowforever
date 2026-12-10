@@ -12,6 +12,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 10 December, afternoon:** the chest tokens drop from The Wild King in Hyjal Summit, and you turn every token in at Loren Ravenlock with two dungeon drops. More in [our new post](/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 The Tier 1 set of World of Warcraft: Forever drops as tokens, and each token is shared by three classes. That is what the first raid night showed. The helm comes from Onyxia, the shoulders and boots from Hyjal Summit, all with item level 65.
 
 ## Three groups

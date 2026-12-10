@@ -21,7 +21,7 @@ World of Warcraft: Forever has 133 mounts in its files: 41 new ones and 92 from 
 
 In WoW Forever the item teaches the mount: it becomes a spell, no longer takes a spot in your bags and counts for every character on the account, according to the tooltips. Most mounts still need the riding skill of their race, such as Ram Riding or the new Galestrider Riding of the Skyborne. Your first mount is free: from level 40 a quest of your race, such as Your First Horse, lets you pick one. Costs, trainers and the free mount per race are in the [riding guide](/guides/riding/).
 
-The list comes from the game files and the item database of WoW Forever. For 50 mounts the files hold the mount, but where it comes from is not known yet; they have their own section and get updated as soon as that changes.
+The list comes from the game files and the item database of WoW Forever. For 49 mounts the files hold the mount, but where it comes from is not known yet; they have their own section and get updated as soon as that changes.
 
 ## New in WoW Forever
 
@@ -29,6 +29,7 @@ The list comes from the game files and the item database of WoW Forever. For 50 
 |---|---|---|
 | [Black Skeletal Horse](/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Quest: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 gold | Zephras Isle |
+| [Gray Warden Saber](/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 gold | Winterspring |
 | [Lavender Kodo](/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Quest: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains and The Barrens |
 | [Stormy Galestrider](/guides/mounts/stormy-galestrider/ "wh:item=269683:q3:inv_craneskybornemount_c60_blue") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 gold | Zephras Isle |
@@ -141,7 +142,6 @@ The list comes from the game files and the item database of WoW Forever. For 50 
 | [Frostsaber](/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Not known yet |  |
 | [Golden Sabercat](/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Not known yet |  |
 | [Gray Druid Moose](/guides/mounts/gray-druid-moose/) | Not known yet |  |
-| [Gray Warden Saber](/guides/mounts/gray-warden-saber/) | Not known yet |  |
 | [Gray Wolf](/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Not known yet |  |
 | [Green Devilsaur](/guides/mounts/green-devilsaur/) | Not known yet |  |
 | [Green Druid Moose](/guides/mounts/green-druid-moose/) | Not known yet |  |

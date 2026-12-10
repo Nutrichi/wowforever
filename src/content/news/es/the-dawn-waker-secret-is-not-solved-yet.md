@@ -13,6 +13,8 @@ tags: ["forever", "skyborne", "secret"]
 featured: false
 draft: false
 ---
+> **Actualización del 10 de diciembre:** los jugadores ya han terminado el secreto: un combate de 40 en la guarida de Altairus forja Eluvi'tor y da una mascota Shen'dorei Wisp. Más en [nuestra nueva noticia](/es/news/the-dawn-waker-secret-ends-with-eluvitor/).
+
 Los jugadores de World of Warcraft: Forever están avanzando por una cadena oculta: el secreto Dawn Waker. Empieza con un anillo en Zephras Isle y pasa por Darkshore, Feralas, Azshara, Winterspring, Hyjal y Dire Maul. Se conocen seis partes. El último paso sigue en pruebas y nadie ha encontrado la recompensa final.
 
 ## La recompensa hasta ahora

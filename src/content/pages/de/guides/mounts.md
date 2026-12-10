@@ -22,7 +22,7 @@ World of Warcraft: Forever hat 133 Reittiere in seinen Dateien: 41 neue und 92 a
 
 In WoW Forever lehrt der Gegenstand das Reittier: Es wird ein Zauber, belegt keinen Platz mehr in den Taschen und gilt für jeden Charakter des Accounts, laut den Tooltips. Die meisten Reittiere verlangen weiter die Reitfertigkeit ihres Volkes, etwa Ram Riding oder die neue Galestrider Riding der Skyborne. Dein erstes Reittier ist gratis: Ab Stufe 40 lässt dich eine Quest deines Volkes, etwa Your First Horse, eines auswählen. Kosten, Lehrer und das Gratis-Reittier pro Volk stehen im [Reit-Guide](/de/guides/riding/).
 
-Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei 50 Reittieren enthalten die Dateien das Reittier, aber woher es stammt, ist noch nicht bekannt; sie haben einen eigenen Abschnitt und werden aktualisiert, sobald sich das ändert.
+Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei 49 Reittieren enthalten die Dateien das Reittier, aber woher es stammt, ist noch nicht bekannt; sie haben einen eigenen Abschnitt und werden aktualisiert, sobald sich das ändert.
 
 ## Neu in WoW Forever
 
@@ -30,6 +30,7 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 |---|---|---|
 | [Black Skeletal Horse](/de/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Quest: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/de/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 Gold | Zephras Isle |
+| [Gray Warden Saber](/de/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 Gold | Winterspring |
 | [Lavender Kodo](/de/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Quest: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/de/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains und The Barrens |
 | [Stormy Galestrider](/de/guides/mounts/stormy-galestrider/ "wh:item=269683:q3:inv_craneskybornemount_c60_blue") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 Gold | Zephras Isle |
@@ -142,7 +143,6 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 | [Frostsaber](/de/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Noch nicht bekannt |  |
 | [Golden Sabercat](/de/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Noch nicht bekannt |  |
 | [Gray Druid Moose](/de/guides/mounts/gray-druid-moose/) | Noch nicht bekannt |  |
-| [Gray Warden Saber](/de/guides/mounts/gray-warden-saber/) | Noch nicht bekannt |  |
 | [Gray Wolf](/de/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Noch nicht bekannt |  |
 | [Green Devilsaur](/de/guides/mounts/green-devilsaur/) | Noch nicht bekannt |  |
 | [Green Druid Moose](/de/guides/mounts/green-druid-moose/) | Noch nicht bekannt |  |

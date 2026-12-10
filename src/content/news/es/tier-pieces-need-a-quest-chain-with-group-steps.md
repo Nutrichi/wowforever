@@ -13,6 +13,8 @@ tags: ["forever", "raids"]
 featured: false
 draft: false
 ---
+> **Actualización del 10 de diciembre:** la cadena empieza con Loren Ravenlock en Mount Hyjal, y cada token pide dos botines de Upper Blackrock Spire o Stratholme. Más en [nuestra nueva noticia](/es/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 En World of Warcraft: Forever, los jefes de banda sueltan Tier Tokens, no las Tier Pieces. Un token inicia una cadena de misiones que termina con una pieza del set de tu clase. Algunos pasos piden un grupo, dice Blizzard en el vídeo de presentación del lanzamiento.
 
 ## Lo que dice Blizzard

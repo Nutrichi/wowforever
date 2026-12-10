@@ -52,7 +52,7 @@ Räume den Trash vor den Bossen: Dann bist du schon in den ersten Runs Friendly.
 
 ## Belohnungen
 
-Jeder Ring ist einzigartig: Du trägst immer nur einen Watcher's Ring. Bei Friendly kommt der Ring aus der Quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, die 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> gegen einen Ring deiner Wahl tauscht. Laut Spielern kaufst du bei Honored einen zweiten Ring für deine andere Spezialisierung.
+Jeder Ring ist einzigartig: Du trägst immer nur einen Watcher's Ring. Bei Friendly kommt der Ring aus der Quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>, die 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> gegen einen Ring deiner Wahl tauscht. Laut Spielern kaufst du bei Honored einen zweiten Ring für deine andere Spezialisierung. Bei Exalted kostet der <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a> 180 Gold ([unser Beitrag](/de/news/gray-warden-saber-costs-180-gold-at-exalted/)).
 
 | Stufe | Ringe | Weiteres |
 |---|---|---|

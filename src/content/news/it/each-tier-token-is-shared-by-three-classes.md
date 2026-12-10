@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 10 dicembre, pomeriggio:** i token del torso cadono da The Wild King in Hyjal Summit, e ogni token si consegna a Loren Ravenlock con due bottini dei dungeon. Di più nel [nostro nuovo articolo](/it/news/tier-tokens-turn-in-at-loren-ravenlock/).
+
 Il set Tier 1 di World of Warcraft: Forever cade come token, e ogni token è condiviso da tre classi. Lo ha mostrato la prima sera di incursione. L'elmo viene da Onyxia, spalle e stivali da Hyjal Summit, tutti con livello oggetto 65.
 
 ## Tre gruppi

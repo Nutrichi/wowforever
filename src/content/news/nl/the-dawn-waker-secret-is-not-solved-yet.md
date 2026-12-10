@@ -13,6 +13,8 @@ tags: ["forever", "skyborne", "secret"]
 featured: false
 draft: false
 ---
+> **Update 10 december:** spelers hebben het geheim nu uitgespeeld: een gevecht met 40 bij het nest van Altairus smeedt Eluvi'tor en geeft een Shen'dorei Wisp als pet. Meer in [onze nieuwe post](/nl/news/the-dawn-waker-secret-ends-with-eluvitor/).
+
 Spelers in World of Warcraft: Forever werken zich door een verborgen reeks: het Dawn Waker-geheim. Het begint met een ring op Zephras Isle en loopt via Darkshore, Feralas, Azshara, Winterspring, Hyjal en Dire Maul. Zes delen zijn bekend. De laatste stap wordt nog getest en niemand heeft de eindbeloning gevonden.
 
 ## De beloning tot nu toe
