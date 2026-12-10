@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-08
+updated: 2026-12-10
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -24,7 +24,7 @@ sources:
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
-The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 years it held Illidan Stormrage; now its passages beneath Mount Hyjal are open. The Watchers, the jailers and marshals of the night elves, guard the tunnels. Nobody has seen the inside yet, so this guide grows once the raid opens.
+The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 years it held Illidan Stormrage; now its passages beneath Mount Hyjal are open. The Watchers, the jailers and marshals of the night elves, guard the tunnels. The raid opened on 9 December, and this guide grows as groups find out more.
 
 ![An ice cave with a frozen blue pool and hanging icicles in the Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.jpg)
 
@@ -52,7 +52,7 @@ The raid has three ways in: on Mount Hyjal at `/way 70.0 62.0`, in Winterspring 
 | **Locked door** | Opens with the Brooch of the Wardens |
 | **Behind the door** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
-The order is not confirmed yet. Each of the first five bosses drops a fragment of the Brooch of the Wardens. Only players with enough reputation with The Watchers can forge it. How much reputation, and where you forge it, is not known yet.
+The order is not confirmed yet. Each of the first five bosses drops a fragment of the Brooch of the Wardens. Only players with enough reputation with The Watchers can forge it. The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> grants access to Vord'anaar Prison, the part with the last three bosses. How much reputation it needs, and where you forge it, is not known yet.
 
 Lead encounter designer Michael Nuthals expects the door to stay shut for "probably more than a week", he said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder added that players can speed it up, without saying how. Behind the door the fights get harder.
 
@@ -60,7 +60,7 @@ Lead encounter designer Michael Nuthals expects the door to stay shut for "proba
 
 ## Reputation with The Watchers
 
-The best ways to earn reputation are not known yet. One is known: the <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, an owl figurine found in the raid, gives 1,500 reputation when you hand it in. More of these items are likely. The amounts below come from the game files and can still change.
+Trash in the raid gives 5 to 40 reputation per kill, up to Friendly; after that it gives nothing. Clear it before the bosses to reach Friendly in your first runs. The <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, an owl figurine found in the raid, gives 1,500 when you hand it in. More in [our post](/news/barrow-deeps-trash-gives-reputation-to-friendly/).
 
 | Standing | Needed | Total from Neutral |
 |---|---|---|
@@ -70,20 +70,11 @@ The best ways to earn reputation are not known yet. One is known: the <a class="
 | **Revered** | 21,000 | 21,000 |
 | **Exalted** | | 42,000 |
 
-The quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a> in Winterspring. The rewards are rings that grow with your standing, in four versions each. They are in the game files but not on sale yet.
-
-| Standing | Rings | Item level |
-|---|---|---|
-| **Friendly** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275968"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275969"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Brilliance</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275970"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Resolve</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275971"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Vigilance</a> | 60 |
-| **Honored** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275972"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275973"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Brilliance</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275974"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Resolve</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275975"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Vigilance</a> | 63 |
-| **Revered** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275976"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Ferocity</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275977"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Brilliance</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275979"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Resolve</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275980"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Vigilance</a> | 65 |
-| **Exalted** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275981"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Ferocity</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275982"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Brilliance</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275983"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Resolve</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275984"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Vigilance</a> | 68 |
-
-At Honored, The Watchers also offer <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277519"><img class="wf-wh__icon" src="/wh/inv_misc_gem_sapphire_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nelanna's Enchanted Jewel</a>.
+The quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, outside the Winterspring entrance at `/way 52.8 40.4`. At Friendly she offers <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> for one ring. Every standing brings a stronger ring in four versions, for melee, casters, healers and tanks, and Exalted brings the <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. All rings and stats are in our [guide to The Watchers](/reputations/the-watchers/).
 
 ## Loot
 
-Blizzard hides the raid loot in the game files until someone sees it in the game. The [Tier 1 set](/news/your-tier-1-set-is-spread-over-all-three-raids/) is spread over all three raids, so a group that only raids with 10 gets a lot, but not everything. Every boss has a chase item.
+No loot from the bosses of the Barrow Deeps is known yet. The [Tier 1 set](/news/your-tier-1-set-is-spread-over-all-three-raids/) is spread over all three raids, and every token is [shared by three classes](/news/each-tier-token-is-shared-by-three-classes/). So a group that only raids with 10 gets a lot, but not everything. Every boss has a chase item.
 
 ## Preparation
 

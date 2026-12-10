@@ -3,7 +3,7 @@ title: "Guida a Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: accesso, 13 boss, percorsi, Taldramir"
 description: "Hyjal Summit in WoW Forever: dove si trova l’incursione da 20, il punto di volo, i 13 boss e i tre percorsi, le fiale Natural e il bastone leggendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-08
+updated: 2026-12-10
 lang: it
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
 video: "oBYBrhAdIfI"
 videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
-Hyjal Summit è la prima incursione per 20 giocatori di WoW Forever ed è del tutto nuova. Si trova in cima a Mount Hyjal, vicino all’Albero del Mondo Nordrassil, dove il potere della vetta viene prosciugato. Nessuno ha ancora visto l’interno, quindi questa guida crescerà all’apertura dell’incursione.
+Hyjal Summit è la prima incursione per 20 giocatori di WoW Forever ed è del tutto nuova. Si trova in cima a Mount Hyjal, vicino all’Albero del Mondo Nordrassil, dove il potere della vetta viene prosciugato. L’incursione ha aperto il 9 dicembre, e questa guida cresce man mano che i gruppi scoprono di più.
 
 ![Una torre di pietra in rovina e un arco spezzato tra i pini al tramonto su Hyjal Summit](../../../../../assets/posts/2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg)
 
@@ -49,15 +49,33 @@ L’incursione si trova nella nuova zona di Mount Hyjal, a `/way 89.0 32.0`. Il 
 
 ## Struttura
 
-Hyjal Summit si apre con uno scontro contro un antico guardiano. Poi l’incursione sceglie tra tre percorsi sulla montagna, tra rovine in superficie e sottoterra. Bisogna ripulire tutte e tre le ali prima che si apra la strada verso gli ultimi scontri, ha detto Blizzard in un’intervista. L’ultimo boss sarebbe il Wild King.
+Hyjal Summit si apre con Bandalar, il Summit Guardian, un centauro che sorveglia The Rootspire. Dopo la sua morte, Jereman the Wild God atterra vicino con la missione <a href="https://www.wowhead.com/forever/quest=93314">The Gods of the Summit</a>, e si aprono tre sentieri laterali. Bisogna ripulirli tutti e tre per arrivare agli ultimi scontri. L'ultimo boss è The Wild King.
 
-| Parte | Cosa si sa |
-|---|---|
-| **Apertura** | Un antico guardiano |
-| **Tre percorsi** | Tra rovine in superficie e sottoterra, in qualsiasi ordine |
-| **Ultimi scontri** | Si aprono una volta completati i tre percorsi |
+| Sentiero | Zona | Boss noti |
+|---|---|---|
+| **Nord** | The Undergrove | Old Gloomlurker, poi Gharalis the Abyssal |
+| **Est** | Verdant Labyrinth | Ancient of Decay |
+| **Sud** | Southern Peaks | Anara Chillwind |
 
-I nomi dei 13 boss sono noti: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound e The Wild King. Quale boss si trova su quale percorso, e cosa fanno, non è ancora noto. Nessun boss delle incursioni del 9 dicembre è immune ai danni, ha detto Blizzard nell’[episodio 9 del podcast](/it/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+I 13 boss sono Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound e The Wild King. Quale ala ospiti gli altri non è ancora confermato. La gilda Vexillum ha [completato per prima l'incursione](/it/news/vexillum-is-first-to-clear-hyjal-summit/), nella notte dopo l'apertura.
+
+### Bandalar
+
+Porta due tank e 4 o 5 guaritori. Bandalar ha 1,88 milioni di salute.
+
+- **Wild Slash** colpisce un cono di 15 metri davanti a lui con danni Nature. Giralo lontano dall'incursione.
+- **Entangling Roots** immobilizza 5 giocatori e infligge danni Nature nel tempo. Dissipalo.
+- **Heaven's Wrath** segna 3 giocatori e non si dissipa. Quando finisce, un fulmine colpisce a 10 metri intorno a ciascuno. Allontanati dal gruppo e dagli altri segnati.
+- **Force of Nature** evoca 7 Treant con 35.100 di salute ciascuno. Il secondo tank li raduna e l'incursione li uccide in AoE prima dell'ondata successiva.
+
+### Old Gloomlurker
+
+Il primo boss del sentiero nord ha 1,42 milioni di salute e si nasconde in un lago. Porta due tank e 5 guaritori.
+
+- **Unnerving Mist** rende invisibili giocatori e nemici lontani. I ping restano visibili: usali per riunirvi.
+- Resta fuori dall'acqua finché il gruppo non è pronto. Il tank entra per primo; uscire dall'acqua durante lo scontro resetta il boss. Tieni conto del suo knockback quando lo posizioni.
+- Un **Foglurker** con 1,2 milioni di salute richiede il secondo tank e un guaritore dedicato. Il resto dell'incursione lo ignora.
+- **Beseech the Mists** fa comparire da qualche parte una Mist-Forgotten Horror con 75.000 di salute. Canalizza Writhing Agony sull'incursione finché non muore: trovala e uccidila in fretta.
 
 ## Taldramir, the Whispering Wood
 
@@ -65,7 +83,17 @@ Il primo leggendario di Forever è un bastone per guaritori, legato a Hyjal Summ
 
 ## Bottino
 
-Blizzard nasconde il bottino delle incursioni nei file del gioco finché qualcuno non lo vede in gioco. Il [set Tier 1](/it/news/your-tier-1-set-is-spread-over-all-three-raids/) è diviso tra le tre incursioni, e ogni boss ha un chase item.
+| Boss | Bottino trovato |
+|---|---|
+| **Bandalar** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278509"><img class="wf-wh__icon" src="/wh/inv_chest_leather_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vest of the Lightless Sky</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278211"><img class="wf-wh__icon" src="/wh/inv_boots_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grovewalker Treads</a> |
+| **Old Gloomlurker** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278514"><img class="wf-wh__icon" src="/wh/inv_cape_mail_raidshamanhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Bygone Thrones</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278419"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_life.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Old Gloomlurker Eye</a> |
+| **Ancient of Decay** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278240"><img class="wf-wh__icon" src="/wh/inv_belt_35.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootbound Girdle</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=272403"><img class="wf-wh__icon" src="/wh/inv_belt_33.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Valiant's Waistguard</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278253"><img class="wf-wh__icon" src="/wh/inv_boots_plate_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fallen Grove Sabatons</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279485"><img class="wf-wh__icon" src="/wh/inv_gauntlets_70.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gloves of Unbound Thought</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278251"><img class="wf-wh__icon" src="/wh/inv_chest_chain_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blightbark Hauberk</a> |
+| **Anara Chillwind** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278305"><img class="wf-wh__icon" src="/wh/inv_wand_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Pale Light</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278299"><img class="wf-wh__icon" src="/wh/inv_shirt_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Robe of Veiled Stars</a> |
+| **Kathris the Haunted** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278450"><img class="wf-wh__icon" src="/wh/inv_helmet_56.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Phantomspeaker Mask</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279030"><img class="wf-wh__icon" src="/wh/inv_shoulder_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Pauldrons of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279029"><img class="wf-wh__icon" src="/wh/inv_shoulder_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Pauldrons of the Sentinel</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279028"><img class="wf-wh__icon" src="/wh/inv_shoulder_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Pauldrons of the Warden</a> |
+| **Elder Minderel** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278480"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Foreststalker Treads</a> |
+| **Tracker Stillwind** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+Tutto cade con livello oggetto 65. I token Corrupted sono il [set Tier 1](/it/news/your-tier-1-set-is-spread-over-all-three-raids/): ognuno è [condiviso da tre classi](/it/news/each-tier-token-is-shared-by-three-classes/), con l'elmo da Onyxia. Anche le <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278203"><img class="wf-wh__icon" src="/wh/inv_pants_cloth_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonwoven Leggings</a> vengono dalle nuove incursioni; quale boss le lasci, non si sa ancora. Ogni boss ha un chase item, e il resto del bottino si sta ancora scoprendo.
 
 ## Preparazione
 

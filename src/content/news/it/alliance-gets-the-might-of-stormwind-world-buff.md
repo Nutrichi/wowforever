@@ -13,6 +13,8 @@ tags: ["forever", "dungeon"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 9 dicembre:** Warchief's Blessing, Might of Stormwind e Rallying Cry of the Dragonslayer arrivano ora in tutte e sei le capitali, e non più a Durotar, The Barrens, Elwynn Forest, Westfall o Redridge Mountains. Di più nel [nostro articolo](/it/news/world-buffs-now-reach-every-capital-city/).
+
 L'Alliance ottiene la sua versione di Warchief's Blessing in World of Warcraft: Forever. Il world buff <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=460940"><img class="wf-wh__icon" src="/wh/spell_arcane_teleportstormwind.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Might of Stormwind</a> va ai giocatori dell'Alliance quando viene consegnata la testa di Rend Blackhand. Blizzard lo aveva aggiunto prima in Season of Discovery.
 
 ## Cosa fa il buff

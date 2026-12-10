@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 10 december:** trash in de raid geeft 5 tot 40 reputatie bij The Watchers per kill, tot Friendly, en op Friendly wacht een quest voor een ring. Meer in [onze post](/nl/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+
 Een deel van Barrow Deeps in World of Warcraft: Forever zit achter reputatie. De eerste vijf bazen laten fragmenten van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen hem samenvoegen, en de broche opent een deur in de raid.
 
 ## Een nieuwe video van de raids

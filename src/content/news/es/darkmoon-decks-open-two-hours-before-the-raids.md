@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Actualización del 9 de diciembre:** los hotfixes del 9 de diciembre lo confirman: las barajas Darkmoon ya se pueden entregar. Más en [nuestra noticia](/es/news/world-buffs-now-reach-every-capital-city/).
+
 Los mazos Darkmoon funcionan el 9 de diciembre en World of Warcraft: Forever, unas dos horas antes de que abran las bandas. Lo dice Blizzard en los foros. Las bandas abren a las 15.00 PST, así que los mazos deberían funcionar desde las 13.00 PST, las 22.00 hora belga.
 
 > We've double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.

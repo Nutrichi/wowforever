@@ -3,7 +3,7 @@ title: "Guide des Barrow Deeps dans WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps : entrées, boss, The Watchers, porte"
 description: "Le raid Barrow Deeps dans WoW Forever : les trois entrées, les huit boss, la porte verrouillée et la Brooch of the Wardens, la réputation auprès de The Watchers et leurs anneaux."
 short: "Barrow Deeps"
-updated: 2026-12-08
+updated: 2026-12-10
 lang: fr
 manual: true
 faq:
@@ -25,7 +25,7 @@ sources:
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
-Les Barrow Deeps sont le premier raid pour 10 joueurs de WoW Forever. Pendant 10 000 ans, Illidan Stormrage y était prisonnier ; aujourd’hui, ses galeries sous Mount Hyjal sont ouvertes. The Watchers, les geôliers et marshals des elfes de la nuit, gardent les tunnels. Personne n’a encore vu l’intérieur, donc ce guide s’enrichira à l’ouverture du raid.
+Les Barrow Deeps sont le premier raid pour 10 joueurs de WoW Forever. Pendant 10 000 ans, Illidan Stormrage y était prisonnier ; aujourd’hui, ses galeries sous Mount Hyjal sont ouvertes. The Watchers, les geôliers et marshals des elfes de la nuit, gardent les tunnels. Le raid a ouvert le 9 décembre, et ce guide s’enrichit à mesure que les groupes en découvrent plus.
 
 ![Une grotte de glace avec un bassin bleu gelé et des stalactites dans les Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.jpg)
 
@@ -53,7 +53,7 @@ Le raid a trois entrées : sur Mount Hyjal en `/way 70.0 62.0`, à Winterspring 
 | **Porte verrouillée** | S’ouvre avec la Brooch of the Wardens |
 | **Derrière la porte** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
-L’ordre n’est pas encore confirmé. Chacun des cinq premiers boss lâche un fragment de la Brooch of the Wardens. Seuls les joueurs ayant assez de réputation auprès de The Watchers peuvent la forger. Combien de réputation, et où la forger, n’est pas encore connu.
+L’ordre n’est pas encore confirmé. Chacun des cinq premiers boss lâche un fragment de la Brooch of the Wardens. Seuls les joueurs ayant assez de réputation auprès de The Watchers peuvent la forger. La <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> donne accès à Vord'anaar Prison, la partie avec les trois derniers boss. Combien de réputation elle demande, et où la forger, n’est pas encore connu.
 
 Le lead encounter designer Michael Nuthals s’attend à ce que la porte reste fermée « probablement plus d’une semaine », a-t-il dit dans [l’épisode 9 du podcast](/fr/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder a ajouté que les joueurs peuvent accélérer les choses, sans dire comment. Derrière la porte, les combats sont plus durs.
 
@@ -61,7 +61,7 @@ Le lead encounter designer Michael Nuthals s’attend à ce que la porte reste f
 
 ## Réputation auprès de The Watchers
 
-Les meilleures façons de gagner de la réputation ne sont pas encore connues. Une l’est : la <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, une statuette de chouette trouvée dans le raid, rapporte 1 500 points de réputation quand on la rend. D’autres objets de ce genre sont probables. Les montants ci-dessous viennent des fichiers du jeu et peuvent encore changer.
+Les trash du raid donnent 5 à 40 de réputation par mort, jusqu'à Friendly ; ensuite, plus rien. Nettoyez-les avant les boss pour atteindre Friendly dès vos premiers passages. La <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, une figurine de chouette trouvée dans le raid, donne 1 500 points quand on la rend. Plus dans [notre article](/fr/news/barrow-deeps-trash-gives-reputation-to-friendly/).
 
 | Rang | Nécessaire | Total depuis Neutral |
 |---|---|---|
@@ -71,20 +71,11 @@ Les meilleures façons de gagner de la réputation ne sont pas encore connues. U
 | **Revered** | 21 000 | 21 000 |
 | **Exalted** | | 42 000 |
 
-L’intendante est <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, à Winterspring. Les récompenses sont des anneaux qui progressent avec votre rang, en quatre versions chacun. Ils sont dans les fichiers du jeu, mais pas encore en vente.
-
-| Rang | Anneaux | Niveau d’objet |
-|---|---|---|
-| **Friendly** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275968"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275969"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Brilliance</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275970"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Resolve</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275971"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Vigilance</a> | 60 |
-| **Honored** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275972"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275973"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Brilliance</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275974"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Resolve</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275975"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Vigilance</a> | 63 |
-| **Revered** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275976"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Ferocity</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275977"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Brilliance</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275979"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Resolve</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275980"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Vigilance</a> | 65 |
-| **Exalted** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275981"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Ferocity</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275982"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Brilliance</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275983"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Resolve</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275984"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Vigilance</a> | 68 |
-
-Au rang Honored, The Watchers proposent aussi <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277519"><img class="wf-wh__icon" src="/wh/inv_misc_gem_sapphire_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nelanna's Enchanted Jewel</a>.
+L'intendante est <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, devant l'entrée de Winterspring, en `/way 52.8 40.4`. À Friendly, elle propose <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a> : 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> contre un anneau. Chaque rang apporte un anneau plus fort en quatre versions, pour la mêlée, les lanceurs de sorts, les soigneurs et les tanks, et Exalted apporte la <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Tous les anneaux et leurs stats sont dans notre [guide de The Watchers](/fr/reputations/the-watchers/).
 
 ## Butin
 
-Blizzard cache le butin des raids dans les fichiers du jeu jusqu’à ce que quelqu’un le voie en jeu. Le [set Tier 1](/fr/news/your-tier-1-set-is-spread-over-all-three-raids/) est réparti sur les trois raids : un groupe qui ne fait que des raids à 10 obtient beaucoup, mais pas tout. Chaque boss a un chase item.
+Aucun butin des boss des Barrow Deeps n'est encore connu. Le [set Tier 1](/fr/news/your-tier-1-set-is-spread-over-all-three-raids/) est réparti sur les trois raids, et chaque token est [partagé par trois classes](/fr/news/each-tier-token-is-shared-by-three-classes/). Un groupe qui ne fait que des raids à 10 obtient donc beaucoup, mais pas tout. Chaque boss a un chase item.
 
 ## Préparation
 

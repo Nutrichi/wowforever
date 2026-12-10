@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pets"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 9 décembre :** Might of Stormwind ne touche plus Elwynn Forest ni Westfall, seulement les six capitales. Les bêtes de ces zones perdent donc aussi le buff. Plus dans [notre article](/fr/news/world-buffs-now-reach-every-capital-city/).
+
 Des bêtes d'Elwynn Forest se promènent avec le buff mondial Might of Stormwind dans World of Warcraft: Forever. Le buff ajoute 300 points de vie, plus du double des 220 d'un Young Forest Bear. La cause n'est pas confirmée.
 
 ## Sans doute des familiers en fuite

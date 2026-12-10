@@ -3,7 +3,7 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die acht Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-08
+updated: 2026-12-10
 lang: de
 manual: true
 faq:
@@ -25,7 +25,7 @@ sources:
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
 ---
-Die Barrow Deeps sind der erste Raid für 10 Spieler in WoW Forever. 10.000 Jahre lang saß Illidan Stormrage hier gefangen; jetzt sind die Gänge unter Mount Hyjal offen. The Watchers, die Kerkermeister und Marshals der Nachtelfen, bewachen die Tunnel. Niemand hat das Innere schon gesehen, dieser Guide wächst also, sobald der Raid öffnet.
+Die Barrow Deeps sind der erste Raid für 10 Spieler in WoW Forever. 10.000 Jahre lang saß Illidan Stormrage hier gefangen; jetzt sind die Gänge unter Mount Hyjal offen. The Watchers, die Kerkermeister und Marshals der Nachtelfen, bewachen die Tunnel. Der Raid öffnete am 9. Dezember, und dieser Guide wächst mit dem, was Gruppen herausfinden.
 
 ![Eine Eishöhle mit einem gefrorenen blauen Teich und hängenden Eiszapfen in den Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.jpg)
 
@@ -53,7 +53,7 @@ Der Raid hat drei Eingänge: auf Mount Hyjal bei `/way 70.0 62.0`, in Winterspri
 | **Verschlossene Tür** | Öffnet sich mit der Brooch of the Wardens |
 | **Hinter der Tür** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
-Die Reihenfolge ist noch nicht bestätigt. Jeder der ersten fünf Bosse lässt ein Fragment der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie schmieden. Wie viel Ruf, und wo man sie schmiedet, ist noch nicht bekannt.
+Die Reihenfolge ist noch nicht bestätigt. Jeder der ersten fünf Bosse lässt ein Fragment der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie schmieden. Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> gewährt Zugang zu Vord'anaar Prison, dem Teil mit den letzten drei Bossen. Wie viel Ruf sie verlangt, und wo man sie schmiedet, ist noch nicht bekannt.
 
 Lead Encounter Designer Michael Nuthals erwartet, dass die Tür „wahrscheinlich mehr als eine Woche“ zu bleibt, sagte er in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder ergänzte, dass Spieler es beschleunigen können, ohne zu sagen, wie. Hinter der Tür werden die Kämpfe härter.
 
@@ -61,7 +61,7 @@ Lead Encounter Designer Michael Nuthals erwartet, dass die Tür „wahrscheinlic
 
 ## Ruf bei The Watchers
 
-Die besten Wege, Ruf zu verdienen, sind noch nicht bekannt. Einer schon: die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, eine Eulenfigur aus dem Raid, bringt 1.500 Ruf, wenn du sie abgibst. Weitere solche Gegenstände sind wahrscheinlich. Die Werte unten stammen aus den Spieldateien und können sich noch ändern.
+Trash im Raid gibt 5 bis 40 Ruf pro Kill, bis Friendly; danach gibt er nichts mehr. Räume ihn vor den Bossen, dann bist du schon in den ersten Runs Friendly. Die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, eine Eulenfigur aus dem Raid, gibt 1.500, wenn du sie abgibst. Mehr in [unserem Beitrag](/de/news/barrow-deeps-trash-gives-reputation-to-friendly/).
 
 | Stufe | Nötig | Gesamt ab Neutral |
 |---|---|---|
@@ -71,20 +71,11 @@ Die besten Wege, Ruf zu verdienen, sind noch nicht bekannt. Einer schon: die <a 
 | **Revered** | 21.000 | 21.000 |
 | **Exalted** | | 42.000 |
 
-Die Rüstmeisterin ist <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a> in Winterspring. Die Belohnungen sind Ringe, die mit deiner Stufe wachsen, jeweils in vier Versionen. Sie stehen in den Spieldateien, sind aber noch nicht zu kaufen.
-
-| Stufe | Ringe | Itemlevel |
-|---|---|---|
-| **Friendly** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275968"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275969"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Brilliance</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275970"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Resolve</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275971"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Initiate's Signet of Vigilance</a> | 60 |
-| **Honored** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275972"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275973"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Brilliance</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275974"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Resolve</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275975"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tracker's Signet of Vigilance</a> | 63 |
-| **Revered** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275976"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Ferocity</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275977"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Brilliance</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275979"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Resolve</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275980"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Watcher's Signet of Vigilance</a> | 65 |
-| **Exalted** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275981"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Ferocity</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275982"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Brilliance</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275983"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Resolve</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=275984"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Warden's Signet of Vigilance</a> | 68 |
-
-Auf Honored bieten The Watchers außerdem <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277519"><img class="wf-wh__icon" src="/wh/inv_misc_gem_sapphire_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nelanna's Enchanted Jewel</a> an.
+Die Rüstmeisterin ist <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, am Eingang in Winterspring bei `/way 52.8 40.4`. Bei Friendly bietet sie <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a> an: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> für einen Ring. Jede Stufe bringt einen stärkeren Ring in vier Versionen, für Nahkampf, Caster, Heiler und Tanks, und Exalted bringt die <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Alle Ringe und Stats stehen in unserem [Guide zu The Watchers](/de/reputations/the-watchers/).
 
 ## Beute
 
-Blizzard versteckt die Raidbeute in den Spieldateien, bis jemand sie im Spiel sieht. Das [Tier-1-Set](/de/news/your-tier-1-set-is-spread-over-all-three-raids/) ist auf alle drei Raids verteilt: Eine Gruppe, die nur mit 10 raidet, bekommt viel, aber nicht alles. Jeder Boss hat ein Chase Item.
+Von den Bossen der Barrow Deeps ist noch keine Beute bekannt. Das [Tier-1-Set](/de/news/your-tier-1-set-is-spread-over-all-three-raids/) ist auf alle drei Raids verteilt, und jeder Token [gehört drei Klassen](/de/news/each-tier-token-is-shared-by-three-classes/). Eine Gruppe, die nur mit 10 raidet, bekommt also viel, aber nicht alles. Jeder Boss hat ein Chase Item.
 
 ## Vorbereitung
 

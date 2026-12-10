@@ -12,6 +12,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 10 December:** trash in the raid gives 5 to 40 reputation with The Watchers per kill, up to Friendly, and Friendly opens a quest for a ring. More in [our post](/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+
 Part of Barrow Deeps in World of Warcraft: Forever is locked behind reputation. The first five bosses drop fragments of the Brooch of the Wardens. Only players with enough reputation with The Watchers can put it together, and the brooch opens a door inside the raid.
 
 ## A new video of the raids

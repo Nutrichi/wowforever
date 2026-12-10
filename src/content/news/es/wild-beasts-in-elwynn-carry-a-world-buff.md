@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pets"]
 featured: false
 draft: false
 ---
+> **Actualización del 9 de diciembre:** Might of Stormwind ya no llega a Elwynn Forest ni a Westfall, solo a las seis capitales. Así que las bestias de allí también pierden el buff. Más en [nuestra noticia](/es/news/world-buffs-now-reach-every-capital-city/).
+
 Bestias de Elwynn Forest van por ahí con el bufo mundial Might of Stormwind en World of Warcraft: Forever. El bufo añade 300 de salud, más del doble de los 220 de un Young Forest Bear. Por qué ocurre no está confirmado.
 
 ## Probablemente mascotas escapadas

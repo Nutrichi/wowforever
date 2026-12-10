@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Actualización del 10 de diciembre:** el trash de la banda da de 5 a 40 de reputación con The Watchers por muerte, hasta Friendly, y en Friendly se abre una misión para un anillo. Más en [nuestra noticia](/es/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+
 Una parte de Barrow Deeps en World of Warcraft: Forever está bloqueada por reputación. Los cinco primeros jefes sueltan fragmentos del Brooch of the Wardens. Solo los jugadores con suficiente reputación con The Watchers pueden montarlo, y el broche abre una puerta dentro de la raid.
 
 ## Un nuevo vídeo de las raids

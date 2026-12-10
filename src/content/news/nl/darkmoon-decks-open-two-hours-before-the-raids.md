@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 9 december:** de hotfixes van 9 december bevestigen het: Darkmoon-decks kun je nu inleveren. Meer in [onze post](/nl/news/world-buffs-now-reach-every-capital-city/).
+
 Darkmoon-decks werken op 9 december in World of Warcraft: Forever, zo'n twee uur voor de raids openen. Dat zegt Blizzard op de forums. De raids openen om 15.00 uur PST, dus de decks zouden moeten werken vanaf ongeveer 13.00 uur PST, 22.00 uur Belgische tijd.
 
 > We've double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.

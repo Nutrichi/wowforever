@@ -13,6 +13,8 @@ tags: ["forever", "classes", "pets"]
 featured: false
 draft: false
 ---
+> **Update vom 9. Dezember:** Might of Stormwind erreicht Elwynn Forest und Westfall nicht mehr, nur noch die sechs Hauptstädte. Die Tiere dort verlieren den Buff also auch. Mehr in [unserem Beitrag](/de/news/world-buffs-now-reach-every-capital-city/).
+
 Tiere im Elwynn Forest laufen in World of Warcraft: Forever mit dem Weltbuff Might of Stormwind herum. Der Buff gibt 300 Gesundheit dazu, mehr als das Doppelte der 220 eines Young Forest Bear. Warum das passiert, ist nicht bestätigt.
 
 ## Wohl weggelaufene Begleiter

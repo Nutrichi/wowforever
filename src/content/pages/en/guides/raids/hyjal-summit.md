@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-08
+updated: 2026-12-10
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -26,7 +26,7 @@ sources:
 video: "oBYBrhAdIfI"
 videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
-Hyjal Summit is the first raid for 20 players in WoW Forever and is completely new. It lies at the peak of Mount Hyjal, near the World Tree Nordrassil, where the power of the summit is being drained. Nobody has seen the inside yet, so this guide grows once the raid opens.
+Hyjal Summit is the first raid for 20 players in WoW Forever and is completely new. It lies at the peak of Mount Hyjal, near the World Tree Nordrassil, where the power of the summit is being drained. The raid opened on 9 December, and this guide grows as groups find out more.
 
 ![A ruined stone tower and a broken arch among pines at sunset on Hyjal Summit](../../../../../assets/posts/2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg)
 
@@ -48,15 +48,33 @@ The raid sits in the new zone Mount Hyjal, at `/way 89.0 32.0`. The closest flig
 
 ## Layout
 
-Hyjal Summit opens with a fight against an ancient guardian. After that, the raid chooses between three paths across the mountain, through ruins above and below ground. All three wings must be cleared before the way to the final encounters opens, Blizzard said in an interview. The last boss is thought to be the Wild King.
+Hyjal Summit opens with Bandalar, the Summit Guardian, a centaur who guards The Rootspire. After his death, Jereman the Wild God lands nearby with the quest <a href="https://www.wowhead.com/forever/quest=93314">The Gods of the Summit</a>, and three side paths open. Clear all three to reach the final encounters. The last boss is The Wild King.
 
-| Part | What is known |
-|---|---|
-| **Opening** | An ancient guardian |
-| **Three paths** | Through ruins above and below ground, in any order |
-| **Final encounters** | Open once all three paths are cleared |
+| Path | Area | Bosses known so far |
+|---|---|---|
+| **North** | The Undergrove | Old Gloomlurker, then Gharalis the Abyssal |
+| **East** | Verdant Labyrinth | Ancient of Decay |
+| **South** | Southern Peaks | Anara Chillwind |
 
-The 13 bosses are known by name: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderei, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound and The Wild King. Which boss waits on which path, and what they do, is not known yet. No raid boss of 9 December is immune to damage, Blizzard said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/).
+The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreadbound and The Wild King. Which wing holds the others, is not confirmed yet. The guild Vexillum was the [first to clear the raid](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened.
+
+### Bandalar
+
+Bring two tanks and 4 to 5 healers. Bandalar has 1.88 million health.
+
+- **Wild Slash** hits a 15-yard cone in front of him with Nature damage. Turn him away from the raid.
+- **Entangling Roots** roots 5 players and deals Nature damage over time. Dispel it.
+- **Heaven's Wrath** marks 3 players and cannot be dispelled. When it ends, lightning strikes 10 yards around each of them. Move away from the group and from each other.
+- **Force of Nature** summons 7 Treants with 35,100 health each. The second tank gathers them, and the raid kills them with AoE before the next wave.
+
+### Old Gloomlurker
+
+The first boss of the northern path has 1.42 million health and hides in a lake. Bring two tanks and 5 healers.
+
+- **Unnerving Mist** makes distant players and enemies invisible. Pings still show, so use them to regroup.
+- Stay out of the water until the group is ready. The tank goes in first; leaving the water during the fight resets the boss. Mind his knockback when you position him.
+- A **Foglurker** with 1.2 million health needs the second tank and its own healer. The rest of the raid ignores it.
+- **Beseech the Mists** spawns a Mist-Forgotten Horror with 75,000 health somewhere in the area. It channels Writhing Agony on the raid until it dies, so find it and kill it fast.
 
 ## Taldramir, the Whispering Wood
 
@@ -64,7 +82,17 @@ The first legendary of Forever is a staff for healers, and it is tied to Hyjal S
 
 ## Loot
 
-Blizzard hides the raid loot in the game files until someone sees it in the game. The [Tier 1 set](/news/your-tier-1-set-is-spread-over-all-three-raids/) is spread over all three raids, and every boss has a chase item.
+| Boss | Loot found so far |
+|---|---|
+| **Bandalar** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278509"><img class="wf-wh__icon" src="/wh/inv_chest_leather_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vest of the Lightless Sky</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278211"><img class="wf-wh__icon" src="/wh/inv_boots_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grovewalker Treads</a> |
+| **Old Gloomlurker** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278514"><img class="wf-wh__icon" src="/wh/inv_cape_mail_raidshamanhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Bygone Thrones</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278419"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_life.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Old Gloomlurker Eye</a> |
+| **Ancient of Decay** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278240"><img class="wf-wh__icon" src="/wh/inv_belt_35.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootbound Girdle</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=272403"><img class="wf-wh__icon" src="/wh/inv_belt_33.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Valiant's Waistguard</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278253"><img class="wf-wh__icon" src="/wh/inv_boots_plate_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fallen Grove Sabatons</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279485"><img class="wf-wh__icon" src="/wh/inv_gauntlets_70.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gloves of Unbound Thought</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278251"><img class="wf-wh__icon" src="/wh/inv_chest_chain_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blightbark Hauberk</a> |
+| **Anara Chillwind** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278305"><img class="wf-wh__icon" src="/wh/inv_wand_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Pale Light</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278299"><img class="wf-wh__icon" src="/wh/inv_shirt_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Robe of Veiled Stars</a> |
+| **Kathris the Haunted** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278450"><img class="wf-wh__icon" src="/wh/inv_helmet_56.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Phantomspeaker Mask</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279030"><img class="wf-wh__icon" src="/wh/inv_shoulder_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Pauldrons of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279029"><img class="wf-wh__icon" src="/wh/inv_shoulder_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Pauldrons of the Sentinel</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279028"><img class="wf-wh__icon" src="/wh/inv_shoulder_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Pauldrons of the Warden</a> |
+| **Elder Minderel** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278480"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Foreststalker Treads</a> |
+| **Tracker Stillwind** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+Everything drops at item level 65. The Corrupted tokens are the [Tier 1 set](/news/your-tier-1-set-is-spread-over-all-three-raids/): each is [shared by three classes](/news/each-tier-token-is-shared-by-three-classes/), with the helm from Onyxia. The <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278203"><img class="wf-wh__icon" src="/wh/inv_pants_cloth_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonwoven Leggings</a> also come from the new raids; which boss drops them, is not known yet. Every boss has a chase item, and the rest of the loot is still being found.
 
 ## Preparation
 

@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update vom 10. Dezember:** Trash im Raid gibt 5 bis 40 Ruf bei The Watchers pro Kill, bis Friendly, und bei Friendly öffnet sich eine Quest für einen Ring. Mehr in [unserem Beitrag](/de/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+
 Ein Teil von Barrow Deeps in World of Warcraft: Forever ist hinter Ruf verschlossen. Die ersten fünf Bosse lassen Fragmente der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie zusammensetzen, und die Brosche öffnet eine Tür im Raid.
 
 ## Ein neues Video der Raids

@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 9 décembre :** les hotfixes du 9 décembre le confirment : les decks Darkmoon se rendent désormais. Plus dans [notre article](/fr/news/world-buffs-now-reach-every-capital-city/).
+
 Les decks Darkmoon fonctionnent le 9 décembre dans World of Warcraft: Forever, environ deux heures avant l'ouverture des raids. Blizzard le dit sur les forums. Les raids ouvrent à 15 h PST, donc les decks devraient marcher à partir de 13 h PST environ, 22 h heure belge.
 
 > We've double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.

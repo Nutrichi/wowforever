@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 9 dicembre:** gli hotfix del 9 dicembre lo confermano: i mazzi Darkmoon si possono ora consegnare. Di più nel [nostro articolo](/it/news/world-buffs-now-reach-every-capital-city/).
+
 I mazzi Darkmoon funzionano il 9 dicembre in World of Warcraft: Forever, circa due ore prima che aprano le incursioni. Lo dice Blizzard sui forum. Le incursioni aprono alle 15.00 PST, quindi i mazzi dovrebbero funzionare da circa le 13.00 PST, le 22.00 ora belga.
 
 > We've double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.
