@@ -29,6 +29,12 @@ The Watchers are the night elf jailers and marshals who guard the Barrow Deeps, 
 - The quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, outside the Winterspring entrance at `/way 52.8 40.4`.
 - The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> opens Vord'anaar Prison, the part of the raid with the last three bosses. Each of the first five bosses drops a fragment, and you forge it with enough reputation. How much, is not known yet.
 
+## Where to find them
+
+The quartermaster Nelanna Keeneye stands outside the Winterspring entrance, which leads straight into the frozen cavern of the raid. That is also where the reputation door stands, between Chillhowl and Amethrax. The full map is in our [Barrow Deeps guide](/guides/raids/barrow-deeps/).
+
+![Our map of the Barrow Deeps with the three entrances, the bosses found so far and the reputation door](../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-en.jpg)
+
 ## Standings
 
 | Standing | Needed | Total from Neutral |

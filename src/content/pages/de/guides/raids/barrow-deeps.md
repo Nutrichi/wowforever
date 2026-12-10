@@ -3,7 +3,7 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die acht Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: de
 manual: true
 faq:
@@ -24,6 +24,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+  - name: "Aggrend auf X, Schwierigkeit der Schlachtzüge"
+    url: "https://x.com/AggrendWoW/status/2131069938228179307"
 ---
 Die Barrow Deeps sind der erste Raid für 10 Spieler in WoW Forever. 10.000 Jahre lang saß Illidan Stormrage hier gefangen; jetzt sind die Gänge unter Mount Hyjal offen. The Watchers, die Kerkermeister und Marshals der Nachtelfen, bewachen die Tunnel. Der Raid öffnete am 9. Dezember, und dieser Guide wächst mit dem, was Gruppen herausfinden.
 
@@ -46,17 +48,37 @@ Die Barrow Deeps sind der erste Raid für 10 Spieler in WoW Forever. 10.000 Jahr
 
 Der Raid hat drei Eingänge: auf Mount Hyjal bei `/way 70.0 62.0`, in Winterspring und durch [Blackmaw Hold](/de/guides/dungeons/blackmaw-hold/), den Dungeon in Azshara. Jeder Eingang führt in einen anderen Teil des Raids, sagte Blizzard in einem Interview. The Watchers und ihre Rüstmeisterin stehen vor den Tunneln in Winterspring. Der Eingang in Winterspring liegt bei den Ruins of Kel'Theril, knapp südlich des Lake Kel'Theril, bei `/way 51.0 47.0`. In Blackmaw Hold steht das Portal direkt hinter dem letzten Boss, Varrox Bleakhoof.
 
+## Aufbau
+
+![Unsere Karte der Barrow Deeps mit den drei Eingängen, den bisher gefundenen Bossen und der Rufetür](../../../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-de.jpg)
+
+Der Schlachtzug hat drei Teile, und jeder Eingang führt in einen anderen. Mount Hyjal führt in eine Pilzhöhle mit federnden Pilzen; an ihrer Nordseite liegt das Spinnennest von Khalith the Dreadspinner, die zusammen mit Broodweaver Arrax kämpft. Winterspring führt in die Eishöhle in der Mitte, mit einem gefrorenen Teich, Chillhowl und weiter östlich zwischen lila Kristallen Amethrax. Die Rufetür steht zwischen Chillhowl und Amethrax, mit Steinhallen dahinter im Osten.
+
+Das Portal in Blackmaw Hold führt in Wurzelgänge im Süden, wo Elder Tangleclaw in einer Seitenhöhle im Osten wartet. Ein lila Kreis in diesen Gängen hat noch keinen bekannten Zweck, und wo Ravus und Darlissa stehen, ist nicht bekannt. Die Karte stammt aus den ersten Runs und ändert sich, wenn Gruppen mehr finden.
+
 ## Die Bosse und die Tür
 
 | Teil | Bosse |
 |---|---|
-| **Offen** | Chillhowl, Khalith the Dreadspinner, Amethrax, Ravus und Darlissa, Elder Tangleclaw |
+| **Offen** | Chillhowl, Khalith the Dreadspinner (mit Broodweaver Arrax), Amethrax, Ravus und Darlissa, Elder Tangleclaw |
 | **Verschlossene Tür** | Öffnet sich mit der Brooch of the Wardens |
 | **Hinter der Tür** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
 Die Reihenfolge ist noch nicht bestätigt. Jeder der ersten fünf Bosse lässt ein Fragment der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie schmieden. Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> gewährt Zugang zu Vord'anaar Prison, dem Teil mit den letzten drei Bossen. Wie viel Ruf sie verlangt, und wo man sie schmiedet, ist noch nicht bekannt.
 
 Lead Encounter Designer Michael Nuthals erwartet, dass die Tür „wahrscheinlich mehr als eine Woche“ zu bleibt, sagte er in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder ergänzte, dass Spieler es beschleunigen können, ohne zu sagen, wie. Hinter der Tür werden die Kämpfe härter.
+
+Die Schlachtzüge starteten schwerer als geplant, und Blizzard reagierte innerhalb eines Tages. Seit den Hotfixes vom 10. Dezember macht jeder Gegner im Schlachtzug 25 % weniger Nahkampfschaden. Chillhowl, Elder Tangleclaw und der Well of Sorrow haben 20 % weniger Gesundheit, Khalith und Broodweaver Arrax 10 %. Alle Änderungen stehen in [unserem Beitrag zu den Nerfs](/de/news/raids-lose-25-percent-melee-damage-in-a-hotfix/). Aggrend von Blizzard hatte es auf X angekündigt:
+
+<figure class="wf-embed wf-embed--x" data-wf-x="2131069938228179307">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Aggrend: Die Schlachtzüge waren schwerer als erwartet</span>
+      <span class="wf-embed__meta">Den Beitrag von X laden.</span>
+    </span>
+  </button>
+</figure>
 
 ![Zwei Furbolgs vor einer runden Holztür in einer dunklen Höhle der Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 

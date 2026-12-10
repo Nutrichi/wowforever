@@ -3,7 +3,7 @@ title: "Guida a Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: accesso, 13 boss, percorsi, Taldramir"
 description: "Hyjal Summit in WoW Forever: dove si trova l’incursione da 20, il punto di volo, i 13 boss e i tre percorsi, le fiale Natural e il bastone leggendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: it
 manual: true
 faq:
@@ -58,6 +58,8 @@ Hyjal Summit si apre con Bandalar, il Summit Guardian, un centauro che sorveglia
 | **Sud** | Southern Peaks | Anara Chillwind, poi Elder Minderel |
 
 I 13 boss sono Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound e The Wild King. Quale ala ospiti gli altri non è ancora confermato. La gilda Vexillum ha [completato per prima l'incursione](/it/news/vexillum-is-first-to-clear-hyjal-summit/), nella notte dopo l'apertura.
+
+Dagli hotfix del 10 dicembre ogni nemico di Hyjal Summit infligge il 25% di danni in mischia in meno, e Bandalar, Ancient of Decay e Anara Chillwind hanno il 20% di salute in meno. La missione The Wild King Must Die non dà ancora ricompense; Blizzard la sistema la settimana prossima e darà le ricompense più tardi a chi l'ha già completata. Tutte le modifiche sono nel [nostro articolo sui nerf](/it/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 ### Bandalar
 

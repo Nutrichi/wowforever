@@ -30,6 +30,12 @@ The Watchers zijn de cipiers en marshals van de night elves die de Barrow Deeps 
 - De quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, bij de ingang in Winterspring op `/way 52.8 40.4`.
 - De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> opent Vord'anaar Prison, het deel van de raid met de laatste drie bazen. Elk van de eerste vijf bazen laat een fragment vallen, en je smeedt ze met genoeg reputatie. Hoeveel, is nog niet bekend.
 
+## Waar je ze vindt
+
+Kwartiermeester Nelanna Keeneye staat buiten de ingang in Winterspring, die rechtstreeks uitkomt in de ijsgrot van de raid. Daar staat ook de reputatiedeur, tussen Chillhowl en Amethrax. De volledige kaart staat in onze [gids over de Barrow Deeps](/nl/guides/raids/barrow-deeps/).
+
+![Onze kaart van de Barrow Deeps met de drie ingangen, de bazen die al gevonden zijn en de reputatiedeur](../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-nl.jpg)
+
 ## Standen
 
 | Stand | Nodig | Totaal vanaf Neutral |

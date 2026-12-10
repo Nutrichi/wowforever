@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: nl
 manual: true
 faq:
@@ -58,6 +58,8 @@ Hyjal Summit opent met Bandalar, de Summit Guardian, een centaur die The Rootspi
 | **Zuid** | Southern Peaks | Anara Chillwind, dan Elder Minderel |
 
 De 13 bazen zijn Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound en The Wild King. Welke vleugel de andere heeft, is nog niet bevestigd. De guild Vexillum [speelde de raid als eerste uit](/nl/news/vexillum-is-first-to-clear-hyjal-summit/), in de nacht na de opening.
+
+Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder meleeschade, en Bandalar, Ancient of Decay en Anara Chillwind hebben 20% minder health. De quest The Wild King Must Die geeft nog geen beloning; Blizzard lost dat volgende week op en geeft de beloningen later aan iedereen die hem al afrondde. Alle wijzigingen staan in [onze post over de nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 ### Bandalar
 

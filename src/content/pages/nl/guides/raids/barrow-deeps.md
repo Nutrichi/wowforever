@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: nl
 manual: true
 faq:
@@ -24,6 +24,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+  - name: "Aggrend op X, moeilijkheid van de raids"
+    url: "https://x.com/AggrendWoW/status/2131069938228179307"
 ---
 De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend jaar lang zat Illidan Stormrage hier gevangen; nu liggen de gangen onder Mount Hyjal open. The Watchers, de cipiers en marshals van de night elves, bewaken de tunnels. De raid opende op 9 december, en deze gids groeit mee met wat groepen ontdekken.
 
@@ -46,17 +48,37 @@ De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend ja
 
 De raid heeft drie ingangen: op Mount Hyjal op `/way 70.0 62.0`, in Winterspring en via [Blackmaw Hold](/nl/guides/dungeons/blackmaw-hold/), de dungeon in Azshara. Elke ingang leidt naar een ander deel van de raid, zei Blizzard in een interview. The Watchers en hun quartermaster staan buiten de tunnels in Winterspring. De ingang in Winterspring ligt bij de Ruins of Kel'Theril, net ten zuiden van Lake Kel'Theril, op `/way 51.0 47.0`. In Blackmaw Hold staat het portaal vlak achter de laatste baas, Varrox Bleakhoof.
 
+## Indeling
+
+![Onze kaart van de Barrow Deeps met de drie ingangen, de bazen die al gevonden zijn en de reputatiedeur](../../../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-nl.jpg)
+
+De raid heeft drie delen, en elke ingang zet je in een ander deel. Mount Hyjal komt uit in een zwamgrot met stuiterende paddenstoelen; aan de noordkant ligt het spinnennest van Khalith the Dreadspinner, die samen met Broodweaver Arrax vecht. Winterspring komt uit in de ijsgrot in het midden, met een bevroren vijver, Chillhowl en verder naar het oosten, tussen paarse kristallen, Amethrax. De reputatiedeur staat tussen Chillhowl en Amethrax, met stenen zalen erachter in het oosten.
+
+Het portaal in Blackmaw Hold komt uit in wortelgangen in het zuiden, waar Elder Tangleclaw in een zijgrot in het oosten wacht. Een paarse cirkel in die gangen heeft nog geen bekend nut, en waar Ravus en Darlissa staan, is niet bekend. De kaart komt uit de eerste runs en verandert als groepen meer vinden.
+
 ## De bazen en de deur
 
 | Deel | Bazen |
 |---|---|
-| **Open** | Chillhowl, Khalith the Dreadspinner, Amethrax, Ravus en Darlissa, Elder Tangleclaw |
+| **Open** | Chillhowl, Khalith the Dreadspinner (met Broodweaver Arrax), Amethrax, Ravus en Darlissa, Elder Tangleclaw |
 | **Gesloten deur** | Gaat open met de Brooch of the Wardens |
 | **Achter de deur** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
 De volgorde is nog niet bevestigd. Elk van de eerste vijf bazen laat een fragment van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen hem smeden. De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> geeft toegang tot Vord'anaar Prison, het deel met de laatste drie bazen. Hoeveel reputatie hij vraagt, en waar je hem smeedt, is nog niet bekend.
 
 Lead encounter designer Michael Nuthals verwacht dat de deur "waarschijnlijk meer dan een week" dicht blijft, zei hij in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder voegde eraan toe dat spelers het kunnen versnellen, zonder te zeggen hoe. Achter de deur worden de gevechten zwaarder.
+
+De raids openden zwaarder dan gepland, en Blizzard reageerde binnen een dag. Sinds de hotfixes van 10 december doet elke vijand in de raid 25% minder meleeschade. Chillhowl, Elder Tangleclaw en de Well of Sorrow hebben 20% minder health, Khalith en Broodweaver Arrax 10%. Alle wijzigingen staan in [onze post over de nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/). Aggrend van Blizzard had het al aangekondigd op X:
+
+<figure class="wf-embed wf-embed--x" data-wf-x="2131069938228179307">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Aggrend: de raids waren zwaarder dan verwacht</span>
+      <span class="wf-embed__meta">Laad de post van X.</span>
+    </span>
+  </button>
+</figure>
 
 ![Twee furbolgs voor een ronde houten deur in een donkere grot van de Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 

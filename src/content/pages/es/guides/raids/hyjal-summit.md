@@ -3,7 +3,7 @@ title: "Guía de Hyjal Summit en WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: acceso, 13 jefes, caminos, Taldramir"
 description: "Hyjal Summit en WoW Forever: dónde está la banda para 20, el punto de vuelo, los 13 jefes y tres caminos, los frascos Natural y el bastón legendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: es
 manual: true
 faq:
@@ -58,6 +58,8 @@ Hyjal Summit empieza con Bandalar, el Summit Guardian, un centauro que guarda Th
 | **Sur** | Southern Peaks | Anara Chillwind, luego Elder Minderel |
 
 Los 13 jefes son Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound y The Wild King. Qué ala tiene a los demás aún no está confirmado. La hermandad Vexillum fue la [primera en completar la banda](/es/news/vexillum-is-first-to-clear-hyjal-summit/), la noche después de la apertura.
+
+Desde las correcciones del 10 de diciembre cada enemigo de Hyjal Summit hace un 25% menos de daño cuerpo a cuerpo, y Bandalar, Ancient of Decay y Anara Chillwind tienen un 20% menos de salud. La misión The Wild King Must Die aún no da recompensa; Blizzard la arregla la semana que viene y dará las recompensas más tarde a quien ya la completó. Todos los cambios están en [nuestro artículo sobre los nerfs](/es/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 ### Bandalar
 

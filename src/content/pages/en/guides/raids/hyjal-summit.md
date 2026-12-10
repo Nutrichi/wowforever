@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -57,6 +57,8 @@ Hyjal Summit opens with Bandalar, the Summit Guardian, a centaur who guards The 
 | **South** | Southern Peaks | Anara Chillwind, then Elder Minderel |
 
 The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound and The Wild King. Which wing holds the others, is not confirmed yet. The guild Vexillum was the [first to clear the raid](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened.
+
+Since the hotfixes of 10 December every enemy in Hyjal Summit deals 25% less melee damage, and Bandalar, Ancient of Decay and Anara Chillwind have 20% less health. The quest The Wild King Must Die gives no reward yet; Blizzard fixes it next week and grants the rewards later to everyone who already finished it. All changes are in [our post about the nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 ### Bandalar
 

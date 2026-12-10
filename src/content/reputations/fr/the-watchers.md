@@ -30,6 +30,12 @@ The Watchers sont les geôliers et marshals elfes de la nuit qui gardent les Bar
 - L'intendante est <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, devant l'entrée de Winterspring, en `/way 52.8 40.4`.
 - La <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> ouvre Vord'anaar Prison, la partie du raid avec les trois derniers boss. Chacun des cinq premiers boss donne un fragment, et on la forge avec assez de réputation. Combien, on ne le sait pas encore.
 
+## Où les trouver
+
+L'intendante Nelanna Keeneye se tient devant l'entrée de Winterspring, qui mène tout droit à la caverne gelée du raid. C'est là aussi que se trouve la porte de réputation, entre Chillhowl et Amethrax. La carte complète est dans notre [guide des Barrow Deeps](/fr/guides/raids/barrow-deeps/).
+
+![Notre carte des Barrow Deeps avec les trois entrées, les boss trouvés jusqu'ici et la porte de réputation](../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-fr.jpg)
+
 ## Rangs
 
 | Rang | Nécessaire | Total depuis Neutral |

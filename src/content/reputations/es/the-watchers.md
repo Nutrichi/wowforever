@@ -30,6 +30,12 @@ The Watchers son los carceleros y marshals elfos de la noche que vigilan Barrow 
 - La intendente es <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, junto a la entrada de Winterspring, en `/way 52.8 40.4`.
 - El <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> abre Vord'anaar Prison, la parte de la banda con los tres últimos jefes. Cada uno de los cinco primeros jefes suelta un fragmento, y lo forjas con suficiente reputación. Cuánta, aún no se sabe.
 
+## Dónde encontrarlos
+
+La intendente Nelanna Keeneye está fuera de la entrada de Winterspring, que lleva directamente a la caverna helada de la banda. Allí está también la puerta de reputación, entre Chillhowl y Amethrax. El mapa completo está en nuestra [guía de las Barrow Deeps](/es/guides/raids/barrow-deeps/).
+
+![Nuestro mapa de las Barrow Deeps con las tres entradas, los jefes encontrados hasta ahora y la puerta de reputación](../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-es.jpg)
+
 ## Niveles
 
 | Nivel | Necesaria | Total desde Neutral |

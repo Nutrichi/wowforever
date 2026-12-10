@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los ocho jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: es
 manual: true
 faq:
@@ -24,6 +24,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+  - name: "Aggrend en X, dificultad de las bandas"
+    url: "https://x.com/AggrendWoW/status/2131069938228179307"
 ---
 Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 10.000 años encerraron a Illidan Stormrage; ahora sus galerías bajo Mount Hyjal están abiertas. The Watchers, los carceleros y marshals de los elfos de la noche, vigilan los túneles. La banda abrió el 9 de diciembre, y esta guía crece a medida que los grupos descubren más.
 
@@ -46,17 +48,37 @@ Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 
 
 La banda tiene tres entradas: en Mount Hyjal en `/way 70.0 62.0`, en Winterspring y por [Blackmaw Hold](/es/guides/dungeons/blackmaw-hold/), la mazmorra de Azshara. Cada entrada lleva a una parte distinta de la banda, dijo Blizzard en una entrevista. The Watchers y su intendente están fuera de los túneles de Winterspring. La entrada de Winterspring está en las Ruins of Kel'Theril, justo al sur del Lake Kel'Theril, en `/way 51.0 47.0`. En Blackmaw Hold el portal está justo detrás del último jefe, Varrox Bleakhoof.
 
+## Distribución
+
+![Nuestro mapa de las Barrow Deeps con las tres entradas, los jefes encontrados hasta ahora y la puerta de reputación](../../../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-es.jpg)
+
+La banda tiene tres partes, y cada entrada te deja en una distinta. Mount Hyjal da a una gruta de hongos con setas saltarinas; en su lado norte está la guarida de Khalith the Dreadspinner, que lucha junto a Broodweaver Arrax. Winterspring da a la caverna helada del centro, con un estanque helado, Chillhowl y, más al este entre cristales morados, Amethrax. La puerta de reputación está entre Chillhowl y Amethrax, con salas de piedra detrás, al este.
+
+El portal de Blackmaw Hold lleva a túneles de raíces en el sur, donde Elder Tangleclaw espera en una cueva lateral al este. Un círculo morado en esos túneles aún no tiene un uso conocido, y no se sabe dónde están Ravus y Darlissa. El mapa sale de las primeras partidas y cambiará a medida que los grupos descubran más.
+
 ## Los jefes y la puerta
 
 | Parte | Jefes |
 |---|---|
-| **Abierta** | Chillhowl, Khalith the Dreadspinner, Amethrax, Ravus y Darlissa, Elder Tangleclaw |
+| **Abierta** | Chillhowl, Khalith the Dreadspinner (con Broodweaver Arrax), Amethrax, Ravus y Darlissa, Elder Tangleclaw |
 | **Puerta cerrada** | Se abre con el Brooch of the Wardens |
 | **Tras la puerta** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
 El orden aún no está confirmado. Cada uno de los cinco primeros jefes suelta un fragmento del Brooch of the Wardens. Solo los jugadores con suficiente reputación con The Watchers pueden forjarlo. El <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> da acceso a Vord'anaar Prison, la parte con los tres últimos jefes. Cuánta reputación pide, y dónde se forja, aún no se sabe.
 
 El lead encounter designer Michael Nuthals espera que la puerta siga cerrada «probablemente más de una semana», dijo en [el episodio 9 del pódcast](/es/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder añadió que los jugadores pueden acelerarlo, sin decir cómo. Tras la puerta, los combates son más duros.
+
+Las bandas abrieron más difíciles de lo previsto, y Blizzard reaccionó en un día. Desde las correcciones del 10 de diciembre cada enemigo de la banda hace un 25% menos de daño cuerpo a cuerpo. Chillhowl, Elder Tangleclaw y el Well of Sorrow tienen un 20% menos de salud, Khalith y Broodweaver Arrax un 10%. Todos los cambios están en [nuestro artículo sobre los nerfs](/es/news/raids-lose-25-percent-melee-damage-in-a-hotfix/). Aggrend de Blizzard ya lo había anunciado en X:
+
+<figure class="wf-embed wf-embed--x" data-wf-x="2131069938228179307">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Aggrend: las bandas eran más difíciles de lo esperado</span>
+      <span class="wf-embed__meta">Cargar la publicación de X.</span>
+    </span>
+  </button>
+</figure>
 
 ![Dos furbolgs ante una puerta redonda de madera en una cueva oscura de las Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 

@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-10
+updated: 2026-12-11
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -23,6 +23,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Warcraft Tavern, Barrow Deeps"
     url: "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+  - name: "Aggrend on X, raid difficulty"
+    url: "https://x.com/AggrendWoW/status/2131069938228179307"
 ---
 The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 years it held Illidan Stormrage; now its passages beneath Mount Hyjal are open. The Watchers, the jailers and marshals of the night elves, guard the tunnels. The raid opened on 9 December, and this guide grows as groups find out more.
 
@@ -45,17 +47,37 @@ The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 yea
 
 The raid has three ways in: on Mount Hyjal at `/way 70.0 62.0`, in Winterspring and through [Blackmaw Hold](/guides/dungeons/blackmaw-hold/), the dungeon in Azshara. Each entrance leads to a different part of the raid, Blizzard said in an interview. The Watchers and their quartermaster stand outside the tunnels in Winterspring. The Winterspring entrance lies at the Ruins of Kel'Theril, just south of Lake Kel'Theril, at `/way 51.0 47.0`. In Blackmaw Hold the portal stands right behind the last boss, Varrox Bleakhoof.
 
+## Layout
+
+![Our map of the Barrow Deeps with the three entrances, the bosses found so far and the reputation door](../../../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-en.jpg)
+
+The raid has three parts, and each entrance drops you into a different one. Mount Hyjal leads into a fungal hollow with bouncy mushrooms; the spider lair of Khalith the Dreadspinner, who fights together with Broodweaver Arrax, lies on its north side. Winterspring opens into the frozen cavern in the middle, with a frozen pool, Chillhowl and, further east among purple crystals, Amethrax. The reputation door stands between Chillhowl and Amethrax, with stone halls behind them to the east.
+
+The portal in Blackmaw Hold leads into root tunnels in the south, where Elder Tangleclaw waits in a side cave to the east. A purple circle in those tunnels has no known use yet, and where Ravus and Darlissa stand is not known. The map comes from the first runs and will change as groups find more.
+
 ## The bosses and the door
 
 | Part | Bosses |
 |---|---|
-| **Open** | Chillhowl, Khalith the Dreadspinner, Amethrax, Ravus and Darlissa, Elder Tangleclaw |
+| **Open** | Chillhowl, Khalith the Dreadspinner (with Broodweaver Arrax), Amethrax, Ravus and Darlissa, Elder Tangleclaw |
 | **Locked door** | Opens with the Brooch of the Wardens |
 | **Behind the door** | Well of Sorrow, Del'lynar Songwood, Sonya Darkhallow |
 
 The order is not confirmed yet. Each of the first five bosses drops a fragment of the Brooch of the Wardens. Only players with enough reputation with The Watchers can forge it. The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> grants access to Vord'anaar Prison, the part with the last three bosses. How much reputation it needs, and where you forge it, is not known yet.
 
 Lead encounter designer Michael Nuthals expects the door to stay shut for "probably more than a week", he said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder added that players can speed it up, without saying how. Behind the door the fights get harder.
+
+The raids opened harder than planned, and Blizzard reacted within a day. Since the hotfixes of 10 December every enemy in the raid deals 25% less melee damage. Chillhowl, Elder Tangleclaw and the Well of Sorrow have 20% less health, Khalith and Broodweaver Arrax 10%. All changes are in [our post about the nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/). Aggrend of Blizzard had announced it on X:
+
+<figure class="wf-embed wf-embed--x" data-wf-x="2131069938228179307">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Aggrend: the raids were harder than expected</span>
+      <span class="wf-embed__meta">Load the post from X.</span>
+    </span>
+  </button>
+</figure>
 
 ![Two furbolgs in front of a round wooden door in a dark cave of the Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 

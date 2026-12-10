@@ -30,6 +30,12 @@ The Watchers sind die Kerkermeister und Marshals der Nachtelfen, die die Barrow 
 - Die Rüstmeisterin ist <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, am Eingang in Winterspring bei `/way 52.8 40.4`.
 - Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> öffnet Vord'anaar Prison, den Teil des Raids mit den letzten drei Bossen. Jeder der ersten fünf Bosse droppt ein Fragment, und du schmiedest sie mit genug Ruf. Wie viel, ist noch nicht bekannt.
 
+## Wo du sie findest
+
+Die Rüstmeisterin Nelanna Keeneye steht vor dem Eingang in Winterspring, der direkt in die Eishöhle des Schlachtzugs führt. Dort steht auch die Rufetür, zwischen Chillhowl und Amethrax. Die ganze Karte steht in unserem [Guide zu den Barrow Deeps](/de/guides/raids/barrow-deeps/).
+
+![Unsere Karte der Barrow Deeps mit den drei Eingängen, den bisher gefundenen Bossen und der Rufetür](../../../assets/posts/2026-12-10-wow-forever-barrow-deeps-map-de.jpg)
+
 ## Rufstufen
 
 | Stufe | Nötig | Gesamt ab Neutral |
