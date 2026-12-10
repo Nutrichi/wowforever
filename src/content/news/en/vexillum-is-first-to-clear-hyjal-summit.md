@@ -1,7 +1,7 @@
 ---
 title: "Vexillum is first to clear Hyjal Summit"
 description: "The Horde guild Vexillum from the European PvP ruleset is the first to clear Hyjal Summit in WoW Forever. Numen and Progress were ahead for much of the night and stopped at 12 of 13."
-date: 2026-12-10T08:55:00+01:00
+date: 2026-12-10T08:48:00+01:00
 category: forever
 lang: en
 image: ../../../assets/posts/2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg

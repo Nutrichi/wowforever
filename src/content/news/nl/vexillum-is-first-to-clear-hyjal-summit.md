@@ -1,7 +1,7 @@
 ---
 title: "Vexillum ruimt Hyjal Summit als eerste op"
 description: "De Horde-guild Vexillum van de Europese PvP-ruleset is de eerste die Hyjal Summit uitspeelt in WoW Forever. Numen en Progress leidden een groot deel van de nacht en bleven op 12 van 13."
-date: 2026-12-10T08:55:00+01:00
+date: 2026-12-10T08:48:00+01:00
 category: forever
 lang: nl
 manual: true

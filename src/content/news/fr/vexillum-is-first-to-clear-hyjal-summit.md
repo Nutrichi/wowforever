@@ -1,7 +1,7 @@
 ---
 title: "Vexillum termine Hyjal Summit en premier"
 description: "La guilde Horde Vexillum, du ruleset PvP européen, est la première à terminer Hyjal Summit dans WoW Forever. Numen et Progress ont mené une grande partie de la nuit et se sont arrêtées à 12 sur 13."
-date: 2026-12-10T08:55:00+01:00
+date: 2026-12-10T08:48:00+01:00
 category: forever
 lang: fr
 manual: true

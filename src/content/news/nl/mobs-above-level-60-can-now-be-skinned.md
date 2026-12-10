@@ -1,7 +1,7 @@
 ---
 title: "Mobs boven level 60 kun je nu skinnen"
 description: "Een hotfix laat spelers wezens boven level 60 skinnen in WoW Forever. The Beast in Upper Blackrock Spire geeft weer zijn Pristine Hide, en Onyxia haar Scale met 315 skill."
-date: 2026-12-10T08:50:00+01:00
+date: 2026-12-10T08:47:00+01:00
 category: forever
 lang: nl
 manual: true

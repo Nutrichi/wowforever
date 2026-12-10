@@ -1,7 +1,7 @@
 ---
 title: "Ora si scuoiano i mostri sopra il livello 60"
 description: "Un hotfix permette di scuoiare le creature sopra il livello 60 in WoW Forever. The Beast di Upper Blackrock Spire torna a dare la sua Pristine Hide, e Onyxia la sua Scale con 315 di abilità."
-date: 2026-12-10T08:50:00+01:00
+date: 2026-12-10T08:47:00+01:00
 category: forever
 lang: it
 manual: true

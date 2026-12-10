@@ -1,7 +1,7 @@
 ---
 title: "Vexillum completa per prima Hyjal Summit"
 description: "La gilda dell'Orda Vexillum, del ruleset PvP europeo, è la prima a completare Hyjal Summit in WoW Forever. Numen e Progress hanno guidato per gran parte della notte e si sono fermate a 12 su 13."
-date: 2026-12-10T08:55:00+01:00
+date: 2026-12-10T08:48:00+01:00
 category: forever
 lang: it
 manual: true

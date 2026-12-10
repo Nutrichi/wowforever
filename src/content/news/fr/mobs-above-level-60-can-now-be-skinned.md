@@ -1,7 +1,7 @@
 ---
 title: "Les monstres au-dessus du niveau 60 se dépècent"
 description: "Un hotfix permet de dépecer les créatures au-dessus du niveau 60 dans WoW Forever. The Beast d'Upper Blackrock Spire redonne sa Pristine Hide, et Onyxia sa Scale avec 315 en compétence."
-date: 2026-12-10T08:50:00+01:00
+date: 2026-12-10T08:47:00+01:00
 category: forever
 lang: fr
 manual: true

@@ -1,7 +1,7 @@
 ---
 title: "Mobs über Level 60 lassen sich jetzt kürschnern"
 description: "Ein Hotfix lässt Spieler Kreaturen über Level 60 in WoW Forever kürschnern. The Beast in Upper Blackrock Spire gibt wieder seine Pristine Hide, Onyxia ihre Scale mit 315 Skill."
-date: 2026-12-10T08:50:00+01:00
+date: 2026-12-10T08:47:00+01:00
 category: forever
 lang: de
 manual: true

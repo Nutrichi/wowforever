@@ -1,7 +1,7 @@
 ---
 title: "Ya se pueden desollar monstruos de más de nivel 60"
 description: "Un hotfix permite desollar criaturas de más de nivel 60 en WoW Forever. The Beast de Upper Blackrock Spire vuelve a dar su Pristine Hide, y Onyxia su Scale con 315 de habilidad."
-date: 2026-12-10T08:50:00+01:00
+date: 2026-12-10T08:47:00+01:00
 category: forever
 lang: es
 manual: true

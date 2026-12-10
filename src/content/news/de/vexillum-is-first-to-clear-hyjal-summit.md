@@ -1,7 +1,7 @@
 ---
 title: "Vexillum schafft Hyjal Summit als Erste"
 description: "Die Horde-Gilde Vexillum aus dem europäischen PvP-Regelwerk spielt Hyjal Summit in WoW Forever als Erste durch. Numen und Progress lagen lange vorn und blieben bei 12 von 13 stehen."
-date: 2026-12-10T08:55:00+01:00
+date: 2026-12-10T08:48:00+01:00
 category: forever
 lang: de
 manual: true

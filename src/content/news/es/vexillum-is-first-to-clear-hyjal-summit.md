@@ -1,7 +1,7 @@
 ---
 title: "Vexillum es el primero en completar Hyjal Summit"
 description: "La hermandad de la Horda Vexillum, del ruleset PvP europeo, es la primera en completar Hyjal Summit en WoW Forever. Numen y Progress lideraron gran parte de la noche y se quedaron en 12 de 13."
-date: 2026-12-10T08:55:00+01:00
+date: 2026-12-10T08:48:00+01:00
 category: forever
 lang: es
 manual: true

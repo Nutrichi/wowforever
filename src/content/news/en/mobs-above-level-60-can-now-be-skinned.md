@@ -1,7 +1,7 @@
 ---
 title: "Mobs above level 60 can now be skinned"
 description: "A hotfix lets players skin creatures above level 60 in WoW Forever. The Beast in Upper Blackrock Spire drops its Pristine Hide again, and Onyxia her Scale with 315 skill."
-date: 2026-12-10T08:50:00+01:00
+date: 2026-12-10T08:47:00+01:00
 category: forever
 lang: en
 image: ../../../assets/posts/2026-12-03-wow-forever-onyxia-lair.jpg
