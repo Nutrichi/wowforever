@@ -45,5 +45,6 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 ## Más mascotas en Zephras Isle
 
 - [Musical Gustjumper](/es/guides/pets/musical-gustjumper/)
+- [Shen'dorei Wisp](/es/guides/pets/shendorei-wisp/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

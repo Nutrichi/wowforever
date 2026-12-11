@@ -46,6 +46,7 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 - [Frosty Lashling](/it/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/it/guides/pets/mechanical-chicken/)
 - [Poley](/it/guides/pets/poley/)
+- [Shen'dorei Wisp](/it/guides/pets/shendorei-wisp/)
 - [Sprite Darter Hatchling](/it/guides/pets/sprite-darter-hatchling/)
 - [Terky](/it/guides/pets/terky/)
 - [Weevil K. Neevil](/it/guides/pets/weevil-k-neevil/)

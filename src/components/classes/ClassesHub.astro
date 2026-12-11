@@ -72,13 +72,15 @@ for (const entry of CLASSES) {
   for (const pair of entry[1]) {
     const s = pair[0];
     const guideKey = s === 'feral-tank' ? 'classes/' + c + '/feral' : 'classes/' + c + '/' + s;
-    const list = lists.find((l) => l.class === c && l.spec === s);
+    // Phase 1 first (11 December 2026); without a Phase 1 list the button keeps pointing at the pre-raid list.
+    const list = lists.find((l) => l.class === c && l.spec === s && l.phase === 'p1')
+      ?? lists.find((l) => l.class === c && l.spec === s);
     // Every spec gets both buttons; a page without content yet says "Coming soon" (Nutri, 18 November 2026).
     specs.push({
       name: specLabel(s),
       role: roleLabel(roleKey(pair[1]), locale),
       guide: href(guideKey),
-      bis: localizePath('bis/forever/preraid/' + c + '-' + s, locale) + '/',
+      bis: localizePath('bis/forever/' + (list?.phase ?? 'preraid') + '/' + c + '-' + s, locale) + '/',
       bisSoon: !list,
     });
   }

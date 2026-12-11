@@ -91,7 +91,7 @@ Il primo boss del sentiero sud è una sacerdotessa elfa della notte con 1,6 mili
 
 ## Taldramir, the Whispering Wood
 
-Il primo leggendario di Forever è un bastone per guaritori, legato a Hyjal Summit. Blizzard vuole che la gilda o il gruppo d’incursione lo costruisca insieme, così che sembri il leggendario di tutto il gruppo. Statistiche, classi e inizio della missione non sono ancora noti. Di più nella [nostra notizia su Taldramir](/it/news/taldramir-is-a-legendary-staff-for-healers/).
+Il primo leggendario di Forever è un bastone per guaritori, legato a Hyjal Summit. Blizzard vuole che la gilda o il gruppo d’incursione lo costruisca insieme, così che sembri il leggendario di tutto il gruppo. Dal 10 dicembre le statistiche sono note: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> è un bastone a due mani di livello oggetto 65 per Priest, Shaman e Druid, con 38 Intellect, 15 Spirit e fino a 176 di cure. Le sue magie di cura possono mettere sul bersaglio un fuoco fatuo che cura 720 in 18 secondi, e il resto subito sotto il 20% di salute ([il nostro articolo](/it/news/taldramir-heals-with-a-wisp-and-176-healing/)). Dove inizia la missione non si sa ancora. Di più nella [nostra notizia su Taldramir](/it/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Bottino
 

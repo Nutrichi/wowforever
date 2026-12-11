@@ -49,5 +49,6 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 ## Autres mascottes à Zephras Isle
 
 - [Shadowgale Squirrel](/fr/guides/pets/shadowgale-squirrel/)
+- [Shen'dorei Wisp](/fr/guides/pets/shendorei-wisp/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

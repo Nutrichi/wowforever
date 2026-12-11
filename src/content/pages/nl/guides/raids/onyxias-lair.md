@@ -5,6 +5,8 @@ description: "Onyxia's Lair in WoW Forever: waar de raid ligt, de volledige attu
 short: "Onyxia's Lair"
 updated: 2026-12-10
 lang: nl
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 manual: true
 faq:
   - q: "Wanneer opent Onyxia's Lair in WoW Forever?"

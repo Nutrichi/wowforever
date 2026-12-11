@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18472,
+      "id": 18470,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -35732,6 +35732,174 @@
       "kind": "item",
       "id": 227021,
       "icon": "inv_helmet_04",
+      "quality": 4
+    },
+    "Grovekeeper Cover": {
+      "kind": "item",
+      "id": 280977,
+      "icon": "inv_helm_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Pauldrons": {
+      "kind": "item",
+      "id": 280976,
+      "icon": "inv_shoulder_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Shoulders of the First Priestess": {
+      "kind": "item",
+      "id": 279487,
+      "icon": "inv_shoulder_02",
+      "quality": 4
+    },
+    "Sunken Spaulders": {
+      "kind": "item",
+      "id": 278442,
+      "icon": "inv_shoulder_01",
+      "quality": 4
+    },
+    "Shroud of Vitality": {
+      "kind": "item",
+      "id": 278317,
+      "icon": "inv_cape_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Chestguard": {
+      "kind": "item",
+      "id": 280974,
+      "icon": "inv_robe_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Robe of Unseen Whispers": {
+      "kind": "item",
+      "id": 278420,
+      "icon": "inv_chest_cloth_39",
+      "quality": 4
+    },
+    "Shackles of Lost Sisters": {
+      "kind": "item",
+      "id": 278505,
+      "icon": "inv_bracer_11",
+      "quality": 4
+    },
+    "Specterskin Bracers": {
+      "kind": "item",
+      "id": 278434,
+      "icon": "inv_bracer_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Handguards": {
+      "kind": "item",
+      "id": 280965,
+      "icon": "inv_glove_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Hands of the Ancestors": {
+      "kind": "item",
+      "id": 278947,
+      "icon": "inv_gauntlets_07",
+      "quality": 4
+    },
+    "Last Seer's Handwraps": {
+      "kind": "item",
+      "id": 278508,
+      "icon": "inv_gauntlets_23",
+      "quality": 4
+    },
+    "Belt of Restorative Gales": {
+      "kind": "item",
+      "id": 278272,
+      "icon": "inv_belt_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Stagspeaker Sash": {
+      "kind": "item",
+      "id": 279491,
+      "icon": "inv_belt_10",
+      "quality": 4
+    },
+    "Grovekeeper Legguards": {
+      "kind": "item",
+      "id": 280971,
+      "icon": "inv_pant_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Chaps of Faded Reverie": {
+      "kind": "item",
+      "id": 278408,
+      "icon": "inv_pants_cloth_06",
+      "quality": 4
+    },
+    "Lucid Slumber Leggings": {
+      "kind": "item",
+      "id": 278448,
+      "icon": "inv_pants_cloth_02",
+      "quality": 4
+    },
+    "Footpads of the Sisterhood": {
+      "kind": "item",
+      "id": 278522,
+      "icon": "inv_boots_08",
+      "quality": 4
+    },
+    "Blackthorne Boots": {
+      "kind": "item",
+      "id": 278501,
+      "icon": "inv_boots_cloth_11",
+      "quality": 4
+    },
+    "Astraea's Promise": {
+      "kind": "item",
+      "id": 278498,
+      "icon": "inv_jewelry_ring_31",
+      "quality": 4
+    },
+    "Votive Ring": {
+      "kind": "item",
+      "id": 278519,
+      "icon": "inv_jewelry_ring_56",
+      "quality": 4
+    },
+    "Watcher's Signet of Resolve": {
+      "kind": "item",
+      "id": 275979,
+      "icon": "inv_jewelry_ring_11",
+      "quality": 4
+    },
+    "Fang of the Forlorn": {
+      "kind": "item",
+      "id": 278223,
+      "icon": "inv_weapon_shortblade_54",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Warhammer": {
+      "kind": "item",
+      "id": 272857,
+      "icon": "inv_hammer_02",
+      "quality": 4
+    },
+    "Matron's Call": {
+      "kind": "item",
+      "id": 278551,
+      "icon": "inv_mace_08",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Tome of Restoration": {
+      "kind": "item",
+      "id": 278157,
+      "icon": "inv_misc_book_13",
+      "quality": 4
+    },
+    "Gallowsbough": {
+      "kind": "item",
+      "id": 278664,
+      "icon": "inv_staff_2h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Idol of Swiftness": {
+      "kind": "item",
+      "id": 279250,
+      "icon": "ability_druid_nourish",
       "quality": 4
     }
   }

@@ -52,8 +52,8 @@ const roles = ['all', 'tank', 'healer', 'dps'] as const;
   <div class="wf-bishead__main">
     <h1 class="wf-bishead__title">{t('hubTitle', { era: info.name })}</h1>
   </div>
-  {/* No live pill for Forever: there is only the pre-raid phase (Nutri, 18 November 2026). */}
-  {live && era !== 'forever' && (
+  {/* Forever: since 11 December 2026 also a live pill, Phase 1 is open (Nutri). */}
+  {live && (
     <span class="wf-bishead__live"><span class="wf-bishead__dot" aria-hidden="true"></span>{t('live', { phase: phaseLabel(live, locale) })}</span>
   )}
 </header>

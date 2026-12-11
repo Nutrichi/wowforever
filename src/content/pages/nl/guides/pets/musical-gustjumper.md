@@ -49,5 +49,6 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 ## Meer pets in Zephras Isle
 
 - [Shadowgale Squirrel](/nl/guides/pets/shadowgale-squirrel/)
+- [Shen'dorei Wisp](/nl/guides/pets/shendorei-wisp/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

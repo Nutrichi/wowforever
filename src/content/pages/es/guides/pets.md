@@ -8,7 +8,7 @@ lang: es
 manual: true
 faq:
   - q: "¿Cuántas mascotas hay en WoW Forever?"
-    a: "Los archivos del juego contienen 97 mascotas de compañía: 39 nuevas y 58 de Classic."
+    a: "Los archivos del juego contienen 98 mascotas de compañía: 40 nuevas y 58 de Classic."
   - q: "¿Son las mascotas de toda la cuenta en WoW Forever?"
     a: "Los datos del juego marcan cada mascota como de toda la cuenta, y el objeto enseña la mascota en lugar de invocarla desde las bolsas. Blizzard no ha confirmado lo de la cuenta."
   - q: "¿Qué mascotas son nuevas en WoW Forever?"
@@ -17,7 +17,7 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"
 ---
-World of Warcraft: Forever tiene 97 mascotas de compañía en sus archivos: 39 nuevas y 58 de Classic. Esta guía las recoge todas con su origen, y cada mascota tiene su propia página con el objeto, el origen y lo que cambió.
+World of Warcraft: Forever tiene 98 mascotas de compañía en sus archivos: 40 nuevas y 58 de Classic. Esta guía las recoge todas con su origen, y cada mascota tiene su propia página con el objeto, el origen y lo que cambió.
 
 En WoW Forever una mascota se aprende: el objeto la enseña y se convierte en un hechizo, así que ya no ocupa sitio en las bolsas. Invocarla es instantáneo, con un tiempo de reutilización de 1,5 segundos.
 
@@ -56,6 +56,7 @@ La lista sale de los archivos del juego y de la base de objetos de WoW Forever. 
 | [Prairie Wolf Pup](/es/guides/pets/prairie-wolf-pup/ "wh:item=277508:q1:inv_box_petcarrier_01") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268745">Mayhoa Skyhoof</a>, 63 de plata y 15 de cobre | Orgrimmar |
 | [Red Ground Squirrel](/es/guides/pets/red-ground-squirrel/ "wh:item=280795:q1:ability_hunter_beastcall") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a>, 52 de plata y 63 de cobre | Thunder Bluff |
 | [Shadowgale Squirrel](/es/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 de plata y 63 de cobre | Zephras Isle |
+| [Shen'dorei Wisp](/es/guides/pets/shendorei-wisp/ "wh:item=282291:q1:spell_frost_wisp") | Misión: El secreto de la Dawn Waker | Zephras Isle |
 | [Sinister Squashling](/es/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Aún no se sabe |  |
 | [Snowy Wolf Pup](/es/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Aún no se sabe |  |
 | [Spawn of Grubthor](/es/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Botín: Grubthor | Silithus |

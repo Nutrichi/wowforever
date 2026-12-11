@@ -91,7 +91,7 @@ El primer jefe del camino sur es una sacerdotisa elfa de la noche con 1,6 millon
 
 ## Taldramir, the Whispering Wood
 
-El primer legendario de Forever es un bastón para sanadores, ligado a Hyjal Summit. Blizzard quiere que la hermandad o el grupo de banda lo construya en conjunto, para que se sienta como un legendario de todo el grupo. Las estadísticas, las clases y el inicio de la misión aún no se conocen. Más en [nuestra noticia sobre Taldramir](/es/news/taldramir-is-a-legendary-staff-for-healers/).
+El primer legendario de Forever es un bastón para sanadores, ligado a Hyjal Summit. Blizzard quiere que la hermandad o el grupo de banda lo construya en conjunto, para que se sienta como un legendario de todo el grupo. Desde el 10 de diciembre se conocen las estadísticas: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> es un bastón a dos manos de nivel de objeto 65 para Priests, Shamans y Druids, con 38 de Intellect, 15 de Spirit y hasta 176 de sanación. Sus hechizos de sanación pueden poner en el objetivo un fuego fatuo que sana 720 en 18 segundos, y el resto de golpe por debajo del 20% de salud ([nuestro artículo](/es/news/taldramir-heals-with-a-wisp-and-176-healing/)). Aún no se sabe dónde empieza la misión. Más en [nuestra noticia sobre Taldramir](/es/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Botín
 

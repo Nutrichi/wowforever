@@ -46,6 +46,7 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 - [Frosty Lashling](/es/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/es/guides/pets/mechanical-chicken/)
 - [Poley](/es/guides/pets/poley/)
+- [Shen'dorei Wisp](/es/guides/pets/shendorei-wisp/)
 - [Sprite Darter Hatchling](/es/guides/pets/sprite-darter-hatchling/)
 - [Terky](/es/guides/pets/terky/)
 - [Weevil K. Neevil](/es/guides/pets/weevil-k-neevil/)

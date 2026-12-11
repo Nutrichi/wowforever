@@ -1,0 +1,319 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "druid",
+ "spec": "restoration",
+ "role": "Healer",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-10",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Grovekeeper Cover",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Living Crown",
+     "source": "Crafted"
+    },
+    {
+     "name": "Feralheart Headdress",
+     "source": "T0.5 Questline"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Animated Chain Necklace",
+     "source": "Ramstein the Gorger (Stratholme Undead)"
+    },
+    {
+     "name": "Heart of the Fiend",
+     "source": "Kirtonos the Herald (Scholomance)"
+    },
+    {
+     "name": "Jeweled Amulet of Cainwyn",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Grovekeeper Pauldrons",
+     "source": "Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Shoulders of the First Priestess",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Sunken Spaulders",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Shroud of Vitality",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Hide of the Wild",
+     "source": "Crafted"
+    },
+    {
+     "name": "Archivist Cape",
+     "source": "Archivist Galford (Stratholme Live)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Grovekeeper Chestguard",
+     "source": "The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Embrace of the Wind Serpent",
+     "source": "Shade of Hakkar (The Temple of Atal'Hakkar)"
+    },
+    {
+     "name": "Robe of Unseen Whispers",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Shackles of Lost Sisters",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Specterskin Bracers",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    },
+    {
+     "name": "Feralheart Bindings",
+     "source": "T0.5 Questline"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Grovekeeper Handguards",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Hands of the Ancestors",
+     "source": "Elder Tangleclaw (The Barrow Deeps)"
+    },
+    {
+     "name": "Last Seer's Handwraps",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of Restorative Gales",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Stagspeaker Sash",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    },
+    {
+     "name": "Sash of Mercy",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Grovekeeper Legguards",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Chaps of Faded Reverie",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Lucid Slumber Leggings",
+     "source": "Source not listed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Footpads of the Sisterhood",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Feralheart Sandals",
+     "source": "T0.5 Questline"
+    },
+    {
+     "name": "Blackthorne Boots",
+     "source": "Source not listed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Astraea's Promise",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    },
+    {
+     "name": "Watcher's Signet of Resolve",
+     "source": "The Watchers"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    },
+    {
+     "name": "Watcher's Signet of Resolve",
+     "source": "The Watchers"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest The Emerald Dream..."
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest The Emerald Dream..."
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Fang of the Forlorn",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Premier Grand Marshal's Warhammer",
+     "source": "Rank 14 PvP Vendor"
+    },
+    {
+     "name": "Matron's Call",
+     "source": "Onyxia (Onyxia's Lair)"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Premier Grand Marshal's Tome of Restoration",
+     "source": "Rank 14 PvP Vendor"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
+    },
+    {
+     "name": "Penelope's Rose",
+     "source": "Reward from the quest Kirtonos the Herald"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Gallowsbough",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Glowing Brightwood Staff",
+     "source": "World drop"
+    },
+    {
+     "name": "Hammer of the Grand Crusader",
+     "source": "Grand Crusader Dathrohan (Stratholme Live)"
+    }
+   ]
+  },
+  {
+   "slot": "Idol",
+   "items": [
+    {
+     "name": "Idol of Swiftness",
+     "source": "Crafted"
+    },
+    {
+     "name": "Idol of Synthesis",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Mystic Mushroom",
+     "source": "Crafted with Enchanting"
+    }
+   ]
+  }
+ ]
+}

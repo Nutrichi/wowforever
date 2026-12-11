@@ -7,7 +7,7 @@ updated: 2026-09-30
 lang: en
 faq:
   - q: "How many pets are in WoW Forever?"
-    a: "97 companion pets are in the game files: 39 new ones and 58 from Classic."
+    a: "98 companion pets are in the game files: 40 new ones and 58 from Classic."
   - q: "Are pets account-wide in WoW Forever?"
     a: "The game data marks every pet as account-wide, and the item teaches the pet instead of summoning it from your bags. Blizzard has not confirmed the account-wide part itself."
   - q: "Which pets are new in WoW Forever?"
@@ -16,7 +16,7 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"
 ---
-World of Warcraft: Forever has 97 companion pets in its files: 39 new ones and 58 from Classic. This guide lists all of them with where they come from, and every pet has a page of its own with the item, the source and what changed.
+World of Warcraft: Forever has 98 companion pets in its files: 40 new ones and 58 from Classic. This guide lists all of them with where they come from, and every pet has a page of its own with the item, the source and what changed.
 
 In WoW Forever you learn a pet: the item teaches it and the pet becomes a spell, so it no longer takes a spot in your bags. Summoning is instant, with a cooldown of 1.5 seconds.
 
@@ -55,6 +55,7 @@ The list comes from the game files and the item database of WoW Forever. For pet
 | [Prairie Wolf Pup](/guides/pets/prairie-wolf-pup/ "wh:item=277508:q1:inv_box_petcarrier_01") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268745">Mayhoa Skyhoof</a>, 63 silver 15 copper | Orgrimmar |
 | [Red Ground Squirrel](/guides/pets/red-ground-squirrel/ "wh:item=280795:q1:ability_hunter_beastcall") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a>, 52 silver 63 copper | Thunder Bluff |
 | [Shadowgale Squirrel](/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 silver 63 copper | Zephras Isle |
+| [Shen'dorei Wisp](/guides/pets/shendorei-wisp/ "wh:item=282291:q1:spell_frost_wisp") | Quest: The Dawn Waker secret | Zephras Isle |
 | [Sinister Squashling](/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Not known yet |  |
 | [Snowy Wolf Pup](/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Not known yet |  |
 | [Spawn of Grubthor](/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Drop: Grubthor | Silithus |

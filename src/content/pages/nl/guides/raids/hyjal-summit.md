@@ -91,7 +91,7 @@ De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoe
 
 ## Taldramir, the Whispering Wood
 
-De eerste legendary van Forever is een staf voor healers, en hij hoort bij Hyjal Summit. Blizzard wil dat de guild of de raidgroep hem samen bouwt, zodat het voelt als een legendary van de hele groep. Stats, classes en het begin van de quest zijn nog niet bekend. Meer in [onze post over Taldramir](/nl/news/taldramir-is-a-legendary-staff-for-healers/).
+De eerste legendary van Forever is een staf voor healers, en hij hoort bij Hyjal Summit. Blizzard wil dat de guild of de raidgroep hem samen bouwt, zodat het voelt als een legendary van de hele groep. Sinds 10 december zijn de stats bekend: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> is een tweehandige staf van item level 65 voor Priests, Shamans en Druids, met 38 Intellect, 15 Spirit en tot 176 healing. De healspells kunnen een wisp op het doelwit zetten die 720 healt over 18 seconden, en de rest in één keer onder 20% health ([onze post](/nl/news/taldramir-heals-with-a-wisp-and-176-healing/)). Waar de quest begint, is nog niet bekend. Meer in [onze post over Taldramir](/nl/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Loot
 

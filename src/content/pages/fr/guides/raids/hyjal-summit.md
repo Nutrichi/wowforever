@@ -91,7 +91,7 @@ Le premier boss du chemin sud est une prêtresse elfe de la nuit avec 1,6 millio
 
 ## Taldramir, the Whispering Wood
 
-Le premier légendaire de Forever est un bâton pour les soigneurs, lié à Hyjal Summit. Blizzard veut que la guilde ou le groupe de raid le construise ensemble, pour qu’il ressemble au légendaire de tout le groupe. Les stats, les classes et le début de la quête ne sont pas encore connus. Plus d’infos dans [notre article sur Taldramir](/fr/news/taldramir-is-a-legendary-staff-for-healers/).
+Le premier légendaire de Forever est un bâton pour les soigneurs, lié à Hyjal Summit. Blizzard veut que la guilde ou le groupe de raid le construise ensemble, pour qu’il ressemble au légendaire de tout le groupe. Depuis le 10 décembre, les stats sont connues : <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> est un bâton à deux mains de niveau d'objet 65 pour les Priests, Shamans et Druids, avec 38 Intellect, 15 Spirit et jusqu'à 176 de soins. Ses sorts de soin peuvent poser sur la cible un feu follet qui soigne 720 en 18 secondes, et le reste d'un coup sous 20 % de vie ([notre article](/fr/news/taldramir-heals-with-a-wisp-and-176-healing/)). On ne sait pas encore où commence la quête. Plus d’infos dans [notre article sur Taldramir](/fr/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Butin
 

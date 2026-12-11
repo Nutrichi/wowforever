@@ -46,6 +46,7 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 - [Excitable Slime](/es/guides/pets/excitable-slime/)
 - [Mechanical Chicken](/es/guides/pets/mechanical-chicken/)
 - [Poley](/es/guides/pets/poley/)
+- [Shen'dorei Wisp](/es/guides/pets/shendorei-wisp/)
 - [Spirit of Summer](/es/guides/pets/spirit-of-summer/)
 - [Sprite Darter Hatchling](/es/guides/pets/sprite-darter-hatchling/)
 - [Terky](/es/guides/pets/terky/)

@@ -166,9 +166,13 @@ export function siblingSpecs(list: BisList): BisList[] {
  * (Nutri, 18 November 2026: "the pages should be already there"), without index, until
  * the daily check from Wowhead brings a list and the JSON file replaces it.
  */
-export function soonSpecs(): Array<{ class: string; spec: string; slug: string }> {
-  const have = new Set(listsForEra('forever').map((list) => list.slug));
-  return foreverSpecs
-    .map(([cls, spec]) => ({ class: cls, spec, slug: `${cls}-${spec}` }))
-    .filter((entry) => !have.has(entry.slug));
+export function soonSpecs(): Array<{ class: string; spec: string; slug: string; phase: string }> {
+  // Per fase (sinds 11 december 2026 ook Phase 1): elke spec zonder lijst in die fase krijgt een
+  // "Coming soon"-pagina op zijn eigen adres, /bis/forever/p1/<class>-<spec>/.
+  return phaseIds.forever.flatMap((phase) => {
+    const have = new Set(listsForEra('forever').filter((list) => list.phase === phase).map((list) => list.slug));
+    return foreverSpecs
+      .map(([cls, spec]) => ({ class: cls, spec, slug: `${cls}-${spec}`, phase }))
+      .filter((entry) => !have.has(entry.slug));
+  });
 }

@@ -44,5 +44,6 @@ The game data marks the pet as account-wide: learned once, it would be there for
 ## More pets in Zephras Isle
 
 - [Musical Gustjumper](/guides/pets/musical-gustjumper/)
+- [Shen'dorei Wisp](/guides/pets/shendorei-wisp/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

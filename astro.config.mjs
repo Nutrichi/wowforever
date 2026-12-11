@@ -122,24 +122,19 @@ export default defineConfig({
     /*
      * De drie fasen van de Forever-roadmap hadden tot 19 oktober 2026 een eigen
      * pagina onder BIS, zonder lijsten. Wat er per fase opengaat staat nu op
-     * /forever/, de algemene pagina over WoW Forever (Nutri).
+     * /forever/, de algemene pagina over WoW Forever (Nutri). Phase 1 heeft sinds
+     * 11 december 2026 weer een echte BiS-pagina, dus die redirect is weg.
      */
-    '/bis/forever/p1': '/forever/',
     '/bis/forever/p2': '/forever/',
     '/bis/forever/p3': '/forever/',
-    '/nl/bis/forever/p1': '/nl/forever/',
     '/nl/bis/forever/p2': '/nl/forever/',
     '/nl/bis/forever/p3': '/nl/forever/',
-    '/fr/bis/forever/p1': '/fr/forever/',
     '/fr/bis/forever/p2': '/fr/forever/',
     '/fr/bis/forever/p3': '/fr/forever/',
-    '/es/bis/forever/p1': '/es/forever/',
     '/es/bis/forever/p2': '/es/forever/',
     '/es/bis/forever/p3': '/es/forever/',
-    '/it/bis/forever/p1': '/it/forever/',
     '/it/bis/forever/p2': '/it/forever/',
     '/it/bis/forever/p3': '/it/forever/',
-    '/de/bis/forever/p1': '/de/forever/',
     '/de/bis/forever/p2': '/de/forever/',
     '/de/bis/forever/p3': '/de/forever/',
 

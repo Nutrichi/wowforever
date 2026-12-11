@@ -46,6 +46,7 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 - [Frosty Lashling](/fr/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/fr/guides/pets/mechanical-chicken/)
 - [Poley](/fr/guides/pets/poley/)
+- [Shen'dorei Wisp](/fr/guides/pets/shendorei-wisp/)
 - [Sprite Darter Hatchling](/fr/guides/pets/sprite-darter-hatchling/)
 - [Terky](/fr/guides/pets/terky/)
 - [Weevil K. Neevil](/fr/guides/pets/weevil-k-neevil/)

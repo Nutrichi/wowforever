@@ -49,5 +49,6 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 ## Altre mascotte a Zephras Isle
 
 - [Shadowgale Squirrel](/it/guides/pets/shadowgale-squirrel/)
+- [Shen'dorei Wisp](/it/guides/pets/shendorei-wisp/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

@@ -8,7 +8,7 @@ lang: it
 manual: true
 faq:
   - q: "Quante mascotte ci sono in WoW Forever?"
-    a: "I file di gioco contengono 97 mascotte da compagnia: 39 nuove e 58 da Classic."
+    a: "I file di gioco contengono 98 mascotte da compagnia: 40 nuove e 58 da Classic."
   - q: "Le mascotte valgono per tutto l'account in WoW Forever?"
     a: "I dati del gioco segnano ogni mascotte come valida per tutto l'account, e l'oggetto insegna la mascotte invece di evocarla dalle borse. Blizzard non ha confermato la parte sull'account."
   - q: "Quali mascotte sono nuove in WoW Forever?"
@@ -17,7 +17,7 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"
 ---
-World of Warcraft: Forever ha 97 mascotte da compagnia nei suoi file: 39 nuove e 58 da Classic. Questa guida le elenca tutte con la loro provenienza, e ogni mascotte ha una pagina propria con l'oggetto, la fonte e cosa è cambiato.
+World of Warcraft: Forever ha 98 mascotte da compagnia nei suoi file: 40 nuove e 58 da Classic. Questa guida le elenca tutte con la loro provenienza, e ogni mascotte ha una pagina propria con l'oggetto, la fonte e cosa è cambiato.
 
 In WoW Forever una mascotte si impara: l'oggetto la insegna e diventa un incantesimo, quindi non occupa più spazio nelle borse. Evocarla è istantaneo, con un tempo di recupero di 1,5 secondi.
 
@@ -56,6 +56,7 @@ La lista viene dai file di gioco e dal database degli oggetti di WoW Forever. Pe
 | [Prairie Wolf Pup](/it/guides/pets/prairie-wolf-pup/ "wh:item=277508:q1:inv_box_petcarrier_01") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268745">Mayhoa Skyhoof</a>, 63 d'argento e 15 di rame | Orgrimmar |
 | [Red Ground Squirrel](/it/guides/pets/red-ground-squirrel/ "wh:item=280795:q1:ability_hunter_beastcall") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a>, 52 d'argento e 63 di rame | Thunder Bluff |
 | [Shadowgale Squirrel](/it/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 d'argento e 63 di rame | Zephras Isle |
+| [Shen'dorei Wisp](/it/guides/pets/shendorei-wisp/ "wh:item=282291:q1:spell_frost_wisp") | Missione: Il segreto della Dawn Waker | Zephras Isle |
 | [Sinister Squashling](/it/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Non ancora noto |  |
 | [Snowy Wolf Pup](/it/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Non ancora noto |  |
 | [Spawn of Grubthor](/it/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Bottino: Grubthor | Silithus |

@@ -15,13 +15,13 @@ export function getStaticPaths() {
       params: { lang, era: list.era, phase: list.phase, slug: list.slug },
       props: { list },
     })).concat(soonSpecs().map((soon) => ({
-      params: { lang, era: 'forever', phase: 'preraid', slug: soon.slug },
+      params: { lang, era: 'forever', phase: soon.phase, slug: soon.slug },
       props: { soon },
     })) as never[]));
 }
 
 const locale = Astro.params.lang as Locale;
-const { list, soon } = Astro.props as { list?: BisList; soon?: { class: string; spec: string } };
+const { list, soon } = Astro.props as { list?: BisList; soon?: { class: string; spec: string; phase: string } };
 ---
 
-{list ? <BisDetailPage locale={locale} list={list} /> : <BisSoonPage locale={locale} cls={soon!.class} spec={soon!.spec} />}
+{list ? <BisDetailPage locale={locale} list={list} /> : <BisSoonPage locale={locale} cls={soon!.class} spec={soon!.spec} phase={soon!.phase} />}

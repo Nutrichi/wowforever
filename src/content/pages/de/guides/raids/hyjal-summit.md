@@ -91,7 +91,7 @@ Der erste Boss des Südwegs ist eine Nachtelfenpriesterin mit 1,6 Millionen Gesu
 
 ## Taldramir, the Whispering Wood
 
-Das erste Legendary von Forever ist ein Stab für Heiler und gehört zu Hyjal Summit. Blizzard will, dass die Gilde oder die Raidgruppe ihn gemeinsam baut, damit er sich wie ein Legendary der ganzen Gruppe anfühlt. Werte, Klassen und der Start der Quest sind noch nicht bekannt. Mehr in [unserem Beitrag über Taldramir](/de/news/taldramir-is-a-legendary-staff-for-healers/).
+Das erste Legendary von Forever ist ein Stab für Heiler und gehört zu Hyjal Summit. Blizzard will, dass die Gilde oder die Raidgruppe ihn gemeinsam baut, damit er sich wie ein Legendary der ganzen Gruppe anfühlt. Seit dem 10. Dezember sind die Werte bekannt: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> ist ein Zweihandstab mit Gegenstandsstufe 65 für Priests, Shamans und Druids, mit 38 Intellect, 15 Spirit und bis zu 176 Heilung. Seine Heilzauber können ein Irrlicht auf das Ziel setzen, das 720 über 18 Sekunden heilt und den Rest auf einmal unter 20 % Gesundheit ([unser Beitrag](/de/news/taldramir-heals-with-a-wisp-and-176-healing/)). Wo die Quest beginnt, ist noch nicht bekannt. Mehr in [unserem Beitrag über Taldramir](/de/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Beute
 

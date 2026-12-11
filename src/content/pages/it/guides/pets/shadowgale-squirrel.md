@@ -45,5 +45,6 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 ## Altre mascotte a Zephras Isle
 
 - [Musical Gustjumper](/it/guides/pets/musical-gustjumper/)
+- [Shen'dorei Wisp](/it/guides/pets/shendorei-wisp/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie viele Haustiere gibt es in WoW Forever?"
-    a: "Die Spieldateien enthalten 97 Haustiere: 39 neue und 58 aus Classic."
+    a: "Die Spieldateien enthalten 98 Haustiere: 40 neue und 58 aus Classic."
   - q: "Sind Haustiere in WoW Forever accountweit?"
     a: "Die Spieldaten führen jedes Haustier als accountweit, und der Gegenstand bringt dir das Haustier bei, statt es aus den Taschen herbeizurufen. Blizzard hat den Teil mit dem Account nicht bestätigt."
   - q: "Welche Haustiere sind neu in WoW Forever?"
@@ -17,7 +17,7 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"
 ---
-World of Warcraft: Forever hat 97 Haustiere in seinen Dateien: 39 neue und 58 aus Classic. Dieser Guide listet alle mit ihrer Herkunft auf, und jedes Haustier hat eine eigene Seite mit dem Gegenstand, der Quelle und den Änderungen.
+World of Warcraft: Forever hat 98 Haustiere in seinen Dateien: 40 neue und 58 aus Classic. Dieser Guide listet alle mit ihrer Herkunft auf, und jedes Haustier hat eine eigene Seite mit dem Gegenstand, der Quelle und den Änderungen.
 
 In WoW Forever lernst du ein Haustier: Der Gegenstand bringt es dir bei, und es wird zu einem Zauber, belegt also keinen Platz mehr in den Taschen. Das Herbeirufen ist sofort, mit einer Abklingzeit von 1,5 Sekunden.
 
@@ -56,6 +56,7 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 | [Prairie Wolf Pup](/de/guides/pets/prairie-wolf-pup/ "wh:item=277508:q1:inv_box_petcarrier_01") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268745">Mayhoa Skyhoof</a>, 63 Silber 15 Kupfer | Orgrimmar |
 | [Red Ground Squirrel](/de/guides/pets/red-ground-squirrel/ "wh:item=280795:q1:ability_hunter_beastcall") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a>, 52 Silber 63 Kupfer | Thunder Bluff |
 | [Shadowgale Squirrel](/de/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Händler: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 Silber 63 Kupfer | Zephras Isle |
+| [Shen'dorei Wisp](/de/guides/pets/shendorei-wisp/ "wh:item=282291:q1:spell_frost_wisp") | Quest: Das Geheimnis der Dawn Waker | Zephras Isle |
 | [Sinister Squashling](/de/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Noch nicht bekannt |  |
 | [Snowy Wolf Pup](/de/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Noch nicht bekannt |  |
 | [Spawn of Grubthor](/de/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Beute: Grubthor | Silithus |

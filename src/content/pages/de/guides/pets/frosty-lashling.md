@@ -46,6 +46,7 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 - [Excitable Slime](/de/guides/pets/excitable-slime/)
 - [Mechanical Chicken](/de/guides/pets/mechanical-chicken/)
 - [Poley](/de/guides/pets/poley/)
+- [Shen'dorei Wisp](/de/guides/pets/shendorei-wisp/)
 - [Spirit of Summer](/de/guides/pets/spirit-of-summer/)
 - [Sprite Darter Hatchling](/de/guides/pets/sprite-darter-hatchling/)
 - [Terky](/de/guides/pets/terky/)

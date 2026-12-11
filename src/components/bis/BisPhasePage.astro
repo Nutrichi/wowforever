@@ -24,7 +24,7 @@ import EraTabs from '../EraTabs.astro';
 import BisSpecPill from './BisSpecPill.astro';
 import PhaseContents from './PhaseContents.astro';
 import BisAddonLink from './BisAddonLink.astro';
-import { bisTabEras, isBisEra, phaseContent } from '../../config/bis';
+import { bisTabEras, classes, classLabel, foreverSpecs, isBisEra, phaseContent, specLabel } from '../../config/bis';
 import { bisEraCounts, bisPath, bisPhasePath, eraHrefs, listsForEra, phasesWithLists } from '../../lib/bis';
 import { bisT, phaseLabel } from '../../i18n/bis';
 import { breadcrumbJsonLd } from '../../lib/structured-data';
@@ -49,16 +49,26 @@ const raids = (isBisEra(era) && phaseContent[era]?.[phase]?.raids.join(', ')) ||
 const label = phaseLabel(phase, locale);
 const preraid = phase === 'preraid';
 // De beta van Forever heeft lijsten en geen raids: eigen kop en titel (18 oktober 2026).
-const beta = forever;
+const beta = forever && preraid;
+// Phase 1 of Forever (11 December 2026): lists come in spec by spec, so the texts do not count them.
+const P1: Record<string, { h1: string; meta: string; desc: string }> = {
+  en: { h1: 'WoW Forever Phase 1: best in slot', meta: 'WoW Forever Phase 1 BiS: raid best in slot per class and spec', desc: 'Phase 1 best in slot for WoW Forever ({raids}), per class and spec as the lists come in, with three options per slot and the source.' },
+  nl: { h1: 'WoW Forever Phase 1: best in slot', meta: 'WoW Forever Phase 1 BiS: raid-best in slot per class en spec', desc: 'Phase 1 best in slot voor WoW Forever ({raids}), per class en spec zodra de lijsten er zijn, met drie opties per slot en de bron.' },
+  fr: { h1: 'WoW Forever Phase 1 : best in slot', meta: 'WoW Forever Phase 1 BiS : best in slot raid par classe et spé', desc: 'Best in slot Phase 1 pour WoW Forever ({raids}), par classe et spé au fil des listes, avec trois options par emplacement et la source.' },
+  es: { h1: 'WoW Forever Phase 1: best in slot', meta: 'WoW Forever Phase 1 BiS: best in slot de raid por clase y spec', desc: 'Best in slot de Phase 1 para WoW Forever ({raids}), por clase y spec a medida que llegan las listas, con tres opciones por ranura y la fuente.' },
+  it: { h1: 'WoW Forever Phase 1: best in slot', meta: 'WoW Forever Phase 1 BiS: best in slot raid per classe e spec', desc: 'Best in slot di Phase 1 per WoW Forever ({raids}), per classe e spec man mano che arrivano le liste, con tre opzioni per slot e la fonte.' },
+  de: { h1: 'WoW Forever Phase 1: Best in Slot', meta: 'WoW Forever Phase 1 BiS: Raid-Best-in-Slot pro Klasse und Spec', desc: 'Phase-1-Best-in-Slot für WoW Forever ({raids}), pro Klasse und Spec, sobald die Listen da sind, mit drei Optionen pro Slot und der Quelle.' },
+};
+const p1 = forever && !preraid ? P1[locale] : undefined;
 
 /*
  * De kop is kort en de <title> draagt de woorden waarop mensen zoeken, net als
  * op de era-pagina (PROJECT_SPEC.md §11). Staan er raids in deze fase, dan
  * staan die vooraan in de titel: daar wordt op gezocht, niet op "fase 3".
  */
-const h1 = beta ? t('betaH1') : preraid ? t('preraidH1', { era: info.name }) : t('phaseH1', { era: info.name, phase: label });
+const h1 = p1 ? p1.h1 : beta ? t('betaH1') : preraid ? t('preraidH1', { era: info.name }) : t('phaseH1', { era: info.name, phase: label });
 
-const metaTitle = beta
+const metaTitle = p1 ? p1.meta : beta
   ? t('betaMeta')
   : preraid
     ? t('preraidMeta', { era: info.name })
@@ -66,7 +76,7 @@ const metaTitle = beta
       ? t('phaseMetaWithRaids', { raids, era: info.name, phase: label })
       : t('phaseMetaNoRaids', { era: info.name, phase: label });
 
-const description = beta
+const description = p1 ? p1.desc.replace('{raids}', raids) : beta
   ? t('betaDesc', { n: lists.length })
   : preraid
     ? t('preraidDesc', { era: info.name, n: lists.length })
@@ -113,6 +123,17 @@ const jsonLd = { '@context': 'https://schema.org', ...breadcrumbJsonLd(crumbs, A
     {lists.length > 0 && (
       <ul class="wf-phasepage__list">
         {lists.map((list) => <BisSpecPill locale={locale} list={list} />)}
+        {forever && foreverSpecs
+          .filter(([c, sp]) => !lists.some((l) => l.class === c && l.spec === sp))
+          .map(([c, sp]) => (
+            <li class="wf-bsoon">
+              <a class="wf-bsoon__link" href={bisPath(locale, 'forever', phase, c + '-' + sp)}>
+                <span class="wf-bsoon__diamond" style={`--wf-diamond: ${classes[c]?.color ?? '#e0b77a'};`} aria-hidden="true"></span>
+                <span class="wf-bsoon__title">{specLabel(sp)} {classLabel(c)}</span>
+                <span class="wf-bsoon__tag">{t('comingSoon')}</span>
+              </a>
+            </li>
+          ))}
       </ul>
     )}
 
@@ -129,6 +150,31 @@ const jsonLd = { '@context': 'https://schema.org', ...breadcrumbJsonLd(crumbs, A
 </BaseLayout>
 
 <style>
+  .wf-bsoon {
+    border: 1px dashed var(--wf-border);
+    border-radius: var(--wf-r-pill);
+    color: var(--wf-muted);
+    transition: var(--wf-transition);
+  }
+  .wf-bsoon:hover { border-color: var(--wf-accent); }
+  .wf-bsoon__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    padding: 0 16px 0 14px;
+    color: inherit;
+    text-decoration: none;
+  }
+  .wf-bsoon__diamond {
+    width: 10px; height: 10px; transform: rotate(45deg);
+    background: var(--wf-diamond); opacity: .45; flex: none;
+  }
+  .wf-bsoon__title { flex: 1 1 auto; min-width: 0; font-family: var(--wf-display); font-weight: 500; }
+  .wf-bsoon__tag {
+    font-family: var(--wf-display); font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+  }
+
   .wf-phasepage {
     padding-block: 6px 40px;
     display: flex;

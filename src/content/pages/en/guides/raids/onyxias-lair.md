@@ -5,6 +5,8 @@ description: "Onyxia's Lair in WoW Forever: where it is, the full Drakefire Amul
 short: "Onyxia's Lair"
 updated: 2026-12-10
 lang: en
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 faq:
   - q: "When does Onyxia's Lair open in WoW Forever?"
     a: "On Wednesday 9 December 2026 at 15.00 PST, in every region at once. In Belgium that is 00.00 on Thursday 10 December."

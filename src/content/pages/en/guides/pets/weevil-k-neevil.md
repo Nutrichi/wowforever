@@ -47,6 +47,7 @@ The game data marks the pet as account-wide: learned once, it would be there for
 - [Frosty Lashling](/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/guides/pets/mechanical-chicken/)
 - [Poley](/guides/pets/poley/)
+- [Shen'dorei Wisp](/guides/pets/shendorei-wisp/)
 - [Spirit of Summer](/guides/pets/spirit-of-summer/)
 - [Sprite Darter Hatchling](/guides/pets/sprite-darter-hatchling/)
 - [Terky](/guides/pets/terky/)

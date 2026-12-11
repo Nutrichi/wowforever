@@ -10,36 +10,39 @@ import { bisTabEras, classes, classLabel, specLabel } from '../../config/bis';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTabs from '../EraTabs.astro';
 import BisAddonLink from './BisAddonLink.astro';
-import { bisEraCounts, bisPath, eraHrefs } from '../../lib/bis';
-import { bisT } from '../../i18n/bis';
+import { bisEraCounts, bisPath, eraHrefs, getBisLists } from '../../lib/bis';
+import { bisT, phaseLabel } from '../../i18n/bis';
 import '../../styles/guides.css';
 
 type Props = {
   locale: Locale;
   cls: string;
   spec: string;
+  phase?: string;
 };
-const { locale, cls, spec } = Astro.props as Props;
+const { locale, cls, spec, phase = 'preraid' } = Astro.props as Props;
 const t = bisT(locale);
 const ui = useTranslations(locale);
 const name = specLabel(spec) + ' ' + classLabel(cls);
 const color = classes[cls]?.color ?? '#e0b77a';
 const guideSpec = spec === 'feral-tank' ? 'feral' : spec;
 
-type Strings = { text: string; classPage: string; guide: string; all: string };
+type Strings = { text: string; p1: string; preraidList: string; classPage: string; guide: string; all: string };
 const S: Record<Locale, Strings> = {
-  en: { text: 'The pre-raid list for this spec is not ready yet. We check the lists every day and add it here as soon as it is.', classPage: 'Class page', guide: 'Spec guide', all: 'All BiS lists' },
-  nl: { text: 'De pre-raid-lijst voor deze spec is nog niet klaar. We kijken de lijsten elke dag na en zetten hem hier zodra hij er is.', classPage: 'Classpagina', guide: 'Specgids', all: 'Alle BiS-lijsten' },
-  fr: { text: 'La liste pré-raid de cette spé n’est pas encore prête. Nous vérifions les listes chaque jour et l’ajoutons ici dès qu’elle est disponible.', classPage: 'Page de classe', guide: 'Guide de la spé', all: 'Toutes les listes BiS' },
-  es: { text: 'La lista pre-raid de esta spec aún no está lista. Revisamos las listas cada día y la añadimos aquí en cuanto esté.', classPage: 'Página de clase', guide: 'Guía de la spec', all: 'Todas las listas BiS' },
-  it: { text: 'La lista pre-raid di questa spec non è ancora pronta. Controlliamo le liste ogni giorno e la aggiungiamo qui appena c’è.', classPage: 'Pagina della classe', guide: 'Guida della spec', all: 'Tutte le liste BiS' },
-  de: { text: 'Die Pre-Raid-Liste für diese Spec ist noch nicht fertig. Wir prüfen die Listen jeden Tag und stellen sie hier ein, sobald sie da ist.', classPage: 'Klassenseite', guide: 'Spec-Guide', all: 'Alle BiS-Listen' },
+  en: { text: 'The pre-raid list for this spec is not ready yet. We check the lists every day and add it here as soon as it is.', p1: 'The Phase 1 list for this spec is not ready yet. Until it is, the pre-raid list is still the best place to start. We check the lists every day.', preraidList: 'Pre-raid list', classPage: 'Class page', guide: 'Spec guide', all: 'All BiS lists' },
+  nl: { text: 'De pre-raid-lijst voor deze spec is nog niet klaar. We kijken de lijsten elke dag na en zetten hem hier zodra hij er is.', p1: 'De Phase 1-lijst voor deze spec is nog niet klaar. Tot hij er is, blijft de pre-raid-lijst de beste start. We kijken de lijsten elke dag na.', preraidList: 'Pre-raid-lijst', classPage: 'Classpagina', guide: 'Specgids', all: 'Alle BiS-lijsten' },
+  fr: { text: 'La liste pré-raid de cette spé n’est pas encore prête. Nous vérifions les listes chaque jour et l’ajoutons ici dès qu’elle est disponible.', p1: 'La liste Phase 1 de cette spé n’est pas encore prête. En attendant, la liste pré-raid reste le meilleur point de départ. Nous vérifions les listes chaque jour.', preraidList: 'Liste pré-raid', classPage: 'Page de classe', guide: 'Guide de la spé', all: 'Toutes les listes BiS' },
+  es: { text: 'La lista pre-raid de esta spec aún no está lista. Revisamos las listas cada día y la añadimos aquí en cuanto esté.', p1: 'La lista de Phase 1 de esta spec aún no está lista. Mientras tanto, la lista pre-raid sigue siendo el mejor punto de partida. Revisamos las listas cada día.', preraidList: 'Lista pre-raid', classPage: 'Página de clase', guide: 'Guía de la spec', all: 'Todas las listas BiS' },
+  it: { text: 'La lista pre-raid di questa spec non è ancora pronta. Controlliamo le liste ogni giorno e la aggiungiamo qui appena c’è.', p1: 'La lista Phase 1 di questa spec non è ancora pronta. Nel frattempo la lista pre-raid resta il punto di partenza migliore. Controlliamo le liste ogni giorno.', preraidList: 'Lista pre-raid', classPage: 'Pagina della classe', guide: 'Guida della spec', all: 'Tutte le liste BiS' },
+  de: { text: 'Die Pre-Raid-Liste für diese Spec ist noch nicht fertig. Wir prüfen die Listen jeden Tag und stellen sie hier ein, sobald sie da ist.', p1: 'Die Phase-1-Liste für diese Spec ist noch nicht fertig. Bis dahin ist die Pre-Raid-Liste der beste Startpunkt. Wir prüfen die Listen jeden Tag.', preraidList: 'Pre-Raid-Liste', classPage: 'Klassenseite', guide: 'Spec-Guide', all: 'Alle BiS-Listen' },
 };
 const s = S[locale];
-const title = t('detailTitle', { name });
+const title = t('detailTitle', { name }) + (phase === 'preraid' ? '' : ' · ' + phaseLabel(phase, locale));
+const text = phase === 'preraid' ? s.text : s.p1;
+const hasPreraid = getBisLists().some((l) => l.era === 'forever' && l.phase === 'preraid' && l.class === cls && l.spec === spec);
 ---
 
-<BaseLayout locale={locale} title={title} description={s.text} index={false}>
+<BaseLayout locale={locale} title={title} description={text} index={false}>
   <EraTabs slot="bar" locale={locale} current="forever" hrefs={eraHrefs(locale)} counts={bisEraCounts()} keys={bisTabEras} />
   <article class="wf-gdetail wf-page">
     <nav class="wf-gcrumb" aria-label={ui('crumb.label')}>
@@ -52,9 +55,10 @@ const title = t('detailTitle', { name });
       <div><h1 class="wf-gdetail__title">{title}</h1></div>
     </header>
     <p class="wf-bsoonpage__tag">{t('comingSoon')}</p>
-    <p class="wf-bsoonpage__text">{s.text}</p>
+    <p class="wf-bsoonpage__text">{text}</p>
     <BisAddonLink locale={locale} />
     <p class="wf-bsoonpage__links">
+      {phase !== 'preraid' && hasPreraid && <a class="wf-gchip" href={bisPath(locale, 'forever', 'preraid', cls + '-' + spec)}>{s.preraidList}</a>}
       <a class="wf-gchip" href={localizePath('classes/' + cls, locale) + '/'}>{s.classPage}</a>
       <a class="wf-gchip" href={localizePath('classes/' + cls + '/' + guideSpec, locale) + '/'}>{s.guide}</a>
       <a class="wf-gchip" href={bisPath(locale)}>{s.all}</a>

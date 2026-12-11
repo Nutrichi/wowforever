@@ -48,5 +48,6 @@ The game data marks the pet as account-wide: learned once, it would be there for
 ## More pets in Zephras Isle
 
 - [Shadowgale Squirrel](/guides/pets/shadowgale-squirrel/)
+- [Shen'dorei Wisp](/guides/pets/shendorei-wisp/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

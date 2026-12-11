@@ -40,7 +40,8 @@ export const bisTabEras: readonly EraKey[] = ['forever', ...bisEras];
 
 /** De fasen per era, in volgorde. `preraid` komt altijd eerst. */
 export const phaseIds: Record<BisEra, string[]> = {
-  forever: ['preraid'],
+  /* Fase 1 sinds 9 december 2026: de raids zijn open (Nutri, 11 december 2026). */
+  forever: ['preraid', 'p1'],
   classic: ['preraid', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6'],
   tbc: ['preraid', 'p1', 'p2', 'p3', 'p4', 'p5'],
   wotlk: ['preraid', 'p1', 'p2', 'p3', 'p4'],
@@ -69,7 +70,10 @@ export type PhaseContent = {
 
 export const phaseContent: Record<BisEra, Record<string, PhaseContent>> = {
   /* Forever toont geen rij dungeons boven de lijsten (Nutri, 19 oktober 2026); sinds 18 november 2026 pre-raid op level 60. */
-  forever: {},
+  /* 11 december 2026: Phase 1 toont de drie raids die openstaan, nog altijd zonder dungeons. */
+  forever: {
+    p1: { raids: ['Hyjal Summit', 'The Barrow Deeps', "Onyxia's Lair"], dungeons: [] },
+  },
   classic: {
     preraid: {
       raids: [],
@@ -202,7 +206,7 @@ export const phaseRaids: Record<BisEra, Record<string, string>> = Object.fromEnt
  * wanneer Blizzard een fase opent (TBC Anniversary fase 3: 27 augustus 2026).
  */
 export const livePhase: Partial<Record<BisEra, string>> = {
-  forever: 'preraid',
+  forever: 'p1',
   tbc: 'p3',
 };
 

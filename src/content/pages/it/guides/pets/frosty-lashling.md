@@ -46,6 +46,7 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 - [Excitable Slime](/it/guides/pets/excitable-slime/)
 - [Mechanical Chicken](/it/guides/pets/mechanical-chicken/)
 - [Poley](/it/guides/pets/poley/)
+- [Shen'dorei Wisp](/it/guides/pets/shendorei-wisp/)
 - [Spirit of Summer](/it/guides/pets/spirit-of-summer/)
 - [Sprite Darter Hatchling](/it/guides/pets/sprite-darter-hatchling/)
 - [Terky](/it/guides/pets/terky/)

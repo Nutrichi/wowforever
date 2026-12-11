@@ -46,6 +46,7 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 - [Frosty Lashling](/nl/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/nl/guides/pets/mechanical-chicken/)
 - [Poley](/nl/guides/pets/poley/)
+- [Shen'dorei Wisp](/nl/guides/pets/shendorei-wisp/)
 - [Sprite Darter Hatchling](/nl/guides/pets/sprite-darter-hatchling/)
 - [Terky](/nl/guides/pets/terky/)
 - [Weevil K. Neevil](/nl/guides/pets/weevil-k-neevil/)

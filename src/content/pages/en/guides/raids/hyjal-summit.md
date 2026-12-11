@@ -90,7 +90,7 @@ The first boss of the southern path is a night elf priestess with 1.6 million he
 
 ## Taldramir, the Whispering Wood
 
-The first legendary of Forever is a staff for healers, and it is tied to Hyjal Summit. Blizzard wants the guild or the raid group to build it together, so it feels like a legendary for the whole group. Stats, classes and the start of the quest are not known yet. More in [our post about Taldramir](/news/taldramir-is-a-legendary-staff-for-healers/).
+The first legendary of Forever is a staff for healers, and it is tied to Hyjal Summit. Blizzard wants the guild or the raid group to build it together, so it feels like a legendary for the whole group. Since 10 December the stats are known: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> is a two-hand staff of item level 65 for Priests, Shamans and Druids, with 38 Intellect, 15 Spirit and up to 176 healing. Its healing spells can put a wisp on the target that heals 720 over 18 seconds, and the rest at once below 20% health ([our post](/news/taldramir-heals-with-a-wisp-and-176-healing/)). Where the quest starts, is not known yet. More in [our post about Taldramir](/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Loot
 

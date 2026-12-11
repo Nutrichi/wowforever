@@ -43,6 +43,7 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 - [Excitable Slime](/nl/guides/pets/excitable-slime/)
 - [Frosty Lashling](/nl/guides/pets/frosty-lashling/)
 - [Mechanical Chicken](/nl/guides/pets/mechanical-chicken/)
+- [Shen'dorei Wisp](/nl/guides/pets/shendorei-wisp/)
 - [Spirit of Summer](/nl/guides/pets/spirit-of-summer/)
 - [Sprite Darter Hatchling](/nl/guides/pets/sprite-darter-hatchling/)
 - [Terky](/nl/guides/pets/terky/)

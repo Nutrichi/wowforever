@@ -8,7 +8,7 @@ lang: nl
 manual: true
 faq:
   - q: "Hoeveel pets zitten er in WoW Forever?"
-    a: "In de spelbestanden zitten 97 companion pets: 39 nieuwe en 58 uit Classic."
+    a: "In de spelbestanden zitten 98 companion pets: 40 nieuwe en 58 uit Classic."
   - q: "Gelden pets voor het hele account in WoW Forever?"
     a: "De spelgegevens markeren elke pet als geldig voor het hele account, en het item leert je de pet aan in plaats van hem uit je tassen op te roepen. Blizzard heeft het deel over het account zelf niet bevestigd."
   - q: "Welke pets zijn nieuw in WoW Forever?"
@@ -17,7 +17,7 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"
 ---
-World of Warcraft: Forever heeft 97 companion pets in zijn bestanden: 39 nieuwe en 58 uit Classic. Deze gids zet ze allemaal op een rij met waar ze vandaan komen, en elke pet heeft een eigen pagina met het item, de bron en wat er veranderde.
+World of Warcraft: Forever heeft 98 companion pets in zijn bestanden: 40 nieuwe en 58 uit Classic. Deze gids zet ze allemaal op een rij met waar ze vandaan komen, en elke pet heeft een eigen pagina met het item, de bron en wat er veranderde.
 
 In WoW Forever leer je een pet: het item leert hem je aan en de pet wordt een spell, dus hij neemt geen plaats meer in je tassen. Oproepen gaat meteen, met een cooldown van 1,5 seconden.
 
@@ -56,6 +56,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets 
 | [Prairie Wolf Pup](/nl/guides/pets/prairie-wolf-pup/ "wh:item=277508:q1:inv_box_petcarrier_01") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268745">Mayhoa Skyhoof</a>, 63 zilver en 15 koper | Orgrimmar |
 | [Red Ground Squirrel](/nl/guides/pets/red-ground-squirrel/ "wh:item=280795:q1:ability_hunter_beastcall") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a>, 52 zilver en 63 koper | Thunder Bluff |
 | [Shadowgale Squirrel](/nl/guides/pets/shadowgale-squirrel/ "wh:item=280347:q1:inv_squirrelflying_albino") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=254151">Vayn Moongaze</a>, 52 zilver en 63 koper | Zephras Isle |
+| [Shen'dorei Wisp](/nl/guides/pets/shendorei-wisp/ "wh:item=282291:q1:spell_frost_wisp") | Quest: Het geheim van de Dawn Waker | Zephras Isle |
 | [Sinister Squashling](/nl/guides/pets/sinister-squashling/ "wh:item=33154:q2:inv_misc_food_59") | Nog niet bekend |  |
 | [Snowy Wolf Pup](/nl/guides/pets/snowy-wolf-pup/ "wh:item=269830:q1:ability_mount_whitedirewolf") | Nog niet bekend |  |
 | [Spawn of Grubthor](/nl/guides/pets/spawn-of-grubthor/ "wh:item=286604:q2:inv_qiraj_skinsandworm") | Drop: Grubthor | Silithus |

@@ -45,5 +45,6 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 ## Mehr Haustiere in Zephras Isle
 
 - [Musical Gustjumper](/de/guides/pets/musical-gustjumper/)
+- [Shen'dorei Wisp](/de/guides/pets/shendorei-wisp/)
 
 Jedes Haustier von WoW Forever, mit seiner Herkunft, steht im [Haustier-Guide](/de/guides/pets/).

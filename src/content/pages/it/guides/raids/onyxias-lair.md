@@ -5,6 +5,8 @@ description: "Onyxia's Lair in WoW Forever: dove si trova l’incursione, l’at
 short: "Onyxia's Lair"
 updated: 2026-12-10
 lang: it
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 manual: true
 faq:
   - q: "Quando apre Onyxia's Lair in WoW Forever?"
