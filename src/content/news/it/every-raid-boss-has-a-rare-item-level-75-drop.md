@@ -1,7 +1,7 @@
 ---
 title: "Ogni boss di incursione ha un bottino raro di livello 75"
 description: "Quasi tutto il bottino delle incursioni di WoW Forever è di livello 65, ma ogni boss ha anche un oggetto rarissimo di livello 75. I primi numeri parlano di circa il 3%. Tutti i 19 oggetti noti a colpo d'occhio."
-date: 2026-12-11T17:09:00+01:00
+date: 2026-12-11T17:10:00+01:00
 category: forever
 lang: it
 manual: true

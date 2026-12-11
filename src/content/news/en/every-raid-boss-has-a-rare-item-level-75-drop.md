@@ -1,7 +1,7 @@
 ---
 title: "Every raid boss has a rare drop of item level 75"
 description: "Most raid loot in WoW Forever is item level 65, but every boss also has one very rare item of item level 75. Early numbers put the chance at about 3%. All 19 known items at a glance."
-date: 2026-12-11T17:09:00+01:00
+date: 2026-12-11T17:10:00+01:00
 category: forever
 lang: en
 image: ../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.jpg

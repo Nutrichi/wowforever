@@ -1,7 +1,7 @@
 ---
 title: "Elke raidbaas heeft een zeldzame drop van item level 75"
 description: "De meeste raidbuit in WoW Forever is item level 65, maar elke baas heeft ook één heel zeldzaam item van item level 75. De eerste cijfers wijzen op ongeveer 3%. Alle 19 bekende items op een rij."
-date: 2026-12-11T17:09:00+01:00
+date: 2026-12-11T17:10:00+01:00
 category: forever
 lang: nl
 manual: true

@@ -1,7 +1,7 @@
 ---
 title: "Chaque boss de raid a un butin rare de niveau 75"
 description: "La plupart du butin de raid de WoW Forever est de niveau 65, mais chaque boss a aussi un objet très rare de niveau 75. Les premiers chiffres parlent d'environ 3 %. Les 19 objets connus en un coup d'œil."
-date: 2026-12-11T17:09:00+01:00
+date: 2026-12-11T17:10:00+01:00
 category: forever
 lang: fr
 manual: true

@@ -1,7 +1,7 @@
 ---
 title: "Jeder Raidboss hat einen seltenen Drop mit Itemlevel 75"
 description: "Die meiste Raidbeute in WoW Forever hat Itemlevel 65, aber jeder Boss hat auch einen sehr seltenen Gegenstand mit Itemlevel 75. Erste Zahlen sprechen von etwa 3%. Alle 19 bekannten Gegenstände auf einen Blick."
-date: 2026-12-11T17:09:00+01:00
+date: 2026-12-11T17:10:00+01:00
 category: forever
 lang: de
 manual: true

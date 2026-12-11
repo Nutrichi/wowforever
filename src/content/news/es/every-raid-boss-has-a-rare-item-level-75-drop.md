@@ -1,7 +1,7 @@
 ---
 title: "Cada jefe de banda tiene un botín raro de nivel 75"
 description: "Casi todo el botín de banda de WoW Forever es de nivel 65, pero cada jefe tiene también un objeto muy raro de nivel 75. Las primeras cifras hablan de un 3% más o menos. Los 19 objetos conocidos de un vistazo."
-date: 2026-12-11T17:09:00+01:00
+date: 2026-12-11T17:10:00+01:00
 category: forever
 lang: es
 manual: true
