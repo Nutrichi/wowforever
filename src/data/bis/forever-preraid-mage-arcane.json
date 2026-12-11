@@ -5,7 +5,7 @@
  "spec": "arcane",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-05",
+ "updated": "2026-12-11",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,7 +39,7 @@
     },
     {
      "name": "Courier's Clasp",
-     "source": "Reward from the quest Thrall Needs to Know or Shaw Needs To Know"
+     "source": "Thrall Needs to Know Shaw Needs To Know"
     }
    ]
   },
@@ -65,7 +65,7 @@
    "items": [
     {
      "name": "Arcanoweave Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     },
     {
      "name": "Spritecaster Cape",
@@ -141,7 +141,7 @@
     },
     {
      "name": "Magician's Cord",
-     "source": "Reals vendor in Booty Bay (100 Reals)"
+     "source": "100 [currency=3469]"
     }
    ]
   },
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     },
     {
      "name": "Rune Band of Wizardry",
@@ -201,7 +201,7 @@
    "items": [
     {
      "name": "Songstone of Ironforge",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "source": "The Princess's Surprise The Princess Saved?"
     },
     {
      "name": "Rune Band of Wizardry",
@@ -222,11 +222,11 @@
     },
     {
      "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "125 [currency=3469]"
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
     }
    ]
   },
@@ -235,15 +235,15 @@
    "items": [
     {
      "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "source": "For The Horde! General Drakkisath's Demise"
     },
     {
      "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "125 [currency=3469]"
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
     }
    ]
   },
@@ -343,7 +343,7 @@
     },
     {
      "name": "Courier's Clasp",
-     "source": "Reward from the quest Thrall Needs to Know or Shaw Needs To Know"
+     "source": "Thrall Needs to Know Shaw Needs To Know"
     }
    ]
   },
@@ -369,7 +369,7 @@
    "items": [
     {
      "name": "Arcanoweave Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     },
     {
      "name": "Spritecaster Cape",
@@ -445,7 +445,7 @@
     },
     {
      "name": "Magician's Cord",
-     "source": "Reals vendor in Booty Bay (100 Reals)"
+     "source": "100 [currency=3469]"
     }
    ]
   },
@@ -488,7 +488,7 @@
    "items": [
     {
      "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     },
     {
      "name": "Rune Band of Wizardry",
@@ -505,7 +505,7 @@
    "items": [
     {
      "name": "Eye of Orgrimmar",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "source": "The Princess's Surprise The Princess Saved?"
     },
     {
      "name": "Rune Band of Wizardry",
@@ -526,11 +526,11 @@
     },
     {
      "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "125 [currency=3469]"
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
     }
    ]
   },
@@ -539,15 +539,15 @@
    "items": [
     {
      "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "source": "For The Horde! General Drakkisath's Demise"
     },
     {
      "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "125 [currency=3469]"
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
     }
    ]
   },

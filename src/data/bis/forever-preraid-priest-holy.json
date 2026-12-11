@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -14,15 +14,15 @@
    "items": [
     {
      "name": "Virtuous Crown",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ([money=1000000])"
+    },
+    {
+     "name": "Mooncloth Circlet",
+     "source": "Crafted"
     },
     {
      "name": "Bad Hat",
      "source": "Reward from the quest Deadliest Catch"
-    },
-    {
-     "name": "Mooncloth Circlet",
-     "source": "Crafted (Tailoring)"
     }
    ]
   },
@@ -38,8 +38,8 @@
      "source": "Ramstein the Gorger (Stratholme)"
     },
     {
-     "name": "Heart of the Fiend",
-     "source": "Kirtonos the Herald (Scholomance)"
+     "name": "Orb of the Darkmoon",
+     "source": "1200 Darkmoon Faire Tickets"
     }
    ]
   },
@@ -48,15 +48,15 @@
    "items": [
     {
      "name": "Virtuous Mantle",
-     "source": "T0.5 Questline"
-    },
-    {
-     "name": "Mooncloth Shoulders",
-     "source": "Crafted with Tailoring"
+     "source": "T0.5 Questline ([money=250000])"
     },
     {
      "name": "Mantle of the Scarlet Crusade",
      "source": "Cannon Master Willey (Stratholme)"
+    },
+    {
+     "name": "Mantle of Lost Hope",
+     "source": "Lord Roccor (Blackrock Depths)"
     }
    ]
   },
@@ -65,11 +65,11 @@
    "items": [
     {
      "name": "Hide of the Wild",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Drape of Recovery",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
     },
     {
      "name": "Soulwoven Drape",
@@ -82,7 +82,7 @@
    "items": [
     {
      "name": "Truefaith Vestments",
-     "source": "Crafted with Tailoring"
+     "source": "Crafted"
     },
     {
      "name": "Robes of the Exalted",
@@ -90,7 +90,7 @@
     },
     {
      "name": "Virtuous Robe",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ([money=1000000])"
     }
    ]
   },
@@ -99,15 +99,15 @@
    "items": [
     {
      "name": "Virtuous Bracers",
-     "source": "Reward from the quest An Earnest Proposition"
+     "source": "An Earnest Proposition (Orgrimmar) Vendor: [money=250000]"
     },
     {
      "name": "Wyrmthalak's Shackles",
      "source": "Reward from the quest Warlord's Command or Maxwell's Mission"
     },
     {
-     "name": "Devout Bracers",
-     "source": "Stratholme trash"
+     "name": "Earthenweave Cuffs",
+     "source": "Crafted"
     }
    ]
   },
@@ -116,15 +116,15 @@
    "items": [
     {
      "name": "Virtuous Mitts",
-     "source": "Dawn Gloves and Belt Set Vendor: 50g"
+     "source": "Dawn Gloves and Belt Set Vendor: [money=500000]"
+    },
+    {
+     "name": "Desert Bloom Gloves",
+     "source": "Reward from the quest Armaments of War"
     },
     {
      "name": "Hands of the Exalted Herald",
      "source": "Princess Moira Bronzebeard (Blackrock Depths)"
-    },
-    {
-     "name": "Mooncloth Gloves",
-     "source": "Crafted"
     }
    ]
   },
@@ -133,11 +133,11 @@
    "items": [
     {
      "name": "Penitent's Cinch",
-     "source": "Reals vendor in Booty Bay (100 Reals)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,100]"
     },
     {
-     "name": "Wisdom of the Timbermaw",
-     "source": "Crafted with Tailoring"
+     "name": "Virtuous Belt",
+     "source": "T0.5 Questline ([money=250000])"
     },
     {
      "name": "Whipvine Cord",
@@ -150,15 +150,15 @@
    "items": [
     {
      "name": "Virtuous Skirt",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ([money=500000])"
+    },
+    {
+     "name": "Senior Designer's Pantaloons",
+     "source": "Fineous Darkvire (Blackrock Depths)"
     },
     {
      "name": "Padre's Trousers",
      "source": "Illyanna Ravenoak (Dire Maul)"
-    },
-    {
-     "name": "Mooncloth Leggings",
-     "source": "Crafted (Tailoring)"
     }
    ]
   },
@@ -167,15 +167,15 @@
    "items": [
     {
      "name": "Virtuous Sandals",
-     "source": "T0.5 Questline"
+     "source": "T0.5 Questline ([money=500000])"
     },
     {
      "name": "Ogreseer Tower Boots",
      "source": "Spirestone Lord Magus (Blackrock Spire)"
     },
     {
-     "name": "Swarmtender's Footpads",
-     "source": "Crafted (Tailoring)"
+     "name": "Mooncloth Boots",
+     "source": "Crafted ([skill=197])"
     }
    ]
   },
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Blessed Band of Light",
-     "source": "Pix Xizzix (Stranglethorn Vale) / In Dreams (Western Plaguelands)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
     },
     {
      "name": "Rosewine Circle",
@@ -196,8 +196,8 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Band of Mending",
-     "source": "Zone Drop (Stratholme)"
+     "name": "Fordring's Seal",
+     "source": "Reward from the quest In Dreams"
     },
     {
      "name": "Rosewine Circle",
@@ -210,11 +210,11 @@
    "items": [
     {
      "name": "Royal Seal of Eldre'Thalas",
-     "source": "Holy Bologna: What the Light Won't Tell You (Dire Maul) / Pix Xizzix (Stranglethorn Vale)"
+     "source": "Reward from the quest Holy Bologna: What the Light Won't Tell You"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
     }
    ]
   },
@@ -222,12 +222,12 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Second Wind",
-     "source": "Golem Lord Argelmach (Blackrock Depths)"
+     "name": "Serenity Field",
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,125]"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
     }
    ]
   },
@@ -239,8 +239,8 @@
      "source": "Balnazzar (Stratholme)"
     },
     {
-     "name": "Hammer of Revitalization",
-     "source": "Isalien (Dire Maul)"
+     "name": "Lorespinner",
+     "source": "Reward from the quest Lethtendris's Web"
     },
     {
      "name": "Masterwork Crimson Hammer",
@@ -290,12 +290,12 @@
      "source": "Secret Safe (Blackrock Depths)"
     },
     {
-     "name": "Bonecreeper Stylus",
-     "source": "Darkmaster Gandling (Scholomance)"
-    },
-    {
      "name": "Oblivion's Touch",
      "source": "Death Knight Darkreaver (Scholomance)"
+    },
+    {
+     "name": "Brilliant Wand",
+     "source": "Crafted with Enchanting"
     }
    ]
   }

@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20069,
+      "id": 20220,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18470,
+      "id": 18469,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31632,7 +31632,7 @@
     },
     "Dryad's Wrist Bindings": {
       "kind": "item",
-      "id": 19596,
+      "id": 19595,
       "icon": "inv_bracer_13",
       "quality": 4
     },
@@ -35901,6 +35901,12 @@
       "id": 279250,
       "icon": "ability_druid_nourish",
       "quality": 4
+    },
+    "Desert Bloom Gloves": {
+      "kind": "item",
+      "id": 20717,
+      "icon": "inv_gauntlets_17",
+      "quality": 3
     }
   }
 }
