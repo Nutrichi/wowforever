@@ -3,7 +3,7 @@ title: "PvP in WoW Forever explained: Rank Points, Honor and every rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor and all 14 ranks"
 description: "How PvP works in WoW Forever: Rank Points (RP) and the weekly cap, Honor, Marks of Honor, all 14 ranks and their rewards, battlegrounds, brackets and Darkspear Islands."
 short: "PvP"
-updated: 2026-12-07
+updated: 2026-12-11
 lang: en
 faq:
   - q: "What are Rank Points (RP) in WoW Forever?"
@@ -111,6 +111,8 @@ Forever has four battlegrounds. You queue alone or as a group, but [premades onl
 | **Arathi Basin** | 20-29, 30-39, 40-49, 50-59, 60 |
 | **Darkspear Islands** | 30-39, 40-49, 50-59, 60 |
 | **Alterac Valley** | 51-60 |
+
+Since the hotfix of 10 December a flag capture in Warsong Gulch gives 180 Honor, up from 80.
 
 ## Where to queue
 

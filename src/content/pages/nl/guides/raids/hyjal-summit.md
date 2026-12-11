@@ -16,6 +16,8 @@ faq:
   - q: "Waar is het dichtste vliegpunt bij Hyjal Summit?"
     a: "Fayran Elthas op Mount Hyjal, op /way 68.6 44.0, voor Alliance en Horde."
 sources:
+  - name: "Warcraft Tavern, Hyjal Summit boss guides"
+    url: "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/"
   - name: "Blizzard Entertainment, de raids van 9 december"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, de openingstijden"
@@ -53,8 +55,8 @@ Hyjal Summit opent met Bandalar, de Summit Guardian, een centaur die The Rootspi
 
 | Pad | Gebied | Bekende bazen |
 |---|---|---|
-| **Noord** | The Undergrove | Old Gloomlurker, dan Gharalis the Abyssal |
-| **Oost** | Verdant Labyrinth | Ancient of Decay |
+| **Noord** | The Undergrove | Old Gloomlurker, dan Gharalis the Abyssal, dan Kathris the Haunted |
+| **Oost** | Verdant Labyrinth | Ancient of Decay, dan Time-Lost Battalion |
 | **Zuid** | Southern Peaks | Anara Chillwind, dan Elder Minderel |
 
 De 13 bazen zijn Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound en The Wild King. Welke vleugel de andere heeft, is nog niet bevestigd. De guild Vexillum [speelde de raid als eerste uit](/nl/news/vexillum-is-first-to-clear-hyjal-summit/), in de nacht na de opening.
@@ -63,7 +65,7 @@ Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder me
 
 ### Bandalar
 
-Neem twee tanks en 4 tot 5 healers mee. Bandalar heeft 1,88 miljoen health.
+Neem twee tanks en 4 tot 5 healers mee. Bandalar had 1,88 miljoen health voor de nerf van 10 december, nu 20% minder. Nature Resistance van een Shaman of Hunter helpt tegen zijn Nature-schade.
 
 - **Wild Slash** raakt een kegel van 15 yards voor hem met Nature-schade. Draai hem weg van de raid.
 - **Entangling Roots** zet 5 spelers vast en doet Nature-schade over tijd. Dispel het.
@@ -78,6 +80,28 @@ De eerste baas van het noordelijke pad heeft 1,42 miljoen health en verstopt zic
 - Blijf uit het water tot de groep klaar is. De tank gaat eerst; wie tijdens het gevecht het water verlaat, reset de baas. Let op zijn knockback als je hem plaatst.
 - Een **Foglurker** met 1,2 miljoen health vraagt de tweede tank en een eigen healer. De rest van de raid negeert hem.
 - **Beseech the Mists** roept ergens in het gebied een Mist-Forgotten Horror op met 75.000 health. Die channelt Writhing Agony op de raid tot hij sterft, dus zoek hem en dood hem snel.
+
+### Gharalis the Abyssal
+
+De tweede baas van het noordelijke pad is een ondood zeebeest dat in het water van The Undergrove zwemt. Neem twee tanks en 4 tot 5 healers mee die op raidhealing letten.
+
+- **Start.** Gharalis is niet te targeten zolang hij zwemt. Raap de Pearls of Elune op van de bodem en leg ze op de lege sokkels op het platform; je kunt een parel maar kort vasthouden, dus Druids in Aquatic Form zijn ideaal. Daarna klimt hij op het platform. Wacht aan de rand, zodat je hem niet te vroeg pullt.
+- **Vicious Bite** laat de tank 20 seconden bloeden. Wissel van tank.
+- **Boiling Scream** raakt de hele raid en laat 30 seconden fysieke schade over tijd achter, en komt kort daarna terug. Sinds 10 december raakt hij eerst 10% minder en over tijd 20% minder.
+- **Reeking Miasma** vertraagt een willekeurige speler met 30% en doet Nature-schade aan hem en iedereen in de buurt. Spring in het water om hem af te wassen, dus blijf dicht bij de rand.
+- **Rotting Spit** raakt iedereen die ervoor staat.
+- De eerste keer dat hij 0% haalt, verschijnt **Kathris the Haunted**. Tank haar tot ongeveer 60%: dan neemt ze Gharalis over en komt hij terug met **Unstable Possession**, 5% meer schade gedaan en 20% meer schade gekregen. Spaar je cooldowns voor dat deel. Op 0% komt Kathris opnieuw tevoorschijn; rond 40% stunt ze de raid met Piercing Wail en vliegt weg. Zij is de volgende baas.
+
+### Ancient of Decay
+
+De eerste baas van het oostelijke pad is een boomwachter van het Verdant Labyrinth, met 20% minder health sinds 10 december. Neem twee tanks, 5 healers, spelers die ziektes weghalen en Nature Resistance van een Shaman of Hunter mee. Er zijn geen adds, dus single target-schade wint hier.
+
+- **Rotting Breath** is een kegel voor hem die de healing die je krijgt met 25% per stack verlaagt en niet te dispellen is. Alleen de tank staat vooraan; wissel van tank zodat de stacks wegvallen.
+- **Mycosis** is een ziekte met Nature-schade op willekeurige spelers, tanks ook. Haal hem weg. Sinds 10 december doet hij 20% minder.
+- **Spore-Scarred** verhoogt de Nature-schade die je krijgt met 20% en stapelt. Spelers met stacks lopen het meeste gevaar bij de volgende ability.
+- **Putrefaction** is het dodelijkst: na een lange cast barsten paddenstoelen open waar spelers stonden toen de cast begon. Sta losjes samen en loop weg zodra hij begint te casten.
+
+Na hem gaat het pad verder naar het Time-Lost Battalion.
 
 ### Anara Chillwind
 

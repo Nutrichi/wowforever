@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Guide d’Upper Blackrock Spire pour WoW Forever : parcours et boss"
 description: "Comment faire Upper Blackrock Spire dans WoW Forever : la montée dans Blackrock Mountain, le Seal of Ascension, Emberseer, la Rookery, Rend Blackhand et Gyth, The Beast et General Drakkisath."
 short: "Guide"
-updated: 2026-11-13
+updated: 2026-12-11
 lang: fr
 manual: true
 sources:
@@ -60,7 +60,7 @@ Nettoyez d’abord la salle ; des Blackhand Assassins peuvent s’y cacher. Flam
 
 ### General Drakkisath
 
-Le combat le plus dur du donjon. Chaque tank prend un Chromatic Elite Guard ; tuez d’abord les gardes, puis Drakkisath. Tournez-le loin du groupe à cause de son souffle et de Cleave. Conflagration met le tank hors jeu un instant, donc le second tank provoque. Dans Classic, un Hunter ou un Mage le promenait souvent dans la Furnace pendant que les gardes mouraient.
+Le combat le plus dur du donjon. Chaque tank prend un Chromatic Elite Guard ; tuez d’abord les gardes, puis Drakkisath. Tournez-le loin du groupe à cause de son souffle et de Cleave. Conflagration met le tank hors jeu un instant, donc le second tank provoque. Dans Classic, un Hunter ou un Mage le promenait souvent dans la Furnace pendant que les gardes mouraient. Depuis le hotfix du 10 décembre, les gardes reviennent quand le combat se réinitialise : les tuer, réinitialiser Drakkisath puis l’affronter seul ne marche plus. Rend Blackhand, Pyroguard Emberseer et Lord Valthalak comptent comme élites depuis le même hotfix.
 
 ## Ce qu’on ne sait pas encore
 

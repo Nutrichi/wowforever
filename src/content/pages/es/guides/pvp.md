@@ -3,7 +3,7 @@ title: "El PvP de WoW Forever explicado: Rank Points, Honor y cada rango"
 metaTitle: "PvP en WoW Forever: Rank Points (RP), Honor y los 14 rangos"
 description: "Cómo funciona el PvP en WoW Forever: Rank Points (RP) y el tope semanal, Honor, Marks of Honor, los 14 rangos y sus recompensas, campos de batalla y Darkspear Islands."
 short: "PvP"
-updated: 2026-12-07
+updated: 2026-12-11
 lang: es
 manual: true
 faq:
@@ -112,6 +112,8 @@ Forever tiene cuatro campos de batalla. Te apuntas solo o en grupo, pero [los gr
 | **Arathi Basin** | 20-29, 30-39, 40-49, 50-59, 60 |
 | **Darkspear Islands** | 30-39, 40-49, 50-59, 60 |
 | **Alterac Valley** | 51-60 |
+
+Desde el hotfix del 10 de diciembre, capturar una bandera en Warsong Gulch da 180 de Honor, frente a 80 antes.
 
 ## Dónde apuntarte
 

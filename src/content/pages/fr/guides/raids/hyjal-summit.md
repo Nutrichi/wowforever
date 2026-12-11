@@ -16,6 +16,8 @@ faq:
   - q: "Où est le point de vol le plus proche de Hyjal Summit ?"
     a: "Fayran Elthas sur Mount Hyjal, en /way 68.6 44.0, pour l’Alliance comme pour la Horde."
 sources:
+  - name: "Warcraft Tavern, Hyjal Summit boss guides"
+    url: "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/"
   - name: "Blizzard Entertainment, les raids du 9 décembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, les heures d’ouverture"
@@ -53,8 +55,8 @@ Hyjal Summit s'ouvre sur Bandalar, le Summit Guardian, un centaure qui garde The
 
 | Chemin | Zone | Boss connus |
 |---|---|---|
-| **Nord** | The Undergrove | Old Gloomlurker, puis Gharalis the Abyssal |
-| **Est** | Verdant Labyrinth | Ancient of Decay |
+| **Nord** | The Undergrove | Old Gloomlurker, puis Gharalis the Abyssal, puis Kathris the Haunted |
+| **Est** | Verdant Labyrinth | Ancient of Decay, puis Time-Lost Battalion |
 | **Sud** | Southern Peaks | Anara Chillwind, puis Elder Minderel |
 
 Les 13 boss sont Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound et The Wild King. Quelle aile abrite les autres n'est pas encore confirmé. La guilde Vexillum a [terminé le raid en premier](/fr/news/vexillum-is-first-to-clear-hyjal-summit/), dans la nuit qui a suivi l'ouverture.
@@ -63,7 +65,7 @@ Depuis les hotfixes du 10 décembre, chaque ennemi de Hyjal Summit inflige 25 % 
 
 ### Bandalar
 
-Prévoyez deux tanks et 4 à 5 soigneurs. Bandalar a 1,88 million de points de vie.
+Prévoyez deux tanks et 4 à 5 soigneurs. Bandalar avait 1,88 million de points de vie avant le nerf du 10 décembre, 20 % de moins maintenant. La Nature Resistance d’un Shaman ou d’un Hunter aide contre ses dégâts de Nature.
 
 - **Wild Slash** frappe un cône de 15 mètres devant lui avec des dégâts de Nature. Tournez-le dos au raid.
 - **Entangling Roots** immobilise 5 joueurs et inflige des dégâts de Nature sur la durée. Dissipez-le.
@@ -78,6 +80,28 @@ Le premier boss du chemin nord a 1,42 million de points de vie et se cache dans 
 - Restez hors de l'eau jusqu'à ce que le groupe soit prêt. Le tank entre en premier ; quitter l'eau pendant le combat réinitialise le boss. Tenez compte de son knockback en le plaçant.
 - Un **Foglurker** de 1,2 million de points de vie demande le second tank et son propre soigneur. Le reste du raid l'ignore.
 - **Beseech the Mists** fait apparaître quelque part une Mist-Forgotten Horror de 75 000 points de vie. Elle canalise Writhing Agony sur le raid jusqu'à sa mort : trouvez-la et tuez-la vite.
+
+### Gharalis the Abyssal
+
+Le deuxième boss du chemin nord est une bête marine morte-vivante qui nage dans l’eau de The Undergrove. Prévoyez deux tanks et 4 à 5 soigneurs tournés vers les soins de raid.
+
+- **Début.** Gharalis n’est pas ciblable tant qu’il nage. Ramassez les Pearls of Elune au fond de l’eau et posez-les sur les socles vides de la plateforme ; on ne peut tenir une perle que peu de temps, donc les Druids en Aquatic Form sont idéaux. Il monte ensuite sur la plateforme. Attendez au bord pour ne pas le puller trop tôt.
+- **Vicious Bite** fait saigner le tank pendant 20 secondes. Changez de tank.
+- **Boiling Scream** touche tout le raid et laisse des dégâts physiques sur la durée pendant 30 secondes, puis revient peu après. Depuis le 10 décembre, il frappe 10 % moins fort au départ et 20 % moins sur la durée.
+- **Reeking Miasma** ralentit un joueur au hasard de 30 % et inflige des dégâts de Nature à lui et à tous ceux qui sont proches. Sautez dans l’eau pour le laver, donc restez près du bord.
+- **Rotting Spit** touche tous ceux qui sont devant.
+- La première fois qu’il atteint 0 %, **Kathris the Haunted** apparaît. Tankez-la jusqu’à environ 60 % : elle possède alors Gharalis, qui revient avec **Unstable Possession**, 5 % de dégâts infligés en plus et 20 % de dégâts subis en plus. Gardez vos temps de recharge pour cette partie. À 0 %, Kathris ressort ; vers 40 %, elle étourdit le raid avec Piercing Wail et s’envole. C’est le boss suivant.
+
+### Ancient of Decay
+
+Le premier boss du chemin est est un gardien-arbre du Verdant Labyrinth, avec 20 % de points de vie en moins depuis le 10 décembre. Prévoyez deux tanks, 5 soigneurs, des joueurs qui guérissent les maladies et la Nature Resistance d’un Shaman ou d’un Hunter. Il n’y a pas d’adds, donc les dégâts monocibles priment.
+
+- **Rotting Breath** est un cône frontal qui réduit les soins reçus de 25 % par cumul et ne se dissipe pas. Seul le tank se tient devant ; changez de tank pour faire tomber les cumuls.
+- **Mycosis** est une maladie à dégâts de Nature sur des joueurs au hasard, tanks compris. Guérissez-la. Depuis le 10 décembre, elle inflige 20 % de moins.
+- **Spore-Scarred** augmente les dégâts de Nature subis de 20 % et se cumule. Les joueurs avec des cumuls sont les plus exposés à la capacité suivante.
+- **Putrefaction** est la plus mortelle : après une longue incantation, des champignons éclatent là où les joueurs se tenaient au début de l’incantation. Restez groupés de façon lâche et éloignez-vous dès qu’il commence à incanter.
+
+Après lui, le chemin continue vers le Time-Lost Battalion.
 
 ### Anara Chillwind
 

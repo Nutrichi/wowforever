@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Guía de Upper Blackrock Spire para WoW Forever: Seal, ruta y jefes"
 description: "Cómo hacer Upper Blackrock Spire en WoW Forever: la subida por Blackrock Mountain, el Seal of Ascension, Emberseer, la Rookery, Rend Blackhand y Gyth, The Beast y General Drakkisath."
 short: "Guía"
-updated: 2026-11-13
+updated: 2026-12-11
 lang: es
 manual: true
 sources:
@@ -60,7 +60,7 @@ Limpia primero la sala; puede haber Blackhand Assassins escondidos. Flamebreak g
 
 ### General Drakkisath
 
-El combate más duro de la mazmorra. Cada tanque coge un Chromatic Elite Guard; mata primero a los guardias y luego a Drakkisath. Gíralo lejos del grupo por su aliento y Cleave. Conflagration deja fuera al tanque un momento, así que el segundo tanque provoca. En Classic, un Hunter o un Mage solía pasearlo por la Furnace mientras morían los guardias.
+El combate más duro de la mazmorra. Cada tanque coge un Chromatic Elite Guard; mata primero a los guardias y luego a Drakkisath. Gíralo lejos del grupo por su aliento y Cleave. Conflagration deja fuera al tanque un momento, así que el segundo tanque provoca. En Classic, un Hunter o un Mage solía pasearlo por la Furnace mientras morían los guardias. Desde el hotfix del 10 de diciembre, los guardias vuelven cuando el combate se reinicia, así que matarlos, reiniciar a Drakkisath y combatirlo solo ya no funciona. Rend Blackhand, Pyroguard Emberseer y Lord Valthalak cuentan como élite desde el mismo hotfix.
 
 ## Lo que aún no se sabe
 

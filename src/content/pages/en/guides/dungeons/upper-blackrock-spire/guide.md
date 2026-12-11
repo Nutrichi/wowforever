@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Upper Blackrock Spire guide for WoW Forever: Seal, route and bosses"
 description: "How to run Upper Blackrock Spire in WoW Forever: the way up Blackrock Mountain, the Seal of Ascension, Emberseer, the Rookery, Rend Blackhand and Gyth, The Beast and General Drakkisath."
 short: "Guide"
-updated: 2026-11-13
+updated: 2026-12-11
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -59,7 +59,7 @@ Clear the room first; Blackhand Assassins may hide there. Flamebreak hits everyo
 
 ### General Drakkisath
 
-The hardest fight of the dungeon. Each tank takes one Chromatic Elite Guard; kill the guards first, then Drakkisath. Turn him away from the group because of his breath and Cleave. Conflagration takes the tank out for a moment, so the second tank taunts. In Classic, many groups had a Hunter or Mage lead him around The Furnace while the guards died.
+The hardest fight of the dungeon. Each tank takes one Chromatic Elite Guard; kill the guards first, then Drakkisath. Turn him away from the group because of his breath and Cleave. Conflagration takes the tank out for a moment, so the second tank taunts. In Classic, many groups had a Hunter or Mage lead him around The Furnace while the guards died. Since the hotfix of 10 December the guards come back when the fight resets, so killing them, resetting Drakkisath and fighting him alone no longer works. Rend Blackhand, Pyroguard Emberseer and Lord Valthalak count as elite since the same hotfix.
 
 ## What is not known yet
 

@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "De gids van Upper Blackrock Spire voor WoW Forever: route en bazen"
 description: "Zo speel je Upper Blackrock Spire in WoW Forever: de weg naar boven in Blackrock Mountain, de Seal of Ascension, Emberseer, de Rookery, Rend Blackhand en Gyth, The Beast en General Drakkisath."
 short: "Gids"
-updated: 2026-11-13
+updated: 2026-12-11
 lang: nl
 manual: true
 sources:
@@ -60,7 +60,7 @@ Ruim eerst de zaal op; er kunnen Blackhand Assassins verstopt zitten. Flamebreak
 
 ### General Drakkisath
 
-Het zwaarste gevecht van de dungeon. Elke tank neemt een Chromatic Elite Guard; dood eerst de guards, dan Drakkisath. Draai hem weg van de groep door zijn breath en Cleave. Conflagration schakelt de tank even uit, dus de tweede tank taunt. In Classic liet een Hunter of Mage hem vaak rondlopen door de Furnace terwijl de guards stierven.
+Het zwaarste gevecht van de dungeon. Elke tank neemt een Chromatic Elite Guard; dood eerst de guards, dan Drakkisath. Draai hem weg van de groep door zijn breath en Cleave. Conflagration schakelt de tank even uit, dus de tweede tank taunt. In Classic liet een Hunter of Mage hem vaak rondlopen door de Furnace terwijl de guards stierven. Sinds de hotfix van 10 december komen de wachters terug als het gevecht reset, dus ze doden, Drakkisath resetten en hem alleen bevechten werkt niet meer. Rend Blackhand, Pyroguard Emberseer en Lord Valthalak tellen sinds dezelfde hotfix als elite.
 
 ## Wat nog niet bekend is
 

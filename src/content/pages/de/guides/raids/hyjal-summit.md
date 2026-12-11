@@ -16,6 +16,8 @@ faq:
   - q: "Wo ist der nächste Flugpunkt bei Hyjal Summit?"
     a: "Fayran Elthas auf Mount Hyjal, bei /way 68.6 44.0, für Allianz und Horde gleich."
 sources:
+  - name: "Warcraft Tavern, Hyjal Summit boss guides"
+    url: "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/"
   - name: "Blizzard Entertainment, die Raids vom 9. Dezember"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, die Startzeiten"
@@ -53,8 +55,8 @@ Hyjal Summit beginnt mit Bandalar, dem Summit Guardian, einem Zentauren, der The
 
 | Weg | Gebiet | Bekannte Bosse |
 |---|---|---|
-| **Nord** | The Undergrove | Old Gloomlurker, dann Gharalis the Abyssal |
-| **Ost** | Verdant Labyrinth | Ancient of Decay |
+| **Nord** | The Undergrove | Old Gloomlurker, dann Gharalis the Abyssal, dann Kathris the Haunted |
+| **Ost** | Verdant Labyrinth | Ancient of Decay, dann Time-Lost Battalion |
 | **Süd** | Southern Peaks | Anara Chillwind, dann Elder Minderel |
 
 Die 13 Bosse sind Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound und The Wild King. Welcher Flügel die übrigen hat, ist noch nicht bestätigt. Die Gilde Vexillum [schaffte den Raid als Erste](/de/news/vexillum-is-first-to-clear-hyjal-summit/), in der Nacht nach der Öffnung.
@@ -63,7 +65,7 @@ Seit den Hotfixes vom 10. Dezember macht jeder Gegner in Hyjal Summit 25 % wenig
 
 ### Bandalar
 
-Nimm zwei Tanks und 4 bis 5 Heiler mit. Bandalar hat 1,88 Millionen Gesundheit.
+Nimm zwei Tanks und 4 bis 5 Heiler mit. Bandalar hatte vor dem Nerf vom 10. Dezember 1,88 Millionen Gesundheit, jetzt 20 % weniger. Nature Resistance von einem Shaman oder Hunter hilft gegen seinen Naturschaden.
 
 - **Wild Slash** trifft einen Kegel von 15 Metern vor ihm mit Naturschaden. Dreh ihn vom Raid weg.
 - **Entangling Roots** wurzelt 5 Spieler fest und verursacht Naturschaden über Zeit. Bannen.
@@ -78,6 +80,28 @@ Der erste Boss des Nordwegs hat 1,42 Millionen Gesundheit und versteckt sich in 
 - Bleib aus dem Wasser, bis die Gruppe bereit ist. Der Tank geht zuerst hinein; wer während des Kampfs das Wasser verlässt, setzt den Boss zurück. Achte beim Platzieren auf seinen Rückstoß.
 - Ein **Foglurker** mit 1,2 Millionen Gesundheit braucht den zweiten Tank und einen eigenen Heiler. Der Rest des Raids ignoriert ihn.
 - **Beseech the Mists** ruft irgendwo im Gebiet einen Mist-Forgotten Horror mit 75.000 Gesundheit. Er kanalisiert Writhing Agony auf den Raid, bis er stirbt: finden und schnell töten.
+
+### Gharalis the Abyssal
+
+Der zweite Boss des Nordwegs ist eine untote Seebestie, die im Wasser von The Undergrove schwimmt. Nimm zwei Tanks und 4 bis 5 Heiler mit, die auf Schlachtzugsheilung achten.
+
+- **Start.** Gharalis ist nicht anwählbar, solange er schwimmt. Hol die Pearls of Elune vom Grund und leg sie auf die leeren Sockel auf der Plattform; eine Perle kannst du nur kurz halten, daher sind Druids in Aquatic Form ideal. Danach klettert er auf die Plattform. Wartet am Rand, damit ihr ihn nicht zu früh pullt.
+- **Vicious Bite** lässt den Tank 20 Sekunden lang bluten. Wechselt den Tank.
+- **Boiling Scream** trifft den ganzen Schlachtzug und hinterlässt 30 Sekunden lang körperlichen Schaden über Zeit, kurz danach kommt er wieder. Seit dem 10. Dezember trifft er zuerst 10 % schwächer und über Zeit 20 % schwächer.
+- **Reeking Miasma** verlangsamt einen zufälligen Spieler um 30 % und macht Naturschaden an ihm und allen in der Nähe. Spring ins Wasser, um es abzuwaschen, also bleib nah am Rand.
+- **Rotting Spit** trifft alle, die davorstehen.
+- Wenn er das erste Mal 0 % erreicht, erscheint **Kathris the Haunted**. Tankt sie auf etwa 60 %: Dann übernimmt sie Gharalis, und er kehrt mit **Unstable Possession** zurück, 5 % mehr verursachtem und 20 % mehr erlittenem Schaden. Spar deine Abklingzeiten für diesen Teil. Bei 0 % kommt Kathris wieder heraus; bei etwa 40 % betäubt sie den Schlachtzug mit Piercing Wail und fliegt davon. Sie ist der nächste Boss.
+
+### Ancient of Decay
+
+Der erste Boss des Ostwegs ist ein Baumwächter des Verdant Labyrinth, mit 20 % weniger Gesundheit seit dem 10. Dezember. Nimm zwei Tanks, 5 Heiler, Spieler, die Krankheiten entfernen, und Nature Resistance von einem Shaman oder Hunter mit. Es gibt keine Adds, also gewinnt hier Einzelzielschaden.
+
+- **Rotting Breath** ist ein Kegel nach vorn, der die erhaltene Heilung pro Stapel um 25 % senkt und sich nicht bannen lässt. Nur der Tank steht vorn; wechselt den Tank, damit die Stapel ablaufen.
+- **Mycosis** ist eine Krankheit mit Naturschaden auf zufälligen Spielern, Tanks eingeschlossen. Entfernt sie. Seit dem 10. Dezember macht sie 20 % weniger.
+- **Spore-Scarred** erhöht den erlittenen Naturschaden um 20 % und stapelt. Spieler mit Stapeln sind bei der nächsten Fähigkeit am meisten gefährdet.
+- **Putrefaction** ist am tödlichsten: Nach einem langen Zauber platzen Pilze dort auf, wo die Spieler zu Beginn des Zaubers standen. Steht locker zusammen und geht weg, sobald er zu zaubern beginnt.
+
+Nach ihm geht der Weg weiter zum Time-Lost Battalion.
 
 ### Anara Chillwind
 

@@ -15,6 +15,8 @@ faq:
   - q: "Where is the closest flight path to Hyjal Summit?"
     a: "Fayran Elthas on Mount Hyjal, at /way 68.6 44.0, for Alliance and Horde alike."
 sources:
+  - name: "Warcraft Tavern, Hyjal Summit boss guides"
+    url: "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/"
   - name: "Blizzard Entertainment, the raids of 9 December"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, release times"
@@ -52,8 +54,8 @@ Hyjal Summit opens with Bandalar, the Summit Guardian, a centaur who guards The 
 
 | Path | Area | Bosses known so far |
 |---|---|---|
-| **North** | The Undergrove | Old Gloomlurker, then Gharalis the Abyssal |
-| **East** | Verdant Labyrinth | Ancient of Decay |
+| **North** | The Undergrove | Old Gloomlurker, then Gharalis the Abyssal, then Kathris the Haunted |
+| **East** | Verdant Labyrinth | Ancient of Decay, then Time-Lost Battalion |
 | **South** | Southern Peaks | Anara Chillwind, then Elder Minderel |
 
 The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound and The Wild King. Which wing holds the others, is not confirmed yet. The guild Vexillum was the [first to clear the raid](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened.
@@ -62,7 +64,7 @@ Since the hotfixes of 10 December every enemy in Hyjal Summit deals 25% less mel
 
 ### Bandalar
 
-Bring two tanks and 4 to 5 healers. Bandalar has 1.88 million health.
+Bring two tanks and 4 to 5 healers. Bandalar had 1.88 million health before the nerf of 10 December, now 20% less. Nature Resistance from a Shaman or Hunter helps against his Nature damage.
 
 - **Wild Slash** hits a 15-yard cone in front of him with Nature damage. Turn him away from the raid.
 - **Entangling Roots** roots 5 players and deals Nature damage over time. Dispel it.
@@ -77,6 +79,28 @@ The first boss of the northern path has 1.42 million health and hides in a lake.
 - Stay out of the water until the group is ready. The tank goes in first; leaving the water during the fight resets the boss. Mind his knockback when you position him.
 - A **Foglurker** with 1.2 million health needs the second tank and its own healer. The rest of the raid ignores it.
 - **Beseech the Mists** spawns a Mist-Forgotten Horror with 75,000 health somewhere in the area. It channels Writhing Agony on the raid until it dies, so find it and kill it fast.
+
+### Gharalis the Abyssal
+
+The second boss of the northern path is an undead sea beast that swims in the water of The Undergrove. Bring two tanks and 4 to 5 healers who focus on raid healing.
+
+- **Start.** Gharalis cannot be targeted while he swims. Pick up the Pearls of Elune from the bottom and place them on the empty pedestals on the platform; you can hold a pearl only for a short time, so Druids in Aquatic Form are ideal. Then he climbs onto the platform. Wait at the edge so you do not pull him early.
+- **Vicious Bite** makes the tank bleed for 20 seconds. Swap tanks.
+- **Boiling Scream** hits the whole raid and leaves Physical damage over time for 30 seconds, and comes back soon after. Since 10 December it hits 10% less at first and 20% less over time.
+- **Reeking Miasma** slows a random player by 30% and deals Nature damage to them and everyone nearby. Jump into the water to wash it off, so stand near the edge.
+- **Rotting Spit** hits everyone in front of it.
+- The first time he reaches 0%, **Kathris the Haunted** appears. Tank her down to about 60%: she then possesses Gharalis and he returns with **Unstable Possession**, 5% more damage dealt and 20% more damage taken. Save your cooldowns for this part. At 0% Kathris comes out again; at about 40% she stuns the raid with Piercing Wail and flies off. She is the next boss.
+
+### Ancient of Decay
+
+The first boss of the eastern path is a tree guardian of the Verdant Labyrinth, with 20% less health since 10 December. Bring two tanks, 5 healers, players who cleanse diseases and Nature Resistance from a Shaman or Hunter. There are no adds, so single target damage wins here.
+
+- **Rotting Breath** is a frontal cone that cuts healing taken by 25% per stack and cannot be dispelled. Only the tank stands in front; swap tanks so the stacks fall off.
+- **Mycosis** is a disease with Nature damage on random players, tanks included. Cleanse it. Since 10 December it deals 20% less.
+- **Spore-Scarred** raises Nature damage taken by 20% and stacks. Players with stacks are the most at risk from the next ability.
+- **Putrefaction** is the deadliest: after a long cast, mushrooms burst where players stood when the cast began. Stand loosely together and move away as soon as he starts casting.
+
+After him the path goes on to the Time-Lost Battalion.
 
 ### Anara Chillwind
 

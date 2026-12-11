@@ -3,7 +3,7 @@ title: "Shaman in WoW Forever"
 metaTitle: "WoW Forever Shaman: specs, talenten, rotatie, stats, BiS en levelen"
 description: "Alles over de Shaman in WoW Forever op één pagina: Elemental, Enhancement en Restoration, totems, talenten, rotatie, stats, BiS-lijsten, levelen, rassen en tips."
 short: "Shaman"
-updated: 2026-11-18
+updated: 2026-12-11
 lang: nl
 manual: true
 toc: true
@@ -81,7 +81,7 @@ De [Shaman-levelgids](/nl/classes/shaman/leveling/) heeft de build voor elk leve
 
 ### Classquests
 
-Een Shaman leert zijn totems via classquests: eerst de Earth-totem, dan Fire, Water en Air. Dwarves hebben hun eigen totemquests. De stappen per factie staan in de [levelgids](/nl/classes/shaman/leveling/).
+Een Shaman leert zijn totems via classquests: eerst de Earth-totem, dan Fire, Water en Air. Dwarves hebben hun eigen totemquests. De stappen per factie staan in de [levelgids](/nl/classes/shaman/leveling/). Alle totems, Call of the Elements en Totemic Recall staan in de [gids voor de Shaman-totems](/nl/classes/shaman/totems/).
 
 ## Rassen en beroepen
 

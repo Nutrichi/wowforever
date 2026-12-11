@@ -3,7 +3,7 @@ title: "PvP in WoW Forever erklärt: Rank Points, Honor und jeder Rang"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor und alle 14 Ränge"
 description: "So funktioniert PvP in WoW Forever: Rank Points (RP) und Wochenlimit, Honor, Marks of Honor, alle 14 Ränge mit Belohnungen, Schlachtfelder, Stufenbereiche und Darkspear Islands."
 short: "PvP"
-updated: 2026-12-07
+updated: 2026-12-11
 lang: de
 manual: true
 faq:
@@ -112,6 +112,8 @@ Forever hat vier Schlachtfelder. Du meldest dich allein oder als Gruppe an, aber
 | **Arathi Basin** | 20-29, 30-39, 40-49, 50-59, 60 |
 | **Darkspear Islands** | 30-39, 40-49, 50-59, 60 |
 | **Alterac Valley** | 51-60 |
+
+Seit dem Hotfix vom 10. Dezember bringt eine eroberte Flagge in Warsong Gulch 180 Honor statt 80.
 
 ## Wo du dich anmeldest
 

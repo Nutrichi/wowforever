@@ -3,7 +3,7 @@ title: "Shaman in WoW Forever"
 metaTitle: "WoW Forever Shaman: Specs, Talente, Rotation, Werte, BiS und Leveln"
 description: "Alles zum Shaman in WoW Forever auf einer Seite: Elemental, Enhancement und Restoration, Totems, Talente, Rotation, Werte, BiS-Listen, Leveln, Völker und Tipps."
 short: "Shaman"
-updated: 2026-11-18
+updated: 2026-12-11
 lang: de
 manual: true
 toc: true
@@ -81,7 +81,7 @@ Der [Shaman-Levelguide](/de/classes/shaman/leveling/) hat den Build für jedes L
 
 ### Klassenquests
 
-Ein Shaman lernt seine Totems über Klassenquests: zuerst das Earth-Totem, dann Fire, Water und Air. Dwarves haben eigene Totemquests. Die Schritte pro Fraktion stehen im [Levelguide](/de/classes/shaman/leveling/).
+Ein Shaman lernt seine Totems über Klassenquests: zuerst das Earth-Totem, dann Fire, Water und Air. Dwarves haben eigene Totemquests. Die Schritte pro Fraktion stehen im [Levelguide](/de/classes/shaman/leveling/). Alle Totems, Call of the Elements und Totemic Recall stehen im [Guide zu den Shaman-Totems](/de/classes/shaman/totems/).
 
 ## Völker und Berufe
 

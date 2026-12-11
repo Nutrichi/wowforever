@@ -3,7 +3,7 @@ title: "PvP in WoW Forever uitgelegd: Rank Points, Honor en elke rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor en alle 14 ranks"
 description: "Zo werkt PvP in WoW Forever: Rank Points (RP) en de weeklimiet, Honor, Marks of Honor, alle 14 ranks met hun beloningen, battlegrounds, brackets en Darkspear Islands."
 short: "PvP"
-updated: 2026-12-07
+updated: 2026-12-11
 lang: nl
 manual: true
 faq:
@@ -112,6 +112,8 @@ Forever heeft vier battlegrounds. Je gaat alleen of als groep in de wachtrij, ma
 | **Arathi Basin** | 20-29, 30-39, 40-49, 50-59, 60 |
 | **Darkspear Islands** | 30-39, 40-49, 50-59, 60 |
 | **Alterac Valley** | 51-60 |
+
+Sinds de hotfix van 10 december geeft een vlag veroveren in Warsong Gulch 180 Honor, tegenover 80 voordien.
 
 ## Waar je in de wachtrij gaat
 

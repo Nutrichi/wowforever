@@ -3,7 +3,7 @@ title: "Shaman in WoW Forever"
 metaTitle: "WoW Forever Shaman: specs, talents, rotation, stats, BiS and leveling"
 description: "Everything about the Shaman in WoW Forever on one page: Elemental, Enhancement and Restoration, totems, talents, rotation, stat priority, BiS lists, leveling, races and tips."
 short: "Shaman"
-updated: 2026-11-18
+updated: 2026-12-11
 lang: en
 toc: true
 faq:
@@ -80,7 +80,7 @@ The [Shaman leveling guide](/classes/shaman/leveling/) has the build for every l
 
 ### Class quests
 
-A Shaman learns its totems from class quests: the Earth totem first, then Fire, Water and Air. Dwarves have their own totem quests. The steps per faction are in the [leveling guide](/classes/shaman/leveling/).
+A Shaman learns its totems from class quests: the Earth totem first, then Fire, Water and Air. Dwarves have their own totem quests. The steps per faction are in the [leveling guide](/classes/shaman/leveling/). All totems, Call of the Elements and Totemic Recall are in the [Shaman totems guide](/classes/shaman/totems/).
 
 ## Races and professions
 

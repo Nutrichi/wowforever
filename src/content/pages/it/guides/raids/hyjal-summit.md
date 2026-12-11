@@ -16,6 +16,8 @@ faq:
   - q: "Dov’è il punto di volo più vicino a Hyjal Summit?"
     a: "Fayran Elthas su Mount Hyjal, a /way 68.6 44.0, lo stesso per Alleanza e Orda."
 sources:
+  - name: "Warcraft Tavern, Hyjal Summit boss guides"
+    url: "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/"
   - name: "Blizzard Entertainment, le incursioni del 9 dicembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, gli orari di apertura"
@@ -53,8 +55,8 @@ Hyjal Summit si apre con Bandalar, il Summit Guardian, un centauro che sorveglia
 
 | Sentiero | Zona | Boss noti |
 |---|---|---|
-| **Nord** | The Undergrove | Old Gloomlurker, poi Gharalis the Abyssal |
-| **Est** | Verdant Labyrinth | Ancient of Decay |
+| **Nord** | The Undergrove | Old Gloomlurker, poi Gharalis the Abyssal, poi Kathris the Haunted |
+| **Est** | Verdant Labyrinth | Ancient of Decay, poi Time-Lost Battalion |
 | **Sud** | Southern Peaks | Anara Chillwind, poi Elder Minderel |
 
 I 13 boss sono Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound e The Wild King. Quale ala ospiti gli altri non è ancora confermato. La gilda Vexillum ha [completato per prima l'incursione](/it/news/vexillum-is-first-to-clear-hyjal-summit/), nella notte dopo l'apertura.
@@ -63,7 +65,7 @@ Dagli hotfix del 10 dicembre ogni nemico di Hyjal Summit infligge il 25% di dann
 
 ### Bandalar
 
-Porta due tank e 4 o 5 guaritori. Bandalar ha 1,88 milioni di salute.
+Porta due tank e 4 o 5 guaritori. Bandalar aveva 1,88 milioni di salute prima del nerf del 10 dicembre, ora il 20% in meno. La Nature Resistance di uno Shaman o di un Hunter aiuta contro i suoi danni da Nature.
 
 - **Wild Slash** colpisce un cono di 15 metri davanti a lui con danni Nature. Giralo lontano dall'incursione.
 - **Entangling Roots** immobilizza 5 giocatori e infligge danni Nature nel tempo. Dissipalo.
@@ -78,6 +80,28 @@ Il primo boss del sentiero nord ha 1,42 milioni di salute e si nasconde in un la
 - Resta fuori dall'acqua finché il gruppo non è pronto. Il tank entra per primo; uscire dall'acqua durante lo scontro resetta il boss. Tieni conto del suo knockback quando lo posizioni.
 - Un **Foglurker** con 1,2 milioni di salute richiede il secondo tank e un guaritore dedicato. Il resto dell'incursione lo ignora.
 - **Beseech the Mists** fa comparire da qualche parte una Mist-Forgotten Horror con 75.000 di salute. Canalizza Writhing Agony sull'incursione finché non muore: trovala e uccidila in fretta.
+
+### Gharalis the Abyssal
+
+Il secondo boss del sentiero nord è una bestia marina non morta che nuota nell’acqua di The Undergrove. Porta due tank e 4 o 5 guaritori concentrati sulle cure all’incursione.
+
+- **Inizio.** Gharalis non è selezionabile finché nuota. Raccogli le Pearls of Elune dal fondo e mettile sui piedistalli vuoti della piattaforma; puoi tenere una perla solo per poco, quindi i Druid in Aquatic Form sono perfetti. Poi sale sulla piattaforma. Aspetta sul bordo per non attirarlo troppo presto.
+- **Vicious Bite** fa sanguinare il tank per 20 secondi. Cambiate tank.
+- **Boiling Scream** colpisce tutta l’incursione e lascia danni fisici nel tempo per 30 secondi, poi torna poco dopo. Dal 10 dicembre colpisce il 10% in meno all’inizio e il 20% in meno nel tempo.
+- **Reeking Miasma** rallenta del 30% un giocatore a caso e infligge danni da Nature a lui e a chi gli sta vicino. Tuffati in acqua per lavarlo via, quindi resta vicino al bordo.
+- **Rotting Spit** colpisce chi sta davanti.
+- La prima volta che arriva allo 0%, compare **Kathris the Haunted**. Tankala fino al 60% circa: allora possiede Gharalis, che torna con **Unstable Possession**, 5% di danni inflitti in più e 20% di danni subiti in più. Tieni i tempi di recupero per questa parte. Allo 0% Kathris esce di nuovo; verso il 40% stordisce l’incursione con Piercing Wail e vola via. È il boss successivo.
+
+### Ancient of Decay
+
+Il primo boss del sentiero est è un guardiano albero del Verdant Labyrinth, con il 20% di salute in meno dal 10 dicembre. Porta due tank, 5 guaritori, giocatori che rimuovono le malattie e la Nature Resistance di uno Shaman o di un Hunter. Non ci sono add, quindi qui vince il danno su bersaglio singolo.
+
+- **Rotting Breath** è un cono frontale che riduce le cure ricevute del 25% per accumulo e non si può dissolvere. Solo il tank sta davanti; cambiate tank per far cadere gli accumuli.
+- **Mycosis** è una malattia con danni da Nature su giocatori a caso, tank compresi. Rimuovila. Dal 10 dicembre infligge il 20% in meno.
+- **Spore-Scarred** aumenta del 20% i danni da Nature subiti e si accumula. I giocatori con accumuli sono i più esposti alla capacità successiva.
+- **Putrefaction** è la più letale: dopo un lancio lungo, scoppiano funghi dove stavano i giocatori all’inizio del lancio. State vicini ma non ammassati e allontanatevi appena inizia a lanciarla.
+
+Dopo di lui il sentiero prosegue verso il Time-Lost Battalion.
 
 ### Anara Chillwind
 

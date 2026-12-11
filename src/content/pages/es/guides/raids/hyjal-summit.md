@@ -16,6 +16,8 @@ faq:
   - q: "¿Dónde está el punto de vuelo más cercano a Hyjal Summit?"
     a: "Fayran Elthas en Mount Hyjal, en /way 68.6 44.0, el mismo para Alianza y Horda."
 sources:
+  - name: "Warcraft Tavern, Hyjal Summit boss guides"
+    url: "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/"
   - name: "Blizzard Entertainment, las bandas del 9 de diciembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, las horas de apertura"
@@ -53,8 +55,8 @@ Hyjal Summit empieza con Bandalar, el Summit Guardian, un centauro que guarda Th
 
 | Camino | Zona | Jefes conocidos |
 |---|---|---|
-| **Norte** | The Undergrove | Old Gloomlurker, luego Gharalis the Abyssal |
-| **Este** | Verdant Labyrinth | Ancient of Decay |
+| **Norte** | The Undergrove | Old Gloomlurker, luego Gharalis the Abyssal, luego Kathris the Haunted |
+| **Este** | Verdant Labyrinth | Ancient of Decay, luego Time-Lost Battalion |
 | **Sur** | Southern Peaks | Anara Chillwind, luego Elder Minderel |
 
 Los 13 jefes son Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound y The Wild King. Qué ala tiene a los demás aún no está confirmado. La hermandad Vexillum fue la [primera en completar la banda](/es/news/vexillum-is-first-to-clear-hyjal-summit/), la noche después de la apertura.
@@ -63,7 +65,7 @@ Desde las correcciones del 10 de diciembre cada enemigo de Hyjal Summit hace un 
 
 ### Bandalar
 
-Lleva dos tanques y de 4 a 5 sanadores. Bandalar tiene 1,88 millones de salud.
+Lleva dos tanques y de 4 a 5 sanadores. Bandalar tenía 1,88 millones de salud antes del nerfeo del 10 de diciembre, ahora un 20 % menos. La Nature Resistance de un Shaman o un Hunter ayuda contra su daño de Nature.
 
 - **Wild Slash** golpea un cono de 15 metros delante de él con daño de Nature. Gíralo lejos de la banda.
 - **Entangling Roots** inmoviliza a 5 jugadores y hace daño de Nature con el tiempo. Disípalo.
@@ -78,6 +80,28 @@ El primer jefe del camino norte tiene 1,42 millones de salud y se esconde en un 
 - No entres al agua hasta que el grupo esté listo. El tanque entra primero; salir del agua durante el combate reinicia al jefe. Ten en cuenta su derribo al colocarlo.
 - Un **Foglurker** con 1,2 millones de salud necesita al segundo tanque y su propio sanador. El resto de la banda lo ignora.
 - **Beseech the Mists** hace aparecer en algún lugar una Mist-Forgotten Horror con 75.000 de salud. Canaliza Writhing Agony sobre la banda hasta morir: búscala y mátala rápido.
+
+### Gharalis the Abyssal
+
+El segundo jefe del camino norte es una bestia marina no muerta que nada en el agua de The Undergrove. Lleva dos tanques y de 4 a 5 sanadores centrados en sanar a la banda.
+
+- **Inicio.** Gharalis no se puede seleccionar mientras nada. Recoge las Pearls of Elune del fondo y colócalas en los pedestales vacíos de la plataforma; solo puedes llevar una perla poco tiempo, así que los Druids en Aquatic Form son ideales. Después sube a la plataforma. Espera en el borde para no atraerlo antes de tiempo.
+- **Vicious Bite** hace sangrar al tanque durante 20 segundos. Cambiad de tanque.
+- **Boiling Scream** golpea a toda la banda y deja daño físico en el tiempo durante 30 segundos, y vuelve poco después. Desde el 10 de diciembre golpea un 10 % menos al principio y un 20 % menos en el tiempo.
+- **Reeking Miasma** ralentiza un 30 % a un jugador al azar y hace daño de Nature a él y a todos los que estén cerca. Salta al agua para quitártelo, así que quédate cerca del borde.
+- **Rotting Spit** golpea a todos los que estén delante.
+- La primera vez que llega al 0 %, aparece **Kathris the Haunted**. Tanquéala hasta un 60 %: entonces posee a Gharalis y él vuelve con **Unstable Possession**, un 5 % más de daño causado y un 20 % más de daño recibido. Guarda tus reutilizaciones para esta parte. Al 0 % Kathris vuelve a salir; hacia el 40 % aturde a la banda con Piercing Wail y se va volando. Ella es el siguiente jefe.
+
+### Ancient of Decay
+
+El primer jefe del camino este es un guardián árbol del Verdant Labyrinth, con un 20 % menos de salud desde el 10 de diciembre. Lleva dos tanques, 5 sanadores, jugadores que quiten enfermedades y la Nature Resistance de un Shaman o un Hunter. No hay adds, así que aquí gana el daño a un solo objetivo.
+
+- **Rotting Breath** es un cono frontal que reduce la sanación recibida un 25 % por acumulación y no se puede disipar. Solo el tanque se pone delante; cambiad de tanque para que caigan las acumulaciones.
+- **Mycosis** es una enfermedad con daño de Nature sobre jugadores al azar, tanques incluidos. Quítala. Desde el 10 de diciembre hace un 20 % menos.
+- **Spore-Scarred** aumenta el daño de Nature recibido un 20 % y se acumula. Los jugadores con acumulaciones son los más expuestos a la siguiente habilidad.
+- **Putrefaction** es la más mortal: tras un lanzamiento largo, revientan setas donde estaban los jugadores al empezar el lanzamiento. Quedaos juntos pero separados y apartaos en cuanto empiece a lanzarla.
+
+Tras él, el camino sigue hacia el Time-Lost Battalion.
 
 ### Anara Chillwind
 

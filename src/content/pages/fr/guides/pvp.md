@@ -3,7 +3,7 @@ title: "Le PvP de WoW Forever expliqué : Rank Points, Honor et chaque rang"
 metaTitle: "PvP WoW Forever : Rank Points (RP), Honor et les 14 rangs"
 description: "Comment marche le PvP dans WoW Forever : Rank Points (RP) et plafond hebdo, Honor, Marks of Honor, les 14 rangs et leurs récompenses, champs de bataille et Darkspear Islands."
 short: "PvP"
-updated: 2026-12-07
+updated: 2026-12-11
 lang: fr
 manual: true
 faq:
@@ -112,6 +112,8 @@ Forever compte quatre champs de bataille. Vous vous inscrivez seul ou en groupe,
 | **Arathi Basin** | 20-29, 30-39, 40-49, 50-59, 60 |
 | **Darkspear Islands** | 30-39, 40-49, 50-59, 60 |
 | **Alterac Valley** | 51-60 |
+
+Depuis le hotfix du 10 décembre, capturer un drapeau à Warsong Gulch rapporte 180 d’Honor, contre 80 avant.
 
 ## Où s'inscrire
 

@@ -3,7 +3,7 @@ title: "Shaman en WoW Forever"
 metaTitle: "WoW Forever Shaman: specs, talentos, rotación, stats, BiS y subida"
 description: "Todo sobre el Shaman de WoW Forever en una página: Elemental, Enhancement y Restoration, tótems, talentos, rotación, estadísticas, listas BiS, subida, razas y consejos."
 short: "Shaman"
-updated: 2026-11-18
+updated: 2026-12-11
 lang: es
 manual: true
 toc: true
@@ -81,7 +81,7 @@ La [guía de subida del Shaman](/es/classes/shaman/leveling/) tiene la build par
 
 ### Misiones de clase
 
-Un Shaman aprende sus tótems con misiones de clase: primero el tótem de Earth, luego Fire, Water y Air. Los Dwarves tienen sus propias misiones de tótems. Los pasos por facción están en la [guía de subida](/es/classes/shaman/leveling/).
+Un Shaman aprende sus tótems con misiones de clase: primero el tótem de Earth, luego Fire, Water y Air. Los Dwarves tienen sus propias misiones de tótems. Los pasos por facción están en la [guía de subida](/es/classes/shaman/leveling/). Todos los tótems, Call of the Elements y Totemic Recall están en la [guía de tótems del Shaman](/es/classes/shaman/totems/).
 
 ## Razas y profesiones
 
