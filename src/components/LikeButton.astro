@@ -58,12 +58,12 @@ const isPost = variant === 'post';
     aria-pressed="false"
   >
     <Icon name="heart" size={isPost ? 17 : 14} class="wf-like__icon" />
-    <!--
+    {/*
       De naam voor een schermlezer staat als verborgen tekst in de knop en niet
       als aria-label. Zo bevat de toegankelijke naam ook het zichtbare getal
       ("Like this post, 12"), zoals WCAG 2.5.3 vraagt. Gevonden door
       Lighthouse op 11 september 2026.
-    -->
+    */}
     <span class="wf-sr">{t('post.like')}, </span>
     <span class="wf-like__count wf-nums" data-wf-like-count>{count}</span>
   </button>

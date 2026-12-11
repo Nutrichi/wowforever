@@ -36,7 +36,7 @@ const postId = `${post.collection}/${post.slug}`;
 
 <article class="wf-featured">
   <a class="wf-featured__shot" href={post.href} tabindex="-1" aria-hidden="true">
-    <!-- Het grootste element boven de vouw: meteen en met voorrang laden (§17). -->
+    {/* Het grootste element boven de vouw: meteen en met voorrang laden (§17). */}
     <PostImage image={post.image} alt={post.imageAlt ?? ''} variant="featured" eager>
       <CategoryBadge category={post.category} locale={locale} overlay />
     </PostImage>

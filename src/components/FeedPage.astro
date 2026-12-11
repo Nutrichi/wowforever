@@ -72,10 +72,10 @@ const leadLabel = lead?.picked
 ---
 
 <BaseLayout locale={locale} title={metaTitle} description={description}>
-  <!--
+  {/*
     Het grote beeld komt van YouTube of Twitch. De verbinding alvast openen
     scheelt tijd tot het grootste element op de pagina (§17, LCP).
-  -->
+  */}
   <link slot="head" rel="preconnect" href={clips ? 'https://i.ytimg.com' : 'https://static-cdn.jtvnw.net'} />
   <script type="application/ld+json" slot="head" is:inline set:html={JSON.stringify(jsonLd)} />
   {feed && lead && (
@@ -91,11 +91,11 @@ const leadLabel = lead?.picked
         listLabel={t('feed.listLabel')}
         emptyText={t('feed.noResults')}
       >
-        <!--
+        {/*
           Op Streams bovenaan: de eigen stream van Nutri, alleen als hij live
           is. Op Clips onder MOST VIEWED: zijn nieuwste video (Nutri, 6 oktober
           2026; tot dan stond die er boven).
-        -->
+        */}
         {streams && <YoutubeFeature slot="before" kind="stream" locale={locale} eager />}
         {clips && <YoutubeFeature slot="after" kind="video" locale={locale} />}
         {clips && (

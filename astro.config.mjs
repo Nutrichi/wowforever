@@ -166,6 +166,13 @@ export default defineConfig({
     enabled: false,
   },
 
+  /*
+   * Stijlen per component met een korte klasse (astro-xxxx) in plaats van het
+   * lange attribuut data-astro-cid-xxxx (11 december 2026). Zelfde specificiteit,
+   * dus dezelfde weergave, maar ongeveer 40 MB minder HTML over de hele site.
+   */
+  scopedStyleStrategy: 'class',
+
   build: {
     // Nette mappen zodat /nl/ met een slash werkt op GitHub Pages.
     format: 'directory',
@@ -206,5 +213,15 @@ export default defineConfig({
      * bouwt een controle de voorgebouwde bibliotheken van de dev-server om.
      */
     cacheDir: process.env.WF_VITE_CACHE || 'node_modules/.vite',
+    build: {
+      /*
+       * Scripts nooit in de pagina zelf (11 december 2026). Astro zette elk
+       * script onder 4 KB in elke pagina: zo'n 15 KB per pagina, 180 MB over de
+       * hele site en de reden dat de build boven de 1 GB van GitHub Pages ging.
+       * Als eigen bestand haalt de browser ze een keer op en bewaart ze.
+       * Andere bestanden (CSS, beelden) houden de gewone grens van 4 KB.
+       */
+      assetsInlineLimit: (file) => (/\.(js|mjs)$/.test(file) ? false : undefined),
+    },
   },
 });

@@ -187,13 +187,13 @@ const action = localizePath('', locale);
   }
 </style>
 
-<!--
+{/*
   Pagefind laden, buiten de bundelaar om. Vite verpakt elke import() in een
   hulpfunctie die hij pas na het bundelen invult, en Astro zet kleine scripts
   inline in de HTML; daar bleef die hulpfunctie leeg, met een fout bij elke
   toetsaanslag (11 september 2026). Een is:inline-script raakt Vite niet aan.
   Het veld staat twee keer op de pagina (koptekst en menu), vandaar ??=.
--->
+*/}
 <script is:inline>
   window.wfLoadPagefind ??= () => import('/pagefind/pagefind.js');
 </script>

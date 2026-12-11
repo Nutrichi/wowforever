@@ -35,11 +35,11 @@ const jsonLd = websiteJsonLd(locale, Astro.site);
       imagesizes={preload.imagesizes} fetchpriority="high" />
   )}
   <script type="application/ld+json" slot="head" is:inline set:html={JSON.stringify(jsonLd)} />
-  <!--
+  {/*
     Geen zichtbare paginakop: de feed begint meteen. De titel staat er alleen
     voor schermlezers en zoekmachines, want elke pagina heeft één h1 (§17).
     Zo doet FeedPage.astro het ook.
-  -->
+  */}
   <h1 class="wf-sr">{t('site.homeTitle')}</h1>
   <HomeGrid
     locale={locale}

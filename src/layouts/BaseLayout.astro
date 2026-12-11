@@ -142,7 +142,7 @@ gtag('config', '${ga4Id}');`;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!--
+    {/*
       De taal van deze browser (PROJECT_SPEC.md §8). Staat vóór de Google-tag,
       zodat een doorgestuurd bezoek niet dubbel telt. Op de server kan het
       niet: GitHub Pages leest de browsertaal niet.
@@ -153,7 +153,7 @@ gtag('config', '${ga4Id}');`;
          script naar navigator.languages, en alleen vanuit het Engels.
 
       Zonder localStorage gebeurt er niets. Zoekmachines merken er niets van.
-    -->
+    */}
     {index && (
       <script is:inline define:vars={{ langTargets, langCurrent }}>
         (function () {
@@ -194,10 +194,10 @@ gtag('config', '${ga4Id}');`;
       </script>
     )}
 
-    <!--
+    {/*
       Google tag (gtag.js). Hoog in de head, meteen na charset en viewport en
       vóór de title, en alleen op een indexeerbare pagina (§11.1).
-    -->
+    */}
     {withAnalytics && (
       <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`}></script>
     )}
@@ -210,15 +210,15 @@ gtag('config', '${ga4Id}');`;
     <meta name="generator" content={Astro.generator} />
 
     <link rel="canonical" href={canonical} />
-    <!-- Taalversies alleen op een indexeerbare pagina. -->
+    {/* Taalversies alleen op een indexeerbare pagina. */}
     {index && alternates.map((alt) => (
       <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
     ))}
     {index && xDefault && <link rel="alternate" hreflang="x-default" href={xDefault.href} />}
-    <!-- De nieuwsfeed in de taal van de pagina (lib/rss.ts), zodat lezers en aggregators hem vinden. -->
+    {/* De nieuwsfeed in de taal van de pagina (lib/rss.ts), zodat lezers en aggregators hem vinden. */}
     <link rel="alternate" type="application/rss+xml" title={`${t('site.title')} RSS`} href={rssPath(locale)} />
 
-    <!-- Alles gemaakt door tools/mkicon.py; Google wil een veelvoud van 48 px. -->
+    {/* Alles gemaakt door tools/mkicon.py; Google wil een veelvoud van 48 px. */}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
@@ -238,11 +238,11 @@ gtag('config', '${ga4Id}');`;
     <meta name="twitter:description" content={pageDescription} />
     <meta name="twitter:image" content={ogImage} />
 
-    <!-- De lettertypes staan op de site zelf; wat boven de vouw nodig is, laadt vooraf. -->
+    {/* De lettertypes staan op de site zelf; wat boven de vouw nodig is, laadt vooraf. */}
     <link rel="preload" href="/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/sourcesans3-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-    <!-- Gestructureerde data en wat een losse pagina verder nodig heeft (§11). -->
+    {/* Gestructureerde data en wat een losse pagina verder nodig heeft (§11). */}
     <slot name="head" />
 
     <script is:inline>
@@ -264,12 +264,12 @@ gtag('config', '${ga4Id}');`;
   <body>
     <a class="wf-skip" href="#wf-content">{t('skip.content')}</a>
 
-    <!--
+    {/*
       Koptekst en tweede balk plakken samen vast in één omhulling. Die
       omhulling is het banner-landmark, zodat ook de tweede balk (aftelchip,
       era-schakelaar, RestedXP) binnen een landmark valt; anders staat die
       inhoud nergens in en klaagt axe over `region`.
-    -->
+    */}
     <header class="wf-top">
       <Header locale={locale} nav={nav} pathname={pathname} />
       {countdown && (

@@ -61,11 +61,11 @@ const minSeconds = 4;
     <input type="text" name="nickname" maxlength="80" autocomplete="off" />
   </label>
 
-  <!--
+  {/*
     De honeypot. Onzichtbaar voor wie kijkt, maar een bot die alle velden
     invult verraadt zichzelf. Buiten de tabvolgorde en weggehouden bij
     schermlezers, zodat niemand hem per ongeluk invult.
-  -->
+  */}
   <div class="wf-submit__pot" aria-hidden="true">
     <label>
       Website
@@ -80,7 +80,7 @@ const minSeconds = 4;
     <p class="wf-submit__error" data-wf-submit-error role="alert" hidden></p>
   </div>
 
-  <!-- De teksten die het script nodig heeft, zonder ze in de JavaScript te zetten. -->
+  {/* De teksten die het script nodig heeft, zonder ze in de JavaScript te zetten. */}
   <template
     data-wf-submit-text
     data-send={t('submit.send')}

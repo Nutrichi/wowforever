@@ -34,7 +34,7 @@ const jsonLd = websiteJsonLd(locale, Astro.site);
       imagesizes={preload.imagesizes} fetchpriority="high" />
   )}
   <script type="application/ld+json" slot="head" is:inline set:html={JSON.stringify(jsonLd)} />
-  <!-- De kop alleen voor schermlezers, zoals in ../index.astro (§17). -->
+  {/* De kop alleen voor schermlezers, zoals in ../index.astro (§17). */}
   <h1 class="wf-sr">{t('site.homeTitle')}</h1>
   <HomeGrid
     locale={locale}

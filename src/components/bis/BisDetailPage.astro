@@ -212,7 +212,7 @@ const jsonLd = {
 
   <EraTabs slot="bar" locale={locale} current={list.era} hrefs={eraHrefs(locale)} counts={bisEraCounts()} keys={bisTabEras} />
 
-  <!-- De titel in de zoekresultaten noemt era en fase; anders lijken de fasen van een spec identiek. -->
+  {/* De titel in de zoekresultaten noemt era en fase; anders lijken de fasen van een spec identiek. */}
   <article class="wf-bisd" data-pagefind-body data-pagefind-meta={`title:${title}`}>
     <nav class="wf-bisd__crumb" aria-label={ui('crumb.label')} data-pagefind-ignore>
       {crumbs.slice(0, -1).map((crumb) => (

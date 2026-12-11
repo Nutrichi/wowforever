@@ -102,10 +102,10 @@ const jsonLd = {
   <meta property="article:modified_time" content={isoDateTime(post.updated)} slot="head" />
   <meta property="article:section" content={category?.label ?? post.category} slot="head" />
 
-  <!--
+  {/*
     Pagefind (§15) indexeert alleen wat binnen data-pagefind-body staat: de
     post zelf, zonder broodkruimel, hartje en bronregel.
-  -->
+  */}
   <article class="wf-post" data-pagefind-body>
     <div class="wf-post__hero">
       <PostImage
