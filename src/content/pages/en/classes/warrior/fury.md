@@ -3,7 +3,7 @@ title: "Fury Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: level 60 build, rotation and Rage"
 description: "The Fury Warrior in WoW Forever: the level 60 build with Cruelty, Unbridled Wrath and Death Wish, the rotation, Rage, stance dancing, stats, weapons and races."
 short: "Fury Warrior"
-updated: 2026-12-06
+updated: 2026-12-12
 lang: en
 faq:
   - q: "Is Fury Warrior good in WoW Forever?"
@@ -26,6 +26,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
 ---
+> **Coming 15 December**, with the weekly maintenance (16 December in Europe): Enrage gets a second part: any hit you take still has a 30% chance to give up to 10% more Physical damage, and a critical hit against you now always gives up to 25%, for 12 seconds. The tables below still show the current values, more in [our post](/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/blizzard-raises-class-damage-and-monster-health/).
 
 The Fury Warrior in WoW Forever is the berserker: two weapons, fast swings and a Rage bar that fills with every critical strike. The rotation is quick and reactive, and Cleave and Whirlwind make Fury one of the best specs against several enemies. This guide covers the level 60 build, rotation, Rage, stance dancing, stats, weapons and races.

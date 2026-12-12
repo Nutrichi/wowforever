@@ -3,7 +3,7 @@ title: "Guía del Arms Warrior en WoW Forever"
 metaTitle: "WoW Forever Arms Warrior: build de nivel 60, Rend, Overpower y Rage"
 description: "El Arms Warrior en WoW Forever: la build de nivel 60 con Bloodthrill, Improved Slam y Sweeping Strikes, la rotación, Rend y Overpower, la Rage, los stats y las razas."
 short: "Arms Warrior"
-updated: 2026-12-07
+updated: 2026-12-12
 lang: es
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
 ---
+> **Llega el 15 de diciembre**, con el mantenimiento semanal (el 16 de diciembre en Europa): Spearing Strike genera 15 de Rage en lugar de costarla y también hace su daño extra a objetivos con un escudo de absorción física, y Mortal Strike hace el 150% del daño del arma (antes el 100%). Las tablas de abajo aún muestran los valores actuales, más en [nuestra noticia](/es/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/blizzard-raises-class-damage-and-monster-health/).
 
 El Arms Warrior de WoW Forever blande una gran arma lenta. Rend sigue sangrando, Overpower se ilumina una y otra vez, y cada golpe arranca un trozo visible al enemigo. Muchos de sus talentos tiran hacia el PvP, lo que hace de Arms la elección natural para los campos de batalla. Esta guía cubre la build de nivel 60, la rotación, Rend y Overpower, la Rage, los stats, las armas y las razas.

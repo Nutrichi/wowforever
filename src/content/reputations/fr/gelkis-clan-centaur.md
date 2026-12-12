@@ -3,7 +3,7 @@ title: "Guide de réputation Gelkis Clan Centaur"
 description: "Gelkis Clan Centaur dans WoW Forever : chaque quête de Neutral à Exalted, l'intendant Molkar et ses douze recettes, les récompenses rares et le titre of the Gelkis."
 lang: fr
 manual: true
-updated: 2026-11-26
+updated: 2026-12-12
 faction: "Gelkis Clan Centaur"
 zone: "Desolace"
 side: both
@@ -36,7 +36,7 @@ La dernière quête, Khan Jehn, offre le choix entre trois objets rares : <a cla
 
 ## Pour commencer
 
-Chaque personnage commence à Neutral. Deux chemins mènent à Friendly : tuer des centaures Magram en Desolace, ou rendre un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> à Molkar avec Buying Friendship: Gelkis, qui donne 3 000 de réputation d'un coup. Si vous avez rejoint les Magram avant, mettez-les d'abord sur At War dans votre fenêtre de réputation. À Friendly, Strange Alliance / Gelkis Alliance ouvre la série de quêtes.
+Chaque personnage commence à Neutral. Deux chemins mènent à Friendly : tuer des centaures Magram en Desolace, ou rendre un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> à Molkar avec Buying Friendship: Gelkis, qui donne 3 000 de réputation d'un coup. Si vous avez rejoint les Magram avant, mettez-les d'abord sur At War dans votre fenêtre de réputation. Il existe aussi un changement unique : faites <a href="https://www.wowhead.com/forever/quest=96222">Khan Hratha</a> pour <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=253066">Umarak</a> au sud de Desolace (/way 43.6 78.8), puis parlez-lui pour changer de camp. À Friendly, Strange Alliance / Gelkis Alliance ouvre la série de quêtes.
 
 ## Les quêtes par niveau
 

@@ -3,7 +3,7 @@ title: "Guía de reputación de Magram Clan Centaur"
 description: "Magram Clan Centaur en WoW Forever: cada misión de Neutral a Exalted, el intendente Gorhak y sus doce recetas, las recompensas raras y el título of the Magram."
 lang: es
 manual: true
-updated: 2026-11-26
+updated: 2026-12-12
 faction: "Magram Clan Centaur"
 zone: "Desolace"
 side: both
@@ -36,7 +36,7 @@ La última misión, Khan Jehn, da a elegir entre tres objetos raros: <a class="w
 
 ## Cómo empezar
 
-Cada personaje empieza en Neutral. Hay dos caminos a Friendly: matar centauros Gelkis en Desolace, o entregar un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> a Gorhak con Buying Friendship: Magram, que da 3.000 de reputación de golpe. Si antes te uniste a los Gelkis, ponlos primero en At War en tu ventana de reputación. En Friendly, Brutal Politics / Magram Alliance abre la cadena de misiones.
+Cada personaje empieza en Neutral. Hay dos caminos a Friendly: matar centauros Gelkis en Desolace, o entregar un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> a Gorhak con Buying Friendship: Magram, que da 3.000 de reputación de golpe. Si antes te uniste a los Gelkis, ponlos primero en At War en tu ventana de reputación. También hay un cambio único: haz <a href="https://www.wowhead.com/forever/quest=96222">Khan Hratha</a> para <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=253066">Umarak</a> en el sur de Desolace (/way 43.6 78.8) y luego habla con él para cambiar de bando. En Friendly, Brutal Politics / Magram Alliance abre la cadena de misiones.
 
 ## Misiones por nivel
 

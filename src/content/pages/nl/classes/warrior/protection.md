@@ -3,7 +3,7 @@ title: "Protection Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Protection Warrior: tankbuild, threat en Rage"
 description: "De Protection Warrior in WoW Forever: de tankbuild voor level 60 met Master of Defense, Defiance en Vanguard, de threat-rotatie, debuffs, Rage, stats en races."
 short: "Protection Warrior"
-updated: 2026-11-22
+updated: 2026-12-12
 lang: nl
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/protection/"
 ---
+> **Komt op 15 december**, met het wekelijkse onderhoud (16 december in Europa): Iron Will wordt een talent van 3 punten dat Fear- en Stun-effecten tot 15% korter maakt (was 5 punten voor dezelfde 15%). De tabellen hieronder tonen nog de huidige waarden, meer in [ons bericht](/nl/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 De Protection Warrior in WoW Forever is de klassieke ridder: zware armor, een groot shield en geen magie, alleen kreten, stampen en klappen. Nieuwe talenten geven Rage bij elke block, dodge en parry, en Vanguard laat je chargen in Defensive Stance. Deze gids behandelt de build voor level 60, de threat-rotatie, debuffs, Rage, stats, gear en races.
 
 | | |

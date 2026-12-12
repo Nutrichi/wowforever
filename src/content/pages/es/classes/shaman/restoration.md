@@ -3,7 +3,7 @@ title: "Restoration Shaman en WoW Forever: la guía"
 metaTitle: "WoW Forever Restoration Shaman: build de sanación, tótems, maná"
 description: "El Restoration Shaman en WoW Forever: la build de sanación de nivel 60, Water Shield, Riptide y Chain Heal, los tótems, el maná, los stats y las razas."
 short: "Restoration Shaman"
-updated: 2026-12-06
+updated: 2026-12-12
 lang: es
 manual: true
 faq:
@@ -29,6 +29,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
+> **Llega el 15 de diciembre**, con el mantenimiento semanal (el 16 de diciembre en Europa): Riptide tiene un tiempo de reutilización de 8 segundos (antes 12), cura una vez al instante, recibe el doble del poder con hechizos y añade un 50% a Chain Heal. Purification también hace Healing Wave y Chain Heal hasta 0,5 segundos más rápidos, Tidal Focus ahorra hasta un 10% de maná y Mana Tide Totem da un 25% más. Las tablas de abajo aún muestran los valores actuales, más en [nuestra noticia](/es/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/shamans-lose-lava-burst-before-the-launch/).
 
 El Restoration Shaman de WoW Forever cura con unos pocos hechizos sencillos y llena el resto con utilidad. Chain Heal es la gran cura de grupo, Lesser Healing Wave salva a un objetivo en apuros y tus tótems mejoran a toda la banda. Lo nuevo en Forever son Riptide, Water Shield y Mindfulness, que atacan el problema más antiguo de la spec: el maná. Esta guía cubre la build de nivel 60, los talentos clave, la prioridad de curación, los tótems, el maná, los stats y las razas.

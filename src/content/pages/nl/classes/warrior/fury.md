@@ -3,7 +3,7 @@ title: "Fury Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Fury Warrior: build voor level 60, rotatie en Rage"
 description: "De Fury Warrior in WoW Forever: de build voor level 60 met Cruelty, Unbridled Wrath en Death Wish, de rotatie, Rage, stance dancing, stats, wapens en races."
 short: "Fury Warrior"
-updated: 2026-12-06
+updated: 2026-12-12
 lang: nl
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
 ---
+> **Komt op 15 december**, met het wekelijkse onderhoud (16 december in Europa): Enrage krijgt een tweede deel: elke klap die je krijgt heeft nog altijd 30% kans op tot 10% meer fysieke schade, en een kritieke treffer tegen jou geeft nu altijd tot 25%, 12 seconden lang. De tabellen hieronder tonen nog de huidige waarden, meer in [ons bericht](/nl/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/blizzard-raises-class-damage-and-monster-health/).
 
 De Fury Warrior in WoW Forever is de berserker: twee wapens, snelle slagen en een Rage-balk die vol loopt met elke critical strike. De rotatie is snel en reactief, en Cleave en Whirlwind maken Fury een van de beste specs tegen meerdere vijanden. Deze gids behandelt de build voor level 60, de rotatie, Rage, stance dancing, stats, wapens en races.

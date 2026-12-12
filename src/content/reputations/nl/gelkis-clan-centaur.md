@@ -3,7 +3,7 @@ title: "Reputatiegids voor Gelkis Clan Centaur"
 description: "Gelkis Clan Centaur in WoW Forever: elke quest van Neutral tot Exalted, quartermaster Molkar en zijn twaalf recepten, de rare questbeloningen en de titel of the Gelkis."
 lang: nl
 manual: true
-updated: 2026-11-26
+updated: 2026-12-12
 faction: "Gelkis Clan Centaur"
 zone: "Desolace"
 side: both
@@ -36,7 +36,7 @@ De laatste quest, Khan Jehn, laat je kiezen uit drie rare items: <a class="wf-wh
 
 ## Zo begin je
 
-Elk personage begint op Neutral. Twee wegen leiden naar Friendly: dood Magram-centaurs in Desolace, of lever een <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> in bij Molkar met Buying Friendship: Gelkis, goed voor 3.000 reputatie in één keer. Koos je eerder de kant van de Magram, zet ze dan eerst op At War in je reputatievenster. Op Friendly opent Strange Alliance / Gelkis Alliance de questreeks.
+Elk personage begint op Neutral. Twee wegen leiden naar Friendly: dood Magram-centaurs in Desolace, of lever een <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> in bij Molkar met Buying Friendship: Gelkis, goed voor 3.000 reputatie in één keer. Koos je eerder de kant van de Magram, zet ze dan eerst op At War in je reputatievenster. Er is ook een eenmalige wissel: doe <a href="https://www.wowhead.com/forever/quest=96222">Khan Hratha</a> voor <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=253066">Umarak</a> in het zuiden van Desolace (/way 43.6 78.8) en praat daarna met hem om van kant te wisselen. Op Friendly opent Strange Alliance / Gelkis Alliance de questreeks.
 
 ## Quests per standing
 

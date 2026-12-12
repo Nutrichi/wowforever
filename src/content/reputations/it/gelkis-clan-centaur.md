@@ -3,7 +3,7 @@ title: "Guida alla reputazione Gelkis Clan Centaur"
 description: "Gelkis Clan Centaur in WoW Forever: ogni missione da Neutral a Exalted, l'intendente Molkar e le sue dodici ricette, le ricompense rare e il titolo of the Gelkis."
 lang: it
 manual: true
-updated: 2026-11-26
+updated: 2026-12-12
 faction: "Gelkis Clan Centaur"
 zone: "Desolace"
 side: both
@@ -36,7 +36,7 @@ L'ultima missione, Khan Jehn, offre una scelta tra tre oggetti rari: <a class="w
 
 ## Come iniziare
 
-Ogni personaggio parte da Neutral. Due strade portano a Friendly: uccidere centauri Magram a Desolace, oppure consegnare un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> a Molkar con Buying Friendship: Gelkis, che dà 3.000 di reputazione in un colpo. Se prima ti eri schierato con i Magram, mettili prima su At War nella finestra della reputazione. A Friendly, Strange Alliance / Gelkis Alliance apre la catena di missioni.
+Ogni personaggio parte da Neutral. Due strade portano a Friendly: uccidere centauri Magram a Desolace, oppure consegnare un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> a Molkar con Buying Friendship: Gelkis, che dà 3.000 di reputazione in un colpo. Se prima ti eri schierato con i Magram, mettili prima su At War nella finestra della reputazione. C'è anche un cambio una tantum: completa <a href="https://www.wowhead.com/forever/quest=96222">Khan Hratha</a> per <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=253066">Umarak</a> nel sud di Desolace (/way 43.6 78.8), poi parlagli per cambiare schieramento. A Friendly, Strange Alliance / Gelkis Alliance apre la catena di missioni.
 
 ## Missioni per livello
 

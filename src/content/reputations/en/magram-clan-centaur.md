@@ -2,7 +2,7 @@
 title: "Magram Clan Centaur reputation guide"
 description: "Magram Clan Centaur in WoW Forever: every quest from Neutral to Exalted, quartermaster Gorhak and his twelve recipes, the rare quest rewards and the title of the Magram."
 lang: en
-updated: 2026-11-26
+updated: 2026-12-12
 faction: "Magram Clan Centaur"
 zone: "Desolace"
 side: both
@@ -35,7 +35,7 @@ The last quest, Khan Jehn, gives a choice of three rare items: <a class="wf-wh w
 
 ## Getting started
 
-Every character starts at Neutral. Two ways lead to Friendly: kill Gelkis centaurs in Desolace, or hand in a <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> to Gorhak with Buying Friendship: Magram, which gives 3,000 reputation at once. If you sided with the Gelkis before, set them to At War in your reputation pane first. At Friendly, Brutal Politics / Magram Alliance opens the quest chain.
+Every character starts at Neutral. Two ways lead to Friendly: kill Gelkis centaurs in Desolace, or hand in a <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> to Gorhak with Buying Friendship: Magram, which gives 3,000 reputation at once. If you sided with the Gelkis before, set them to At War in your reputation pane first. There is also a one-time switch: do <a href="https://www.wowhead.com/forever/quest=96222">Khan Hratha</a> for <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=253066">Umarak</a> in the south of Desolace (/way 43.6 78.8), then talk to him to change sides. At Friendly, Brutal Politics / Magram Alliance opens the quest chain.
 
 ## Quests by standing
 

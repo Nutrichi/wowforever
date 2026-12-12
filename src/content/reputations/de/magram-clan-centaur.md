@@ -3,7 +3,7 @@ title: "Rufguide für Magram Clan Centaur"
 description: "Magram Clan Centaur in WoW Forever: jede Quest von Neutral bis Exalted, Rüstmeister Gorhak und seine zwölf Rezepte, die seltenen Questbelohnungen und der Titel of the Magram."
 lang: de
 manual: true
-updated: 2026-11-26
+updated: 2026-12-12
 faction: "Magram Clan Centaur"
 zone: "Desolace"
 side: both
@@ -36,7 +36,7 @@ Die letzte Quest, Khan Jehn, lässt dich zwischen drei seltenen Gegenständen w�
 
 ## So fängst du an
 
-Jeder Charakter beginnt bei Neutral. Zwei Wege führen zu Friendly: Gelkis-Zentauren in Desolace töten oder bei Gorhak ein <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> mit Buying Friendship: Magram abgeben, das bringt auf einen Schlag 3.000 Ruf. Hast du dich vorher den Gelkis angeschlossen, stell sie zuerst im Ruffenster auf At War. Bei Friendly öffnet Brutal Politics / Magram Alliance die Questreihe.
+Jeder Charakter beginnt bei Neutral. Zwei Wege führen zu Friendly: Gelkis-Zentauren in Desolace töten oder bei Gorhak ein <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=257685"><img class="wf-wh__icon" src="/wh/inv_misc_bag_enchantedrunecloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem Tote</a> mit Buying Friendship: Magram abgeben, das bringt auf einen Schlag 3.000 Ruf. Hast du dich vorher den Gelkis angeschlossen, stell sie zuerst im Ruffenster auf At War. Es gibt auch einen einmaligen Wechsel: Erledige <a href="https://www.wowhead.com/forever/quest=96222">Khan Hratha</a> für <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=253066">Umarak</a> im Süden von Desolace (/way 43.6 78.8) und sprich danach mit ihm, um die Seite zu wechseln. Bei Friendly öffnet Brutal Politics / Magram Alliance die Questreihe.
 
 ## Quests nach Rufstufe
 

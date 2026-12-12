@@ -3,7 +3,7 @@ title: "Holy Paladin in WoW Forever: de gids"
 metaTitle: "WoW Forever Holy Paladin: healbuild, spells en mana"
 description: "De Holy Paladin in WoW Forever: de healbuild voor level 60, Holy Shock en Light's Vigil, de healprioriteit, mana, seals, stats en races."
 short: "Holy Paladin"
-updated: 2026-12-08
+updated: 2026-12-12
 lang: nl
 manual: true
 faq:
@@ -29,6 +29,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
+> **Komt op 15 december**, met het wekelijkse onderhoud (16 december in Europa): Holy Shock healt dubbel zoveel vóór spell power, Oath of Light geeft meer en kost geen mana, Infusion of Light werkt de volle 15 seconden zonder charges, Illumination geeft 70% terug (was 50%) en Light's Vigil kost 20% minder. De tabellen hieronder tonen nog de huidige waarden, meer in [ons bericht](/nl/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 > **Update 7 december:** sinds 7 december heelt Holy Shock 20% meer voor modifiers, en geeft Oath of Light ongeveer 50% meer. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
 
 De Holy Paladin in WoW Forever is de eenvoudigste healer van het spel. Je cast heals met een casttijd, heelt voor grote getallen en leeft van critical strikes, die je via Illumination mana teruggeven. Je hebt geen healing over time en geen schilden: je heelt wat gewond is. Deze gids behandelt de build voor level 60, Holy Shock en Light's Vigil, de healprioriteit, mana, seals, stats en races.

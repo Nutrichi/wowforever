@@ -3,7 +3,7 @@ title: "Guida al Protection Warrior in WoW Forever"
 metaTitle: "WoW Forever Protection Warrior: build da tank, minaccia e Rage"
 description: "Il Protection Warrior in WoW Forever: la build da tank di livello 60 con Master of Defense, Defiance e Vanguard, la rotazione della minaccia, la Rage, le stats e le razze."
 short: "Protection Warrior"
-updated: 2026-11-22
+updated: 2026-12-12
 lang: it
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/protection/"
 ---
+> **In arrivo il 15 dicembre**, con la manutenzione settimanale (il 16 dicembre in Europa): Iron Will diventa un talento da 3 punti che accorcia gli effetti di Fear e Stun fino al 15% (prima 5 punti per lo stesso 15%). Le tabelle qui sotto mostrano ancora i valori attuali, di più nel [nostro articolo](/it/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 Il Protection Warrior di WoW Forever è il cavaliere classico: armatura pesante, un grande scudo e niente magia, solo grida, pestoni e colpi. Nuovi talenti danno Rage a ogni blocco, schivata e parata, e Vanguard ti lascia caricare in Defensive Stance. Questa guida tratta la build di livello 60, la rotazione della minaccia, gli indebolimenti, la Rage, le stats, l’equipaggiamento e le razze.
 
 | | |

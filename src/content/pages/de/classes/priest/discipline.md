@@ -3,7 +3,7 @@ title: "Discipline-Priest-Guide für WoW Forever"
 metaTitle: "WoW Forever Discipline Priest: 31/20/0-Build, Penance und Werte"
 description: "Der Discipline Priest in WoW Forever: der Build 31/20/0 für Level 60, Penance, Divine Aegis, Renewed Hope und Power Infusion, Tankheilung, Mana, Werte und Völker."
 short: "Discipline Priest"
-updated: 2026-12-07
+updated: 2026-12-12
 lang: de
 manual: true
 faq:
@@ -27,6 +27,8 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/discipline/"
 ---
+> **Kommt am 15. Dezember**, mit der wöchentlichen Wartung (in Europa am 16. Dezember): Soul Warding macht Power Word: Shield 60% billiger (vorher 15%), Penance heilt doppelt so viel, und Power Infusion wirkt immer auch auf dich und verstärkt jetzt Power Word: Shield. Die Tabellen unten zeigen noch die aktuellen Werte, mehr in [unserem Beitrag](/de/news/three-healers-and-warriors-get-buffs-on-15-december/).
+
 Der Discipline Priest in WoW Forever schildet und heilt, mit Penance als neuer Burst-Heilung und Divine Aegis, das kritische Heilungen in zusätzliche Schilde verwandelt. Er ist der beste Tankheiler der drei Priest-Spezialisierungen, und Power Infusion macht einen anderen Zauberer deutlich stärker. Dieser Guide behandelt den Build, Heilung je nach Lage, Mana, Werte und Ausrüstung.
 
 | | |
