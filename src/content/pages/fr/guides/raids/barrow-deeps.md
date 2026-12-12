@@ -3,7 +3,7 @@ title: "Guide des Barrow Deeps dans WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps : entrées, boss, The Watchers, porte"
 description: "Le raid Barrow Deeps dans WoW Forever : les trois entrées, les huit boss, la porte verrouillée et la Brooch of the Wardens, la réputation auprès de The Watchers et leurs anneaux."
 short: "Barrow Deeps"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: fr
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "À quelle fréquence les Barrow Deeps se réinitialisent-ils ?"
     a: "Une fois par semaine, comme chaque raid de Forever. Dans Classic, les petits raids se réinitialisaient tous les trois jours."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, les raids du 9 décembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, les heures d’ouverture"
@@ -97,6 +99,8 @@ Les trash du raid donnent 5 à 40 de réputation par mort, jusqu'à Friendly ; e
 L'intendante est <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, devant l'entrée de Winterspring, en `/way 52.8 40.4`. À Friendly, elle propose <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a> : 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> contre un anneau. Chaque rang apporte un anneau plus fort en quatre versions, pour la mêlée, les lanceurs de sorts, les soigneurs et les tanks, et Exalted apporte la <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Tous les anneaux et leurs stats sont dans notre [guide de The Watchers](/fr/reputations/the-watchers/).
 
 ## Butin
+
+Blizzard améliore la plupart des butins de raid le lundi 14 décembre. Les objets de la première moitié de chaque raid gagnent des caractéristiques plus utiles, ceux de la seconde moitié aussi une hausse modeste du niveau d'objet. Gardez vos butins de raid d'ici là : celui que vous laissez maintenant peut valoir le coup après le hotfix.
 
 | Boss | Butin trouvé | Éclat |
 |---|---|---|

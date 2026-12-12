@@ -3,7 +3,7 @@ title: "Raidconsumables in WoW Forever"
 metaTitle: "WoW Forever raidconsumables: flasks, elixirs, eten en stapelen"
 description: "Welke raidconsumables stapelen in WoW Forever: flasks, elixirgroepen, eten, alcohol, oils, Blasted Lands-buffs en de gedeelde cooldowns van potions, runes en explosieven."
 short: "Raidconsumables"
-updated: 2026-12-09
+updated: 2026-12-12
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Waar werken de Natural Flasks?"
     a: "Alleen in Mount Hyjal, Hyjal Summit en de Barrow Deeps. De recepten vallen naar verwachting in de nieuwe raids, dus bij de start heb je ze nog niet."
 sources:
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
 ---
@@ -42,6 +44,8 @@ Wat jouw spec gebruikt, staat in het deel Enchants en consumables van elke [clas
 
 Een flask duurt 2 uur en blijft na een dood. Daardoor is het over een avond met veel wipes de goedkoopste buff, ook al kost hij vooraf meer.
 
+Sinds de hotfixes van 11 december zijn de vier klassieke flasks goedkoper om te maken: Flask of the Titans vraagt 20 Gromsblood en 6 Stonescale Oil, Flask of Distilled Wisdom 20 Dreamfoil en 6 Icecap, Flask of Supreme Power 20 Dreamfoil en 6 Mountain Silversage, Flask of Chromatic Resistance 20 Icecap en 6 Mountain Silversage (telkens was dat 30 en 10).
+
 | Flask | Voor | Waarom |
 |---|---|---|
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> | Tanks, melee | Extra leven, de veilige keuze |
@@ -59,6 +63,8 @@ De vier **Natural Flasks** zijn nieuw in Forever en werken alleen in Mount Hyjal
 ## Elixirs
 
 Elixirs en Juju stapelen zolang elk een andere stat geeft. Twee met dezelfde stat tellen niet op: alleen de sterkste telt. Neem er één uit elke rij die je nodig hebt.
+
+Sinds 11 december duurt elke stat-elixir van 30 minuten 1 uur, en Winterfall Firewater en Distilled Firewater duren 30 minuten in plaats van 20. De meeste elixirs en manapotions vragen ook minder kruiden, en Elixir of Sages, Elixir of the Owl, Major Mender's Potion, Major Frenzy Potion en Major Spellblasting Potion gebruiken nu een Crystal Vial in plaats van een Imbued Vial. Kruiden zijn ook makkelijker te krijgen: de Damaged Undermine Supply Crate geeft veel meer raidkruiden, vaker een zeldzaam extra materiaal en nu ook Dark Rune en Death Lotus.
 
 | Stat | Kies er één | Opmerking |
 |---|---|---|

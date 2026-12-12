@@ -5,7 +5,7 @@
  "spec": "feral",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -18,7 +18,7 @@
     },
     {
      "name": "Outlaw's Collar",
-     "source": "Crafted with Leatherworking"
+     "source": "[skill=165]: Pattern: Outlaw's Collar"
     },
     {
      "name": "Eye of Rend",
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "Amulet of the Darkmoon",
-     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate"
+     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate: [money currency=515,1200]"
     },
     {
      "name": "Mark of Fordring",
@@ -73,7 +73,7 @@
     },
     {
      "name": "Howler's Furs",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "Pix Xizzix; 75 [currency=3469]"
     }
    ]
   },
@@ -82,11 +82,11 @@
    "items": [
     {
      "name": "Timbermaw Tunic",
-     "source": "Crafted with Leatherworking"
+     "source": "[skill=165]: Pattern: Timbermaw Tunic"
     },
     {
      "name": "Dawn Armor",
-     "source": "Crafted with Leatherworking"
+     "source": "[skill=165]: Pattern: Dawn Armor"
     },
     {
      "name": "Feralheart Tunic",
@@ -116,11 +116,11 @@
    "items": [
     {
      "name": "Theramore Gloves",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), 11g 75s 9c"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), [money=117509]"
     },
     {
      "name": "Timbermaw Brawlers",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Panic Hands",
@@ -133,11 +133,11 @@
    "items": [
     {
      "name": "Shifter's Belt",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,100]"
     },
     {
      "name": "Might of the Timbermaw",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Cloudrunner Girdle",
@@ -150,11 +150,11 @@
    "items": [
     {
      "name": "Warbear Woolies",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Outrider's Leather Pants",
-     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted), 23g 12s 40c"
+     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted), [money=231240]"
     },
     {
      "name": "Plaguehound Leggings",
@@ -171,7 +171,7 @@
     },
     {
      "name": "Mongoose Boots",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Sandstalker Ankleguards",
@@ -184,11 +184,11 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), 80g 75s Frostwolf Clan (Horde) (Exalted), 80g 75s"
+     "source": "Stormpike Guard (Alliance) (Exalted), [money=807500] Frostwolf Clan (Horde) (Exalted), [money=807500]"
     },
     {
      "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), 6g 75s / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), 7g 89s 47c"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
     },
     {
      "name": "Magma Forged Band",
@@ -201,11 +201,11 @@
    "items": [
     {
      "name": "Cutthroat's Signet",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
     },
     {
      "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), 6g 75s / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), 7g 89s 47c"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
     },
     {
      "name": "Magma Forged Band",
@@ -252,11 +252,11 @@
    "items": [
     {
      "name": "The Unstoppable Force",
-     "source": "Stormpike Guard (Alliance) (Exalted), 167g 24s 87c Frostwolf Clan (Horde) (Exalted), 167g 24s 87c"
+     "source": "Stormpike Guard (Alliance) (Exalted), [money=1672487] Frostwolf Clan (Horde) (Exalted), [money=1672487]"
     },
     {
      "name": "Legionite Glaive",
-     "source": "Crafted with Blacksmithing"
+     "source": "Crafted"
     },
     {
      "name": "Ice Barbed Spear",
@@ -269,7 +269,7 @@
    "items": [
     {
      "name": "Idol of the Dream",
-     "source": "Crafted with Enchanting"
+     "source": "Crafted"
     },
     {
      "name": "Idol of Ferocity",
@@ -277,7 +277,7 @@
     },
     {
      "name": "Howling Idol",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,50]"
     }
    ]
   }
@@ -292,7 +292,7 @@
     },
     {
      "name": "Outlaw's Collar",
-     "source": "Crafted with Leatherworking"
+     "source": "[skill=165]: Pattern: Outlaw's Collar"
     },
     {
      "name": "Eye of Rend",
@@ -305,7 +305,7 @@
    "items": [
     {
      "name": "Amulet of the Darkmoon",
-     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate"
+     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate: [money currency=515,1200]"
     },
     {
      "name": "Mark of Fordring",
@@ -347,7 +347,7 @@
     },
     {
      "name": "Howler's Furs",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "Pix Xizzix; 75 [currency=3469]"
     }
    ]
   },
@@ -356,11 +356,11 @@
    "items": [
     {
      "name": "Timbermaw Tunic",
-     "source": "Crafted with Leatherworking"
+     "source": "[skill=165]: Pattern: Timbermaw Tunic"
     },
     {
      "name": "Dawn Armor",
-     "source": "Crafted with Leatherworking"
+     "source": "[skill=165]: Pattern: Dawn Armor"
     },
     {
      "name": "Feralheart Tunic",
@@ -390,11 +390,11 @@
    "items": [
     {
      "name": "Theramore Gloves",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), 11g 75s 9c"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), [money=117509]"
     },
     {
      "name": "Timbermaw Brawlers",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Panic Hands",
@@ -407,11 +407,11 @@
    "items": [
     {
      "name": "Shifter's Belt",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,100]"
     },
     {
      "name": "Might of the Timbermaw",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Cloudrunner Girdle",
@@ -424,11 +424,11 @@
    "items": [
     {
      "name": "Warbear Woolies",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Outrider's Leather Pants",
-     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted), 23g 12s 40c"
+     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted), [money=231240]"
     },
     {
      "name": "Plaguehound Leggings",
@@ -445,7 +445,7 @@
     },
     {
      "name": "Mongoose Boots",
-     "source": "Crafted with Leatherworking"
+     "source": "Crafted"
     },
     {
      "name": "Sandstalker Ankleguards",
@@ -458,11 +458,11 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), 80g 75s Frostwolf Clan (Horde) (Exalted), 80g 75s"
+     "source": "Stormpike Guard (Alliance) (Exalted), [money=807500] Frostwolf Clan (Horde) (Exalted), [money=807500]"
     },
     {
      "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), 6g 75s / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), 7g 89s 47c"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
     },
     {
      "name": "Magma Forged Band",
@@ -475,11 +475,11 @@
    "items": [
     {
      "name": "Cutthroat's Signet",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
     },
     {
      "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), 6g 75s / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), 7g 89s 47c"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
     },
     {
      "name": "Magma Forged Band",
@@ -526,11 +526,11 @@
    "items": [
     {
      "name": "The Unstoppable Force",
-     "source": "Stormpike Guard (Alliance) (Exalted), 167g 24s 87c Frostwolf Clan (Horde) (Exalted), 167g 24s 87c"
+     "source": "Stormpike Guard (Alliance) (Exalted), [money=1672487] Frostwolf Clan (Horde) (Exalted), [money=1672487]"
     },
     {
      "name": "Legionite Glaive",
-     "source": "Crafted with Blacksmithing"
+     "source": "Crafted"
     },
     {
      "name": "Ice Barbed Spear",
@@ -543,7 +543,7 @@
    "items": [
     {
      "name": "Idol of the Dream",
-     "source": "Crafted with Enchanting"
+     "source": "Crafted"
     },
     {
      "name": "Idol of Ferocity",
@@ -551,7 +551,7 @@
     },
     {
      "name": "Howling Idol",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,50]"
     }
    ]
   }

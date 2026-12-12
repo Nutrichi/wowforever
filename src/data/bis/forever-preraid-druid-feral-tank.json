@@ -5,7 +5,7 @@
  "spec": "feral-tank",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -65,11 +65,11 @@
    "items": [
     {
      "name": "Stalwart Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     },
     {
      "name": "Howler's Furs",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     }
    ]
   },
@@ -146,7 +146,7 @@
     },
     {
      "name": "Sentinel's Lizardhide Pants",
-     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+     "source": "Warsong Outriders (Exalted) [br]Silverwing Sentinels (Exalted)"
     },
     {
      "name": "Warbear Woolies",
@@ -206,7 +206,7 @@
    "items": [
     {
      "name": "Adaptive Combat Assistant",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "125 [currency=3469]"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -223,7 +223,7 @@
    "items": [
     {
      "name": "Talisman of Arathor",
-     "source": "The League of Arathor or The Defilers"
+     "source": "The Defilers[br]The League of Arathor"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -236,23 +236,6 @@
    ]
   },
   {
-   "slot": "Two-Hand",
-   "items": [
-    {
-     "name": "Manual Crowd Pummeler",
-     "source": "Crowd Pummeler 9-60"
-    },
-    {
-     "name": "Unyielding Maul",
-     "source": "Gordok Tribute"
-    },
-    {
-     "name": "Tuskblade Halberd",
-     "source": "Bonesnout the Unbroken"
-    }
-   ]
-  },
-  {
    "slot": "Idol",
    "items": [
     {
@@ -261,7 +244,7 @@
     },
     {
      "name": "Enraged Idol",
-     "source": "Reals vendor in Booty Bay (50 Reals)"
+     "source": "50 [currency=3469]"
     }
    ]
   }
@@ -323,11 +306,11 @@
    "items": [
     {
      "name": "Stalwart Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     },
     {
      "name": "Howler's Furs",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "75 [currency=3469]"
     }
    ]
   },
@@ -404,7 +387,7 @@
     },
     {
      "name": "Outrider's Lizardhide Pants",
-     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+     "source": "Warsong Outriders (Exalted) [br]Silverwing Sentinels (Exalted)"
     },
     {
      "name": "Warbear Woolies",
@@ -464,7 +447,7 @@
    "items": [
     {
      "name": "Adaptive Combat Assistant",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "125 [currency=3469]"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -481,7 +464,7 @@
    "items": [
     {
      "name": "Defiler's Talisman",
-     "source": "The League of Arathor or The Defilers"
+     "source": "The Defilers[br]The League of Arathor"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -494,23 +477,6 @@
    ]
   },
   {
-   "slot": "Two-Hand",
-   "items": [
-    {
-     "name": "Manual Crowd Pummeler",
-     "source": "Crowd Pummeler 9-60"
-    },
-    {
-     "name": "Unyielding Maul",
-     "source": "Gordok Tribute"
-    },
-    {
-     "name": "Tuskblade Halberd",
-     "source": "Bonesnout the Unbroken"
-    }
-   ]
-  },
-  {
    "slot": "Idol",
    "items": [
     {
@@ -519,7 +485,7 @@
     },
     {
      "name": "Enraged Idol",
-     "source": "Reals vendor in Booty Bay (50 Reals)"
+     "source": "50 [currency=3469]"
     }
    ]
   }

@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los ocho jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: es
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "¿Cada cuánto se reinician las Barrow Deeps?"
     a: "Una vez por semana, como todas las bandas de Forever. En Classic las bandas pequeñas se reiniciaban cada tres días."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, las bandas del 9 de diciembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, las horas de apertura"
@@ -97,6 +99,8 @@ El trash de la banda da de 5 a 40 de reputación por muerte, hasta Friendly; des
 La intendente es <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, junto a la entrada de Winterspring, en `/way 52.8 40.4`. En Friendly ofrece <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> por un anillo. Cada nivel trae un anillo más fuerte en cuatro versiones, para cuerpo a cuerpo, lanzadores, sanadores y tanques, y Exalted trae la <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Todos los anillos y sus stats están en nuestra [guía de The Watchers](/es/reputations/the-watchers/).
 
 ## Botín
+
+Blizzard mejora la mayoría del botín de banda el lunes 14 de diciembre. Los objetos de la primera mitad de cada banda reciben estadísticas más útiles, los de la segunda mitad también una subida modesta de nivel de objeto. Guarda tu botín de banda hasta entonces: lo que descartas ahora puede valer la pena tras la corrección.
 
 | Jefe | Botín encontrado | Fragmento |
 |---|---|---|

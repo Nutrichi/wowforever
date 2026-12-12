@@ -3,7 +3,7 @@ title: "Guida alle Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingressi, boss, The Watchers, porta"
 description: "L’incursione Barrow Deeps in WoW Forever: i tre ingressi, gli otto boss, la porta chiusa e la Brooch of the Wardens, la reputazione con The Watchers e i loro anelli."
 short: "Barrow Deeps"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: it
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Ogni quanto si azzerano le Barrow Deeps?"
     a: "Una volta a settimana, come ogni incursione di Forever. In Classic le incursioni piccole si azzeravano ogni tre giorni."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, le incursioni del 9 dicembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, gli orari di apertura"
@@ -97,6 +99,8 @@ Il trash dell'incursione dà da 5 a 40 di reputazione per uccisione, fino a Frie
 La quartiermastra è <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, davanti all'ingresso di Winterspring, a `/way 52.8 40.4`. A Friendly offre <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> per un anello. Ogni livello porta un anello più forte in quattro versioni, per mischia, incantatori, guaritori e tank, ed Exalted porta la <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Tutti gli anelli e le loro stats sono nella nostra [guida a The Watchers](/it/reputations/the-watchers/).
 
 ## Bottino
+
+Blizzard migliora la maggior parte del bottino delle incursioni lunedì 14 dicembre. Gli oggetti della prima metà di ogni incursione ricevono statistiche più utili, quelli della seconda metà anche un modesto aumento del livello oggetto. Tieni il bottino delle incursioni fino ad allora: quello che scarti adesso può valere la pena dopo l'hotfix.
 
 | Boss | Bottino trovato | Frammento |
 |---|---|---|

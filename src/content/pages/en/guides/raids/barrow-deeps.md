@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -15,6 +15,8 @@ faq:
   - q: "How often does the Barrow Deeps reset?"
     a: "Once a week, like every raid in Forever. In Classic the small raids reset every three days."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, the raids of 9 December"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, release times"
@@ -96,6 +98,8 @@ Trash in the raid gives 5 to 40 reputation per kill, up to Friendly; after that 
 The quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, outside the Winterspring entrance at `/way 52.8 40.4`. At Friendly she offers <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> for one ring. Every standing brings a stronger ring in four versions, for melee, casters, healers and tanks, and Exalted brings the <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. All rings and stats are in our [guide to The Watchers](/reputations/the-watchers/).
 
 ## Loot
+
+Blizzard improves most raid drops on Monday 14 December. Items from the first half of each raid get more useful stats, those from the second half also a modest item level increase. Keep your raid drops until then: one you skip now may be worth it after the hotfix.
 
 | Boss | Loot found so far | Shard |
 |---|---|---|

@@ -3,7 +3,7 @@ title: "Consommables de raid dans WoW Forever"
 metaTitle: "WoW Forever, consommables de raid : flasques, élixirs, cumul"
 description: "Quels consommables de raid se cumulent dans WoW Forever : flasques, groupes d'élixirs, nourriture, alcool, huiles, buffs des Blasted Lands et recharges partagées des potions, runes et explosifs."
 short: "Consommables de raid"
-updated: 2026-12-09
+updated: 2026-12-12
 lang: fr
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Où fonctionnent les Natural Flasks ?"
     a: "Seulement à Mount Hyjal, Hyjal Summit et dans les Barrow Deeps. Les recettes devraient tomber dans les nouveaux raids, elles ne sont donc pas disponibles au départ."
 sources:
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
 ---
@@ -42,6 +44,8 @@ Ce que votre spécialisation utilise se trouve dans la partie Enchantements et c
 
 Une flasque dure 2 heures et reste après la mort. Sur une soirée avec beaucoup de wipes, c'est donc le buff le moins cher, même s'il coûte plus au départ.
 
+Depuis les hotfixes du 11 décembre, les quatre flasques classiques coûtent moins cher à fabriquer : Flask of the Titans demande 20 Gromsblood et 6 Stonescale Oil, Flask of Distilled Wisdom 20 Dreamfoil et 6 Icecap, Flask of Supreme Power 20 Dreamfoil et 6 Mountain Silversage, Flask of Chromatic Resistance 20 Icecap et 6 Mountain Silversage (avant, 30 et 10 à chaque fois).
+
 | Flasque | Pour | Pourquoi |
 |---|---|---|
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> | Tanks, mêlée | Plus de vie, le choix sûr |
@@ -59,6 +63,8 @@ Les quatre **Natural Flasks** sont nouvelles dans Forever et ne fonctionnent qu'
 ## Élixirs
 
 Les élixirs et les Juju se cumulent tant que chacun donne une caractéristique différente. Deux de même caractéristique ne s'additionnent pas : seul le plus fort compte. Prenez-en un par ligne dont vous avez besoin.
+
+Depuis le 11 décembre, chaque élixir de caractéristique qui durait 30 minutes dure 1 heure, et Winterfall Firewater et Distilled Firewater durent 30 minutes au lieu de 20. La plupart des élixirs et des potions de mana demandent aussi moins d'herbes, et Elixir of Sages, Elixir of the Owl, Major Mender's Potion, Major Frenzy Potion et Major Spellblasting Potion utilisent désormais une Crystal Vial au lieu d'une Imbued Vial. Les herbes sont aussi plus faciles à obtenir : la Damaged Undermine Supply Crate donne bien plus d'herbes de raid, plus souvent un matériau bonus rare, et désormais aussi Dark Rune et Death Lotus.
 
 | Caractéristique | Choisissez-en un | Remarque |
 |---|---|---|

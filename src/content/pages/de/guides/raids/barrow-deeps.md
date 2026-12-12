@@ -3,7 +3,7 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die acht Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: de
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Wie oft setzen die Barrow Deeps zurück?"
     a: "Einmal pro Woche, wie jeder Raid in Forever. In Classic setzten die kleinen Raids alle drei Tage zurück."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, die Raids vom 9. Dezember"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, die Startzeiten"
@@ -97,6 +99,8 @@ Trash im Raid gibt 5 bis 40 Ruf pro Kill, bis Friendly; danach gibt er nichts me
 Die Rüstmeisterin ist <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, am Eingang in Winterspring bei `/way 52.8 40.4`. Bei Friendly bietet sie <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a> an: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> für einen Ring. Jede Stufe bringt einen stärkeren Ring in vier Versionen, für Nahkampf, Caster, Heiler und Tanks, und Exalted bringt die <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Alle Ringe und Stats stehen in unserem [Guide zu The Watchers](/de/reputations/the-watchers/).
 
 ## Beute
+
+Blizzard verbessert am Montag, 14. Dezember, die meisten Raid-Drops. Items aus der ersten Hälfte jedes Raids bekommen nützlichere Werte, die aus der zweiten Hälfte auch ein etwas höheres Itemlevel. Behalte deine Raid-Drops bis dahin: Was du jetzt liegen lässt, kann sich nach dem Hotfix lohnen.
 
 | Boss | Gefundene Beute | Splitter |
 |---|---|---|

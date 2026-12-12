@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18469,
+      "id": 18470,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31632,7 +31632,7 @@
     },
     "Dryad's Wrist Bindings": {
       "kind": "item",
-      "id": 19595,
+      "id": 19596,
       "icon": "inv_bracer_13",
       "quality": 4
     },
@@ -35907,6 +35907,258 @@
       "id": 20717,
       "icon": "inv_gauntlets_17",
       "quality": 3
+    },
+    "Starsong Circlet": {
+      "kind": "item",
+      "id": 278457,
+      "icon": "inv_helmet_55",
+      "quality": 4
+    },
+    "Crown of the Hollow Queen": {
+      "kind": "item",
+      "id": 278615,
+      "icon": "inv_helmet_27",
+      "quality": 4
+    },
+    "Auroral Epaulets": {
+      "kind": "item",
+      "id": 278607,
+      "icon": "inv_shoulder_05",
+      "quality": 4
+    },
+    "Mantle of Malignant Ascension": {
+      "kind": "item",
+      "id": 279482,
+      "icon": "inv_shoulder_04",
+      "quality": 4
+    },
+    "Dreamless Sky Epaulets": {
+      "kind": "item",
+      "id": 278441,
+      "icon": "inv_shoulder_18",
+      "quality": 4
+    },
+    "Astral Veil": {
+      "kind": "item",
+      "id": 278539,
+      "icon": "inv_cape_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Sapphiron Drape": {
+      "kind": "item",
+      "id": 17078,
+      "icon": "inv_misc_cape_16",
+      "quality": 4
+    },
+    "Starshaper Vestments": {
+      "kind": "item",
+      "id": 278307,
+      "icon": "inv_chest_cloth_14",
+      "quality": 4
+    },
+    "Dreamsap Wristguards": {
+      "kind": "item",
+      "id": 278542,
+      "icon": "inv_bracer_09",
+      "quality": 4
+    },
+    "Moonwake Bands": {
+      "kind": "item",
+      "id": 278210,
+      "icon": "inv_bracer_07",
+      "quality": 4
+    },
+    "Grovekeeper Grips": {
+      "kind": "item",
+      "id": 281003,
+      "icon": "inv_glove_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Miststalker Leggings": {
+      "kind": "item",
+      "id": 278414,
+      "icon": "inv_pants_05",
+      "quality": 4
+    },
+    "Wildweave Pants": {
+      "kind": "item",
+      "id": 278389,
+      "icon": "inv_pants_07",
+      "quality": 4
+    },
+    "Grovekeeper Stompers": {
+      "kind": "item",
+      "id": 281002,
+      "icon": "inv_boot_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "King's Covenant": {
+      "kind": "item",
+      "id": 278495,
+      "icon": "inv_jewelry_amulet_02",
+      "quality": 4
+    },
+    "Band of the Bound Wyrm": {
+      "kind": "item",
+      "id": 278395,
+      "icon": "inv_jewelry_ring_41",
+      "quality": 4
+    },
+    "Prism of Duality": {
+      "kind": "item",
+      "id": 278304,
+      "icon": "ability_druid_eclipse",
+      "quality": 4
+    },
+    "Cleansed Vilebranch Icon": {
+      "kind": "item",
+      "id": 270276,
+      "icon": "inv_misc_coin_08",
+      "quality": 2
+    },
+    "Key to the Kingdom": {
+      "kind": "item",
+      "id": 228166,
+      "icon": "inv_misc_key_15",
+      "quality": 4
+    },
+    "Soulrip Staff": {
+      "kind": "item",
+      "id": 278229,
+      "icon": "inv_staff_2h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Astralthorn Dagger": {
+      "kind": "item",
+      "id": 278454,
+      "icon": "inv_knife_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Dream's Divide": {
+      "kind": "item",
+      "id": 279513,
+      "icon": "inv_throwingknife_06",
+      "quality": 4
+    },
+    "The Tangleclaw": {
+      "kind": "item",
+      "id": 278668,
+      "icon": "inv_misc_monsterclaw_03",
+      "quality": 4
+    },
+    "Ancient Cornerstone Grimoire": {
+      "kind": "item",
+      "id": 17067,
+      "icon": "inv_misc_book_07",
+      "quality": 4
+    },
+    "Idol of the Wild Court": {
+      "kind": "item",
+      "id": 278460,
+      "icon": "inv_relics_idolofrejuvenation",
+      "quality": 4
+    },
+    "Shawl of the Seventh Vision": {
+      "kind": "item",
+      "id": 279484,
+      "icon": "inv_helmet_38",
+      "quality": 4
+    },
+    "Crown of Conviction": {
+      "kind": "item",
+      "id": 280924,
+      "icon": "inv_helm_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Garb of Conviction": {
+      "kind": "item",
+      "id": 280919,
+      "icon": "inv_robe_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Gloves of Conviction": {
+      "kind": "item",
+      "id": 280920,
+      "icon": "inv_glove_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Webwoven Sash": {
+      "kind": "item",
+      "id": 278659,
+      "icon": "inv_belt_07",
+      "quality": 4
+    },
+    "Cincture of Possession": {
+      "kind": "item",
+      "id": 278428,
+      "icon": "inv_belt_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Leggings of Overwhelming Power": {
+      "kind": "item",
+      "id": 279495,
+      "icon": "inv_pants_cloth_18",
+      "quality": 4
+    },
+    "Dreadspun Legwraps": {
+      "kind": "item",
+      "id": 278934,
+      "icon": "inv_pants_13",
+      "quality": 4
+    },
+    "Shriekstep Slippers": {
+      "kind": "item",
+      "id": 278463,
+      "icon": "inv_boots_cloth_10",
+      "quality": 4
+    },
+    "Treads of Conviction": {
+      "kind": "item",
+      "id": 280921,
+      "icon": "inv_boot_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Wand of Forgotten Wails": {
+      "kind": "item",
+      "id": 278226,
+      "icon": "inv_wand_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Spiritcaller Headdress": {
+      "kind": "item",
+      "id": 280963,
+      "icon": "inv_helm_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Skyhowl Spaulder": {
+      "kind": "item",
+      "id": 278959,
+      "icon": "inv_shoulder_11",
+      "quality": 4
+    },
+    "Spiritcaller Gloves": {
+      "kind": "item",
+      "id": 280958,
+      "icon": "inv_glove_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Waistband of Ala'ro": {
+      "kind": "item",
+      "id": 278320,
+      "icon": "inv_belt_31",
+      "quality": 4
+    },
+    "Phasewalkers": {
+      "kind": "item",
+      "id": 278301,
+      "icon": "inv_boots_cloth_14",
+      "quality": 4
+    },
+    "Crystalline Rampart": {
+      "kind": "item",
+      "id": 278658,
+      "icon": "inv_shield_1h_raidbarrowc60_d_01",
+      "quality": 4
     }
   }
 }

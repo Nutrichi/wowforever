@@ -3,7 +3,7 @@ title: "Guide de Hyjal Summit dans WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit : accès, 13 boss, chemins, Taldramir"
 description: "Hyjal Summit dans WoW Forever : où se trouve le raid à 20, le point de vol, les 13 boss et les trois chemins, les flacons Natural et le bâton légendaire Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: fr
 manual: true
 faq:
@@ -16,6 +16,10 @@ faq:
   - q: "Où est le point de vol le plus proche de Hyjal Summit ?"
     a: "Fayran Elthas sur Mount Hyjal, en /way 68.6 44.0, pour l’Alliance comme pour la Horde."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead, Taldramir walkthrough"
     url: "https://www.wowhead.com/forever/guide/raids/taldramir-the-whispering-wood-legendary-walkthrough"
   - name: "Wowhead, Hyjal Summit loot"
@@ -67,6 +71,8 @@ Les 13 boss sont Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dus
 
 Depuis les hotfixes du 10 décembre, chaque ennemi de Hyjal Summit inflige 25 % de dégâts de mêlée en moins, et Bandalar, Ancient of Decay et Anara Chillwind ont 20 % de points de vie en moins. La quête The Wild King Must Die ne donne pas encore de récompense ; Blizzard la corrige la semaine prochaine et donnera les récompenses plus tard à ceux qui l'ont déjà terminée. Tous les changements sont dans [notre article sur les nerfs](/fr/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
+Le 11 décembre, Anara Chillwind a reçu une deuxième série de nerfs. Singularity, Starfall et Lunar Venting infligent 35 % de dégâts en moins, et Singularity et Starfall peuvent désormais être résistés. Lunar Mark arrive 7 secondes plus tard, touche 5 joueurs au lieu de 6 et inflige 4 % de dégâts en moins ; Starfall commence 2 secondes plus tard, tandis que Lunar Fire revient 2 secondes plus tôt.
+
 ### Bandalar
 
 Prévoyez deux tanks et 4 à 5 soigneurs. Bandalar avait 1,88 million de points de vie avant le nerf du 10 décembre, 20 % de moins maintenant. La Nature Resistance d’un Shaman ou d’un Hunter aide contre ses dégâts de Nature.
@@ -112,7 +118,7 @@ Après lui, le chemin continue vers le Time-Lost Battalion.
 Le premier boss du chemin sud est une prêtresse elfe de la nuit avec 1,6 million de points de vie. Prévoyez deux tanks et 5 soigneurs ; les dissipations décident ce combat. Elle alterne une phase Lunar aux dégâts d'Arcane et une phase Umbral aux dégâts d'Ombre.
 
 - **Lunar Fire** et **Umbral Fire** tiquent sur le tank et frappent tout le monde à 20 mètres à la fin ou à la dissipation. L'autre tank provoque, et le tank touché s'éloigne.
-- **Lunar Mark** touche 6 joueurs, **Umbral Mark** 3. Dissipez-les au bord de la salle : elles laissent une Collapsing Star qui ralentit ou un Umbral Collapse qui attire les joueurs.
+- **Lunar Mark** touche 5 joueurs, **Umbral Mark** 3. Dissipez-les au bord de la salle : elles laissent une Collapsing Star qui ralentit ou un Umbral Collapse qui attire les joueurs.
 - **Starfall** inflige de lourds dégâts d'Arcane au raid. Remontez tout le monde avant.
 - Pendant **Astral Bulwark** ou **Umbral Bulwark**, elle absorbe les dégâts et draine le mana de ses assaillants. Arrêtez de frapper.
 - Chaque phase finit au centre : **Lunar Cascade** repousse tout le monde trois fois, **Singularity** aspire le raid dans un trou noir mortel. On peut éviter les deux en se cachant sous la rampe derrière elle.
@@ -122,6 +128,8 @@ Le premier boss du chemin sud est une prêtresse elfe de la nuit avec 1,6 millio
 Le premier légendaire de Forever est un bâton pour les soigneurs, lié à Hyjal Summit. Blizzard veut que la guilde ou le groupe de raid le construise ensemble, pour qu’il ressemble au légendaire de tout le groupe. Depuis le 10 décembre, les stats sont connues : <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> est un bâton à deux mains de niveau d'objet 65 pour les Priests, Shamans et Druids, avec 38 Intellect, 15 Spirit et jusqu'à 176 de soins. Ses sorts de soin peuvent poser sur la cible un feu follet qui soigne 720 en 18 secondes, et le reste d'un coup sous 20 % de vie ([notre article](/fr/news/taldramir-heals-with-a-wisp-and-176-healing/)). D'après les fichiers du jeu, la chaîne commence avec <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, un bâton de niveau d'objet 62 que Nythus the Dreambound laisse tomber dans Hyjal Summit. Suivent un combat en solo contre Archimonde dans une Battle for Mount Hyjal pour un joueur, six récipients d'artisans avec 300 en Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking et Tailoring, un rituel dans les Stormrage Barrow Dens à Moonglade et enfin The Wild King. Ces étapes viennent des fichiers et peuvent encore changer. Plus d’infos dans [notre article sur Taldramir](/fr/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Butin
+
+Blizzard améliore la plupart des butins de raid le lundi 14 décembre. Les objets de la première moitié de chaque raid gagnent des caractéristiques plus utiles, ceux de la seconde moitié aussi une hausse modeste du niveau d'objet. Gardez vos butins de raid d'ici là : celui que vous laissez maintenant peut valoir le coup après le hotfix.
 
 | Boss | Butin trouvé |
 |---|---|

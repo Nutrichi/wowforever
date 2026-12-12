@@ -1,0 +1,593 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "priest",
+ "spec": "shadow",
+ "role": "Ranged DPS",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-11",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Shawl of the Seventh Vision",
+     "source": "Ancient of Decay (Hyjal Summit)"
+    },
+    {
+     "name": "Crown of Conviction",
+     "source": "Corrupted Helm of the Sentinel Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Virtuous Cowl",
+     "source": "Tier 0.5 Quest"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "King's Covenant",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey (Stratholme)"
+    },
+    {
+     "name": "Orb of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Virtuous Epaulets",
+     "source": "Tier 0.5 Quest"
+    },
+    {
+     "name": "Mantle of the Timbermaw",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian (Hyjal Summit)"
+    },
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Pix Xizzix (Undermine Trader)"
+    },
+    {
+     "name": "Archivist Cape",
+     "source": "Archivist Galford (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Garb of Conviction",
+     "source": "Corrupted Chestguard of the Sentinel Valdrus Blackthorne (Hyjal Summit)"
+    },
+    {
+     "name": "Robe of Winter Night",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robes of Dark Summons",
+     "source": "Impaan the Imprisoner (Blackmaw Hold)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven (Stratholme)"
+    },
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Silverwing Sentinels in Exalted Warsong Outriders - Exalted"
+    },
+    {
+     "name": "Master's Bracers",
+     "source": "World drop (Bind on Equip)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Felcloth Gloves",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Gloves of Conviction",
+     "source": "Corrupted Gloves of the Sentinel Unconfirmed (Raid Drop)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Webwoven Sash",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Cincture of Possession",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Leggings of Overwhelming Power",
+     "source": "Well of Sorrow (The Barrow Deeps)"
+    },
+    {
+     "name": "Wildweave Pants",
+     "source": "Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Shriekstep Slippers",
+     "source": "Unconfirmed"
+    },
+    {
+     "name": "Master's Boots",
+     "source": "World drop (Bind on Equip)"
+    },
+    {
+     "name": "Treads of Conviction",
+     "source": "Corrupted Boots of the Sentinel Tracker Stillwind (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers in Exalted (The Barrows Deep Reputation)"
+    },
+    {
+     "name": "Don Rodrigo's Band",
+     "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
+    },
+    {
+     "name": "Songstone of Ironforge",
+     "source": "The Princess's Surprise The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Don Rodrigo's Band",
+     "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
+    },
+    {
+     "name": "Songstone of Ironforge",
+     "source": "The Princess's Surprise The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Pix Xizzix (Undermine Trader)"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher (Blackrock Spire)"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Eye of the Beast",
+     "source": "For The Horde! General Drakkisath's Demise"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher (Blackrock Spire)"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Dream's Divide",
+     "source": "BoE Raid Drop (Hyjal Summit)"
+    },
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Sageclaw",
+     "source": "The League of Arathor in Exalted The Defilers - Exalted (PvP Reputation)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Ironbark Staff",
+     "source": "The League of Arathor in Exalted The Defilers - Exalted (PvP Reputation)"
+    },
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Soulrip Staff",
+     "source": "Kathris (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Wand of Forgotten Wails",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Skul's Ghastly Touch",
+     "source": "Skul (Stratholme)"
+    },
+    {
+     "name": "Lunar Wand",
+     "source": "World drop (Bind on Equip)"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Shawl of the Seventh Vision",
+     "source": "Ancient of Decay (Hyjal Summit)"
+    },
+    {
+     "name": "Crown of Conviction",
+     "source": "Corrupted Helm of the Sentinel Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Virtuous Cowl",
+     "source": "Tier 0.5 Quest"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "King's Covenant",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey (Stratholme)"
+    },
+    {
+     "name": "Orb of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Virtuous Epaulets",
+     "source": "Tier 0.5 Quest"
+    },
+    {
+     "name": "Mantle of the Timbermaw",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian (Hyjal Summit)"
+    },
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Pix Xizzix (Undermine Trader)"
+    },
+    {
+     "name": "Archivist Cape",
+     "source": "Archivist Galford (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Garb of Conviction",
+     "source": "Corrupted Chestguard of the Sentinel Valdrus Blackthorne (Hyjal Summit)"
+    },
+    {
+     "name": "Robe of Winter Night",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robes of Dark Summons",
+     "source": "Impaan the Imprisoner (Blackmaw Hold)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven (Stratholme)"
+    },
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Silverwing Sentinels in Exalted Warsong Outriders - Exalted"
+    },
+    {
+     "name": "Master's Bracers",
+     "source": "World drop (Bind on Equip)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Felcloth Gloves",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Gloves of Conviction",
+     "source": "Corrupted Gloves of the Sentinel Unconfirmed (Raid Drop)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Webwoven Sash",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Cincture of Possession",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Leggings of Overwhelming Power",
+     "source": "Well of Sorrow (The Barrow Deeps)"
+    },
+    {
+     "name": "Wildweave Pants",
+     "source": "Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Shriekstep Slippers",
+     "source": "Unconfirmed"
+    },
+    {
+     "name": "Master's Boots",
+     "source": "World drop (Bind on Equip)"
+    },
+    {
+     "name": "Treads of Conviction",
+     "source": "Corrupted Boots of the Sentinel Tracker Stillwind (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers in Exalted (The Barrows Deep Reputation)"
+    },
+    {
+     "name": "Don Rodrigo's Band",
+     "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "The Princess's Surprise The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Don Rodrigo's Band",
+     "source": "Stormpike Guard in Exalted Frostwolf Clan - Exalted (PvP Reputation)"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "The Princess's Surprise The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Pix Xizzix (Undermine Trader)"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher (Blackrock Spire)"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Eye of the Beast",
+     "source": "For The Horde! General Drakkisath's Demise"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher (Blackrock Spire)"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Dream's Divide",
+     "source": "BoE Raid Drop (Hyjal Summit)"
+    },
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Sageclaw",
+     "source": "The League of Arathor in Exalted The Defilers - Exalted (PvP Reputation)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Ironbark Staff",
+     "source": "The League of Arathor in Exalted The Defilers - Exalted (PvP Reputation)"
+    },
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Soulrip Staff",
+     "source": "Kathris (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Wand of Forgotten Wails",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Skul's Ghastly Touch",
+     "source": "Skul (Stratholme)"
+    },
+    {
+     "name": "Lunar Wand",
+     "source": "World drop (Bind on Equip)"
+    }
+   ]
+  }
+ ]
+}

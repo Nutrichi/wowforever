@@ -3,7 +3,7 @@ title: "Raid-Verbrauchsgüter in WoW Forever"
 metaTitle: "WoW Forever Raid-Verbrauchsgüter: Flasks, Elixiere, Essen, Stapeln"
 description: "Welche Raid-Verbrauchsgüter in WoW Forever stapeln: Flasks, Elixiergruppen, Essen, Alkohol, Öle, Blasted-Lands-Buffs und die geteilten Abklingzeiten von Tränken, Runen und Sprengstoff."
 short: "Raid-Verbrauchsgüter"
-updated: 2026-12-09
+updated: 2026-12-12
 lang: de
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Wo wirken die Natural Flasks?"
     a: "Nur in Mount Hyjal, Hyjal Summit und den Barrow Deeps. Die Rezepte droppen voraussichtlich in den neuen Raids, zum Start gibt es sie also noch nicht."
 sources:
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
 ---
@@ -42,6 +44,8 @@ Was deine Spezialisierung nutzt, steht im Abschnitt Verzauberungen und Verbrauch
 
 Eine Flask hält 2 Stunden und bleibt nach dem Tod erhalten. Über einen Abend mit vielen Wipes ist sie deshalb der günstigste Buff, auch wenn sie vorher mehr kostet.
 
+Seit den Hotfixes vom 11. Dezember sind die vier klassischen Flasks günstiger herzustellen: Flask of the Titans braucht 20 Gromsblood und 6 Stonescale Oil, Flask of Distilled Wisdom 20 Dreamfoil und 6 Icecap, Flask of Supreme Power 20 Dreamfoil und 6 Mountain Silversage, Flask of Chromatic Resistance 20 Icecap und 6 Mountain Silversage (vorher jeweils 30 und 10).
+
 | Flask | Für | Warum |
 |---|---|---|
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> | Tanks, Nahkampf | Mehr Leben, die sichere Wahl |
@@ -59,6 +63,8 @@ Die vier **Natural Flasks** sind neu in Forever und wirken nur in Mount Hyjal, H
 ## Elixiere
 
 Elixiere und Juju stapeln, solange jedes einen anderen Wert gibt. Zwei mit demselben Wert addieren sich nicht: Nur das stärkste zählt. Nimm eines aus jeder Zeile, die du brauchst.
+
+Seit dem 11. Dezember hält jedes Werte-Elixier, das 30 Minuten hielt, 1 Stunde, und Winterfall Firewater und Distilled Firewater halten 30 statt 20 Minuten. Die meisten Elixiere und Manatränke brauchen auch weniger Kräuter, und Elixir of Sages, Elixir of the Owl, Major Mender's Potion, Major Frenzy Potion und Major Spellblasting Potion nutzen jetzt eine Crystal Vial statt einer Imbued Vial. Auch Kräuter sind leichter zu bekommen: Die Damaged Undermine Supply Crate gibt viel mehr Raid-Kräuter, öfter ein seltenes Bonusmaterial und jetzt auch Dark Rune und Death Lotus.
 
 | Wert | Wähle eines | Hinweis |
 |---|---|---|

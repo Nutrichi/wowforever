@@ -3,7 +3,7 @@ title: "Consumibles de banda en WoW Forever"
 metaTitle: "WoW Forever, consumibles de banda: frascos, elixires y acumulación"
 description: "Qué consumibles de banda se acumulan en WoW Forever: frascos, grupos de elixires, comida, alcohol, aceites, bufos de Blasted Lands y la reutilización compartida de pociones, runas y explosivos."
 short: "Consumibles de banda"
-updated: 2026-12-09
+updated: 2026-12-12
 lang: es
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "¿Dónde funcionan los Natural Flasks?"
     a: "Solo en Mount Hyjal, Hyjal Summit y las Barrow Deeps. Se espera que las recetas caigan en las nuevas bandas, así que al principio no estarán disponibles."
 sources:
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
 ---
@@ -42,6 +44,8 @@ Lo que usa tu especialización está en la parte de Encantamientos y consumibles
 
 Un frasco dura 2 horas y se mantiene tras morir. Por eso, en una noche con muchos wipes es el bufo más barato, aunque cueste más al principio.
 
+Desde las correcciones del 11 de diciembre los cuatro frascos clásicos son más baratos de fabricar: Flask of the Titans pide 20 Gromsblood y 6 Stonescale Oil, Flask of Distilled Wisdom 20 Dreamfoil y 6 Icecap, Flask of Supreme Power 20 Dreamfoil y 6 Mountain Silversage, Flask of Chromatic Resistance 20 Icecap y 6 Mountain Silversage (antes eran 30 y 10 en cada caso).
+
 | Frasco | Para | Por qué |
 |---|---|---|
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> | Tanques, cuerpo a cuerpo | Más vida, la opción segura |
@@ -59,6 +63,8 @@ Los cuatro **Natural Flasks** son nuevos en Forever y solo funcionan en Mount Hy
 ## Elixires
 
 Los elixires y los Juju se acumulan mientras cada uno dé una estadística distinta. Dos de la misma estadística no se suman: solo cuenta el más fuerte. Toma uno de cada fila que necesites.
+
+Desde el 11 de diciembre cada elixir de estadística que duraba 30 minutos dura 1 hora, y Winterfall Firewater y Distilled Firewater duran 30 minutos en vez de 20. La mayoría de los elixires y pociones de maná también piden menos hierbas, y Elixir of Sages, Elixir of the Owl, Major Mender's Potion, Major Frenzy Potion y Major Spellblasting Potion usan ahora un Crystal Vial en vez de un Imbued Vial. Las hierbas también son más fáciles de conseguir: la Damaged Undermine Supply Crate da muchas más hierbas de banda, más a menudo un material extra raro y ahora también Dark Rune y Death Lotus.
 
 | Estadística | Elige uno | Nota |
 |---|---|---|

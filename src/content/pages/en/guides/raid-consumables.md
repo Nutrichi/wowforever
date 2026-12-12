@@ -3,7 +3,7 @@ title: "Raid consumables in WoW Forever"
 metaTitle: "WoW Forever raid consumables: flasks, elixirs, food and stacking"
 description: "Which raid consumables stack in WoW Forever: flasks, elixir groups, food, alcohol, oils, Blasted Lands buffs and the shared cooldowns of potions, runes and explosives."
 short: "Raid consumables"
-updated: 2026-12-09
+updated: 2026-12-12
 lang: en
 faq:
   - q: "Can you use two elixirs at once in WoW Forever?"
@@ -15,6 +15,8 @@ faq:
   - q: "Where do the Natural Flasks work?"
     a: "Only in Mount Hyjal, Hyjal Summit and the Barrow Deeps. The recipes are expected to drop in the new raids, so they are not available at the start."
 sources:
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
 ---
@@ -41,6 +43,8 @@ What your own spec should use is in the Enchants and consumables section of ever
 
 A flask lasts 2 hours and stays through death. That makes it the cheapest buff over an evening with many wipes, even though it costs more up front.
 
+Since the hotfixes of 11 December the four classic flasks are cheaper to make: Flask of the Titans needs 20 Gromsblood and 6 Stonescale Oil, Flask of Distilled Wisdom 20 Dreamfoil and 6 Icecap, Flask of Supreme Power 20 Dreamfoil and 6 Mountain Silversage, Flask of Chromatic Resistance 20 Icecap and 6 Mountain Silversage (each was 30 and 10).
+
 | Flask | For | Why |
 |---|---|---|
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> | Tanks, melee | Extra health, the safe pick |
@@ -58,6 +62,8 @@ The four **Natural Flasks** are new in Forever and work only in Mount Hyjal, Hyj
 ## Elixirs
 
 Elixirs and Juju stack as long as each one gives a different stat. Two with the same stat do not add up: only the strongest counts. Take one from each row you need.
+
+Since 11 December every stat elixir that lasted 30 minutes lasts 1 hour, and Winterfall Firewater and Distilled Firewater last 30 minutes instead of 20. Most elixirs and mana potions also need fewer herbs, and Elixir of Sages, Elixir of the Owl, Major Mender's Potion, Major Frenzy Potion and Major Spellblasting Potion now use a Crystal Vial instead of an Imbued Vial. Herbs are easier to come by too: the Damaged Undermine Supply Crate gives far more raid herbs, more often a rare bonus material, and now also Dark Rune and Death Lotus.
 
 | Stat | Pick one | Note |
 |---|---|---|

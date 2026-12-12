@@ -3,7 +3,7 @@ title: "Consumabili da incursione in WoW Forever"
 metaTitle: "WoW Forever, consumabili da incursione: fiaschi, elisir e cumulo"
 description: "Quali consumabili da incursione si cumulano in WoW Forever: fiaschi, gruppi di elisir, cibo, alcol, oli, potenziamenti delle Blasted Lands e il recupero condiviso di pozioni, rune ed esplosivi."
 short: "Consumabili da incursione"
-updated: 2026-12-09
+updated: 2026-12-12
 lang: it
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Dove funzionano i Natural Flasks?"
     a: "Solo a Mount Hyjal, Hyjal Summit e nelle Barrow Deeps. Le ricette dovrebbero cadere nelle nuove incursioni, quindi all'inizio non sono disponibili."
 sources:
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
 ---
@@ -42,6 +44,8 @@ Cosa usa la tua specializzazione è nella parte Incantamenti e consumabili di og
 
 Un fiasco dura 2 ore e resta anche dopo la morte. Per questo, in una serata con molti wipe è il potenziamento più economico, anche se all'inizio costa di più.
 
+Dagli hotfix dell'11 dicembre i quattro fiaschi classici costano meno da creare: Flask of the Titans richiede 20 Gromsblood e 6 Stonescale Oil, Flask of Distilled Wisdom 20 Dreamfoil e 6 Icecap, Flask of Supreme Power 20 Dreamfoil e 6 Mountain Silversage, Flask of Chromatic Resistance 20 Icecap e 6 Mountain Silversage (prima erano 30 e 10 ogni volta).
+
 | Fiasco | Per | Perché |
 |---|---|---|
 | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> | Tank, mischia | Più vita, la scelta sicura |
@@ -59,6 +63,8 @@ I quattro **Natural Flasks** sono nuovi in Forever e funzionano solo a Mount Hyj
 ## Elisir
 
 Elisir e Juju si cumulano finché ognuno dà una caratteristica diversa. Due con la stessa caratteristica non si sommano: conta solo il più forte. Prendine uno per ogni riga che ti serve.
+
+Dall'11 dicembre ogni elisir di caratteristica che durava 30 minuti dura 1 ora, e Winterfall Firewater e Distilled Firewater durano 30 minuti invece di 20. Anche la maggior parte degli elisir e delle pozioni di mana richiede meno erbe, ed Elixir of Sages, Elixir of the Owl, Major Mender's Potion, Major Frenzy Potion e Major Spellblasting Potion ora usano una Crystal Vial invece di una Imbued Vial. Anche le erbe sono più facili da trovare: la Damaged Undermine Supply Crate dà molte più erbe da incursione, più spesso un materiale bonus raro e ora anche Dark Rune e Death Lotus.
 
 | Caratteristica | Scegline uno | Nota |
 |---|---|---|

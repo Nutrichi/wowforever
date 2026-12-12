@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,10 @@ faq:
   - q: "Waar is het dichtste vliegpunt bij Hyjal Summit?"
     a: "Fayran Elthas op Mount Hyjal, op /way 68.6 44.0, voor Alliance en Horde."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead, Taldramir walkthrough"
     url: "https://www.wowhead.com/forever/guide/raids/taldramir-the-whispering-wood-legendary-walkthrough"
   - name: "Wowhead, Hyjal Summit loot"
@@ -67,6 +71,8 @@ De 13 bazen zijn Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dus
 
 Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder meleeschade, en Bandalar, Ancient of Decay en Anara Chillwind hebben 20% minder health. De quest The Wild King Must Die geeft nog geen beloning; Blizzard lost dat volgende week op en geeft de beloningen later aan iedereen die hem al afrondde. Alle wijzigingen staan in [onze post over de nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
+Op 11 december kreeg Anara Chillwind een tweede ronde nerfs. Singularity, Starfall en Lunar Venting doen 35% minder schade, en Singularity en Starfall kun je nu resisten. Lunar Mark komt 7 seconden later, raakt 5 spelers in plaats van 6 en doet 4% minder schade; Starfall begint 2 seconden later, terwijl Lunar Fire 2 seconden sneller komt.
+
 ### Bandalar
 
 Neem twee tanks en 4 tot 5 healers mee. Bandalar had 1,88 miljoen health voor de nerf van 10 december, nu 20% minder. Nature Resistance van een Shaman of Hunter helpt tegen zijn Nature-schade.
@@ -112,7 +118,7 @@ Na hem gaat het pad verder naar het Time-Lost Battalion.
 De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoen health. Neem twee tanks en 5 healers mee; dispels beslissen dit gevecht. Ze wisselt tussen een Lunar-fase met Arcane-schade en een Umbral-fase met Shadow-schade.
 
 - **Lunar Fire** en **Umbral Fire** tikken op de tank en raken iedereen binnen 20 yards als ze aflopen of gedispeld worden. De andere tank taunt, en de tank met de debuff loopt weg.
-- **Lunar Mark** raakt 6 spelers, **Umbral Mark** 3. Dispel ze aan de rand van de zaal: ze laten een Collapsing Star achter die vertraagt of een Umbral Collapse die spelers naar binnen trekt.
+- **Lunar Mark** raakt 5 spelers, **Umbral Mark** 3. Dispel ze aan de rand van de zaal: ze laten een Collapsing Star achter die vertraagt of een Umbral Collapse die spelers naar binnen trekt.
 - **Starfall** doet zware Arcane-schade op de raid. Heal iedereen vol voor het zover is.
 - Tijdens **Astral Bulwark** of **Umbral Bulwark** absorbeert ze schade en zuigt ze mana van wie haar raakt. Stop met aanvallen.
 - Elke fase eindigt in het midden: **Lunar Cascade** slaat iedereen drie keer terug, **Singularity** trekt de raid in een zwart gat dat doodt. Allebei kun je ontwijken achter de helling achter haar.
@@ -122,6 +128,8 @@ De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoe
 De eerste legendary van Forever is een staf voor healers, en hij hoort bij Hyjal Summit. Blizzard wil dat de guild of de raidgroep hem samen bouwt, zodat het voelt als een legendary van de hele groep. Sinds 10 december zijn de stats bekend: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> is een tweehandige staf van item level 65 voor Priests, Shamans en Druids, met 38 Intellect, 15 Spirit en tot 176 healing. De healspells kunnen een wisp op het doelwit zetten die 720 healt over 18 seconden, en de rest in één keer onder 20% health ([onze post](/nl/news/taldramir-heals-with-a-wisp-and-176-healing/)). Volgens de spelbestanden begint de keten met <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, een staf van item level 62 die Nythus the Dreambound in Hyjal Summit laat vallen. Daarna volgen een solo gevecht tegen Archimonde in een Battle for Mount Hyjal voor één speler, zes vaten van crafters met 300 skill in Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking en Tailoring, een ritueel in de Stormrage Barrow Dens in Moonglade en tot slot The Wild King. Die stappen komen uit de bestanden en kunnen nog veranderen. Meer in [onze post over Taldramir](/nl/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Loot
+
+Blizzard verbetert maandag 14 december de meeste raiddrops. Items uit de eerste helft van elke raid krijgen nuttigere stats, die uit de tweede helft ook een bescheiden hoger item level. Hou je raiddrops tot dan bij: wat je nu laat liggen, kan na de hotfix de moeite waard zijn.
 
 | Baas | Gevonden buit |
 |---|---|

@@ -1,0 +1,627 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "druid",
+ "spec": "balance",
+ "role": "Ranged DPS",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-11",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Spellweaver's Turban",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "Starsong Circlet",
+     "source": "Lady Starsong in Hyjal Summit"
+    },
+    {
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "King's Covenant",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey in Stratholme"
+    },
+    {
+     "name": "Chains of the Lich",
+     "source": "Balzaphon in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Auroral Epaulets",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Mantle of Malignant Ascension",
+     "source": "Valdrus Blackthorne"
+    },
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Unconfirmed (Raid Drop)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Sapphiron Drape",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Archivist Cape",
+     "source": "Archivist Galford in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Feralheart Vest",
+     "source": "Deliana (Alliance) or Mokvar (Horde)"
+    },
+    {
+     "name": "Robes of Dark Summons",
+     "source": "Impaan the Imprisoner in Blackmaw Hold"
+    },
+    {
+     "name": "Starshaper Vestments",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Dreamsap Wristguards",
+     "source": "Elder Minderel in Hyjal Summit"
+    },
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
+    },
+    {
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Grovekeeper Grips",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Slaghide Gauntlets",
+     "source": "Urok Doomhowl in Blackrock Spire"
+    },
+    {
+     "name": "Hands of Power",
+     "source": "Quartermaster Zigris in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Highlander's Cloth Girdle",
+     "source": "The League of Arathor or The Defilers (Honored)"
+    },
+    {
+     "name": "Ban'thok Sash",
+     "source": "Ok'thor the Breaker in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Miststalker Leggings",
+     "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Wildweave Pants",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Grovekeeper Stompers",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Waterspout Boots",
+     "source": "Hydrospawn in Dire Maul"
+    },
+    {
+     "name": "Omnicast Boots",
+     "source": "Golem Lord Argelmach in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Channeler's Ring",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Channeler's Ring",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Cleansed Vilebranch Icon",
+     "source": "Reward from the quest Saving Sharpbeak or Job Opening: Guard Captain of Revantusk Village"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
+    },
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Cleansed Vilebranch Icon",
+     "source": "Reward from the quest Saving Sharpbeak or Job Opening: Guard Captain of Revantusk Village"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Dream's Divide",
+     "source": "Steelbark Ancient in Hyjal Summit"
+    },
+    {
+     "name": "The Tangleclaw",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Ancient Cornerstone Grimoire",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Obsidian Bauble",
+     "source": "Pusillin in Dire Maul"
+    },
+    {
+     "name": "Spirit of Aquementas",
+     "source": "Reward from the quest It's Dangerous to Go Alone"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Ironbark Staff",
+     "source": "The League of Arathor or The Defilers (Exalted)"
+    },
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Soulrip Staff",
+     "source": "Kathris in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Idol",
+   "items": [
+    {
+     "name": "Swarming Idol",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Idol of the Moon",
+     "source": "Dire Maul"
+    },
+    {
+     "name": "Idol of the Wild Court",
+     "source": "Source not listed yet"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Spellweaver's Turban",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "Starsong Circlet",
+     "source": "Lady Starsong in Hyjal Summit"
+    },
+    {
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "King's Covenant",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey in Stratholme"
+    },
+    {
+     "name": "Chains of the Lich",
+     "source": "Balzaphon in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Auroral Epaulets",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Mantle of Malignant Ascension",
+     "source": "Valdrus Blackthorne"
+    },
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Unconfirmed (Raid Drop)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Sapphiron Drape",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Archivist Cape",
+     "source": "Archivist Galford in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Feralheart Vest",
+     "source": "Deliana (Alliance) or Mokvar (Horde)"
+    },
+    {
+     "name": "Robes of Dark Summons",
+     "source": "Impaan the Imprisoner in Blackmaw Hold"
+    },
+    {
+     "name": "Starshaper Vestments",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Dreamsap Wristguards",
+     "source": "Elder Minderel in Hyjal Summit"
+    },
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
+    },
+    {
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Grovekeeper Grips",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Slaghide Gauntlets",
+     "source": "Urok Doomhowl in Blackrock Spire"
+    },
+    {
+     "name": "Hands of Power",
+     "source": "Quartermaster Zigris in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Defiler's Cloth Girdle",
+     "source": "The League of Arathor or The Defilers (Honored)"
+    },
+    {
+     "name": "Ban'thok Sash",
+     "source": "Ok'thor the Breaker in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Miststalker Leggings",
+     "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Wildweave Pants",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Grovekeeper Stompers",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Waterspout Boots",
+     "source": "Hydrospawn in Dire Maul"
+    },
+    {
+     "name": "Omnicast Boots",
+     "source": "Golem Lord Argelmach in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Channeler's Ring",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Channeler's Ring",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Reward from the quest Saving Sharpbeak or Job Opening: Guard Captain of Revantusk Village"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
+    },
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Reward from the quest Saving Sharpbeak or Job Opening: Guard Captain of Revantusk Village"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Unconfirmed (Raid Drop)"
+    },
+    {
+     "name": "Dream's Divide",
+     "source": "Steelbark Ancient in Hyjal Summit"
+    },
+    {
+     "name": "The Tangleclaw",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Ancient Cornerstone Grimoire",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Obsidian Bauble",
+     "source": "Pusillin in Dire Maul"
+    },
+    {
+     "name": "Spirit of Aquementas",
+     "source": "Reward from the quest It's Dangerous to Go Alone"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Ironbark Staff",
+     "source": "The League of Arathor or The Defilers (Exalted)"
+    },
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Soulrip Staff",
+     "source": "Kathris in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Idol",
+   "items": [
+    {
+     "name": "Swarming Idol",
+     "source": "Pix Xizzix in Stranglethorn Vale"
+    },
+    {
+     "name": "Idol of the Moon",
+     "source": "Dire Maul"
+    },
+    {
+     "name": "Idol of the Wild Court",
+     "source": "Source not listed yet"
+    }
+   ]
+  }
+ ]
+}

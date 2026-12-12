@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Hoe vaak reset de Barrow Deeps?"
     a: "Eén keer per week, zoals elke raid in Forever. In Classic resetten de kleine raids om de drie dagen."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, de raids van 9 december"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, de openingstijden"
@@ -97,6 +99,8 @@ Trash in de raid geeft 5 tot 40 reputatie per kill, tot Friendly; daarna geeft h
 De quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, bij de ingang in Winterspring op `/way 52.8 40.4`. Op Friendly biedt ze <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a> aan: 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> voor één ring. Elke stand brengt een sterkere ring in vier versies, voor melee, casters, healers en tanks, en Exalted brengt de <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>. Alle ringen en stats staan in onze [gids over The Watchers](/nl/reputations/the-watchers/).
 
 ## Loot
+
+Blizzard verbetert maandag 14 december de meeste raiddrops. Items uit de eerste helft van elke raid krijgen nuttigere stats, die uit de tweede helft ook een bescheiden hoger item level. Hou je raiddrops tot dan bij: wat je nu laat liggen, kan na de hotfix de moeite waard zijn.
 
 | Baas | Gevonden buit | Scherf |
 |---|---|---|

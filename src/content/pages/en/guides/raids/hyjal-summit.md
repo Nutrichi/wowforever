@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-11
+updated: 2026-12-12
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -15,6 +15,10 @@ faq:
   - q: "Where is the closest flight path to Hyjal Summit?"
     a: "Fayran Elthas on Mount Hyjal, at /way 68.6 44.0, for Alliance and Horde alike."
 sources:
+  - name: "Blizzard, raid items update"
+    url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
+  - name: "Blizzard, hotfixes of 11 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead, Taldramir walkthrough"
     url: "https://www.wowhead.com/forever/guide/raids/taldramir-the-whispering-wood-legendary-walkthrough"
   - name: "Wowhead, Hyjal Summit loot"
@@ -66,6 +70,8 @@ The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Du
 
 Since the hotfixes of 10 December every enemy in Hyjal Summit deals 25% less melee damage, and Bandalar, Ancient of Decay and Anara Chillwind have 20% less health. The quest The Wild King Must Die gives no reward yet; Blizzard fixes it next week and grants the rewards later to everyone who already finished it. All changes are in [our post about the nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
+On 11 December Anara Chillwind got a second round of nerfs. Singularity, Starfall and Lunar Venting deal 35% less damage, and Singularity and Starfall can now be resisted. Lunar Mark comes 7 seconds later, hits 5 players instead of 6 and deals 4% less damage; Starfall starts 2 seconds later, while Lunar Fire comes 2 seconds sooner.
+
 ### Bandalar
 
 Bring two tanks and 4 to 5 healers. Bandalar had 1.88 million health before the nerf of 10 December, now 20% less. Nature Resistance from a Shaman or Hunter helps against his Nature damage.
@@ -111,7 +117,7 @@ After him the path goes on to the Time-Lost Battalion.
 The first boss of the southern path is a night elf priestess with 1.6 million health. Bring two tanks and 5 healers; dispels decide this fight. She switches between a Lunar phase with Arcane damage and an Umbral phase with Shadow damage.
 
 - **Lunar Fire** and **Umbral Fire** tick on the tank and hit everyone within 20 yards when they end or are dispelled. The other tank taunts, and the tank with the debuff runs out.
-- **Lunar Mark** hits 6 players, **Umbral Mark** 3. Dispel them at the edge of the room: they leave a Collapsing Star that slows or an Umbral Collapse that pulls players in.
+- **Lunar Mark** hits 5 players, **Umbral Mark** 3. Dispel them at the edge of the room: they leave a Collapsing Star that slows or an Umbral Collapse that pulls players in.
 - **Starfall** is heavy Arcane damage on the raid. Top everyone up before it.
 - During **Astral Bulwark** or **Umbral Bulwark** she absorbs damage and drains mana from attackers. Stop attacking.
 - Each phase ends in the centre: **Lunar Cascade** knocks everyone back three times, **Singularity** pulls the raid into a black hole that kills. Both can be blocked by line of sight under the ramp behind her.
@@ -121,6 +127,8 @@ The first boss of the southern path is a night elf priestess with 1.6 million he
 The first legendary of Forever is a staff for healers, and it is tied to Hyjal Summit. Blizzard wants the guild or the raid group to build it together, so it feels like a legendary for the whole group. Since 10 December the stats are known: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> is a two-hand staff of item level 65 for Priests, Shamans and Druids, with 38 Intellect, 15 Spirit and up to 176 healing. Its healing spells can put a wisp on the target that heals 720 over 18 seconds, and the rest at once below 20% health ([our post](/news/taldramir-heals-with-a-wisp-and-176-healing/)). According to the game files the chain starts with <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, a staff of item level 62 that Nythus the Dreambound drops in Hyjal Summit. Then follow a solo fight against Archimonde in a one-player Battle for Mount Hyjal, six vessels from crafters with 300 skill in Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking and Tailoring, a ritual in the Stormrage Barrow Dens in Moonglade and at last The Wild King. These steps come from the files and can still change. More in [our post about Taldramir](/news/taldramir-is-a-legendary-staff-for-healers/).
 
 ## Loot
+
+Blizzard improves most raid drops on Monday 14 December. Items from the first half of each raid get more useful stats, those from the second half also a modest item level increase. Keep your raid drops until then: one you skip now may be worth it after the hotfix.
 
 | Boss | Loot found so far |
 |---|---|
