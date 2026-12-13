@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -18,7 +18,7 @@
     },
     {
      "name": "Living Crown",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Feralheart Headdress",
@@ -68,12 +68,12 @@
      "source": "Elder Minderel (Hyjal Summit)"
     },
     {
-     "name": "Hide of the Wild",
-     "source": "Crafted"
+     "name": "Cloak of Wild Majesty",
+     "source": "Source not listed yet"
     },
     {
-     "name": "Archivist Cape",
-     "source": "Archivist Galford (Stratholme Live)"
+     "name": "Hide of the Wild",
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Shackles of Lost Sisters",
-     "source": "Kathris the Haunted (Hyjal Summit)"
+     "source": "Kathris (Hyjal Summit)"
     },
     {
      "name": "Specterskin Bracers",
@@ -192,7 +192,7 @@
     },
     {
      "name": "Watcher's Signet of Resolve",
-     "source": "The Watchers"
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -201,7 +201,7 @@
    "items": [
     {
      "name": "Warden's Signet of Resolve",
-     "source": "The Watchers"
+     "source": "The Watchers (Exalted)"
     },
     {
      "name": "Votive Ring",
@@ -209,7 +209,7 @@
     },
     {
      "name": "Watcher's Signet of Resolve",
-     "source": "The Watchers"
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -303,7 +303,7 @@
    "items": [
     {
      "name": "Idol of Swiftness",
-     "source": "Crafted"
+     "source": "Crafted with Enchanting"
     },
     {
      "name": "Idol of Synthesis",

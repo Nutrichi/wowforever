@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Waar is het dichtste vliegpunt bij Hyjal Summit?"
     a: "Fayran Elthas op Mount Hyjal, op /way 68.6 44.0, voor Alliance en Horde."
 sources:
+  - name: "Mobalytics, Hyjal Summit boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard, hotfixes of 11 December"
@@ -47,7 +49,7 @@ Hyjal Summit is de eerste raid voor 20 spelers in WoW Forever en is volledig nie
 | Level | 60 |
 | Spelers | 20 |
 | Bazen | 13 |
-| Opent | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
+| Geopend | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
 | Reset | Wekelijks, woensdag 05.00 uur Belgische tijd |
 | Attunement | Geen |
 | Legendary | Taldramir, the Whispering Wood |
@@ -123,6 +125,69 @@ De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoe
 - Tijdens **Astral Bulwark** of **Umbral Bulwark** absorbeert ze schade en zuigt ze mana van wie haar raakt. Stop met aanvallen.
 - Elke fase eindigt in het midden: **Lunar Cascade** slaat iedereen drie keer terug, **Singularity** trekt de raid in een zwart gat dat doodt. Allebei kun je ontwijken achter de helling achter haar.
 
+### Elder Minderel
+
+De tweede baas van het zuidelijke pad. De Elder is immuun in fase 1; het gevecht draait om de adds en de groene draak Ala'ro. Wijs een kiter met slows aan.
+
+- **Huntresses.** Aan elke kant staat een Huntress. Houd ze 30 yards uit elkaar, anders versterkt Strength of the Moon ze. Ontwijk **Lucent Beam**. Op 50% cast een Huntress **Lunar Rage**, 5 seconden casten en dan een pulserende AoE, dus wissel naar de andere.
+- **Adds.** Dood de Blackthorne Sentinels. Een Druid of the Talon doet schade aan Ala'ro, dus die gaat eerst. Een Druid of the Claw slaat heel hard: de kiter neemt hem, of stun hem aan één stuk door.
+- **Ala'ro.** Wie Ala'ro tot 100% healt, start fase 2. Wacht tot beide Huntresses dood zijn.
+- **Fase 2.** **Crystalize** van Ala'ro stunt de Elder en zijn adds 10 seconden, en ze krijgen 25% meer vuurschade. **Cyclone** gaat waar hij naar kijkt en komt terug: stap opzij en verplaats dan de baas. **Faerie Fire** op de tank betekent een taunt swap. Heal door **Moonfire** heen en decurse **Prismatic Affliction** snel: die raakt 4 spelers 10 seconden met zware schade en minder schade gedaan.
+
+### Tracker Stillwind
+
+Een gevecht voor veel healers. **Biting Chill** vertraagt iedereen het hele gevecht met 10%. Hij laat het boek vallen dat Hunters Tranquilizing Shot leert, nodig bij de Council of Thorns.
+
+- **Multi-shot** markeert een speler een halve seconde en channelt dan 4 seconden een kegel. Sta dicht rond de baas, weg van de tank, en stap opzij.
+- **Serrated Barbs** laat 6 spelers bloeden.
+- **Freezing Arrow** legt Frost Traps onder 3 spelers. Ze gaan na 3 seconden op scherp en stunnen 6 seconden. Beweeg als één groep, de tank eerst.
+- **Howling Wind** duwt de raid naar de rand. Blijf in het midden en loop tegen de wind in, of sta in de vorst van een val die al afging.
+- **Tanks.** Burning Blade spat vuur rond, dus draai hem nooit naar de raid. Chilling Blade stapelt, en Pierce Armor haalt 15 seconden 75% armor weg: wissel daarop van tank.
+- Hij wordt woest rond 15%. Houd cooldowns voor het einde.
+
+### Sylvestris Dusksong en Stormwraith
+
+- **Fase 1, 100% tot 75%.** Alleen Sylvestris. Ranged spelers staan zo'n 10 yards uit elkaar voor **Ricochet**, en iedereen ontwijkt **Rain of Arrows**.
+- **Fase 2, 75% tot 60%.** Sylvestris is immuun en Stormwraith komt erbij: tank hem op dezelfde plek. Blijf verspreid voor **Storm Leap**. **Ruination** is een curse op 8 spelers. Dispel die meteen, want een curse die afloopt, doodt.
+- **Fase 3, 60% tot 0%.** Ze vechten allebei, met elk een tank. De **Lightning Aura** van Stormwraith raakt melee. De meeste aanvallen mikken alleen op ranged spelers.
+
+### Time-Lost Battalion
+
+Drie bazen komen om de beurt: Vaelorian, Basaltus en Astraea. De volgende komt erbij als de huidige op 50% staat, en de huidige vertrekt op 35%. Na een volle ronde komt de volgende pas als de vorige sterft. Dood de kleine adds, en sta nooit waar een baas verschijnt.
+
+- **Vaelorian.** **Chaos Brand** laat vuur achter onder de tank, dus tank hem langs de randen. Dispel **Fel Kindling** op 6 spelers en verspreid je voor **Metamorphosis**.
+- **Basaltus** is snel en doodt een healer in één klap: de tweede tank pakt hem meteen op. Loop zijwaarts weg van **Boulder Toss**. **Avalanche Wave** gooit spelers omhoog.
+- **Astraea.** Wissel van tank bij 2 stacks **Phasic Rend**; elke stack raakt ook de raid voor 13% van hun health. Loop weg met **Arcane Bloom** en sla haar schild **Prismatic Aegis** stuk.
+
+### Council of Thorns
+
+Vier druids delen één pot health. Elk heeft een aura van 20 yards, dus houd ze uit elkaar.
+
+- **Maeve Whisperwind.** Onderbreek **Tranquility**, een cast van 1,5 seconde, elke keer.
+- **Baelin Ashleaf.** In Cat Form laat hij de tank bloeden en gebruikt hij **Tiger's Fury**; een Hunter haalt dat weg met Tranquilizing Shot, uit het boek van Tracker Stillwind. In Bear Form gebruikt hij Maul en **Empowering Roar**, 10% meer schade per stack, die zicht nodig heeft: tank hem achter de pilaar. Na Bear Form is hij 10 seconden gestund en krijgt hij 25% meer schade.
+- **Lady Starsong.** Dispel **Moonfire** van de tank en stap dan uit de poel van **Arcane Weakness**. Cleanse **Mass Insect Swarm**, een poison op 10 spelers. Een Warlock-tank kan buiten haar aura staan.
+- **Elder Sendariel** is het hoofddoel voor schade. **Force of Nature** roept 6 Treants op: laat de tank eerst threat pakken, dood ze dan met AoE en houd cooldowns voor zo'n 3 golven. Iedereen gaat uit **Hurricane**, die 30 seconden duurt. **Barkskin** geeft een bondgenoot 30 seconden 75% minder schade. Een Paladin-tank helpt hier, want Consecration raakt een onbeperkt aantal vijanden.
+
+### Nythus the Dreambound
+
+**Rootbound Agony** doet het hele gevecht schade aan de raid. Ranged spelers verspreiden zich voor de ketens van **Emerald Lightning**.
+
+- **Crushing Brambles** zet 6 spelers vast en plet ze 20 seconden. Dood de wortels of houd ze met crowd control in toom; ook de tank kan vast komen te zitten.
+- **Breath of Decay** is een kegel vooraan die de Nature-schade met 60% verhoogt en stapelt. Wissel van tank bij 2 stacks.
+- Bij volle mana cast hij **Unstable Dream**: een knockback en dan 30 seconden 1000% meer mana regeneration en 15% haste. Daarna volgt **Dreamless Waking**: hij is 10 seconden gestund en krijgt dubbele schade. Spaar je cooldowns daarvoor.
+- Spelers melden een bug: na één cyclus loopt zijn mana niet meer vol.
+
+### The Wild King
+
+De eindbaas, Valdrus Blackthorne, wisselt elke 30 seconden van vorm, nooit twee keer dezelfde na elkaar. Overweeg een derde tank, en Nature Resistance Totem of Aspect of the Wild met een Magic Resistance Potion.
+
+- **Spin.** Sta samen, dispel poison en sla de 5 cocons snel stuk.
+- **Dread Raven.** Sta samen en zet zo'n 15 seconden in de vorm een Tremor Totem: de fear raakt 5 spelers. Wissel van tank op **Dire Laceration**, 50% minder healing ontvangen.
+- **Thunder Lizard.** Ranged spelers staan verspreid achter hem en lopen weg van zijn charge, die stunt met **Savage Slam**. **Chain Lightning** mag alleen de tank raken: zet een Grounding Totem in de tankgroep, van hoogstens 2 Shamans.
+- **85%.** **Dreamfall** raakt de hele raid.
+- **65%.** **Convoke the Spirits**: elke 8 seconden fixeert een Wild Spirit een speler en ontploft binnen 10 yards, en wie dichtbij staat, sterft. Kite hem door de baas en dood hem snel met DoTs.
+- **45%.** Een cast van 15 seconden en dan **Wild Form** voor de rest van het gevecht: Malignancy, Screech, Laceration en Chain Lightning, plus poelen van Assimilation die hem healen. Loop eruit.
+
 ## Taldramir, the Whispering Wood
 
 De eerste legendary van Forever is een staf voor healers, en hij hoort bij Hyjal Summit. Blizzard wil dat de guild of de raidgroep hem samen bouwt, zodat het voelt als een legendary van de hele groep. Sinds 10 december zijn de stats bekend: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> is een tweehandige staf van item level 65 voor Priests, Shamans en Druids, met 38 Intellect, 15 Spirit en tot 176 healing. De healspells kunnen een wisp op het doelwit zetten die 720 healt over 18 seconden, en de rest in één keer onder 20% health ([onze post](/nl/news/taldramir-heals-with-a-wisp-and-176-healing/)). Volgens de spelbestanden begint de keten met <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, een staf van item level 62 die Nythus the Dreambound in Hyjal Summit laat vallen. Daarna volgen een solo gevecht tegen Archimonde in een Battle for Mount Hyjal voor één speler, zes vaten van crafters met 300 skill in Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking en Tailoring, een ritueel in de Stormrage Barrow Dens in Moonglade en tot slot The Wild King. Die stappen komen uit de bestanden en kunnen nog veranderen. Meer in [onze post over Taldramir](/nl/news/taldramir-is-a-legendary-staff-for-healers/).
@@ -151,7 +216,7 @@ De meeste buit is item level 65. Elke baas heeft ook één heel zeldzame drop va
 
 ## Voorbereiding
 
-Vier nieuwe Natural-flasks werken alleen op Mount Hyjal, in Hyjal Summit en in de Barrow Deeps. Hun recepten vallen naar verwachting in de raids, dus bij de start zijn ze er nog niet.
+Vier nieuwe Natural-flasks werken alleen op Mount Hyjal, in Hyjal Summit en in de Barrow Deeps. Hun recepten komen uit de quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> op Mount Hyjal, niet uit de raids.
 
 | Flask | Bonus |
 |---|---|

@@ -3,7 +3,7 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die acht Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: de
 manual: true
 faq:
@@ -49,7 +49,7 @@ Die Barrow Deeps sind der erste Raid für 10 Spieler in WoW Forever. 10.000 Jahr
 | Level | 60 |
 | Spieler | 10 |
 | Bosse | 8, die letzten 3 hinter einer Tür, die Ruf verlangt |
-| Öffnet | 9. Dezember 2026, 15.00 Uhr PST (00.00 Uhr belgischer Zeit am 10. Dezember) |
+| Geöffnet | 9. Dezember 2026, 15.00 Uhr PST (00.00 Uhr belgischer Zeit am 10. Dezember) |
 | Reset | Wöchentlich, Mittwoch 05.00 Uhr belgischer Zeit |
 | Attunement | Keins |
 | Gruppe | 2 Tanks, 2 bis 3 Heiler, 5 bis 6 Schadensverursacher |
@@ -180,4 +180,4 @@ Zusammen ergeben die Splitter die Brooch of the Wardens für die Tür. Der <a cl
 
 ## Vorbereitung
 
-Die Natural-Fläschchen wirken nur auf Mount Hyjal, in Hyjal Summit und in den Barrow Deeps, und ihre Rezepte droppen voraussichtlich in den Raids. Was stapelt, steht in unserem [Guide zu Raid-Verbrauchsgütern](/de/guides/raid-consumables/), und die [Checkliste für den 9. Dezember](/de/news/a-checklist-for-the-raids-of-9-december/) nennt den Rest. Die anderen Raids sind [Hyjal Summit](/de/guides/raids/hyjal-summit/) und [Onyxia's Lair](/de/guides/raids/onyxias-lair/).
+Die Natural-Fläschchen wirken nur auf Mount Hyjal, in Hyjal Summit und in den Barrow Deeps, und ihre Rezepte kommen aus der Quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> auf Mount Hyjal, nicht aus den Raids. Was stapelt, steht in unserem [Guide zu Raid-Verbrauchsgütern](/de/guides/raid-consumables/), und die [Checkliste für den 9. Dezember](/de/news/a-checklist-for-the-raids-of-9-december/) nennt den Rest. Die anderen Raids sind [Hyjal Summit](/de/guides/raids/hyjal-summit/) und [Onyxia's Lair](/de/guides/raids/onyxias-lair/).

@@ -3,7 +3,7 @@ title: "The Drowned City"
 metaTitle: "Gids voor The Drowned City in WoW Forever: ingang, indeling, bazen"
 description: "Zo bereik je The Drowned City onder water voor Stranglethorn Vale in WoW Forever, op deze trash let je en zo versla je de zes bazen en drie rares."
 short: "Gids"
-updated: 2026-11-30
+updated: 2026-12-13
 lang: nl
 manual: true
 sources:
@@ -37,6 +37,7 @@ Sinds een hotfix van 9 november doen de wezens hier niet langer ongeveer 30% mee
 - **Risen Sentries** komen in groepjes van drie of vier, vaak met een **Profane Necro**. De Sentries chargen en duwen spelers weg; de Necro roept een Drowned Spirit op. Ga bovenop de groep staan zodat de charges niets doen, dood de Necro eerst en houd je rug weg van andere groepen.
 - **Brinescale Sorcerers** zijn de gevaarlijke naga: harde Frostbolts en een Fear. Pull ze om een hoek zodat ze naar je toe komen. Onderbreek eerst de Fear en de Frostbolts als het kan. Een Tremor Totem van een Shaman helpt hier veel, want één speler op de vlucht in deze drukke straten trekt zo de volgende groep mee.
 - **Gif** zit overal in deze dungeon. Een Druid, Shaman of Paladin die het kan weghalen, spaart de healer veel mana.
+- **Unstable Crystals** ontploffen als je ze raakt en slaan iedereen dichtbij weg. Vecht er niet naast.
 
 ## De bazen
 
@@ -52,7 +53,7 @@ Zes bazen in de volgorde waarin je ze tegenkomt, plus drie rares die er niet alt
 
 ### 3. Primeval Elemental
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> heeft een area spell die de hele groep vertraagt: onderbreek die elke keer. Verder is hij geen echte bedreiging. Hij kan <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a> laten vallen, een trinket die 30 seconden tot 19 spell damage en healing geeft.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> wacht in een ondergelopen poel in het zuiden, dus neem water breathing mee. Dood elke Undying Offering in de ronde kamer om hem op te roepen. Zijn area spell Freeze Water vertraagt de hele groep en Waterbolt raakt de tank: onderbreek ze allebei. Verder is hij geen echte bedreiging. Hij kan <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a> laten vallen, een trinket die 30 seconden tot 19 spell damage en healing geeft.
 
 ### 4. Captain Dreadrise
 

@@ -3,7 +3,7 @@ title: "Darkmoon-Faire-Guide für WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: Termine, Sayge-Buffs, Lose, Decks"
 description: "Alles zur Darkmoon Faire in WoW Forever: wann und wo sie öffnet, die Buffs und Antworten von Sayge, jede Abgabe für Lose, die Belohnungen, die Frösche, die Darkmoon-Decks und die Minispiele."
 short: "Darkmoon Faire"
-updated: 2026-12-09
+updated: 2026-12-13
 lang: de
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "Was kostet die Darkmoon Storage Box?"
     a: "50 Lose bei Gelvas Grimegate. Es ist eine Tasche mit 14 Plätzen, einzigartig und handelbar, bis du sie anlegst."
   - q: "Wo gebe ich ein Darkmoon-Deck ab?"
-    a: "Bei Professor Thaddeus Paleo auf der Faire. Jedes der vier Decks gibt ein episches Schmuckstück, etwa Darkmoon Card: Blue Dragon für das Beasts Deck. Decks funktionieren ab dem 9. Dezember, etwa zwei Stunden bevor die Raids öffnen, sagt Blizzard."
+    a: "Bei Professor Thaddeus Paleo auf der Faire. Jedes der vier Decks gibt ein episches Schmuckstück, etwa Darkmoon Card: Blue Dragon für das Beasts Deck. Decks funktionieren seit dem 9. Dezember, ab etwa zwei Stunden bevor die Raids öffneten, sagt Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"

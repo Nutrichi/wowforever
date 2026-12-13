@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 226885,
+      "id": 22011,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -31632,7 +31632,7 @@
     },
     "Dryad's Wrist Bindings": {
       "kind": "item",
-      "id": 19596,
+      "id": 19595,
       "icon": "inv_bracer_13",
       "quality": 4
     },
@@ -36158,6 +36158,36 @@
       "kind": "item",
       "id": 278658,
       "icon": "inv_shield_1h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Highlander's Lamellar Spaulders": {
+      "kind": "item",
+      "id": 20058,
+      "icon": "inv_shoulder_01",
+      "quality": 4
+    },
+    "Heartflame Gauntlets": {
+      "kind": "item",
+      "id": 280028,
+      "icon": "inv_gauntlets_30",
+      "quality": 3
+    },
+    "Defiler's Lamellar Girdle": {
+      "kind": "item",
+      "id": 20177,
+      "icon": "inv_belt_14",
+      "quality": 3
+    },
+    "Defiler's Lamellar Greaves": {
+      "kind": "item",
+      "id": 20181,
+      "icon": "inv_boots_plate_04",
+      "quality": 3
+    },
+    "Cloak of Wild Majesty": {
+      "kind": "item",
+      "id": 280205,
+      "icon": "inv_misc_cape_03",
       "quality": 4
     }
   }

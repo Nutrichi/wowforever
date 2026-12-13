@@ -3,7 +3,7 @@ title: "Raid-Verbrauchsgüter in WoW Forever"
 metaTitle: "WoW Forever Raid-Verbrauchsgüter: Flasks, Elixiere, Essen, Stapeln"
 description: "Welche Raid-Verbrauchsgüter in WoW Forever stapeln: Flasks, Elixiergruppen, Essen, Alkohol, Öle, Blasted-Lands-Buffs und die geteilten Abklingzeiten von Tränken, Runen und Sprengstoff."
 short: "Raid-Verbrauchsgüter"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: de
 manual: true
 faq:
@@ -14,8 +14,10 @@ faq:
   - q: "Stapelt Dragonbreath Chili mit Well-Fed-Essen?"
     a: "Ja. Dragonbreath Chili ist ein eigener Buff und wirkt neben jedem Well-Fed-Essen und einem Alkoholbuff."
   - q: "Wo wirken die Natural Flasks?"
-    a: "Nur in Mount Hyjal, Hyjal Summit und den Barrow Deeps. Die Rezepte droppen voraussichtlich in den neuen Raids, zum Start gibt es sie also noch nicht."
+    a: "Nur in Mount Hyjal, Hyjal Summit und den Barrow Deeps. Die Rezepte droppen nicht in den Raids: Sie kommen aus der Stufe-60-Quest A Useful Concoction auf Mount Hyjal."
 sources:
+  - name: "Wowhead, A Useful Concoction"
+    url: "https://www.wowhead.com/forever/quest=96404"
   - name: "Blizzard, hotfixes of 11 December"
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
@@ -58,7 +60,7 @@ Seit den Hotfixes vom 11. Dezember sind die vier klassischen Flasks günstiger h
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274275"><img class="wf-wh__icon" src="/wh/inv_potionc_3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Precision</a> | Nahkampf | +30 Ausdauer und Waffenkunde |
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274276"><img class="wf-wh__icon" src="/wh/inv_potionc_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Swiftness</a> | Heiler, Caster | +30 Ausdauer und 2 % Tempo |
 
-Die vier **Natural Flasks** sind neu in Forever und wirken nur in Mount Hyjal, Hyjal Summit und den Barrow Deeps. Ihre Rezepte droppen voraussichtlich in diesen Raids, am ersten Tag hast du sie also nicht. Auch danach bleibt Flask of Supreme Power für Caster oft besser und Flask of Distilled Wisdom für Heiler.
+Die vier **Natural Flasks** sind neu in Forever und wirken nur in Mount Hyjal, Hyjal Summit und den Barrow Deeps. Die Rezepte droppen nicht in den Raids: Ein Alchemist mit Fertigkeit 300 bekommt sie aus der Quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> von <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264797">Aisarra Nightmeadow</a> von den Guardians of Hyjal. Du wählst ein Rezept, die anderen folgen später. Auch danach bleibt Flask of Supreme Power für Caster oft besser und Flask of Distilled Wisdom für Heiler.
 
 ## Elixiere
 

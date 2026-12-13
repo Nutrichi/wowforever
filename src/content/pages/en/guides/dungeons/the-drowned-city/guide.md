@@ -3,7 +3,7 @@ title: "The Drowned City"
 metaTitle: "The Drowned City guide for WoW Forever: entrance, layout, bosses"
 description: "How to reach The Drowned City under water off Stranglethorn Vale in WoW Forever, the trash to watch out for and how to beat its six bosses and three rares."
 short: "Guide"
-updated: 2026-11-30
+updated: 2026-12-13
 lang: en
 sources:
   - name: "Wowhead, Explore the Drowned City"
@@ -36,6 +36,7 @@ Since a hotfix on 9 November, creatures here no longer do about 30% more damage 
 - **Risen Sentries** come in packs of three or four, often with a **Profane Necro**. The Sentries charge and knock players back; the Necro summons a Drowned Spirit. Stand on top of the pack so the charges do nothing, kill the Necro first and keep your back away from other packs.
 - **Brinescale Sorcerers** are the dangerous naga: hard Frostbolts and a Fear. Pull them around a corner so they come to you. Interrupt the Fear first and the Frostbolts when you can. A Shaman's Tremor Totem helps a lot here, because one feared player in these crowded streets can pull the next pack.
 - **Poison** is everywhere in this dungeon. A Druid, Shaman or Paladin who can remove it saves the healer a lot of mana.
+- **Unstable Crystals** explode when you hit them and knock back everyone close. Do not fight next to them.
 
 ## The bosses
 
@@ -51,7 +52,7 @@ Six bosses in the order you meet them, plus three rares that are not always ther
 
 ### 3. Primeval Elemental
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> has an area spell that slows the whole group: interrupt it every time. Apart from that it is no real threat. It can drop <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a>, a trinket that adds up to 19 spell damage and healing for 30 seconds.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> waits in a flooded pool in the south, so bring water breathing. Kill every Undying Offering in the round room to summon it. Its area spell Freeze Water slows the whole group and Waterbolt hits the tank: interrupt both. Apart from that it is no real threat. It can drop <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a>, a trinket that adds up to 19 spell damage and healing for 30 seconds.
 
 ### 4. Captain Dreadrise
 

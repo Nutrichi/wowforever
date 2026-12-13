@@ -3,7 +3,7 @@ title: "Arms Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Arms Warrior: build voor level 60, Rend, Overpower en Rage"
 description: "De Arms Warrior in WoW Forever: de build voor level 60 met Bloodthrill, Improved Slam en Sweeping Strikes, de rotatie, Rend en Overpower, Rage, stats en races."
 short: "Arms Warrior"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: nl
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Is er een build voor level 60?"
     a: "Ja. Deze gids heeft drie builds voor level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -113,15 +115,18 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 ## Rotatie
 
-1. Besteed extra Rage aan Heroic Strike, of Cleave tegen meerdere vijanden, zodat het nooit verloren gaat.
-2. Houd Battle Shout op.
-3. Stapel Sunder Armor.
+Vanaf de tuning van 15 december (16 december in Europa) geeft Spearing Strike 15 Rage in plaats van Rage te kosten, en raakt Mortal Strike voor 150% wapenschade. Deze volgorde houdt daar al rekening mee.
+
+1. Houd Rend op het doelwit.
+2. Spearing Strike, zolang je minder dan 85 Rage hebt.
+3. Mortal Strike.
 4. Overpower telkens het oplicht.
-5. Zet Rend op het doelwit en houd het daar.
-6. Mortal Strike, zodra je het hebt.
-7. Spearing Strike.
-8. Slam.
-9. Hamstring als niets anders klaar is en je Rage over hebt.
+5. Slam.
+6. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
+7. Heroic Strike boven 50 Rage, maar niet in de Execute-fase onder 20%.
+8. Thunder Clap en Demoralizing Shout, als je de enige Warrior bent.
+
+Tegen meerdere vijanden spaar je Rage op voor Sweeping Strikes, en dan volgen Sweeping Strikes, Mortal Strike, Overpower en Whirlwind. Cleave alleen boven 50 Rage, zolang Sweeping Strikes nog meer dan 5 seconden weg is. Houd Battle Shout op.
 
 ## Cooldowns en utility
 

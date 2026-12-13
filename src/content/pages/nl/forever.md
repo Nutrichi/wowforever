@@ -3,14 +3,14 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: launch, raids, roadmap, Skyborne en edities"
 description: "Alles wat Blizzard heeft aangekondigd over World of Warcraft: Forever: de datums, de roadmap, de nieuwe zones, dungeons en raids, de Skyborne, het Legacy-systeem en de edities."
 short: "WoW Forever"
-updated: 2026-12-07
+updated: 2026-12-13
 lang: nl
 manual: true
 faq:
   - q: "Wat is World of Warcraft: Forever?"
     a: "De Classic+ van Blizzard: het originele World of Warcraft dat voorgoed op level 60 blijft en nieuwe inhoud blijft krijgen in plaats van door te gaan naar The Burning Crusade. Er komen nieuwe en uitgebreide zones bij, meer dan 1.000 quests, 9 dungeons, nieuwe raids voor 10 en 20 spelers, het ras Skyborne en vernieuwde classes. Blizzard kondigde het aan op BlizzCon 2026."
   - q: "Wanneer verschijnt WoW Forever?"
-    a: "WoW Forever verscheen op 4 november 2026 om 15.00 uur Pacific time, dat is 00.00 uur Belgische tijd op 5 november. De beta liep van 17 september tot 23 oktober 2026. De eerste raids gaan open op 9 december 2026; ze openen om 15.00 uur PST, 00.00 uur Belgische tijd op 10 december."
+    a: "WoW Forever verscheen op 4 november 2026 om 15.00 uur Pacific time, dat is 00.00 uur Belgische tijd op 5 november. De beta liep van 17 september tot 23 oktober 2026. De eerste raids gingen open op 9 december 2026, om 15.00 uur PST, 00.00 uur Belgische tijd op 10 december."
   - q: "Kost WoW Forever extra?"
     a: "Nee. Forever zit in een abonnement op World of Warcraft of in Game Time, net als WoW Classic. De betaalde edities zijn optioneel. De enige inhoud achter een aankoop is het ras Skyborne met Zephras Isle, waarvoor je het Skyborne Heroic Pack of een hogere editie nodig hebt."
   - q: "Hoeveel kosten de edities?"
@@ -26,7 +26,7 @@ faq:
   - q: "Heeft WoW Forever vliegen, level scaling, transmog of HD-graphics?"
     a: "Er zijn geen vliegende mounts en geen level scaling. Transmog bestaat, maar elke speler kiest of hij het ziet. HD- en SD-graphics zijn te wisselen, dus de originele look blijft beschikbaar."
   - q: "Welke raids zitten in WoW Forever?"
-    a: "Op 9 december 2026 openen drie raids: Barrow Deeps voor 10 spelers, Hyjal Summit voor 20 en Onyxia's Lair voor 40. De lente van 2027 brengt nog twee nieuwe raids voor 10 en 20 spelers, en de zomer van 2027 een vernieuwde iconische raid en nog een nieuwe raid."
+    a: "Op 9 december 2026 openden drie raids: Barrow Deeps voor 10 spelers, Hyjal Summit voor 20 en Onyxia's Lair voor 40. De lente van 2027 brengt nog twee nieuwe raids voor 10 en 20 spelers, en de zomer van 2027 een vernieuwde iconische raid en nog een nieuwe raid."
   - q: "Komt Hardcore naar WoW Forever?"
     a: "Ja, maar niet bij de lancering. Blizzard bevestigde op het Hardcore-panel van 13 september 2026 dat de modus kort na de lancering aangezet wordt. De roadmap zet de lancering van WoW Forever Hardcore in de winter van 2026, na het opengaan van de raids op 9 december, zonder een dag te noemen."
   - q: "Kan een vriend zonder abonnement meespelen?"
@@ -124,7 +124,7 @@ Alle datums komen van Blizzard. Tijden staan in Pacific time, met de Belgische t
 | 27 oktober tot 3 november | Early Name Reservation: tot 3 personages met elke upgrade-editie. Wie eerst komt, heeft de naam. Europa begint om 18.00 uur Belgische tijd, en de 3 personages tellen voor alle rulesets samen ([meer](/nl/news/early-name-reservation-opens-on-27-october/)). |
 | 4 november 2026 | Forever verscheen om 15.00 uur Pacific time, 00.00 uur Belgische tijd op 5 november. De 30 dagen Game Time van het Epic Pack en de Collection werden toegevoegd. |
 | 4 tot 11 november 2026 | Lanceringsweek: uitgenodigde vrienden spelen zonder abonnement. |
-| 9 december 2026 | De raids openen: Barrow Deeps (10 spelers), Hyjal Summit (20) en Onyxia's Lair (40). |
+| 9 december 2026 | De raids openden: Barrow Deeps (10 spelers), Hyjal Summit (20) en Onyxia's Lair (40). |
 | 11 januari 2027 | Laatste dag om de Warcraft Forever Collection te kopen. |
 | Februari 2027 | Collector's Editions die vanaf 24 september 2026 besteld zijn, worden geleverd. |
 | 31 december 2027 | Laatste dag om een code van de Collector's Edition in te wisselen voor een mogelijk tegoed op Battle.net voor eerdere digitale aankopen. |
@@ -141,7 +141,7 @@ Blizzard vatte het eerste jaar samen als "fast-paced production for a slow-paced
 
 #### Winter 2026
 
-- Op 9 december openen de raids: Barrow Deeps voor 10 spelers, Hyjal Summit voor 20 spelers en Onyxia's Lair voor 40 spelers.
+- Op 9 december openden de raids: Barrow Deeps voor 10 spelers, Hyjal Summit voor 20 spelers en Onyxia's Lair voor 40 spelers.
 - WoW Forever Hardcore komt uit. De roadmap zet hem in dezelfde winter, na de raids; Blizzard noemt geen dag.
 
 #### Lente 2027
@@ -160,7 +160,7 @@ Blizzard vatte het eerste jaar samen als "fast-paced production for a slow-paced
 - Een nieuw PvP-seizoen.
 - Updates van tradeskills en het Legacy-systeem.
 
-Nieuwe inhoud volgt de volgorde van het originele spel, dus de raidgroottes zijn meteen gemengd: Hyjal Summit voor 20 spelers opent samen met Onyxia's Lair voor 40. Welke raids precies in 2027 komen, is nog niet aangekondigd.
+Nieuwe inhoud volgt de volgorde van het originele spel, dus de raidgroottes zijn meteen gemengd: Hyjal Summit voor 20 spelers opende samen met Onyxia's Lair voor 40. Welke raids precies in 2027 komen, is nog niet aangekondigd.
 
 ## Zones, levelen en reizen
 
@@ -236,15 +236,15 @@ De levelbereiken komen van Blizzard, dat de volledige lijst op 14 september 2026
 
 ### Barrow Deeps, 10 spelers
 
-De eerste raid voor 10 spelers, de oude gevangenis van Illidan Stormrage onder Kalimdor, met acht bazen. Drie ingangen leiden naar binnen: via Mount Hyjal, Winterspring en Blackmaw Hold. De raid opent op 9 december. De eerste vijf bazen laten fragmenten van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen die samenvoegen, en de broche opent een deur naar de rest van de raid. [Onze gids](/nl/guides/raids/barrow-deeps/).
+De eerste raid voor 10 spelers, de oude gevangenis van Illidan Stormrage onder Kalimdor, met acht bazen. Drie ingangen leiden naar binnen: via Mount Hyjal, Winterspring en Blackmaw Hold. De raid opende op 9 december. De eerste vijf bazen laten fragmenten van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen die samenvoegen, en de broche opent een deur naar de rest van de raid. [Onze gids](/nl/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 spelers
 
-De kracht van de top wordt weggezogen. De raid telt 13 bazen, begint met een oude bewaker en laat de groep daarna kiezen tussen meerdere wegen over de berg. Hij opent op 9 december, samen met Onyxia's Lair. [Onze gids](/nl/guides/raids/hyjal-summit/).
+De kracht van de top wordt weggezogen. De raid telt 13 bazen, begint met een oude bewaker en laat de groep daarna kiezen tussen meerdere wegen over de berg. Hij opende op 9 december, samen met Onyxia's Lair. [Onze gids](/nl/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 spelers
 
-De originele raid, die op 9 december samen met de twee nieuwe opent. Onyxia vecht in drie fases met zware vuurschade, dus fire resistance helpt. Elke speler heeft de Drakefire Amulet in zijn tassen nodig, uit een aparte attunement-reeks per factie ([elke stap](/nl/news/blizzard-details-the-three-raids-of-9-december/)). [Onze gids](/nl/guides/raids/onyxias-lair/).
+De originele raid, die op 9 december samen met de twee nieuwe opende. Onyxia vecht in drie fases met zware vuurschade, dus fire resistance helpt. Elke speler heeft de Drakefire Amulet in zijn tassen nodig, uit een aparte attunement-reeks per factie ([elke stap](/nl/news/blizzard-details-the-three-raids-of-9-december/)). [Onze gids](/nl/guides/raids/onyxias-lair/).
 
 Elke raidboss laat een chase item vallen, zei Blizzard in een interview met The Sun. Daarbovenop komen nieuwe legendary quests, nieuwe tier sets en honderden nieuwe items, veel met een effect bij gebruik. Bestaande items worden bijgesteld om "a little stronger, a little more unique and a little more useful" te zijn, zegt Blizzard.
 

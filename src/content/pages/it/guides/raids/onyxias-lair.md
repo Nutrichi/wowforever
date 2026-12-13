@@ -3,14 +3,14 @@ title: "Guida a Onyxia's Lair in WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: accesso, attunement, fasi e bottino"
 description: "Onyxia's Lair in WoW Forever: dove si trova l’incursione, l’attunement completo della Drakefire Amulet per Alleanza e Orda, le tre fasi, il bottino e il reset settimanale."
 short: "Onyxia's Lair"
-updated: 2026-12-11
+updated: 2026-12-13
 lang: it
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 manual: true
 faq:
-  - q: "Quando apre Onyxia's Lair in WoW Forever?"
-    a: "Mercoledì 9 dicembre 2026 alle 15.00 PST, in tutte le regioni insieme. In Belgio sono le 00.00 di giovedì 10 dicembre."
+  - q: "Quando ha aperto Onyxia's Lair in WoW Forever?"
+    a: "Mercoledì 9 dicembre 2026 alle 15.00 PST, in tutte le regioni insieme. In Belgio erano le 00.00 di giovedì 10 dicembre."
   - q: "Serve un attunement per Onyxia in WoW Forever?"
     a: "Sì. Ogni giocatore deve avere la Drakefire Amulet nelle borse, non solo il capo incursione. Arriva alla fine di una lunga catena di missioni, diversa per ogni fazione."
   - q: "Quanto spesso si può uccidere Onyxia?"
@@ -18,6 +18,8 @@ faq:
   - q: "Quanti giocatori servono per Onyxia's Lair?"
     a: "È un’incursione per 40 giocatori al livello 60, con un solo boss: Onyxia."
 sources:
+  - name: "Warcraft Tavern, Onyxia"
+    url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, le incursioni del 9 dicembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, gli orari di apertura"
@@ -99,6 +101,8 @@ Onyxia infligge pesanti danni da fuoco. Blizzard consiglia di aumentare la resis
 | **3** | Dal 40% allo 0% | Di nuovo a terra. Bellowing Roar spaventa l’incursione e il pavimento erutta. |
 
 Per la fase 3, preparate Fear Ward, Tremor Totem o Berserker Rage per i tank. Nessun boss delle incursioni del 9 dicembre è immune ai danni, ha detto Blizzard nell’[episodio 9 del podcast](/it/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), quindi i sanguinamenti funzionano.
+
+Tutti tranne il tank principale stanno ai suoi lati: Cleave, Flame Breath e Wing Buffet colpiscono davanti a lei, Tail Sweep dietro. Knock Away toglie al tank il 25% di minaccia, ma a differenza di Classic, in Forever Onyxia può essere provocata. Nella fase 2 dalle uova lungo le pareti escono dei draghetti; i tank li raccolgono e i danni ad area li finiscono. Fireball ed Engulfing Flames colpiscono anche chi è vicino, quindi sparpagliatevi. Prendono di mira il giocatore con più minaccia e la azzerano, quindi un tank deve riprenderla quando atterra per la fase 3. Mettetevi allora tra le crepe luminose, perché il pavimento erutta a ogni Bellowing Roar. Portate da 2 a 3 tank e da 8 a 12 guaritori.
 
 ## Bottino
 

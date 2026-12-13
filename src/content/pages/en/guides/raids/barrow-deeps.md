@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -48,7 +48,7 @@ The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 yea
 | Level | 60 |
 | Players | 10 |
 | Bosses | 8, the last 3 behind a door that needs reputation |
-| Opens | 9 December 2026, 15.00 PST (00.00 Belgian time on 10 December) |
+| Opened | 9 December 2026, 15.00 PST (00.00 Belgian time on 10 December) |
 | Reset | Weekly, Wednesday 05.00 Belgian time |
 | Attunement | None |
 | Group | 2 tanks, 2 to 3 healers, 5 to 6 damage dealers |
@@ -179,4 +179,4 @@ The shards together make the Brooch of the Wardens for the door. The <a class="w
 
 ## Preparation
 
-The Natural flasks only work in Mount Hyjal, Hyjal Summit and the Barrow Deeps, and their recipes are expected to drop in the raids. What stacks is in our [raid consumables guide](/guides/raid-consumables/), and the [checklist for 9 December](/news/a-checklist-for-the-raids-of-9-december/) lists the rest. The other raids are [Hyjal Summit](/guides/raids/hyjal-summit/) and [Onyxia's Lair](/guides/raids/onyxias-lair/).
+The Natural flasks only work in Mount Hyjal, Hyjal Summit and the Barrow Deeps, and their recipes come from the quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> on Mount Hyjal, not from the raids. What stacks is in our [raid consumables guide](/guides/raid-consumables/), and the [checklist for 9 December](/news/a-checklist-for-the-raids-of-9-december/) lists the rest. The other raids are [Hyjal Summit](/guides/raids/hyjal-summit/) and [Onyxia's Lair](/guides/raids/onyxias-lair/).

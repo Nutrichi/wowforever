@@ -3,7 +3,7 @@ title: "Biomi in WoW Forever: ogni bioma, oggetto e zona"
 metaTitle: "Biomi di WoW Forever: i 10 biomi, i loro oggetti e ogni zona"
 description: "Cosa sono i biomi in WoW Forever, quali monili e altri oggetti si rafforzano in quale bioma, e il bioma di ogni zona, dungeon, raid e campo di battaglia."
 short: "Biomi"
-updated: 2026-12-03
+updated: 2026-12-13
 lang: it
 manual: true
 faq:
@@ -51,7 +51,7 @@ World of Warcraft: Forever dà a ogni zona, dungeon, raid e campo di battaglia u
 
 ## Biomi e BiS
 
-I biomi e i tipi di creatura sono stati aggiunti per allontanarsi da un’unica lista best in slot fissa, hanno detto gli sviluppatori in un podcast. Nei raid, ali diverse possono avere un bioma diverso, quindi il monile migliore può cambiare a seconda del boss. Quali biomi usino i raid del 9 dicembre, non è ancora noto.
+I biomi e i tipi di creatura sono stati aggiunti per allontanarsi da un’unica lista best in slot fissa, hanno detto gli sviluppatori in un podcast. Nei raid, ali diverse possono avere un bioma diverso, quindi il monile migliore può cambiare a seconda del boss. Onyxia's Lair è Cavernous or Underground; i biomi di Barrow Deeps e Hyjal Summit non sono ancora stati pubblicati.
 
 ## Oggetti per bioma
 

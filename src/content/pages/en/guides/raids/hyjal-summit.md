@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -15,6 +15,8 @@ faq:
   - q: "Where is the closest flight path to Hyjal Summit?"
     a: "Fayran Elthas on Mount Hyjal, at /way 68.6 44.0, for Alliance and Horde alike."
 sources:
+  - name: "Mobalytics, Hyjal Summit boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard, hotfixes of 11 December"
@@ -46,7 +48,7 @@ Hyjal Summit is the first raid for 20 players in WoW Forever and is completely n
 | Level | 60 |
 | Players | 20 |
 | Bosses | 13 |
-| Opens | 9 December 2026, 15.00 PST (00.00 Belgian time on 10 December) |
+| Opened | 9 December 2026, 15.00 PST (00.00 Belgian time on 10 December) |
 | Reset | Weekly, Wednesday 05.00 Belgian time |
 | Attunement | None |
 | Legendary | Taldramir, the Whispering Wood |
@@ -122,6 +124,69 @@ The first boss of the southern path is a night elf priestess with 1.6 million he
 - During **Astral Bulwark** or **Umbral Bulwark** she absorbs damage and drains mana from attackers. Stop attacking.
 - Each phase ends in the centre: **Lunar Cascade** knocks everyone back three times, **Singularity** pulls the raid into a black hole that kills. Both can be blocked by line of sight under the ramp behind her.
 
+### Elder Minderel
+
+The second boss of the southern path. The Elder is immune in phase 1; the fight is about the adds and the green dragon Ala'ro. Assign a kiter with slows.
+
+- **Huntresses.** Two Huntresses stand on either side. Keep them 30 yards apart, or Strength of the Moon buffs them. Dodge **Lucent Beam**. At 50% a Huntress casts **Lunar Rage**, a 5 second cast followed by a pulsing AoE, so switch to the other one.
+- **Adds.** Kill the Blackthorne Sentinels. A Druid of the Talon damages Ala'ro, so it goes first. A Druid of the Claw hits very hard: the kiter takes it, or stun it in a chain.
+- **Ala'ro.** Healing Ala'ro to 100% starts phase 2. Wait until both Huntresses are dead.
+- **Phase 2.** **Crystalize** from Ala'ro stuns the Elder and his adds for 10 seconds, and they take 25% more fire damage. **Cyclone** goes where he faces and comes back: step aside, then move the boss. **Faerie Fire** on the tank means a taunt swap. Heal through **Moonfire** and decurse **Prismatic Affliction** fast: it hits 4 players for 10 seconds with heavy damage and less damage done.
+
+### Tracker Stillwind
+
+A fight for many healers. **Biting Chill** slows everyone by 10% for the whole fight. He drops the book that teaches Hunters Tranquilizing Shot, which the Council of Thorns needs.
+
+- **Multi-shot** marks a player for half a second and then channels a cone for 4 seconds. Stack tight around the boss, away from the tank, and side-step it.
+- **Serrated Barbs** makes 6 players bleed.
+- **Freezing Arrow** puts Frost Traps under 3 players. They arm after 3 seconds and stun for 6. Move as one group, the tank first.
+- **Howling Wind** pushes the raid toward the edge. Stay in the middle and run against the wind, or stand in the frost of a trap that already went off.
+- **Tanks.** Burning Blade splashes fire, so never turn him to the raid. Chilling Blade stacks, and Pierce Armor removes 75% armor for 15 seconds: swap tanks on it.
+- He enrages at about 15%. Keep cooldowns for the end.
+
+### Sylvestris Dusksong and Stormwraith
+
+- **Phase 1, 100% to 75%.** Only Sylvestris. Ranged players spread about 10 yards apart for **Ricochet**, and everyone dodges **Rain of Arrows**.
+- **Phase 2, 75% to 60%.** Sylvestris is immune and Stormwraith joins: tank him on the same spot. Stay spread for **Storm Leap**. **Ruination** curses 8 players. Dispel it at once, because a curse that runs out kills.
+- **Phase 3, 60% to 0%.** Both fight, one tank each. Stormwraith's **Lightning Aura** hurts melee. Most abilities only target ranged players.
+
+### Time-Lost Battalion
+
+Three bosses come in turn: Vaelorian, Basaltus and Astraea. The next one enters when the current one reaches 50%, and the current one leaves at 35%. After a full round, the next one enters when the previous one dies. Kill the small adds, and never stand where a boss appears.
+
+- **Vaelorian.** **Chaos Brand** leaves fire under the tank, so tank him along the edges. Dispel **Fel Kindling** on 6 players and spread for **Metamorphosis**.
+- **Basaltus** is fast and kills a healer in one hit: the second tank picks him up at once. Run sideways from **Boulder Toss**. **Avalanche Wave** knocks players up.
+- **Astraea.** Swap tanks at 2 stacks of **Phasic Rend**; every stack also hits the raid for 13% of their health. Run out with **Arcane Bloom** and burst her **Prismatic Aegis** shield.
+
+### Council of Thorns
+
+Four druids share one health pool. Each has a 20-yard aura, so keep them apart.
+
+- **Maeve Whisperwind.** Interrupt **Tranquility**, a 1.5 second cast, every time.
+- **Baelin Ashleaf.** In Cat Form he bleeds the tank and uses **Tiger's Fury**; a Hunter removes it with Tranquilizing Shot, from the book of Tracker Stillwind. In Bear Form he uses Maul and **Empowering Roar**, 10% more damage per stack, which needs line of sight: tank him behind the pillar. After Bear Form he is stunned for 10 seconds and takes 25% more damage.
+- **Lady Starsong.** Dispel **Moonfire** from the tank, then step out of the **Arcane Weakness** pool. Cleanse **Mass Insect Swarm**, a poison on 10 players. A Warlock tank can stand outside her aura.
+- **Elder Sendariel** is the main target for damage. **Force of Nature** summons 6 Treants: let the tank take threat, then kill them with AoE, and keep cooldowns for about 3 waves. Everyone leaves **Hurricane**, which lasts 30 seconds. **Barkskin** gives an ally 75% less damage taken for 30 seconds. A Paladin tank helps here, because Consecration hits any number of enemies.
+
+### Nythus the Dreambound
+
+**Rootbound Agony** hurts the raid all fight. Ranged players spread for the chains of **Emerald Lightning**.
+
+- **Crushing Brambles** roots 6 players and crushes them for 20 seconds. Kill the roots or crowd control them; the tank can be caught too.
+- **Breath of Decay** is a frontal cone that raises Nature damage taken by 60% and stacks. Swap tanks at 2 stacks.
+- At full mana he casts **Unstable Dream**: a knockback, then 30 seconds with 1000% more mana regeneration and 15% haste. **Dreamless Waking** follows: he is stunned for 10 seconds and takes double damage. Save your cooldowns for it.
+- Players report a bug: after one cycle his mana stops filling.
+
+### The Wild King
+
+The final boss, Valdrus Blackthorne, changes form every 30 seconds, never twice the same in a row. Consider a third tank, and Nature Resistance Totem or Aspect of the Wild with a Magic Resistance Potion.
+
+- **Spider.** Stack, dispel poison and break the 5 cocoons fast.
+- **Dread Raven.** Stack, and drop a Tremor Totem about 15 seconds in: the fear hits 5 players. Swap tanks on **Dire Laceration**, 50% less healing taken.
+- **Thunder Lizard.** Ranged players spread out behind him and move away from his charge, which stuns with **Savage Slam**. **Chain Lightning** may only hit the tank: put a Grounding Totem in the tank group, from up to 2 Shamans.
+- **85%.** **Dreamfall** hits the whole raid.
+- **65%.** **Convoke the Spirits**: every 8 seconds a Wild Spirit fixates a player and explodes within 10 yards, killing everyone close. Kite it through the boss and kill it fast with DoTs.
+- **45%.** A 15 second cast, then **Wild Form** for the rest of the fight: Malignancy, Screech, Laceration and Chain Lightning, plus Assimilation pools that heal him. Move out of them.
+
 ## Taldramir, the Whispering Wood
 
 The first legendary of Forever is a staff for healers, and it is tied to Hyjal Summit. Blizzard wants the guild or the raid group to build it together, so it feels like a legendary for the whole group. Since 10 December the stats are known: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> is a two-hand staff of item level 65 for Priests, Shamans and Druids, with 38 Intellect, 15 Spirit and up to 176 healing. Its healing spells can put a wisp on the target that heals 720 over 18 seconds, and the rest at once below 20% health ([our post](/news/taldramir-heals-with-a-wisp-and-176-healing/)). According to the game files the chain starts with <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, a staff of item level 62 that Nythus the Dreambound drops in Hyjal Summit. Then follow a solo fight against Archimonde in a one-player Battle for Mount Hyjal, six vessels from crafters with 300 skill in Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking and Tailoring, a ritual in the Stormrage Barrow Dens in Moonglade and at last The Wild King. These steps come from the files and can still change. More in [our post about Taldramir](/news/taldramir-is-a-legendary-staff-for-healers/).
@@ -150,7 +215,7 @@ Most loot is item level 65. Every boss also has one very rare drop of item level
 
 ## Preparation
 
-Four new Natural flasks only work in Mount Hyjal, Hyjal Summit and the Barrow Deeps. Their recipes are expected to drop in the raids, so they are not available at the start.
+Four new Natural flasks only work in Mount Hyjal, Hyjal Summit and the Barrow Deeps. Their recipes come from the quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> on Mount Hyjal, not from the raids.
 
 | Flask | Bonus |
 |---|---|

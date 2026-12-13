@@ -3,7 +3,7 @@ title: "Raid consumables in WoW Forever"
 metaTitle: "WoW Forever raid consumables: flasks, elixirs, food and stacking"
 description: "Which raid consumables stack in WoW Forever: flasks, elixir groups, food, alcohol, oils, Blasted Lands buffs and the shared cooldowns of potions, runes and explosives."
 short: "Raid consumables"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: en
 faq:
   - q: "Can you use two elixirs at once in WoW Forever?"
@@ -13,8 +13,10 @@ faq:
   - q: "Does Dragonbreath Chili stack with Well Fed food?"
     a: "Yes. Dragonbreath Chili is its own buff, so it works next to any Well Fed food and one alcohol buff."
   - q: "Where do the Natural Flasks work?"
-    a: "Only in Mount Hyjal, Hyjal Summit and the Barrow Deeps. The recipes are expected to drop in the new raids, so they are not available at the start."
+    a: "Only in Mount Hyjal, Hyjal Summit and the Barrow Deeps. The recipes are not raid drops: they come from the level 60 quest A Useful Concoction on Mount Hyjal."
 sources:
+  - name: "Wowhead, A Useful Concoction"
+    url: "https://www.wowhead.com/forever/quest=96404"
   - name: "Blizzard, hotfixes of 11 December"
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
@@ -57,7 +59,7 @@ Since the hotfixes of 11 December the four classic flasks are cheaper to make: F
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274275"><img class="wf-wh__icon" src="/wh/inv_potionc_3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Precision</a> | Melee | +30 Stamina and expertise |
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274276"><img class="wf-wh__icon" src="/wh/inv_potionc_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Swiftness</a> | Healers, casters | +30 Stamina and 2% haste |
 
-The four **Natural Flasks** are new in Forever and work only in Mount Hyjal, Hyjal Summit and the Barrow Deeps. Their recipes are expected to drop in those raids, so you will not have them on day one. Even then, Flask of Supreme Power often stays better for casters and Flask of Distilled Wisdom for healers.
+The four **Natural Flasks** are new in Forever and work only in Mount Hyjal, Hyjal Summit and the Barrow Deeps. The recipes do not drop in the raids: an alchemist with skill 300 gets them from the quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264797">Aisarra Nightmeadow</a> of the Guardians of Hyjal. You choose one recipe, and the others follow later. Even then, Flask of Supreme Power often stays better for casters and Flask of Distilled Wisdom for healers.
 
 ## Elixirs
 

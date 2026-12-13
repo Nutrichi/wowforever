@@ -5,7 +5,7 @@
  "spec": "retribution",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-24",
+ "updated": "2026-12-13",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -17,12 +17,12 @@
      "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Soulforge Greathelm",
-     "source": "Reward from the quest Saving the Best for Last"
+     "name": "Stalwart Helm",
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Black Dragonscale Helm",
-     "source": "Crafted with Leatherworking"
+     "name": "Soulforge Greathelm",
+     "source": "Reward from the quest Saving the Best for Last"
     }
    ]
   },
@@ -34,12 +34,12 @@
      "source": "Cannon Master Willey (Stratholme)"
     },
     {
-     "name": "Beads of Ogre Might",
-     "source": "Reward from the quest Falrin's Vendetta"
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
     },
     {
-     "name": "Lady Maye's Pendant",
-     "source": "World drop (BoE)"
+     "name": "Amulet of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
     }
    ]
   },
@@ -51,12 +51,12 @@
      "source": "Reward from the quest Anthion's Parting Words"
     },
     {
-     "name": "Defiler's Lamellar Spaulders",
-     "source": "The Defilers (Exalted) The League of Arathor (Exalted)"
+     "name": "Highlander's Lamellar Spaulders",
+     "source": "The Defilers or The League of Arathor (Exalted)"
     },
     {
      "name": "Theramore Pauldrons",
-     "source": "Theramore Expeditionary Force (Exalted) Darkspear Raiders (Exalted)"
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     }
    ]
   },
@@ -68,12 +68,12 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Stalwart Cloak",
+     "name": "Howler's Furs",
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Heliotrope Cloak",
-     "source": "Guard Slip'kik or Guard Mol'dar (Dire Maul North)"
+     "name": "Stalwart Cloak",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -89,8 +89,8 @@
      "source": "Reward from the quest Saving the Best for Last"
     },
     {
-     "name": "Robes of Dark Summons",
-     "source": "Impaan the Imprisoner (Blackmaw Hold)"
+     "name": "Dawn Armor",
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -103,11 +103,11 @@
     },
     {
      "name": "Berserker Bracers",
-     "source": "Silverwing Sentinels (Exalted) Warsong Outriders (Exalted)"
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     },
     {
      "name": "Forest Stalker's Bracers",
-     "source": "Silverwing Sentinels (Exalted) Warsong Outriders (Exalted)"
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     }
    ]
   },
@@ -119,12 +119,12 @@
      "source": "Reward from the quest Just Compensation"
     },
     {
-     "name": "Gordok's Gauntlets",
-     "source": "Reward from the quest Unfinished Gordok Business"
+     "name": "Theramore Gauntlets",
+     "source": "Theramore Expeditionary Force (Exalted)"
     },
     {
-     "name": "Storm Gauntlets",
-     "source": "Crafted with Leatherworking"
+     "name": "Heartflame Gauntlets",
+     "source": "Cinder or Vitrix"
     }
    ]
   },
@@ -136,12 +136,12 @@
      "source": "Reward from the quest Just Compensation"
     },
     {
-     "name": "Highlander's Lamellar Girdle",
-     "source": "The League of Arathor or The Defilers (Honored)"
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
     },
     {
-     "name": "Might of the Timbermaw",
-     "source": "Crafted with Leatherworking"
+     "name": "Vindicator's Belt",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
     }
    ]
   },
@@ -153,12 +153,12 @@
      "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Outrider's Plate Legguards",
-     "source": "Warsong Outriders (Exalted)"
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Handcrafted Mastersmith Leggings",
-     "source": "Goraluk Anvilcrack (Upper Blackrock Spire)"
+     "name": "Sentinel's Lamellar Legguards",
+     "source": "Silverwing Sentinels (Exalted)"
     }
    ]
   },
@@ -170,12 +170,12 @@
      "source": "Reward from the quest Anthion's Parting Words"
     },
     {
-     "name": "Bloodmail Boots",
-     "source": "Various Bosses (Scholomance)"
+     "name": "Furbolg Berserker's Boots",
+     "source": "Trash Drop (Blackmaw Hold)"
     },
     {
-     "name": "Highlander's Lamellar Greaves",
-     "source": "The League of Arathor or The Defilers (Revered)"
+     "name": "Bloodmail Boots",
+     "source": "Various Bosses (Scholomance)"
     }
    ]
   },
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Exalted) Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Elemental Focus Band",
@@ -221,12 +221,12 @@
      "source": "Overlord Wyrmthalak (Lower Blackrock Spire)"
     },
     {
-     "name": "Adaptive Combat Assistant",
+     "name": "Weakness Analyzer",
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Darkmoon Card: Maelstrom",
-     "source": "Elementals Deck"
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     }
    ]
   },
@@ -238,12 +238,12 @@
      "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
-     "name": "Adaptive Combat Assistant",
+     "name": "Weakness Analyzer",
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Darkmoon Card: Maelstrom",
-     "source": "Elementals Deck"
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     }
    ]
   },
@@ -259,8 +259,8 @@
      "source": "Archaedas (Uldaman)"
     },
     {
-     "name": "The Blackrock Slicer",
-     "source": "Spirestone Battle Lord (Lower Blackrock Spire)"
+     "name": "Blackblade of Shahram",
+     "source": "General Drakkisath (Upper Blackrock Spire)"
     }
    ]
   },
@@ -274,6 +274,284 @@
     {
      "name": "Libram of Law",
      "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Libram of Infusion",
+     "source": "Crafted with Enchanting"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Lionheart Helm",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Stalwart Helm",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Soulforge Greathelm",
+     "source": "Reward from the quest Saving the Best for Last"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey (Stratholme)"
+    },
+    {
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Amulet of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Soulforge Spaulders",
+     "source": "Reward from the quest Anthion's Parting Words"
+    },
+    {
+     "name": "Defiler's Lamellar Spaulders",
+     "source": "The Defilers or The League of Arathor (Exalted)"
+    },
+    {
+     "name": "Darkspear Epaulets",
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Howler's Furs",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Stalwart Cloak",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Timbermaw Tunic",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Soulforge Breastplate",
+     "source": "Reward from the quest Saving the Best for Last"
+    },
+    {
+     "name": "Dawn Armor",
+     "source": "Crafted with Leatherworking"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Soulforge Bracers",
+     "source": "Reward from the quest An Earnest Proposition"
+    },
+    {
+     "name": "Berserker Bracers",
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+    },
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Soulforge Gauntlets",
+     "source": "Reward from the quest Just Compensation"
+    },
+    {
+     "name": "Theramore Gauntlets",
+     "source": "Theramore Expeditionary Force (Exalted)"
+    },
+    {
+     "name": "Heartflame Gauntlets",
+     "source": "Cinder or Vitrix"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Soulforge Belt",
+     "source": "Reward from the quest Just Compensation"
+    },
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Vindicator's Belt",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Pristine Scorpid Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Sentinel's Lamellar Legguards",
+     "source": "Silverwing Sentinels (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Soulforge Warboots",
+     "source": "Reward from the quest Anthion's Parting Words"
+    },
+    {
+     "name": "Furbolg Berserker's Boots",
+     "source": "Trash Drop (Blackmaw Hold)"
+    },
+    {
+     "name": "Bloodmail Boots",
+     "source": "Various Bosses (Scholomance)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    },
+    {
+     "name": "Elemental Focus Band",
+     "source": "Prince Skaldrenox (Silithus)"
+    },
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak (Upper Blackrock Spire in T0.5 Summon)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Elemental Focus Band",
+     "source": "Prince Skaldrenox (Silithus)"
+    },
+    {
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak (Upper Blackrock Spire in T0.5 Summon)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Lower Blackrock Spire)"
+    },
+    {
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Destiny",
+     "source": "World drop (BoE)"
+    },
+    {
+     "name": "Stoneslayer",
+     "source": "Archaedas (Uldaman)"
+    },
+    {
+     "name": "Blackblade of Shahram",
+     "source": "General Drakkisath (Upper Blackrock Spire)"
+    }
+   ]
+  },
+  {
+   "slot": "Libram",
+   "items": [
+    {
+     "name": "Libram of Fervor",
+     "source": "World drop (BoE)"
+    },
+    {
+     "name": "Libram of Law",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Libram of Infusion",
+     "source": "Crafted with Enchanting"
     }
    ]
   }

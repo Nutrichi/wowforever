@@ -82,7 +82,7 @@
     },
     {
      "name": "Timbermaw Tunic",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Songbird Blouse",
@@ -146,11 +146,11 @@
     },
     {
      "name": "Sentinel's Lizardhide Pants",
-     "source": "Warsong Outriders (Exalted) [br]Silverwing Sentinels (Exalted)"
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
      "name": "Warbear Woolies",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -223,7 +223,7 @@
    "items": [
     {
      "name": "Talisman of Arathor",
-     "source": "The Defilers[br]The League of Arathor"
+     "source": "The Defilers The League of Arathor"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -323,7 +323,7 @@
     },
     {
      "name": "Timbermaw Tunic",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Songbird Blouse",
@@ -387,11 +387,11 @@
     },
     {
      "name": "Outrider's Lizardhide Pants",
-     "source": "Warsong Outriders (Exalted) [br]Silverwing Sentinels (Exalted)"
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
      "name": "Warbear Woolies",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -464,7 +464,7 @@
    "items": [
     {
      "name": "Defiler's Talisman",
-     "source": "The Defilers[br]The League of Arathor"
+     "source": "The Defilers The League of Arathor"
     },
     {
      "name": "Glimmering Mithril Insignia",

@@ -3,14 +3,14 @@ title: "Guía de Onyxia's Lair en WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: acceso, attunement, fases y botín"
 description: "Onyxia's Lair en WoW Forever: dónde está la banda, el attunement completo de la Drakefire Amulet para Alianza y Horda, las tres fases, el botín y el reinicio semanal."
 short: "Onyxia's Lair"
-updated: 2026-12-11
+updated: 2026-12-13
 lang: es
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 manual: true
 faq:
-  - q: "¿Cuándo abre Onyxia's Lair en WoW Forever?"
-    a: "El miércoles 9 de diciembre de 2026 a las 15.00 PST, en todas las regiones a la vez. En Bélgica son las 00.00 del jueves 10 de diciembre."
+  - q: "¿Cuándo abrió Onyxia's Lair en WoW Forever?"
+    a: "El miércoles 9 de diciembre de 2026 a las 15.00 PST, en todas las regiones a la vez. En Bélgica eran las 00.00 del jueves 10 de diciembre."
   - q: "¿Hace falta un attunement para Onyxia en WoW Forever?"
     a: "Sí. Cada jugador necesita la Drakefire Amulet en sus bolsas, no solo el líder de banda. Se consigue al final de una larga cadena de misiones, distinta para cada facción."
   - q: "¿Cada cuánto se puede matar a Onyxia?"
@@ -18,6 +18,8 @@ faq:
   - q: "¿Cuántos jugadores necesita Onyxia's Lair?"
     a: "Es una banda para 40 jugadores a nivel 60, con un solo jefe: Onyxia."
 sources:
+  - name: "Warcraft Tavern, Onyxia"
+    url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, las bandas del 9 de diciembre"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, las horas de apertura"
@@ -99,6 +101,8 @@ Onyxia hace mucho daño de fuego. Blizzard aconseja subir la resistencia al fueg
 | **3** | 40 % a 0 % | De nuevo en el suelo. Bellowing Roar asusta a la banda y el suelo entra en erupción. |
 
 Para la fase 3, prevé Fear Ward, Tremor Totem o Berserker Rage para los tanques. Ningún jefe de las bandas del 9 de diciembre es inmune al daño, dijo Blizzard en [el episodio 9 del pódcast](/es/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), así que los sangrados funcionan.
+
+Todos menos el tanque principal se colocan a sus lados: Cleave, Flame Breath y Wing Buffet golpean delante de ella, Tail Sweep detrás. Knock Away le quita al tanque el 25 % de la amenaza, pero a diferencia de Classic, en Forever se puede provocar a Onyxia. En la fase 2 salen crías de los huevos junto a las paredes; los tanques las juntan y el daño de área acaba con ellas. Fireball y Engulfing Flames también alcanzan a quien esté cerca, así que separaos. Apuntan al jugador con más amenaza y borran esa amenaza, así que un tanque tiene que recogerla otra vez cuando aterriza para la fase 3. Entonces colocaos entre las grietas brillantes, porque el suelo entra en erupción con cada Bellowing Roar. Llevad de 2 a 3 tanques y de 8 a 12 sanadores.
 
 ## Botín
 

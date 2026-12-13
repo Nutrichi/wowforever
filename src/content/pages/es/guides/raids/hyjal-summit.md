@@ -3,7 +3,7 @@ title: "Guía de Hyjal Summit en WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: acceso, 13 jefes, caminos, Taldramir"
 description: "Hyjal Summit en WoW Forever: dónde está la banda para 20, el punto de vuelo, los 13 jefes y tres caminos, los frascos Natural y el bastón legendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: es
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "¿Dónde está el punto de vuelo más cercano a Hyjal Summit?"
     a: "Fayran Elthas en Mount Hyjal, en /way 68.6 44.0, el mismo para Alianza y Horda."
 sources:
+  - name: "Mobalytics, Hyjal Summit boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard, hotfixes of 11 December"
@@ -123,6 +125,69 @@ El primer jefe del camino sur es una sacerdotisa elfa de la noche con 1,6 millon
 - Durante **Astral Bulwark** o **Umbral Bulwark** absorbe daño y drena maná a quien la ataca. Deja de atacar.
 - Cada fase acaba en el centro: **Lunar Cascade** derriba a todos tres veces y **Singularity** atrae a la banda a un agujero negro mortal. Ambos se evitan con línea de visión bajo la rampa detrás de ella.
 
+### Elder Minderel
+
+El segundo jefe del camino sur. El Elder es inmune en la fase 1; el combate gira en torno a los adds y al dragón verde Ala'ro. Asignad a alguien con ralentizaciones para kitear.
+
+- **Huntresses.** Hay una Huntress a cada lado. Mantenedlas a 30 metros, o Strength of the Moon las refuerza. Esquivad **Lucent Beam**. Al 50 %, una Huntress lanza **Lunar Rage**, 5 segundos de lanzamiento y luego un área que late, así que cambiad a la otra.
+- **Adds.** Matad a los Blackthorne Sentinels. Un Druid of the Talon daña a Ala'ro, así que va primero. Un Druid of the Claw pega muy fuerte: lo kitea el encargado, o encadenad aturdimientos.
+- **Ala'ro.** Sanar a Ala'ro hasta el 100 % inicia la fase 2. Esperad a que las dos Huntresses estén muertas.
+- **Fase 2.** **Crystalize** de Ala'ro aturde al Elder y a sus adds 10 segundos, y reciben un 25 % más de daño de fuego. **Cyclone** va hacia donde mira y vuelve: apartaos y luego moved al jefe. **Faerie Fire** sobre el tanque obliga a cambiar de tanque. Sanad a través de **Moonfire** y quitad rápido **Prismatic Affliction**: golpea a 4 jugadores durante 10 segundos con mucho daño y menos daño infligido.
+
+### Tracker Stillwind
+
+Un combate para muchos sanadores. **Biting Chill** ralentiza a todos un 10 % durante todo el combate. Suelta el libro que enseña Tranquilizing Shot a los Cazadores, necesario para el Council of Thorns.
+
+- **Multi-shot** marca a un jugador medio segundo y luego canaliza un cono durante 4 segundos. Agrupaos alrededor del jefe, lejos del tanque, y dad un paso al lado.
+- **Serrated Barbs** hace sangrar a 6 jugadores.
+- **Freezing Arrow** pone Frost Traps bajo 3 jugadores. Se activan a los 3 segundos y aturden 6. Moveos como un solo grupo, el tanque primero.
+- **Howling Wind** empuja a la banda hacia el borde. Quedaos en el centro y corred contra el viento, o poneos en la escarcha de una trampa que ya saltó.
+- **Tanques.** Burning Blade salpica fuego, así que nunca lo giréis hacia la banda. Chilling Blade se acumula, y Pierce Armor quita el 75 % de la armadura durante 15 segundos: cambiad de tanque con ella.
+- Se enfurece hacia el 15 %. Guardad los cooldowns para el final.
+
+### Sylvestris Dusksong y Stormwraith
+
+- **Fase 1, del 100 % al 75 %.** Solo Sylvestris. Los jugadores a distancia se separan unos 10 metros por **Ricochet**, y todos esquivan **Rain of Arrows**.
+- **Fase 2, del 75 % al 60 %.** Sylvestris es inmune y llega Stormwraith: tanqueadlo en el mismo sitio. Seguid separados por **Storm Leap**. **Ruination** maldice a 8 jugadores. Disipadla enseguida, porque una maldición que se agota mata.
+- **Fase 3, del 60 % al 0 %.** Luchan los dos, con un tanque cada uno. La **Lightning Aura** de Stormwraith daña al cuerpo a cuerpo. La mayoría de habilidades solo apuntan a los jugadores a distancia.
+
+### Time-Lost Battalion
+
+Tres jefes se turnan: Vaelorian, Basaltus y Astraea. El siguiente entra cuando el actual llega al 50 %, y el actual se va al 35 %. Tras una vuelta completa, el siguiente entra cuando muere el anterior. Matad los adds pequeños y no os quedéis nunca donde aparece un jefe.
+
+- **Vaelorian.** **Chaos Brand** deja fuego bajo el tanque, así que tanqueadlo por los bordes. Disipad **Fel Kindling** en 6 jugadores y separaos para **Metamorphosis**.
+- **Basaltus** es rápido y mata a un sanador de un golpe: el segundo tanque lo coge enseguida. Corred de lado ante **Boulder Toss**. **Avalanche Wave** lanza a los jugadores por el aire.
+- **Astraea.** Cambiad de tanque con 2 acumulaciones de **Phasic Rend**; cada acumulación golpea además a la banda por el 13 % de su salud. Salid con **Arcane Bloom** y romped su escudo **Prismatic Aegis**.
+
+### Council of Thorns
+
+Cuatro druidas comparten una sola reserva de salud. Cada uno tiene un aura de 20 metros, así que mantenedlos separados.
+
+- **Maeve Whisperwind.** Interrumpid **Tranquility**, un lanzamiento de 1,5 segundos, cada vez.
+- **Baelin Ashleaf.** En Cat Form hace sangrar al tanque y usa **Tiger's Fury**; un Cazador lo quita con Tranquilizing Shot, el libro de Tracker Stillwind. En Bear Form usa Maul y **Empowering Roar**, un 10 % más de daño por acumulación, que necesita línea de visión: tanqueadlo detrás del pilar. Tras Bear Form queda aturdido 10 segundos y recibe un 25 % más de daño.
+- **Lady Starsong.** Disipad **Moonfire** del tanque y luego salid del charco de **Arcane Weakness**. Limpiad **Mass Insect Swarm**, un veneno en 10 jugadores. Un tanque Brujo puede quedarse fuera de su aura.
+- **Elder Sendariel** es el objetivo principal de daño. **Force of Nature** invoca 6 Treants: dejad que el tanque coja amenaza, matadlos con daño de área y guardad cooldowns para unas 3 oleadas. Todos salen de **Hurricane**, que dura 30 segundos. **Barkskin** da a un aliado un 75 % menos de daño recibido durante 30 segundos. Un tanque Paladín ayuda aquí, porque Consecration golpea a cualquier número de enemigos.
+
+### Nythus the Dreambound
+
+**Rootbound Agony** daña a la banda todo el combate. Los jugadores a distancia se separan por las cadenas de **Emerald Lightning**.
+
+- **Crushing Brambles** enraíza a 6 jugadores y los aplasta durante 20 segundos. Matad las raíces o controladlas; también puede atrapar al tanque.
+- **Breath of Decay** es un cono frontal que sube un 60 % el daño de naturaleza recibido y se acumula. Cambiad de tanque con 2 acumulaciones.
+- Con el maná lleno lanza **Unstable Dream**: un empujón y luego 30 segundos con un 1000 % más de regeneración de maná y un 15 % de celeridad. Después llega **Dreamless Waking**: queda aturdido 10 segundos y recibe el doble de daño. Guardad los cooldowns para ese momento.
+- Los jugadores avisan de un error: tras un ciclo su maná deja de llenarse.
+
+### The Wild King
+
+El jefe final, Valdrus Blackthorne, cambia de forma cada 30 segundos, nunca la misma dos veces seguidas. Pensad en un tercer tanque, y en Nature Resistance Totem o Aspect of the Wild con una Magic Resistance Potion.
+
+- **Araña.** Agrupaos, disipad el veneno y romped rápido los 5 capullos.
+- **Dread Raven.** Agrupaos y poned un Tremor Totem hacia los 15 segundos: el miedo alcanza a 5 jugadores. Cambiad de tanque con **Dire Laceration**, un 50 % menos de sanación recibida.
+- **Thunder Lizard.** Los jugadores a distancia se separan detrás de él y se apartan de su carga, que aturde con **Savage Slam**. **Chain Lightning** solo debe golpear al tanque: poned un Grounding Totem en el grupo del tanque, de hasta 2 Chamanes.
+- **85 %.** **Dreamfall** golpea a toda la banda.
+- **65 %.** **Convoke the Spirits**: cada 8 segundos un Wild Spirit fija a un jugador y explota a 10 metros, matando a todos los que estén cerca. Kiteadlo a través del jefe y matadlo rápido con DoTs.
+- **45 %.** Un lanzamiento de 15 segundos y luego **Wild Form** hasta el final: Malignancy, Screech, Laceration y Chain Lightning, más charcos de Assimilation que lo sanan. Salid de ellos.
+
 ## Taldramir, the Whispering Wood
 
 El primer legendario de Forever es un bastón para sanadores, ligado a Hyjal Summit. Blizzard quiere que la hermandad o el grupo de banda lo construya en conjunto, para que se sienta como un legendario de todo el grupo. Desde el 10 de diciembre se conocen las estadísticas: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> es un bastón a dos manos de nivel de objeto 65 para Priests, Shamans y Druids, con 38 de Intellect, 15 de Spirit y hasta 176 de sanación. Sus hechizos de sanación pueden poner en el objetivo un fuego fatuo que sana 720 en 18 segundos, y el resto de golpe por debajo del 20% de salud ([nuestro artículo](/es/news/taldramir-heals-with-a-wisp-and-176-healing/)). Según los archivos del juego, la cadena empieza con <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, un bastón de nivel de objeto 62 que suelta Nythus the Dreambound en Hyjal Summit. Después vienen un combate en solitario contra Archimonde en una Battle for Mount Hyjal para un jugador, seis recipientes de artesanos con 300 en Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking y Tailoring, un ritual en los Stormrage Barrow Dens de Moonglade y por último The Wild King. Estos pasos salen de los archivos y aún pueden cambiar. Más en [nuestra noticia sobre Taldramir](/es/news/taldramir-is-a-legendary-staff-for-healers/).
@@ -151,7 +216,7 @@ Casi todo el botín es de nivel 65. Cada jefe tiene además un botín muy raro d
 
 ## Preparación
 
-Cuatro nuevos frascos Natural solo funcionan en Mount Hyjal, en Hyjal Summit y en las Barrow Deeps. Se espera que sus recetas caigan en las bandas, así que al principio no están disponibles.
+Cuatro nuevos frascos Natural solo funcionan en Mount Hyjal, en Hyjal Summit y en las Barrow Deeps. Sus recetas vienen de la misión <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> en Mount Hyjal, no de las bandas.
 
 | Frasco | Bonificación |
 |---|---|

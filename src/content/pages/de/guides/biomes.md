@@ -3,7 +3,7 @@ title: "Biome in WoW Forever: jedes Biom, Item und Gebiet"
 metaTitle: "WoW Forever Biome: alle 10 Biome, Biom-Items und jedes Gebiet"
 description: "Was Biome in WoW Forever sind, welche Schmuckstücke und anderen Items in welchem Biom stärker werden, und das Biom jedes Gebiets, Dungeons, Raids und Schlachtfelds."
 short: "Biome"
-updated: 2026-12-03
+updated: 2026-12-13
 lang: de
 manual: true
 faq:
@@ -51,7 +51,7 @@ World of Warcraft: Forever gibt jedem Gebiet, Dungeon, Raid und Schlachtfeld ein
 
 ## Biome und BiS
 
-Biome und Kreaturentypen kamen hinzu, um von einer festen Best-in-Slot-Liste wegzukommen, sagten die Entwickler in einem Podcast. In den Raids können verschiedene Flügel ein anderes Biom haben, also kann das beste Schmuckstück je nach Boss wechseln. Welche Biome die Raids vom 9. Dezember nutzen, ist noch nicht bekannt.
+Biome und Kreaturentypen kamen hinzu, um von einer festen Best-in-Slot-Liste wegzukommen, sagten die Entwickler in einem Podcast. In den Raids können verschiedene Flügel ein anderes Biom haben, also kann das beste Schmuckstück je nach Boss wechseln. Onyxia's Lair ist Cavernous or Underground; die Biome von Barrow Deeps und Hyjal Summit sind noch nicht veröffentlicht.
 
 ## Items pro Biom
 

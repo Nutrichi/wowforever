@@ -3,7 +3,7 @@ title: "The Drowned City"
 metaTitle: "Guida a The Drowned City per WoW Forever: ingresso, mappa e boss"
 description: "Come raggiungere The Drowned City sott'acqua al largo di Stranglethorn Vale in WoW Forever, i nemici da tenere d'occhio e come battere i sei boss e tre rari."
 short: "Guida"
-updated: 2026-11-30
+updated: 2026-12-13
 lang: it
 manual: true
 sources:
@@ -37,6 +37,7 @@ Da un hotfix del 9 novembre, le creature qui non fanno più circa il 30% di dann
 - **I Risen Sentry** arrivano in gruppi di tre o quattro, spesso con un **Profane Necro**. I Sentry caricano e respingono i giocatori; il Necro evoca un Drowned Spirit. Mettiti sopra il gruppo così le cariche non servono a nulla, uccidi prima il Necro e tieni le spalle lontane da altri gruppi.
 - **I Brinescale Sorcerer** sono i naga pericolosi: Frostbolt forti e un Fear. Tirali dietro un angolo così vengono da te. Interrompi prima il Fear e poi i Frostbolt quando puoi. Il Tremor Totem di uno Sciamano aiuta molto qui, perché un solo giocatore in fuga in queste strade affollate può tirarsi dietro il gruppo successivo.
 - **Il veleno** è ovunque in questo dungeon. Un Druido, uno Sciamano o un Paladino che può rimuoverlo fa risparmiare molto mana al guaritore.
+- **Gli Unstable Crystals** esplodono quando li colpisci e respingono chiunque sia vicino. Non combattere accanto a loro.
 
 ## I boss
 
@@ -52,7 +53,7 @@ Sei boss nell'ordine in cui li incontri, più tre rari che non ci sono sempre: U
 
 ### 3. Primeval Elemental
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> ha un incantesimo ad area che rallenta tutto il gruppo: interrompilo ogni volta. A parte questo non è una vera minaccia. Può lasciare <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a>, un monile che dà fino a 19 di danni e cure magiche per 30 secondi.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> aspetta in una pozza allagata a sud, quindi porta la respirazione subacquea. Uccidi ogni Undying Offering nella sala rotonda per evocarlo. Il suo incantesimo ad area Freeze Water rallenta tutto il gruppo e Waterbolt colpisce il tank: interrompili entrambi. A parte questo non è una vera minaccia. Può lasciare <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a>, un monile che dà fino a 19 di danni e cure magiche per 30 secondi.
 
 ### 4. Captain Dreadrise
 

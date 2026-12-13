@@ -3,7 +3,7 @@ title: "Guida alle Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingressi, boss, The Watchers, porta"
 description: "L’incursione Barrow Deeps in WoW Forever: i tre ingressi, gli otto boss, la porta chiusa e la Brooch of the Wardens, la reputazione con The Watchers e i loro anelli."
 short: "Barrow Deeps"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: it
 manual: true
 faq:
@@ -180,4 +180,4 @@ Insieme, i frammenti formano la Brooch of the Wardens per la porta. La <a class=
 
 ## Preparazione
 
-Le fiale Natural funzionano solo su Mount Hyjal, in Hyjal Summit e nelle Barrow Deeps, e le loro ricette dovrebbero cadere nelle incursioni. Cosa si cumula è nella nostra [guida ai consumabili d’incursione](/it/guides/raid-consumables/), e la [checklist per il 9 dicembre](/it/news/a-checklist-for-the-raids-of-9-december/) elenca il resto. Le altre incursioni sono [Hyjal Summit](/it/guides/raids/hyjal-summit/) e [Onyxia's Lair](/it/guides/raids/onyxias-lair/).
+Le fiale Natural funzionano solo su Mount Hyjal, in Hyjal Summit e nelle Barrow Deeps, e le loro ricette vengono dalla missione <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> su Mount Hyjal, non dalle incursioni. Cosa si cumula è nella nostra [guida ai consumabili d’incursione](/it/guides/raid-consumables/), e la [checklist per il 9 dicembre](/it/news/a-checklist-for-the-raids-of-9-december/) elenca il resto. Le altre incursioni sono [Hyjal Summit](/it/guides/raids/hyjal-summit/) e [Onyxia's Lair](/it/guides/raids/onyxias-lair/).

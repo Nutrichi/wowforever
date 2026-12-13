@@ -3,7 +3,7 @@ title: "The Drowned City"
 metaTitle: "Guide de The Drowned City pour WoW Forever : entrée, plan, boss"
 description: "Comment rejoindre The Drowned City sous l'eau au large de Stranglethorn Vale dans WoW Forever, les monstres à surveiller et comment battre ses six boss et trois rares."
 short: "Guide"
-updated: 2026-11-30
+updated: 2026-12-13
 lang: fr
 manual: true
 sources:
@@ -37,6 +37,7 @@ Depuis un hotfix du 9 novembre, les créatures d'ici n'infligent plus environ 30
 - **Les Risen Sentries** viennent par trois ou quatre, souvent avec un **Profane Necro**. Les Sentries chargent et repoussent les joueurs ; le Necro invoque un Drowned Spirit. Placez-vous sur le groupe pour que les charges ne servent à rien, tuez le Necro d'abord et gardez le dos loin des autres groupes.
 - **Les Brinescale Sorcerers** sont les naga dangereux : des Frostbolts puissants et un Fear. Tirez-les derrière un angle pour qu'ils viennent à vous. Interrompez d'abord le Fear, puis les Frostbolts si possible. Le Tremor Totem d'un Chaman aide beaucoup ici, car un seul joueur en fuite dans ces rues bondées peut attirer le groupe suivant.
 - **Le poison** est partout dans ce donjon. Un Druide, un Chaman ou un Paladin qui peut le retirer fait économiser beaucoup de mana au soigneur.
+- **Les Unstable Crystals** explosent quand on les frappe et repoussent tous ceux qui sont proches. Ne combattez pas à côté.
 
 ## Les boss
 
@@ -52,7 +53,7 @@ Six boss dans l'ordre où vous les croisez, plus trois rares qui ne sont pas tou
 
 ### 3. Primeval Elemental
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> a un sort de zone qui ralentit tout le groupe : interrompez-le à chaque fois. À part ça, il n'est pas vraiment dangereux. Il peut laisser <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a>, un bijou qui donne jusqu'à 19 de dégâts et de soins des sorts pendant 30 secondes.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=270887">Primeval Elemental</a> attend dans un bassin inondé au sud, donc prévoyez de quoi respirer sous l'eau. Tuez chaque Undying Offering de la salle ronde pour l'invoquer. Son sort de zone Freeze Water ralentit tout le groupe et Waterbolt frappe le tank : interrompez les deux. À part ça, il n'est pas vraiment dangereux. Il peut laisser <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274615"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_water.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Heart of the Primeval</a>, un bijou qui donne jusqu'à 19 de dégâts et de soins des sorts pendant 30 secondes.
 
 ### 4. Captain Dreadrise
 

@@ -3,7 +3,7 @@ title: "Consumabili da incursione in WoW Forever"
 metaTitle: "WoW Forever, consumabili da incursione: fiaschi, elisir e cumulo"
 description: "Quali consumabili da incursione si cumulano in WoW Forever: fiaschi, gruppi di elisir, cibo, alcol, oli, potenziamenti delle Blasted Lands e il recupero condiviso di pozioni, rune ed esplosivi."
 short: "Consumabili da incursione"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: it
 manual: true
 faq:
@@ -14,8 +14,10 @@ faq:
   - q: "Dragonbreath Chili si cumula con il cibo Well Fed?"
     a: "Sì. Dragonbreath Chili è un potenziamento a sé e funziona insieme a qualsiasi cibo Well Fed e a un potenziamento da alcol."
   - q: "Dove funzionano i Natural Flasks?"
-    a: "Solo a Mount Hyjal, Hyjal Summit e nelle Barrow Deeps. Le ricette dovrebbero cadere nelle nuove incursioni, quindi all'inizio non sono disponibili."
+    a: "Solo a Mount Hyjal, Hyjal Summit e nelle Barrow Deeps. Le ricette non cadono nelle incursioni: vengono dalla missione di livello 60 A Useful Concoction su Mount Hyjal."
 sources:
+  - name: "Wowhead, A Useful Concoction"
+    url: "https://www.wowhead.com/forever/quest=96404"
   - name: "Blizzard, hotfixes of 11 December"
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
@@ -58,7 +60,7 @@ Dagli hotfix dell'11 dicembre i quattro fiaschi classici costano meno da creare:
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274275"><img class="wf-wh__icon" src="/wh/inv_potionc_3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Precision</a> | Mischia | +30 Tempra e maestria |
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274276"><img class="wf-wh__icon" src="/wh/inv_potionc_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Swiftness</a> | Guaritori, incantatori | +30 Tempra e 2% di celerità |
 
-I quattro **Natural Flasks** sono nuovi in Forever e funzionano solo a Mount Hyjal, Hyjal Summit e nelle Barrow Deeps. Le ricette dovrebbero cadere in quelle incursioni, quindi il primo giorno non li avrai. Anche dopo, Flask of Supreme Power resta spesso migliore per gli incantatori e Flask of Distilled Wisdom per i guaritori.
+I quattro **Natural Flasks** sono nuovi in Forever e funzionano solo a Mount Hyjal, Hyjal Summit e nelle Barrow Deeps. Le ricette non cadono nelle incursioni: un alchimista con abilità 300 le ottiene con la missione <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> di <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264797">Aisarra Nightmeadow</a> dei Guardians of Hyjal. Scegli una ricetta, le altre arrivano dopo. Anche dopo, Flask of Supreme Power resta spesso migliore per gli incantatori e Flask of Distilled Wisdom per i guaritori.
 
 ## Elisir
 

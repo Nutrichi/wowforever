@@ -3,7 +3,7 @@ title: "Guida a Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: accesso, 13 boss, percorsi, Taldramir"
 description: "Hyjal Summit in WoW Forever: dove si trova l’incursione da 20, il punto di volo, i 13 boss e i tre percorsi, le fiale Natural e il bastone leggendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: it
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Dov’è il punto di volo più vicino a Hyjal Summit?"
     a: "Fayran Elthas su Mount Hyjal, a /way 68.6 44.0, lo stesso per Alleanza e Orda."
 sources:
+  - name: "Mobalytics, Hyjal Summit boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard, hotfixes of 11 December"
@@ -123,6 +125,69 @@ Il primo boss del sentiero sud è una sacerdotessa elfa della notte con 1,6 mili
 - Durante **Astral Bulwark** o **Umbral Bulwark** assorbe danni e prosciuga mana a chi la colpisce. Smetti di attaccare.
 - Ogni fase finisce al centro: **Lunar Cascade** respinge tutti tre volte, **Singularity** risucchia l'incursione in un buco nero mortale. Entrambi si evitano con la linea di vista sotto la rampa dietro di lei.
 
+### Elder Minderel
+
+Il secondo boss del percorso sud. L’Elder è immune nella fase 1; lo scontro ruota attorno agli add e al drago verde Ala'ro. Scegliete qualcuno con rallentamenti per il kiting.
+
+- **Huntresses.** C’è una Huntress per lato. Tenetele a 30 metri l’una dall’altra, altrimenti Strength of the Moon le potenzia. Schivate **Lucent Beam**. Al 50% una Huntress lancia **Lunar Rage**, 5 secondi di lancio e poi un’area che pulsa, quindi passate all’altra.
+- **Add.** Uccidete i Blackthorne Sentinels. Un Druid of the Talon danneggia Ala'ro, quindi va per primo. Un Druid of the Claw colpisce fortissimo: lo prende chi fa kiting, oppure stordimenti a catena.
+- **Ala'ro.** Curare Ala'ro fino al 100% avvia la fase 2. Aspettate che entrambe le Huntresses siano morte.
+- **Fase 2.** **Crystalize** di Ala'ro stordisce l’Elder e i suoi add per 10 secondi, e subiscono il 25% di danni da fuoco in più. **Cyclone** va dove guarda e torna indietro: spostatevi, poi spostate il boss. **Faerie Fire** sul tank vuol dire cambio di tank. Curate attraverso **Moonfire** e rimuovete in fretta **Prismatic Affliction**: colpisce 4 giocatori per 10 secondi con danni pesanti e meno danni inflitti.
+
+### Tracker Stillwind
+
+Uno scontro per tanti guaritori. **Biting Chill** rallenta tutti del 10% per tutto lo scontro. Lascia il libro che insegna Tranquilizing Shot ai Cacciatori, che serve per il Council of Thorns.
+
+- **Multi-shot** segna un giocatore per mezzo secondo e poi canalizza un cono per 4 secondi. State stretti attorno al boss, lontani dal tank, e fate un passo di lato.
+- **Serrated Barbs** fa sanguinare 6 giocatori.
+- **Freezing Arrow** mette Frost Traps sotto 3 giocatori. Si armano dopo 3 secondi e stordiscono per 6. Muovetevi come un solo gruppo, il tank per primo.
+- **Howling Wind** spinge l’incursione verso il bordo. Restate al centro e correte contro il vento, o mettetevi nel gelo di una trappola già scattata.
+- **Tank.** Burning Blade schizza fuoco, quindi non giratelo mai verso l’incursione. Chilling Blade si accumula, e Pierce Armor toglie il 75% dell’armatura per 15 secondi: cambiate tank su questo.
+- Va in furia verso il 15%. Tenete i cooldown per la fine.
+
+### Sylvestris Dusksong e Stormwraith
+
+- **Fase 1, dal 100% al 75%.** Solo Sylvestris. I giocatori a distanza si allargano di circa 10 metri per **Ricochet**, e tutti schivano **Rain of Arrows**.
+- **Fase 2, dal 75% al 60%.** Sylvestris è immune e arriva Stormwraith: tankatelo nello stesso punto. Restate allargati per **Storm Leap**. **Ruination** maledice 8 giocatori. Dissipatela subito, perché una maledizione che scade uccide.
+- **Fase 3, dal 60% allo 0%.** Combattono entrambi, un tank ciascuno. La **Lightning Aura** di Stormwraith colpisce il corpo a corpo. Quasi tutte le abilità mirano solo ai giocatori a distanza.
+
+### Time-Lost Battalion
+
+Tre boss si alternano: Vaelorian, Basaltus e Astraea. Il successivo entra quando quello attuale arriva al 50%, e quello attuale se ne va al 35%. Dopo un giro completo, il successivo entra solo quando muore il precedente. Uccidete gli add piccoli e non state mai dove compare un boss.
+
+- **Vaelorian.** **Chaos Brand** lascia fuoco sotto il tank, quindi tankatelo lungo i bordi. Dissipate **Fel Kindling** su 6 giocatori e allargatevi per **Metamorphosis**.
+- **Basaltus** è veloce e uccide un guaritore in un colpo: il secondo tank lo prende subito. Correte di lato contro **Boulder Toss**. **Avalanche Wave** lancia in aria i giocatori.
+- **Astraea.** Cambiate tank a 2 cumuli di **Phasic Rend**; ogni cumulo colpisce anche l’incursione per il 13% della salute. Uscite con **Arcane Bloom** e rompete il suo scudo **Prismatic Aegis**.
+
+### Council of Thorns
+
+Quattro druidi condividono un’unica riserva di salute. Ognuno ha un’aura di 20 metri, quindi teneteli separati.
+
+- **Maeve Whisperwind.** Interrompete **Tranquility**, un lancio di 1,5 secondi, ogni volta.
+- **Baelin Ashleaf.** In Cat Form fa sanguinare il tank e usa **Tiger's Fury**; un Cacciatore lo rimuove con Tranquilizing Shot, il libro di Tracker Stillwind. In Bear Form usa Maul ed **Empowering Roar**, il 10% di danni in più per cumulo, che richiede linea di vista: tankatelo dietro il pilastro. Dopo Bear Form resta stordito 10 secondi e subisce il 25% di danni in più.
+- **Lady Starsong.** Dissipate **Moonfire** dal tank, poi uscite dalla pozza di **Arcane Weakness**. Purificate **Mass Insect Swarm**, un veleno su 10 giocatori. Un tank Stregone può stare fuori dalla sua aura.
+- **Elder Sendariel** è il bersaglio principale. **Force of Nature** evoca 6 Treants: lasciate che il tank prenda minaccia, poi uccideteli ad area e tenete i cooldown per circa 3 ondate. Tutti escono da **Hurricane**, che dura 30 secondi. **Barkskin** dà a un alleato il 75% di danni subiti in meno per 30 secondi. Un tank Paladino aiuta qui, perché Consecration colpisce un numero illimitato di nemici.
+
+### Nythus the Dreambound
+
+**Rootbound Agony** danneggia l’incursione per tutto lo scontro. I giocatori a distanza si allargano per le catene di **Emerald Lightning**.
+
+- **Crushing Brambles** blocca 6 giocatori e li schiaccia per 20 secondi. Uccidete le radici o controllatele; anche il tank può restare preso.
+- **Breath of Decay** è un cono frontale che aumenta del 60% i danni da natura subiti e si accumula. Cambiate tank a 2 cumuli.
+- A mana piena lancia **Unstable Dream**: una spinta all’indietro, poi 30 secondi con il 1000% di rigenerazione di mana in più e il 15% di celerità. Poi arriva **Dreamless Waking**: resta stordito 10 secondi e subisce il doppio dei danni. Tenete i cooldown per quel momento.
+- I giocatori segnalano un bug: dopo un ciclo il suo mana non si riempie più.
+
+### The Wild King
+
+Il boss finale, Valdrus Blackthorne, cambia forma ogni 30 secondi, mai la stessa due volte di fila. Valutate un terzo tank, e Nature Resistance Totem o Aspect of the Wild con una Magic Resistance Potion.
+
+- **Ragno.** State insieme, dissipate il veleno e rompete in fretta i 5 bozzoli.
+- **Dread Raven.** State insieme e mettete un Tremor Totem verso i 15 secondi: la paura colpisce 5 giocatori. Cambiate tank su **Dire Laceration**, il 50% di cure ricevute in meno.
+- **Thunder Lizard.** I giocatori a distanza si allargano dietro di lui e si allontanano dalla sua carica, che stordisce con **Savage Slam**. **Chain Lightning** deve colpire solo il tank: mettete un Grounding Totem nel gruppo del tank, da fino a 2 Sciamani.
+- **85%.** **Dreamfall** colpisce tutta l’incursione.
+- **65%.** **Convoke the Spirits**: ogni 8 secondi un Wild Spirit punta un giocatore ed esplode a 10 metri, uccidendo chiunque sia vicino. Portatelo attraverso il boss e uccidetelo in fretta con i DoT.
+- **45%.** Un lancio di 15 secondi, poi **Wild Form** fino alla fine: Malignancy, Screech, Laceration e Chain Lightning, più pozze di Assimilation che lo curano. Uscitene.
+
 ## Taldramir, the Whispering Wood
 
 Il primo leggendario di Forever è un bastone per guaritori, legato a Hyjal Summit. Blizzard vuole che la gilda o il gruppo d’incursione lo costruisca insieme, così che sembri il leggendario di tutto il gruppo. Dal 10 dicembre le statistiche sono note: <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a> è un bastone a due mani di livello oggetto 65 per Priest, Shaman e Druid, con 38 Intellect, 15 Spirit e fino a 176 di cure. Le sue magie di cura possono mettere sul bersaglio un fuoco fatuo che cura 720 in 18 secondi, e il resto subito sotto il 20% di salute ([il nostro articolo](/it/news/taldramir-heals-with-a-wisp-and-176-healing/)). Secondo i file del gioco la catena inizia con <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a>, un bastone di livello oggetto 62 che Nythus the Dreambound lascia cadere in Hyjal Summit. Poi vengono uno scontro in solitaria contro Archimonde in una Battle for Mount Hyjal per un giocatore, sei recipienti da artigiani con 300 in Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking e Tailoring, un rituale nelle Stormrage Barrow Dens di Moonglade e infine The Wild King. Questi passi vengono dai file e possono ancora cambiare. Di più nella [nostra notizia su Taldramir](/it/news/taldramir-is-a-legendary-staff-for-healers/).
@@ -151,7 +216,7 @@ Quasi tutto il bottino è di livello 65. Ogni boss ha anche un bottino rarissimo
 
 ## Preparazione
 
-Quattro nuove fiale Natural funzionano solo su Mount Hyjal, in Hyjal Summit e nelle Barrow Deeps. Le loro ricette dovrebbero cadere nelle incursioni, quindi all’inizio non sono disponibili.
+Quattro nuove fiale Natural funzionano solo su Mount Hyjal, in Hyjal Summit e nelle Barrow Deeps. Le loro ricette vengono dalla missione <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> su Mount Hyjal, non dalle incursioni.
 
 | Fiala | Bonus |
 |---|---|

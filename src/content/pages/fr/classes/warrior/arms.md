@@ -3,7 +3,7 @@ title: "Guide de l’Arms Warrior dans WoW Forever"
 metaTitle: "WoW Forever Arms Warrior : build niveau 60, Rend, Overpower et Rage"
 description: "L’Arms Warrior dans WoW Forever : le build niveau 60 avec Bloodthrill, Improved Slam et Sweeping Strikes, la rotation, Rend et Overpower, la Rage, les stats et les races."
 short: "Arms Warrior"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: fr
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Existe-t-il un build pour le niveau 60 ?"
     a: "Oui. Ce guide propose trois builds pour le niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chacun s’ouvre dans notre calculateur de talents."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talents"
@@ -113,15 +115,18 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 ## Rotation
 
-1. Dépensez la Rage en trop sur Heroic Strike, ou Cleave contre plusieurs ennemis, pour ne jamais la perdre.
-2. Gardez Battle Shout actif.
-3. Cumulez Sunder Armor.
+À partir du réglage du 15 décembre (16 décembre en Europe), Spearing Strike donne 15 points de Rage au lieu d’en coûter, et Mortal Strike frappe pour 150 % des dégâts de l’arme. Cet ordre en tient déjà compte.
+
+1. Gardez Rend sur la cible.
+2. Spearing Strike, tant que vous avez moins de 85 de Rage.
+3. Mortal Strike.
 4. Overpower dès qu’il s’allume.
-5. Posez Rend sur la cible et gardez-le.
-6. Mortal Strike, dès que vous l’avez.
-7. Spearing Strike.
-8. Slam.
-9. Hamstring quand rien d’autre n’est prêt et qu’il vous reste de la Rage.
+5. Slam.
+6. Gardez 5 cumuls de Sunder Armor, sauf si un Guerrier Protection ou Fury s’en charge.
+7. Heroic Strike au-dessus de 50 de Rage, mais pas en phase d’Execute sous 20 %.
+8. Thunder Clap et Demoralizing Shout, si vous êtes le seul Guerrier.
+
+Contre plusieurs ennemis, gardez de la Rage avant Sweeping Strikes, puis enchaînez Sweeping Strikes, Mortal Strike, Overpower et Whirlwind. Cleave seulement au-dessus de 50 de Rage, tant que Sweeping Strikes revient dans plus de 5 secondes. Gardez Battle Shout actif.
 
 ## Temps de recharge et utilité
 

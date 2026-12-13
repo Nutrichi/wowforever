@@ -3,14 +3,14 @@ title: "Gids voor Onyxia's Lair in WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: attunement, ligging, fases en loot"
 description: "Onyxia's Lair in WoW Forever: waar de raid ligt, de volledige attunement voor de Drakefire Amulet voor Alliance en Horde, de drie fases, de loot en de wekelijkse reset."
 short: "Onyxia's Lair"
-updated: 2026-12-11
+updated: 2026-12-13
 lang: nl
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 manual: true
 faq:
-  - q: "Wanneer opent Onyxia's Lair in WoW Forever?"
-    a: "Op woensdag 9 december 2026 om 15.00 uur PST, in elke regio tegelijk. In België is dat 00.00 uur op donderdag 10 december."
+  - q: "Wanneer opende Onyxia's Lair in WoW Forever?"
+    a: "Op woensdag 9 december 2026 om 15.00 uur PST, in elke regio tegelijk. In België was dat 00.00 uur op donderdag 10 december."
   - q: "Heb je een attunement nodig voor Onyxia in WoW Forever?"
     a: "Ja. Elke speler heeft de Drakefire Amulet in zijn tassen nodig, niet alleen de raidleider. Hij komt aan het einde van een lange questreeks, een andere voor elke factie."
   - q: "Hoe vaak kun je Onyxia verslaan?"
@@ -18,6 +18,8 @@ faq:
   - q: "Hoeveel spelers heeft Onyxia's Lair nodig?"
     a: "Het is een raid voor 40 spelers op level 60, met één baas: Onyxia."
 sources:
+  - name: "Warcraft Tavern, Onyxia"
+    url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, de raids van 9 december"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, de openingstijden"
@@ -37,7 +39,7 @@ Onyxia's Lair is de enige raid uit Classic die terugkomt bij de start van WoW Fo
 | Level | 60 |
 | Spelers | 40 |
 | Bazen | 1 |
-| Opent | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
+| Geopend | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
 | Reset | Wekelijks, woensdag 05.00 uur Belgische tijd |
 | Attunement | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16309"><img class="wf-wh__icon" src="/wh/inv_jewelry_talisman_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Drakefire Amulet</a>, per personage |
 | Legacy | Conqueror of the Lair, 1 Legacy-punt |
@@ -99,6 +101,8 @@ Onyxia doet zware vuurschade. Blizzard raadt aan om vooraf fire resistance op te
 | **3** | 40% tot 0% | Weer op de grond. Bellowing Roar fear't de raid en de vloer barst open. |
 
 Plan voor fase 3 Fear Ward, Tremor Totem of Berserker Rage voor de tanks. Geen enkele raidbaas van 9 december is immuun voor schade, zei Blizzard in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), dus bleeds werken.
+
+Iedereen behalve de main tank staat aan haar zijkanten: Cleave, Flame Breath en Wing Buffet raken voor haar, Tail Sweep achter haar. Knock Away kost de tank 25% threat, maar anders dan in Classic kun je Onyxia in Forever wel taunten. In fase 2 komen whelps uit de eieren langs de muren; de tanks verzamelen ze en AoE ruimt ze op. Fireball en Engulfing Flames raken ook wie dichtbij staat, dus verspreid je. Ze mikken op de speler met de meeste threat en wissen die threat, dus een tank moet haar opnieuw oppakken als ze landt voor fase 3. Sta dan tussen de gloeiende scheuren, want de vloer barst open bij elke Bellowing Roar. Neem 2 tot 3 tanks en 8 tot 12 healers mee.
 
 ## Loot
 

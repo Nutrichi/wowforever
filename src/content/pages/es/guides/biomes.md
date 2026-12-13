@@ -3,7 +3,7 @@ title: "Biomas en WoW Forever: cada bioma, objeto y zona"
 metaTitle: "Biomas de WoW Forever: los 10 biomas, sus objetos y cada zona"
 description: "Qué son los biomas en WoW Forever, qué abalorios y otros objetos se refuerzan en cada bioma, y el bioma de cada zona, mazmorra, banda y campo de batalla."
 short: "Biomas"
-updated: 2026-12-03
+updated: 2026-12-13
 lang: es
 manual: true
 faq:
@@ -51,7 +51,7 @@ World of Warcraft: Forever da a cada zona, mazmorra, banda y campo de batalla un
 
 ## Biomas y BiS
 
-Los biomas y los tipos de criatura se añadieron para alejarse de una única lista best in slot fija, dijeron los desarrolladores en un podcast. En las bandas, distintas alas pueden tener otro bioma, así que el mejor abalorio puede cambiar según el jefe. Qué biomas usan las bandas del 9 de diciembre, aún no se sabe.
+Los biomas y los tipos de criatura se añadieron para alejarse de una única lista best in slot fija, dijeron los desarrolladores en un podcast. En las bandas, distintas alas pueden tener otro bioma, así que el mejor abalorio puede cambiar según el jefe. Onyxia's Lair es Cavernous or Underground; los biomas de Barrow Deeps y Hyjal Summit aún no se han publicado.
 
 ## Objetos por bioma
 

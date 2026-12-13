@@ -3,7 +3,7 @@ title: "Guía de la Darkmoon Faire para WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: fechas, buffs de Sayge, tickets"
 description: "Todo sobre la Darkmoon Faire en WoW Forever: cuándo y dónde abre, los buffs y respuestas de Sayge, cada entrega de tickets, las recompensas, las ranas, los mazos Darkmoon y los minijuegos."
 short: "Darkmoon Faire"
-updated: 2026-12-09
+updated: 2026-12-13
 lang: es
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "¿Cuánto cuesta la Darkmoon Storage Box?"
     a: "50 tickets en Gelvas Grimegate. Es una bolsa de 14 casillas, única, y se puede comerciar hasta que la equipas."
   - q: "¿Dónde entrego un mazo Darkmoon?"
-    a: "A Professor Thaddeus Paleo, en la Faire. Cada uno de los cuatro mazos da un abalorio épico, como Darkmoon Card: Blue Dragon por el Beasts Deck. Los mazos funcionan desde el 9 de diciembre, unas dos horas antes de que abran las bandas, dice Blizzard."
+    a: "A Professor Thaddeus Paleo, en la Faire. Cada uno de los cuatro mazos da un abalorio épico, como Darkmoon Card: Blue Dragon por el Beasts Deck. Los mazos funcionan desde el 9 de diciembre, desde unas dos horas antes de que abrieran las bandas, dice Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"

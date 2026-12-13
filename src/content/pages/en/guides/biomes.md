@@ -3,7 +3,7 @@ title: "Biomes in WoW Forever: every biome, item and zone"
 metaTitle: "WoW Forever biomes: all 10 biomes, biome items and every zone"
 description: "What biomes are in WoW Forever, which trinkets and other items grow stronger in which biome, and the biome of every zone, dungeon, raid and battleground."
 short: "Biomes"
-updated: 2026-12-03
+updated: 2026-12-13
 lang: en
 faq:
   - q: "What is a biome in WoW Forever?"
@@ -50,7 +50,7 @@ World of Warcraft: Forever gives every zone, dungeon, raid and battleground one 
 
 ## Biomes and BiS
 
-Biomes and creature types were added to move away from one fixed best in slot list, the developers said in a podcast. In the raids, different wings can have different biomes, so the best trinket can change per boss. Which biomes the raids of 9 December use, is not known yet.
+Biomes and creature types were added to move away from one fixed best in slot list, the developers said in a podcast. In the raids, different wings can have different biomes, so the best trinket can change per boss. Onyxia's Lair is Cavernous or Underground; the biomes of Barrow Deeps and Hyjal Summit are not listed yet.
 
 ## Items per biome
 

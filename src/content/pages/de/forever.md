@@ -3,14 +3,14 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: Start, Raids, Roadmap, Skyborne und Editionen"
 description: "Alles, was Blizzard zu World of Warcraft: Forever angekündigt hat: die Termine, die Roadmap, die neuen Zonen, Dungeons und Raids, die Skyborne, das Legacy-System und die Editionen."
 short: "WoW Forever"
-updated: 2026-12-07
+updated: 2026-12-13
 lang: de
 manual: true
 faq:
   - q: "Was ist World of Warcraft: Forever?"
     a: "Das Classic+ von Blizzard: das ursprüngliche World of Warcraft, das für immer auf Stufe 60 bleibt und weiter neue Inhalte bekommt, statt zu The Burning Crusade weiterzuziehen. Es bringt neue und erweiterte Zonen, mehr als 1.000 Quests, 9 Dungeons, neue Raids für 10 und 20 Spieler, das Volk der Skyborne und überarbeitete Klassen. Blizzard kündigte es auf der BlizzCon 2026 an."
   - q: "Wann erscheint WoW Forever?"
-    a: "WoW Forever erschien am 4. November 2026 um 15:00 Uhr pazifischer Zeit, das ist 00:00 Uhr belgischer Zeit am 5. November. Die Beta lief vom 17. September bis 23. Oktober 2026. Die ersten Raids öffnen am 9. Dezember 2026; sie öffnen um 15.00 Uhr PST, 00.00 Uhr belgischer Zeit am 10. Dezember."
+    a: "WoW Forever erschien am 4. November 2026 um 15:00 Uhr pazifischer Zeit, das ist 00:00 Uhr belgischer Zeit am 5. November. Die Beta lief vom 17. September bis 23. Oktober 2026. Die ersten Raids öffneten am 9. Dezember 2026, um 15.00 Uhr PST, 00.00 Uhr belgischer Zeit am 10. Dezember."
   - q: "Kostet WoW Forever extra?"
     a: "Nein. Forever ist in einem Abonnement für World of Warcraft oder in Game Time enthalten, genau wie WoW Classic. Die kostenpflichtigen Editionen sind optional. Der einzige kostenpflichtige Inhalt ist das Volk der Skyborne mit Zephras Isle, dafür braucht es das Skyborne Heroic Pack oder eine höhere Edition."
   - q: "Was kosten die Editionen?"
@@ -26,9 +26,9 @@ faq:
   - q: "Hat WoW Forever Fliegen, Stufenskalierung, Transmog oder HD-Grafik?"
     a: "Es gibt keine Flugreittiere und keine Stufenskalierung. Transmog gibt es, aber jeder Spieler entscheidet, ob er es sieht. HD- und SD-Grafik lassen sich umschalten, der ursprüngliche Look bleibt also verfügbar."
   - q: "Welche Raids gibt es in WoW Forever?"
-    a: "Am 9. Dezember 2026 öffnen drei Raids: Barrow Deeps für 10 Spieler, Hyjal Summit für 20 und Onyxia's Lair für 40. Der Frühling 2027 bringt zwei weitere neue Raids für 10 und 20 Spieler, der Sommer 2027 einen überarbeiteten legendären Raid und noch einen neuen Raid."
+    a: "Am 9. Dezember 2026 öffneten drei Raids: Barrow Deeps für 10 Spieler, Hyjal Summit für 20 und Onyxia's Lair für 40. Der Frühling 2027 bringt zwei weitere neue Raids für 10 und 20 Spieler, der Sommer 2027 einen überarbeiteten legendären Raid und noch einen neuen Raid."
   - q: "Kommt Hardcore zu WoW Forever?"
-    a: "Ja, aber nicht zum Start. Blizzard bestätigte im Hardcore-Panel am 13. September 2026, dass der Modus kurz nach dem Start aktiviert wird. Die Roadmap setzt den Start von WoW Forever Hardcore in den Winter 2026, nachdem die Raids am 9. Dezember öffnen, ohne einen Tag zu nennen."
+    a: "Ja, aber nicht zum Start. Blizzard bestätigte im Hardcore-Panel am 13. September 2026, dass der Modus kurz nach dem Start aktiviert wird. Die Roadmap setzt den Start von WoW Forever Hardcore in den Winter 2026, nachdem die Raids am 9. Dezember öffneten, ohne einen Tag zu nennen."
   - q: "Kann ein Freund ohne Abonnement mitspielen?"
     a: "In der Launchwoche ja. Jede Edition enthält Invite-A-Friend-Launchcodes: einen beim Heroic Pack, drei beim Epic Pack und bei der Collection. Die Codes kommen ab dem 20. Oktober 2026 per E-Mail und gelten vom 4. bis 11. November 2026. Als Geschenk gekaufte Editionen haben keine Codes."
   - q: "War WoW Forever das Classic+-Projekt, das vor der BlizzCon durchgesickert war?"
@@ -124,7 +124,7 @@ Alle Termine stammen von Blizzard. Die Zeiten sind pazifische Zeit, mit belgisch
 | 27. Oktober bis 3. November | Early Name Reservation: bis zu 3 Charaktere mit jeder Edition. Namen gehen an den, der zuerst kommt. Europa startet um 18:00 Uhr belgischer Zeit, und die 3 Charaktere zählen für alle Rulesets zusammen ([mehr](/de/news/early-name-reservation-opens-on-27-october/)). |
 | 4. November 2026 | Forever erschien um 15:00 Uhr pazifischer Zeit, 00:00 Uhr belgischer Zeit am 5. November. Die 30 Tage Game Time aus Epic Pack und Collection wurden gutgeschrieben. |
 | 4. bis 11. November 2026 | Launchwoche: eingeladene Freunde spielen ohne Abonnement. |
-| 9. Dezember 2026 | Die Raids öffnen: Barrow Deeps (10 Spieler), Hyjal Summit (20) und Onyxia's Lair (40). |
+| 9. Dezember 2026 | Die Raids öffneten: Barrow Deeps (10 Spieler), Hyjal Summit (20) und Onyxia's Lair (40). |
 | 11. Januar 2027 | Letzter Tag, um die Warcraft Forever Collection zu kaufen. |
 | Februar 2027 | Collector's Editions, die ab dem 24. September 2026 bestellt wurden, werden geliefert. |
 | 31. Dezember 2027 | Letzter Tag, um einen Code der Collector's Edition für ein mögliches Battle.net-Guthaben auf frühere digitale Käufe einzulösen. |
@@ -141,7 +141,7 @@ Blizzard fasste das erste Jahr als „fast-paced production for a slow-paced gam
 
 #### Winter 2026
 
-- Am 9. Dezember öffnen die Raids: Barrow Deeps für 10 Spieler, Hyjal Summit für 20 Spieler und Onyxia's Lair für 40 Spieler.
+- Am 9. Dezember öffneten die Raids: Barrow Deeps für 10 Spieler, Hyjal Summit für 20 Spieler und Onyxia's Lair für 40 Spieler.
 - WoW Forever Hardcore erscheint. Die Roadmap setzt es in denselben Winter, nach den Raids; Blizzard nennt keinen Tag.
 
 #### Frühling 2027
@@ -160,7 +160,7 @@ Blizzard fasste das erste Jahr als „fast-paced production for a slow-paced gam
 - Eine neue PvP-Saison.
 - Updates für Tradeskills und das Legacy-System.
 
-Neue Inhalte folgen der Reihenfolge des ursprünglichen Spiels, daher sind die Raidgrößen von Anfang an gemischt: Hyjal Summit für 20 Spieler öffnet zusammen mit Onyxia's Lair für 40. Welche Raids 2027 genau kommen, ist noch nicht angekündigt.
+Neue Inhalte folgen der Reihenfolge des ursprünglichen Spiels, daher sind die Raidgrößen von Anfang an gemischt: Hyjal Summit für 20 Spieler öffnete zusammen mit Onyxia's Lair für 40. Welche Raids 2027 genau kommen, ist noch nicht angekündigt.
 
 ## Zonen, Leveln und Reisen
 
@@ -236,15 +236,15 @@ Die Stufenbereiche stammen von Blizzard, das die vollständige Liste am 14. Sept
 
 ### Barrow Deeps, 10 Spieler
 
-Der erste Raid für 10 Spieler, das alte Gefängnis von Illidan Stormrage unter Kalimdor, mit acht Bossen. Drei Eingänge führen hinein: über Mount Hyjal, Winterspring und Blackmaw Hold. Er öffnet am 9. Dezember. Die ersten fünf Bosse lassen Fragmente der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie zusammensetzen, und die Brosche öffnet eine Tür zum Rest des Raids. [Unser Guide](/de/guides/raids/barrow-deeps/).
+Der erste Raid für 10 Spieler, das alte Gefängnis von Illidan Stormrage unter Kalimdor, mit acht Bossen. Drei Eingänge führen hinein: über Mount Hyjal, Winterspring und Blackmaw Hold. Er öffnete am 9. Dezember. Die ersten fünf Bosse lassen Fragmente der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie zusammensetzen, und die Brosche öffnet eine Tür zum Rest des Raids. [Unser Guide](/de/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 Spieler
 
-Die Kraft des Gipfels wird abgesaugt. Der Raid hat 13 Bosse, beginnt mit einem uralten Wächter und lässt die Gruppe danach zwischen mehreren Wegen über den Berg wählen. Er öffnet am 9. Dezember, zusammen mit Onyxia's Lair. [Unser Guide](/de/guides/raids/hyjal-summit/).
+Die Kraft des Gipfels wird abgesaugt. Der Raid hat 13 Bosse, beginnt mit einem uralten Wächter und lässt die Gruppe danach zwischen mehreren Wegen über den Berg wählen. Er öffnete am 9. Dezember, zusammen mit Onyxia's Lair. [Unser Guide](/de/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 Spieler
 
-Der ursprüngliche Raid, der am 9. Dezember zusammen mit den beiden neuen öffnet. Onyxia kämpft in drei Phasen mit schwerem Feuerschaden, Fire Resistance hilft also. Jeder Spieler braucht das Drakefire Amulet in den Taschen, aus einer eigenen Attunement-Reihe je Fraktion ([jeder Schritt](/de/news/blizzard-details-the-three-raids-of-9-december/)). [Unser Guide](/de/guides/raids/onyxias-lair/).
+Der ursprüngliche Raid, der am 9. Dezember zusammen mit den beiden neuen öffnete. Onyxia kämpft in drei Phasen mit schwerem Feuerschaden, Fire Resistance hilft also. Jeder Spieler braucht das Drakefire Amulet in den Taschen, aus einer eigenen Attunement-Reihe je Fraktion ([jeder Schritt](/de/news/blizzard-details-the-three-raids-of-9-december/)). [Unser Guide](/de/guides/raids/onyxias-lair/).
 
 Jeder Raidboss lässt ein Chase Item fallen, sagte Blizzard in einem Interview mit The Sun. Dazu kommen neue legendäre Quests, neue Tier-Sets und Hunderte neue Gegenstände, viele mit einem Effekt bei Benutzung. Bestehende Gegenstände werden angepasst, um „a little stronger, a little more unique and a little more useful“ zu sein, sagt Blizzard.
 

@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: nl
 manual: true
 faq:
@@ -49,7 +49,7 @@ De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend ja
 | Level | 60 |
 | Spelers | 10 |
 | Bazen | 8, de laatste 3 achter een deur die reputatie vraagt |
-| Opent | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
+| Geopend | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
 | Reset | Wekelijks, woensdag 05.00 uur Belgische tijd |
 | Attunement | Geen |
 | Groep | 2 tanks, 2 tot 3 healers, 5 tot 6 damage dealers |
@@ -180,4 +180,4 @@ Samen maken de scherven de Brooch of the Wardens voor de deur. De <a class="wf-w
 
 ## Voorbereiding
 
-De Natural-flasks werken alleen op Mount Hyjal, in Hyjal Summit en in de Barrow Deeps, en hun recepten vallen naar verwachting in de raids. Wat stapelt, staat in onze [gids voor raidconsumables](/nl/guides/raid-consumables/), en de [checklist voor 9 december](/nl/news/a-checklist-for-the-raids-of-9-december/) somt de rest op. De andere raids zijn [Hyjal Summit](/nl/guides/raids/hyjal-summit/) en [Onyxia's Lair](/nl/guides/raids/onyxias-lair/).
+De Natural-flasks werken alleen op Mount Hyjal, in Hyjal Summit en in de Barrow Deeps, en hun recepten komen uit de quest <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> op Mount Hyjal, niet uit de raids. Wat stapelt, staat in onze [gids voor raidconsumables](/nl/guides/raid-consumables/), en de [checklist voor 9 december](/nl/news/a-checklist-for-the-raids-of-9-december/) somt de rest op. De andere raids zijn [Hyjal Summit](/nl/guides/raids/hyjal-summit/) en [Onyxia's Lair](/nl/guides/raids/onyxias-lair/).

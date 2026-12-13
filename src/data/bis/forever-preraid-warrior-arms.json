@@ -5,7 +5,7 @@
  "spec": "arms",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-07",
+ "updated": "2026-12-13",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -14,7 +14,7 @@
    "items": [
     {
      "name": "Lionheart Helm",
-     "source": "Crafted"
+     "source": "Crafted with Blacksmithing"
     },
     {
      "name": "Fury Visor",
@@ -52,7 +52,7 @@
     },
     {
      "name": "Theramore Epaulets",
-     "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     },
     {
      "name": "Premier Mortarplate Shoulders",
@@ -120,7 +120,7 @@
     },
     {
      "name": "Theramore Gauntlets",
-     "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     },
     {
      "name": "Gauntlets of Heroism",
@@ -154,7 +154,7 @@
     },
     {
      "name": "Sentinel's Plate Legguards",
-     "source": "Silverwing Sentinels (Exalted) - Warsong Outriders"
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     },
     {
      "name": "Legplates of Heroism",
@@ -166,7 +166,7 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Boots of Heroism",
+     "name": "Battleboots of Heroism",
      "source": "Tier 0.5 Questline"
     },
     {
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Exalted) - Frostwolf Clan"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Magni's Will",
@@ -263,7 +263,7 @@
    "items": [
     {
      "name": "Lionheart Helm",
-     "source": "Crafted"
+     "source": "Crafted with Blacksmithing"
     },
     {
      "name": "Fury Visor",
@@ -301,7 +301,7 @@
     },
     {
      "name": "Darkspear Epaulets",
-     "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     },
     {
      "name": "Premier Mortarplate Shoulders",
@@ -369,7 +369,7 @@
     },
     {
      "name": "Raider Gauntlets",
-     "source": "Theramore Expeditionary Force (Exalted) - Darkspear Raiders"
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     },
     {
      "name": "Gauntlets of Heroism",
@@ -403,7 +403,7 @@
     },
     {
      "name": "Outrider's Plate Legguards",
-     "source": "Silverwing Sentinels (Exalted) - Warsong Outriders"
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     },
     {
      "name": "Legplates of Heroism",
@@ -415,7 +415,7 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Boots of Heroism",
+     "name": "Battleboots of Heroism",
      "source": "Tier 0.5 Questline"
     },
     {
@@ -433,7 +433,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Exalted) - Frostwolf Clan"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Magni's Will",

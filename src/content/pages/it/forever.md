@@ -3,14 +3,14 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: lancio, raid, roadmap, Skyborne ed edizioni"
 description: "Tutto ciò che Blizzard ha annunciato su World of Warcraft: Forever: le date, la roadmap, le nuove zone, i dungeon e le incursioni, gli Skyborne, il sistema Legacy e le edizioni."
 short: "WoW Forever"
-updated: 2026-12-07
+updated: 2026-12-13
 lang: it
 manual: true
 faq:
   - q: "Che cos’è World of Warcraft: Forever?"
     a: "Il Classic+ di Blizzard: il World of Warcraft originale che resta al livello 60 per sempre e continua a ricevere contenuti invece di passare a The Burning Crusade. Aggiunge zone nuove e ampliate, più di 1.000 missioni, 9 dungeon, nuove incursioni per 10 e 20 giocatori, la razza Skyborne e classi rinnovate. Blizzard lo ha annunciato alla BlizzCon 2026."
   - q: "Quando esce WoW Forever?"
-    a: "WoW Forever è uscito il 4 novembre 2026 alle 15:00, ora del Pacifico, cioè alle 00:00, ora belga, del 5 novembre. La beta è andata dal 17 settembre al 23 ottobre 2026. Le prime incursioni aprono il 9 dicembre 2026; aprono alle 15.00 PST, le 00.00 ora belga del 10 dicembre."
+    a: "WoW Forever è uscito il 4 novembre 2026 alle 15:00, ora del Pacifico, cioè alle 00:00, ora belga, del 5 novembre. La beta è andata dal 17 settembre al 23 ottobre 2026. Le prime incursioni hanno aperto il 9 dicembre 2026, alle 15.00 PST, le 00.00 ora belga del 10 dicembre."
   - q: "WoW Forever costa qualcosa in più?"
     a: "No. Forever è incluso nell’abbonamento a World of Warcraft o nel Game Time, come WoW Classic. Le edizioni a pagamento sono facoltative. L’unico contenuto a pagamento è la razza Skyborne con Zephras Isle, che richiede lo Skyborne Heroic Pack o un’edizione superiore."
   - q: "Quanto costano le edizioni?"
@@ -26,7 +26,7 @@ faq:
   - q: "WoW Forever ha il volo, la scalatura di livello, la trasmogrificazione o la grafica HD?"
     a: "Non ci sono cavalcature volanti né scalatura di livello. La trasmogrificazione esiste, ma ogni giocatore sceglie se vederla. La grafica HD e SD si può cambiare, quindi l’aspetto originale resta disponibile."
   - q: "Quali incursioni ci sono in WoW Forever?"
-    a: "Il 9 dicembre 2026 aprono tre incursioni: Barrow Deeps per 10 giocatori, Hyjal Summit per 20 e Onyxia's Lair per 40. La primavera 2027 porta altre due nuove incursioni per 10 e 20 giocatori, e l’estate 2027 un’incursione iconica rinnovata e un’altra nuova incursione."
+    a: "Il 9 dicembre 2026 hanno aperto tre incursioni: Barrow Deeps per 10 giocatori, Hyjal Summit per 20 e Onyxia's Lair per 40. La primavera 2027 porta altre due nuove incursioni per 10 e 20 giocatori, e l’estate 2027 un’incursione iconica rinnovata e un’altra nuova incursione."
   - q: "La modalità Hardcore arriva in WoW Forever?"
     a: "Sì, ma non al lancio. Blizzard ha confermato al panel Hardcore del 13 settembre 2026 che la modalità viene attivata poco dopo il lancio. La roadmap colloca l’uscita di WoW Forever Hardcore nell’inverno 2026, dopo l’apertura delle incursioni il 9 dicembre, senza indicare un giorno."
   - q: "Un amico senza abbonamento può giocare?"
@@ -124,7 +124,7 @@ Tutte le date vengono da Blizzard. Gli orari sono in ora del Pacifico, con l’o
 | Dal 27 ottobre al 3 novembre | Early Name Reservation: fino a 3 personaggi con qualsiasi edizione. I nomi vanno a chi arriva prima. L’Europa apre alle 18:00, ora belga, e i 3 personaggi contano per tutti i ruleset insieme ([altro](/it/news/early-name-reservation-opens-on-27-october/)). |
 | 4 novembre 2026 | Forever è uscito alle 15:00 ora del Pacifico, alle 00:00 ora belga del 5 novembre. Sono stati aggiunti i 30 giorni di Game Time dell’Epic Pack e della Collection. |
 | Dal 4 all’11 novembre 2026 | Settimana di lancio: gli amici invitati giocano senza abbonamento. |
-| 9 dicembre 2026 | Aprono le incursioni: Barrow Deeps (10 giocatori), Hyjal Summit (20) e Onyxia's Lair (40). |
+| 9 dicembre 2026 | Hanno aperto le incursioni: Barrow Deeps (10 giocatori), Hyjal Summit (20) e Onyxia's Lair (40). |
 | 11 gennaio 2027 | Ultimo giorno per comprare la Warcraft Forever Collection. |
 | Febbraio 2027 | Arrivano le Collector's Edition ordinate dal 24 settembre 2026. |
 | 31 dicembre 2027 | Ultimo giorno per riscattare un codice della Collector's Edition per un eventuale credito Battle.net su acquisti digitali precedenti. |
@@ -141,7 +141,7 @@ Blizzard ha riassunto il primo anno come «fast-paced production for a slow-pace
 
 #### Inverno 2026
 
-- Il 9 dicembre aprono le incursioni: Barrow Deeps per 10 giocatori, Hyjal Summit per 20 giocatori e Onyxia's Lair per 40 giocatori.
+- Il 9 dicembre hanno aperto le incursioni: Barrow Deeps per 10 giocatori, Hyjal Summit per 20 giocatori e Onyxia's Lair per 40 giocatori.
 - Esce WoW Forever Hardcore. La roadmap lo colloca nello stesso inverno, dopo le incursioni; Blizzard non indica un giorno.
 
 #### Primavera 2027
@@ -160,7 +160,7 @@ Blizzard ha riassunto il primo anno come «fast-paced production for a slow-pace
 - Una nuova stagione PvP.
 - Aggiornamenti delle tradeskill e del sistema Legacy.
 
-I nuovi contenuti seguono l’ordine del gioco originale, quindi le dimensioni delle incursioni sono miste fin dall’inizio: Hyjal Summit per 20 giocatori apre insieme a Onyxia's Lair per 40. Quali incursioni arrivino esattamente nel 2027 non è ancora stato annunciato.
+I nuovi contenuti seguono l’ordine del gioco originale, quindi le dimensioni delle incursioni sono miste fin dall’inizio: Hyjal Summit per 20 giocatori ha aperto insieme a Onyxia's Lair per 40. Quali incursioni arrivino esattamente nel 2027 non è ancora stato annunciato.
 
 ## Zone, livellamento e viaggi
 
@@ -236,15 +236,15 @@ Le fasce di livello vengono da Blizzard, che ha pubblicato l'elenco completo il 
 
 ### Barrow Deeps, 10 giocatori
 
-La prima incursione per 10 giocatori, l’antica prigione di Illidan Stormrage sotto Kalimdor, con otto boss. Tre ingressi portano dentro: da Mount Hyjal, da Winterspring e da Blackmaw Hold. Apre il 9 dicembre. I primi cinque boss lasciano frammenti della Brooch of the Wardens. Solo i giocatori con abbastanza reputazione presso The Watchers possono assemblarla, e la spilla apre una porta verso il resto del raid. [La nostra guida](/it/guides/raids/barrow-deeps/).
+La prima incursione per 10 giocatori, l’antica prigione di Illidan Stormrage sotto Kalimdor, con otto boss. Tre ingressi portano dentro: da Mount Hyjal, da Winterspring e da Blackmaw Hold. Ha aperto il 9 dicembre. I primi cinque boss lasciano frammenti della Brooch of the Wardens. Solo i giocatori con abbastanza reputazione presso The Watchers possono assemblarla, e la spilla apre una porta verso il resto del raid. [La nostra guida](/it/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 giocatori
 
-Il potere della vetta viene prosciugato. L’incursione ha 13 boss, inizia con un antico guardiano e poi lascia scegliere al gruppo tra più percorsi sulla montagna. Apre il 9 dicembre, insieme a Onyxia's Lair. [La nostra guida](/it/guides/raids/hyjal-summit/).
+Il potere della vetta viene prosciugato. L’incursione ha 13 boss, inizia con un antico guardiano e poi lascia scegliere al gruppo tra più percorsi sulla montagna. Ha aperto il 9 dicembre, insieme a Onyxia's Lair. [La nostra guida](/it/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 giocatori
 
-L’incursione originale, che apre il 9 dicembre insieme alle due nuove. Onyxia combatte in tre fasi con pesanti danni da fuoco, quindi la Fire Resistance aiuta. Ogni giocatore deve avere la Drakefire Amulet nelle borse, da una catena di attunement diversa per ogni fazione ([ogni passo](/it/news/blizzard-details-the-three-raids-of-9-december/)). [La nostra guida](/it/guides/raids/onyxias-lair/).
+L’incursione originale, che ha aperto il 9 dicembre insieme alle due nuove. Onyxia combatte in tre fasi con pesanti danni da fuoco, quindi la Fire Resistance aiuta. Ogni giocatore deve avere la Drakefire Amulet nelle borse, da una catena di attunement diversa per ogni fazione ([ogni passo](/it/news/blizzard-details-the-three-raids-of-9-december/)). [La nostra guida](/it/guides/raids/onyxias-lair/).
 
 Ogni boss di raid lascia cadere un chase item, ha detto Blizzard in un'intervista con The Sun. In più arrivano nuove missioni leggendarie, nuovi set di tier e centinaia di nuovi oggetti, molti con un effetto all’uso. Gli oggetti esistenti vengono ritoccati per essere «a little stronger, a little more unique and a little more useful», dice Blizzard.
 

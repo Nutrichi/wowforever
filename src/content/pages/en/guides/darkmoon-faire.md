@@ -3,7 +3,7 @@ title: "Darkmoon Faire guide for WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: dates, Sayge buffs, tickets, decks"
 description: "Everything about the Darkmoon Faire in WoW Forever: when and where it opens, Sayge's buffs and answers, every ticket turn-in, the rewards, the frog pets, the Darkmoon decks and the mini-games."
 short: "Darkmoon Faire"
-updated: 2026-12-09
+updated: 2026-12-13
 lang: en
 faq:
   - q: "When is the Darkmoon Faire in WoW Forever?"
@@ -15,7 +15,7 @@ faq:
   - q: "What does the Darkmoon Storage Box cost?"
     a: "50 tickets at Gelvas Grimegate. It is a bag with 14 slots, unique, and you can trade it until you equip it."
   - q: "Where do I turn in a Darkmoon deck?"
-    a: "At Professor Thaddeus Paleo at the Faire. Each of the four decks gives an epic trinket, such as Darkmoon Card: Blue Dragon for the Beasts Deck. Decks work from 9 December, about two hours before the raids open, says Blizzard."
+    a: "At Professor Thaddeus Paleo at the Faire. Each of the four decks gives an epic trinket, such as Darkmoon Card: Blue Dragon for the Beasts Deck. Decks work since 9 December, from about two hours before the raids opened, says Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"

@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los ocho jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: es
 manual: true
 faq:
@@ -180,4 +180,4 @@ Juntos, los fragmentos forman el Brooch of the Wardens para la puerta. La <a cla
 
 ## Preparación
 
-Los frascos Natural solo funcionan en Mount Hyjal, en Hyjal Summit y en las Barrow Deeps, y se espera que sus recetas caigan en las bandas. Qué se acumula está en nuestra [guía de consumibles de banda](/es/guides/raid-consumables/), y la [lista para el 9 de diciembre](/es/news/a-checklist-for-the-raids-of-9-december/) recoge el resto. Las otras bandas son [Hyjal Summit](/es/guides/raids/hyjal-summit/) y [Onyxia's Lair](/es/guides/raids/onyxias-lair/).
+Los frascos Natural solo funcionan en Mount Hyjal, en Hyjal Summit y en las Barrow Deeps, y sus recetas vienen de la misión <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> en Mount Hyjal, no de las bandas. Qué se acumula está en nuestra [guía de consumibles de banda](/es/guides/raid-consumables/), y la [lista para el 9 de diciembre](/es/news/a-checklist-for-the-raids-of-9-december/) recoge el resto. Las otras bandas son [Hyjal Summit](/es/guides/raids/hyjal-summit/) y [Onyxia's Lair](/es/guides/raids/onyxias-lair/).

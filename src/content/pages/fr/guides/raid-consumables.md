@@ -3,7 +3,7 @@ title: "Consommables de raid dans WoW Forever"
 metaTitle: "WoW Forever, consommables de raid : flasques, élixirs, cumul"
 description: "Quels consommables de raid se cumulent dans WoW Forever : flasques, groupes d'élixirs, nourriture, alcool, huiles, buffs des Blasted Lands et recharges partagées des potions, runes et explosifs."
 short: "Consommables de raid"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: fr
 manual: true
 faq:
@@ -14,8 +14,10 @@ faq:
   - q: "Dragonbreath Chili se cumule-t-il avec la nourriture Well Fed ?"
     a: "Oui. Dragonbreath Chili est un buff à part, il fonctionne avec n'importe quelle nourriture Well Fed et un buff d'alcool."
   - q: "Où fonctionnent les Natural Flasks ?"
-    a: "Seulement à Mount Hyjal, Hyjal Summit et dans les Barrow Deeps. Les recettes devraient tomber dans les nouveaux raids, elles ne sont donc pas disponibles au départ."
+    a: "Seulement à Mount Hyjal, Hyjal Summit et dans les Barrow Deeps. Les recettes ne tombent pas en raid : elles viennent de la quête de niveau 60 A Useful Concoction sur Mount Hyjal."
 sources:
+  - name: "Wowhead, A Useful Concoction"
+    url: "https://www.wowhead.com/forever/quest=96404"
   - name: "Blizzard, hotfixes of 11 December"
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
@@ -58,7 +60,7 @@ Depuis les hotfixes du 11 décembre, les quatre flasques classiques coûtent moi
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274275"><img class="wf-wh__icon" src="/wh/inv_potionc_3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Precision</a> | Mêlée | +30 Endurance et expertise |
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274276"><img class="wf-wh__icon" src="/wh/inv_potionc_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Swiftness</a> | Soigneurs, lanceurs de sorts | +30 Endurance et 2 % de hâte |
 
-Les quatre **Natural Flasks** sont nouvelles dans Forever et ne fonctionnent qu'à Mount Hyjal, Hyjal Summit et dans les Barrow Deeps. Leurs recettes devraient tomber dans ces raids, vous ne les aurez donc pas le premier jour. Même ensuite, Flask of Supreme Power reste souvent meilleure pour les lanceurs de sorts et Flask of Distilled Wisdom pour les soigneurs.
+Les quatre **Natural Flasks** sont nouvelles dans Forever et ne fonctionnent qu'à Mount Hyjal, Hyjal Summit et dans les Barrow Deeps. Les recettes ne tombent pas en raid : un alchimiste avec 300 de compétence les obtient avec la quête <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264797">Aisarra Nightmeadow</a> des Guardians of Hyjal. Vous choisissez une recette, les autres suivent plus tard. Même ensuite, Flask of Supreme Power reste souvent meilleure pour les lanceurs de sorts et Flask of Distilled Wisdom pour les soigneurs.
 
 ## Élixirs
 

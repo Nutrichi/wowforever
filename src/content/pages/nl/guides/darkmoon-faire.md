@@ -3,7 +3,7 @@ title: "Darkmoon Faire-gids voor WoW Forever"
 metaTitle: "WoW Forever Darkmoon Faire: data, Sayge-buffs, tickets, decks"
 description: "Alles over de Darkmoon Faire in WoW Forever: wanneer en waar hij opent, de buffs en antwoorden van Sayge, elke ticketinlevering, de beloningen, de kikkers, de Darkmoon-decks en de minigames."
 short: "Darkmoon Faire"
-updated: 2026-12-09
+updated: 2026-12-13
 lang: nl
 manual: true
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: "Wat kost de Darkmoon Storage Box?"
     a: "50 tickets bij Gelvas Grimegate. Het is een tas met 14 vakjes, uniek, en je kunt hem verhandelen tot je hem aandoet."
   - q: "Waar lever ik een Darkmoon-deck in?"
-    a: "Bij Professor Thaddeus Paleo op de Faire. Elk van de vier decks geeft een epische trinket, zoals Darkmoon Card: Blue Dragon voor het Beasts Deck. Decks werken vanaf 9 december, zo'n twee uur voor de raids openen, zegt Blizzard."
+    a: "Bij Professor Thaddeus Paleo op de Faire. Elk van de vier decks geeft een epische trinket, zoals Darkmoon Card: Blue Dragon voor het Beasts Deck. Decks werken sinds 9 december, vanaf zo'n twee uur voor de raids opengingen, zegt Blizzard."
 sources:
   - name: "Warcraft Tavern, Darkmoon Faire"
     url: "https://www.warcrafttavern.com/forever/guides/darkmoon-faire/"

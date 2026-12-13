@@ -3,7 +3,7 @@ title: "Biomes in WoW Forever: elk biome, item en zone"
 metaTitle: "WoW Forever biomes: alle 10 biomes, biome-items en elke zone"
 description: "Wat biomes zijn in WoW Forever, welke trinkets en andere items in welk biome sterker worden, en het biome van elke zone, dungeon, raid en battleground."
 short: "Biomes"
-updated: 2026-12-03
+updated: 2026-12-13
 lang: nl
 manual: true
 faq:
@@ -51,7 +51,7 @@ World of Warcraft: Forever geeft elke zone, dungeon, raid en battleground een of
 
 ## Biomes en BiS
 
-Biomes en soorten wezens kwamen erbij om af te stappen van één vaste best in slot-lijst, zeiden de ontwikkelaars in een podcast. In de raids kunnen verschillende vleugels een ander biome hebben, dus de beste trinket kan per baas verschillen. Welke biomes de raids van 9 december gebruiken, is nog niet bekend.
+Biomes en soorten wezens kwamen erbij om af te stappen van één vaste best in slot-lijst, zeiden de ontwikkelaars in een podcast. In de raids kunnen verschillende vleugels een ander biome hebben, dus de beste trinket kan per baas verschillen. Onyxia's Lair is Cavernous or Underground; de biomes van Barrow Deeps en Hyjal Summit staan nog nergens vermeld.
 
 ## Items per biome
 

@@ -3,7 +3,7 @@ title: "Les biomes de WoW Forever : biomes, objets et zones"
 metaTitle: "Biomes de WoW Forever : les 10 biomes, leurs objets et chaque zone"
 description: "Ce que sont les biomes dans WoW Forever, quels bijoux et autres objets se renforcent dans quel biome, et le biome de chaque zone, donjon, raid et champ de bataille."
 short: "Biomes"
-updated: 2026-12-03
+updated: 2026-12-13
 lang: fr
 manual: true
 faq:
@@ -51,7 +51,7 @@ World of Warcraft: Forever donne à chaque zone, donjon, raid et champ de batail
 
 ## Biomes et BiS
 
-Les biomes et les types de créatures ont été ajoutés pour s’éloigner d’une seule liste best in slot figée, ont dit les développeurs dans un podcast. Dans les raids, différentes ailes peuvent avoir un biome différent, donc le meilleur bijou peut changer selon le boss. Les biomes des raids du 9 décembre ne sont pas encore connus.
+Les biomes et les types de créatures ont été ajoutés pour s’éloigner d’une seule liste best in slot figée, ont dit les développeurs dans un podcast. Dans les raids, différentes ailes peuvent avoir un biome différent, donc le meilleur bijou peut changer selon le boss. Onyxia's Lair est Cavernous or Underground ; les biomes de Barrow Deeps et de Hyjal Summit ne sont pas encore publiés.
 
 ## Objets par biome
 

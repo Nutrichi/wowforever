@@ -3,7 +3,7 @@ title: "Guide des Barrow Deeps dans WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps : entrées, boss, The Watchers, porte"
 description: "Le raid Barrow Deeps dans WoW Forever : les trois entrées, les huit boss, la porte verrouillée et la Brooch of the Wardens, la réputation auprès de The Watchers et leurs anneaux."
 short: "Barrow Deeps"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: fr
 manual: true
 faq:
@@ -180,4 +180,4 @@ Ensemble, les éclats forment la Brooch of the Wardens pour la porte. La <a clas
 
 ## Préparation
 
-Les flacons Natural ne fonctionnent que sur Mount Hyjal, dans Hyjal Summit et dans les Barrow Deeps, et leurs recettes devraient tomber dans les raids. Ce qui se cumule est dans notre [guide des consommables de raid](/fr/guides/raid-consumables/), et la [checklist du 9 décembre](/fr/news/a-checklist-for-the-raids-of-9-december/) liste le reste. Les autres raids sont [Hyjal Summit](/fr/guides/raids/hyjal-summit/) et [Onyxia's Lair](/fr/guides/raids/onyxias-lair/).
+Les flacons Natural ne fonctionnent que sur Mount Hyjal, dans Hyjal Summit et dans les Barrow Deeps, et leurs recettes viennent de la quête <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> sur Mount Hyjal, pas des raids. Ce qui se cumule est dans notre [guide des consommables de raid](/fr/guides/raid-consumables/), et la [checklist du 9 décembre](/fr/news/a-checklist-for-the-raids-of-9-december/) liste le reste. Les autres raids sont [Hyjal Summit](/fr/guides/raids/hyjal-summit/) et [Onyxia's Lair](/fr/guides/raids/onyxias-lair/).

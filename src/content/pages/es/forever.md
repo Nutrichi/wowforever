@@ -3,14 +3,14 @@ title: "World of Warcraft: Forever"
 metaTitle: "WoW Forever: lanzamiento, raids, hoja de ruta, Skyborne y ediciones"
 description: "Todo lo que Blizzard ha anunciado sobre World of Warcraft: Forever: las fechas, la hoja de ruta, las nuevas zonas, mazmorras y bandas, los Skyborne, el sistema Legacy y las ediciones."
 short: "WoW Forever"
-updated: 2026-12-07
+updated: 2026-12-13
 lang: es
 manual: true
 faq:
   - q: "¿Qué es World of Warcraft: Forever?"
     a: "El Classic+ de Blizzard: el World of Warcraft original que se queda en el nivel 60 para siempre y sigue recibiendo contenido en lugar de pasar a The Burning Crusade. Añade zonas nuevas y ampliadas, más de 1.000 misiones, 9 mazmorras, nuevas bandas para 10 y 20 jugadores, la raza Skyborne y clases renovadas. Blizzard lo anunció en la BlizzCon 2026."
   - q: "¿Cuándo sale WoW Forever?"
-    a: "WoW Forever salió el 4 de noviembre de 2026 a las 15:00, hora del Pacífico, que son las 00:00, hora belga, del 5 de noviembre. La beta fue del 17 de septiembre al 23 de octubre de 2026. Las primeras bandas abren el 9 de diciembre de 2026; abren a las 15.00 PST, las 00.00 hora belga del 10 de diciembre."
+    a: "WoW Forever salió el 4 de noviembre de 2026 a las 15:00, hora del Pacífico, que son las 00:00, hora belga, del 5 de noviembre. La beta fue del 17 de septiembre al 23 de octubre de 2026. Las primeras bandas abrieron el 9 de diciembre de 2026, a las 15.00 PST, las 00.00 hora belga del 10 de diciembre."
   - q: "¿WoW Forever cuesta algo aparte?"
     a: "No. Forever está incluido en la suscripción de World of Warcraft o en el Game Time, igual que WoW Classic. Las ediciones de pago son opcionales. El único contenido de pago es la raza Skyborne con Zephras Isle, que requiere el Skyborne Heroic Pack o una edición superior."
   - q: "¿Cuánto cuestan las ediciones?"
@@ -26,9 +26,9 @@ faq:
   - q: "¿WoW Forever tiene vuelo, escalado de nivel, transfiguración o gráficos HD?"
     a: "No hay monturas voladoras ni escalado de nivel. La transfiguración existe, pero cada jugador elige si la ve. Los gráficos HD y SD se pueden cambiar, así que el aspecto original sigue disponible."
   - q: "¿Qué bandas tiene WoW Forever?"
-    a: "El 9 de diciembre de 2026 se abren tres bandas: Barrow Deeps para 10 jugadores, Hyjal Summit para 20 y Onyxia's Lair para 40. La primavera de 2027 trae dos bandas nuevas más para 10 y 20 jugadores, y el verano de 2027 una banda icónica renovada y otra banda nueva."
+    a: "El 9 de diciembre de 2026 se abrieron tres bandas: Barrow Deeps para 10 jugadores, Hyjal Summit para 20 y Onyxia's Lair para 40. La primavera de 2027 trae dos bandas nuevas más para 10 y 20 jugadores, y el verano de 2027 una banda icónica renovada y otra banda nueva."
   - q: "¿Llega el modo Hardcore a WoW Forever?"
-    a: "Sí, pero no en el lanzamiento. Blizzard confirmó en el panel de Hardcore del 13 de septiembre de 2026 que el modo se activa poco después del lanzamiento. La hoja de ruta sitúa el lanzamiento de WoW Forever Hardcore en el invierno de 2026, después de que las bandas abran el 9 de diciembre, sin dar un día."
+    a: "Sí, pero no en el lanzamiento. Blizzard confirmó en el panel de Hardcore del 13 de septiembre de 2026 que el modo se activa poco después del lanzamiento. La hoja de ruta sitúa el lanzamiento de WoW Forever Hardcore en el invierno de 2026, después de que las bandas abrieran el 9 de diciembre, sin dar un día."
   - q: "¿Puede jugar un amigo sin suscripción?"
     a: "Durante la semana de lanzamiento, sí. Cada edición incluye códigos de lanzamiento Invite-A-Friend: uno con el Heroic Pack y tres con el Epic Pack y la Collection. Los códigos llegan por correo desde el 20 de octubre de 2026 y funcionan del 4 al 11 de noviembre de 2026. Las ediciones compradas como regalo no incluyen códigos."
   - q: "¿Era WoW Forever el proyecto Classic+ que se filtró antes de la BlizzCon?"
@@ -124,7 +124,7 @@ Todas las fechas son de Blizzard. Las horas van en hora del Pacífico, con la ho
 | Del 27 de octubre al 3 de noviembre | Early Name Reservation: hasta 3 personajes con cualquier edición. Los nombres son para quien llegue primero. Europa abre a las 18:00, hora belga, y los 3 personajes cuentan para todos los rulesets juntos ([más](/es/news/early-name-reservation-opens-on-27-october/)). |
 | 4 de noviembre de 2026 | Forever salió a las 15:00, hora del Pacífico, las 00:00, hora belga, del 5 de noviembre. Se añadieron los 30 días de Game Time del Epic Pack y la Collection. |
 | Del 4 al 11 de noviembre de 2026 | Semana de lanzamiento: los amigos invitados juegan sin suscripción. |
-| 9 de diciembre de 2026 | Se abren las bandas: Barrow Deeps (10 jugadores), Hyjal Summit (20) y Onyxia's Lair (40). |
+| 9 de diciembre de 2026 | Se abrieron las bandas: Barrow Deeps (10 jugadores), Hyjal Summit (20) y Onyxia's Lair (40). |
 | 11 de enero de 2027 | Último día para comprar la Warcraft Forever Collection. |
 | Febrero de 2027 | Llegan las Collector's Editions pedidas desde el 24 de septiembre de 2026. |
 | 31 de diciembre de 2027 | Último día para canjear un código de la Collector's Edition y obtener un posible saldo de Battle.net por compras digitales anteriores. |
@@ -141,7 +141,7 @@ Blizzard resumió el primer año como «fast-paced production for a slow-paced g
 
 #### Invierno de 2026
 
-- El 9 de diciembre se abren las bandas: Barrow Deeps para 10 jugadores, Hyjal Summit para 20 jugadores y Onyxia's Lair para 40 jugadores.
+- El 9 de diciembre se abrieron las bandas: Barrow Deeps para 10 jugadores, Hyjal Summit para 20 jugadores y Onyxia's Lair para 40 jugadores.
 - Sale WoW Forever Hardcore. La hoja de ruta lo sitúa en el mismo invierno, después de las bandas; Blizzard no da un día.
 
 #### Primavera de 2027
@@ -160,7 +160,7 @@ Blizzard resumió el primer año como «fast-paced production for a slow-paced g
 - Una nueva temporada de PvP.
 - Actualizaciones de las tradeskills y del sistema Legacy.
 
-El contenido nuevo sigue el orden del juego original, así que los tamaños de banda se mezclan desde el principio: Hyjal Summit para 20 jugadores se abre junto a Onyxia's Lair para 40. Qué bandas llegan exactamente en 2027 aún no se ha anunciado.
+El contenido nuevo sigue el orden del juego original, así que los tamaños de banda se mezclan desde el principio: Hyjal Summit para 20 jugadores se abrió junto a Onyxia's Lair para 40. Qué bandas llegan exactamente en 2027 aún no se ha anunciado.
 
 ## Zonas, subida y viajes
 
@@ -236,15 +236,15 @@ Los tramos de nivel vienen de Blizzard, que publicó la lista completa el 14 de 
 
 ### Barrow Deeps, 10 jugadores
 
-La primera banda para 10 jugadores, la antigua prisión de Illidan Stormrage bajo Kalimdor, con ocho jefes. Tres entradas llevan dentro: por Mount Hyjal, Winterspring y Blackmaw Hold. Se abre el 9 de diciembre. Los cinco primeros jefes sueltan fragmentos del Brooch of the Wardens. Solo los jugadores con suficiente reputación con The Watchers pueden montarlo, y el broche abre una puerta al resto de la raid. [Nuestra guía](/es/guides/raids/barrow-deeps/).
+La primera banda para 10 jugadores, la antigua prisión de Illidan Stormrage bajo Kalimdor, con ocho jefes. Tres entradas llevan dentro: por Mount Hyjal, Winterspring y Blackmaw Hold. Se abrió el 9 de diciembre. Los cinco primeros jefes sueltan fragmentos del Brooch of the Wardens. Solo los jugadores con suficiente reputación con The Watchers pueden montarlo, y el broche abre una puerta al resto de la raid. [Nuestra guía](/es/guides/raids/barrow-deeps/).
 
 ### Hyjal Summit, 20 jugadores
 
-El poder de la cumbre se está agotando. La banda tiene 13 jefes, empieza con un antiguo guardián y luego deja al grupo elegir entre varios caminos por la montaña. Se abre el 9 de diciembre, junto con Onyxia's Lair. [Nuestra guía](/es/guides/raids/hyjal-summit/).
+El poder de la cumbre se está agotando. La banda tiene 13 jefes, empieza con un antiguo guardián y luego deja al grupo elegir entre varios caminos por la montaña. Se abrió el 9 de diciembre, junto con Onyxia's Lair. [Nuestra guía](/es/guides/raids/hyjal-summit/).
 
 ### Onyxia's Lair, 40 jugadores
 
-La banda original, que se abre el 9 de diciembre junto a las dos nuevas. Onyxia lucha en tres fases con mucho daño de fuego, así que la Fire Resistance ayuda. Cada jugador necesita la Drakefire Amulet en las bolsas, de una cadena de attunement propia de cada facción ([cada paso](/es/news/blizzard-details-the-three-raids-of-9-december/)). [Nuestra guía](/es/guides/raids/onyxias-lair/).
+La banda original, que se abrió el 9 de diciembre junto a las dos nuevas. Onyxia lucha en tres fases con mucho daño de fuego, así que la Fire Resistance ayuda. Cada jugador necesita la Drakefire Amulet en las bolsas, de una cadena de attunement propia de cada facción ([cada paso](/es/news/blizzard-details-the-three-raids-of-9-december/)). [Nuestra guía](/es/guides/raids/onyxias-lair/).
 
 Cada jefe de banda suelta un chase item, dijo Blizzard en una entrevista con The Sun. Además llegan misiones legendarias nuevas, conjuntos de tier nuevos y cientos de objetos nuevos, muchos con un efecto al usarlos. Los objetos existentes se ajustan para ser «a little stronger, a little more unique and a little more useful», dice Blizzard.
 

@@ -3,14 +3,14 @@ title: "Guide zu Onyxia's Lair in WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: Zugang, Attunement, Phasen, Beute"
 description: "Onyxia's Lair in WoW Forever: wo der Raid liegt, das ganze Attunement für die Drakefire Amulet für Allianz und Horde, die drei Phasen, die Beute und der wöchentliche Reset."
 short: "Onyxia's Lair"
-updated: 2026-12-11
+updated: 2026-12-13
 lang: de
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 manual: true
 faq:
-  - q: "Wann öffnet Onyxia's Lair in WoW Forever?"
-    a: "Am Mittwoch, 9. Dezember 2026, um 15.00 Uhr PST, in allen Regionen gleichzeitig. In Belgien ist das 00.00 Uhr am Donnerstag, 10. Dezember."
+  - q: "Wann öffnete Onyxia's Lair in WoW Forever?"
+    a: "Am Mittwoch, 9. Dezember 2026, um 15.00 Uhr PST, in allen Regionen gleichzeitig. In Belgien war das 00.00 Uhr am Donnerstag, 10. Dezember."
   - q: "Braucht man ein Attunement für Onyxia in WoW Forever?"
     a: "Ja. Jeder Spieler braucht die Drakefire Amulet in den Taschen, nicht nur der Raidleiter. Es gibt sie am Ende einer langen Questreihe, die für jede Fraktion anders ist."
   - q: "Wie oft kann man Onyxia besiegen?"
@@ -18,6 +18,8 @@ faq:
   - q: "Wie viele Spieler braucht Onyxia's Lair?"
     a: "Es ist ein Raid für 40 Spieler auf Level 60, mit einem einzigen Boss: Onyxia."
 sources:
+  - name: "Warcraft Tavern, Onyxia"
+    url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, die Raids vom 9. Dezember"
     url: "https://worldofwarcraft.blizzard.com/en-gb/news/24303009"
   - name: "Blizzard Entertainment, die Startzeiten"
@@ -37,7 +39,7 @@ Onyxia's Lair ist der einzige Raid aus Classic, der zum Start von WoW Forever zu
 | Level | 60 |
 | Spieler | 40 |
 | Bosse | 1 |
-| Öffnet | 9. Dezember 2026, 15.00 Uhr PST (00.00 Uhr belgischer Zeit am 10. Dezember) |
+| Geöffnet | 9. Dezember 2026, 15.00 Uhr PST (00.00 Uhr belgischer Zeit am 10. Dezember) |
 | Reset | Wöchentlich, Mittwoch 05.00 Uhr belgischer Zeit |
 | Attunement | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16309"><img class="wf-wh__icon" src="/wh/inv_jewelry_talisman_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Drakefire Amulet</a>, pro Charakter |
 | Legacy | Conqueror of the Lair, 1 Legacy-Punkt |
@@ -99,6 +101,8 @@ Onyxia macht schweren Feuerschaden. Blizzard rät, vorher Feuerresistenz aufzuba
 | **3** | 40 % bis 0 % | Wieder am Boden. Bellowing Roar fürchtet den Raid und der Boden bricht aus. |
 
 Plant für Phase 3 Fear Ward, Tremor Totem oder Berserker Rage für die Tanks. Kein Raidboss vom 9. Dezember ist gegen Schaden immun, sagte Blizzard in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), Blutungen wirken also.
+
+Alle außer dem Haupttank stehen an ihren Seiten: Cleave, Flame Breath und Wing Buffet treffen vor ihr, Tail Sweep hinter ihr. Knock Away kostet den Tank 25 % Bedrohung, aber anders als in Classic lässt sich Onyxia in Forever spotten. In Phase 2 schlüpfen Welpen aus den Eiern an den Wänden; die Tanks sammeln sie, und Flächenschaden erledigt sie. Fireball und Engulfing Flames treffen auch Spieler in der Nähe, verteilt euch also. Sie zielen auf den Spieler mit der meisten Bedrohung und löschen diese, also muss ein Tank sie wieder aufnehmen, wenn sie für Phase 3 landet. Stellt euch dann zwischen die glühenden Risse, denn der Boden bricht bei jedem Bellowing Roar aus. Nehmt 2 bis 3 Tanks und 8 bis 12 Heiler mit.
 
 ## Beute
 

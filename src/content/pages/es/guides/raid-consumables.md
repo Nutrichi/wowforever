@@ -3,7 +3,7 @@ title: "Consumibles de banda en WoW Forever"
 metaTitle: "WoW Forever, consumibles de banda: frascos, elixires y acumulación"
 description: "Qué consumibles de banda se acumulan en WoW Forever: frascos, grupos de elixires, comida, alcohol, aceites, bufos de Blasted Lands y la reutilización compartida de pociones, runas y explosivos."
 short: "Consumibles de banda"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: es
 manual: true
 faq:
@@ -14,8 +14,10 @@ faq:
   - q: "¿Dragonbreath Chili se acumula con la comida Well Fed?"
     a: "Sí. Dragonbreath Chili es un bufo propio y funciona junto a cualquier comida Well Fed y un bufo de alcohol."
   - q: "¿Dónde funcionan los Natural Flasks?"
-    a: "Solo en Mount Hyjal, Hyjal Summit y las Barrow Deeps. Se espera que las recetas caigan en las nuevas bandas, así que al principio no estarán disponibles."
+    a: "Solo en Mount Hyjal, Hyjal Summit y las Barrow Deeps. Las recetas no caen en las bandas: vienen de la misión de nivel 60 A Useful Concoction en Mount Hyjal."
 sources:
+  - name: "Wowhead, A Useful Concoction"
+    url: "https://www.wowhead.com/forever/quest=96404"
   - name: "Blizzard, hotfixes of 11 December"
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
@@ -58,7 +60,7 @@ Desde las correcciones del 11 de diciembre los cuatro frascos clásicos son más
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274275"><img class="wf-wh__icon" src="/wh/inv_potionc_3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Precision</a> | Cuerpo a cuerpo | +30 de Aguante y pericia |
 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274276"><img class="wf-wh__icon" src="/wh/inv_potionc_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Swiftness</a> | Sanadores, lanzadores | +30 de Aguante y 2 % de celeridad |
 
-Los cuatro **Natural Flasks** son nuevos en Forever y solo funcionan en Mount Hyjal, Hyjal Summit y las Barrow Deeps. Se espera que sus recetas caigan en esas bandas, así que el primer día no los tendrás. Incluso después, Flask of Supreme Power suele seguir siendo mejor para lanzadores y Flask of Distilled Wisdom para sanadores.
+Los cuatro **Natural Flasks** son nuevos en Forever y solo funcionan en Mount Hyjal, Hyjal Summit y las Barrow Deeps. Las recetas no caen en las bandas: un alquimista con 300 de habilidad las consigue con la misión <a href="https://www.wowhead.com/forever/quest=96404">A Useful Concoction</a> de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=264797">Aisarra Nightmeadow</a> de los Guardians of Hyjal. Eliges una receta y las demás llegan después. Incluso después, Flask of Supreme Power suele seguir siendo mejor para lanzadores y Flask of Distilled Wisdom para sanadores.
 
 ## Elixires
 

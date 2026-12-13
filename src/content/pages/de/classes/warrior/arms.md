@@ -3,7 +3,7 @@ title: "Arms-Warrior-Guide für WoW Forever"
 metaTitle: "WoW Forever Arms Warrior: Build für Level 60, Rend, Overpower und Rage"
 description: "Der Arms Warrior in WoW Forever: der Build für Level 60 mit Bloodthrill, Improved Slam und Sweeping Strikes, die Rotation, Rend und Overpower, Rage, Werte und Völker."
 short: "Arms Warrior"
-updated: 2026-12-12
+updated: 2026-12-13
 lang: de
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Gibt es einen Build für Level 60?"
     a: "Ja. Dieser Guide hat drei Builds für Level 60: einen für Raids und Dungeons, einen zum Leveln und einen für PvP. Jeder öffnet sich in unserem Talentrechner."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps"
   - name: "Wowhead, Talent-Builds"
@@ -113,15 +115,18 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 
 ## Rotation
 
-1. Gib überschüssige Rage für Heroic Strike aus, oder Cleave gegen mehrere Gegner, damit sie nie verfällt.
-2. Halte Battle Shout aufrecht.
-3. Staple Sunder Armor.
+Ab dem Tuning vom 15. Dezember (16. Dezember in Europa) gibt Spearing Strike 15 Rage, statt Rage zu kosten, und Mortal Strike trifft mit 150 % Waffenschaden. Diese Reihenfolge rechnet schon damit.
+
+1. Halte Rend auf dem Ziel.
+2. Spearing Strike, solange du weniger als 85 Rage hast.
+3. Mortal Strike.
 4. Overpower, sobald es aufleuchtet.
-5. Setze Rend auf das Ziel und halte es dort.
-6. Mortal Strike, sobald du es hast.
-7. Spearing Strike.
-8. Slam.
-9. Hamstring, wenn nichts anderes bereit ist und du Rage übrig hast.
+5. Slam.
+6. Halte 5 Stapel Sunder Armor aufrecht, außer ein Protection- oder Fury-Krieger macht das.
+7. Heroic Strike über 50 Rage, aber nicht in der Execute-Phase unter 20 %.
+8. Thunder Clap und Demoralizing Shout, wenn du der einzige Krieger bist.
+
+Gegen mehrere Gegner sparst du Rage vor Sweeping Strikes, dann folgen Sweeping Strikes, Mortal Strike, Overpower und Whirlwind. Cleave nur über 50 Rage, solange Sweeping Strikes noch mehr als 5 Sekunden entfernt ist. Halte Battle Shout aufrecht.
 
 ## Abklingzeiten und Nutzen
 
