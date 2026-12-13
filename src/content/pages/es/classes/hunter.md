@@ -3,7 +3,7 @@ title: "Hunter en WoW Forever"
 metaTitle: "WoW Forever Hunter: specs, talentos, rotación, stats, BiS y subida"
 description: "Todo sobre el Hunter de WoW Forever en una página: Beast Mastery, Marksmanship y Survival, talentos, rotación, estadísticas, listas BiS, subida, mascotas, razas y consejos."
 short: "Hunter"
-updated: 2026-11-18
+updated: 2026-12-14
 lang: es
 manual: true
 toc: true
@@ -61,7 +61,7 @@ La [calculadora de talentos](/es/talents/hunter/) tiene los árboles del Hunter 
 
 | Spec | Estadísticas, de más a menos importante |
 |---|---|
-| **Todas las specs** | Golpe hasta el tope (9 % contra un jefe de nivel 63 con 300 de habilidad con armas), Agility, probabilidad de crítico, poder de ataque, celeridad, Intellect |
+| **Todas las specs** | Golpe hasta el tope (8 % contra un jefe de nivel 63), Agility, probabilidad de crítico, poder de ataque, celeridad, Intellect |
 
 Agility da 2 de poder de ataque a distancia por punto y probabilidad de crítico. La mascota de Beast Mastery también recibe tu probabilidad de crítico. Cada guía de spec explica los detalles.
 

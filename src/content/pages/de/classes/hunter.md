@@ -3,7 +3,7 @@ title: "Hunter in WoW Forever"
 metaTitle: "WoW Forever Hunter: Specs, Talente, Rotation, Werte, BiS und Leveln"
 description: "Alles zum Hunter in WoW Forever auf einer Seite: Beast Mastery, Marksmanship und Survival, Talente, Rotation, Werte, BiS-Listen, Leveln, Begleiter, Völker und Tipps."
 short: "Hunter"
-updated: 2026-11-18
+updated: 2026-12-14
 lang: de
 manual: true
 toc: true
@@ -61,7 +61,7 @@ Der [Talentrechner](/de/talents/hunter/) hat die Hunter-Bäume von WoW Forever. 
 
 | Spec | Werte, wichtigster zuerst |
 |---|---|
-| **Alle Specs** | Trefferchance bis zum Cap (9 % gegen einen Boss der Stufe 63 mit 300 Waffenfertigkeit), Agility, kritische Trefferchance, Angriffskraft, Tempo, Intellect |
+| **Alle Specs** | Trefferchance bis zum Cap (8 % gegen einen Boss der Stufe 63), Agility, kritische Trefferchance, Angriffskraft, Tempo, Intellect |
 
 Agility gibt 2 Distanzangriffskraft pro Punkt und kritische Trefferchance. Der Begleiter von Beast Mastery bekommt auch deine kritische Trefferchance. Jeder Spec-Guide erklärt die Details.
 

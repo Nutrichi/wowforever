@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Marksmanship Hunter: Build für Level 60 und Rotation"
 description: "Der Marksmanship Hunter in WoW Forever: der Build 5/46/0 für Level 60 mit Lone Wolf und Sniper Shot, die Rotation, Mana mit Rapid Recuperation, Werte und Völker."
 short: "Marksmanship Hunter"
-updated: 2026-12-07
+updated: 2026-12-14
 lang: de
 manual: true
 faq:
@@ -151,7 +151,7 @@ Lone Wolf verlangt, ohne Begleiter zu spielen. In Schlachtzügen und Dungeons is
 Auf Level 60 ist die Reihenfolge: Trefferchance bis 8 %, kritische Trefferchance, Tempo, Beweglichkeit, Intelligenz, Angriffskraft, Willenskraft, Ausdauer. Was jeder Wert bringt:
 
 - **Beweglichkeit**: 2 Fernkampfangriffskraft pro Punkt und kritische Trefferchance, etwa 1 % pro 53 Beweglichkeit auf Level 60.
-- **Trefferwertung**: Gegen einen Boss der Stufe 63 brauchst du 9 % mit 300 Waffenfertigkeit oder 6 % mit 305.
+- **Trefferwertung**: Gegen einen Boss der Stufe 63 reichen 8 %: Deine Fähigkeiten und automatischen Fernkampfschüsse verfehlen dann nicht mehr.
 - **Kritische Trefferchance**, die mit Mortal Shots zusammenwirkt.
 - **Angriffskraft**, die Beweglichkeit Punkt für Punkt meist schlägt.
 - **Tempo**, damit deine Fähigkeiten früher bereit sind.

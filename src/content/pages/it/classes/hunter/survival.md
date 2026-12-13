@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: la guida"
 metaTitle: "WoW Forever Survival Hunter: build di livello 60 e melee weaving"
 description: "Il Survival Hunter in WoW Forever: le build da mischia e da weaving di livello 60 con Lone Wolf e Strider Kick, la rotazione, il mana con Resourcefulness e le razze."
 short: "Survival Hunter"
-updated: 2026-12-08
+updated: 2026-12-14
 lang: it
 manual: true
 faq:
@@ -205,7 +205,7 @@ Per un’incursione al livello 60:
 Al livello 60 l’ordine è: colpo, probabilità di critico, celerità, Agilità, Intelletto, Forza, potere d’attacco, Spirito, Tempra. Cosa fa ogni statistica:
 
 - **Agility**: 2 di potere d'attacco a distanza e 1 in mischia per punto, e critico, circa l'1% ogni 53 di Agility al livello 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> aggiunge il 10%.
-- **Hit**: contro un boss di livello 63 ti serve il 9% con 300 di abilità con l'arma, o il 6% con 305. Vale per gli attacchi a distanza e le armi da mischia a due mani. Surefooted dà già il 3%.
+- **Hit**: con l'8% non manchi più un boss di livello 63, né con le abilità, né con i tiri automatici a distanza, né con un'arma da mischia a due mani. Surefooted dà già il 3%.
 - **La probabilità di critico**, che tiene attivo Resourcefulness.
 - **Il potere d'attacco**, che l'Agility di solito batte punto per punto.
 - **La celerità**, che cambia il tempismo del melee weaving. Il suo vero valore si vedrà al livello 60.

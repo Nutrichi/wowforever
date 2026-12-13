@@ -36213,6 +36213,18 @@
       "id": 272560,
       "icon": null,
       "quality": null
+    },
+    "Taldramir, the Whispering Wood": {
+      "kind": "item",
+      "id": 266153,
+      "icon": "7957679",
+      "quality": 5
+    },
+    "Bough of the World Tree": {
+      "kind": "item",
+      "id": 266152,
+      "icon": "7957679",
+      "quality": 4
     }
   }
 }

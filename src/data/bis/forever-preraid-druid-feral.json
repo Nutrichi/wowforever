@@ -5,7 +5,7 @@
  "spec": "feral",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -17,12 +17,8 @@
      "source": "End of Tier 0.5 Questchain"
     },
     {
-     "name": "Outlaw's Collar",
-     "source": "[skill=165]: Pattern: Outlaw's Collar"
-    },
-    {
-     "name": "Eye of Rend",
-     "source": "Upper Blackrock Spire: Warchief Rend Blackhand"
+     "name": "Ghostshroud",
+     "source": "Blackrock Depths: Chest of The Seven"
     }
    ]
   },
@@ -85,12 +81,12 @@
      "source": "[skill=165]: Pattern: Timbermaw Tunic"
     },
     {
-     "name": "Dawn Armor",
-     "source": "[skill=165]: Pattern: Dawn Armor"
-    },
-    {
      "name": "Feralheart Tunic",
      "source": "End of Tier 0.5 Questchain"
+    },
+    {
+     "name": "Defias Enforcer's Chest",
+     "source": "Zone Drop (Alcaz Prison)"
     }
    ]
   },
@@ -117,10 +113,6 @@
     {
      "name": "Theramore Gloves",
      "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), [money=117509]"
-    },
-    {
-     "name": "Timbermaw Brawlers",
-     "source": "Crafted"
     },
     {
      "name": "Panic Hands",
@@ -187,12 +179,12 @@
      "source": "Stormpike Guard (Alliance) (Exalted), [money=807500] Frostwolf Clan (Horde) (Exalted), [money=807500]"
     },
     {
-     "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
-    },
-    {
      "name": "Magma Forged Band",
      "source": "Secret Safe (Blackrock Depths)"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "Random World drop"
     }
    ]
   },
@@ -204,12 +196,12 @@
      "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
     },
     {
-     "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
-    },
-    {
      "name": "Magma Forged Band",
      "source": "Secret Safe (Blackrock Depths)"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "Random World drop"
     }
    ]
   },
@@ -221,12 +213,12 @@
      "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
-     "name": "Flamebreak Talisman",
-     "source": "Unbound Spirit (Blackmaw Hold)"
+     "name": "Adaptive Combat Assistant",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+     "name": "Bolt's Charged Eyeball",
+     "source": "Bolt (The Shaper's Terrace)"
     }
    ]
   },
@@ -238,12 +230,12 @@
      "source": "Blackmaw Behemoth (Blackmaw Hold)"
     },
     {
-     "name": "Flamebreak Talisman",
-     "source": "Unbound Spirit (Blackmaw Hold)"
+     "name": "Adaptive Combat Assistant",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+     "name": "Bolt's Charged Eyeball",
+     "source": "Bolt (The Shaper's Terrace)"
     }
    ]
   },
@@ -255,12 +247,12 @@
      "source": "Stormpike Guard (Alliance) (Exalted), [money=1672487] Frostwolf Clan (Horde) (Exalted), [money=1672487]"
     },
     {
-     "name": "Legionite Glaive",
-     "source": "Crafted"
-    },
-    {
      "name": "Ice Barbed Spear",
      "source": "Quest (Alterac Valley)"
+    },
+    {
+     "name": "Bonecrusher",
+     "source": "Reward from the quest The Treasure of the Shen'dralar"
     }
    ]
   },
@@ -291,12 +283,8 @@
      "source": "End of Tier 0.5 Questchain"
     },
     {
-     "name": "Outlaw's Collar",
-     "source": "[skill=165]: Pattern: Outlaw's Collar"
-    },
-    {
-     "name": "Eye of Rend",
-     "source": "Upper Blackrock Spire: Warchief Rend Blackhand"
+     "name": "Ghostshroud",
+     "source": "Blackrock Depths: Chest of The Seven"
     }
    ]
   },
@@ -359,12 +347,12 @@
      "source": "[skill=165]: Pattern: Timbermaw Tunic"
     },
     {
-     "name": "Dawn Armor",
-     "source": "[skill=165]: Pattern: Dawn Armor"
-    },
-    {
      "name": "Feralheart Tunic",
      "source": "End of Tier 0.5 Questchain"
+    },
+    {
+     "name": "Defias Enforcer's Chest",
+     "source": "Zone Drop (Alcaz Prison)"
     }
    ]
   },
@@ -391,10 +379,6 @@
     {
      "name": "Theramore Gloves",
      "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), [money=117509]"
-    },
-    {
-     "name": "Timbermaw Brawlers",
-     "source": "Crafted"
     },
     {
      "name": "Panic Hands",
@@ -461,12 +445,12 @@
      "source": "Stormpike Guard (Alliance) (Exalted), [money=807500] Frostwolf Clan (Horde) (Exalted), [money=807500]"
     },
     {
-     "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
-    },
-    {
      "name": "Magma Forged Band",
      "source": "Secret Safe (Blackrock Depths)"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "Random World drop"
     }
    ]
   },
@@ -478,12 +462,12 @@
      "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
     },
     {
-     "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), [money=67500] / Kelm Hargunth (The Barrens), Warsong Outriders (Honored), [money=78947]"
-    },
-    {
      "name": "Magma Forged Band",
      "source": "Secret Safe (Blackrock Depths)"
+    },
+    {
+     "name": "Myrmidon's Signet",
+     "source": "Random World drop"
     }
    ]
   },
@@ -495,12 +479,12 @@
      "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
-     "name": "Flamebreak Talisman",
-     "source": "Unbound Spirit (Blackmaw Hold)"
+     "name": "Adaptive Combat Assistant",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+     "name": "Bolt's Charged Eyeball",
+     "source": "Bolt (The Shaper's Terrace)"
     }
    ]
   },
@@ -512,12 +496,12 @@
      "source": "Blackmaw Behemoth (Blackmaw Hold)"
     },
     {
-     "name": "Flamebreak Talisman",
-     "source": "Unbound Spirit (Blackmaw Hold)"
+     "name": "Adaptive Combat Assistant",
+     "source": "Pix Xizzix (Stranglethorn Vale)"
     },
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+     "name": "Bolt's Charged Eyeball",
+     "source": "Bolt (The Shaper's Terrace)"
     }
    ]
   },
@@ -529,12 +513,12 @@
      "source": "Stormpike Guard (Alliance) (Exalted), [money=1672487] Frostwolf Clan (Horde) (Exalted), [money=1672487]"
     },
     {
-     "name": "Legionite Glaive",
-     "source": "Crafted"
-    },
-    {
      "name": "Ice Barbed Spear",
      "source": "Quest (Alterac Valley)"
+    },
+    {
+     "name": "Bonecrusher",
+     "source": "Reward from the quest The Treasure of the Shen'dralar"
     }
    ]
   },

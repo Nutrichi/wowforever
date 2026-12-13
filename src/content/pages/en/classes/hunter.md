@@ -3,7 +3,7 @@ title: "Hunter in WoW Forever"
 metaTitle: "WoW Forever Hunter: specs, talents, rotation, stats, BiS and leveling"
 description: "Everything about the Hunter in WoW Forever on one page: Beast Mastery, Marksmanship and Survival, talents, rotation, stat priority, BiS lists, leveling, pets, races and tips."
 short: "Hunter"
-updated: 2026-11-18
+updated: 2026-12-14
 lang: en
 toc: true
 faq:
@@ -60,7 +60,7 @@ The [talent calculator](/talents/hunter/) has the Hunter trees of WoW Forever. E
 
 | Spec | Stats, most important first |
 |---|---|
-| **All specs** | Hit to the cap (9% against a level 63 boss with 300 weapon skill), Agility, critical strike chance, attack power, haste, Intellect |
+| **All specs** | Hit to the cap (8% against a level 63 boss), Agility, critical strike chance, attack power, haste, Intellect |
 
 Agility gives 2 ranged attack power per point and critical strike chance. Beast Mastery's pet gets your critical strike chance too. Each spec guide explains the details.
 

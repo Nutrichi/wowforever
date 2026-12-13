@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Beast Mastery Hunter : build niveau 60 et rotation"
 description: "Le Beast Mastery Hunter dans WoW Forever : le build 31/20/0 pour le niveau 60, Summon Hawk et Bestial Wrath, la rotation mono-cible et multi-cibles, les familiers, le mana, les stats et les races."
 short: "Beast Mastery Hunter"
-updated: 2026-12-07
+updated: 2026-12-14
 lang: fr
 manual: true
 faq:
@@ -151,7 +151,7 @@ Votre familier fait une grande partie de vos dégâts, gardez-le en vie et sur l
 Au niveau 60, l’ordre est : toucher jusqu’à 8 %, critique, hâte, Agilité, Intelligence, puissance d’attaque, Esprit, Endurance. Ce que fait chaque stat :
 
 - **L'Agilité** : 2 de puissance d'attaque à distance par point et du critique, environ 1 % pour 53 d'Agilité au niveau 60. Votre familier reçoit 100 % de votre critique et 10 % de votre puissance d'attaque.
-- **Le toucher** : contre un boss de niveau 63, il faut 9 % avec 300 en compétence d'arme, ou 6 % avec 305.
+- **Le toucher** : contre un boss de niveau 63, 8 % suffisent : vos techniques et vos tirs automatiques à distance ne ratent plus.
 - **Les chances de coup critique**, qui comptent aussi pour votre familier.
 - **La puissance d'attaque**, que l'Agilité bat en général point par point.
 - **La hâte**, pour que vos techniques reviennent plus vite.

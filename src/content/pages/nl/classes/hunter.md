@@ -3,7 +3,7 @@ title: "Hunter in WoW Forever"
 metaTitle: "WoW Forever Hunter: specs, talenten, rotatie, stats, BiS en levelen"
 description: "Alles over de Hunter in WoW Forever op één pagina: Beast Mastery, Marksmanship en Survival, talenten, rotatie, stats, BiS-lijsten, levelen, pets, rassen en tips."
 short: "Hunter"
-updated: 2026-11-18
+updated: 2026-12-14
 lang: nl
 manual: true
 toc: true
@@ -61,7 +61,7 @@ De [talentcalculator](/nl/talents/hunter/) heeft de Hunter-bomen van WoW Forever
 
 | Spec | Stats, belangrijkste eerst |
 |---|---|
-| **Alle specs** | Hit tot de cap (9% tegen een baas van level 63 met 300 weapon skill), Agility, critical strike-kans, attack power, haste, Intellect |
+| **Alle specs** | Hit tot de cap (8% tegen een baas van level 63), Agility, critical strike-kans, attack power, haste, Intellect |
 
 Agility geeft 2 ranged attack power per punt en critical strike-kans. De pet van Beast Mastery krijgt ook jouw critical strike-kans. Elke specgids legt de details uit.
 

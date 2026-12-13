@@ -285,16 +285,16 @@
    "slot": "Two-Hand",
    "items": [
     {
+     "name": "Taldramir, the Whispering Wood",
+     "source": "Legendary Questline (Hyjal Summit)"
+    },
+    {
      "name": "Gallowsbough",
      "source": "Khalith the Dreadspinner (The Barrow Deeps)"
     },
     {
-     "name": "Glowing Brightwood Staff",
-     "source": "World drop"
-    },
-    {
-     "name": "Hammer of the Grand Crusader",
-     "source": "Grand Crusader Dathrohan (Stratholme Live)"
+     "name": "Bough of the World Tree",
+     "source": "Legendary Questline (Hyjal Summit)"
     }
    ]
   },

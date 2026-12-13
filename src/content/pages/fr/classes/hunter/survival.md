@@ -3,7 +3,7 @@ title: "Survival Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Survival Hunter : build niveau 60 et melee weaving"
 description: "Le Survival Hunter dans WoW Forever : les builds mêlée et weaving niveau 60 avec Lone Wolf et Strider Kick, la rotation, le mana avec Resourcefulness et les races."
 short: "Survival Hunter"
-updated: 2026-12-08
+updated: 2026-12-14
 lang: fr
 manual: true
 faq:
@@ -205,7 +205,7 @@ Pour un raid au niveau 60 :
 Au niveau 60, l’ordre est : toucher, critique, hâte, Agilité, Intelligence, Force, puissance d’attaque, Esprit, Endurance. Ce que fait chaque stat :
 
 - **Agility** : 2 de puissance d'attaque à distance et 1 en mêlée par point, et du critique, environ 1 % pour 53 d'Agility au niveau 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> y ajoute 10 %.
-- **Hit** : contre un boss de niveau 63, il vous faut 9 % avec 300 en compétence d'arme, ou 6 % avec 305. Cela vaut pour les attaques à distance et les armes de mêlée à deux mains. Surefooted donne déjà 3 %.
+- **Hit** : avec 8 %, vous ne ratez plus un boss de niveau 63, ni avec vos techniques, ni avec vos tirs automatiques à distance, ni avec une arme de mêlée à deux mains. Surefooted donne déjà 3 %.
 - **Les chances de critique**, qui entretiennent Resourcefulness.
 - **La puissance d'attaque**, que l'Agility bat le plus souvent point pour point.
 - **La hâte**, qui change le timing du melee weaving. Sa vraie valeur se verra au niveau 60.

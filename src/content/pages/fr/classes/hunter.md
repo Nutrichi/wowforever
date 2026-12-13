@@ -3,7 +3,7 @@ title: "Hunter dans WoW Forever"
 metaTitle: "WoW Forever Hunter : spés, talents, rotation, stats, BiS et leveling"
 description: "Tout sur le Hunter de WoW Forever sur une page : Beast Mastery, Marksmanship et Survival, talents, rotation, stats, listes BiS, leveling, familiers, races et astuces."
 short: "Hunter"
-updated: 2026-11-18
+updated: 2026-12-14
 lang: fr
 manual: true
 toc: true
@@ -61,7 +61,7 @@ Le [calculateur de talents](/fr/talents/hunter/) contient les arbres du Hunter d
 
 | Spé | Stats, de la plus importante à la moins importante |
 |---|---|
-| **Toutes les spés** | Toucher jusqu’au cap (9 % contre un boss de niveau 63 avec 300 en compétence d’arme), Agility, chance de coup critique, puissance d’attaque, hâte, Intellect |
+| **Toutes les spés** | Toucher jusqu’au cap (8 % contre un boss de niveau 63), Agility, chance de coup critique, puissance d’attaque, hâte, Intellect |
 
 Agility donne 2 points de puissance d’attaque à distance par point et de la chance de coup critique. Le familier de Beast Mastery profite aussi de votre chance de coup critique. Chaque guide de spé détaille le reste.
 

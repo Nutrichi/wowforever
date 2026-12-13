@@ -3,7 +3,7 @@ title: "Marksmanship Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Marksmanship Hunter: build de nivel 60 y rotación"
 description: "El Marksmanship Hunter en WoW Forever: la build 5/46/0 para el nivel 60 con Lone Wolf y Sniper Shot, la rotación, el maná con Rapid Recuperation, los stats y las razas."
 short: "Marksmanship Hunter"
-updated: 2026-12-07
+updated: 2026-12-14
 lang: es
 manual: true
 faq:
@@ -151,7 +151,7 @@ Lone Wolf te pide jugar sin mascota. En bandas y mazmorras es el máximo daño. 
 A nivel 60 el orden es: golpe hasta el 8 %, probabilidad de crítico, celeridad, Agilidad, Intelecto, poder de ataque, Espíritu, Aguante. Lo que hace cada stat:
 
 - **Agilidad**: 2 de poder de ataque a distancia por punto y crítico, más o menos un 1% por cada 53 de Agilidad en el nivel 60.
-- **Índice de golpe**: contra un jefe de nivel 63 necesitas un 9% con 300 de habilidad con armas, o un 6% con 305.
+- **Índice de golpe**: contra un jefe de nivel 63 basta un 8%: tus habilidades y tus disparos automáticos a distancia ya no fallan.
 - **Probabilidad de crítico**, que funciona con Mortal Shots.
 - **Poder de ataque**, que la Agilidad suele superar punto por punto.
 - **Celeridad**, para que tus habilidades vuelvan antes.
