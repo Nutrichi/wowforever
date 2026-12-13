@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18470,
+      "id": 18467,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -36189,6 +36189,30 @@
       "id": 280205,
       "icon": "inv_misc_cape_03",
       "quality": 4
+    },
+    "Demonheart Spaulders": {
+      "kind": "item",
+      "id": 280882,
+      "icon": "inv_shoulder_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Demonheart Gloves": {
+      "kind": "item",
+      "id": 280888,
+      "icon": "inv_glove_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Eventide Blade": {
+      "kind": "item",
+      "id": 278221,
+      "icon": "inv_sword_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier Warlord's Felweave Robe": {
+      "kind": "item",
+      "id": 272560,
+      "icon": null,
+      "quality": null
     }
   }
 }
