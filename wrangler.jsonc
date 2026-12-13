@@ -1,0 +1,16 @@
+// Cloudflare Workers, alleen static assets (docs/cloudflare/LEESMIJ.md, stap C, 13 december 2026).
+// Geen "main": er draait geen Worker-code, dus elk verzoek is een gratis static asset-verzoek.
+// Niets aanzetten dat per verzoek code laat draaien (run_worker_first) of extra kost.
+{
+  "name": "wowforever",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    // Zoals GitHub Pages: /pad/ geeft pad/index.html, en een onbekend adres de eigen 404.html.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": false }
+}

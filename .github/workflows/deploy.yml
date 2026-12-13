@@ -86,6 +86,13 @@ jobs:
           MEDIA_URL: https://media.wowforever.be
           MEDIA_OUT: media-out
 
+      # Te grote bestanden voor Cloudflare Workers (boven 24 MiB, nu alleen
+      # druid.pdf) gaan ook naar media.wowforever.be (13 december 2026).
+      - name: Grote bestanden ook naar media-out
+        run: scripts/big-files.sh media
+        env:
+          MEDIA_OUT: media-out
+
       - name: Beelden naar media.wowforever.be
         run: scripts/push-media.sh
         env:
@@ -205,3 +212,47 @@ jobs:
 
           echo "::warning title=Melding niet verstuurd::notify gaf $status. $antwoord"
           exit 0
+
+  # Cloudflare Workers (docs/cloudflare/LEESMIJ.md, stap C, 13 december 2026):
+  # dezelfde build als static assets naar wowforever.<account>.workers.dev, naast
+  # GitHub Pages. Alleen bestanden, geen Worker-code (wrangler.jsonc), dus geen
+  # betaalde verzoeken. Zonder CLOUDFLARE_API_TOKEN slaat de job zichzelf over.
+  # Mislukt de upload, dan blijft de run groen met een waarschuwing: Pages is
+  # tot stap D de echte site.
+  workers:
+    needs: build
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: De build van Pages ophalen
+        uses: actions/download-artifact@v5
+        with:
+          name: github-pages
+          path: artifact
+
+      - name: Naar Cloudflare Workers
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+          WRANGLER_HIDE_BANNER: 'true'
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Geen CLOUDFLARE_API_TOKEN ingesteld; deze job doet niets."
+            exit 0
+          fi
+          mkdir dist && tar -xf artifact/artifact.tar -C dist
+          echo "$(find dist -type f | wc -l) bestanden"
+          scripts/big-files.sh workers
+          if npx --yes wrangler@4 deploy > /tmp/wrangler.txt 2>&1; then
+            tail -20 /tmp/wrangler.txt
+          else
+            tail -40 /tmp/wrangler.txt
+            echo "::warning title=Workers niet gelukt::$(tail -3 /tmp/wrangler.txt | tr '\n' ' ')"
+          fi
