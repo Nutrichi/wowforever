@@ -193,7 +193,7 @@ The first legendary of Forever is a staff for healers, and it is tied to Hyjal S
 
 ## Loot
 
-Blizzard improves most raid drops on Monday 14 December. Items from the first half of each raid get more useful stats, those from the second half also a modest item level increase. Keep your raid drops until then: one you skip now may be worth it after the hotfix.
+Since 14 December most raid drops are stronger. Items from the first bosses got more useful stats, the rest also a higher item level: 68, 70 or 72 instead of 65. Every change is in [our post](/news/over-350-raid-items-got-stronger/).
 
 | Boss | Loot found so far |
 |---|---|

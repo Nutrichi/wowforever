@@ -194,7 +194,7 @@ Le premier légendaire de Forever est un bâton pour les soigneurs, lié à Hyja
 
 ## Butin
 
-Blizzard améliore la plupart des butins de raid le lundi 14 décembre. Les objets de la première moitié de chaque raid gagnent des caractéristiques plus utiles, ceux de la seconde moitié aussi une hausse modeste du niveau d'objet. Gardez vos butins de raid d'ici là : celui que vous laissez maintenant peut valoir le coup après le hotfix.
+Depuis le 14 décembre, la plupart des butins de raid sont plus forts. Les objets des premiers boss ont reçu des caractéristiques plus utiles, les autres aussi un niveau d’objet plus élevé : 68, 70 ou 72 au lieu de 65. Tous les changements sont dans [notre article](/fr/news/over-350-raid-items-got-stronger/).
 
 | Boss | Butin trouvé |
 |---|---|

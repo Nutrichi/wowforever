@@ -39,6 +39,16 @@ function cardImage(key: string, ancestors: boolean): string | undefined {
   return undefined;
 }
 
+/**
+ * Het eerste beeld uit src/assets/posts in een Markdown-tekst, voor pagina's
+ * buiten de collectie `pages`, zoals een factie onder /reputations/
+ * (14 december 2026: daar ontbraken image en datePublished in de JSON-LD).
+ */
+export function bodyImage(body: string | undefined): ImageMetadata | undefined {
+  const inline = (body ?? '').match(/assets\/posts\/([^)\s"']+\.(?:jpe?g|png|webp))/i);
+  return inline ? fileOf(inline[1]) : undefined;
+}
+
 export function pageImage(page: SitePage): ImageMetadata | undefined {
   // De hub zelf neemt het beeld van zijn eerste kaart.
   if (page.key === 'guides') {

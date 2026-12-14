@@ -194,7 +194,7 @@ Das erste Legendary von Forever ist ein Stab für Heiler und gehört zu Hyjal Su
 
 ## Beute
 
-Blizzard verbessert am Montag, 14. Dezember, die meisten Raid-Drops. Items aus der ersten Hälfte jedes Raids bekommen nützlichere Werte, die aus der zweiten Hälfte auch ein etwas höheres Itemlevel. Behalte deine Raid-Drops bis dahin: Was du jetzt liegen lässt, kann sich nach dem Hotfix lohnen.
+Seit dem 14. Dezember sind die meisten Raid-Drops stärker. Items der ersten Bosse bekamen nützlichere Werte, der Rest auch ein höheres Itemlevel: 68, 70 oder 72 statt 65. Alle Änderungen stehen in [unserem Beitrag](/de/news/over-350-raid-items-got-stronger/).
 
 | Boss | Gefundene Beute |
 |---|---|

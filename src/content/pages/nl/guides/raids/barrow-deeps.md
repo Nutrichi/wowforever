@@ -162,7 +162,7 @@ De quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/fore
 
 ## Loot
 
-Blizzard verbetert maandag 14 december de meeste raiddrops. Items uit de eerste helft van elke raid krijgen nuttigere stats, die uit de tweede helft ook een bescheiden hoger item level. Hou je raiddrops tot dan bij: wat je nu laat liggen, kan na de hotfix de moeite waard zijn.
+Sinds 14 december zijn de meeste raiddrops sterker. Items van de eerste bazen kregen nuttigere stats, de rest ook een hoger item level: 68, 70 of 72 in plaats van 65. Alle wijzigingen staan in [ons bericht](/nl/news/over-350-raid-items-got-stronger/).
 
 | Baas | Gevonden buit | Scherf |
 |---|---|---|

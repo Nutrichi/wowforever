@@ -162,7 +162,7 @@ La quartiermastra è <a class="wf-wh wf-plain" href="https://www.wowhead.com/for
 
 ## Bottino
 
-Blizzard migliora la maggior parte del bottino delle incursioni lunedì 14 dicembre. Gli oggetti della prima metà di ogni incursione ricevono statistiche più utili, quelli della seconda metà anche un modesto aumento del livello oggetto. Tieni il bottino delle incursioni fino ad allora: quello che scarti adesso può valere la pena dopo l'hotfix.
+Dal 14 dicembre la maggior parte del bottino delle incursioni è più forte. Gli oggetti dei primi boss hanno ricevuto statistiche più utili, il resto anche un livello oggetto più alto: 68, 70 o 72 invece di 65. Tutte le modifiche sono nel [nostro articolo](/it/news/over-350-raid-items-got-stronger/).
 
 | Boss | Bottino trovato | Frammento |
 |---|---|---|

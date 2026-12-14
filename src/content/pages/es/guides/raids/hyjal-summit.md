@@ -194,7 +194,7 @@ El primer legendario de Forever es un bastón para sanadores, ligado a Hyjal Sum
 
 ## Botín
 
-Blizzard mejora la mayoría del botín de banda el lunes 14 de diciembre. Los objetos de la primera mitad de cada banda reciben estadísticas más útiles, los de la segunda mitad también una subida modesta de nivel de objeto. Guarda tu botín de banda hasta entonces: lo que descartas ahora puede valer la pena tras la corrección.
+Desde el 14 de diciembre la mayoría del botín de banda es más fuerte. Los objetos de los primeros jefes recibieron estadísticas más útiles, el resto también un nivel de objeto más alto: 68, 70 o 72 en lugar de 65. Todos los cambios están en [nuestra noticia](/es/news/over-350-raid-items-got-stronger/).
 
 | Jefe | Botín encontrado |
 |---|---|
