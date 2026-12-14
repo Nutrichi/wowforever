@@ -2,7 +2,7 @@
 title: "The Watchers reputation guide"
 description: "The Watchers in WoW Forever: the jailers of the Barrow Deeps, how trash and the Owl Statuette raise your reputation, the rings at every standing and the Brooch of the Wardens."
 lang: en
-updated: 2026-12-10
+updated: 2026-12-14
 faction: "The Watchers"
 zone: "Barrow Deeps, Winterspring"
 side: both
@@ -12,6 +12,8 @@ cap: exalted
 method: "Trash in the Barrow Deeps up to Friendly, plus the Unsullied Owl Statuette from the raid."
 rewards: "Four kinds of ring at every standing, a gem that upgrades them, and the Gray Warden Saber Mount at Exalted."
 sources:
+  - name: "Wowhead, Barrow Deeps overview"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Wowhead, the reputation guide"
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, the faction"
@@ -27,7 +29,7 @@ The Watchers are the night elf jailers and marshals who guard the Barrow Deeps, 
 - Trash in the Barrow Deeps gives 5 to 40 reputation per kill, up to **Friendly**. After that it gives nothing.
 - The <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a> drops in the raid and gives 1,500 reputation when you hand it in.
 - The quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, outside the Winterspring entrance at `/way 52.8 40.4`.
-- The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> opens Vord'anaar Prison, the part of the raid with the last three bosses. Each of the first five bosses drops a fragment, and you forge it with enough reputation. How much, is not known yet.
+- The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> opens Vord'anaar Prison, the part of the raid with the last three bosses. Each of the first five bosses drops a fragment, and you forge it at Honored. The <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> from the fragments starts <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a> at <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring, and you probably also need the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> from the quartermaster.
 
 ## Where to find them
 
@@ -79,4 +81,4 @@ The stats grow with every standing. <a class="wf-wh wf-q3" href="https://www.wow
 
 ## Not known yet
 
-How much reputation the Brooch of the Wardens needs, where you forge it, and whether the bosses give reputation, is not known yet. This guide grows as players find out.
+Each of the first five bosses gives 700 reputation, and the brooch needs Honored. Whether the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> is really part of the brooch, is not confirmed yet. This guide grows as players find out.

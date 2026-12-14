@@ -3,7 +3,7 @@ title: "The Watchers: reputatiegids"
 description: "The Watchers in WoW Forever: de cipiers van de Barrow Deeps, hoe trash en de Owl Statuette je reputatie verhogen, de ringen per stand en de Brooch of the Wardens."
 lang: nl
 manual: true
-updated: 2026-12-10
+updated: 2026-12-14
 faction: "The Watchers"
 zone: "Barrow Deeps, Winterspring"
 side: both
@@ -13,6 +13,8 @@ cap: exalted
 method: "Trash in de Barrow Deeps tot Friendly, plus het Unsullied Owl Statuette uit de raid."
 rewards: "Vier soorten ring bij elke stand, een edelsteen die ze opwaardeert, en de Gray Warden Saber Mount op Exalted."
 sources:
+  - name: "Wowhead, Barrow Deeps overview"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Wowhead, de reputatiegids"
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, de factie"
@@ -28,7 +30,7 @@ The Watchers zijn de cipiers en marshals van de night elves die de Barrow Deeps 
 - Trash in de Barrow Deeps geeft 5 tot 40 reputatie per kill, tot **Friendly**. Daarna geeft het niets meer.
 - Het <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a> valt in de raid en geeft 1.500 reputatie als je het inlevert.
 - De quartermaster is <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, bij de ingang in Winterspring op `/way 52.8 40.4`.
-- De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> opent Vord'anaar Prison, het deel van de raid met de laatste drie bazen. Elk van de eerste vijf bazen laat een fragment vallen, en je smeedt ze met genoeg reputatie. Hoeveel, is nog niet bekend.
+- De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> opent Vord'anaar Prison, het deel van de raid met de laatste drie bazen. Elk van de eerste vijf bazen laat een fragment vallen, en je smeedt ze op Honored. De <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> uit de fragmenten start <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a> bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring, en wellicht heb je ook de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> van de quartermaster nodig.
 
 ## Waar je ze vindt
 
@@ -80,4 +82,4 @@ De stats groeien bij elke stand. <a class="wf-wh wf-q3" href="https://www.wowhea
 
 ## Nog niet bekend
 
-Hoeveel reputatie de Brooch of the Wardens vraagt, waar je hem smeedt en of de bazen reputatie geven, is nog niet bekend. Deze gids groeit mee met wat spelers vinden.
+Elk van de eerste vijf bazen geeft 700 reputatie, en de broche vraagt Honored. Of de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> echt bij de broche hoort, is nog niet bevestigd. Deze gids groeit mee met wat spelers vinden.

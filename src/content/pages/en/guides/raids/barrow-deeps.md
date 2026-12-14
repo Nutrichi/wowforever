@@ -3,18 +3,20 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-13
+updated: 2026-12-14
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
     a: "10 players at level 60. It is the first raid for 10 in WoW Forever and has eight bosses."
   - q: "Why can you only fight five bosses in the Barrow Deeps?"
-    a: "The last three bosses sit behind a locked door. The first five drop fragments of the Brooch of the Wardens, and only players with enough reputation with The Watchers can forge it. The developers expect the door to stay shut for more than a week."
+    a: "The last three bosses sit behind a locked door. The first five drop fragments of the Brooch of the Wardens, and only players at Honored with The Watchers can forge it. The developers expect the door to stay shut for more than a week."
   - q: "Does the Barrow Deeps need an attunement?"
     a: "No. Only the door inside the raid needs reputation with The Watchers."
   - q: "How often does the Barrow Deeps reset?"
     a: "Once a week, like every raid in Forever. In Classic the small raids reset every three days."
 sources:
+  - name: "Wowhead, Barrow Deeps loot"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, the raids of 9 December"
@@ -75,7 +77,7 @@ The portal in Blackmaw Hold leads into root tunnels in the south, where Elder Ta
 | **Locked door** | Opens with the Brooch of the Wardens |
 | **Behind the door** | Ravus and Darlissa, Del'lynar Songwood, Sonya Darkhallow |
 
-From Winterspring most groups start with Chillhowl and end the open part with the Well of Sorrow, the hardest of the five. Each of the first five bosses drops a fragment of the Brooch of the Wardens. Only players with enough reputation with The Watchers can forge it. The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> grants access to Vord'anaar Prison, the part with the last three bosses. How much reputation it needs, and where you forge it, is not known yet.
+From Winterspring most groups start with Chillhowl and end the open part with the Well of Sorrow, the hardest of the five. Each of the first five bosses drops a fragment of the Brooch of the Wardens. Only players with enough reputation with The Watchers can forge it. The <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> grants access to Vord'anaar Prison, the part with the last three bosses. It takes Honored with The Watchers. You probably also need the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a>, a quest item that requires Honored and that the quartermaster sells.
 
 Lead encounter designer Michael Nuthals expects the door to stay shut for "probably more than a week", he said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder added that players can speed it up, without saying how. Behind the door the fights get harder.
 
@@ -145,7 +147,7 @@ One tank, with the second tank playing damage; two healers. It plays a lot like 
 
 ## Reputation with The Watchers
 
-Trash in the raid gives 5 to 40 reputation per kill, up to Friendly; after that it gives nothing. Clear it before the bosses to reach Friendly in your first runs. The <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, an owl figurine found in the raid, gives 1,500 when you hand it in. More in [our post](/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+Trash in the raid gives 5 to 40 reputation per kill, up to Friendly; after that it gives nothing. Clear it before the bosses to reach Friendly in your first runs. The <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, an owl figurine found in the raid, gives 1,500 when you hand it in. More in [our post](/news/barrow-deeps-trash-gives-reputation-to-friendly/). Each of the first five bosses gives 700 reputation.
 
 | Standing | Needed | Total from Neutral |
 |---|---|---|
@@ -171,7 +173,7 @@ Blizzard improves most raid drops on Monday 14 December. Items from the first ha
 | **Ravus and Darlissa** | not known yet | |
 | **Del'lynar Songwood** | not known yet | |
 | **Sonya Darkhallow** | not known yet | |
-| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a> | |
+| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18291"><img class="wf-wh__icon" src="/wh/inv_scroll_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Schematic: Force Reactive Disk</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278991"><img class="wf-wh__icon" src="/wh/inv_hammer_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ancient Verdict</a> | |
 
 Most loot is item level 65. Every boss also has one very rare drop of item level 75, such as the plate healer boots <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; all of them are in [our list of the rare raid drops](/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> and <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> double their bonus in snowy areas, and <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> is back with its old set. More in [our post about the loot](/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 

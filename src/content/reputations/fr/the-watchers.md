@@ -3,7 +3,7 @@ title: "The Watchers : guide de réputation"
 description: "The Watchers dans WoW Forever : les geôliers des Barrow Deeps, comment les trash et l'Owl Statuette font monter la réputation, les anneaux à chaque rang et la Brooch of the Wardens."
 lang: fr
 manual: true
-updated: 2026-12-10
+updated: 2026-12-14
 faction: "The Watchers"
 zone: "Barrow Deeps, Winterspring"
 side: both
@@ -13,6 +13,8 @@ cap: exalted
 method: "Les trash des Barrow Deeps jusqu'à Friendly, plus l'Unsullied Owl Statuette du raid."
 rewards: "Quatre sortes d'anneau à chaque rang, une gemme qui les améliore, et la Gray Warden Saber Mount à Exalted."
 sources:
+  - name: "Wowhead, Barrow Deeps overview"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Wowhead, le guide de réputation"
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, la faction"
@@ -28,7 +30,7 @@ The Watchers sont les geôliers et marshals elfes de la nuit qui gardent les Bar
 - Les trash des Barrow Deeps donnent 5 à 40 de réputation par mort, jusqu'à **Friendly**. Ensuite, plus rien.
 - La <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a> tombe dans le raid et donne 1 500 de réputation quand on la rend.
 - L'intendante est <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, devant l'entrée de Winterspring, en `/way 52.8 40.4`.
-- La <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> ouvre Vord'anaar Prison, la partie du raid avec les trois derniers boss. Chacun des cinq premiers boss donne un fragment, et on la forge avec assez de réputation. Combien, on ne le sait pas encore.
+- La <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> ouvre Vord'anaar Prison, la partie du raid avec les trois derniers boss. Chacun des cinq premiers boss donne un fragment, et on la forge à Honored. La <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> tirée des fragments lance <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a> auprès de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> à Winterspring, et il faut probablement aussi le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> de l’intendante.
 
 ## Où les trouver
 
@@ -80,4 +82,4 @@ Les stats augmentent à chaque rang. <a class="wf-wh wf-q3" href="https://www.wo
 
 ## Pas encore connu
 
-Combien de réputation demande la Brooch of the Wardens, où on la forge et si les boss donnent de la réputation, on ne le sait pas encore. Ce guide s'enrichit à mesure que les joueurs trouvent.
+Chacun des cinq premiers boss donne 700 de réputation, et la broche demande Honored. Si le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> sert vraiment à la broche, ce n’est pas encore confirmé. Ce guide s'enrichit à mesure que les joueurs trouvent.

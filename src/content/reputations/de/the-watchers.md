@@ -3,7 +3,7 @@ title: "The Watchers: Ruf-Guide"
 description: "The Watchers in WoW Forever: die Kerkermeister der Barrow Deeps, wie Trash und die Owl Statuette deinen Ruf steigern, die Ringe auf jeder Stufe und die Brooch of the Wardens."
 lang: de
 manual: true
-updated: 2026-12-10
+updated: 2026-12-14
 faction: "The Watchers"
 zone: "Barrow Deeps, Winterspring"
 side: both
@@ -13,6 +13,8 @@ cap: exalted
 method: "Trash in den Barrow Deeps bis Friendly, dazu die Unsullied Owl Statuette aus dem Raid."
 rewards: "Vier Arten von Ringen auf jeder Stufe, ein Edelstein, der sie aufwertet, und die Gray Warden Saber Mount bei Exalted."
 sources:
+  - name: "Wowhead, Barrow Deeps overview"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
   - name: "Wowhead, der Ruf-Guide"
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, die Fraktion"
@@ -28,7 +30,7 @@ The Watchers sind die Kerkermeister und Marshals der Nachtelfen, die die Barrow 
 - Trash in den Barrow Deeps gibt 5 bis 40 Ruf pro Kill, bis **Friendly**. Danach gibt er nichts mehr.
 - Die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a> droppt im Raid und gibt 1.500 Ruf, wenn du sie abgibst.
 - Die Rüstmeisterin ist <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, am Eingang in Winterspring bei `/way 52.8 40.4`.
-- Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> öffnet Vord'anaar Prison, den Teil des Raids mit den letzten drei Bossen. Jeder der ersten fünf Bosse droppt ein Fragment, und du schmiedest sie mit genug Ruf. Wie viel, ist noch nicht bekannt.
+- Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> öffnet Vord'anaar Prison, den Teil des Raids mit den letzten drei Bossen. Jeder der ersten fünf Bosse droppt ein Fragment, und du schmiedest sie ab Honored. Der <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> aus den Fragmenten startet <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a> bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring, und wahrscheinlich brauchst du auch das <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> von der Rüstmeisterin.
 
 ## Wo du sie findest
 
@@ -80,4 +82,4 @@ Die Stats wachsen mit jeder Stufe. <a class="wf-wh wf-q3" href="https://www.wowh
 
 ## Noch nicht bekannt
 
-Wie viel Ruf die Brooch of the Wardens verlangt, wo du sie schmiedest und ob die Bosse Ruf geben, ist noch nicht bekannt. Dieser Guide wächst mit dem, was Spieler herausfinden.
+Jeder der ersten fünf Bosse gibt 700 Ruf, und die Brosche verlangt Honored. Ob das <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> wirklich zur Brosche gehört, ist noch nicht bestätigt. Dieser Guide wächst mit dem, was Spieler herausfinden.

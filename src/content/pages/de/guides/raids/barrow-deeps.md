@@ -3,19 +3,21 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die acht Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-13
+updated: 2026-12-14
 lang: de
 manual: true
 faq:
   - q: "Für wie viele Spieler sind die Barrow Deeps?"
     a: "10 Spieler auf Level 60. Es ist der erste Raid für 10 in WoW Forever, mit acht Bossen."
   - q: "Warum kann man in den Barrow Deeps nur fünf Bosse bekämpfen?"
-    a: "Die letzten drei Bosse sitzen hinter einer verschlossenen Tür. Die ersten fünf lassen Fragmente der Brooch of the Wardens fallen, und nur Spieler mit genug Ruf bei The Watchers können sie schmieden. Die Entwickler erwarten, dass die Tür mehr als eine Woche zu bleibt."
+    a: "Die letzten drei Bosse sitzen hinter einer verschlossenen Tür. Die ersten fünf lassen Fragmente der Brooch of the Wardens fallen, und nur Spieler mit Honored bei The Watchers können sie schmieden. Die Entwickler erwarten, dass die Tür mehr als eine Woche zu bleibt."
   - q: "Brauchen die Barrow Deeps ein Attunement?"
     a: "Nein. Nur die Tür im Raid verlangt Ruf bei The Watchers."
   - q: "Wie oft setzen die Barrow Deeps zurück?"
     a: "Einmal pro Woche, wie jeder Raid in Forever. In Classic setzten die kleinen Raids alle drei Tage zurück."
 sources:
+  - name: "Wowhead, Barrow Deeps loot"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, die Raids vom 9. Dezember"
@@ -76,7 +78,7 @@ Das Portal in Blackmaw Hold führt in Wurzelgänge im Süden, wo Elder Tanglecla
 | **Verschlossene Tür** | Öffnet sich mit der Brooch of the Wardens |
 | **Hinter der Tür** | Ravus und Darlissa, Del'lynar Songwood, Sonya Darkhallow |
 
-Von Winterspring aus beginnen die meisten Gruppen mit Chillhowl und beenden den offenen Teil mit dem Well of Sorrow, dem schwersten der fünf. Jeder der ersten fünf Bosse lässt ein Fragment der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie schmieden. Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> gewährt Zugang zu Vord'anaar Prison, dem Teil mit den letzten drei Bossen. Wie viel Ruf sie verlangt, und wo man sie schmiedet, ist noch nicht bekannt.
+Von Winterspring aus beginnen die meisten Gruppen mit Chillhowl und beenden den offenen Teil mit dem Well of Sorrow, dem schwersten der fünf. Jeder der ersten fünf Bosse lässt ein Fragment der Brooch of the Wardens fallen. Nur Spieler mit genug Ruf bei The Watchers können sie schmieden. Die <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> gewährt Zugang zu Vord'anaar Prison, dem Teil mit den letzten drei Bossen. Dafür brauchst du Honored bei The Watchers. Wahrscheinlich brauchst du auch das <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a>, einen Questgegenstand, der Honored verlangt und den die Rüstmeisterin verkauft.
 
 Lead Encounter Designer Michael Nuthals erwartet, dass die Tür „wahrscheinlich mehr als eine Woche“ zu bleibt, sagte er in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder ergänzte, dass Spieler es beschleunigen können, ohne zu sagen, wie. Hinter der Tür werden die Kämpfe härter.
 
@@ -146,7 +148,7 @@ Ein Tank, der zweite Tank spielt Schaden; zwei Heiler. Der Kampf erinnert stark 
 
 ## Ruf bei The Watchers
 
-Trash im Raid gibt 5 bis 40 Ruf pro Kill, bis Friendly; danach gibt er nichts mehr. Räume ihn vor den Bossen, dann bist du schon in den ersten Runs Friendly. Die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, eine Eulenfigur aus dem Raid, gibt 1.500, wenn du sie abgibst. Mehr in [unserem Beitrag](/de/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+Trash im Raid gibt 5 bis 40 Ruf pro Kill, bis Friendly; danach gibt er nichts mehr. Räume ihn vor den Bossen, dann bist du schon in den ersten Runs Friendly. Die <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, eine Eulenfigur aus dem Raid, gibt 1.500, wenn du sie abgibst. Mehr in [unserem Beitrag](/de/news/barrow-deeps-trash-gives-reputation-to-friendly/). Jeder der ersten fünf Bosse gibt 700 Ruf.
 
 | Stufe | Nötig | Gesamt ab Neutral |
 |---|---|---|
@@ -172,7 +174,7 @@ Blizzard verbessert am Montag, 14. Dezember, die meisten Raid-Drops. Items aus d
 | **Ravus and Darlissa** | noch nicht bekannt | |
 | **Del'lynar Songwood** | noch nicht bekannt | |
 | **Sonya Darkhallow** | noch nicht bekannt | |
-| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a> | |
+| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18291"><img class="wf-wh__icon" src="/wh/inv_scroll_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Schematic: Force Reactive Disk</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278991"><img class="wf-wh__icon" src="/wh/inv_hammer_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ancient Verdict</a> | |
 
 Die meiste Beute hat Itemlevel 65. Jeder Boss hat außerdem einen sehr seltenen Drop mit Itemlevel 75, etwa die Platten-Heilerstiefel <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; alle stehen in [unserer Liste der seltenen Raiddrops](/de/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> und <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> verdoppeln ihren Bonus in verschneiten Gebieten, und <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> kehrt mit seinem alten Set zurück. Mehr in [unserem Beitrag zur Beute](/de/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 

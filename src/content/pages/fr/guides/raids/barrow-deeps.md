@@ -3,19 +3,21 @@ title: "Guide des Barrow Deeps dans WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps : entrées, boss, The Watchers, porte"
 description: "Le raid Barrow Deeps dans WoW Forever : les trois entrées, les huit boss, la porte verrouillée et la Brooch of the Wardens, la réputation auprès de The Watchers et leurs anneaux."
 short: "Barrow Deeps"
-updated: 2026-12-13
+updated: 2026-12-14
 lang: fr
 manual: true
 faq:
   - q: "Les Barrow Deeps, c’est pour combien de joueurs ?"
     a: "10 joueurs au niveau 60. C’est le premier raid à 10 de WoW Forever, avec huit boss."
   - q: "Pourquoi ne peut-on affronter que cinq boss dans les Barrow Deeps ?"
-    a: "Les trois derniers boss sont derrière une porte verrouillée. Les cinq premiers lâchent des fragments de la Brooch of the Wardens, et seuls les joueurs ayant assez de réputation auprès de The Watchers peuvent la forger. Les développeurs s’attendent à ce que la porte reste fermée plus d’une semaine."
+    a: "Les trois derniers boss sont derrière une porte verrouillée. Les cinq premiers lâchent des fragments de la Brooch of the Wardens, et seuls les joueurs Honored auprès de The Watchers peuvent la forger. Les développeurs s’attendent à ce que la porte reste fermée plus d’une semaine."
   - q: "Les Barrow Deeps demandent-ils un attunement ?"
     a: "Non. Seule la porte à l’intérieur du raid demande de la réputation auprès de The Watchers."
   - q: "À quelle fréquence les Barrow Deeps se réinitialisent-ils ?"
     a: "Une fois par semaine, comme chaque raid de Forever. Dans Classic, les petits raids se réinitialisaient tous les trois jours."
 sources:
+  - name: "Wowhead, Barrow Deeps loot"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, les raids du 9 décembre"
@@ -76,7 +78,7 @@ Le portail de Blackmaw Hold mène à des tunnels de racines au sud, où Elder Ta
 | **Porte verrouillée** | S’ouvre avec la Brooch of the Wardens |
 | **Derrière la porte** | Ravus et Darlissa, Del'lynar Songwood, Sonya Darkhallow |
 
-Depuis Winterspring, la plupart des groupes commencent par Chillhowl et finissent la partie ouverte avec le Well of Sorrow, le plus dur des cinq. Chacun des cinq premiers boss lâche un fragment de la Brooch of the Wardens. Seuls les joueurs ayant assez de réputation auprès de The Watchers peuvent la forger. La <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> donne accès à Vord'anaar Prison, la partie avec les trois derniers boss. Combien de réputation elle demande, et où la forger, n’est pas encore connu.
+Depuis Winterspring, la plupart des groupes commencent par Chillhowl et finissent la partie ouverte avec le Well of Sorrow, le plus dur des cinq. Chacun des cinq premiers boss lâche un fragment de la Brooch of the Wardens. Seuls les joueurs ayant assez de réputation auprès de The Watchers peuvent la forger. La <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> donne accès à Vord'anaar Prison, la partie avec les trois derniers boss. Il faut être Honored auprès de The Watchers. Il vous faut probablement aussi le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a>, un objet de quête qui demande Honored et que vend l’intendante.
 
 Le lead encounter designer Michael Nuthals s’attend à ce que la porte reste fermée « probablement plus d’une semaine », a-t-il dit dans [l’épisode 9 du podcast](/fr/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder a ajouté que les joueurs peuvent accélérer les choses, sans dire comment. Derrière la porte, les combats sont plus durs.
 
@@ -146,7 +148,7 @@ Un tank, le second tank joue DPS ; deux soigneurs. Le combat rappelle beaucoup V
 
 ## Réputation auprès de The Watchers
 
-Les trash du raid donnent 5 à 40 de réputation par mort, jusqu'à Friendly ; ensuite, plus rien. Nettoyez-les avant les boss pour atteindre Friendly dès vos premiers passages. La <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, une figurine de chouette trouvée dans le raid, donne 1 500 points quand on la rend. Plus dans [notre article](/fr/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+Les trash du raid donnent 5 à 40 de réputation par mort, jusqu'à Friendly ; ensuite, plus rien. Nettoyez-les avant les boss pour atteindre Friendly dès vos premiers passages. La <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, une figurine de chouette trouvée dans le raid, donne 1 500 points quand on la rend. Plus dans [notre article](/fr/news/barrow-deeps-trash-gives-reputation-to-friendly/). Chacun des cinq premiers boss donne 700 de réputation.
 
 | Rang | Nécessaire | Total depuis Neutral |
 |---|---|---|
@@ -172,7 +174,7 @@ Blizzard améliore la plupart des butins de raid le lundi 14 décembre. Les obje
 | **Ravus and Darlissa** | pas encore connu | |
 | **Del'lynar Songwood** | pas encore connu | |
 | **Sonya Darkhallow** | pas encore connu | |
-| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a> | |
+| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18291"><img class="wf-wh__icon" src="/wh/inv_scroll_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Schematic: Force Reactive Disk</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278991"><img class="wf-wh__icon" src="/wh/inv_hammer_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ancient Verdict</a> | |
 
 La plupart du butin est de niveau 65. Chaque boss a aussi un butin très rare de niveau 75, comme les bottes en plaques de soigneur <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a> ; ils sont tous dans [notre liste des butins rares de raid](/fr/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> et <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> doublent leur bonus dans les zones enneigées, et <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> revient avec son ancien set. Plus dans [notre article sur le butin](/fr/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 

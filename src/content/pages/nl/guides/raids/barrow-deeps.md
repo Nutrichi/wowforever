@@ -3,19 +3,21 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-13
+updated: 2026-12-14
 lang: nl
 manual: true
 faq:
   - q: "Voor hoeveel spelers is de Barrow Deeps?"
     a: "10 spelers op level 60. Het is de eerste raid voor 10 in WoW Forever en hij heeft acht bazen."
   - q: "Waarom kun je in de Barrow Deeps maar vijf bazen bevechten?"
-    a: "De laatste drie bazen zitten achter een gesloten deur. De eerste vijf laten fragmenten van de Brooch of the Wardens vallen, en alleen spelers met genoeg reputatie bij The Watchers kunnen hem smeden. De ontwikkelaars verwachten dat de deur meer dan een week dicht blijft."
+    a: "De laatste drie bazen zitten achter een gesloten deur. De eerste vijf laten fragmenten van de Brooch of the Wardens vallen, en alleen spelers met Honored bij The Watchers kunnen hem smeden. De ontwikkelaars verwachten dat de deur meer dan een week dicht blijft."
   - q: "Heeft de Barrow Deeps een attunement nodig?"
     a: "Nee. Alleen de deur in de raid vraagt reputatie bij The Watchers."
   - q: "Hoe vaak reset de Barrow Deeps?"
     a: "Eén keer per week, zoals elke raid in Forever. In Classic resetten de kleine raids om de drie dagen."
 sources:
+  - name: "Wowhead, Barrow Deeps loot"
+    url: "https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels"
   - name: "Blizzard, raid items update"
     url: "https://eu.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/650282"
   - name: "Blizzard Entertainment, de raids van 9 december"
@@ -76,7 +78,7 @@ Het portaal in Blackmaw Hold komt uit in wortelgangen in het zuiden, waar Elder 
 | **Gesloten deur** | Gaat open met de Brooch of the Wardens |
 | **Achter de deur** | Ravus en Darlissa, Del'lynar Songwood, Sonya Darkhallow |
 
-Vanuit Winterspring beginnen de meeste groepen bij Chillhowl en sluiten ze het open deel af met de Well of Sorrow, de zwaarste van de vijf. Elk van de eerste vijf bazen laat een fragment van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen hem smeden. De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> geeft toegang tot Vord'anaar Prison, het deel met de laatste drie bazen. Hoeveel reputatie hij vraagt, en waar je hem smeedt, is nog niet bekend.
+Vanuit Winterspring beginnen de meeste groepen bij Chillhowl en sluiten ze het open deel af met de Well of Sorrow, de zwaarste van de vijf. Elk van de eerste vijf bazen laat een fragment van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen hem smeden. De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> geeft toegang tot Vord'anaar Prison, het deel met de laatste drie bazen. Daarvoor heb je Honored bij The Watchers nodig. Wellicht heb je ook de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> nodig, een questvoorwerp dat Honored vraagt en dat de quartermaster verkoopt.
 
 Lead encounter designer Michael Nuthals verwacht dat de deur "waarschijnlijk meer dan een week" dicht blijft, zei hij in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder voegde eraan toe dat spelers het kunnen versnellen, zonder te zeggen hoe. Achter de deur worden de gevechten zwaarder.
 
@@ -146,7 +148,7 @@ Eén tank, de tweede tank speelt damage; twee healers. Het speelt veel als Vaela
 
 ## Reputatie bij The Watchers
 
-Trash in de raid geeft 5 tot 40 reputatie per kill, tot Friendly; daarna geeft het niets meer. Ruim de trash op voor de bazen, dan ben je in je eerste runs al Friendly. Het <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, een uilenbeeldje uit de raid, geeft 1.500 als je het inlevert. Meer in [onze post](/nl/news/barrow-deeps-trash-gives-reputation-to-friendly/).
+Trash in de raid geeft 5 tot 40 reputatie per kill, tot Friendly; daarna geeft het niets meer. Ruim de trash op voor de bazen, dan ben je in je eerste runs al Friendly. Het <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a>, een uilenbeeldje uit de raid, geeft 1.500 als je het inlevert. Meer in [onze post](/nl/news/barrow-deeps-trash-gives-reputation-to-friendly/). Elk van de eerste vijf bazen geeft 700 reputatie.
 
 | Stand | Nodig | Totaal vanaf Neutral |
 |---|---|---|
@@ -172,7 +174,7 @@ Blizzard verbetert maandag 14 december de meeste raiddrops. Items uit de eerste 
 | **Ravus and Darlissa** | nog niet bekend | |
 | **Del'lynar Songwood** | nog niet bekend | |
 | **Sonya Darkhallow** | nog niet bekend | |
-| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a> | |
+| **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18291"><img class="wf-wh__icon" src="/wh/inv_scroll_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Schematic: Force Reactive Disk</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278991"><img class="wf-wh__icon" src="/wh/inv_hammer_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ancient Verdict</a> | |
 
 De meeste buit is item level 65. Elke baas heeft ook één heel zeldzame drop van item level 75, zoals de plaatlaarzen voor healers <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; ze staan allemaal in [onze lijst van de zeldzame raiddrops](/nl/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> verdubbelen hun bonus in besneeuwde gebieden, en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> is terug met zijn oude set. Meer in [onze post over de buit](/nl/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 
