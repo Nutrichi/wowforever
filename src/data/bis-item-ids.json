@@ -36225,6 +36225,108 @@
       "id": 266152,
       "icon": "7957679",
       "quality": 4
+    },
+    "Justice Headpiece": {
+      "kind": "item",
+      "id": 280936,
+      "icon": "inv_helm_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Justice Epaulets": {
+      "kind": "item",
+      "id": 280935,
+      "icon": "inv_shoulder_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Justice Tunic": {
+      "kind": "item",
+      "id": 280934,
+      "icon": "inv_chest_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Gloomhide Chestguard": {
+      "kind": "item",
+      "id": 278422,
+      "icon": "inv_chest_plate07",
+      "quality": 4
+    },
+    "Snowdrift Bindings": {
+      "kind": "item",
+      "id": 278321,
+      "icon": "inv_bracer_18",
+      "quality": 4
+    },
+    "Deepwell Armguards": {
+      "kind": "item",
+      "id": 278657,
+      "icon": "inv_misc_desecrated_platebracer",
+      "quality": 4
+    },
+    "Rootsilk Cuffs": {
+      "kind": "item",
+      "id": 279511,
+      "icon": "inv_bracer_13",
+      "quality": 4
+    },
+    "Premier Champion's Lamellar Gloves": {
+      "kind": "item",
+      "id": 274250,
+      "icon": "inv_gauntlets_29",
+      "quality": 4
+    },
+    "Venomclasp Gauntlets": {
+      "kind": "item",
+      "id": 278938,
+      "icon": "inv_gauntlets_10",
+      "quality": 4
+    },
+    "Girdle of Soothing Winds": {
+      "kind": "item",
+      "id": 278295,
+      "icon": "inv_belt_17",
+      "quality": 4
+    },
+    "Justice Legplates": {
+      "kind": "item",
+      "id": 280933,
+      "icon": "inv_pant_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Justice Treads": {
+      "kind": "item",
+      "id": 280932,
+      "icon": "inv_boot_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Broodweaver's Sabatons": {
+      "kind": "item",
+      "id": 279496,
+      "icon": "inv_boots_plate_02",
+      "quality": 4
+    },
+    "Boots of Gentle Rain": {
+      "kind": "item",
+      "id": 279492,
+      "icon": "inv_boots_01",
+      "quality": 4
+    },
+    "Whisperchain Amulet": {
+      "kind": "item",
+      "id": 278453,
+      "icon": "inv_jewelry_necklace_04",
+      "quality": 4
+    },
+    "Darkened Apotheosis Signet": {
+      "kind": "item",
+      "id": 280213,
+      "icon": "inv_jewelry_ring_45",
+      "quality": 4
+    },
+    "Despair's End": {
+      "kind": "item",
+      "id": 278405,
+      "icon": "spell_nature_crystalball",
+      "quality": 4
     }
   }
 }
