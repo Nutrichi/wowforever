@@ -19,6 +19,8 @@ faq:
   - q: "Which race is best for a Survival Hunter?"
     a: "Skyborne on both sides, for the haste bonus. Human for the Alliance and Orc for the Horde are strong alternatives. The differences are small."
 sources:
+  - name: "Wowhead, leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps"
   - name: "Wowhead, talent builds"
@@ -85,7 +87,7 @@ The weaving build mixes melee and ranged attacks and takes Marksmanship instead 
 
 ### Leveling build, 31/20/0
 
-The leveling build takes the talents that help you kill alone first. [Open it in the talent calculator](/talents/hunter/?t=5120221405101241-00503520005). The [Hunter level build](/leveling/hunter/) gives the talent for every level.
+The leveling build takes the talents that help you kill alone first. [Open it in the talent calculator](/talents/hunter/?t=5120221405101241-00503520005). The [Hunter level build](/leveling/hunter/) gives the talent for every level. Survival itself only comes together from level 32, once Strider Kick (level 30) and Expose Prey are in reach: level with this build and switch afterwards if you like the melee play.
 
 ### PvP build, 22/0/29
 
@@ -150,7 +152,7 @@ Keep Hunter's Mark on the target: Expose Prey only opens Mongoose Bite on a mark
 - **Feign Death** drops you out of combat. Without a pet it is your main way out of trouble.
 - **Scorpid Sting** now lowers the target's chance to hit by 2% for 20 seconds. It does not stack with Insect Swarm.
 - **Tranquilizing Shot** removes Enrage and Frenzy effects.
-- **Tracking** shows monsters and players nearby. With Improved Tracking you also deal 5% more damage to the tracked type.
+- **Tracking** shows monsters and players nearby. With Improved Tracking you also deal 5% more damage to the tracked type. Train <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19883"><img class="wf-wh__icon" src="/wh/spell_holy_prayerofhealing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Track Humanoids</a> at level 10 as well: after beasts, humanoids are the enemies you meet most.
 - **Aspects:** Aspect of the Hawk gives ranged attack power, Aspect of the Beast melee attack power. Cheetah and Pack are faster, but you get dazed when hit.
 
 ## Melee weaving and movement
@@ -204,7 +206,7 @@ For a raid at level 60:
 At level 60 the priority is: hit, critical strike chance, haste, Agility, Intellect, Strength, attack power, Spirit, Stamina. What each stat does:
 
 - **Agility**: 2 ranged and 1 melee attack power per point, and critical strike chance, about 1% per 53 Agility at level 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> adds 10%.
-- **Hit**: with 8% you no longer miss a level 63 boss, with abilities, ranged auto shots or a two-handed melee weapon. Surefooted already gives 3%.
+- **Hit**: against a level 63 boss you need 9% with 300 weapon skill, or 6% with 305. That goes for ranged attacks and two-handed melee weapons. Surefooted already gives 3%.
 - **Critical strike chance**, which keeps Resourcefulness going.
 - **Attack power**, which Agility usually beats point for point.
 - **Haste**, which changes the timing of melee weaving. Its real value shows at level 60.

@@ -20,6 +20,8 @@ faq:
   - q: "Qual è la razza migliore per un Survival Hunter?"
     a: "Skyborne in entrambe le fazioni, per il bonus di celerità. Human per l'Alleanza e Orc per l'Orda sono ottime alternative. Le differenze sono piccole."
 sources:
+  - name: "Wowhead, leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps"
   - name: "Wowhead, build dei talenti"
@@ -86,7 +88,7 @@ La build weaving alterna attacchi in mischia e a distanza e prende Marksmanship 
 
 ### Build per livellare, 31/20/0
 
-La build per livellare prende prima i talenti che aiutano a uccidere da soli. [Aprila nel calcolatore di talenti](/it/talents/hunter/?t=5120221405101241-00503520005). La [build di leveling del Hunter](/it/leveling/hunter/) dà il talento per ogni livello.
+La build per livellare prende prima i talenti che aiutano a uccidere da soli. [Aprila nel calcolatore di talenti](/it/talents/hunter/?t=5120221405101241-00503520005). La [build di leveling del Hunter](/it/leveling/hunter/) dà il talento per ogni livello. Survival funziona davvero solo dal livello 32, quando Strider Kick (livello 30) ed Expose Prey sono a portata: sali di livello con questa build e cambia dopo se il gioco in mischia ti piace.
 
 ### Build PvP, 22/0/29
 
@@ -151,7 +153,7 @@ Tieni Hunter's Mark sul bersaglio: Expose Prey sblocca Mongoose Bite solo su un 
 - **Feign Death** ti fa uscire dal combattimento. Senza famiglio è la tua via d'uscita principale.
 - **Scorpid Sting** ora riduce del 2% la probabilità di colpire del bersaglio per 20 secondi. Non si somma a Insect Swarm.
 - **Tranquilizing Shot** rimuove gli effetti Enrage e Frenzy.
-- **Il tracciamento** mostra mostri e giocatori vicini. Con Improved Tracking fai anche il 5% di danni in più al tipo tracciato.
+- **Il tracciamento** mostra mostri e giocatori vicini. Con Improved Tracking fai anche il 5% di danni in più al tipo tracciato. Addestra anche <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19883"><img class="wf-wh__icon" src="/wh/spell_holy_prayerofhealing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Track Humanoids</a> al livello 10: dopo le bestie, gli umanoidi sono i nemici che incontri più spesso.
 - **Aspetti:** Aspect of the Hawk dà potere d'attacco a distanza, Aspect of the Beast potere d'attacco in mischia. Cheetah e Pack sono più veloci, ma vieni stordito se colpito.
 
 ## Melee weaving e movimento
@@ -205,7 +207,7 @@ Per un’incursione al livello 60:
 Al livello 60 l’ordine è: colpo, probabilità di critico, celerità, Agilità, Intelletto, Forza, potere d’attacco, Spirito, Tempra. Cosa fa ogni statistica:
 
 - **Agility**: 2 di potere d'attacco a distanza e 1 in mischia per punto, e critico, circa l'1% ogni 53 di Agility al livello 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> aggiunge il 10%.
-- **Hit**: con l'8% non manchi più un boss di livello 63, né con le abilità, né con i tiri automatici a distanza, né con un'arma da mischia a due mani. Surefooted dà già il 3%.
+- **Hit**: contro un boss di livello 63 ti serve il 9% con 300 di abilità con l'arma, o il 6% con 305. Vale per gli attacchi a distanza e le armi da mischia a due mani. Surefooted dà già il 3%.
 - **La probabilità di critico**, che tiene attivo Resourcefulness.
 - **Il potere d'attacco**, che l'Agility di solito batte punto per punto.
 - **La celerità**, che cambia il tempismo del melee weaving. Il suo vero valore si vedrà al livello 60.

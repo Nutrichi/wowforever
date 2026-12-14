@@ -20,6 +20,8 @@ faq:
   - q: "Welk ras is het beste voor een Survival Hunter?"
     a: "Skyborne aan beide kanten, voor de haste-bonus. Human voor de Alliance en Orc voor de Horde zijn sterke alternatieven. De verschillen zijn klein."
 sources:
+  - name: "Wowhead, leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -86,7 +88,7 @@ De weavingbuild wisselt melee- en afstandsaanvallen af en neemt Marksmanship in 
 
 ### Levelbuild, 31/20/0
 
-De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open hem in de talentcalculator](/nl/talents/hunter/?t=5120221405101241-00503520005). De [levelbuild voor de Hunter](/nl/leveling/hunter/) geeft het talent voor elk level.
+De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open hem in de talentcalculator](/nl/talents/hunter/?t=5120221405101241-00503520005). De [levelbuild voor de Hunter](/nl/leveling/hunter/) geeft het talent voor elk level. Survival zelf valt pas vanaf level 32 in elkaar, zodra Strider Kick (level 30) en Expose Prey binnen bereik zijn: level met deze build en wissel daarna als je het melee-spel leuk vindt.
 
 ### PvP-build, 22/0/29
 
@@ -151,7 +153,7 @@ Hou Hunter's Mark op het doelwit: Expose Prey geeft Mongoose Bite alleen vrij op
 - **Feign Death** haalt je uit combat. Zonder pet is dat je belangrijkste uitweg.
 - **Scorpid Sting** verlaagt nu 20 seconden de hit chance van het doelwit met 2%. Het stapelt niet met Insect Swarm.
 - **Tranquilizing Shot** haalt Enrage- en Frenzy-effecten weg.
-- **Tracking** toont monsters en spelers in de buurt. Met Improved Tracking doe je ook 5% meer schade tegen het getrackte type.
+- **Tracking** toont monsters en spelers in de buurt. Met Improved Tracking doe je ook 5% meer schade tegen het getrackte type. Train ook <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19883"><img class="wf-wh__icon" src="/wh/spell_holy_prayerofhealing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Track Humanoids</a> op level 10: na beesten zijn humanoids de vijanden die je het vaakst tegenkomt.
 - **Aspects:** Aspect of the Hawk geeft ranged attack power, Aspect of the Beast melee attack power. Cheetah en Pack zijn sneller, maar je raakt dazed als je geraakt wordt.
 
 ## Melee weaving en beweging
@@ -205,7 +207,7 @@ Voor een raid op level 60:
 Op level 60 is de volgorde: hit, critical strike chance, haste, Agility, Intellect, Strength, attack power, Spirit, Stamina. Wat elke stat doet:
 
 - **Agility**: 2 ranged en 1 melee attack power per punt, en critical strike chance, ongeveer 1% per 53 Agility op level 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> geeft er 10% bij.
-- **Hit**: met 8% mis je een boss van level 63 niet meer, met abilities, ranged auto shots of een tweehandig melee-wapen. Surefooted geeft al 3%.
+- **Hit**: tegen een boss van level 63 heb je 9% nodig met 300 weapon skill, of 6% met 305. Dat geldt voor ranged-aanvallen en tweehandige melee-wapens. Surefooted geeft al 3%.
 - **Critical strike chance**, die Resourcefulness draaiende houdt.
 - **Attack power**, die Agility punt voor punt meestal verslaat.
 - **Haste**, die de timing van melee weaving verandert. Wat het echt waard is, blijkt op level 60.

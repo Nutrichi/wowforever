@@ -20,6 +20,8 @@ faq:
   - q: "Quelle race est la meilleure pour un Survival Hunter ?"
     a: "Skyborne des deux côtés, pour le bonus de hâte. Human pour l'Alliance et Orc pour la Horde sont de bonnes alternatives. Les différences sont faibles."
 sources:
+  - name: "Wowhead, leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talents"
@@ -86,7 +88,7 @@ Le build weaving alterne attaques en mêlée et à distance et prend Marksmanshi
 
 ### Build de leveling, 31/20/0
 
-Le build de leveling prend d’abord les talents qui aident à tuer seul. [L’ouvrir dans le calculateur de talents](/fr/talents/hunter/?t=5120221405101241-00503520005). Le [build de leveling du Hunter](/fr/leveling/hunter/) donne le talent de chaque niveau.
+Le build de leveling prend d’abord les talents qui aident à tuer seul. [L’ouvrir dans le calculateur de talents](/fr/talents/hunter/?t=5120221405101241-00503520005). Le [build de leveling du Hunter](/fr/leveling/hunter/) donne le talent de chaque niveau. Survie ne prend vraiment forme qu'à partir du niveau 32, quand Strider Kick (niveau 30) et Expose Prey sont à portée : montez de niveau avec ce build et changez ensuite si le jeu en mêlée vous plaît.
 
 ### Build PvP, 22/0/29
 
@@ -151,7 +153,7 @@ Gardez Hunter's Mark sur la cible : Expose Prey ne débloque Mongoose Bite que s
 - **Feign Death** vous sort du combat. Sans familier, c'est votre principale porte de sortie.
 - **Scorpid Sting** réduit désormais de 2 % les chances de toucher de la cible pendant 20 secondes. Il ne se cumule pas avec Insect Swarm.
 - **Tranquilizing Shot** retire les effets Enrage et Frenzy.
-- **Le pistage** montre les monstres et les joueurs proches. Avec Improved Tracking, vous infligez aussi 5 % de dégâts en plus au type pisté.
+- **Le pistage** montre les monstres et les joueurs proches. Avec Improved Tracking, vous infligez aussi 5 % de dégâts en plus au type pisté. Apprenez aussi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19883"><img class="wf-wh__icon" src="/wh/spell_holy_prayerofhealing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Track Humanoids</a> au niveau 10 : après les bêtes, les humanoïdes sont les ennemis que vous croisez le plus.
 - **Aspects :** Aspect of the Hawk donne de la puissance d'attaque à distance, Aspect of the Beast de la puissance d'attaque en mêlée. Cheetah et Pack sont plus rapides, mais vous êtes hébété si vous êtes touché.
 
 ## Melee weaving et déplacement
@@ -205,7 +207,7 @@ Pour un raid au niveau 60 :
 Au niveau 60, l’ordre est : toucher, critique, hâte, Agilité, Intelligence, Force, puissance d’attaque, Esprit, Endurance. Ce que fait chaque stat :
 
 - **Agility** : 2 de puissance d'attaque à distance et 1 en mêlée par point, et du critique, environ 1 % pour 53 d'Agility au niveau 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> y ajoute 10 %.
-- **Hit** : avec 8 %, vous ne ratez plus un boss de niveau 63, ni avec vos techniques, ni avec vos tirs automatiques à distance, ni avec une arme de mêlée à deux mains. Surefooted donne déjà 3 %.
+- **Hit** : contre un boss de niveau 63, il vous faut 9 % avec 300 en compétence d'arme, ou 6 % avec 305. Cela vaut pour les attaques à distance et les armes de mêlée à deux mains. Surefooted donne déjà 3 %.
 - **Les chances de critique**, qui entretiennent Resourcefulness.
 - **La puissance d'attaque**, que l'Agility bat le plus souvent point pour point.
 - **La hâte**, qui change le timing du melee weaving. Sa vraie valeur se verra au niveau 60.

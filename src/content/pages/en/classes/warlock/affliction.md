@@ -3,7 +3,7 @@ title: "Affliction Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Affliction Warlock: build, rotation and Life Tap"
 description: "The Affliction Warlock in WoW Forever: what changes, the drain tank build for level 60, the rotation, Life Tap and Drain Life, demons, stats, races and professions."
 short: "Affliction Warlock"
-updated: 2026-12-02
+updated: 2026-12-14
 lang: en
 faq:
   - q: "What is a drain tank?"
@@ -17,10 +17,12 @@ faq:
   - q: "Which demon should I use while leveling?"
     a: "The Succubus or Incubus deals the most damage and is the default for solo play while you drain tank. Take the Voidwalker for elites and dangerous pulls, and the Felhunter against casters."
   - q: "Which race is best for an Affliction Warlock?"
-    a: "Undead for the Horde and Human or Gnome for the Alliance have small advantages, but none is strong enough to skip a race you like more."
+    a: "Orc for the Horde and Human for the Alliance come out slightly ahead, with Undead and Gnome close behind. None of them is strong enough to skip a race you like more."
   - q: "Is there a level 60 build?"
     a: "Yes. This guide has three builds for level 60: one for raids and dungeons, one for leveling and one for PvP. Each opens in our talent calculator."
 sources:
+  - name: "Mobalytics, Affliction Warlock guide"
+    url: "https://mobalytics.gg/wow-forever/classes/affliction-warlock-guide"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps"
   - name: "Wowhead, talent builds"
@@ -137,11 +139,13 @@ The new Move command lets you place your demon anywhere. Bind Attack and Follow 
 
 ## Stats and gear
 
-At level 60 the order is: **Spell Power and Shadow damage**, then **critical strike chance**, **hit** (up to 12% from gear with 5/5 Suppression), **haste**, **spell penetration**, **Intellect** and **Spirit**. Your DoT ticks can crit in Forever, so crit is worth more than in Classic: about 9 Spell Power per 1%, ahead of hit at about 7.5. Haste shortens your casts, but not your DoT ticks or Wrack. Intellect and Spirit only help your mana; Spirit now also makes Life Tap stronger.
+At level 60 the order is: **Spell Power and Shadow damage**, then **critical strike chance**, **hit** (up to 12% from gear with 5/5 Suppression), **haste**, **spell penetration**, **Intellect** and **Spirit**. Your DoT ticks can crit in Forever and Pandemic makes those crits hit harder, so 1% crit is worth about 10 to 11 Spell Power, 1% hit about 6 and 1% haste about 5. Hit is worth nothing past the cap of 17% against raid bosses. Haste shortens your casts, but not your DoT ticks or Wrack. Intellect and Spirit only help your mana; Spirit now also makes Life Tap stronger.
 
 - **Tailoring** has new soulbound Shadow pieces such as <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, which only the tailor can wear.
 - **Weapons.** The Warlock quest for the Orb of Soran'ruk lets you choose between <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> from Razorfen Kraul is excellent if it drops.
 - **Wands.** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> from Blackfathom Deeps is the strongest wand before level 30. After that Drain Life deals more in this build.
+- **Raid weapon.** Only two-handed weapons take <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219580"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Spellblasting</a> (65 Spell Power), so a staff such as <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=20069"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ironbark Staff</a> beats a one-hander with an off-hand. <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278221"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eventide Blade</a> from Hyjal Summit with <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=19309"><img class="wf-wh__icon" src="/wh/inv_misc_book_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tome of Shadow Force</a> comes close.
+- **Onyxia.** Everything in Onyxia's Lair is Dragonkin, so <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22268"><img class="wf-wh__icon" src="/wh/inv_jewelry_talisman_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Draconic Infused Emblem</a> next to <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=272438"><img class="wf-wh__icon" src="/wh/inv_misc_blizzcon09_graphicscard.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Weakness Analyzer</a> is the best trinket pair there.
 
 ## Enchants and consumables
 
@@ -159,12 +163,12 @@ The enchants and consumables that pay off most, by level. None of them are neede
 
 | Faction | Race | Why |
 |---|---|---|
-| Horde | Undead | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1260201"><img class="wf-wh__icon" src="/wh/spell_shadow_fingerofdeath.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Touch of the Grave</a> scales with Stamina, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20577"><img class="wf-wh__icon" src="/wh/ability_racial_cannibalize.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cannibalize</a> also restores mana, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=7744"><img class="wf-wh__icon" src="/wh/spell_shadow_raisedead.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Will of the Forsaken</a> breaks Fear |
 | Horde | Orc | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20572"><img class="wf-wh__icon" src="/wh/racial_orc_berserkerstrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blood Fury</a>: 10% more spell power for 15 seconds, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1299026"><img class="wf-wh__icon" src="/wh/spell_nature_removecurse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shatter Curse</a> against curses, Command: 5% more pet damage |
+| Horde | Undead | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1260201"><img class="wf-wh__icon" src="/wh/spell_shadow_fingerofdeath.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Touch of the Grave</a> scales with Stamina, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20577"><img class="wf-wh__icon" src="/wh/ability_racial_cannibalize.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cannibalize</a> also restores mana, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=7744"><img class="wf-wh__icon" src="/wh/spell_shadow_raisedead.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Will of the Forsaken</a> breaks Fear |
 | Horde | Troll | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1260270"><img class="wf-wh__icon" src="/wh/ability_racial_regeneratin.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rapid Regeneration</a> heals 50% of your health over 6 seconds, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20557"><img class="wf-wh__icon" src="/wh/inv_misc_pelt_bear_ruin_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Beast Slaying</a> against beasts |
 | Alliance | Human | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20598"><img class="wf-wh__icon" src="/wh/inv_enchant_shardbrilliantsmall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">The Human Spirit</a> for 10% more Spirit, Ruthless for 1% more critical strike chance with any weapon |
 | Alliance | Gnome | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20591"><img class="wf-wh__icon" src="/wh/inv_enchant_essenceeternallarge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Expansive Mind</a> for more mana, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259817"><img class="wf-wh__icon" src="/wh/inv_gnometoy.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eureka!</a> for 8 seconds of stronger, cheaper spells |
 
-None of these is strong enough to skip a race you like more.
+Orc and Human come out slightly ahead, Undead and Gnome are close behind. None of these is strong enough to skip a race you like more.
 
 **Professions.** Tailoring makes Shadow gear at almost every level, and its camp buff gives Spirit. Enchanting pairs well with it. First Aid gives bandages and now also potions and cures for poison, disease and bleeds, which a Warlock cannot remove otherwise. Alchemy makes <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250342"><img class="wf-wh__icon" src="/wh/inv_potion_107.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcane Elixir</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250340"><img class="wf-wh__icon" src="/wh/inv_potion_126.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Mageblood Elixir</a>.

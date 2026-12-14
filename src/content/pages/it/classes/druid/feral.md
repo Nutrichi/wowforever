@@ -3,7 +3,7 @@ title: "Feral Druid in WoW Forever: la guida"
 metaTitle: "WoW Forever Feral Druid: build felino e orso, rotazione, stats"
 description: "Il Feral Druid in WoW Forever: build di livello 60 per raid, leveling e PvP, Shifting Power e Primal Bite, le rotazioni da felino e da orso, le stats e le razze."
 short: "Feral Druid"
-updated: 2026-12-08
+updated: 2026-12-14
 lang: it
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "C'è una build per il livello 60?"
     a: "Sì. Questa guida ha tre build per il livello 60: una per raid e dungeon, una per livellare e una per il PvP. Ognuna si apre nel nostro calcolatore di talenti."
 sources:
+  - name: "Mobalytics, Feral Druid tank guide"
+    url: "https://mobalytics.gg/wow-forever/classes/feral-druid-tank-guide"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/enchants-consumables-pve-dps"
   - name: "Wowhead, build dei talenti"
@@ -215,7 +217,7 @@ Gli incantamenti e i consumabili che rendono di più, per livello. Nessuno serve
 
 **Orso:** per sopravvivere prima la Stamina, poi la difesa fino a 440 perché i boss dei raid non mettano colpi critici, l'armatura, l'Agility, la schivata e la difesa oltre 440. Per la minaccia: meno probabilità di essere schivato o parato, Hit, Crit, Haste, abilità Feral Combat, danni dell'arma, Strength e Agility. Un Druido tank regge i colpi pesanti con una grande riserva di vita, non con la mitigazione.
 
-**Equipaggiamento.** Cuoio con le stats qui sopra. In Forever gli attacchi Feral usano i danni dell'arma, quindi cerca un'arma a due mani che colpisca forte, ma non una con stats inutili. Un **idolo** nello slot della reliquia dà un piccolo bonus; portarne due da alternare va bene. L'equipaggiamento del livello 60 non si conosce ancora.
+**Equipaggiamento.** Cuoio con le stats qui sopra. In Forever gli attacchi Feral usano i danni dell'arma, quindi cerca un'arma a due mani che colpisca forte, ma non una con stats inutili. Un **idolo** nello slot della reliquia dà un piccolo bonus; portarne due da alternare va bene. Come tank da raid indossa cinque pezzi del set Grovekeeper (<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280986"><img class="wf-wh__icon" src="/wh/inv_helm_leather_raiddruidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grovekeeper Headdress</a> e il resto): tre pezzi tolgono 300 secondi alla ricarica di Challenging Roar, cinque tolgono 20 secondi a Barkskin. <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278228"><img class="wf-wh__icon" src="/wh/inv_polearm_2h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Halberd of Regret</a> è l'arma da raid; <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18531"><img class="wf-wh__icon" src="/wh/inv_hammer_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unyielding Maul</a> resta la scelta più sicura quando ti serve più difesa. La [lista BiS pre-raid per i tank](/it/bis/forever/preraid/druid-feral-tank/) mostra il resto.
 
 ### Razze e professioni
 

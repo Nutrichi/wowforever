@@ -3,7 +3,7 @@ title: "Guida allo Shadow Priest in WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: build 14/3/34, rotazione e stats"
 description: "Lo Shadow Priest in WoW Forever: la build 14/3/34 per il livello 60, Improved Mind Flay e Vampiric Embrace, la rotazione dei DoT, Shadowform, mana, stats e razze."
 short: "Shadow Priest"
-updated: 2026-12-09
+updated: 2026-12-14
 lang: it
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Questa build è definitiva?"
     a: "No."
 sources:
+  - name: "Mobalytics, Shadow Priest PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/hydra-s-shadow-pvp-guide"
   - name: "Wowhead, stat priority"
     url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps"
   - name: "Wowhead, enchants and consumables"
@@ -101,6 +103,14 @@ La build per livellare prende prima i talenti che aiutano a uccidere da soli. [A
 ### Build PvP, 16/3/32
 
 La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel calcolatore di talenti](/it/talents/priest/?t=00530020033-3-55002221201312051).
+
+**Giocare in PvP.**
+
+- Metti Shadow Word: Pain e Devouring Plague sul bersaglio da 25 a 30 metri, poi fai burst con Mind Blast seguito subito da Shadow Word: Death. Shadow Word: Death ti restituisce il 30% del suo danno, quindi mettiti prima uno scudo.
+- Tieni Power Word: Shield su di te; funziona in Shadowform. Esci da Shadowform per curarti solo come ultima risorsa.
+- Dispel Magic spesso vale più del danno: togli scudi, HoT e Blessing of Protection, e libera i tuoi alleati dal controllo.
+- Il rango 1 di Shadow Word: Pain non costa quasi niente, rompe Grounding Totem, impedisce a un Rogue di tornare in furtività e può ancora attivare Blackout.
+- Gnome e Night Elf hanno qui i tratti razziali migliori: Confounding Flash e Contingency Plan funzionano in Shadowform, e Starshards colpisce forte.
 
 ## Cosa fanno i talenti chiave
 

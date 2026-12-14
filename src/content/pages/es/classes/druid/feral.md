@@ -3,7 +3,7 @@ title: "Feral Druid en WoW Forever: la guía"
 metaTitle: "WoW Forever Feral Druid: builds de felino y oso, rotación, stats"
 description: "El Feral Druid en WoW Forever: builds de nivel 60 para bandas, subir de nivel y PvP, Shifting Power y Primal Bite, las rotaciones de felino y de oso, los stats y las razas."
 short: "Feral Druid"
-updated: 2026-12-08
+updated: 2026-12-14
 lang: es
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "¿Hay una build para nivel 60?"
     a: "Sí. Esta guía tiene tres builds para nivel 60: una para bandas y mazmorras, una para subir de nivel y una para PvP. Cada una se abre en nuestra calculadora de talentos."
 sources:
+  - name: "Mobalytics, Feral Druid tank guide"
+    url: "https://mobalytics.gg/wow-forever/classes/feral-druid-tank-guide"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talentos"
@@ -215,7 +217,7 @@ Los encantamientos y consumibles que más compensan, por nivel. Ninguno hace fal
 
 **Oso:** para sobrevivir, primero Stamina, luego defensa hasta 440 para que los jefes de banda no puedan asestar golpes críticos, armadura, Agility, esquiva y defensa por encima de 440. Para la amenaza: menos probabilidad de ser esquivado o parado, Hit, Crit, Haste, habilidad Feral Combat, daño del arma, Strength y Agility. Un Druida tanque aguanta los golpes fuertes con una gran reserva de salud, no con mitigación.
 
-**Equipo.** Cuero con los stats de arriba. En Forever, los ataques Feral usan el daño del arma, así que busca un arma a dos manos que pegue fuerte, pero no una con stats inútiles. Un **ídolo** en la ranura de reliquia da un pequeño bonus; llevar dos para alternar está bien. El equipo de nivel 60 aún no se conoce.
+**Equipo.** Cuero con los stats de arriba. En Forever, los ataques Feral usan el daño del arma, así que busca un arma a dos manos que pegue fuerte, pero no una con stats inútiles. Un **ídolo** en la ranura de reliquia da un pequeño bonus; llevar dos para alternar está bien. Como tanque de banda, lleva cinco piezas del conjunto Grovekeeper (<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280986"><img class="wf-wh__icon" src="/wh/inv_helm_leather_raiddruidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grovekeeper Headdress</a> y el resto): tres piezas quitan 300 segundos al tiempo de reutilización de Challenging Roar, cinco quitan 20 segundos a Barkskin. <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278228"><img class="wf-wh__icon" src="/wh/inv_polearm_2h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Halberd of Regret</a> es el arma de banda; <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18531"><img class="wf-wh__icon" src="/wh/inv_hammer_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unyielding Maul</a> sigue siendo la opción más segura cuando necesitas más defensa. La [lista BiS pre-raid de tanques](/es/bis/forever/preraid/druid-feral-tank/) muestra el resto.
 
 ### Razas y profesiones
 

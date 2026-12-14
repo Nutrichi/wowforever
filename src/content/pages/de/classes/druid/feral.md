@@ -3,7 +3,7 @@ title: "Feral Druid in WoW Forever: der Guide"
 metaTitle: "WoW Forever Feral Druid: Katzen- und Bärenbuilds, Rotation, Werte"
 description: "Der Feral Druid in WoW Forever: Builds für Level 60 für Raids, Leveln und PvP, Shifting Power und Primal Bite, die Rotationen als Katze und Bär, Werte und Völker."
 short: "Feral Druid"
-updated: 2026-12-08
+updated: 2026-12-14
 lang: de
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Gibt es einen Build für Level 60?"
     a: "Ja. Dieser Guide hat drei Builds für Level 60: einen für Raids und Dungeons, einen zum Leveln und einen für PvP. Jeder öffnet sich in unserem Talentrechner."
 sources:
+  - name: "Mobalytics, Feral Druid tank guide"
+    url: "https://mobalytics.gg/wow-forever/classes/feral-druid-tank-guide"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/druid/feral/enchants-consumables-pve-dps"
   - name: "Wowhead, Talent-Builds"
@@ -215,7 +217,7 @@ Die Verzauberungen und Verbrauchsgüter, die sich am meisten lohnen, nach Level.
 
 **Bär:** zum Überleben zuerst Stamina, dann Verteidigung bis 440, damit Raidbosse keine kritischen Treffer landen, Rüstung, Agility, Ausweichen und Verteidigung über 440. Für Bedrohung: geringere Chance, ausgewichen oder pariert zu werden, Hit, Crit, Haste, Feral-Combat-Fertigkeit, Waffenschaden, Strength und Agility. Ein Druiden-Tank fängt schwere Treffer mit viel Gesundheit ab, nicht mit Schadensminderung.
 
-**Ausrüstung.** Leder mit den Werten oben. Feral-Angriffe nutzen in Forever den Waffenschaden, such also eine hart zuschlagende Zweihandwaffe, aber keine mit nutzlosen Werten. Ein **Götze** im Reliktplatz gibt einen kleinen Bonus; zwei zum Wechseln mitzunehmen ist in Ordnung. Ausrüstung für Level 60 ist noch nicht bekannt.
+**Ausrüstung.** Leder mit den Werten oben. Feral-Angriffe nutzen in Forever den Waffenschaden, such also eine hart zuschlagende Zweihandwaffe, aber keine mit nutzlosen Werten. Ein **Götze** im Reliktplatz gibt einen kleinen Bonus; zwei zum Wechseln mitzunehmen ist in Ordnung. Als Raidtank trägst du fünf Teile des Grovekeeper-Sets (<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280986"><img class="wf-wh__icon" src="/wh/inv_helm_leather_raiddruidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Grovekeeper Headdress</a> und den Rest): drei Teile nehmen 300 Sekunden von der Abklingzeit von Challenging Roar, fünf nehmen 20 Sekunden von Barkskin. <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278228"><img class="wf-wh__icon" src="/wh/inv_polearm_2h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Halberd of Regret</a> ist die Raidwaffe; <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18531"><img class="wf-wh__icon" src="/wh/inv_hammer_22.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unyielding Maul</a> bleibt die sicherere Wahl, wenn du mehr Verteidigung brauchst. Die [Pre-Raid-BiS-Liste für Tanks](/de/bis/forever/preraid/druid-feral-tank/) zeigt den Rest.
 
 ### Völker und Berufe
 

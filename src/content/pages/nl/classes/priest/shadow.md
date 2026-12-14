@@ -3,7 +3,7 @@ title: "Shadow Priest in WoW Forever: de gids"
 metaTitle: "WoW Forever Shadow Priest: 14/3/34-build, rotatie en stats"
 description: "De Shadow Priest in WoW Forever: de build 14/3/34 voor level 60, Improved Mind Flay en Vampiric Embrace, de DoT-rotatie, Shadowform, mana, stats en races."
 short: "Shadow Priest"
-updated: 2026-12-09
+updated: 2026-12-14
 lang: nl
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Is deze build definitief?"
     a: "Nee."
 sources:
+  - name: "Mobalytics, Shadow Priest PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/hydra-s-shadow-pvp-guide"
   - name: "Wowhead, stat priority"
     url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps"
   - name: "Wowhead, enchants and consumables"
@@ -101,6 +103,14 @@ De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open he
 ### PvP-build, 16/3/32
 
 De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/priest/?t=00530020033-3-55002221201312051).
+
+**PvP spelen.**
+
+- Zet Shadow Word: Pain en Devouring Plague op je doelwit vanop 25 tot 30 yards, en burst dan met Mind Blast meteen gevolgd door Shadow Word: Death. Shadow Word: Death doet 30% van zijn schade terug op jou, dus zet eerst een shield.
+- Hou Power Word: Shield op jezelf; het werkt in Shadowform. Verlaat Shadowform om te healen alleen als laatste redmiddel.
+- Dispel Magic is vaak meer waard dan schade: haal shields, HoTs en Blessing of Protection weg, en crowd control van je teamgenoten.
+- Rank 1 Shadow Word: Pain kost bijna niets, breekt Grounding Totem, houdt een Rogue uit stealth en kan nog Blackout laten procen.
+- Gnome en Night Elf hebben hier de sterkste racials: Confounding Flash en Contingency Plan werken in Shadowform, en Starshards slaat hard.
 
 ## Wat de belangrijkste talenten doen
 

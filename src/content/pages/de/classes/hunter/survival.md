@@ -20,6 +20,8 @@ faq:
   - q: "Welches Volk ist das beste für einen Survival Hunter?"
     a: "Skyborne auf beiden Seiten, wegen des Tempobonus. Human für die Allianz und Orc für die Horde sind starke Alternativen. Die Unterschiede sind klein."
 sources:
+  - name: "Wowhead, leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps"
   - name: "Wowhead, Talent-Builds"
@@ -86,7 +88,7 @@ Der Weaving-Build wechselt Nah- und Fernkampfangriffe ab und nimmt Marksmanship 
 
 ### Leveling-Build, 31/20/0
 
-Der Leveling-Build nimmt zuerst die Talente, die beim Töten allein helfen. [Im Talentrechner öffnen](/de/talents/hunter/?t=5120221405101241-00503520005). Der [Level-Build für den Hunter](/de/leveling/hunter/) gibt das Talent für jedes Level.
+Der Leveling-Build nimmt zuerst die Talente, die beim Töten allein helfen. [Im Talentrechner öffnen](/de/talents/hunter/?t=5120221405101241-00503520005). Der [Level-Build für den Hunter](/de/leveling/hunter/) gibt das Talent für jedes Level. Survival selbst funktioniert erst ab Level 32, sobald Strider Kick (Level 30) und Expose Prey in Reichweite sind: Level mit diesem Build und wechsle danach, wenn dir das Nahkampfspiel gefällt.
 
 ### PvP-Build, 22/0/29
 
@@ -151,7 +153,7 @@ Halte Hunter's Mark auf dem Ziel: Expose Prey schaltet Mongoose Bite nur gegen e
 - **Feign Death** bringt dich aus dem Kampf. Ohne Begleiter ist es dein wichtigster Ausweg.
 - **Scorpid Sting** senkt jetzt 20 Sekunden lang die Trefferchance des Ziels um 2 %. Es ist nicht mit Insect Swarm stapelbar.
 - **Tranquilizing Shot** entfernt Enrage- und Frenzy-Effekte.
-- **Aufspüren** zeigt Monster und Spieler in der Nähe. Mit Improved Tracking verursachst du auch 5 % mehr Schaden gegen den aufgespürten Typ.
+- **Aufspüren** zeigt Monster und Spieler in der Nähe. Mit Improved Tracking verursachst du auch 5 % mehr Schaden gegen den aufgespürten Typ. Lerne auf Level 10 auch <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19883"><img class="wf-wh__icon" src="/wh/spell_holy_prayerofhealing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Track Humanoids</a>: nach Wildtieren sind Humanoide die Gegner, die du am häufigsten triffst.
 - **Aspekte:** Aspect of the Hawk gibt Fernkampfangriffskraft, Aspect of the Beast Nahkampfangriffskraft. Cheetah und Pack sind schneller, aber du wirst bei einem Treffer benommen.
 
 ## Melee Weaving und Bewegung
@@ -205,7 +207,7 @@ Für einen Raid auf Level 60:
 Auf Level 60 ist die Reihenfolge: Trefferchance, kritische Trefferchance, Tempo, Beweglichkeit, Intelligenz, Stärke, Angriffskraft, Willenskraft, Ausdauer. Was jeder Wert bringt:
 
 - **Agility**: 2 Fernkampf- und 1 Nahkampfangriffskraft pro Punkt und kritische Trefferchance, etwa 1 % pro 53 Agility auf Level 60. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=19168"><img class="wf-wh__icon" src="/wh/spell_nature_invisibilty.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lightning Reflexes</a> gibt 10 % dazu.
-- **Hit**: Mit 8 % verfehlst du einen Boss auf Level 63 nicht mehr, weder mit Fähigkeiten noch mit automatischen Fernkampfschüssen oder einer Zweihand-Nahkampfwaffe. Surefooted gibt schon 3 %.
+- **Hit**: Gegen einen Boss auf Level 63 brauchst du 9 % mit 300 Waffenfertigkeit oder 6 % mit 305. Das gilt für Fernkampfangriffe und Zweihand-Nahkampfwaffen. Surefooted gibt schon 3 %.
 - **Kritische Trefferchance**, die Resourcefulness am Laufen hält.
 - **Angriffskraft**, die Agility Punkt für Punkt meist schlägt.
 - **Tempo**, das das Timing des Melee Weaving verändert. Was es wirklich wert ist, zeigt sich auf Level 60.
