@@ -149,6 +149,8 @@ export const hubCategories: HubCategory[] = [
       { key: 'rulesets', image: '2026-09-21-wow-forever-ruleset-hero.jpg' },
       // PvP: Rank Points, Honor, ranks, battlegrounds (9 november 2026).
       { key: 'pvp', image: '2026-10-07-wow-forever-alterac-valley-pvp.jpg', isNew: true },
+      // Feast of Winter Veil: quests, recepten, cadeaus, pets (15 december 2026).
+      { key: 'winter-veil', image: '2026-10-31-wow-forever-dun-morogh-snow.jpg', isNew: true },
       // Darkmoon Faire: data, Sayge, tickets, decks (10 november 2026).
       { key: 'darkmoon-faire', image: '2026-11-09-wow-forever-darkmoon-faire-sayge.jpg', isNew: true },
       { key: 'flight-paths', image: '2026-09-28-wow-forever-flight-and-ship-routes-map.jpg' },

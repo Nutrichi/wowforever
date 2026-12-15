@@ -115,16 +115,16 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Grips of Influence",
+     "source": "Onyxia"
+    },
+    {
      "name": "Gloves of Unbound Thought",
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Grovekeeper Grips",
      "source": "Crafted with Leatherworking"
-    },
-    {
-     "name": "Slaghide Gauntlets",
-     "source": "Urok Doomhowl in Blackrock Spire"
     }
    ]
   },
@@ -423,16 +423,16 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Grips of Influence",
+     "source": "Onyxia"
+    },
+    {
      "name": "Gloves of Unbound Thought",
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Grovekeeper Grips",
      "source": "Crafted with Leatherworking"
-    },
-    {
-     "name": "Slaghide Gauntlets",
-     "source": "Urok Doomhowl in Blackrock Spire"
     }
    ]
   },

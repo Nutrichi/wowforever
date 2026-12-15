@@ -67,6 +67,22 @@ export const darkmoonFaire = [
 ] as const;
 
 /**
+ * Events in het spel voor de eventchip in de tweede balk (Nutri, 15 december 2026: de DMF-knop toont ook
+ * events in het spel, met bij hover hoelang ze nog lopen). Elk venster: open op `from` om `hour`
+ * realmtijd, dicht de dag na `to` om `hour` realmtijd, net als de Darkmoon Faire. `short` staat op de chip,
+ * `icon` is een bestand in public/wh. Feast of Winter Veil: 15 december 2026 tot de vroege uren van
+ * 2 januari 2027 (Wowhead, Warcraft Tavern); het uur 06.00 is een aanname, Blizzard noemde het niet.
+ */
+export type WorldEvent = { key: string; name: string; short: string; icon: string; from: string; to: string;
+  hour: number; where: string; guide: string };
+export const worldEvents: WorldEvent[] = [
+  ...darkmoonFaire.map((f) => ({ key: 'dmf', name: 'Darkmoon Faire', short: 'DMF', icon: 'inv_misc_ticket_darkmoon_01',
+    from: f.from, to: f.to, hour: darkmoonHour, where: f.where, guide: '/guides/darkmoon-faire' })),
+  { key: 'winter-veil', name: 'Feast of Winter Veil', short: 'Veil', icon: 'inv_holiday_christmas_present_02',
+    from: '2026-12-15', to: '2027-01-01', hour: 6, where: 'Ironforge, Orgrimmar', guide: '/guides/winter-veil' },
+];
+
+/**
  * De sociale links uit §10. Aangeleverd door Nutri op 14 september 2026.
  * De voettekst laat een link weg zolang zijn URL leeg is, dus leeghalen
  * volstaat om er een te verbergen.

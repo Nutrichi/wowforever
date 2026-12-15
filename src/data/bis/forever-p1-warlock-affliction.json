@@ -5,7 +5,7 @@
  "spec": "affliction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -17,12 +17,12 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Master's Hat",
-     "source": "World drop"
+     "name": "Tempestwing Circlet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
     },
     {
-     "name": "Spellweaver's Turban",
-     "source": "General Drakkisath in Blackrock Spire"
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
     }
    ]
   },
@@ -34,12 +34,12 @@
      "source": "Source not listed yet"
     },
     {
-     "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "name": "Shockseed Amulet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
     },
     {
-     "name": "Dark Advisor's Pendant",
-     "source": "Vectus in Scholomance"
+     "name": "Orb of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
     }
    ]
   },
@@ -49,6 +49,14 @@
     {
      "name": "Demonheart Spaulders",
      "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Mantle of the Timbermaw",
+     "source": "Crafted, pattern from Timbermaw Hold (Revered)"
     }
    ]
   },
@@ -64,8 +72,8 @@
      "source": "Crafted"
     },
     {
-     "name": "Arcanoweave Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Sapphiron Drape",
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -77,12 +85,12 @@
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Robe of Winter Night",
-     "source": "Crafted with Tailoring"
+     "name": "Robe of Withered Boughs",
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Master's Vest",
-     "source": "World drop"
+     "name": "Robe of Winter Night",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -91,15 +99,15 @@
    "items": [
     {
      "name": "Dryad's Wrist Bindings",
-     "source": "Warsong Gulch Exalted Reputation"
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
      "name": "Tearfall Bracers",
      "source": "The Unforgiven in Stratholme"
     },
     {
-     "name": "High Councillor's Bracers",
-     "source": "World drop"
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -111,11 +119,11 @@
      "source": "Unconfirmed (Raid Drop)"
     },
     {
-     "name": "Felcloth Gloves",
-     "source": "Crafted with Tailoring"
+     "name": "Mirewoven Mitts",
+     "source": "Old Gloomlurker in Hyjal Summit"
     },
     {
-     "name": "Gloves of Spell Mastery",
+     "name": "Felcloth Gloves",
      "source": "Crafted with Tailoring"
     }
    ]
@@ -133,7 +141,7 @@
     },
     {
      "name": "Highlander's Cloth Girdle",
-     "source": "The League of Arathor or The Defilers (Honored)"
+     "source": "The Defilers or The League of Arathor (Honored)"
     }
    ]
   },
@@ -145,8 +153,8 @@
      "source": "Well of Sorrow in The Barrow Deeps"
     },
     {
-     "name": "High Councillor's Pants",
-     "source": "World drop"
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
     },
     {
      "name": "Wildweave Pants",
@@ -193,7 +201,7 @@
    "items": [
     {
      "name": "Watcher's Signet of Brilliance",
-     "source": "Reputation reward (Revered)"
+     "source": "The Watchers (Revered)"
     },
     {
      "name": "Emperor's Seal",
@@ -243,12 +251,12 @@
    "slot": "Main-Hand",
    "items": [
     {
-     "name": "Premier Grand Marshal's Mageblade",
-     "source": "PvP vendor Rank 14"
-    },
-    {
      "name": "Eventide Blade",
      "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Premier Grand Marshal's Mageblade",
+     "source": "PvP vendor in Rank 14"
     },
     {
      "name": "Sageblade",
@@ -277,16 +285,16 @@
    "slot": "Two-Hand",
    "items": [
     {
-     "name": "Ironbark Staff",
-     "source": "Arathi Basin Reputation Exalted"
-    },
-    {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
     },
     {
      "name": "Key to the Kingdom",
      "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Ironbark Staff",
+     "source": "The Defilers or The League of Arathor (Exalted)"
     }
    ]
   },
@@ -302,8 +310,8 @@
      "source": "Skul in Stratholme"
     },
     {
-     "name": "Lunar Wand",
-     "source": "World drop"
+     "name": "Sorrow's Reflection",
+     "source": "Well of Sorrow in The Barrow Deeps"
     }
    ]
   }
@@ -317,12 +325,12 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Master's Hat",
-     "source": "World drop"
+     "name": "Tempestwing Circlet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
     },
     {
-     "name": "Spellweaver's Turban",
-     "source": "General Drakkisath in Blackrock Spire"
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
     }
    ]
   },
@@ -334,12 +342,12 @@
      "source": "Source not listed yet"
     },
     {
-     "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "name": "Shockseed Amulet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
     },
     {
-     "name": "Dark Advisor's Pendant",
-     "source": "Vectus in Scholomance"
+     "name": "Orb of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
     }
    ]
   },
@@ -349,6 +357,14 @@
     {
      "name": "Demonheart Spaulders",
      "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Mantle of the Timbermaw",
+     "source": "Crafted, pattern from Timbermaw Hold (Revered)"
     }
    ]
   },
@@ -364,8 +380,8 @@
      "source": "Crafted"
     },
     {
-     "name": "Arcanoweave Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Sapphiron Drape",
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -377,12 +393,12 @@
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Robe of Winter Night",
-     "source": "Crafted with Tailoring"
+     "name": "Robe of Withered Boughs",
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Master's Vest",
-     "source": "World drop"
+     "name": "Robe of Winter Night",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -391,15 +407,15 @@
    "items": [
     {
      "name": "Dryad's Wrist Bindings",
-     "source": "Warsong Gulch Exalted Reputation"
+     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
      "name": "Tearfall Bracers",
      "source": "The Unforgiven in Stratholme"
     },
     {
-     "name": "High Councillor's Bracers",
-     "source": "World drop"
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -411,11 +427,11 @@
      "source": "Unconfirmed (Raid Drop)"
     },
     {
-     "name": "Felcloth Gloves",
-     "source": "Crafted with Tailoring"
+     "name": "Mirewoven Mitts",
+     "source": "Old Gloomlurker in Hyjal Summit"
     },
     {
-     "name": "Gloves of Spell Mastery",
+     "name": "Felcloth Gloves",
      "source": "Crafted with Tailoring"
     }
    ]
@@ -433,7 +449,7 @@
     },
     {
      "name": "Defiler's Cloth Girdle",
-     "source": "The League of Arathor or The Defilers (Honored)"
+     "source": "The Defilers or The League of Arathor (Honored)"
     }
    ]
   },
@@ -445,8 +461,8 @@
      "source": "Well of Sorrow in The Barrow Deeps"
     },
     {
-     "name": "High Councillor's Pants",
-     "source": "World drop"
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
     },
     {
      "name": "Wildweave Pants",
@@ -493,7 +509,7 @@
    "items": [
     {
      "name": "Watcher's Signet of Brilliance",
-     "source": "Reputation reward (Revered)"
+     "source": "The Watchers (Revered)"
     },
     {
      "name": "Emperor's Seal",
@@ -543,12 +559,12 @@
    "slot": "Main-Hand",
    "items": [
     {
-     "name": "Premier High Warlord's Spellblade",
-     "source": "PvP vendor Rank 14"
-    },
-    {
      "name": "Eventide Blade",
      "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Premier High Warlord's Spellblade",
+     "source": "PvP vendor in Rank 14"
     },
     {
      "name": "Sageblade",
@@ -577,16 +593,16 @@
    "slot": "Two-Hand",
    "items": [
     {
-     "name": "Ironbark Staff",
-     "source": "Arathi Basin Reputation Exalted"
-    },
-    {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
     },
     {
      "name": "Key to the Kingdom",
      "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Ironbark Staff",
+     "source": "The Defilers or The League of Arathor (Exalted)"
     }
    ]
   },
@@ -602,8 +618,8 @@
      "source": "Skul in Stratholme"
     },
     {
-     "name": "Lunar Wand",
-     "source": "World drop"
+     "name": "Sorrow's Reflection",
+     "source": "Well of Sorrow in The Barrow Deeps"
     }
    ]
   }

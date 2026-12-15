@@ -5,8 +5,10 @@
  *
  * - Raidchip: telt af naar de launch en naar de eerste raids (zoals vroeger), daarna naar de
  *   volgende reset van de regio. Het paneel toont de raids van de fase met hun spelers en reset.
- * - DMF-chip: het ticket van de Darkmoon Faire, en de tijd tot ze opengaat, of "Live" met de tijd
- *   tot ze sluit. Data in config/site.ts (`darkmoonFaire`).
+ * - Eventchip (was de DMF-chip; Nutri, 15 december 2026: "also shows ingame events", niet breder, en bij
+ *   hover hoelang het event nog loopt): de iconen van alle lopende events over elkaar, anders van het
+ *   eerstvolgende, met "Live" en de tijd van het event dat het eerst sluit. Hover of focus toont per
+ *   event de resterende tijd, plus het volgende event. Data in config/site.ts (`worldEvents`).
  * - Regio: EU of US (Nutri: "EU and US, switchable"), standaard EU, onthouden in localStorage
  *   (`wf-region`). De build rekent in EU; het script zet alles meteen goed voor de bezoeker.
  *
@@ -14,7 +16,7 @@
  */
 import type { Locale } from '../i18n/ui';
 import { localizePath, useTranslations } from '../i18n/utils';
-import { darkmoonFaire, darkmoonHour, foreverHubPath, launchDate, raidPhases, raidsDate, regions } from '../config/site';
+import { worldEvents, foreverHubPath, launchDate, raidPhases, raidsDate, regions } from '../config/site';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -49,9 +51,9 @@ const zoned = (ymd: string, hour: number, tz: string) => {
   return at;
 };
 const dayAfter = (ymd: string) => new Date(Date.parse(`${ymd}T12:00:00Z`) + DAY).toISOString().slice(0, 10);
-const dmfWindow = (f: { from: string; to: string }, r: { tz: string }) => ({
-  open: zoned(f.from, darkmoonHour, r.tz),
-  close: zoned(dayAfter(f.to), darkmoonHour, r.tz),
+const evWindow = (e: { from: string; to: string; hour: number }, r: { tz: string }) => ({
+  open: zoned(e.from, e.hour, r.tz),
+  close: zoned(dayAfter(e.to), e.hour, r.tz),
 });
 
 const raidsAt = Date.parse(raidsDate);
@@ -61,29 +63,40 @@ const raidTarget = raidMode === 'launch' ? launchAt : raidMode === 'raids' ? rai
 const raid = split(raidTarget - now);
 const raidLabel = { launch: t('countdown.label'), raids: t('countdown.raidsLabel'), reset: t('timers.reset') }[raidMode];
 
-const fair = darkmoonFaire.map((f) => ({ ...f, ...dmfWindow(f, regions.eu) })).find((f) => f.close > now);
-const dmfLive = !!fair && fair.open <= now;
-const dmf = fair ? split((dmfLive ? fair.close : fair.open) - now) : null;
-
 const units = { d: [t('countdown.daysOne'), t('countdown.daysMany')], h: [t('countdown.hoursOne'), t('countdown.hoursMany')] };
+/* Lopende events (eerst sluitend vooraan) en het eerstvolgende event. */
+const evs = worldEvents.map((e) => ({ ...e, ...evWindow(e, regions.eu) })).filter((e) => e.close > now);
+const liveEvs = evs.filter((e) => e.open <= now).sort((a, b) => a.close - b.close);
+const nextEv = evs.filter((e) => e.open > now).sort((a, b) => a.open - b.open)[0];
+const chipEvs = liveEvs.length ? liveEvs : nextEv ? [nextEv] : [];
+const evLive = liveEvs.length > 0;
+const ev = chipEvs[0] ? split((evLive ? chipEvs[0].close : chipEvs[0].open) - now) : null;
+const tipRows = [...liveEvs.map((e) => ({ e, live: true })), ...(nextEv ? [{ e: nextEv, live: false }] : [])];
+const unitWord = (n: number, k: 'd' | 'h') => (n === 1 ? units[k][0] : units[k][1]);
+const sayTime = (pattern: string, ms: number) => { const x = split(ms); return pattern
+  .replace('{d}', String(x.days)).replace('{du}', unitWord(x.days, 'd'))
+  .replace('{h}', String(x.hours)).replace('{hu}', unitWord(x.hours, 'h')); };
+
 const data = {
-  launchDate, raidsDate, regions, raidPhases, darkmoonFaire, darkmoonHour, units,
+  launchDate, raidsDate, regions, raidPhases, worldEvents, units,
   text: {
     launch: t('countdown.label'), launchAria: t('countdown.aria'),
     raids: t('countdown.raidsLabel'), raidsAria: t('countdown.raidsAria'),
     reset: t('timers.reset'), resetAria: t('timers.resetAria'),
-    dmfAria: t('timers.dmfAria'), dmfLiveAria: t('timers.dmfLiveAria'),
+    evAria: t('timers.evAria'), evLiveAria: t('timers.evLiveAria'),
+    endsIn: t('timers.endsIn'), startsIn: t('timers.startsIn'),
     players: t('timers.players'), opens: t('timers.opens'), nextReset: t('timers.nextReset'),
-    dmfOpen: t('timers.dmfOpen'), dmfNext: t('timers.dmfNext'), weekly: t('timers.weekly'),
+    evOpen: t('timers.dmfOpen'), evNext: t('timers.dmfNext'), weekly: t('timers.weekly'),
   },
   locale,
 };
 const hubHref = foreverHubPath ? `${localizePath(foreverHubPath, locale)}/` : '';
 const phase = raidPhases[0];
+const icon = (name: string) => `/wh/${name}.jpg`;
 ---
 
 <div class="wf-timers" data-wf-timers data-config={JSON.stringify(data)}>
-  <button type="button" class="wf-chip" data-wf-toggle aria-expanded="false" aria-controls="wf-timers-panel" title={t('timers.open')}>
+  <button type="button" class="wf-chip" data-wf-toggle aria-expanded="false" aria-controls="wf-timers-panel" title={t('timers.openEvents')}>
     <span class="wf-chip__diamond" aria-hidden="true"></span>
     <span class="wf-chip__label" aria-hidden="true" data-wf-raid-label>{raidLabel}</span>
     <span class="wf-chip__value wf-nums" aria-hidden="true">
@@ -92,19 +105,29 @@ const phase = raidPhases[0];
     <span class="wf-sr" data-wf-raid-sr></span>
   </button>
 
-  {fair && (
-    <button type="button" class:list={['wf-chip', 'wf-chip--dmf', { 'is-live': dmfLive }]} data-wf-toggle data-wf-dmf aria-expanded="false" aria-controls="wf-timers-panel" title={t('timers.open')}>
-      <img class="wf-chip__icon" src="/wh/inv_misc_ticket_darkmoon_01.jpg" alt="" width="16" height="16" />
-      <span class="wf-chip__label" aria-hidden="true">{t('timers.dmf')}</span>
-      <span class="wf-chip__live" aria-hidden="true" data-wf-dmf-live hidden={!dmfLive}><span class="wf-chip__dot"></span>{t('timers.live')}</span>
-      <span class="wf-chip__value wf-nums" aria-hidden="true">
-        <span data-wf-dmf-d>{dmf?.days}</span>{t('countdown.dayUnit')}<span data-wf-dmf-h>{pad(dmf?.hours ?? 0)}</span>{t('countdown.hourUnit')}
+  {chipEvs.length > 0 && (
+    <button type="button" class:list={['wf-chip', 'wf-chip--ev', { 'is-live': evLive }]} data-wf-toggle data-wf-ev aria-expanded="false" aria-controls="wf-timers-panel" aria-describedby="wf-ev-tip">
+      <span class="wf-chip__stack" aria-hidden="true" data-wf-ev-icons>
+        {chipEvs.slice(0, 3).map((e) => <img class="wf-chip__icon" src={icon(e.icon)} alt="" width="16" height="16" />)}
       </span>
-      <span class="wf-sr" data-wf-dmf-sr></span>
+      <span class="wf-chip__live" aria-hidden="true" data-wf-ev-live hidden={!evLive}><span class="wf-chip__dot"></span>{t('timers.live')}</span>
+      <span class="wf-chip__value wf-nums" aria-hidden="true">
+        <span data-wf-ev-d>{ev?.days}</span>{t('countdown.dayUnit')}<span data-wf-ev-h>{pad(ev?.hours ?? 0)}</span>{t('countdown.hourUnit')}
+      </span>
+      <span class="wf-sr" data-wf-ev-sr></span>
+      <span class="wf-evtip" id="wf-ev-tip" role="tooltip" data-wf-ev-tip>
+        {tipRows.map(({ e, live }) => (
+          <span class="wf-evtip__row">
+            <img src={icon(e.icon)} alt="" width="18" height="18" />
+            <span class="wf-evtip__name">{e.name}</span>
+            <span class:list={['wf-evtip__time', { 'is-next': !live }]}>{sayTime(live ? t('timers.endsIn') : t('timers.startsIn'), (live ? e.close : e.open) - now)}</span>
+          </span>
+        ))}
+      </span>
     </button>
   )}
 
-  <div class="wf-timers__panel" id="wf-timers-panel" role="dialog" aria-label={t('timers.open')} hidden data-wf-panel>
+  <div class="wf-timers__panel" id="wf-timers-panel" role="dialog" aria-label={t('timers.openEvents')} hidden data-wf-panel>
     <div class="wf-timers__head">
       <span class="wf-timers__region-label">{t('timers.region')}</span>
       <div class="wf-timers__region" role="group" aria-label={t('timers.region')}>
@@ -122,11 +145,10 @@ const phase = raidPhases[0];
     </ul>
     <p class="wf-timers__line" data-wf-raid-line></p>
 
-    {fair && (
+    {evs.length > 0 && (
       <>
-        <h2 class="wf-timers__h"><img src="/wh/inv_misc_ticket_darkmoon_01.jpg" alt="" width="16" height="16" />{t('timers.dmfHead')}</h2>
-        <p class="wf-timers__line" data-wf-dmf-line></p>
-        <p class="wf-timers__line wf-timers__muted" data-wf-dmf-next></p>
+        <h2 class="wf-timers__h">{t('timers.eventsHead')}</h2>
+        <ul class="wf-timers__list wf-timers__events" data-wf-ev-list></ul>
       </>
     )}
 
@@ -168,6 +190,42 @@ const phase = raidPhases[0];
     transform: rotate(45deg);
   }
   .wf-chip__icon { width: 16px; height: 16px; border-radius: 3px; }
+  /* Meerdere events: de iconen schuiven over elkaar, zodat de chip amper breder wordt. */
+  .wf-chip__stack { display: inline-flex; align-items: center; }
+  .wf-chip__stack :global(.wf-chip__icon) { width: 16px; height: 16px; border-radius: 3px; box-shadow: 0 0 0 1.5px var(--wf-bg); }
+  .wf-chip__stack :global(.wf-chip__icon + .wf-chip__icon) { margin-left: -9px; }
+
+  /* Tooltip bij hover of toetsenbordfocus: per event de resterende tijd. Weg zodra het paneel open is. */
+  .wf-chip--ev { position: relative; }
+  .wf-evtip {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: 61;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 230px;
+    padding: 9px 11px;
+    background: linear-gradient(var(--wf-raised), var(--wf-raised)), var(--wf-bg);
+    border: 1px solid var(--wf-border);
+    border-radius: var(--wf-r-card);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+    font-size: 12px;
+    color: var(--wf-text);
+    text-align: left;
+    cursor: default;
+  }
+  @media (hover: hover) {
+    .wf-chip--ev:hover .wf-evtip { display: flex; }
+  }
+  .wf-chip--ev:focus-visible .wf-evtip { display: flex; }
+  .wf-chip--ev[aria-expanded='true'] .wf-evtip { display: none !important; }
+    :global(.wf-evtip__row) { display: grid; grid-template-columns: 18px 1fr; grid-template-rows: auto auto; column-gap: 8px; align-items: center; }
+  :global(.wf-evtip__row img) { grid-row: span 2; border-radius: 3px; }
+  :global(.wf-evtip__name) { font-weight: 600; }
+  :global(.wf-evtip__time) { color: var(--wf-accent); }
+  :global(.wf-evtip__time.is-next) { color: var(--wf-muted); }
 
   .wf-chip__label {
     font-family: var(--wf-display);
@@ -217,12 +275,11 @@ const phase = raidPhases[0];
   @media (max-width: 749px) {
     .wf-timers { gap: 6px; }
     .wf-chip { padding: 5px 9px; gap: 6px; }
-    .wf-chip--dmf .wf-chip__label { display: none; }
-    .wf-chip--dmf .wf-chip__live { font-size: 0; gap: 0; }
+    .wf-chip--ev .wf-chip__live { font-size: 0; gap: 0; }
   }
   /* Smalle telefoons: ook het woord bij de raidchip weg; het paneel legt het uit. Tot 449 px (was 420; op 421-440 liep de balk over twee regels). */
   @media (max-width: 449px) {
-    .wf-chip[data-wf-toggle]:not(.wf-chip--dmf) .wf-chip__label { display: none; }
+    .wf-chip[data-wf-toggle]:not(.wf-chip--ev) .wf-chip__label { display: none; }
   }
   /* Smalste telefoons (360-389 px): minder lucht, anders past het Duits en Spaans niet op één regel. */
   @media (max-width: 389px) {
@@ -279,12 +336,18 @@ const phase = raidPhases[0];
   .wf-timers__meta { color: var(--wf-muted); }
   .wf-timers__line { margin: 6px 0 0; }
   .wf-timers__muted { color: var(--wf-muted); }
+  .wf-timers__events :global(li) { display: flex; gap: 10px; padding: 5px 0; border-bottom: 1px solid var(--wf-border); justify-content: flex-start; align-items: flex-start; }
+  .wf-timers__events :global(img) { flex: none; margin-top: 2px; border-radius: 3px; }
+  .wf-timers__events :global(a) { color: var(--wf-text); font-weight: 600; text-decoration: none; }
+  .wf-timers__events :global(a:hover) { color: var(--wf-accent); }
+  .wf-timers__events :global(.wf-ev-muted) { color: var(--wf-muted); }
   .wf-timers__hub { display: inline-block; margin-top: 12px; color: var(--wf-accent); font-size: 12px; }
 </style>
 
 <script>
   type Reg = { day: number; hourUtc: number; tz: string };
-  type Fair = { from: string; to: string; where: string };
+  type Ev = { key: string; name: string; short: string; icon: string; from: string; to: string; hour: number;
+    where: string; guide: string; open: number; close: number };
   const root = document.querySelector<HTMLElement>('[data-wf-timers]');
 
   if (root) {
@@ -327,11 +390,19 @@ const phase = raidPhases[0];
       return at;
     };
     const dayAfter = (ymd: string) => new Date(Date.parse(`${ymd}T12:00:00Z`) + DAY).toISOString().slice(0, 10);
-    const win = (f: Fair, r: Reg) => ({
-      ...f,
-      open: zoned(f.from, C.darkmoonHour, r.tz),
-      close: zoned(dayAfter(f.to), C.darkmoonHour, r.tz),
+    const win = (e: Ev, r: Reg): Ev => ({
+      ...e,
+      open: zoned(e.from, e.hour, r.tz),
+      close: zoned(dayAfter(e.to), e.hour, r.tz),
     });
+    const sayEv = (pattern: string, ms: number, name = '') => { const x = split(ms); return say(pattern, x.d, x.h).replace('{name}', name); };
+    const prefix = C.locale === 'en' ? '' : `/${C.locale}`;
+    const img = (name: string, size: number) => {
+      const el = document.createElement('img');
+      el.src = `/wh/${name}.jpg`; el.alt = ''; el.width = size; el.height = size;
+      return el;
+    };
+    const span = (cls: string, text: string) => { const el = document.createElement('span'); el.className = cls; el.textContent = text; return el; };
     const when = (ms: number) => new Intl.DateTimeFormat(C.locale, {
       weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
     }).format(new Date(ms));
@@ -357,25 +428,54 @@ const phase = raidPhases[0];
         ? `${C.text.nextReset}${sep}${when(target)}`
         : `${C.text.opens}${sep}${when(raids)}`);
 
-      // Darkmoon Faire
-      const dmfBtn = $('[data-wf-dmf]');
-      const fairs = (C.darkmoonFaire as Fair[]).map((f) => win(f, r)).filter((f) => f.close > now);
-      const f = fairs[0];
-      if (dmfBtn) dmfBtn.hidden = !f;
-      if (f) {
-        const live = f.open <= now;
-        const b = split((live ? f.close : f.open) - now);
-        dmfBtn?.classList.toggle('is-live', live);
-        const liveEl = $('[data-wf-dmf-live]');
+      // Events in het spel
+      const evBtn = $('[data-wf-ev]');
+      const evs = (C.worldEvents as Ev[]).map((e) => win(e, r)).filter((e) => e.close > now);
+      const liveEvs = evs.filter((e) => e.open <= now).sort((x, y) => x.close - y.close);
+      const nextEv = evs.filter((e) => e.open > now).sort((x, y) => x.open - y.open)[0];
+      const chip = liveEvs.length ? liveEvs : nextEv ? [nextEv] : [];
+      if (evBtn) evBtn.hidden = !chip.length;
+      if (chip.length) {
+        const live = liveEvs.length > 0;
+        const first = chip[0];
+        const b = split((live ? first.close : first.open) - now);
+        evBtn?.classList.toggle('is-live', live);
+        const liveEl = $('[data-wf-ev-live]');
         if (liveEl) liveEl.hidden = !live;
-        set('[data-wf-dmf-d]', String(b.d));
-        set('[data-wf-dmf-h]', pad(b.h));
-        set('[data-wf-dmf-sr]', say(live ? C.text.dmfLiveAria : C.text.dmfAria, b.d, b.h, f.where));
-        set('[data-wf-dmf-line]', live
-          ? `${f.where}. ${C.text.dmfOpen} ${when(f.close)}`
-          : `${f.where}. ${C.text.opens}${sep}${when(f.open)}`);
-        const n = fairs[1];
-        set('[data-wf-dmf-next]', n ? `${C.text.dmfNext}${sep}${n.where}, ${day(n.open)}` : '');
+        set('[data-wf-ev-d]', String(b.d));
+        set('[data-wf-ev-h]', pad(b.h));
+        $('[data-wf-ev-icons]')?.replaceChildren(...chip.slice(0, 3).map((e) => {
+          const el = img(e.icon, 16); el.className = 'wf-chip__icon'; return el;
+        }));
+        const rows = [...liveEvs.map((e) => ({ e, live: true })), ...(nextEv ? [{ e: nextEv, live: false }] : [])];
+        $('[data-wf-ev-tip]')?.replaceChildren(...rows.map(({ e, live: on }) => {
+          const row = span('wf-evtip__row', '');
+          row.append(img(e.icon, 18), span('wf-evtip__name', e.name),
+            span('wf-evtip__time' + (on ? '' : ' is-next'), sayEv(on ? C.text.endsIn : C.text.startsIn, (on ? e.close : e.open) - now)));
+          return row;
+        }));
+        set('[data-wf-ev-sr]', rows.map(({ e, live: on }) =>
+          sayEv(on ? C.text.evLiveAria : C.text.evAria, (on ? e.close : e.open) - now, e.name)).join('. '));
+      }
+      // Paneel: per event het lopende of eerstvolgende venster, de Darkmoon Faire ook met de volgende.
+      const list = $('[data-wf-ev-list]');
+      if (list) {
+        const seen = new Set<string>();
+        const items: HTMLElement[] = [];
+        [...evs].sort((x, y) => x.open - y.open).forEach((e) => {
+          if (seen.has(e.key)) return;
+          seen.add(e.key);
+          const on = e.open <= now;
+          const li = document.createElement('li');
+          const a = document.createElement('a'); a.href = `${prefix}${e.guide}/`; a.textContent = e.name;
+          const body = document.createElement('span');
+          body.append(a, document.createElement('br'), span('', `${e.where}. ${on ? `${C.text.evOpen} ${when(e.close)}` : `${C.text.opens}${sep}${when(e.open)}`}`));
+          const later = on ? evs.find((n) => n.key === e.key && n.open > e.close) : undefined;
+          if (later) body.append(document.createElement('br'), span('wf-timers__muted wf-ev-muted', `${C.text.evNext}${sep}${later.where}, ${day(later.open)}`));
+          li.append(img(e.icon, 16), body);
+          items.push(li);
+        });
+        list.replaceChildren(...items);
       }
     };
 

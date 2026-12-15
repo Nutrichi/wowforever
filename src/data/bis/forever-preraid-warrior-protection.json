@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-29",
+ "updated": "2026-12-15",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -63,10 +63,6 @@
   {
    "slot": "Back",
    "items": [
-    {
-     "name": "Stalwart Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
     {
      "name": "Shifting Cloak",
      "source": "Crafted"
@@ -183,16 +179,16 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Exalted)"
-    },
-    {
-     "name": "Blackstone Ring",
-     "source": "Princess Theradras"
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Magni's Will",
      "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath"
     }
    ]
   },
@@ -200,16 +196,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Cutthroat's Signet",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
      "name": "Blackstone Ring",
      "source": "Princess Theradras"
     },
     {
      "name": "Magni's Will",
      "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath"
     }
    ]
   },

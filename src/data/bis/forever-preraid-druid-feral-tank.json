@@ -5,7 +5,7 @@
  "spec": "feral-tank",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -32,10 +32,6 @@
     {
      "name": "Horn of Ve'han",
      "source": "Reward from the quest Work Well Done"
-    },
-    {
-     "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
     },
     {
      "name": "Beads of Ogre Might",
@@ -79,10 +75,6 @@
     {
      "name": "Feralheart Armor",
      "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Timbermaw Tunic",
-     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Songbird Blouse",
@@ -146,7 +138,7 @@
     },
     {
      "name": "Sentinel's Lizardhide Pants",
-     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     },
     {
      "name": "Warbear Woolies",
@@ -175,12 +167,12 @@
      "source": "Reward from the quest Hidden Treasures"
     },
     {
-     "name": "Thrall's Resolve",
-     "source": "Reward from the quest The Princess Saved?"
-    },
-    {
      "name": "Band of Flesh",
      "source": "Ramstein the Gorger"
+    },
+    {
+     "name": "Naglering",
+     "source": "Golem Lord Argelmach"
     }
    ]
   },
@@ -192,12 +184,12 @@
      "source": "Reward from the quest Blackmaw Reclamation"
     },
     {
-     "name": "Thrall's Resolve",
-     "source": "Reward from the quest The Princess Saved?"
-    },
-    {
      "name": "Band of Flesh",
      "source": "Ramstein the Gorger"
+    },
+    {
+     "name": "Naglering",
+     "source": "Golem Lord Argelmach"
     }
    ]
   },
@@ -241,10 +233,6 @@
     {
      "name": "Idol of Brutality",
      "source": "Magistrate Barthilas"
-    },
-    {
-     "name": "Enraged Idol",
-     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }
@@ -273,10 +261,6 @@
     {
      "name": "Horn of Ve'han",
      "source": "Reward from the quest Work Well Done"
-    },
-    {
-     "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
     },
     {
      "name": "Beads of Ogre Might",
@@ -320,10 +304,6 @@
     {
      "name": "Feralheart Armor",
      "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Timbermaw Tunic",
-     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Songbird Blouse",
@@ -387,7 +367,7 @@
     },
     {
      "name": "Outrider's Lizardhide Pants",
-     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     },
     {
      "name": "Warbear Woolies",
@@ -416,12 +396,12 @@
      "source": "Reward from the quest Hidden Treasures"
     },
     {
-     "name": "Thrall's Resolve",
-     "source": "Reward from the quest The Princess Saved?"
-    },
-    {
      "name": "Band of Flesh",
      "source": "Ramstein the Gorger"
+    },
+    {
+     "name": "Naglering",
+     "source": "Golem Lord Argelmach"
     }
    ]
   },
@@ -433,12 +413,12 @@
      "source": "Reward from the quest Blackmaw Reclamation"
     },
     {
-     "name": "Thrall's Resolve",
-     "source": "Reward from the quest The Princess Saved?"
-    },
-    {
      "name": "Band of Flesh",
      "source": "Ramstein the Gorger"
+    },
+    {
+     "name": "Naglering",
+     "source": "Golem Lord Argelmach"
     }
    ]
   },
@@ -482,10 +462,6 @@
     {
      "name": "Idol of Brutality",
      "source": "Magistrate Barthilas"
-    },
-    {
-     "name": "Enraged Idol",
-     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }

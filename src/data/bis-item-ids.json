@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20220,
+      "id": 20069,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18469,
+      "id": 18467,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -36416,6 +36416,24 @@
       "kind": "item",
       "id": 279489,
       "icon": "inv_belt_15",
+      "quality": 4
+    },
+    "Tempestwing Circlet": {
+      "kind": "item",
+      "id": 278280,
+      "icon": "inv_helmet_32",
+      "quality": 4
+    },
+    "Mirewoven Mitts": {
+      "kind": "item",
+      "id": 278413,
+      "icon": "inv_gauntlets_16",
+      "quality": 4
+    },
+    "Sorrow's Reflection": {
+      "kind": "item",
+      "id": 278667,
+      "icon": "inv_wand_1h_raidbarrowc60_d_01",
       "quality": 4
     }
   }
