@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Beast Mastery Hunter: build de nivel 60 y rotación"
 description: "El Beast Mastery Hunter en WoW Forever: la build 31/20/0 para el nivel 60, Summon Hawk y Bestial Wrath, la rotación a un objetivo y en área, las mascotas, el maná, los stats y las razas."
 short: "Beast Mastery Hunter"
-updated: 2026-12-14
+updated: 2026-12-07
 lang: es
 manual: true
 faq:
@@ -151,7 +151,7 @@ Tu mascota es buena parte de tu daño, así que mantenla viva y en el objetivo. 
 A nivel 60 el orden es: golpe hasta el 8 %, probabilidad de crítico, celeridad, Agilidad, Intelecto, poder de ataque, Espíritu, Aguante. Lo que hace cada stat:
 
 - **Agilidad**: 2 de poder de ataque a distancia por punto y crítico, más o menos un 1% por cada 53 de Agilidad en el nivel 60. Tu mascota recibe el 100% de tu crítico y el 10% de tu poder de ataque.
-- **Índice de golpe**: contra un jefe de nivel 63 basta un 8%: tus habilidades y tus disparos automáticos a distancia ya no fallan.
+- **Índice de golpe**: contra un jefe de nivel 63 necesitas un 9% con 300 de habilidad con armas, o un 6% con 305.
 - **Probabilidad de crítico**, que también cuenta para tu mascota.
 - **Poder de ataque**, que la Agilidad suele superar punto por punto.
 - **Celeridad**, para que tus habilidades vuelvan antes.

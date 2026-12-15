@@ -3,7 +3,7 @@ title: "Le PvP de WoW Forever expliqué : Rank Points, Honor et chaque rang"
 metaTitle: "PvP WoW Forever : Rank Points (RP), Honor et les 14 rangs"
 description: "Comment marche le PvP dans WoW Forever : Rank Points (RP) et plafond hebdo, Honor, Marks of Honor, les 14 rangs et leurs récompenses, champs de bataille et Darkspear Islands."
 short: "PvP"
-updated: 2026-12-11
+updated: 2026-12-15
 lang: fr
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever"
   - name: "Wowhead, PvP overview in Forever"
     url: "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+  - name: "Wowhead, PvP gear buff"
+    url: "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
 ---
 Le PvP de WoW Forever repose sur deux chiffres : les Rank Points (RP) et l'Honor. Les Rank Points vous font monter dans les 14 rangs du jeu original, l'Honor achète l'équipement. Ce guide explique les deux, liste chaque rang avec sa récompense et montre où s'inscrire et ce que rapportent les champs de bataille.
 
@@ -62,6 +64,8 @@ Au niveau 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/np
 L'Honor, c'est ce que vous dépensez. Vous l'obtenez en battant des joueurs, en terminant des champs de bataille et des quêtes PvP, là aussi avec un bonus pendant la semaine spéciale. Blizzard a équilibré l'Honor par champ de bataille : Alterac Valley n'est plus la seule carte qui vaut le coup.
 
 Le set PvP rare (bleu) ne demande aucun rang, seulement de l'Honor. Pour rendre une pièce épique, vous achetez un Premier Emboldened Seal pour cet emplacement, et ces sceaux demandent un rang (voir le tableau). Les spécialisations qui n'avaient jamais d'équipement PvP, comme le Shaman soigneur ou en mêlée, ont désormais leur propre set.
+
+Blizzard a annoncé le 14 décembre que l'armure JcJ épique passe au niveau d'objet 68, les torses et jambes épiques à 70, et les armes du rang 14 à 68 avec plus d'Endurance. Le changement arrive avec un prochain hotfix, voir [notre article](/fr/news/epic-pvp-gear-goes-to-item-level-68-and-70/).
 
 ## Les 14 rangs et leurs récompenses
 

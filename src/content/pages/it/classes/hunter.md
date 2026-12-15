@@ -3,7 +3,7 @@ title: "Hunter in WoW Forever"
 metaTitle: "WoW Forever Hunter: spec, talenti, rotazione, BiS e livelli"
 description: "Tutto sullo Hunter di WoW Forever in una pagina: Beast Mastery, Marksmanship e Survival, talenti, rotazione, statistiche, liste BiS, livellamento, famigli, razze e consigli."
 short: "Hunter"
-updated: 2026-12-14
+updated: 2026-11-18
 lang: it
 manual: true
 toc: true
@@ -61,7 +61,7 @@ Il [calcolatore dei talenti](/it/talents/hunter/) contiene gli alberi dello Hunt
 
 | Spec | Statistiche, dalla più importante |
 |---|---|
-| **Tutte le spec** | Colpire fino al limite (8% contro un boss di livello 63), Agility, probabilità di critico, potere d’attacco, celerità, Intellect |
+| **Tutte le spec** | Colpire fino al limite (9% contro un boss di livello 63 con 300 di abilità con le armi), Agility, probabilità di critico, potere d’attacco, celerità, Intellect |
 
 Agility dà 2 punti di potere d’attacco a distanza per punto e probabilità di critico. Il famiglio di Beast Mastery riceve anche la tua probabilità di critico. Ogni guida di spec spiega i dettagli.
 

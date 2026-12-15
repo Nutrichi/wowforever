@@ -3,7 +3,7 @@ title: "PvP in WoW Forever uitgelegd: Rank Points, Honor en elke rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor en alle 14 ranks"
 description: "Zo werkt PvP in WoW Forever: Rank Points (RP) en de weeklimiet, Honor, Marks of Honor, alle 14 ranks met hun beloningen, battlegrounds, brackets en Darkspear Islands."
 short: "PvP"
-updated: 2026-12-11
+updated: 2026-12-15
 lang: nl
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever"
   - name: "Wowhead, PvP overview in Forever"
     url: "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+  - name: "Wowhead, PvP gear buff"
+    url: "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
 ---
 PvP in WoW Forever draait om twee getallen: Rank Points (RP) en Honor. Met Rank Points klim je door de 14 ranks van het originele spel, met Honor koop je de gear. Deze gids legt beide uit, zet elke rank met zijn beloning op een rij en toont waar je in de wachtrij gaat en wat de battlegrounds opleveren.
 
@@ -62,6 +64,8 @@ Op level 60 geeft <a class="wf-wh wf-plain" href="https://www.wowhead.com/foreve
 Honor is wat je uitgeeft. Je krijgt het voor het verslaan van spelers, het uitspelen van battlegrounds en PvP-quests, ook hier met extra tijdens de feestweek. Blizzard heeft de Honor per battleground gelijkgetrokken, zodat Alterac Valley niet langer de enige map is die loont.
 
 De rare (blauwe) PvP-set vraagt helemaal geen rank, alleen Honor. Om een stuk episch te maken koop je een Premier Emboldened Seal voor dat vak, en die zegels vragen wel een rank (zie de tabel). Specs die nooit PvP-gear hadden, zoals healende of melee-Shamans, krijgen nu hun eigen set.
+
+Blizzard kondigde op 14 december aan dat epic PvP-armor naar item level 68 gaat, epic borststukken en broeken naar 70, en de wapens van Rank 14 naar 68 met meer Stamina. De wijziging komt met een latere hotfix, zie [ons bericht](/nl/news/epic-pvp-gear-goes-to-item-level-68-and-70/).
 
 ## Alle 14 ranks en hun beloningen
 

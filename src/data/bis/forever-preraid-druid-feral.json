@@ -27,7 +27,7 @@
    "items": [
     {
      "name": "Amulet of the Darkmoon",
-     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate: [money currency=515,1200]"
+     "source": "Darkmoon Faire 1200 Ticket reward"
     },
     {
      "name": "Mark of Fordring",
@@ -69,7 +69,7 @@
     },
     {
      "name": "Howler's Furs",
-     "source": "Pix Xizzix; 75 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -125,7 +125,7 @@
    "items": [
     {
      "name": "Shifter's Belt",
-     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,100]"
+     "source": "Reals vendor in Booty Bay (100 Reals)"
     },
     {
      "name": "Might of the Timbermaw",
@@ -193,7 +193,7 @@
    "items": [
     {
      "name": "Cutthroat's Signet",
-     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Magma Forged Band",
@@ -214,7 +214,7 @@
     },
     {
      "name": "Adaptive Combat Assistant",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Bolt's Charged Eyeball",
@@ -231,7 +231,7 @@
     },
     {
      "name": "Adaptive Combat Assistant",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Bolt's Charged Eyeball",
@@ -269,7 +269,7 @@
     },
     {
      "name": "Howling Idol",
-     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,50]"
+     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }
@@ -293,7 +293,7 @@
    "items": [
     {
      "name": "Amulet of the Darkmoon",
-     "source": "1200 Tickets in Amulet of the Darkmoon Gelvas Grimegate: [money currency=515,1200]"
+     "source": "Darkmoon Faire 1200 Ticket reward"
     },
     {
      "name": "Mark of Fordring",
@@ -335,7 +335,7 @@
     },
     {
      "name": "Howler's Furs",
-     "source": "Pix Xizzix; 75 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -391,7 +391,7 @@
    "items": [
     {
      "name": "Shifter's Belt",
-     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,100]"
+     "source": "Reals vendor in Booty Bay (100 Reals)"
     },
     {
      "name": "Might of the Timbermaw",
@@ -459,7 +459,7 @@
    "items": [
     {
      "name": "Cutthroat's Signet",
-     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,75]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Magma Forged Band",
@@ -480,7 +480,7 @@
     },
     {
      "name": "Adaptive Combat Assistant",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Bolt's Charged Eyeball",
@@ -497,7 +497,7 @@
     },
     {
      "name": "Adaptive Combat Assistant",
-     "source": "Pix Xizzix (Stranglethorn Vale)"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Bolt's Charged Eyeball",
@@ -535,7 +535,7 @@
     },
     {
      "name": "Howling Idol",
-     "source": "Pix Xizzix (Stranglethorn Vale): [money currency=3469,50]"
+     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }

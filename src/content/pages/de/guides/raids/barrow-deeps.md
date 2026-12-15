@@ -3,7 +3,7 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die acht Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: de
 manual: true
 faq:
@@ -40,6 +40,10 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/"
   - name: "Aggrend auf X, Schwierigkeit der Schlachtzüge"
     url: "https://x.com/AggrendWoW/status/2131069938228179307"
+  - name: "Mobalytics, Barrow Deeps boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 Die Barrow Deeps sind der erste Raid für 10 Spieler in WoW Forever. 10.000 Jahre lang saß Illidan Stormrage hier gefangen; jetzt sind die Gänge unter Mount Hyjal offen. The Watchers, die Kerkermeister und Marshals der Nachtelfen, bewachen die Tunnel. Der Raid öffnete am 9. Dezember, und dieser Guide wächst mit dem, was Gruppen herausfinden.
 
@@ -104,7 +108,7 @@ Die fünf offenen Bosse, in der Reihenfolge, in der die meisten Gruppen sie von 
 
 Zwei Tanks, zwei Heiler. Räumt den Raum leer und tankt ihn in einer Ecke, damit der Schlachtzug Platz zum Verteilen hat.
 
-- **Bitter Cold** stapelt sich den ganzen Kampf auf den Tanks und lässt **Rime Slam** härter treffen. Spottet nach jedem Rime Slam, damit der andere Tank hochgeheilt werden kann.
+- **Bitter Cold** stapelt sich den ganzen Kampf auf den Tanks und lässt **Rime Slam** härter treffen. Spottet nach jedem Rime Slam, damit der andere Tank hochgeheilt werden kann. Jeder Stapel gibt Rime Slam 2 % mehr. Manche Gruppen wechseln erst bei 15 bis 20 Stapeln; die Tanks heben ihre Verteidigungen dann fürs Ende auf.
 - Er wirft Felsbrocken, die alle im Umkreis von 5 Metern um das Ziel treffen und zurückstoßen. Bleibt verteilt und geht raus, bevor sie landen.
 - **Stalagmite Upheaval** trifft zwei zufällige Spieler und alle im Umkreis von 5 Metern um sie. Ausweichen geht nicht; Verteilen hält den Schaden klein.
 - **Frigid Squall** zieht alle im Umkreis von 35 Metern 10 Sekunden lang zu ihm, dazu kommt ein Blizzard. Lauft von ihm weg: Ihr seid etwas schneller als der Sog. Am Ende schlägt er auf den Boden, mit schwerem Schaden im Umkreis von 20 Metern und einer Void Zone, also bleibt mindestens 20 Meter weg.
@@ -116,7 +120,7 @@ Ein Tank reicht, ein zweiter hilft beim Aufnehmen der Adds; zwei Heiler. Bringt 
 
 - **Chain Lightning** springt auf Spieler im Umkreis von 5 Metern über. Bleibt den ganzen Kampf verteilt.
 - Er beschwört jeweils zwei Totems. Reihenfolge beim Töten: **Fire** (eine Fire Nova, die mit jedem Puls stärker wird), **Air** (stapelndes Angriffstempo für den Boss), **Water** (sperrt einen Spieler in eine schädliche Blase, sofort zerstören), **Earth** (eine Gruppe Raging Rumblers, die auf die Heiler losgeht: Totem töten oder sie tanken).
-- Bei 30 % bringt **Totemic Resurgence** alle vier Totems auf einmal und heilt jedes lebende Totem voll. Fire und Air müssen vor 30 % tot sein. Danach beschwört er weiter Totems.
+- Bei 30 % bringt **Totemic Resurgence** alle vier Totems auf einmal und heilt jedes lebende Totem voll. Fire und Air müssen vor 30 % tot sein. Danach beschwört er weiter Totems. Halte Flächenschaden auf dem Boss um 30 % zurück, solange ein Fire Totem steht: Totemic Resurgence heilt es voll, mit seiner schon starken Fire Nova.
 
 ### Khalith the Dreadspinner und Broodweaver Arrax
 
@@ -141,7 +145,7 @@ Zwei Tanks, zwei Heiler. Räumt zuerst den Raum leer. Ein Tank vor ihm mit dem R
 
 Ein Tank, der zweite Tank spielt Schaden; zwei Heiler. Der Kampf erinnert stark an Vaelastrasz in Blackwing Lair.
 
-- **Power Overwhelming** trifft drei Spieler: kostenlose Zauber und stapelndes Tempo, aber auch stapelnder Schaden für sie und alle im Umkreis von 8 Metern. Bleibt verteilt; Nahkämpfer können rund um den Boss stehen.
+- **Power Overwhelming** trifft drei Spieler: kostenlose Zauber und stapelndes Tempo, aber auch stapelnder Schaden für sie und alle im Umkreis von 8 Metern. Bleibt verteilt; Nahkämpfer können rund um den Boss stehen. Seit dem 14. Dezember kannst du mit Power Overwhelming und Clearcasting gleichzeitig wieder Zauber wirken, und Power Overwhelming wirkt außerhalb des Raids nicht mehr.
 - **Corrupted Tears** kommen zu dritt. Getötet hinterlassen sie eine Pfütze: Stellt euch hinein, um Power Overwhelming loszuwerden. Es gibt immer genug für alle.
 - Behaltet den Buff, solange ihr ihn tragen könnt: Eure Schadensverursacher brauchen ihn gegen den Enrage. Ein Heiler mit dem Buff kann die teuren Heilungen spammen.
 - **Merciless Flood** trifft den Schlachtzug und **Hydraulic Press** den Tank, beide mit Frostschaden. Heilt durch; Frostwiderstand hilft.

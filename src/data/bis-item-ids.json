@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18467,
+      "id": 18466,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -36326,6 +36326,96 @@
       "kind": "item",
       "id": 278405,
       "icon": "spell_nature_crystalball",
+      "quality": 4
+    },
+    "Shockseed Amulet": {
+      "kind": "item",
+      "id": 278546,
+      "icon": "inv_jewelry_necklace_16",
+      "quality": 4
+    },
+    "Decayer's Drape": {
+      "kind": "item",
+      "id": 278270,
+      "icon": "inv_cape_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Robe of Withered Boughs": {
+      "kind": "item",
+      "id": 278236,
+      "icon": "inv_chest_cloth_42",
+      "quality": 4
+    },
+    "Vest of Unshackled Beasts": {
+      "kind": "item",
+      "id": 278541,
+      "icon": "inv_chest_cloth_01",
+      "quality": 4
+    },
+    "Bracers of the Unmade King": {
+      "kind": "item",
+      "id": 280208,
+      "icon": "inv_bracer_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Gloves of Unbound Thought": {
+      "kind": "item",
+      "id": 279485,
+      "icon": "inv_gauntlets_70",
+      "quality": 4
+    },
+    "Wildkeeper's Cord": {
+      "kind": "item",
+      "id": 278204,
+      "icon": "inv_belt_22",
+      "quality": 4
+    },
+    "Cabochon-Stitched Leggings": {
+      "kind": "item",
+      "id": 278663,
+      "icon": "inv_pants_leather_21",
+      "quality": 4
+    },
+    "Moonscribe Trousers": {
+      "kind": "item",
+      "id": 278520,
+      "icon": "inv_pants_cloth_12",
+      "quality": 4
+    },
+    "Summitrider Footpads": {
+      "kind": "item",
+      "id": 278274,
+      "icon": "inv_boots_cloth_07",
+      "quality": 4
+    },
+    "Ring of Violet Diamonds": {
+      "kind": "item",
+      "id": 278921,
+      "icon": "inv_jewelry_ring_09",
+      "quality": 4
+    },
+    "Bandalar's Grasp": {
+      "kind": "item",
+      "id": 278209,
+      "icon": "inv_hand_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Vambraces of Echoing Stone": {
+      "kind": "item",
+      "id": 279494,
+      "icon": "inv_bracer_04",
+      "quality": 4
+    },
+    "Grips of Influence": {
+      "kind": "item",
+      "id": 278552,
+      "icon": "inv_glove_leather_skybornec60_b_02",
+      "quality": 4
+    },
+    "Starcaller Cord": {
+      "kind": "item",
+      "id": 279489,
+      "icon": "inv_belt_15",
       "quality": 4
     }
   }

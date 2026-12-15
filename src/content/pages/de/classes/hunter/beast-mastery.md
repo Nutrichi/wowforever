@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Beast Mastery Hunter: Build für Level 60 und Rotation"
 description: "Der Beast Mastery Hunter in WoW Forever: der Build 31/20/0 für Level 60, Summon Hawk und Bestial Wrath, die Rotation gegen ein Ziel und mehrere, Begleiter, Mana, Werte und Völker."
 short: "Beast Mastery Hunter"
-updated: 2026-12-14
+updated: 2026-12-07
 lang: de
 manual: true
 faq:
@@ -151,7 +151,7 @@ Dein Begleiter ist ein großer Teil deines Schadens, also halte ihn am Leben und
 Auf Level 60 ist die Reihenfolge: Trefferchance bis 8 %, kritische Trefferchance, Tempo, Beweglichkeit, Intelligenz, Angriffskraft, Willenskraft, Ausdauer. Was jeder Wert bringt:
 
 - **Beweglichkeit**: 2 Fernkampfangriffskraft pro Punkt und kritische Trefferchance, etwa 1 % pro 53 Beweglichkeit auf Level 60. Dein Begleiter erhält 100 % deiner kritischen Trefferchance und 10 % deiner Angriffskraft.
-- **Trefferwertung**: Gegen einen Boss der Stufe 63 reichen 8 %: Deine Fähigkeiten und automatischen Fernkampfschüsse verfehlen dann nicht mehr.
+- **Trefferwertung**: Gegen einen Boss der Stufe 63 brauchst du 9 % mit 300 Waffenfertigkeit oder 6 % mit 305.
 - **Kritische Trefferchance**, die auch für deinen Begleiter zählt.
 - **Angriffskraft**, die Beweglichkeit Punkt für Punkt meist schlägt.
 - **Tempo**, damit deine Fähigkeiten früher bereit sind.

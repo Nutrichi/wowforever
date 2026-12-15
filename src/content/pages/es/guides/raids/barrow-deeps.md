@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los ocho jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: es
 manual: true
 faq:
@@ -40,6 +40,10 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/"
   - name: "Aggrend en X, dificultad de las bandas"
     url: "https://x.com/AggrendWoW/status/2131069938228179307"
+  - name: "Mobalytics, Barrow Deeps boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 10.000 años encerraron a Illidan Stormrage; ahora sus galerías bajo Mount Hyjal están abiertas. The Watchers, los carceleros y marshals de los elfos de la noche, vigilan los túneles. La banda abrió el 9 de diciembre, y esta guía crece a medida que los grupos descubren más.
 
@@ -104,7 +108,7 @@ Los cinco jefes abiertos, en el orden en que la mayoría de los grupos los encue
 
 Dos tanques, dos sanadores. Limpia la sala y tanquéalo en una esquina, para que la banda tenga sitio para separarse.
 
-- **Bitter Cold** se acumula en los tanques durante todo el combate y hace que **Rime Slam** golpee más fuerte. Provoca después de cada Rime Slam, para que el otro tanque pueda recuperarse.
+- **Bitter Cold** se acumula en los tanques durante todo el combate y hace que **Rime Slam** golpee más fuerte. Provoca después de cada Rime Slam, para que el otro tanque pueda recuperarse. Cada acumulación añade un 2 % a Rime Slam. Algunos grupos solo cambian a las 15 a 20 acumulaciones; los tanques guardan entonces sus defensivos para el final.
 - Lanza rocas que golpean a todos a 5 metros del objetivo y los derriban hacia atrás. Mantente separado y sal antes de que caigan.
 - **Stalagmite Upheaval** golpea a dos jugadores al azar y a todos a 5 metros de ellos. No se puede esquivar; separarse lo mantiene bajo.
 - **Frigid Squall** atrae hacia él a todos a 35 metros durante 10 segundos, con una Blizzard encima. Corre lejos de él: eres algo más rápido que la atracción. Al final golpea el suelo, con mucho daño a 20 metros y una zona de vacío, así que quédate al menos a 20 metros.
@@ -116,7 +120,7 @@ Basta un tanque, un segundo ayuda a recoger los adds; dos sanadores. Lleva daño
 
 - **Chain Lightning** salta a jugadores a 5 metros. Mantente separado todo el combate.
 - Invoca dos tótems cada vez. Orden para matarlos: **Fire** (una Fire Nova que crece con cada pulso), **Air** (velocidad de ataque acumulable para el jefe), **Water** (encierra a un jugador en una burbuja que hace daño, rómpela enseguida), **Earth** (una manada de Raging Rumblers que va a por los sanadores: mata el tótem o tanquéalos).
-- Al 30%, **Totemic Resurgence** saca los cuatro tótems a la vez y cura por completo a cada tótem vivo. Ten Fire y Air muertos antes del 30%. Después sigue invocando tótems.
+- Al 30%, **Totemic Resurgence** saca los cuatro tótems a la vez y cura por completo a cada tótem vivo. Ten Fire y Air muertos antes del 30%. Después sigue invocando tótems. Contén el daño en área sobre el jefe cerca del 30 % mientras haya un Fire Totem: Totemic Resurgence lo cura por completo, con su Fire Nova ya fuerte.
 
 ### Khalith the Dreadspinner y Broodweaver Arrax
 
@@ -141,7 +145,7 @@ Dos tanques, dos sanadores. Limpia antes la sala. Un tanque delante de él con l
 
 Un tanque, el segundo tanque juega como DPS; dos sanadores. Se juega como Vaelastrasz en Blackwing Lair.
 
-- **Power Overwhelming** cae en tres jugadores: hechizos gratis y celeridad acumulable, pero también daño acumulable para ellos y para todos a 8 metros. Mantente separado; los cuerpo a cuerpo pueden rodear al jefe.
+- **Power Overwhelming** cae en tres jugadores: hechizos gratis y celeridad acumulable, pero también daño acumulable para ellos y para todos a 8 metros. Mantente separado; los cuerpo a cuerpo pueden rodear al jefe. Desde el 14 de diciembre puedes volver a lanzar hechizos con Power Overwhelming y Clearcasting activos a la vez, y Power Overwhelming ya no funciona fuera de la banda.
 - Las **Corrupted Tears** salen de tres en tres. Al morir dejan un charco: ponte encima para quitarte Power Overwhelming. Siempre hay suficientes para todos.
 - Guarda el beneficio mientras lo aguantes: tus DPS lo necesitan para ganarle al enrage. Un sanador con él puede encadenar las curas caras.
 - **Merciless Flood** golpea a la banda y **Hydraulic Press** al tanque, ambos con daño de Escarcha. Cura a través; la resistencia a la Escarcha ayuda.

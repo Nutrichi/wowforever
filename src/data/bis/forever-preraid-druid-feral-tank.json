@@ -65,11 +65,11 @@
    "items": [
     {
      "name": "Stalwart Cloak",
-     "source": "75 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Howler's Furs",
-     "source": "75 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -206,7 +206,7 @@
    "items": [
     {
      "name": "Adaptive Combat Assistant",
-     "source": "125 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -244,7 +244,7 @@
     },
     {
      "name": "Enraged Idol",
-     "source": "50 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }
@@ -306,11 +306,11 @@
    "items": [
     {
      "name": "Stalwart Cloak",
-     "source": "75 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Howler's Furs",
-     "source": "75 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -447,7 +447,7 @@
    "items": [
     {
      "name": "Adaptive Combat Assistant",
-     "source": "125 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Glimmering Mithril Insignia",
@@ -485,7 +485,7 @@
     },
     {
      "name": "Enraged Idol",
-     "source": "50 [currency=3469]"
+     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }

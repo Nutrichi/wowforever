@@ -3,7 +3,7 @@ title: "Guía de Hyjal Summit en WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: acceso, 13 jefes, caminos, Taldramir"
 description: "Hyjal Summit en WoW Forever: dónde está la banda para 20, el punto de vuelo, los 13 jefes y tres caminos, los frascos Natural y el bastón legendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: es
 manual: true
 faq:
@@ -36,6 +36,14 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
   - name: "Warcraft Tavern, Hyjal Summit"
     url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+  - name: "Mobalytics, Kathris the Haunted"
+    url: "https://mobalytics.gg/wow-forever/guides/kathris-the-haunted-boss-guide-wow-forever-hyjal-summit-20-man"
+  - name: "Warcraft Tavern, Anara Chillwind"
+    url: "https://www.warcrafttavern.com/forever/guides/anara-chillwind/"
+  - name: "Warcraft Tavern, Elder Minderel"
+    url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 video: "oBYBrhAdIfI"
 videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
@@ -63,17 +71,20 @@ La banda está en la nueva zona de Mount Hyjal, en `/way 89.0 32.0`. El punto de
 
 Hyjal Summit empieza con Bandalar, el Summit Guardian, un centauro que guarda The Rootspire. Tras su muerte, Jereman the Wild God aterriza cerca con la misión <a href="https://www.wowhead.com/forever/quest=93314">The Gods of the Summit</a>, y se abren tres caminos laterales. Hay que limpiar los tres para llegar a los últimos combates. El último jefe es The Wild King.
 
-| Camino | Zona | Jefes conocidos |
+| Camino | Zona | Jefes |
 |---|---|---|
 | **Norte** | The Undergrove | Old Gloomlurker, luego Gharalis the Abyssal, luego Kathris the Haunted |
-| **Este** | Verdant Labyrinth | Ancient of Decay, luego Time-Lost Battalion |
-| **Sur** | Southern Peaks | Anara Chillwind, luego Elder Minderel |
+| **Este** | Verdant Labyrinth | Ancient of Decay, luego Time-Lost Battalion, luego Sylvestris Dusksong |
+| **Sur** | Southern Peaks | Anara Chillwind, luego Elder Minderel, luego Tracker Stillwind |
+| **Centro** | The Rootspire | Council of Thorns, luego Nythus the Dreambound, luego The Wild King |
 
-Los 13 jefes son Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound y The Wild King. Qué ala tiene a los demás aún no está confirmado. La hermandad Vexillum fue la [primera en completar la banda](/es/news/vexillum-is-first-to-clear-hyjal-summit/), la noche después de la apertura.
+Los 13 jefes son Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound y The Wild King. Cada camino tiene tres jefes. Cuando los nueve han caído, el círculo bajo Bandalar abre el paso a los tres últimos en The Rootspire. La hermandad Vexillum fue la [primera en completar la banda](/es/news/vexillum-is-first-to-clear-hyjal-summit/), la noche después de la apertura.
 
 Desde las correcciones del 10 de diciembre cada enemigo de Hyjal Summit hace un 25% menos de daño cuerpo a cuerpo, y Bandalar, Ancient of Decay y Anara Chillwind tienen un 20% menos de salud. La misión The Wild King Must Die aún no da recompensa; Blizzard la arregla la semana que viene y dará las recompensas más tarde a quien ya la completó. Todos los cambios están en [nuestro artículo sobre los nerfs](/es/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 El 11 de diciembre Anara Chillwind recibió una segunda ronda de nerfeos. Singularity, Starfall y Lunar Venting hacen un 35% menos de daño, y ahora se puede resistir Singularity y Starfall. Lunar Mark llega 7 segundos más tarde, alcanza a 5 jugadores en vez de 6 y hace un 4% menos de daño; Starfall empieza 2 segundos más tarde, mientras que Lunar Fire llega 2 segundos antes.
+
+Desde las correcciones del 14 de diciembre los Underdusk Frenzies hacen mucho menos daño cuerpo a cuerpo, y hay más guardias en la ruta de vuelo del Summit of Eternity. Más en [nuestra noticia](/es/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 ### Bandalar
 
@@ -104,6 +115,19 @@ El segundo jefe del camino norte es una bestia marina no muerta que nada en el a
 - **Rotting Spit** golpea a todos los que estén delante.
 - La primera vez que llega al 0 %, aparece **Kathris the Haunted**. Tanquéala hasta un 60 %: entonces posee a Gharalis y él vuelve con **Unstable Possession**, un 5 % más de daño causado y un 20 % más de daño recibido. Guarda tus reutilizaciones para esta parte. Al 0 % Kathris vuelve a salir; hacia el 40 % aturde a la banda con Piercing Wail y se va volando. Ella es el siguiente jefe.
 
+### Kathris the Haunted
+
+El último jefe del camino norte y uno de los tres jefes de ala que sueltan dos fichas de Tier. Lleva dos tanques, Mages y Druidas para quitar maldiciones, y muchos aturdimientos. El combate tiene cuatro fases principales con un intermedio al 30 %, 20 % y 10 %.
+
+- **Shriek** es un lanzamiento de 1,5 segundos. Interrúmpelo, o la banda recibe daño y queda silenciada unos segundos.
+- **Tortured Mind** maldice a siete jugadores con unos 2.500 de daño de Sombras. Quítala en menos de 12 segundos, o quedan bajo control mental.
+- **Haunt** es un lanzamiento corto con una canalización de 5 segundos y poco daño de Sombras en la banda. Se puede resistir.
+- **Shrouding Bolt** golpea al tanque por unos 6.000 y duplica la siguiente descarga durante 25 segundos. Provoca tras cada descarga.
+- **Intermedios.** Kathris se teletransporta al centro y lanza Soul Tether. Los jugadores marcados tienen 5 segundos para correr al borde y juntarse sin apiñarse. Cada uno hace entonces 2.000 de daño de Sombras a todos en 4 metros, deja un charco para el resto del combate y hace aparecer un fantasma de unos 35.000 de salud que camina hacia el centro. El cuerpo a cuerpo en el centro sufre un breve miedo al empezar o terminar un intermedio.
+- **Fantasmas.** Las ralentizaciones y los enraizamientos no hacen nada, los aturdimientos sí, sin rendimientos decrecientes. Los fantasmas son no muertos, así que Holy Wrath de un Paladin los aturde a todos. Cada fantasma que llega a Kathris hace mucho daño de Sombras a la banda; dos suelen significar un wipe.
+- **Soul Vigor.** Por cada fantasma, Kathris hace un 2 % más de daño de Sombras el resto del combate: 5 fantasmas al 30 %, 8 al 20 %, 10 al 10 %. Tanquea a Kathris cerca del borde antes del 20 %, para que la banda tenga ventaja hacia las paredes.
+- **Al 10 %** o bien acabas con Kathris mientras aturdes a los fantasmas lejos del centro, o los agrupas y golpeas a los diez en área si la banda tiene mucho daño en área.
+
 ### Ancient of Decay
 
 El primer jefe del camino este es un guardián árbol del Verdant Labyrinth, con un 20 % menos de salud desde el 10 de diciembre. Lleva dos tanques, 5 sanadores, jugadores que quiten enfermedades y la Nature Resistance de un Shaman o un Hunter. No hay adds, así que aquí gana el daño a un solo objetivo.
@@ -117,7 +141,7 @@ Tras él, el camino sigue hacia el Time-Lost Battalion.
 
 ### Anara Chillwind
 
-El primer jefe del camino sur es una sacerdotisa elfa de la noche con 1,6 millones de salud. Lleva dos tanques y 5 sanadores; las disipaciones deciden este combate. Alterna una fase Lunar con daño Arcano y una fase Umbral con daño de Sombras.
+El primer jefe del camino sur es una sacerdotisa elfa de la noche con 1,6 millones de salud. Lleva dos tanques y 5 sanadores; las disipaciones deciden este combate. Alterna una fase Lunar con daño Arcano y una fase Umbral con daño de Sombras. Su daño es Arcano o de Sombras, así que la Resistencia a las Sombras de un Priest o un Paladin ayuda.
 
 - **Lunar Fire** y **Umbral Fire** hacen daño periódico al tanque y golpean a todos a 20 metros al terminar o al disiparse. El otro tanque provoca y el tanque con el debuff se aleja.
 - **Lunar Mark** alcanza a 5 jugadores, **Umbral Mark** a 3. Disípalas en el borde de la sala: dejan una Collapsing Star que ralentiza o un Umbral Collapse que atrae a los jugadores.
@@ -129,6 +153,7 @@ El primer jefe del camino sur es una sacerdotisa elfa de la noche con 1,6 millon
 
 El segundo jefe del camino sur. El Elder es inmune en la fase 1; el combate gira en torno a los adds y al dragón verde Ala'ro. Asignad a alguien con ralentizaciones para kitear.
 
+- **Thorns Aura.** En la fase 1 el Elder recibe un 99 % menos de daño y devuelve lo que le golpea. Déjalo en paz hasta que Ala'ro esté sanado.
 - **Huntresses.** Hay una Huntress a cada lado. Mantenedlas a 30 metros, o Strength of the Moon las refuerza. Esquivad **Lucent Beam**. Al 50 %, una Huntress lanza **Lunar Rage**, 5 segundos de lanzamiento y luego un área que late, así que cambiad a la otra.
 - **Adds.** Matad a los Blackthorne Sentinels. Un Druid of the Talon daña a Ala'ro, así que va primero. Un Druid of the Claw pega muy fuerte: lo kitea el encargado, o encadenad aturdimientos.
 - **Ala'ro.** Sanar a Ala'ro hasta el 100 % inicia la fase 2. Esperad a que las dos Huntresses estén muertas.

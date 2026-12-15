@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -35,6 +35,14 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
   - name: "Warcraft Tavern, Hyjal Summit"
     url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+  - name: "Mobalytics, Kathris the Haunted"
+    url: "https://mobalytics.gg/wow-forever/guides/kathris-the-haunted-boss-guide-wow-forever-hyjal-summit-20-man"
+  - name: "Warcraft Tavern, Anara Chillwind"
+    url: "https://www.warcrafttavern.com/forever/guides/anara-chillwind/"
+  - name: "Warcraft Tavern, Elder Minderel"
+    url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 video: "oBYBrhAdIfI"
 videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
@@ -62,17 +70,20 @@ The raid sits in the new zone Mount Hyjal, at `/way 89.0 32.0`. The closest flig
 
 Hyjal Summit opens with Bandalar, the Summit Guardian, a centaur who guards The Rootspire. After his death, Jereman the Wild God lands nearby with the quest <a href="https://www.wowhead.com/forever/quest=93314">The Gods of the Summit</a>, and three side paths open. Clear all three to reach the final encounters. The last boss is The Wild King.
 
-| Path | Area | Bosses known so far |
+| Path | Area | Bosses |
 |---|---|---|
 | **North** | The Undergrove | Old Gloomlurker, then Gharalis the Abyssal, then Kathris the Haunted |
-| **East** | Verdant Labyrinth | Ancient of Decay, then Time-Lost Battalion |
-| **South** | Southern Peaks | Anara Chillwind, then Elder Minderel |
+| **East** | Verdant Labyrinth | Ancient of Decay, then Time-Lost Battalion, then Sylvestris Dusksong |
+| **South** | Southern Peaks | Anara Chillwind, then Elder Minderel, then Tracker Stillwind |
+| **Centre** | The Rootspire | Council of Thorns, then Nythus the Dreambound, then The Wild King |
 
-The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound and The Wild King. Which wing holds the others, is not confirmed yet. The guild Vexillum was the [first to clear the raid](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened.
+The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound and The Wild King. Each path has three bosses. When all nine are dead, the circle under Bandalar opens the way to the last three in The Rootspire. The guild Vexillum was the [first to clear the raid](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened.
 
 Since the hotfixes of 10 December every enemy in Hyjal Summit deals 25% less melee damage, and Bandalar, Ancient of Decay and Anara Chillwind have 20% less health. The quest The Wild King Must Die gives no reward yet; Blizzard fixes it next week and grants the rewards later to everyone who already finished it. All changes are in [our post about the nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 On 11 December Anara Chillwind got a second round of nerfs. Singularity, Starfall and Lunar Venting deal 35% less damage, and Singularity and Starfall can now be resisted. Lunar Mark comes 7 seconds later, hits 5 players instead of 6 and deals 4% less damage; Starfall starts 2 seconds later, while Lunar Fire comes 2 seconds sooner.
+
+Since the hotfixes of 14 December the Underdusk Frenzies deal much less melee damage, and more guards stand at the flight path of the Summit of Eternity. More in [our post](/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 ### Bandalar
 
@@ -103,6 +114,19 @@ The second boss of the northern path is an undead sea beast that swims in the wa
 - **Rotting Spit** hits everyone in front of it.
 - The first time he reaches 0%, **Kathris the Haunted** appears. Tank her down to about 60%: she then possesses Gharalis and he returns with **Unstable Possession**, 5% more damage dealt and 20% more damage taken. Save your cooldowns for this part. At 0% Kathris comes out again; at about 40% she stuns the raid with Piercing Wail and flies off. She is the next boss.
 
+### Kathris the Haunted
+
+The last boss of the northern path, and one of the three wing bosses that drop two Tier tokens. Bring two tanks, Mages and Druids to remove curses, and plenty of stuns. The fight has four main phases with an intermission at 30%, 20% and 10%.
+
+- **Shriek** is a 1.5 second cast. Interrupt it, or the raid takes damage and is silenced for a few seconds.
+- **Tortured Mind** curses seven players for about 2,500 Shadow damage. Remove it within 12 seconds, or they stay mind controlled.
+- **Haunt** is a short cast and a 5 second channel with light Shadow damage on the raid. It can be resisted.
+- **Shrouding Bolt** hits the tank for about 6,000 and doubles the next bolt for 25 seconds. Taunt after every bolt.
+- **Intermissions.** Kathris teleports to the centre and casts Soul Tether. Marked players have 5 seconds to run to the edge and stand loosely together. Each then deals 2,000 Shadow damage to everyone within 4 yards, leaves a puddle for the rest of the fight and spawns a ghost of about 35,000 health that walks to the centre. Melee in the centre is feared briefly when an intermission starts or ends.
+- **Ghosts.** Slows and roots do nothing, stuns do, without diminishing returns. The ghosts are undead, so Holy Wrath from a Paladin stuns them all. Every ghost that reaches Kathris pulses heavy Shadow damage on the raid; two usually wipe it.
+- **Soul Vigor.** For every ghost, Kathris deals 2% more Shadow damage for the rest of the fight: 5 ghosts at 30%, 8 at 20%, 10 at 10%. Tank Kathris near the edge before 20%, so the raid has a head start to the walls.
+- **At 10%** either burn Kathris down while you stun the ghosts far from the centre, or group and cleave all ten if the raid has strong area damage.
+
 ### Ancient of Decay
 
 The first boss of the eastern path is a tree guardian of the Verdant Labyrinth, with 20% less health since 10 December. Bring two tanks, 5 healers, players who cleanse diseases and Nature Resistance from a Shaman or Hunter. There are no adds, so single target damage wins here.
@@ -116,7 +140,7 @@ After him the path goes on to the Time-Lost Battalion.
 
 ### Anara Chillwind
 
-The first boss of the southern path is a night elf priestess with 1.6 million health. Bring two tanks and 5 healers; dispels decide this fight. She switches between a Lunar phase with Arcane damage and an Umbral phase with Shadow damage.
+The first boss of the southern path is a night elf priestess with 1.6 million health. Bring two tanks and 5 healers; dispels decide this fight. She switches between a Lunar phase with Arcane damage and an Umbral phase with Shadow damage. Her damage is Arcane or Shadow, so Shadow Resistance from a Priest or Paladin helps.
 
 - **Lunar Fire** and **Umbral Fire** tick on the tank and hit everyone within 20 yards when they end or are dispelled. The other tank taunts, and the tank with the debuff runs out.
 - **Lunar Mark** hits 5 players, **Umbral Mark** 3. Dispel them at the edge of the room: they leave a Collapsing Star that slows or an Umbral Collapse that pulls players in.
@@ -128,6 +152,7 @@ The first boss of the southern path is a night elf priestess with 1.6 million he
 
 The second boss of the southern path. The Elder is immune in phase 1; the fight is about the adds and the green dragon Ala'ro. Assign a kiter with slows.
 
+- **Thorns Aura.** In phase 1 the Elder takes 99% less damage and reflects what hits him. Leave him alone until Ala'ro is healed.
 - **Huntresses.** Two Huntresses stand on either side. Keep them 30 yards apart, or Strength of the Moon buffs them. Dodge **Lucent Beam**. At 50% a Huntress casts **Lunar Rage**, a 5 second cast followed by a pulsing AoE, so switch to the other one.
 - **Adds.** Kill the Blackthorne Sentinels. A Druid of the Talon damages Ala'ro, so it goes first. A Druid of the Claw hits very hard: the kiter takes it, or stun it in a chain.
 - **Ala'ro.** Healing Ala'ro to 100% starts phase 2. Wait until both Huntresses are dead.

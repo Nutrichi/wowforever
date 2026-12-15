@@ -3,7 +3,7 @@ title: "El PvP de WoW Forever explicado: Rank Points, Honor y cada rango"
 metaTitle: "PvP en WoW Forever: Rank Points (RP), Honor y los 14 rangos"
 description: "Cómo funciona el PvP en WoW Forever: Rank Points (RP) y el tope semanal, Honor, Marks of Honor, los 14 rangos y sus recompensas, campos de batalla y Darkspear Islands."
 short: "PvP"
-updated: 2026-12-11
+updated: 2026-12-15
 lang: es
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever"
   - name: "Wowhead, PvP overview in Forever"
     url: "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+  - name: "Wowhead, PvP gear buff"
+    url: "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
 ---
 El PvP de WoW Forever se apoya en dos cifras: los Rank Points (RP) y el Honor. Los Rank Points te suben por los 14 rangos del juego original, el Honor compra el equipo. Esta guía explica ambos, enumera cada rango con su recompensa y muestra dónde apuntarte y qué dan los campos de batalla.
 
@@ -62,6 +64,8 @@ A nivel 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=
 El Honor es lo que gastas. Lo consigues derrotando jugadores y completando campos de batalla y misiones PvP, también con extra en la semana festiva. Blizzard ha igualado el Honor por campo de batalla, así que Alterac Valley ya no es el único mapa que compensa.
 
 El set PvP raro (azul) no pide ningún rango, solo Honor. Para volver épica una pieza compras un Premier Emboldened Seal para esa ranura, y esos sellos sí piden rango (mira la tabla). Las especializaciones que nunca tuvieron equipo PvP, como el Shaman sanador o cuerpo a cuerpo, tienen ahora su propio set.
+
+Blizzard anunció el 14 de diciembre que la armadura JcJ épica sube a nivel de objeto 68, las pecheras y piernas épicas a 70, y las armas del rango 14 a 68 con más Aguante. El cambio llega con una próxima corrección, ver [nuestra noticia](/es/news/epic-pvp-gear-goes-to-item-level-68-and-70/).
 
 ## Los 14 rangos y sus recompensas
 

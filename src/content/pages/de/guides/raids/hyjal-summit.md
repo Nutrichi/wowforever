@@ -3,7 +3,7 @@ title: "Guide zu Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: Zugang, 13 Bosse, Pfade, Taldramir"
 description: "Hyjal Summit in WoW Forever: wo der Raid für 20 liegt, der Flugpunkt, die 13 Bosse und drei Pfade, die Natural-Fläschchen und der legendäre Stab Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: de
 manual: true
 faq:
@@ -36,6 +36,14 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
   - name: "Warcraft Tavern, Hyjal Summit"
     url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+  - name: "Mobalytics, Kathris the Haunted"
+    url: "https://mobalytics.gg/wow-forever/guides/kathris-the-haunted-boss-guide-wow-forever-hyjal-summit-20-man"
+  - name: "Warcraft Tavern, Anara Chillwind"
+    url: "https://www.warcrafttavern.com/forever/guides/anara-chillwind/"
+  - name: "Warcraft Tavern, Elder Minderel"
+    url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 video: "oBYBrhAdIfI"
 videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
@@ -63,17 +71,20 @@ Der Raid liegt in der neuen Zone Mount Hyjal, bei `/way 89.0 32.0`. Der nächste
 
 Hyjal Summit beginnt mit Bandalar, dem Summit Guardian, einem Zentauren, der The Rootspire bewacht. Nach seinem Tod landet Jereman the Wild God in der Nähe mit der Quest <a href="https://www.wowhead.com/forever/quest=93314">The Gods of the Summit</a>, und drei Seitenwege öffnen sich. Räume alle drei, um die letzten Kämpfe zu erreichen. Der letzte Boss ist The Wild King.
 
-| Weg | Gebiet | Bekannte Bosse |
+| Weg | Gebiet | Bosse |
 |---|---|---|
 | **Nord** | The Undergrove | Old Gloomlurker, dann Gharalis the Abyssal, dann Kathris the Haunted |
-| **Ost** | Verdant Labyrinth | Ancient of Decay, dann Time-Lost Battalion |
-| **Süd** | Southern Peaks | Anara Chillwind, dann Elder Minderel |
+| **Ost** | Verdant Labyrinth | Ancient of Decay, dann Time-Lost Battalion, dann Sylvestris Dusksong |
+| **Süd** | Southern Peaks | Anara Chillwind, dann Elder Minderel, dann Tracker Stillwind |
+| **Mitte** | The Rootspire | Council of Thorns, dann Nythus the Dreambound, dann The Wild King |
 
-Die 13 Bosse sind Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound und The Wild King. Welcher Flügel die übrigen hat, ist noch nicht bestätigt. Die Gilde Vexillum [schaffte den Raid als Erste](/de/news/vexillum-is-first-to-clear-hyjal-summit/), in der Nacht nach der Öffnung.
+Die 13 Bosse sind Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound und The Wild King. Jeder Weg hat drei Bosse. Sind alle neun tot, öffnet der Kreis unter Bandalar den Weg zu den letzten drei in The Rootspire. Die Gilde Vexillum [schaffte den Raid als Erste](/de/news/vexillum-is-first-to-clear-hyjal-summit/), in der Nacht nach der Öffnung.
 
 Seit den Hotfixes vom 10. Dezember macht jeder Gegner in Hyjal Summit 25 % weniger Nahkampfschaden, und Bandalar, Ancient of Decay und Anara Chillwind haben 20 % weniger Gesundheit. Die Quest The Wild King Must Die gibt noch keine Belohnung; Blizzard behebt das nächste Woche und gibt die Belohnungen später allen, die sie schon abgeschlossen haben. Alle Änderungen stehen in [unserem Beitrag zu den Nerfs](/de/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 Am 11. Dezember bekam Anara Chillwind eine zweite Runde Nerfs. Singularity, Starfall und Lunar Venting machen 35 % weniger Schaden, und Singularity und Starfall lassen sich jetzt widerstehen. Lunar Mark kommt 7 Sekunden später, trifft 5 statt 6 Spieler und macht 4 % weniger Schaden; Starfall beginnt 2 Sekunden später, Lunar Fire kommt dafür 2 Sekunden früher.
+
+Seit den Hotfixes vom 14. Dezember verursachen die Underdusk Frenzies deutlich weniger Nahkampfschaden, und am Flugpunkt des Summit of Eternity stehen mehr Wachen. Mehr in [unserem Beitrag](/de/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 ### Bandalar
 
@@ -104,6 +115,19 @@ Der zweite Boss des Nordwegs ist eine untote Seebestie, die im Wasser von The Un
 - **Rotting Spit** trifft alle, die davorstehen.
 - Wenn er das erste Mal 0 % erreicht, erscheint **Kathris the Haunted**. Tankt sie auf etwa 60 %: Dann übernimmt sie Gharalis, und er kehrt mit **Unstable Possession** zurück, 5 % mehr verursachtem und 20 % mehr erlittenem Schaden. Spar deine Abklingzeiten für diesen Teil. Bei 0 % kommt Kathris wieder heraus; bei etwa 40 % betäubt sie den Schlachtzug mit Piercing Wail und fliegt davon. Sie ist der nächste Boss.
 
+### Kathris the Haunted
+
+Der letzte Boss des Nordwegs und einer der drei Flügelbosse, die zwei Tier-Marken fallen lassen. Bring zwei Tanks mit, Mages und Druiden zum Entfernen von Flüchen und viele Betäubungen. Der Kampf hat vier Hauptphasen mit einer Zwischenphase bei 30 %, 20 % und 10 %.
+
+- **Shriek** ist ein Zauber mit 1,5 Sekunden. Unterbrich ihn, sonst nimmt der Raid Schaden und wird einige Sekunden zum Schweigen gebracht.
+- **Tortured Mind** verflucht sieben Spieler für etwa 2.500 Schattenschaden. Entferne ihn innerhalb von 12 Sekunden, sonst bleiben sie gedankenkontrolliert.
+- **Haunt** ist ein kurzer Zauber mit 5 Sekunden Kanalisierung und leichtem Schattenschaden auf den Raid. Er kann widerstanden werden.
+- **Shrouding Bolt** trifft den Tank für etwa 6.000 und verdoppelt 25 Sekunden lang den nächsten Bolt. Spott nach jedem Bolt.
+- **Zwischenphasen.** Kathris teleportiert sich in die Mitte und wirkt Soul Tether. Markierte Spieler haben 5 Sekunden, um an den Rand zu laufen und sich locker zusammenzustellen. Jeder verursacht dann 2.000 Schattenschaden an allen im Umkreis von 4 Metern, hinterlässt eine Pfütze für den Rest des Kampfes und ruft einen Geist mit etwa 35.000 Gesundheit, der zur Mitte läuft. Nahkämpfer in der Mitte werden kurz gefürchtet, wenn eine Zwischenphase beginnt oder endet.
+- **Geister.** Verlangsamungen und Wurzeln wirken nicht, Betäubungen schon, ohne abnehmende Wirkung. Die Geister sind Untote, also betäubt Holy Wrath eines Paladins sie alle. Jeder Geist, der Kathris erreicht, pulsiert schweren Schattenschaden auf den Raid; zwei bedeuten meist einen Wipe.
+- **Soul Vigor.** Pro Geist verursacht Kathris für den Rest des Kampfes 2 % mehr Schattenschaden: 5 Geister bei 30 %, 8 bei 20 %, 10 bei 10 %. Tanke Kathris vor 20 % am Rand, damit der Raid einen Vorsprung zu den Wänden hat.
+- **Bei 10 %** brennt ihr Kathris nieder und betäubt die Geister weit weg von der Mitte, oder ihr sammelt alle zehn und spaltet sie, wenn der Raid starken Flächenschaden hat.
+
 ### Ancient of Decay
 
 Der erste Boss des Ostwegs ist ein Baumwächter des Verdant Labyrinth, mit 20 % weniger Gesundheit seit dem 10. Dezember. Nimm zwei Tanks, 5 Heiler, Spieler, die Krankheiten entfernen, und Nature Resistance von einem Shaman oder Hunter mit. Es gibt keine Adds, also gewinnt hier Einzelzielschaden.
@@ -117,7 +141,7 @@ Nach ihm geht der Weg weiter zum Time-Lost Battalion.
 
 ### Anara Chillwind
 
-Der erste Boss des Südwegs ist eine Nachtelfenpriesterin mit 1,6 Millionen Gesundheit. Nimm zwei Tanks und 5 Heiler mit; Bannen entscheidet diesen Kampf. Sie wechselt zwischen einer Lunar-Phase mit Arkanschaden und einer Umbral-Phase mit Schattenschaden.
+Der erste Boss des Südwegs ist eine Nachtelfenpriesterin mit 1,6 Millionen Gesundheit. Nimm zwei Tanks und 5 Heiler mit; Bannen entscheidet diesen Kampf. Sie wechselt zwischen einer Lunar-Phase mit Arkanschaden und einer Umbral-Phase mit Schattenschaden. Ihr Schaden ist Arkan oder Schatten, Schattenwiderstand von einem Priest oder Paladin hilft also.
 
 - **Lunar Fire** und **Umbral Fire** ticken auf dem Tank und treffen alle im Umkreis von 20 Metern, wenn sie enden oder gebannt werden. Der andere Tank spottet, der Tank mit dem Debuff läuft raus.
 - **Lunar Mark** trifft 5 Spieler, **Umbral Mark** 3. Bannt sie am Rand des Raums: Sie hinterlassen einen Collapsing Star, der verlangsamt, oder einen Umbral Collapse, der Spieler hineinzieht.
@@ -129,6 +153,7 @@ Der erste Boss des Südwegs ist eine Nachtelfenpriesterin mit 1,6 Millionen Gesu
 
 Der zweite Boss des Südwegs. Der Elder ist in Phase 1 immun; im Kampf geht es um die Adds und den grünen Drachen Ala'ro. Bestimmt einen Kiter mit Verlangsamungen.
 
+- **Thorns Aura.** In Phase 1 nimmt der Elder 99 % weniger Schaden und wirft zurück, was ihn trifft. Lass ihn in Ruhe, bis Ala'ro geheilt ist.
 - **Huntresses.** Auf jeder Seite steht eine Huntress. Haltet sie 30 Meter auseinander, sonst stärkt Strength of the Moon sie. Weicht **Lucent Beam** aus. Bei 50 % wirkt eine Huntress **Lunar Rage**, 5 Sekunden Zauber und danach eine pulsierende Fläche, also wechselt auf die andere.
 - **Adds.** Tötet die Blackthorne Sentinels. Ein Druid of the Talon schadet Ala'ro, er kommt also zuerst. Ein Druid of the Claw schlägt sehr hart zu: Der Kiter nimmt ihn, oder betäubt ihn in einer Kette.
 - **Ala'ro.** Wer Ala'ro auf 100 % heilt, startet Phase 2. Wartet, bis beide Huntresses tot sind.

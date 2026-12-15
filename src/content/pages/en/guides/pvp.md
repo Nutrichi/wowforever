@@ -3,7 +3,7 @@ title: "PvP in WoW Forever explained: Rank Points, Honor and every rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor and all 14 ranks"
 description: "How PvP works in WoW Forever: Rank Points (RP) and the weekly cap, Honor, Marks of Honor, all 14 ranks and their rewards, battlegrounds, brackets and Darkspear Islands."
 short: "PvP"
-updated: 2026-12-11
+updated: 2026-12-15
 lang: en
 faq:
   - q: "What are Rank Points (RP) in WoW Forever?"
@@ -25,6 +25,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever"
   - name: "Wowhead, PvP overview in Forever"
     url: "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+  - name: "Wowhead, PvP gear buff"
+    url: "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
 ---
 PvP in WoW Forever rests on two numbers: Rank Points (RP) and Honor. Rank Points take you up the 14 ranks of the original game, Honor buys the gear. This guide explains both, lists every rank with its reward, and shows where to queue and what the battlegrounds give.
 
@@ -61,6 +63,8 @@ At level 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc
 Honor is what you spend. You get it for defeating players, finishing battlegrounds and PvP quests, again with extra during the holiday week. Blizzard has evened out the Honor per battleground, so Alterac Valley is no longer the only map worth playing.
 
 The rare (blue) PvP set needs no rank at all, only Honor. To make it epic, you buy a Premier Emboldened Seal for that slot, and the seals do ask for a rank (see the table). Specs that never had PvP gear, like healing or melee Shaman, now have their own set.
+
+Blizzard announced on 14 December that epic PvP armour goes to item level 68, epic chests and legs to 70, and the Rank 14 weapons to 68 with more Stamina. The change comes in a later hotfix, see [our post](/news/epic-pvp-gear-goes-to-item-level-68-and-70/).
 
 ## All 14 ranks and their rewards
 

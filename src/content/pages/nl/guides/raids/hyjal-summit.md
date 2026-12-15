@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: nl
 manual: true
 faq:
@@ -36,6 +36,14 @@ sources:
     url: "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
   - name: "Warcraft Tavern, Hyjal Summit"
     url: "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+  - name: "Mobalytics, Kathris the Haunted"
+    url: "https://mobalytics.gg/wow-forever/guides/kathris-the-haunted-boss-guide-wow-forever-hyjal-summit-20-man"
+  - name: "Warcraft Tavern, Anara Chillwind"
+    url: "https://www.warcrafttavern.com/forever/guides/anara-chillwind/"
+  - name: "Warcraft Tavern, Elder Minderel"
+    url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 video: "oBYBrhAdIfI"
 videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
@@ -63,17 +71,20 @@ De raid ligt in de nieuwe zone Mount Hyjal, op `/way 89.0 32.0`. Het dichtste vl
 
 Hyjal Summit opent met Bandalar, de Summit Guardian, een centaur die The Rootspire bewaakt. Na zijn dood landt Jereman the Wild God in de buurt met de quest <a href="https://www.wowhead.com/forever/quest=93314">The Gods of the Summit</a>, en gaan drie zijpaden open. Ruim ze alle drie op om de laatste gevechten te bereiken. De laatste baas is The Wild King.
 
-| Pad | Gebied | Bekende bazen |
+| Pad | Gebied | Bazen |
 |---|---|---|
 | **Noord** | The Undergrove | Old Gloomlurker, dan Gharalis the Abyssal, dan Kathris the Haunted |
-| **Oost** | Verdant Labyrinth | Ancient of Decay, dan Time-Lost Battalion |
-| **Zuid** | Southern Peaks | Anara Chillwind, dan Elder Minderel |
+| **Oost** | Verdant Labyrinth | Ancient of Decay, dan Time-Lost Battalion, dan Sylvestris Dusksong |
+| **Zuid** | Southern Peaks | Anara Chillwind, dan Elder Minderel, dan Tracker Stillwind |
+| **Midden** | The Rootspire | Council of Thorns, dan Nythus the Dreambound, dan The Wild King |
 
-De 13 bazen zijn Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound en The Wild King. Welke vleugel de andere heeft, is nog niet bevestigd. De guild Vexillum [speelde de raid als eerste uit](/nl/news/vexillum-is-first-to-clear-hyjal-summit/), in de nacht na de opening.
+De 13 bazen zijn Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound en The Wild King. Elk pad heeft drie bazen. Zijn ze alle negen dood, dan opent de cirkel onder Bandalar de weg naar de laatste drie in The Rootspire. De guild Vexillum [speelde de raid als eerste uit](/nl/news/vexillum-is-first-to-clear-hyjal-summit/), in de nacht na de opening.
 
 Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder meleeschade, en Bandalar, Ancient of Decay en Anara Chillwind hebben 20% minder health. De quest The Wild King Must Die geeft nog geen beloning; Blizzard lost dat volgende week op en geeft de beloningen later aan iedereen die hem al afrondde. Alle wijzigingen staan in [onze post over de nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 Op 11 december kreeg Anara Chillwind een tweede ronde nerfs. Singularity, Starfall en Lunar Venting doen 35% minder schade, en Singularity en Starfall kun je nu resisten. Lunar Mark komt 7 seconden later, raakt 5 spelers in plaats van 6 en doet 4% minder schade; Starfall begint 2 seconden later, terwijl Lunar Fire 2 seconden sneller komt.
+
+Sinds de hotfixes van 14 december doen de Underdusk Frenzies veel minder meleeschade, en bij het vliegpunt van de Summit of Eternity staan meer wachters. Meer in [ons bericht](/nl/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 ### Bandalar
 
@@ -104,6 +115,19 @@ De tweede baas van het noordelijke pad is een ondood zeebeest dat in het water v
 - **Rotting Spit** raakt iedereen die ervoor staat.
 - De eerste keer dat hij 0% haalt, verschijnt **Kathris the Haunted**. Tank haar tot ongeveer 60%: dan neemt ze Gharalis over en komt hij terug met **Unstable Possession**, 5% meer schade gedaan en 20% meer schade gekregen. Spaar je cooldowns voor dat deel. Op 0% komt Kathris opnieuw tevoorschijn; rond 40% stunt ze de raid met Piercing Wail en vliegt weg. Zij is de volgende baas.
 
+### Kathris the Haunted
+
+De laatste baas van het noordelijke pad, en een van de drie vleugelbazen die twee Tier-tokens laten vallen. Neem twee tanks mee, Mages en Druids om curses weg te halen, en veel stuns. Het gevecht heeft vier hoofdfases met een tussenfase op 30%, 20% en 10%.
+
+- **Shriek** is een cast van 1,5 seconde. Onderbreek hem, anders krijgt de raid schade en een silence van enkele seconden.
+- **Tortured Mind** zet een curse op zeven spelers voor ongeveer 2.500 Shadow-schade. Haal hem binnen 12 seconden weg, anders blijven ze onder mind control.
+- **Haunt** is een korte cast met een channel van 5 seconden en lichte Shadow-schade op de raid. Hij kan geresist worden.
+- **Shrouding Bolt** raakt de tank voor ongeveer 6.000 en verdubbelt de volgende bolt gedurende 25 seconden. Taunt na elke bolt.
+- **Tussenfases.** Kathris teleporteert naar het midden en cast Soul Tether. Gemarkeerde spelers hebben 5 seconden om naar de rand te lopen en losjes bij elkaar te gaan staan. Elk doet dan 2.000 Shadow-schade aan iedereen binnen 4 yards, laat een plas achter voor de rest van het gevecht en roept een geest op van ongeveer 35.000 health die naar het midden loopt. Melee in het midden krijgt even fear als een tussenfase begint of eindigt.
+- **Geesten.** Slows en roots doen niets, stuns wel, zonder diminishing returns. De geesten zijn undead, dus Holy Wrath van een Paladin stunt ze allemaal. Elke geest die Kathris bereikt, pulseert zware Shadow-schade op de raid; twee betekenen meestal een wipe.
+- **Soul Vigor.** Per geest doet Kathris de rest van het gevecht 2% meer Shadow-schade: 5 geesten op 30%, 8 op 20%, 10 op 10%. Tank Kathris vóór 20% aan de rand, zodat de raid een voorsprong heeft naar de muren.
+- **Op 10%** brand je Kathris neer terwijl je de geesten ver van het midden stunt, of je groepeert en cleavet alle tien als de raid sterke area damage heeft.
+
 ### Ancient of Decay
 
 De eerste baas van het oostelijke pad is een boomwachter van het Verdant Labyrinth, met 20% minder health sinds 10 december. Neem twee tanks, 5 healers, spelers die ziektes weghalen en Nature Resistance van een Shaman of Hunter mee. Er zijn geen adds, dus single target-schade wint hier.
@@ -117,7 +141,7 @@ Na hem gaat het pad verder naar het Time-Lost Battalion.
 
 ### Anara Chillwind
 
-De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoen health. Neem twee tanks en 5 healers mee; dispels beslissen dit gevecht. Ze wisselt tussen een Lunar-fase met Arcane-schade en een Umbral-fase met Shadow-schade.
+De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoen health. Neem twee tanks en 5 healers mee; dispels beslissen dit gevecht. Ze wisselt tussen een Lunar-fase met Arcane-schade en een Umbral-fase met Shadow-schade. Haar schade is Arcane of Shadow, dus Shadow Resistance van een Priest of Paladin helpt.
 
 - **Lunar Fire** en **Umbral Fire** tikken op de tank en raken iedereen binnen 20 yards als ze aflopen of gedispeld worden. De andere tank taunt, en de tank met de debuff loopt weg.
 - **Lunar Mark** raakt 5 spelers, **Umbral Mark** 3. Dispel ze aan de rand van de zaal: ze laten een Collapsing Star achter die vertraagt of een Umbral Collapse die spelers naar binnen trekt.
@@ -129,6 +153,7 @@ De eerste baas van het zuidelijke pad is een nachtelfenpriesteres met 1,6 miljoe
 
 De tweede baas van het zuidelijke pad. De Elder is immuun in fase 1; het gevecht draait om de adds en de groene draak Ala'ro. Wijs een kiter met slows aan.
 
+- **Thorns Aura.** In fase 1 krijgt de Elder 99% minder schade en kaatst hij terug wat hem raakt. Laat hem met rust tot Ala'ro geheeld is.
 - **Huntresses.** Aan elke kant staat een Huntress. Houd ze 30 yards uit elkaar, anders versterkt Strength of the Moon ze. Ontwijk **Lucent Beam**. Op 50% cast een Huntress **Lunar Rage**, 5 seconden casten en dan een pulserende AoE, dus wissel naar de andere.
 - **Adds.** Dood de Blackthorne Sentinels. Een Druid of the Talon doet schade aan Ala'ro, dus die gaat eerst. Een Druid of the Claw slaat heel hard: de kiter neemt hem, of stun hem aan één stuk door.
 - **Ala'ro.** Wie Ala'ro tot 100% healt, start fase 2. Wacht tot beide Huntresses dood zijn.

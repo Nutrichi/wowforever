@@ -3,7 +3,7 @@ title: "Guida alle Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingressi, boss, The Watchers, porta"
 description: "L’incursione Barrow Deeps in WoW Forever: i tre ingressi, gli otto boss, la porta chiusa e la Brooch of the Wardens, la reputazione con The Watchers e i loro anelli."
 short: "Barrow Deeps"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: it
 manual: true
 faq:
@@ -40,6 +40,10 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/"
   - name: "Aggrend su X, difficoltà delle incursioni"
     url: "https://x.com/AggrendWoW/status/2131069938228179307"
+  - name: "Mobalytics, Barrow Deeps boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 Le Barrow Deeps sono la prima incursione per 10 giocatori di WoW Forever. Per 10.000 anni vi fu rinchiuso Illidan Stormrage; ora le sue gallerie sotto Mount Hyjal sono aperte. The Watchers, i carcerieri e i marshal degli elfi della notte, sorvegliano i tunnel. L’incursione ha aperto il 9 dicembre, e questa guida cresce man mano che i gruppi scoprono di più.
 
@@ -104,7 +108,7 @@ I cinque boss aperti, nell'ordine in cui la maggior parte dei gruppi li incontra
 
 Due tank, due guaritori. Pulisci la stanza e tanka il boss in un angolo, così l'incursione ha spazio per sparpagliarsi.
 
-- **Bitter Cold** si accumula sui tank per tutto lo scontro e fa colpire più forte **Rime Slam**. Provoca dopo ogni Rime Slam, così l'altro tank può essere curato.
+- **Bitter Cold** si accumula sui tank per tutto lo scontro e fa colpire più forte **Rime Slam**. Provoca dopo ogni Rime Slam, così l'altro tank può essere curato. Ogni accumulo aggiunge il 2% a Rime Slam. Alcuni gruppi cambiano solo a 15-20 accumuli; i tank tengono allora le difese per la fine.
 - Lancia massi che colpiscono tutti entro 5 metri dal bersaglio e li respingono. Resta sparpagliato ed esci prima che atterrino.
 - **Stalagmite Upheaval** colpisce due giocatori a caso e tutti entro 5 metri da loro. Non si può schivare; sparpagliarsi lo tiene basso.
 - **Frigid Squall** attira verso di lui tutti entro 35 metri per 10 secondi, con una Blizzard sopra. Corri via da lui: sei un po' più veloce dell'attrazione. Alla fine colpisce il suolo, con danni pesanti entro 20 metri e una zona di vuoto, quindi resta ad almeno 20 metri.
@@ -116,7 +120,7 @@ Basta un tank, un secondo aiuta a prendere gli add; due guaritori. Porta danni a
 
 - **Chain Lightning** rimbalza sui giocatori entro 5 metri. Resta sparpagliato per tutto lo scontro.
 - Evoca due totem alla volta. Ordine di uccisione: **Fire** (una Fire Nova che cresce a ogni impulso), **Air** (velocità d'attacco cumulabile per il boss), **Water** (chiude un giocatore in una bolla che fa danni, rompila subito), **Earth** (un branco di Raging Rumbler che punta ai guaritori: uccidi il totem o tankali).
-- Al 30% **Totemic Resurgence** porta tutti e quattro i totem insieme e cura del tutto ogni totem ancora vivo. Fire e Air devono essere morti prima del 30%. Dopo continua a evocare totem.
+- Al 30% **Totemic Resurgence** porta tutti e quattro i totem insieme e cura del tutto ogni totem ancora vivo. Fire e Air devono essere morti prima del 30%. Dopo continua a evocare totem. Trattieni i danni ad area sul boss vicino al 30% finché c'è un Fire Totem: Totemic Resurgence lo cura del tutto, con la sua Fire Nova già forte.
 
 ### Khalith the Dreadspinner e Broodweaver Arrax
 
@@ -141,7 +145,7 @@ Due tank, due guaritori. Prima pulisci la stanza. Un tank davanti a lui con la s
 
 Un tank, il secondo tank gioca DPS; due guaritori. Si gioca molto come Vaelastrasz in Blackwing Lair.
 
-- **Power Overwhelming** cade su tre giocatori: incantesimi gratis e celerità cumulabile, ma anche danni cumulabili per loro e per tutti entro 8 metri. Resta sparpagliato; il corpo a corpo può stare tutto intorno al boss.
+- **Power Overwhelming** cade su tre giocatori: incantesimi gratis e celerità cumulabile, ma anche danni cumulabili per loro e per tutti entro 8 metri. Resta sparpagliato; il corpo a corpo può stare tutto intorno al boss. Dal 14 dicembre puoi di nuovo lanciare incantesimi con Power Overwhelming e Clearcasting attivi insieme, e Power Overwhelming non funziona più fuori dall'incursione.
 - I **Corrupted Tears** arrivano a tre a tre. Uccisi, lasciano una pozza: mettiti dentro per togliere Power Overwhelming. Ce ne sono sempre abbastanza per tutti.
 - Tieni il buff finché lo reggi: i tuoi DPS ne hanno bisogno per battere l'enrage. Un guaritore con il buff può spammare le cure costose.
 - **Merciless Flood** colpisce l'incursione e **Hydraulic Press** il tank, entrambi con danni da Gelo. Cura attraverso; la resistenza al Gelo aiuta.

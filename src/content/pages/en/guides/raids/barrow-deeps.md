@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the eight bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -39,6 +39,10 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/"
   - name: "Aggrend on X, raid difficulty"
     url: "https://x.com/AggrendWoW/status/2131069938228179307"
+  - name: "Mobalytics, Barrow Deeps boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 The Barrow Deeps is the first raid for 10 players in WoW Forever. For 10,000 years it held Illidan Stormrage; now its passages beneath Mount Hyjal are open. The Watchers, the jailers and marshals of the night elves, guard the tunnels. The raid opened on 9 December, and this guide grows as groups find out more.
 
@@ -103,7 +107,7 @@ The five open bosses, in the order most groups meet them from Winterspring. Ever
 
 Two tanks, two healers. Clear the room and tank him in a corner, so the raid has space to spread.
 
-- **Bitter Cold** stacks on the tanks for the whole fight and makes **Rime Slam** hit harder. Taunt after every Rime Slam, so the other tank can be healed up.
+- **Bitter Cold** stacks on the tanks for the whole fight and makes **Rime Slam** hit harder. Taunt after every Rime Slam, so the other tank can be healed up. Each stack adds 2% to Rime Slam. Some groups swap only at 15 to 20 stacks instead; the tanks then save their defensives for the end.
 - He throws boulders that hit everyone within 5 yards of the target and knock them back. Stay spread and step out before they land.
 - **Stalagmite Upheaval** hits two random players and everyone within 5 yards of them. You can't dodge it; spreading keeps it small.
 - **Frigid Squall** pulls everyone within 35 yards towards him for 10 seconds, with a Blizzard on top. Run away from him: you are a little faster than the pull. At the end he smashes the ground for heavy damage within 20 yards and leaves a void zone, so stay at least 20 yards out.
@@ -115,7 +119,7 @@ One tank is enough, a second helps to pick up adds; two healers. Bring burst dam
 
 - **Chain Lightning** jumps to players within 5 yards. Stay spread the whole fight.
 - He summons two totems at a time. Kill order: **Fire** (a Fire Nova that grows with every pulse), **Air** (stacking attack speed on the boss), **Water** (traps a player in a damaging bubble, break it at once), **Earth** (a pack of Raging Rumblers that run at the healers: kill the totem or tank them).
-- At 30% **Totemic Resurgence** brings all four totems at once and heals every living totem to full. Have Fire and Air dead before 30%. He keeps summoning totems after that.
+- At 30% **Totemic Resurgence** brings all four totems at once and heals every living totem to full. Have Fire and Air dead before 30%. He keeps summoning totems after that. Hold back area damage on the boss near 30% while a Fire Totem is up: Totemic Resurgence heals it to full, with its Fire Nova already strong.
 
 ### Khalith the Dreadspinner and Broodweaver Arrax
 
@@ -140,7 +144,7 @@ Two tanks, two healers. Clear the room first. One tank in front of him with thei
 
 One tank, with the second tank playing damage; two healers. It plays a lot like Vaelastrasz in Blackwing Lair.
 
-- **Power Overwhelming** lands on three players: free spells and stacking haste, but also stacking damage to them and to everyone within 8 yards. Stay spread; melee can stand all around the boss.
+- **Power Overwhelming** lands on three players: free spells and stacking haste, but also stacking damage to them and to everyone within 8 yards. Stay spread; melee can stand all around the boss. Since 14 December you can cast spells again with Power Overwhelming and Clearcasting both active, and Power Overwhelming no longer works outside the raid.
 - **Corrupted Tears** come in groups of three. Killed, they leave a puddle: stand in it to clear Power Overwhelming. There are always enough for everyone.
 - Keep the buff as long as you can carry it: your damage dealers need it to beat the enrage. A healer with it can spam the big heals.
 - **Merciless Flood** hits the raid and **Hydraulic Press** the tank, both with Frost damage. Heal through them; Frost resistance helps.

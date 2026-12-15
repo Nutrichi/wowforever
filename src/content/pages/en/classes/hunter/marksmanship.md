@@ -3,7 +3,7 @@ title: "Marksmanship Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Marksmanship Hunter: level 60 build and rotation"
 description: "The Marksmanship Hunter in WoW Forever: the 5/46/0 build for level 60 with Lone Wolf and Sniper Shot, the rotation, mana with Rapid Recuperation, stats and races."
 short: "Marksmanship Hunter"
-updated: 2026-12-14
+updated: 2026-12-07
 lang: en
 faq:
   - q: "Is Marksmanship Hunter good in WoW Forever?"
@@ -150,7 +150,7 @@ Lone Wolf asks you to play without a pet. In raids and dungeons that is the most
 At level 60 the priority is: hit up to 8%, critical strike chance, haste, Agility, Intellect, attack power, Spirit, Stamina. What each stat does:
 
 - **Agility**: 2 ranged attack power per point and critical strike chance, about 1% per 53 Agility at level 60.
-- **Hit**: 8% is enough against a level 63 boss: your abilities and ranged auto shots stop missing.
+- **Hit**: against a level 63 boss you need 9% with 300 weapon skill, or 6% with 305.
 - **Critical strike chance**, which works with Mortal Shots.
 - **Attack power**, which Agility usually beats point for point.
 - **Haste**, so your abilities come back sooner.

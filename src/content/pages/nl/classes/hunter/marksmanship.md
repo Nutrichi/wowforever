@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Marksmanship Hunter: build voor level 60 en rotatie"
 description: "De Marksmanship Hunter in WoW Forever: de build 5/46/0 voor level 60 met Lone Wolf en Sniper Shot, de rotatie, mana met Rapid Recuperation, stats en races."
 short: "Marksmanship Hunter"
-updated: 2026-12-14
+updated: 2026-12-07
 lang: nl
 manual: true
 faq:
@@ -151,7 +151,7 @@ Lone Wolf vraagt je zonder pet te spelen. In raids en dungeons is dat de meeste 
 Op level 60 is de volgorde: hit tot 8%, critical strike chance, haste, Agility, Intellect, attack power, Spirit, Stamina. Wat elke stat doet:
 
 - **Agility**: 2 ranged attack power per punt en critical strike chance, ongeveer 1% per 53 Agility op level 60.
-- **Hit**: tegen een boss van level 63 is 8% genoeg: je abilities en ranged auto shots missen dan niet meer.
+- **Hit**: tegen een boss van level 63 heb je 9% nodig met 300 weapon skill, of 6% met 305.
 - **Critical strike chance**, die samenwerkt met Mortal Shots.
 - **Attack power**, die Agility punt voor punt meestal verslaat.
 - **Haste**, zodat je abilities sneller terugkomen.

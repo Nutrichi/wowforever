@@ -3,7 +3,7 @@ title: "PvP in WoW Forever erklärt: Rank Points, Honor und jeder Rang"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor und alle 14 Ränge"
 description: "So funktioniert PvP in WoW Forever: Rank Points (RP) und Wochenlimit, Honor, Marks of Honor, alle 14 Ränge mit Belohnungen, Schlachtfelder, Stufenbereiche und Darkspear Islands."
 short: "PvP"
-updated: 2026-12-11
+updated: 2026-12-15
 lang: de
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever"
   - name: "Wowhead, PvP overview in Forever"
     url: "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+  - name: "Wowhead, PvP gear buff"
+    url: "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
 ---
 PvP in WoW Forever dreht sich um zwei Zahlen: Rank Points (RP) und Honor. Mit Rank Points steigst du durch die 14 Ränge des Originalspiels, mit Honor kaufst du die Ausrüstung. Dieser Guide erklärt beides, listet jeden Rang mit seiner Belohnung und zeigt, wo du dich anmeldest und was die Schlachtfelder bringen.
 
@@ -62,6 +64,8 @@ Auf Level 60 gibt <a class="wf-wh wf-plain" href="https://www.wowhead.com/foreve
 Honor ist das, was du ausgibst. Du bekommst es für besiegte Spieler, abgeschlossene Schlachtfelder und PvP-Quests, auch hier mit einem Extra in der Feiertagswoche. Blizzard hat den Honor pro Schlachtfeld angeglichen, Alterac Valley ist also nicht mehr die einzige Karte, die sich lohnt.
 
 Das seltene (blaue) PvP-Set braucht keinen Rang, nur Honor. Um ein Teil episch zu machen, kaufst du ein Premier Emboldened Seal für diesen Platz, und diese Siegel verlangen einen Rang (siehe Tabelle). Specs, die nie PvP-Ausrüstung hatten, etwa heilende oder Nahkampf-Shamans, haben jetzt ihr eigenes Set.
+
+Blizzard kündigte am 14. Dezember an, dass epische PvP-Rüstung auf Itemlevel 68 steigt, epische Brust- und Beinteile auf 70 und die Waffen von Rang 14 auf 68 mit mehr Ausdauer. Die Änderung kommt mit einem späteren Hotfix, siehe [unseren Beitrag](/de/news/epic-pvp-gear-goes-to-item-level-68-and-70/).
 
 ## Alle 14 Ränge und ihre Belohnungen
 

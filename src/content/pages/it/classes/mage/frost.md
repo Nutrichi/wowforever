@@ -3,7 +3,7 @@ title: "Guida al Frost Mage in WoW Forever"
 metaTitle: "WoW Forever: Frost Mage, build Ice Lance, rotazione e Shatter"
 description: "Il Frost Mage in WoW Forever: Ice Lance e Fingers of Frost, la build di livello 60, la rotazione, il kiting, il mana, Shatter, le stats, le razze e le professioni."
 short: "Frost Mage"
-updated: 2026-12-06
+updated: 2026-12-15
 lang: it
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/mage/frost/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/mage/frost/"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 Il Frost Mage di WoW Forever rallenta e congela i suoi bersagli, sopravvive meglio delle altre spec di Mage e frantuma i nemici congelati con critici enormi. Due nuovi talenti, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1312002"><img class="wf-wh__icon" src="/wh/spell_frost_frostblast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ice Lance</a> e <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=400647"><img class="wf-wh__icon" src="/wh/ability_mage_wintersgrasp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fingers of Frost</a>, ne fanno anche una spec di danno per dungeon e raid. Questa guida copre build, rotazione, kiting, mana ed equipaggiamento.
 
@@ -117,6 +119,8 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11958"><img class="wf-wh__icon" src="/wh/spell_frost_frost.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ice Block</a>** | 10 secondi immune a tutti gli attacchi e incantesimi, cooldown di 5 minuti |
 | **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=400647"><img class="wf-wh__icon" src="/wh/ability_mage_wintersgrasp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fingers of Frost</a>** | Il 15% di probabilità con Chill di trattare i tuoi 2 incantesimi successivi come se il bersaglio fosse Frozen |
 | **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=400588"><img class="wf-wh__icon" src="/wh/ability_mage_missilebarrage.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Missile Barrage</a>** | Il 20% di probabilità per Frostbolt di un Arcane Missiles gratuito e più veloce a 2/2 |
+
+**Winter's Chill dal 14 dicembre.** La probabilità dipende ora dal tempo di lancio del tuo Frostbolt rispetto al più lento: 40% per un Frostbolt da 1 secondo con Improved Frostbolt, 50% per uno da 1,5 secondi senza. Ogni grado accumula la penalità alla stessa velocità, quindi un grado basso per risparmiare mana non costa nulla al raid. Altro nel [nostro articolo](/it/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 ## Rotazione
 

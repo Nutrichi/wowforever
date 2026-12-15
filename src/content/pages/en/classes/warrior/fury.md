@@ -3,7 +3,7 @@ title: "Fury Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: level 60 build, rotation and Rage"
 description: "The Fury Warrior in WoW Forever: the level 60 build with Cruelty, Unbridled Wrath and Death Wish, the rotation, Rage, stance dancing, stats, weapons and races."
 short: "Fury Warrior"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: en
 faq:
   - q: "Is Fury Warrior good in WoW Forever?"
@@ -25,6 +25,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
+  - name: "Wowhead, leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
 > **Coming 15 December**, with the weekly maintenance (16 December in Europe): Enrage gets a second part: any hit you take still has a 30% chance to give up to 10% more Physical damage, and a critical hit against you now always gives up to 25%, for 12 seconds. The tables below still show the current values, more in [our post](/news/three-healers-and-warriors-get-buffs-on-15-december/).
 
@@ -92,9 +94,13 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 
 For dungeons, a variant moves a few points: [open the dungeon build](/talents/warrior/?t=30303213002-051530055120100231).
 
+For two-handed Fury there is a separate build (20/31/0): [open it in the talent calculator](/talents/warrior/?t=30303213032-050500250122102231). It works mainly with <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=647"><img class="wf-wh__icon" src="/wh/inv_sword_19.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Destiny</a>; other two-handers fall well behind dual wielding.
+
 ### Leveling build, 13/6/32
 
 The leveling build takes the talents that help you kill alone first. [Open it in the talent calculator](/talents/warrior/?t=2502301-0501-250033020331001351). The [Warrior level build](/leveling/warrior/) gives the talent for every level.
+
+**Leveling as Fury.** Go into Fury first for <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1323967"><img class="wf-wh__icon" src="/wh/racial_troll_berserk.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gore Drinker</a> and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=23881"><img class="wf-wh__icon" src="/wh/spell_nature_bloodlust.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bloodthirst</a>: together they keep you fighting with little downtime. Then finish <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12319"><img class="wf-wh__icon" src="/wh/ability_ghoulfrenzy.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flurry</a>, take <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16462"><img class="wf-wh__icon" src="/wh/ability_parry.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deflection</a> in Arms (Parry means less damage taken and faster attacks), and after that <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12295"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Tactical Mastery</a> and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12290"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Overpower</a>. If gold is short, train Rend up to rank 4, Overpower, Battle Shout and one rank of Pummel first. The camp buffs <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=279979"><img class="wf-wh__icon" src="/wh/inv_crate_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Chair</a> (2% crit) and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=279978"><img class="wf-wh__icon" src="/wh/inv_misc_leatherscrap_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Tent</a> (more rested experience) help most, and cooked food such as <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=4592"><img class="wf-wh__icon" src="/wh/inv_misc_fish_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Longjaw Mud Snapper</a> gives 5% more experience per kill.
 
 ### PvP build, 17/34/0
 
@@ -157,6 +163,18 @@ The best enchant per slot. Put them on gear you will keep for a while; while you
 | **Gloves** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20013"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Greater Strength</a> |
 | **Legs** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Boots** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1328948"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Speed</a> |
+
+For raids:
+
+| Type | Best |
+|---|---|
+| **Flask** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a> |
+| **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12451"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a> |
+| **Potion** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13442"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mighty Rage Potion</a> |
+| **Weapon buff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12404"><img class="wf-wh__icon" src="/wh/inv_stone_sharpeningstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Sharpening Stone</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12643"><img class="wf-wh__icon" src="/wh/inv_stone_weightstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Weightstone</a> |
+| **Food** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20452"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoked Desert Dumplings</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250071"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Steaming Stag Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250070"><img class="wf-wh__icon" src="/wh/inv_misc_food_legion_fighterchow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bear Bruscitti</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
+| **Engineering** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18641"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Dynamite</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> |
+| **Extra** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11951"><img class="wf-wh__icon" src="/wh/inv_misc_food_55.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whipper Root Tuber</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=247755"><img class="wf-wh__icon" src="/wh/inv_potion_77.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Minor Force</a> |
 
 ## Gear, races and professions
 

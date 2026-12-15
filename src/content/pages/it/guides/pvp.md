@@ -3,7 +3,7 @@ title: "Il PvP di WoW Forever spiegato: Rank Points, Honor e ogni grado"
 metaTitle: "PvP in WoW Forever: Rank Points (RP), Honor e i 14 gradi"
 description: "Come funziona il PvP in WoW Forever: Rank Points (RP) e tetto settimanale, Honor, Marks of Honor, i 14 gradi e le loro ricompense, campi di battaglia e Darkspear Islands."
 short: "PvP"
-updated: 2026-12-11
+updated: 2026-12-15
 lang: it
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever"
   - name: "Wowhead, PvP overview in Forever"
     url: "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards"
+  - name: "Wowhead, PvP gear buff"
+    url: "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
 ---
 Il PvP di WoW Forever si basa su due numeri: i Rank Points (RP) e l'Honor. I Rank Points ti portano su per i 14 gradi del gioco originale, l'Honor compra l'equipaggiamento. Questa guida spiega entrambi, elenca ogni grado con la sua ricompensa e mostra dove metterti in coda e cosa danno i campi di battaglia.
 
@@ -62,6 +64,8 @@ Al livello 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/n
 L'Honor è ciò che spendi. Lo ottieni sconfiggendo giocatori e completando campi di battaglia e missioni PvP, anche qui con un extra nella settimana festiva. Blizzard ha pareggiato l'Honor per campo di battaglia, quindi Alterac Valley non è più l'unica mappa che conviene.
 
 Il set PvP raro (blu) non chiede alcun grado, solo Honor. Per rendere epico un pezzo compri un Premier Emboldened Seal per quello slot, e i sigilli chiedono un grado (vedi la tabella). Le specializzazioni che non avevano mai equipaggiamento PvP, come lo Shaman curatore o da mischia, ora hanno il loro set.
+
+Blizzard ha annunciato il 14 dicembre che l'armatura PvP epica sale al livello oggetto 68, torace e gambe epici a 70, e le armi del grado 14 a 68 con più Tempra. La modifica arriva con un prossimo hotfix, vedi il [nostro articolo](/it/news/epic-pvp-gear-goes-to-item-level-68-and-70/).
 
 ## I 14 gradi e le loro ricompense
 

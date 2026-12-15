@@ -5,7 +5,7 @@
  "spec": "affliction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Unconfirmed (Raid Drop)"
+     "source": "Source not listed yet"
     },
     {
      "name": "Orb of the Darkmoon",
@@ -65,7 +65,7 @@
     },
     {
      "name": "Arcanoweave Cloak",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -91,7 +91,7 @@
    "items": [
     {
      "name": "Dryad's Wrist Bindings",
-     "source": "Exalted"
+     "source": "Warsong Gulch Exalted Reputation"
     },
     {
      "name": "Tearfall Bracers",
@@ -133,7 +133,7 @@
     },
     {
      "name": "Highlander's Cloth Girdle",
-     "source": "Honored"
+     "source": "The League of Arathor or The Defilers (Honored)"
     }
    ]
   },
@@ -176,7 +176,7 @@
    "items": [
     {
      "name": "Warden's Signet of Brilliance",
-     "source": "Exalted"
+     "source": "The Watchers (Exalted)"
     },
     {
      "name": "Emperor's Seal",
@@ -210,7 +210,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Eye of the Beast",
@@ -269,7 +269,7 @@
     },
     {
      "name": "Tome of Shadow Force",
-     "source": "Exalted"
+     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
     }
    ]
   },
@@ -278,15 +278,15 @@
    "items": [
     {
      "name": "Ironbark Staff",
-     "source": "Exalted"
+     "source": "Arathi Basin Reputation Exalted"
     },
     {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
     },
     {
-     "name": "Premier Grand Marshal's Stave",
-     "source": "PvP vendor Rank 14"
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -331,7 +331,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Unconfirmed (Raid Drop)"
+     "source": "Source not listed yet"
     },
     {
      "name": "Orb of the Darkmoon",
@@ -365,7 +365,7 @@
     },
     {
      "name": "Arcanoweave Cloak",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -391,7 +391,7 @@
    "items": [
     {
      "name": "Dryad's Wrist Bindings",
-     "source": "Exalted"
+     "source": "Warsong Gulch Exalted Reputation"
     },
     {
      "name": "Tearfall Bracers",
@@ -433,7 +433,7 @@
     },
     {
      "name": "Defiler's Cloth Girdle",
-     "source": "Honored"
+     "source": "The League of Arathor or The Defilers (Honored)"
     }
    ]
   },
@@ -476,7 +476,7 @@
    "items": [
     {
      "name": "Warden's Signet of Brilliance",
-     "source": "Exalted"
+     "source": "The Watchers (Exalted)"
     },
     {
      "name": "Emperor's Seal",
@@ -510,7 +510,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Pix Xizzix in Stranglethorn Vale"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Eye of the Beast",
@@ -569,7 +569,7 @@
     },
     {
      "name": "Tome of Shadow Force",
-     "source": "Exalted"
+     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
     }
    ]
   },
@@ -578,15 +578,15 @@
    "items": [
     {
      "name": "Ironbark Staff",
-     "source": "Exalted"
+     "source": "Arathi Basin Reputation Exalted"
     },
     {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
     },
     {
-     "name": "Premier High Warlord's War Staff",
-     "source": "PvP vendor Rank 14"
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },

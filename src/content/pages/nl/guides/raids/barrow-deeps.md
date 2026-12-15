@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: nl
 manual: true
 faq:
@@ -40,6 +40,10 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/"
   - name: "Aggrend op X, moeilijkheid van de raids"
     url: "https://x.com/AggrendWoW/status/2131069938228179307"
+  - name: "Mobalytics, Barrow Deeps boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend jaar lang zat Illidan Stormrage hier gevangen; nu liggen de gangen onder Mount Hyjal open. The Watchers, de cipiers en marshals van de night elves, bewaken de tunnels. De raid opende op 9 december, en deze gids groeit mee met wat groepen ontdekken.
 
@@ -104,7 +108,7 @@ De vijf open bazen, in de volgorde waarin de meeste groepen ze vanuit Winterspri
 
 Twee tanks, twee healers. Maak de ruimte leeg en tank hem in een hoek, zodat de raid plaats heeft om te spreiden.
 
-- **Bitter Cold** stapelt het hele gevecht op de tanks en laat **Rime Slam** harder raken. Taunt na elke Rime Slam, zodat de andere tank opgeheald kan worden.
+- **Bitter Cold** stapelt het hele gevecht op de tanks en laat **Rime Slam** harder raken. Taunt na elke Rime Slam, zodat de andere tank opgeheald kan worden. Elke stack geeft Rime Slam 2% meer. Sommige groepen wisselen pas bij 15 tot 20 stacks; de tanks sparen hun defensives dan voor het einde.
 - Hij gooit rotsblokken die iedereen binnen 5 yards van het doelwit raken en wegslaan. Blijf gespreid en stap weg voor ze landen.
 - **Stalagmite Upheaval** raakt twee willekeurige spelers en iedereen binnen 5 yards van hen. Ontwijken kan niet; spreiden houdt het klein.
 - **Frigid Squall** trekt iedereen binnen 35 yards 10 seconden naar hem toe, met een Blizzard erbovenop. Loop van hem weg: je bent net iets sneller dan de trek. Op het einde slaat hij op de grond, met zware schade binnen 20 yards en een void zone, dus blijf minstens 20 yards weg.
@@ -116,7 +120,7 @@ Eén tank volstaat, een tweede helpt om adds op te vangen; twee healers. Neem bu
 
 - **Chain Lightning** springt over naar spelers binnen 5 yards. Blijf het hele gevecht gespreid.
 - Hij roept telkens twee totems op. Volgorde om te doden: **Fire** (een Fire Nova die bij elke puls zwaarder wordt), **Air** (stapelende aanvalssnelheid op de baas), **Water** (sluit een speler op in een bubbel die schade doet, meteen kapotmaken), **Earth** (een groep Raging Rumblers die op de healers afgaan: dood de totem of tank ze).
-- Op 30% brengt **Totemic Resurgence** alle vier de totems tegelijk en healt het elke levende totem volledig. Zorg dat Fire en Air dood zijn voor 30%. Daarna blijft hij totems oproepen.
+- Op 30% brengt **Totemic Resurgence** alle vier de totems tegelijk en healt het elke levende totem volledig. Zorg dat Fire en Air dood zijn voor 30%. Daarna blijft hij totems oproepen. Hou area damage op de baas rond 30% in zolang er een Fire Totem staat: Totemic Resurgence heelt hem volledig, met zijn Fire Nova al sterk.
 
 ### Khalith the Dreadspinner en Broodweaver Arrax
 
@@ -141,7 +145,7 @@ Twee tanks, twee healers. Maak de ruimte eerst leeg. Eén tank voor hem met de r
 
 Eén tank, de tweede tank speelt damage; twee healers. Het speelt veel als Vaelastrasz in Blackwing Lair.
 
-- **Power Overwhelming** valt op drie spelers: gratis spells en stapelende haste, maar ook stapelende schade voor hen en iedereen binnen 8 yards. Blijf gespreid; melee kan rondom de baas staan.
+- **Power Overwhelming** valt op drie spelers: gratis spells en stapelende haste, maar ook stapelende schade voor hen en iedereen binnen 8 yards. Blijf gespreid; melee kan rondom de baas staan. Sinds 14 december kun je weer spells casten met Power Overwhelming en Clearcasting tegelijk actief, en Power Overwhelming werkt niet meer buiten de raid.
 - **Corrupted Tears** komen per drie. Gedood laten ze een plas achter: ga erin staan om Power Overwhelming kwijt te raken. Er zijn er altijd genoeg voor iedereen.
 - Hou de buff zo lang je hem kunt dragen: je damage dealers hebben hem nodig om de enrage voor te blijven. Een healer met de buff kan de dure heals blijven spammen.
 - **Merciless Flood** raakt de raid en **Hydraulic Press** de tank, allebei met Frost-schade. Heal erdoor; Frost resistance helpt.

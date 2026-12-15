@@ -3,7 +3,7 @@ title: "Guide des Barrow Deeps dans WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps : entrées, boss, The Watchers, porte"
 description: "Le raid Barrow Deeps dans WoW Forever : les trois entrées, les huit boss, la porte verrouillée et la Brooch of the Wardens, la réputation auprès de The Watchers et leurs anneaux."
 short: "Barrow Deeps"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: fr
 manual: true
 faq:
@@ -40,6 +40,10 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/"
   - name: "Aggrend sur X, difficulté des raids"
     url: "https://x.com/AggrendWoW/status/2131069938228179307"
+  - name: "Mobalytics, Barrow Deeps boss guides"
+    url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
+  - name: "Wowhead, hotfixes of 14 December"
+    url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
 ---
 Les Barrow Deeps sont le premier raid pour 10 joueurs de WoW Forever. Pendant 10 000 ans, Illidan Stormrage y était prisonnier ; aujourd’hui, ses galeries sous Mount Hyjal sont ouvertes. The Watchers, les geôliers et marshals des elfes de la nuit, gardent les tunnels. Le raid a ouvert le 9 décembre, et ce guide s’enrichit à mesure que les groupes en découvrent plus.
 
@@ -104,7 +108,7 @@ Les cinq boss ouverts, dans l'ordre où la plupart des groupes les rencontrent d
 
 Deux tanks, deux soigneurs. Videz la salle et tankez-le dans un coin, pour que le raid ait la place de s'écarter.
 
-- **Bitter Cold** se cumule sur les tanks pendant tout le combat et fait frapper **Rime Slam** plus fort. Provoquez après chaque Rime Slam, pour que l'autre tank puisse être remonté.
+- **Bitter Cold** se cumule sur les tanks pendant tout le combat et fait frapper **Rime Slam** plus fort. Provoquez après chaque Rime Slam, pour que l'autre tank puisse être remonté. Chaque cumul ajoute 2 % à Rime Slam. Certains groupes ne changent de tank qu'à 15 à 20 cumuls ; les tanks gardent alors leurs défensifs pour la fin.
 - Il lance des rochers qui touchent tout le monde à 5 mètres de la cible et les repoussent. Restez écartés et sortez avant l'impact.
 - **Stalagmite Upheaval** touche deux joueurs au hasard et tout le monde à 5 mètres d'eux. Impossible à esquiver ; s'écarter limite les dégâts.
 - **Frigid Squall** attire tout le monde à 35 mètres vers lui pendant 10 secondes, avec un Blizzard en plus. Courez loin de lui : vous allez un peu plus vite que l'attraction. À la fin, il frappe le sol, avec de gros dégâts à 20 mètres et une zone de vide, donc restez à au moins 20 mètres.
@@ -116,7 +120,7 @@ Un tank suffit, un second aide à ramasser les adds ; deux soigneurs. Prenez du 
 
 - **Chain Lightning** rebondit sur les joueurs à 5 mètres. Restez écartés tout le combat.
 - Il invoque deux totems à la fois. Ordre de priorité : **Fire** (une Fire Nova qui grossit à chaque impulsion), **Air** (vitesse d'attaque cumulable pour le boss), **Water** (enferme un joueur dans une bulle qui fait des dégâts, à casser tout de suite), **Earth** (une meute de Raging Rumblers qui fonce sur les soigneurs : tuez le totem ou tankez-les).
-- À 30 %, **Totemic Resurgence** fait apparaître les quatre totems d'un coup et soigne entièrement chaque totem encore en vie. Tuez Fire et Air avant 30 %. Il continue d'invoquer des totems ensuite.
+- À 30 %, **Totemic Resurgence** fait apparaître les quatre totems d'un coup et soigne entièrement chaque totem encore en vie. Tuez Fire et Air avant 30 %. Il continue d'invoquer des totems ensuite. Retenez les dégâts de zone sur le boss vers 30 % tant qu'un Fire Totem est là : Totemic Resurgence le soigne entièrement, avec sa Fire Nova déjà forte.
 
 ### Khalith the Dreadspinner et Broodweaver Arrax
 
@@ -141,7 +145,7 @@ Deux tanks, deux soigneurs. Videz d'abord la salle. Un tank devant lui, dos à u
 
 Un tank, le second tank joue DPS ; deux soigneurs. Le combat rappelle beaucoup Vaelastrasz dans Blackwing Lair.
 
-- **Power Overwhelming** tombe sur trois joueurs : sorts gratuits et hâte cumulable, mais aussi des dégâts cumulables pour eux et tout le monde à 8 mètres. Restez écartés ; la mêlée peut se placer tout autour du boss.
+- **Power Overwhelming** tombe sur trois joueurs : sorts gratuits et hâte cumulable, mais aussi des dégâts cumulables pour eux et tout le monde à 8 mètres. Restez écartés ; la mêlée peut se placer tout autour du boss. Depuis le 14 décembre, vous pouvez de nouveau lancer des sorts avec Power Overwhelming et Clearcasting actifs en même temps, et Power Overwhelming ne marche plus hors du raid.
 - Les **Corrupted Tears** arrivent par trois. Tuées, elles laissent une flaque : placez-vous dedans pour retirer Power Overwhelming. Il y en a toujours assez pour tout le monde.
 - Gardez le buff aussi longtemps que vous le supportez : vos DPS en ont besoin pour battre l'enrage. Un soigneur qui l'a peut enchaîner les gros soins.
 - **Merciless Flood** touche le raid et **Hydraulic Press** le tank, tous deux avec des dégâts de Givre. Soignez à travers ; la résistance au Givre aide.

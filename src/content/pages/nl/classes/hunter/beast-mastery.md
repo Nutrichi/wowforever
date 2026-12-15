@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Beast Mastery Hunter: build voor level 60 en rotatie"
 description: "De Beast Mastery Hunter in WoW Forever: de build 31/20/0 voor level 60, Summon Hawk en Bestial Wrath, de rotatie op één doelwit en op groepen, pets, mana, stats en races."
 short: "Beast Mastery Hunter"
-updated: 2026-12-14
+updated: 2026-12-07
 lang: nl
 manual: true
 faq:
@@ -151,7 +151,7 @@ Je pet is een groot deel van je schade, dus hou hem in leven en op het doelwit. 
 Op level 60 is de volgorde: hit tot 8%, critical strike chance, haste, Agility, Intellect, attack power, Spirit, Stamina. Wat elke stat doet:
 
 - **Agility**: 2 ranged attack power per punt en critical strike chance, ongeveer 1% per 53 Agility op level 60. Je pet krijgt 100% van je critical strike chance en 10% van je attack power.
-- **Hit**: tegen een boss van level 63 is 8% genoeg: je abilities en ranged auto shots missen dan niet meer.
+- **Hit**: tegen een boss van level 63 heb je 9% nodig met 300 weapon skill, of 6% met 305.
 - **Critical strike chance**, die ook voor je pet telt.
 - **Attack power**, die Agility punt voor punt meestal verslaat.
 - **Haste**, zodat je abilities sneller terugkomen.
