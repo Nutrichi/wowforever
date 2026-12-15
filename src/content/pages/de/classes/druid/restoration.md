@@ -3,14 +3,14 @@ title: "Restoration Druid: der Heilguide für WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: Build, Talente, Makros und FAQ"
 description: "Der Restoration Druid in WoW Forever: was sich für den Heiler ändert, Stärken und Schwächen, der Standardbuild 11/0/40, Dual Specialization, nützliche Makros, Unit Frames und die häufigsten Fragen."
 short: "Restoration Druid"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: de
 manual: true
 faq:
   - q: "Was ist der beste Talentbuild für einen Restoration Druid in WoW Forever?"
     a: "Die meisten Restoration Druids spielen 11 Punkte in Balance, 0 in Feral Combat und 40 in Restoration, mit Improved Regrowth und Wild Growth. Die Punkte in Balance dienen vor allem Nature's Splendor."
   - q: "Verbraucht Swiftmend noch den HoT?"
-    a: "Nein. In WoW Forever verbraucht Swiftmend das Rejuvenation oder Regrowth nicht mehr. Es braucht aber ein Rejuvenation oder Regrowth auf dem Ziel, und das darf auch der HoT eines anderen Druiden sein. Wild Growth zählt nicht."
+    a: "Nein. In WoW Forever verbraucht Swiftmend das Rejuvenation oder Regrowth nicht mehr. Es braucht aber ein Rejuvenation oder Regrowth auf dem Ziel, und es muss dein eigener HoT sein: der eines anderen Druiden zählt nicht. Wild Growth zählt nicht."
   - q: "Lohnt sich Healing Touch noch?"
     a: "Ja, aber weniger als in Classic. Die Strafe auf niedrigere Ränge und ein stärkeres Regrowth machen es weniger zentral, und Tranquil Spirit ist kein starkes Talent mehr."
   - q: "Welches Volk ist das beste für einen Restoration Druid?"
@@ -20,7 +20,7 @@ faq:
   - q: "Kann ein Restoration Druid Magie oder Krankheiten bannen?"
     a: "Nein. Der Druide hat keinen Bann für Magie oder Krankheiten, eine der Schwächen der Spezialisierung."
   - q: "Was sind die Wertepriorität und die BiS-Liste?"
-    a: "Willenskraft zuerst: Bloom macht aus jedem Punkt etwa einen Punkt Heilkraft, und lange Raidkämpfe zehren am Mana. Dann Heilkraft, kritische Trefferchance und Tempo, erst danach Mana alle 5 Sekunden, Intelligenz und Ausdauer. Die BiS-Listen stehen auf unserer BiS-Seite."
+    a: "Willenskraft zuerst: jedes auslaufende Rejuvenation oder Regrowth heilt über Bloom für 100 % deiner Willenskraft, und lange Raidkämpfe zehren am Mana. Dann Heilkraft, kritische Trefferchance und Tempo, erst danach Mana alle 5 Sekunden, Intelligenz und Ausdauer. Die BiS-Listen stehen auf unserer BiS-Seite."
   - q: "Bekommt ein Restoration Druid einen Raidplatz?"
     a: "Jeder Raid will Heiler, und der Restoration Druid hat ein starkes, breites Kit. Die Spezialisierung bringt einem Raid weniger als die anderen beiden Druiden-Spezialisierungen, ist aber gegen viele Schadensarten eine starke Wahl."
   - q: "Soll ein Restoration Druid Schaden machen?"
@@ -52,7 +52,7 @@ Der Restoration Druid in WoW Forever bleibt ein Heiler, der dem Schaden zuvorkom
 
 - **Omen of Clarity ist Grundausstattung** und kann jetzt bei Zaubern auslösen, etwa zweimal pro Minute. Der Proc macht den nächsten Zauber kostenlos, er lohnt sich also am meisten bei einer teuren Heilung.
 - **Wild Growth** ist das neue Abschlusstalent des Baums: eine starke Heilung auf die ganze Gruppe des Ziels. Seit dem 11. November geht er nicht mehr in der Bewegung, zieht aber doppelt so viel aus deiner Zaubermacht, [mehr in unserem Beitrag](/de/news/wild-growth-can-no-longer-be-cast-while-moving/).
-- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> verbraucht** den HoT, den es nutzt, nicht mehr. Es braucht aber ein Rejuvenation oder Regrowth auf dem Ziel, und das darf auch der HoT eines anderen Druiden sein. Wild Growth zählt nicht.
+- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> verbraucht** den HoT, den es nutzt, nicht mehr. Es braucht aber ein Rejuvenation oder Regrowth auf dem Ziel, und es muss dein eigener HoT sein: der eines anderen Druiden zählt nicht. Wild Growth zählt nicht.
 - **HoTs können kritisch treffen.** Die zusätzliche kritische Chance von Improved Regrowth gilt wahrscheinlich auch für den HoT-Teil von <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8936"><img class="wf-wh__icon" src="/wh/spell_nature_resistnature.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regrowth</a>. Das stammt aus den Spieldaten und ließ sich auf der Beta nicht testen.
 - **HoTs mehrerer Druiden stapeln** auf einem Ziel. Ein Bug verhindert das in manchen Fällen noch.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=770"><img class="wf-wh__icon" src="/wh/spell_nature_faeriefire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Faerie Fire</a>** stapelt seine Rüstungssenkung nicht mehr mit <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> der Warlocks.
@@ -119,7 +119,7 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 
 **Wild Growth** hat 3 Sekunden Zauberzeit, 2,5 Sekunden mit Naturalist 5/5, und heilt die Gruppe deines Ziels über 7 Sekunden, mit den stärksten Ticks am Anfang. Beginne den Zauber so, dass er landet, wenn der Schaden kommt, und wähle die Gruppe, die es braucht: Er sucht nicht selbst die am stärksten verletzten Spieler im Raid. Mit Nature's Swiftness ist er sofort.
 
-**Werte.** Willenskraft kommt zuerst. Raidkämpfe dauern lange, Reflection lässt die Hälfte deiner Manaregeneration beim Zaubern weiterlaufen, und Bloom macht aus jedem Punkt Willenskraft etwa einen Punkt Heilkraft. Living Spirit, Blessing of Kings und <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> machen jeden Punkt noch mehr wert. Danach Heilkraft, kritische Trefferchance (HoTs können in Forever kritisch treffen) und Tempo, erst dann Mana alle 5 Sekunden, Intelligenz und Ausdauer. Die [Pre-Raid-BiS-Liste](/de/bis/forever/preraid/druid-restoration/) und die [Phase-1-BiS-Liste](/de/bis/forever/p1/druid-restoration/) zeigen, auf welche Items du hinarbeitest.
+**Werte.** Willenskraft kommt zuerst. Raidkämpfe dauern lange, Reflection lässt die Hälfte deiner Manaregeneration beim Zaubern weiterlaufen, und Bloom heilt für 100 % deiner Willenskraft, jedes Mal wenn dein Rejuvenation oder Regrowth ausläuft (50 %, wenn er gebannt wird). Living Spirit, Blessing of Kings und <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> machen jeden Punkt noch mehr wert. Danach Heilkraft, kritische Trefferchance (HoTs können in Forever kritisch treffen) und Tempo, erst dann Mana alle 5 Sekunden, Intelligenz und Ausdauer. Die [Pre-Raid-BiS-Liste](/de/bis/forever/preraid/druid-restoration/) und die [Phase-1-BiS-Liste](/de/bis/forever/p1/druid-restoration/) zeigen, auf welche Items du hinarbeitest.
 
 **Götzen.** Mystic Mushroom, ein beim Aufheben gebundenes Enchanting-Rezept auf Fertigkeit 130, gibt 5 % Willenskraft, gut für Mana und Bloom. Idol of Synthesis von Pix Xizzix verkürzt die Abklingzeit von Swiftmend für jeden deiner HoTs auf dem Ziel, praktisch auf einem Tank, den du abdeckst. Sobald die Raids öffnen, nimmt Idol of Swiftness 3 Sekunden von der Abklingzeit von Swiftmend; dafür brauchst du Malleable Essence of Nature aus den Raids.
 

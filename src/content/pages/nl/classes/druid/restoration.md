@@ -3,14 +3,14 @@ title: "Restoration Druid: de healgids voor WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenten, macro's en FAQ"
 description: "De Restoration Druid in WoW Forever: wat er verandert voor de healer, sterktes en zwaktes, de standaardbuild 11/0/40, Dual Specialization, nuttige macro's, unit frames en de meest gestelde vragen."
 short: "Restoration Druid"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: nl
 manual: true
 faq:
   - q: "Wat is de beste talentbuild voor een Restoration Druid in WoW Forever?"
     a: "De meeste Restoration Druids spelen 11 punten in Balance, 0 in Feral Combat en 40 in Restoration, met Improved Regrowth en Wild Growth. De punten in Balance dienen vooral voor Nature's Splendor."
   - q: "Verbruikt Swiftmend nog de HoT?"
-    a: "Nee. In WoW Forever verbruikt Swiftmend de Rejuvenation of Regrowth niet meer. Hij heeft wel een Rejuvenation of Regrowth op het doelwit nodig, en dat mag ook de HoT van een andere Druid zijn. Wild Growth telt niet."
+    a: "Nee. In WoW Forever verbruikt Swiftmend de Rejuvenation of Regrowth niet meer. Hij heeft wel een Rejuvenation of Regrowth op het doelwit nodig, en het moet je eigen HoT zijn: die van een andere Druid telt niet. Wild Growth telt niet."
   - q: "Is Healing Touch nog de moeite?"
     a: "Ja, maar minder dan in Classic. De straf op lagere ranks en een sterkere Regrowth maken het minder centraal, en Tranquil Spirit is geen sterk talent meer."
   - q: "Welk ras is het beste voor een Restoration Druid?"
@@ -20,7 +20,7 @@ faq:
   - q: "Kan een Restoration Druid Magic of Disease dispellen?"
     a: "Nee. De Druid heeft geen dispel voor Magic of Disease, een van de zwaktes van de spec."
   - q: "Wat zijn de statprioriteit en de BiS-lijst?"
-    a: "Spirit eerst: Bloom maakt van elk punt ongeveer één punt healing power, en lange raidgevechten slurpen je mana leeg. Dan healing power, critical strike chance en haste, en pas daarna mana per 5 seconden, Intellect en Stamina. De BiS-lijsten staan op onze BiS-pagina."
+    a: "Spirit eerst: elke Rejuvenation of Regrowth die afloopt, heelt via Bloom voor 100% van je Spirit, en lange raidgevechten slurpen je mana leeg. Dan healing power, critical strike chance en haste, en pas daarna mana per 5 seconden, Intellect en Stamina. De BiS-lijsten staan op onze BiS-pagina."
   - q: "Krijgt een Restoration Druid een raidplaats?"
     a: "Elke raid wil healers, en de Restoration Druid heeft een sterke, brede kit. De spec brengt een raid minder dan de andere twee Druid-specs, maar is een sterke keuze tegen veel soorten schade."
   - q: "Moet een Restoration Druid schade doen?"
@@ -52,7 +52,7 @@ De Restoration Druid in WoW Forever blijft een healer die de schade voor is, met
 
 - **Omen of Clarity is basis** en kan nu ook procken op spells, ongeveer twee keer per minuut. De proc maakt de volgende spell gratis, dus hij loont het meest op een dure heal.
 - **Wild Growth** is het nieuwe sluitstuk van de boom: een sterke heal op de hele party van het doelwit. Sinds 11 november kun je hem niet meer al lopend casten, maar hij haalt dubbel zoveel uit je spell power, [meer in onze post](/nl/news/wild-growth-can-no-longer-be-cast-while-moving/).
-- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> verbruikt** de HoT die hij gebruikt niet meer. Hij heeft wel een Rejuvenation of Regrowth op het doelwit nodig, en dat mag ook de HoT van een andere Druid zijn. Wild Growth telt niet.
+- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> verbruikt** de HoT die hij gebruikt niet meer. Hij heeft wel een Rejuvenation of Regrowth op het doelwit nodig, en het moet je eigen HoT zijn: die van een andere Druid telt niet. Wild Growth telt niet.
 - **HoTs kunnen critten.** De extra critkans van Improved Regrowth telt waarschijnlijk ook voor het HoT-deel van <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8936"><img class="wf-wh__icon" src="/wh/spell_nature_resistnature.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regrowth</a>. Dat komt uit de gegevens van het spel en was op de beta niet te testen.
 - **HoTs van meerdere Druids stapelen** op één doelwit. Een bug verhindert dat in sommige gevallen nog.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=770"><img class="wf-wh__icon" src="/wh/spell_nature_faeriefire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Faerie Fire</a>** stapelt zijn armorverlaging niet meer met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> van Warlocks.
@@ -119,7 +119,7 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 **Wild Growth** heeft 3 seconden cast, 2,5 seconden met Naturalist 5/5, en heelt de party van je doelwit over 7 seconden, met de sterkste ticks aan het begin. Begin de cast zodat hij landt als de schade binnenkomt, en kies de party die het nodig heeft: hij zoekt niet zelf de meest gewonde spelers in de raid. Met Nature's Swiftness is hij instant.
 
-**Stats.** Spirit komt eerst. Raidgevechten duren lang, Reflection laat de helft van je manaregeneratie doorlopen terwijl je cast, en Bloom maakt van elk punt Spirit ongeveer één punt healing power. Living Spirit, Blessing of Kings en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> maken elk punt nog meer waard. Daarna healing power, critical strike chance (HoTs kunnen critten in Forever) en haste, en pas dan mana per 5 seconden, Intellect en Stamina. De [pre-raid BiS-lijst](/nl/bis/forever/preraid/druid-restoration/) en de [Phase 1 BiS-lijst](/nl/bis/forever/p1/druid-restoration/) tonen naar welke items je toewerkt.
+**Stats.** Spirit komt eerst. Raidgevechten duren lang, Reflection laat de helft van je manaregeneratie doorlopen terwijl je cast, en Bloom heelt voor 100% van je Spirit telkens als je Rejuvenation of Regrowth afloopt (50% als hij gedispeld wordt). Living Spirit, Blessing of Kings en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> maken elk punt nog meer waard. Daarna healing power, critical strike chance (HoTs kunnen critten in Forever) en haste, en pas dan mana per 5 seconden, Intellect en Stamina. De [pre-raid BiS-lijst](/nl/bis/forever/preraid/druid-restoration/) en de [Phase 1 BiS-lijst](/nl/bis/forever/p1/druid-restoration/) tonen naar welke items je toewerkt.
 
 **Idols.** Mystic Mushroom, een bind on pickup Enchanting-craft op skill 130, geeft 5% Spirit, goed voor mana en Bloom. Idol of Synthesis van Pix Xizzix verkort de cooldown van Swiftmend per HoT van jou op het doelwit, handig op een tank die je bedekt houdt. Zodra de raids opengaan, haalt Idol of Swiftness 3 seconden van de cooldown van Swiftmend; daarvoor heb je Malleable Essence of Nature uit de raids nodig.
 

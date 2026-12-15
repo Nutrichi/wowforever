@@ -22,7 +22,7 @@
     },
     {
      "name": "Faceguard of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -48,7 +48,7 @@
    "items": [
     {
      "name": "Pauldrons of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Ebonsteel Spaulders",
@@ -90,7 +90,7 @@
     },
     {
      "name": "Chestguard of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Wristguards of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Gargantuan Wristguards",
@@ -116,7 +116,7 @@
    "items": [
     {
      "name": "Handguards of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Reiver Claws",
@@ -141,7 +141,7 @@
     },
     {
      "name": "Waistguard of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -158,7 +158,7 @@
     },
     {
      "name": "Legguards of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -171,7 +171,7 @@
     },
     {
      "name": "Sabatons of Heroism",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Ribsteel Footguards",

@@ -3,13 +3,13 @@ title: "Restoration Druid: the healing guide for WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talents, macros and FAQ"
 description: "The Restoration Druid in WoW Forever: what changes for the healer, strengths and weaknesses, the standard 11/0/40 build, Dual Specialization, useful macros, unit frames and the most asked questions."
 short: "Restoration Druid"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: en
 faq:
   - q: "What is the best talent build for a Restoration Druid in WoW Forever?"
     a: "Most Restoration Druids run 11 points in Balance, 0 in Feral Combat and 40 in Restoration, with Improved Regrowth and Wild Growth. The points in Balance mainly serve Nature's Splendor."
   - q: "Does Swiftmend still consume the HoT?"
-    a: "No. In WoW Forever Swiftmend no longer consumes the Rejuvenation or Regrowth it uses. It does need a Rejuvenation or Regrowth on the target, and that can also be the HoT of another Druid. Wild Growth does not count."
+    a: "No. In WoW Forever Swiftmend no longer consumes the Rejuvenation or Regrowth it uses. It does need a Rejuvenation or Regrowth on the target, and it must be your own HoT: one from another Druid does not count. Wild Growth does not count."
   - q: "Is Healing Touch still worth casting?"
     a: "Yes, but less than in Classic. Downranking penalties and a stronger Regrowth make it less central, and Tranquil Spirit is no longer a strong talent."
   - q: "Which race is best for a Restoration Druid?"
@@ -19,7 +19,7 @@ faq:
   - q: "Can a Restoration Druid dispel Magic or Disease?"
     a: "No. The Druid has no Magic or Disease dispel, which is one of the weaknesses of the spec."
   - q: "What are the stat priority and the BiS list?"
-    a: "Spirit first: Bloom turns every point into about one point of healing power, and long raid fights drain your mana. Then healing power, critical strike chance and haste, and only then mana per 5 seconds, Intellect and Stamina. The BiS lists are on our BiS page."
+    a: "Spirit first: every Rejuvenation or Regrowth that runs out heals for 100% of your Spirit through Bloom, and long raid fights drain your mana. Then healing power, critical strike chance and haste, and only then mana per 5 seconds, Intellect and Stamina. The BiS lists are on our BiS page."
   - q: "Does a Restoration Druid get a raid spot?"
     a: "Every raid wants healers, and the Restoration Druid has a strong and broad kit. The spec brings less to a raid than the other two Druid specs, but is a strong choice against many kinds of damage."
   - q: "Should a Restoration Druid deal damage?"
@@ -51,7 +51,7 @@ The Restoration Druid in WoW Forever is still a healer who works ahead of the da
 
 - **Omen of Clarity is baseline** and can now proc on spell casts, about twice per minute. The proc makes the next spell free, so it pays off most on an expensive heal.
 - **Wild Growth** is the new capstone of the tree: a strong area heal on the party of the target. Since 11 November you can no longer cast it while moving, but it gets twice as much from your spell power, [more in our post](/news/wild-growth-can-no-longer-be-cast-while-moving/).
-- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> no longer consumes** the HoT it uses. It needs a Rejuvenation or Regrowth on the target, and that can also be the HoT of another Druid. Wild Growth does not count.
+- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> no longer consumes** the HoT it uses. It needs a Rejuvenation or Regrowth on the target, and it must be your own HoT: one from another Druid does not count. Wild Growth does not count.
 - **HoTs can crit.** The extra crit chance of Improved Regrowth probably also counts for the HoT part of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8936"><img class="wf-wh__icon" src="/wh/spell_nature_resistnature.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regrowth</a>. That comes from the game data and could not be tested on the beta.
 - **HoTs of several Druids stack** on one target. A bug still prevents that in some cases.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=770"><img class="wf-wh__icon" src="/wh/spell_nature_faeriefire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Faerie Fire</a>** no longer stacks its armor reduction with <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> from Warlocks.
@@ -118,7 +118,7 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 
 **Wild Growth** takes 3 seconds to cast, 2.5 seconds with Naturalist 5/5, and heals the party of your target over 7 seconds, with the strongest ticks at the start. Start the cast so it lands as the damage comes in, and pick the party that needs it: it does not look for the most injured players in the raid. With Nature's Swiftness it is instant.
 
-**Stats.** Spirit comes first. Raid fights are long, Reflection keeps half of your mana regeneration going while you cast, and Bloom turns every point of Spirit into about one point of healing power. Living Spirit, Blessing of Kings and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> make every point worth even more. Then healing power, critical strike chance (HoTs can crit in Forever) and haste, and only after that mana per 5 seconds, Intellect and Stamina. The [pre-raid BiS list](/bis/forever/preraid/druid-restoration/) and the [Phase 1 BiS list](/bis/forever/p1/druid-restoration/) show which items to aim for.
+**Stats.** Spirit comes first. Raid fights are long, Reflection keeps half of your mana regeneration going while you cast, and Bloom heals for 100% of your Spirit each time your Rejuvenation or Regrowth runs out (50% when it is dispelled). Living Spirit, Blessing of Kings and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> make every point worth even more. Then healing power, critical strike chance (HoTs can crit in Forever) and haste, and only after that mana per 5 seconds, Intellect and Stamina. The [pre-raid BiS list](/bis/forever/preraid/druid-restoration/) and the [Phase 1 BiS list](/bis/forever/p1/druid-restoration/) show which items to aim for.
 
 **Idols.** Mystic Mushroom, a bind on pickup Enchanting craft at skill 130, gives 5% Spirit, good for mana and Bloom. Idol of Synthesis from Pix Xizzix shortens the cooldown of Swiftmend for each of your HoTs on the target, handy on a tank you keep covered. Once the raids open, Idol of Swiftness takes 3 seconds off the cooldown of Swiftmend; it needs Malleable Essence of Nature from the raids.
 

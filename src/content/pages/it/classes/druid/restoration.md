@@ -3,14 +3,14 @@ title: "Restoration Druid: la guida alle cure per WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenti, macro e FAQ"
 description: "Il Restoration Druid in WoW Forever: cosa cambia per il guaritore, punti di forza e debolezze, la build standard 11/0/40, la Dual Specialization, macro utili, i riquadri delle unità e le domande più frequenti."
 short: "Restoration Druid"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: it
 manual: true
 faq:
   - q: "Qual è la migliore build di talenti per un Restoration Druid in WoW Forever?"
     a: "La maggior parte dei Restoration Druid gioca 11 punti in Balance, 0 in Feral Combat e 40 in Restoration, con Improved Regrowth e Wild Growth. I punti in Balance servono soprattutto per Nature's Splendor."
   - q: "Swiftmend consuma ancora l'HoT?"
-    a: "No. In WoW Forever Swiftmend non consuma più il Rejuvenation o il Regrowth che usa. Serve però un Rejuvenation o un Regrowth sul bersaglio, e può essere anche l'HoT di un altro Druid. Wild Growth non conta."
+    a: "No. In WoW Forever Swiftmend non consuma più il Rejuvenation o il Regrowth che usa. Serve però un Rejuvenation o un Regrowth sul bersaglio, e deve essere il tuo HoT: quello di un altro Druid non conta. Wild Growth non conta."
   - q: "Healing Touch vale ancora la pena?"
     a: "Sì, ma meno che in Classic. La penalità sui rank inferiori e un Regrowth più forte lo rendono meno centrale, e Tranquil Spirit non è più un talento forte."
   - q: "Qual è la razza migliore per un Restoration Druid?"
@@ -20,7 +20,7 @@ faq:
   - q: "Un Restoration Druid può dissipare Magia o Malattie?"
     a: "No. Il Druid non ha una dissipazione di Magia né di Malattie, uno dei punti deboli della specializzazione."
   - q: "Qual è la priorità delle statistiche e la lista BiS?"
-    a: "Prima lo Spirito: Bloom trasforma ogni punto in circa un punto di potere curativo, e i lunghi scontri nei raid prosciugano il mana. Poi potere curativo, probabilità di critico e celerità, e solo dopo mana ogni 5 secondi, Intelletto e Tempra. Le liste BiS sono sulla nostra pagina BiS."
+    a: "Prima lo Spirito: ogni Rejuvenation o Regrowth che scade cura tramite Bloom per il 100% del tuo Spirito, e i lunghi scontri nei raid prosciugano il mana. Poi potere curativo, probabilità di critico e celerità, e solo dopo mana ogni 5 secondi, Intelletto e Tempra. Le liste BiS sono sulla nostra pagina BiS."
   - q: "Un Restoration Druid trova posto nel raid?"
     a: "Ogni raid vuole guaritori, e il Restoration Druid ha un kit forte e ampio. La specializzazione porta a un raid meno delle altre due di Druid, ma è una scelta forte contro molti tipi di danni."
   - q: "Un Restoration Druid deve fare danni?"
@@ -52,7 +52,7 @@ Il Restoration Druid di WoW Forever resta un guaritore che anticipa i danni, con
 
 - **Omen of Clarity è di base** e ora può attivarsi con gli incantesimi, circa due volte al minuto. Il proc rende gratuito l'incantesimo successivo, quindi rende di più su una cura costosa.
 - **Wild Growth** è il nuovo talento finale dell'albero: una cura potente su tutto il gruppo del bersaglio. Dall'11 novembre non si lancia più in movimento, ma ricava il doppio dal tuo potere magico, [di più nella nostra notizia](/it/news/wild-growth-can-no-longer-be-cast-while-moving/).
-- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> non consuma più** l'HoT che usa. Serve un Rejuvenation o un Regrowth sul bersaglio, e può essere anche l'HoT di un altro Druid. Wild Growth non conta.
+- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> non consuma più** l'HoT che usa. Serve un Rejuvenation o un Regrowth sul bersaglio, e deve essere il tuo HoT: quello di un altro Druid non conta. Wild Growth non conta.
 - **Gli HoT possono fare critico.** Il critico extra di Improved Regrowth probabilmente vale anche per la parte HoT di <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8936"><img class="wf-wh__icon" src="/wh/spell_nature_resistnature.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regrowth</a>. Viene dai dati del gioco e non si poteva testare sulla beta.
 - **Gli HoT di più Druid si sommano** sullo stesso bersaglio. Un bug lo impedisce ancora in alcuni casi.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=770"><img class="wf-wh__icon" src="/wh/spell_nature_faeriefire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Faerie Fire</a>** non somma più la sua riduzione di armatura con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> dei Warlock.
@@ -119,7 +119,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 
 **Wild Growth** si lancia in 3 secondi, 2,5 secondi con Naturalist 5/5, e cura il gruppo del bersaglio per 7 secondi, con i tick più forti all'inizio. Inizia il lancio perché arrivi con i danni, e scegli il gruppo che ne ha bisogno: non cerca da solo i giocatori più feriti del raid. Con Nature's Swiftness è istantaneo.
 
-**Statistiche.** Lo Spirito viene prima. Gli scontri nei raid sono lunghi, Reflection mantiene metà della rigenerazione di mana mentre lanci, e Bloom trasforma ogni punto di Spirito in circa un punto di potere curativo. Living Spirit, Blessing of Kings e <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> rendono ogni punto ancora più prezioso. Poi potere curativo, critico (gli HoT possono fare critico in Forever) e celerità, e solo dopo mana ogni 5 secondi, Intelletto e Tempra. La [lista BiS pre-raid](/it/bis/forever/preraid/druid-restoration/) e la [lista BiS della Phase 1](/it/bis/forever/p1/druid-restoration/) mostrano gli oggetti a cui puntare.
+**Statistiche.** Lo Spirito viene prima. Gli scontri nei raid sono lunghi, Reflection mantiene metà della rigenerazione di mana mentre lanci, e Bloom cura per il 100% del tuo Spirito ogni volta che il tuo Rejuvenation o Regrowth scade (50% se viene dissolto). Living Spirit, Blessing of Kings e <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> rendono ogni punto ancora più prezioso. Poi potere curativo, critico (gli HoT possono fare critico in Forever) e celerità, e solo dopo mana ogni 5 secondi, Intelletto e Tempra. La [lista BiS pre-raid](/it/bis/forever/preraid/druid-restoration/) e la [lista BiS della Phase 1](/it/bis/forever/p1/druid-restoration/) mostrano gli oggetti a cui puntare.
 
 **Idoli.** Mystic Mushroom, una creazione di Enchanting vincolata alla raccolta con abilità 130, dà il 5% di Spirito, buono per il mana e Bloom. Idol of Synthesis di Pix Xizzix riduce il cooldown di Swiftmend per ogni tuo HoT sul bersaglio, utile su un tank che tieni coperto. Quando apriranno i raid, Idol of Swiftness toglierà 3 secondi al cooldown di Swiftmend; serve la Malleable Essence of Nature dei raid.
 

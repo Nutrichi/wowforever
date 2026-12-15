@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -14,7 +14,7 @@
    "items": [
     {
      "name": "Virtuous Crown",
-     "source": "T0.5 Questline ([money=1000000])"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Mooncloth Circlet",
@@ -48,7 +48,7 @@
    "items": [
     {
      "name": "Virtuous Mantle",
-     "source": "T0.5 Questline ([money=250000])"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Mantle of the Scarlet Crusade",
@@ -82,7 +82,7 @@
    "items": [
     {
      "name": "Truefaith Vestments",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
     },
     {
      "name": "Robes of the Exalted",
@@ -90,7 +90,7 @@
     },
     {
      "name": "Virtuous Robe",
-     "source": "T0.5 Questline ([money=1000000])"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Virtuous Bracers",
-     "source": "An Earnest Proposition (Orgrimmar) Vendor: [money=250000]"
+     "source": "Reward from the quest An Earnest Proposition"
     },
     {
      "name": "Wyrmthalak's Shackles",
@@ -116,7 +116,7 @@
    "items": [
     {
      "name": "Virtuous Mitts",
-     "source": "Dawn Gloves and Belt Set Vendor: [money=500000]"
+     "source": "Reward from the quest Dawn Gloves and Belt Set (Tier 0.5 quest chain)"
     },
     {
      "name": "Desert Bloom Gloves",
@@ -137,7 +137,7 @@
     },
     {
      "name": "Virtuous Belt",
-     "source": "T0.5 Questline ([money=250000])"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Whipvine Cord",
@@ -150,7 +150,7 @@
    "items": [
     {
      "name": "Virtuous Skirt",
-     "source": "T0.5 Questline ([money=500000])"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Senior Designer's Pantaloons",
@@ -167,7 +167,7 @@
    "items": [
     {
      "name": "Virtuous Sandals",
-     "source": "T0.5 Questline ([money=500000])"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Ogreseer Tower Boots",
@@ -175,7 +175,7 @@
     },
     {
      "name": "Mooncloth Boots",
-     "source": "Crafted ([skill=197])"
+     "source": "Crafted (Tailoring)"
     }
    ]
   },

@@ -22,7 +22,7 @@
     },
     {
      "name": "Soulforge Faceguard",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -52,11 +52,11 @@
     },
     {
      "name": "Soulforge Spaulders",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Soulforge Pauldrons",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -82,7 +82,7 @@
    "items": [
     {
      "name": "Soulforge Chestguards",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Breastplate of the Chromatic Flight",
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Soulforge Wristguards",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Warder's Wristguards",
@@ -116,7 +116,7 @@
    "items": [
     {
      "name": "Soulforge Handguards",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Warder's Gloves",
@@ -124,7 +124,7 @@
     },
     {
      "name": "Soulforge Gauntlets",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -154,7 +154,7 @@
     },
     {
      "name": "Soulforge Legguards",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Enriched Thorium Leggings",
@@ -167,7 +167,7 @@
    "items": [
     {
      "name": "Soulforge Warboots",
-     "source": "Tier 0.5 Questline"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Warder's Sabatons",

@@ -3,14 +3,14 @@ title: "Restoration Druid : le guide de soin pour WoW Forever"
 metaTitle: "Restoration Druid dans WoW Forever : build, talents, macros et FAQ"
 description: "Le Restoration Druid dans WoW Forever : ce qui change pour le soigneur, forces et faiblesses, le build standard 11/0/40, la Dual Specialization, des macros utiles, les cadres d'unité et les questions les plus fréquentes."
 short: "Restoration Druid"
-updated: 2026-12-14
+updated: 2026-12-15
 lang: fr
 manual: true
 faq:
   - q: "Quel est le meilleur build de talents pour un Restoration Druid dans WoW Forever ?"
     a: "La plupart des Restoration Druids jouent 11 points en Balance, 0 en Feral Combat et 40 en Restoration, avec Improved Regrowth et Wild Growth. Les points en Balance servent surtout à Nature's Splendor."
   - q: "Swiftmend consomme-t-il encore le HoT ?"
-    a: "Non. Dans WoW Forever, Swiftmend ne consomme plus le Rejuvenation ou le Regrowth qu'il utilise. Il lui faut par contre un Rejuvenation ou un Regrowth sur la cible, et ce peut aussi être le HoT d'un autre Druid. Wild Growth ne compte pas."
+    a: "Non. Dans WoW Forever, Swiftmend ne consomme plus le Rejuvenation ou le Regrowth qu'il utilise. Il lui faut par contre un Rejuvenation ou un Regrowth sur la cible, et ce doit être votre propre HoT : celui d'un autre Druid ne compte pas. Wild Growth ne compte pas."
   - q: "Healing Touch vaut-il encore la peine ?"
     a: "Oui, mais moins que dans Classic. La pénalité sur les rangs inférieurs et un Regrowth plus fort le rendent moins central, et Tranquil Spirit n'est plus un talent fort."
   - q: "Quelle race est la meilleure pour un Restoration Druid ?"
@@ -20,7 +20,7 @@ faq:
   - q: "Un Restoration Druid peut-il dissiper la Magie ou les Maladies ?"
     a: "Non. Le Druid n'a pas de dissipation de Magie ni de Maladie, une des faiblesses de la spécialisation."
   - q: "Quelle priorité de stats et quelle liste BiS ?"
-    a: "L'Esprit d'abord : Bloom transforme chaque point en environ un point de puissance des soins, et les longs combats de raid vident votre mana. Puis la puissance des soins, le score de critique et la hâte, et seulement ensuite le mana toutes les 5 secondes, l'Intelligence et l'Endurance. Les listes BiS sont sur notre page BiS."
+    a: "L'Esprit d'abord : chaque Rejuvenation ou Regrowth qui expire soigne via Bloom pour 100 % de votre Esprit, et les longs combats de raid vident votre mana. Puis la puissance des soins, le score de critique et la hâte, et seulement ensuite le mana toutes les 5 secondes, l'Intelligence et l'Endurance. Les listes BiS sont sur notre page BiS."
   - q: "Un Restoration Druid a-t-il sa place en raid ?"
     a: "Tous les raids veulent des soigneurs, et le Restoration Druid a un kit fort et varié. La spécialisation apporte moins à un raid que les deux autres spécialisations de Druid, mais reste un choix fort contre de nombreux types de dégâts."
   - q: "Un Restoration Druid doit-il faire des dégâts ?"
@@ -52,7 +52,7 @@ Le Restoration Druid de WoW Forever reste un soigneur qui anticipe les dégâts,
 
 - **Omen of Clarity est de base** et peut désormais se déclencher sur les sorts, environ deux fois par minute. Le proc rend le sort suivant gratuit : il rapporte le plus sur un soin coûteux.
 - **Wild Growth** est le nouveau talent final de l'arbre : un soin puissant sur tout le groupe de la cible. Depuis le 11 novembre, il ne se lance plus en mouvement, mais il profite deux fois plus de votre puissance des sorts, [plus dans notre article](/fr/news/wild-growth-can-no-longer-be-cast-while-moving/).
-- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> ne consomme plus** le HoT qu'il utilise. Il lui faut un Rejuvenation ou un Regrowth sur la cible, et ce peut aussi être le HoT d'un autre Druid. Wild Growth ne compte pas.
+- **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18562"><img class="wf-wh__icon" src="/wh/inv_relics_idolofrejuvenation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftmend</a> ne consomme plus** le HoT qu'il utilise. Il lui faut un Rejuvenation ou un Regrowth sur la cible, et ce doit être votre propre HoT : celui d'un autre Druid ne compte pas. Wild Growth ne compte pas.
 - **Les HoTs peuvent faire des critiques.** Le bonus de critique d'Improved Regrowth s'applique probablement aussi à la partie HoT de <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8936"><img class="wf-wh__icon" src="/wh/spell_nature_resistnature.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regrowth</a>. Cela vient des données du jeu et ne pouvait pas être testé sur la bêta.
 - **Les HoTs de plusieurs Druids se cumulent** sur une même cible. Un bug l'empêche encore dans certains cas.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=770"><img class="wf-wh__icon" src="/wh/spell_nature_faeriefire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Faerie Fire</a>** ne cumule plus sa réduction d'armure avec <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> des Warlocks.
@@ -119,7 +119,7 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 **Wild Growth** se lance en 3 secondes, 2,5 secondes avec Naturalist 5/5, et soigne le groupe de votre cible pendant 7 secondes, avec les tics les plus forts au début. Commencez le sort pour qu'il arrive avec les dégâts, et choisissez le groupe qui en a besoin : il ne cherche pas tout seul les joueurs les plus blessés du raid. Avec Nature's Swiftness, il est instantané.
 
-**Stats.** L'Esprit passe en premier. Les combats de raid sont longs, Reflection garde la moitié de votre régénération de mana pendant que vous lancez des sorts, et Bloom transforme chaque point d'Esprit en environ un point de puissance des soins. Living Spirit, Blessing of Kings et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> donnent encore plus de valeur à chaque point. Ensuite la puissance des soins, le critique (les HoTs peuvent faire des critiques dans Forever) et la hâte, et seulement après le mana toutes les 5 secondes, l'Intelligence et l'Endurance. La [liste BiS pré-raid](/fr/bis/forever/preraid/druid-restoration/) et la [liste BiS Phase 1](/fr/bis/forever/p1/druid-restoration/) montrent les objets à viser.
+**Stats.** L'Esprit passe en premier. Les combats de raid sont longs, Reflection garde la moitié de votre régénération de mana pendant que vous lancez des sorts, et Bloom soigne pour 100 % de votre Esprit chaque fois que votre Rejuvenation ou Regrowth expire (50 % s'il est dissipé). Living Spirit, Blessing of Kings et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> donnent encore plus de valeur à chaque point. Ensuite la puissance des soins, le critique (les HoTs peuvent faire des critiques dans Forever) et la hâte, et seulement après le mana toutes les 5 secondes, l'Intelligence et l'Endurance. La [liste BiS pré-raid](/fr/bis/forever/preraid/druid-restoration/) et la [liste BiS Phase 1](/fr/bis/forever/p1/druid-restoration/) montrent les objets à viser.
 
 **Idoles.** Mystic Mushroom, une création d'Enchanting liée quand ramassée à la compétence 130, donne 5 % d'Esprit, bien pour le mana et Bloom. Idol of Synthesis de Pix Xizzix réduit le temps de recharge de Swiftmend pour chacun de vos HoTs sur la cible, pratique sur un tank que vous couvrez. Quand les raids ouvriront, Idol of Swiftness retirera 3 secondes au temps de recharge de Swiftmend ; il faut pour cela de la Malleable Essence of Nature des raids.
 
