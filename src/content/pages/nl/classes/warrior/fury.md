@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Komt op 15 december**, met het wekelijkse onderhoud (16 december in Europa): Enrage krijgt een tweede deel: elke klap die je krijgt heeft nog altijd 30% kans op tot 10% meer fysieke schade, en een kritieke treffer tegen jou geeft nu altijd tot 25%, 12 seconden lang. De tabellen hieronder tonen nog de huidige waarden, meer in [ons bericht](/nl/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live sinds 15 december** (16 december in Europa): Enrage krijgt een tweede deel: elke klap die je krijgt heeft nog altijd 30% kans op tot 10% meer fysieke schade, en een kritieke treffer tegen jou geeft nu altijd tot 25%, 12 seconden lang. De tabellen hieronder kunnen voorlopig nog de oude waarden tonen, meer in [ons bericht](/nl/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/blizzard-raises-class-damage-and-monster-health/).
 

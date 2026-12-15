@@ -28,7 +28,7 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Coming 15 December**, with the weekly maintenance (16 December in Europe): Enrage gets a second part: any hit you take still has a 30% chance to give up to 10% more Physical damage, and a critical hit against you now always gives up to 25%, for 12 seconds. The tables below still show the current values, more in [our post](/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live since 15 December** (16 December in Europe): Enrage gets a second part: any hit you take still has a 30% chance to give up to 10% more Physical damage, and a critical hit against you now always gives up to 25%, for 12 seconds. The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/blizzard-raises-class-damage-and-monster-health/).
 

@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Le 15 décembre**, avec la maintenance hebdomadaire (le 16 décembre en Europe): Enrage reçoit une seconde partie : chaque coup reçu a toujours 30 % de chance de donner jusqu'à 10 % de dégâts physiques en plus, et un coup critique subi donne maintenant toujours jusqu'à 25 %, pendant 12 secondes. Les tableaux ci-dessous montrent encore les valeurs actuelles, plus dans [notre article](/fr/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Enrage reçoit une seconde partie : chaque coup reçu a toujours 30 % de chance de donner jusqu'à 10 % de dégâts physiques en plus, et un coup critique subi donne maintenant toujours jusqu'à 25 %, pendant 12 secondes. Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/blizzard-raises-class-damage-and-monster-health/).
 

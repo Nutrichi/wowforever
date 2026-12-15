@@ -3,7 +3,7 @@ title: "Restoration Shaman dans WoW Forever : le guide"
 metaTitle: "WoW Forever Restoration Shaman : build de soins, totems, mana"
 description: "Le Restoration Shaman dans WoW Forever : le build de soins niveau 60, Water Shield, Riptide et Chain Heal, les totems, le mana, les stats et les races."
 short: "Restoration Shaman"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: fr
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
-> **Le 15 décembre**, avec la maintenance hebdomadaire (le 16 décembre en Europe): Riptide a un temps de recharge de 8 secondes (contre 12), soigne une fois tout de suite, reçoit deux fois plus de la puissance des sorts et ajoute 50 % à Chain Heal. Purification rend aussi Healing Wave et Chain Heal jusqu'à 0,5 seconde plus rapides, Tidal Focus économise jusqu'à 10 % de mana et Mana Tide Totem donne 25 % de plus. Les tableaux ci-dessous montrent encore les valeurs actuelles, plus dans [notre article](/fr/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Riptide a un temps de recharge de 8 secondes (contre 12), soigne une fois tout de suite, reçoit deux fois plus de la puissance des sorts et ajoute 50 % à Chain Heal. Purification rend aussi Healing Wave et Chain Heal jusqu'à 0,5 seconde plus rapides, Tidal Focus économise jusqu'à 10 % de mana et Mana Tide Totem donne 25 % de plus. Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/shamans-lose-lava-burst-before-the-launch/).
 

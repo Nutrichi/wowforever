@@ -3,7 +3,7 @@ title: "Restoration Shaman guide for WoW Forever"
 metaTitle: "WoW Forever Restoration Shaman: healing build, totems, mana"
 description: "The Restoration Shaman in WoW Forever: the level 60 healing build, Water Shield, Riptide and Chain Heal, totems, mana, stats and races."
 short: "Restoration Shaman"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: en
 faq:
   - q: "Is Restoration Shaman a good healer in WoW Forever?"
@@ -28,7 +28,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
-> **Coming 15 December**, with the weekly maintenance (16 December in Europe): Riptide has an 8 second cooldown (was 12), heals once right away, gets twice as much from spell power and adds 50% to Chain Heal. Purification also makes Healing Wave and Chain Heal up to 0.5 seconds faster, Tidal Focus saves up to 10% mana and Mana Tide Totem gives 25% more. The tables below still show the current values, more in [our post](/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live since 15 December** (16 December in Europe): Riptide has an 8 second cooldown (was 12), heals once right away, gets twice as much from spell power and adds 50% to Chain Heal. Purification also makes Healing Wave and Chain Heal up to 0.5 seconds faster, Tidal Focus saves up to 10% mana and Mana Tide Totem gives 25% more. The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/shamans-lose-lava-burst-before-the-launch/).
 

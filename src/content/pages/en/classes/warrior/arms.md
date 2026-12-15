@@ -3,7 +3,7 @@ title: "Arms Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Arms Warrior: level 60 build, Rend, Overpower and Rage"
 description: "The Arms Warrior in WoW Forever: the level 60 build with Bloodthrill, Improved Slam and Sweeping Strikes, the rotation, Rend and Overpower, Rage, stats and races."
 short: "Arms Warrior"
-updated: 2026-12-13
+updated: 2026-12-15
 lang: en
 faq:
   - q: "Is Arms Warrior good in WoW Forever?"
@@ -28,7 +28,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
 ---
-> **Coming 15 December**, with the weekly maintenance (16 December in Europe): Spearing Strike gives 15 Rage instead of costing it and also deals its extra damage to targets with a Physical absorb shield, and Mortal Strike deals 150% weapon damage (was 100%). The tables below still show the current values, more in [our post](/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live since 15 December** (16 December in Europe): Spearing Strike gives 15 Rage instead of costing it, has a 15 second cooldown (was 20) and also deals its extra damage to targets with a Physical absorb shield, and Mortal Strike deals 150% weapon damage (was 100%). The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/blizzard-raises-class-damage-and-monster-health/).
 

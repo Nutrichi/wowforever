@@ -3,7 +3,7 @@ title: "Holy Paladin in WoW Forever: der Guide"
 metaTitle: "WoW Forever Holy Paladin: Heilbuild, Zauber und Mana"
 description: "Der Holy Paladin in WoW Forever: der Heilbuild für Level 60, Holy Shock und Light's Vigil, die Heilpriorität, Mana, Siegel, Werte und Völker."
 short: "Holy Paladin"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: de
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Kommt am 15. Dezember**, mit der wöchentlichen Wartung (in Europa am 16. Dezember): Holy Shock heilt vor Zaubermacht doppelt so viel, Oath of Light gibt mehr und kostet kein Mana, Infusion of Light wirkt die vollen 15 Sekunden ohne Aufladungen, Illumination erstattet 70% (vorher 50%) und Light's Vigil kostet 20% weniger. Die Tabellen unten zeigen noch die aktuellen Werte, mehr in [unserem Beitrag](/de/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live seit dem 15. Dezember** (in Europa am 16. Dezember): Holy Shock heilt vor Zaubermacht doppelt so viel, Oath of Light gibt mehr und kostet kein Mana, Infusion of Light wirkt die vollen 15 Sekunden ohne Aufladungen, Illumination erstattet 70% (vorher 50%) und Light's Vigil kostet 20% weniger. Die Tabellen unten zeigen vorerst eventuell noch die alten Werte, mehr in [unserem Beitrag](/de/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update vom 7. Dezember:** Seit dem 7. Dezember heilt Holy Shock vor Modifikatoren 20% mehr, und Oath of Light gibt etwa 50% mehr. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
 

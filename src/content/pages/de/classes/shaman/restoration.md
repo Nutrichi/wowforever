@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: der Guide"
 metaTitle: "WoW Forever Restoration Shaman: Heilbuild, Totems, Mana"
 description: "Der Restoration Shaman in WoW Forever: der Heilbuild für Level 60, Water Shield, Riptide und Chain Heal, Totems, Mana, Werte und Völker."
 short: "Restoration Shaman"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: de
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
-> **Kommt am 15. Dezember**, mit der wöchentlichen Wartung (in Europa am 16. Dezember): Riptide hat 8 Sekunden Abklingzeit (vorher 12), heilt sofort einmal, bekommt doppelt so viel aus Zaubermacht und gibt Chain Heal 50% mehr. Purification macht Healing Wave und Chain Heal außerdem bis zu 0,5 Sekunden schneller, Tidal Focus spart bis zu 10% Mana und Mana Tide Totem gibt 25% mehr. Die Tabellen unten zeigen noch die aktuellen Werte, mehr in [unserem Beitrag](/de/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live seit dem 15. Dezember** (in Europa am 16. Dezember): Riptide hat 8 Sekunden Abklingzeit (vorher 12), heilt sofort einmal, bekommt doppelt so viel aus Zaubermacht und gibt Chain Heal 50% mehr. Purification macht Healing Wave und Chain Heal außerdem bis zu 0,5 Sekunden schneller, Tidal Focus spart bis zu 10% Mana und Mana Tide Totem gibt 25% mehr. Die Tabellen unten zeigen vorerst eventuell noch die alten Werte, mehr in [unserem Beitrag](/de/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update vom 4. November:** Builds und Talente unten folgen den neuen Bäumen aus den Entwicklungsnotizen vom 2. November, mehr in [unserem Beitrag](/de/news/shamans-lose-lava-burst-before-the-launch/).
 

@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Llega el 15 de diciembre**, con el mantenimiento semanal (el 16 de diciembre en Europa): Enrage gana una segunda parte: cualquier golpe recibido sigue teniendo un 30% de probabilidad de dar hasta un 10% más de daño físico, y un golpe crítico recibido ahora da siempre hasta un 25%, durante 12 segundos. Las tablas de abajo aún muestran los valores actuales, más en [nuestra noticia](/es/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Activo desde el 15 de diciembre** (el 16 de diciembre en Europa): Enrage gana una segunda parte: cualquier golpe recibido sigue teniendo un 30% de probabilidad de dar hasta un 10% más de daño físico, y un golpe crítico recibido ahora da siempre hasta un 25%, durante 12 segundos. Las tablas de abajo pueden mostrar todavía los valores antiguos, más en [nuestra noticia](/es/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/blizzard-raises-class-damage-and-monster-health/).
 

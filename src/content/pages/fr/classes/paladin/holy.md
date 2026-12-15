@@ -3,7 +3,7 @@ title: "Holy Paladin dans WoW Forever : le guide"
 metaTitle: "WoW Forever Holy Paladin : build de soins, sorts et mana"
 description: "Le Holy Paladin dans WoW Forever : le build de soins niveau 60, Holy Shock et Light's Vigil, la priorité de soins, le mana, les sceaux, les stats et les races."
 short: "Holy Paladin"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: fr
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Le 15 décembre**, avec la maintenance hebdomadaire (le 16 décembre en Europe): Holy Shock soigne deux fois plus avant la puissance des sorts, Oath of Light donne plus et ne coûte plus de mana, Infusion of Light dure les 15 secondes entières sans charges, Illumination rend 70 % (contre 50 %) et Light's Vigil coûte 20 % de moins. Les tableaux ci-dessous montrent encore les valeurs actuelles, plus dans [notre article](/fr/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Holy Shock soigne deux fois plus avant la puissance des sorts, Oath of Light donne plus et ne coûte plus de mana, Infusion of Light dure les 15 secondes entières sans charges, Illumination rend 70 % (contre 50 %) et Light's Vigil coûte 20 % de moins. Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Mise à jour du 7 décembre :** depuis le 7 décembre Holy Shock soigne 20 % de plus avant modificateurs, et Oath of Light donne environ 50 % de plus. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
 

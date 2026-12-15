@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Kommt am 15. Dezember**, mit der wöchentlichen Wartung (in Europa am 16. Dezember): Enrage bekommt einen zweiten Teil: Jeder Treffer, den du einsteckst, gibt weiter mit 30% Chance bis zu 10% mehr physischen Schaden, und ein kritischer Treffer gegen dich gibt jetzt immer bis zu 25%, für 12 Sekunden. Die Tabellen unten zeigen noch die aktuellen Werte, mehr in [unserem Beitrag](/de/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Live seit dem 15. Dezember** (in Europa am 16. Dezember): Enrage bekommt einen zweiten Teil: Jeder Treffer, den du einsteckst, gibt weiter mit 30% Chance bis zu 10% mehr physischen Schaden, und ein kritischer Treffer gegen dich gibt jetzt immer bis zu 25%, für 12 Sekunden. Die Tabellen unten zeigen vorerst eventuell noch die alten Werte, mehr in [unserem Beitrag](/de/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Update vom 4. November:** Builds und Talente unten folgen den neuen Bäumen aus den Entwicklungsnotizen vom 2. November, mehr in [unserem Beitrag](/de/news/blizzard-raises-class-damage-and-monster-health/).
 

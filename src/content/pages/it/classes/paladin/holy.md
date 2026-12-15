@@ -3,7 +3,7 @@ title: "Holy Paladin in WoW Forever: la guida"
 metaTitle: "WoW Forever Holy Paladin: build da guaritore, magie e mana"
 description: "L'Holy Paladin in WoW Forever: la build da guaritore di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze."
 short: "Holy Paladin"
-updated: 2026-12-12
+updated: 2026-12-15
 lang: it
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **In arrivo il 15 dicembre**, con la manutenzione settimanale (il 16 dicembre in Europa): Holy Shock cura il doppio prima del potere magico, Oath of Light dà di più e non costa mana, Infusion of Light dura tutti i 15 secondi senza cariche, Illumination restituisce il 70% (prima il 50%) e Light's Vigil costa il 20% in meno. Le tabelle qui sotto mostrano ancora i valori attuali, di più nel [nostro articolo](/it/news/three-healers-and-warriors-get-buffs-on-15-december/).
+> **Attivo dal 15 dicembre** (il 16 dicembre in Europa): Holy Shock cura il doppio prima del potere magico, Oath of Light dà di più e non costa mana, Infusion of Light dura tutti i 15 secondi senza cariche, Illumination restituisce il 70% (prima il 50%) e Light's Vigil costa il 20% in meno. Le tabelle qui sotto possono mostrare ancora i vecchi valori per ora, di più nel [nostro articolo](/it/news/healer-buffs-and-warrior-changes-are-now-live/).
 
 > **Aggiornamento del 7 dicembre:** dal 7 dicembre Holy Shock cura il 20% in più prima dei modificatori, e Oath of Light dà circa il 50% in più. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
 
