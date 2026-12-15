@@ -36435,6 +36435,36 @@
       "id": 278667,
       "icon": "inv_wand_1h_raidbarrowc60_d_01",
       "quality": 4
+    },
+    "Demonheart Skullcap": {
+      "kind": "item",
+      "id": 280887,
+      "icon": "inv_helm_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Demonheart Robes": {
+      "kind": "item",
+      "id": 280883,
+      "icon": "inv_chest_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Black Court Bindings": {
+      "kind": "item",
+      "id": 279047,
+      "icon": "inv_bracer_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Demonheart Boots": {
+      "kind": "item",
+      "id": 280889,
+      "icon": "inv_boot_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Footwraps of Serenity": {
+      "kind": "item",
+      "id": 278455,
+      "icon": "inv_boots_cloth_05",
+      "quality": 4
     }
   }
 }

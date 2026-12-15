@@ -1,14 +1,14 @@
 ---
 title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
-description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de acht bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
+description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de negen bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
 updated: 2026-12-15
 lang: nl
 manual: true
 faq:
   - q: "Voor hoeveel spelers is de Barrow Deeps?"
-    a: "10 spelers op level 60. Het is de eerste raid voor 10 in WoW Forever en hij heeft acht bazen."
+    a: "10 spelers op level 60. Het is de eerste raid voor 10 in WoW Forever en hij heeft acht bazen, plus een verborgen negende, Umbrinoth."
   - q: "Waarom kun je in de Barrow Deeps maar vijf bazen bevechten?"
     a: "De laatste drie bazen zitten achter een gesloten deur. De eerste vijf laten fragmenten van de Brooch of the Wardens vallen, en alleen spelers met Honored bij The Watchers kunnen hem smeden. De ontwikkelaars verwachten dat de deur meer dan een week dicht blijft."
   - q: "Heeft de Barrow Deeps een attunement nodig?"
@@ -44,6 +44,14 @@ sources:
     url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
+  - name: "Wowhead, hidden ninth boss"
+    url: "https://www.wowhead.com/forever/news/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever-384247"
+  - name: "Wowhead, locked doors"
+    url: "https://www.wowhead.com/forever/news/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses-384168"
+  - name: "Wowhead, raid nerfs of 15 December"
+    url: "https://www.wowhead.com/forever/news/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever-384243"
+  - name: "Wowhead, loot of the final bosses"
+    url: "https://www.wowhead.com/forever/news/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final-384242"
 ---
 De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend jaar lang zat Illidan Stormrage hier gevangen; nu liggen de gangen onder Mount Hyjal open. The Watchers, de cipiers en marshals van de night elves, bewaken de tunnels. De raid opende op 9 december, en deze gids groeit mee met wat groepen ontdekken.
 
@@ -54,7 +62,7 @@ De Barrow Deeps is de eerste raid voor 10 spelers in WoW Forever. Tienduizend ja
 | Waar | Onder Mount Hyjal, met ingangen op Mount Hyjal, in Winterspring en in Blackmaw Hold |
 | Level | 60 |
 | Spelers | 10 |
-| Bazen | 8, de laatste 3 achter een deur die reputatie vraagt |
+| Bazen | 9: 8 in de prestatie, de laatste 3 achter een deur die reputatie vraagt, plus de verborgen Umbrinoth |
 | Geopend | 9 december 2026, 15.00 uur PST (00.00 uur Belgische tijd op 10 december) |
 | Reset | Wekelijks, woensdag 05.00 uur Belgische tijd |
 | Attunement | Geen |
@@ -81,8 +89,11 @@ Het portaal in Blackmaw Hold komt uit in wortelgangen in het zuiden, waar Elder 
 | **Open** | Chillhowl, Elder Tangleclaw, Khalith the Dreadspinner (met Broodweaver Arrax), Amethrax, Well of Sorrow |
 | **Gesloten deur** | Gaat open met de Brooch of the Wardens |
 | **Achter de deur** | Ravus en Darlissa, Del'lynar Songwood, Sonya Darkhallow |
+| **Verborgen** | Umbrinoth: wek Sonya Darkhallow na haar dood weer tot leven |
 
 Vanuit Winterspring beginnen de meeste groepen bij Chillhowl en sluiten ze het open deel af met de Well of Sorrow, de zwaarste van de vijf. Elk van de eerste vijf bazen laat een fragment van de Brooch of the Wardens vallen. Alleen spelers met genoeg reputatie bij The Watchers kunnen hem smeden. De <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> geeft toegang tot Vord'anaar Prison, het deel met de laatste drie bazen. Daarvoor heb je Honored bij The Watchers nodig. Wellicht heb je ook de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a> nodig, een questvoorwerp dat Honored vraagt en dat de quartermaster verkoopt.
+
+De <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> uit de vijf scherven start <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>. Het vervolg <a href="https://www.wowhead.com/forever/quest=96266">Secret of the Barrow Deeps</a> vraagt 2 <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12360"><img class="wf-wh__icon" src="/wh/inv_misc_stonetablet_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanite Bar</a>, 1 <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=16203"><img class="wf-wh__icon" src="/wh/inv_enchant_essenceeternallarge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Essence</a> en de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a>, die bij Honored 200 kost bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>. Een nieuwe raid heeft er minstens twee weken voor nodig. Ice Bear opende de deur als eerste, ongeveer 2,5 uur na de reset van 15 december, en versloeg de laatste drie bazen. Achter Sonya Darkhallow wacht een negende baas, Umbrinoth, meer in [ons bericht](/nl/news/a-hidden-ninth-boss-waits-in-the-barrow-deeps/).
 
 Lead encounter designer Michael Nuthals verwacht dat de deur "waarschijnlijk meer dan een week" dicht blijft, zei hij in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder voegde eraan toe dat spelers het kunnen versnellen, zonder te zeggen hoe. Achter de deur worden de gevechten zwaarder.
 
@@ -97,6 +108,8 @@ De raids openden zwaarder dan gepland, en Blizzard reageerde binnen een dag. Sin
     </span>
   </button>
 </figure>
+
+Sinds de reset van 15 december doet <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1302989"><img class="wf-wh__icon" src="/wh/spell_frost_iceshard.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stalagmite Upheaval</a> van Chillhowl 20% minder schade, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1292328"><img class="wf-wh__icon" src="/wh/inv_ability_poison_orb.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ruinous Blight</a> van Broodweaver Arrax 20% minder over tijd en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1298920"><img class="wf-wh__icon" src="/wh/spell_shaman_improvedfirenova.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flame Nova</a> van Elder Tangleclaw 9% minder. Meer in [ons bericht](/nl/news/six-raid-bosses-hit-softer-after-the-reset/).
 
 ![Twee furbolgs voor een ronde houten deur in een donkere grot van de Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 
@@ -179,6 +192,8 @@ Sinds 14 december zijn de meeste raiddrops sterker. Items van de eerste bazen kr
 | **Del'lynar Songwood** | nog niet bekend | |
 | **Sonya Darkhallow** | nog niet bekend | |
 | **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18291"><img class="wf-wh__icon" src="/wh/inv_scroll_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Schematic: Force Reactive Disk</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278991"><img class="wf-wh__icon" src="/wh/inv_hammer_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ancient Verdict</a> | |
+
+Achter de deur brachten de eerste kills <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278975"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Inverted Stopwatch</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278969"><img class="wf-wh__icon" src="/wh/inv_relics_idolofferocity.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Idol of Primal Attraction</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278665"><img class="wf-wh__icon" src="/wh/inv_axe_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Riftbite</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278670"><img class="wf-wh__icon" src="/wh/inv_knife_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Edge of Obsession</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278671"><img class="wf-wh__icon" src="/wh/inv_staff_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Parallax</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278941"><img class="wf-wh__icon" src="/wh/inv_gauntlets_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Songwood Grasps</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278971"><img class="wf-wh__icon" src="/wh/inv_gauntlets_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gloves of Distant Self</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278966"><img class="wf-wh__icon" src="/wh/inv_boots_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Footpads of Secret Trysts</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278943"><img class="wf-wh__icon" src="/wh/inv_bracer_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bracers of Elsewhere</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278937"><img class="wf-wh__icon" src="/wh/inv_boots_chain_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flickerstep Treads</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278945"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_21.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">The Uncertain Circle</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279498"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Locket of Forbidden Love</a> en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279499"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Paradox Band</a>. Welke baas wat laat vallen, is nog niet bekend; meer in [ons bericht over de nieuwe loot](/nl/news/a-new-trinket-lets-you-walk-backwards-fast/).
 
 Elke baas heeft ook één heel zeldzame drop van item level 75, zoals de plaatlaarzen voor healers <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; ze staan allemaal in [onze lijst van de zeldzame raiddrops](/nl/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> verdubbelen hun bonus in besneeuwde gebieden, en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> is terug met zijn oude set. Meer in [onze post over de buit](/nl/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 

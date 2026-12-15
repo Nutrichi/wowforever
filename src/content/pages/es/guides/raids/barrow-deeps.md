@@ -1,14 +1,14 @@
 ---
 title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
-description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los ocho jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
+description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los nueve jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
 updated: 2026-12-15
 lang: es
 manual: true
 faq:
   - q: "¿Para cuántos jugadores son las Barrow Deeps?"
-    a: "10 jugadores a nivel 60. Es la primera banda para 10 de WoW Forever y tiene ocho jefes."
+    a: "10 jugadores a nivel 60. Es la primera banda para 10 de WoW Forever y tiene ocho jefes, más un noveno oculto, Umbrinoth."
   - q: "¿Por qué solo se puede luchar contra cinco jefes en las Barrow Deeps?"
     a: "Los tres últimos jefes están detrás de una puerta cerrada. Los cinco primeros sueltan fragmentos del Brooch of the Wardens, y solo los jugadores en Honored con The Watchers pueden forjarlo. Los desarrolladores esperan que la puerta siga cerrada más de una semana."
   - q: "¿Las Barrow Deeps necesitan attunement?"
@@ -44,6 +44,14 @@ sources:
     url: "https://mobalytics.gg/wow-forever/raids/chillhowl-boss-guide"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
+  - name: "Wowhead, hidden ninth boss"
+    url: "https://www.wowhead.com/forever/news/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever-384247"
+  - name: "Wowhead, locked doors"
+    url: "https://www.wowhead.com/forever/news/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses-384168"
+  - name: "Wowhead, raid nerfs of 15 December"
+    url: "https://www.wowhead.com/forever/news/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever-384243"
+  - name: "Wowhead, loot of the final bosses"
+    url: "https://www.wowhead.com/forever/news/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final-384242"
 ---
 Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 10.000 años encerraron a Illidan Stormrage; ahora sus galerías bajo Mount Hyjal están abiertas. The Watchers, los carceleros y marshals de los elfos de la noche, vigilan los túneles. La banda abrió el 9 de diciembre, y esta guía crece a medida que los grupos descubren más.
 
@@ -54,7 +62,7 @@ Las Barrow Deeps son la primera banda para 10 jugadores de WoW Forever. Durante 
 | Dónde | Bajo Mount Hyjal, con entradas en Mount Hyjal, en Winterspring y en Blackmaw Hold |
 | Nivel | 60 |
 | Jugadores | 10 |
-| Jefes | 8, los 3 últimos tras una puerta que pide reputación |
+| Jefes | 9: 8 en el logro, los 3 últimos tras una puerta que pide reputación, más Umbrinoth, oculto |
 | Apertura | 9 de diciembre de 2026, 15.00 PST (00.00 hora belga del 10 de diciembre) |
 | Reinicio | Semanal, miércoles a las 05.00, hora belga |
 | Attunement | Ninguno |
@@ -81,8 +89,11 @@ El portal de Blackmaw Hold lleva a túneles de raíces en el sur, donde Elder Ta
 | **Abierta** | Chillhowl, Elder Tangleclaw, Khalith the Dreadspinner (con Broodweaver Arrax), Amethrax, Well of Sorrow |
 | **Puerta cerrada** | Se abre con el Brooch of the Wardens |
 | **Tras la puerta** | Ravus y Darlissa, Del'lynar Songwood, Sonya Darkhallow |
+| **Oculto** | Umbrinoth: resucita a Sonya Darkhallow tras su muerte |
 
 Desde Winterspring la mayoría de los grupos empieza por Chillhowl y cierra la parte abierta con el Well of Sorrow, el más difícil de los cinco. Cada uno de los cinco primeros jefes suelta un fragmento del Brooch of the Wardens. Solo los jugadores con suficiente reputación con The Watchers pueden forjarlo. El <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=277136"><img class="wf-wh__icon" src="/wh/item_icecrownnecklaced.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brooch of the Wardens</a> da acceso a Vord'anaar Prison, la parte con los tres últimos jefes. Necesitas Honored con The Watchers. Probablemente también necesitas el <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a>, un objeto de misión que pide Honored y que vende la intendente.
+
+La <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> de los cinco fragmentos inicia <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>. La continuación, <a href="https://www.wowhead.com/forever/quest=96266">Secret of the Barrow Deeps</a>, pide 2 <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12360"><img class="wf-wh__icon" src="/wh/inv_misc_stonetablet_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanite Bar</a>, 1 <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=16203"><img class="wf-wh__icon" src="/wh/inv_enchant_essenceeternallarge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Essence</a> y el <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277153"><img class="wf-wh__icon" src="/wh/inv_misc_desecrated_platebelt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Intricate Filigree</a>, que cuesta 200 en Honored con <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>. Una banda nueva necesita al menos dos semanas para llegar. Ice Bear abrió la puerta primero, unas 2,5 horas después del reinicio del 15 de diciembre, y mató a los tres últimos jefes. Tras Sonya Darkhallow espera un noveno jefe, Umbrinoth, más en [nuestra noticia](/es/news/a-hidden-ninth-boss-waits-in-the-barrow-deeps/).
 
 El lead encounter designer Michael Nuthals espera que la puerta siga cerrada «probablemente más de una semana», dijo en [el episodio 9 del pódcast](/es/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/). Rowan Ryder añadió que los jugadores pueden acelerarlo, sin decir cómo. Tras la puerta, los combates son más duros.
 
@@ -97,6 +108,8 @@ Las bandas abrieron más difíciles de lo previsto, y Blizzard reaccionó en un 
     </span>
   </button>
 </figure>
+
+Desde el reinicio del 15 de diciembre, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1302989"><img class="wf-wh__icon" src="/wh/spell_frost_iceshard.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stalagmite Upheaval</a> de Chillhowl hace un 20% menos de daño, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1292328"><img class="wf-wh__icon" src="/wh/inv_ability_poison_orb.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ruinous Blight</a> de Broodweaver Arrax un 20% menos con el tiempo y <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1298920"><img class="wf-wh__icon" src="/wh/spell_shaman_improvedfirenova.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flame Nova</a> de Elder Tangleclaw un 9% menos. Más en [nuestra noticia](/es/news/six-raid-bosses-hit-softer-after-the-reset/).
 
 ![Dos furbolgs ante una puerta redonda de madera en una cueva oscura de las Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 
@@ -179,6 +192,8 @@ Desde el 14 de diciembre la mayoría del botín de banda es más fuerte. Los obj
 | **Del'lynar Songwood** | aún no se sabe | |
 | **Sonya Darkhallow** | aún no se sabe | |
 | **Trash** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278992"><img class="wf-wh__icon" src="/wh/inv_shield_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Barrow Bastion</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279512"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ring of Feral Hunger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279511"><img class="wf-wh__icon" src="/wh/inv_bracer_13.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rootsilk Cuffs</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=18291"><img class="wf-wh__icon" src="/wh/inv_scroll_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Schematic: Force Reactive Disk</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278991"><img class="wf-wh__icon" src="/wh/inv_hammer_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ancient Verdict</a> | |
+
+Tras la puerta, las primeras muertes dieron <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278975"><img class="wf-wh__icon" src="/wh/inv_misc_pocketwatch_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Inverted Stopwatch</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278969"><img class="wf-wh__icon" src="/wh/inv_relics_idolofferocity.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Idol of Primal Attraction</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278665"><img class="wf-wh__icon" src="/wh/inv_axe_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Riftbite</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278670"><img class="wf-wh__icon" src="/wh/inv_knife_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Edge of Obsession</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278671"><img class="wf-wh__icon" src="/wh/inv_staff_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Parallax</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278941"><img class="wf-wh__icon" src="/wh/inv_gauntlets_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Songwood Grasps</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278971"><img class="wf-wh__icon" src="/wh/inv_gauntlets_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gloves of Distant Self</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278966"><img class="wf-wh__icon" src="/wh/inv_boots_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Footpads of Secret Trysts</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278943"><img class="wf-wh__icon" src="/wh/inv_bracer_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bracers of Elsewhere</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278937"><img class="wf-wh__icon" src="/wh/inv_boots_chain_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flickerstep Treads</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278945"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_21.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">The Uncertain Circle</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279498"><img class="wf-wh__icon" src="/wh/inv_jewelry_necklace_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Locket of Forbidden Love</a> y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279499"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Paradox Band</a>. Aún no se sabe qué jefe suelta qué; más en [nuestra noticia sobre el botín nuevo](/es/news/a-new-trinket-lets-you-walk-backwards-fast/).
 
 Cada jefe tiene además un botín muy raro de nivel 75, como las botas de placas de sanador <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; todos están en [nuestra lista de botines raros de banda](/es/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> duplican su bonificación en zonas nevadas, y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> vuelve con su antiguo conjunto. Más en [nuestra noticia sobre el botín](/es/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 

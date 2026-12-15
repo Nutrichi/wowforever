@@ -44,6 +44,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
+  - name: "Wowhead, raid nerfs of 15 December"
+    url: "https://www.wowhead.com/forever/news/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever-384243"
 video: "x2FlmZqyHJM"
 videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
@@ -85,6 +87,8 @@ Depuis les hotfixes du 10 décembre, chaque ennemi de Hyjal Summit inflige 25 % 
 Le 11 décembre, Anara Chillwind a reçu une deuxième série de nerfs. Singularity, Starfall et Lunar Venting infligent 35 % de dégâts en moins, et Singularity et Starfall peuvent désormais être résistés. Lunar Mark arrive 7 secondes plus tard, touche 5 joueurs au lieu de 6 et inflige 4 % de dégâts en moins ; Starfall commence 2 secondes plus tard, tandis que Lunar Fire revient 2 secondes plus tôt.
 
 Depuis les hotfixes du 14 décembre, les Underdusk Frenzies infligent beaucoup moins de dégâts en mêlée, et davantage de gardes se tiennent au point de vol du Summit of Eternity. Plus d'infos dans [notre article](/fr/news/winters-chill-now-scales-with-frostbolt-cast-time/).
+
+Depuis la réinitialisation du 15 décembre, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> de Bandalar inflige encore 15 % de dégâts en moins, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1271357"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Collapsing Star</a> et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1294914"><img class="wf-wh__icon" src="/wh/inv_engineering_90_blackhole.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Umbral Collapse</a> d'Anara Chillwind 10 % de moins, avec Collapsing Star sur 4 joueurs au lieu de 5, et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> de The Wild King 15 % de moins. Le Council of Thorns n'a pas changé. Plus dans [notre article](/fr/news/six-raid-bosses-hit-softer-after-the-reset/).
 
 ### Bandalar
 

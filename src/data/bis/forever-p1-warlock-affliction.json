@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Source not listed yet"
+     "source": "Raid drop in Raid and boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -116,7 +116,7 @@
    "items": [
     {
      "name": "Demonheart Gloves",
-     "source": "Unconfirmed (Raid Drop)"
+     "source": "Raid drop in Raid and boss not confirmed yet"
     },
     {
      "name": "Mirewoven Mitts",
@@ -187,12 +187,12 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
-    },
-    {
      "name": "Band of the Bound Wyrm",
      "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -200,16 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Watcher's Signet of Brilliance",
-     "source": "The Watchers (Revered)"
-    },
-    {
      "name": "Emperor's Seal",
      "source": "Emperor Dagran Thaurissan in Blackrock Depths"
     },
     {
      "name": "Band of the Bound Wyrm",
      "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -339,7 +339,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Source not listed yet"
+     "source": "Raid drop in Raid and boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -424,7 +424,7 @@
    "items": [
     {
      "name": "Demonheart Gloves",
-     "source": "Unconfirmed (Raid Drop)"
+     "source": "Raid drop in Raid and boss not confirmed yet"
     },
     {
      "name": "Mirewoven Mitts",
@@ -495,12 +495,12 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
-    },
-    {
      "name": "Band of the Bound Wyrm",
      "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -508,16 +508,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Watcher's Signet of Brilliance",
-     "source": "The Watchers (Revered)"
-    },
-    {
      "name": "Emperor's Seal",
      "source": "Emperor Dagran Thaurissan in Blackrock Depths"
     },
     {
      "name": "Band of the Bound Wyrm",
      "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "source": "The Watchers (Revered)"
     }
    ]
   },

@@ -44,6 +44,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
+  - name: "Wowhead, raid nerfs of 15 December"
+    url: "https://www.wowhead.com/forever/news/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever-384243"
 video: "x2FlmZqyHJM"
 videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
@@ -85,6 +87,8 @@ Desde las correcciones del 10 de diciembre cada enemigo de Hyjal Summit hace un 
 El 11 de diciembre Anara Chillwind recibió una segunda ronda de nerfeos. Singularity, Starfall y Lunar Venting hacen un 35% menos de daño, y ahora se puede resistir Singularity y Starfall. Lunar Mark llega 7 segundos más tarde, alcanza a 5 jugadores en vez de 6 y hace un 4% menos de daño; Starfall empieza 2 segundos más tarde, mientras que Lunar Fire llega 2 segundos antes.
 
 Desde las correcciones del 14 de diciembre los Underdusk Frenzies hacen mucho menos daño cuerpo a cuerpo, y hay más guardias en la ruta de vuelo del Summit of Eternity. Más en [nuestra noticia](/es/news/winters-chill-now-scales-with-frostbolt-cast-time/).
+
+Desde el reinicio del 15 de diciembre, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> de Bandalar hace otro 15% menos de daño, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1271357"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Collapsing Star</a> y <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1294914"><img class="wf-wh__icon" src="/wh/inv_engineering_90_blackhole.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Umbral Collapse</a> de Anara Chillwind un 10% menos, con Collapsing Star sobre 4 jugadores en vez de 5, y <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> de The Wild King un 15% menos. El Council of Thorns no cambió. Más en [nuestra noticia](/es/news/six-raid-bosses-hit-softer-after-the-reset/).
 
 ### Bandalar
 

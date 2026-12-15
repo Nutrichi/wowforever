@@ -44,6 +44,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
+  - name: "Wowhead, raid nerfs of 15 December"
+    url: "https://www.wowhead.com/forever/news/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever-384243"
 video: "x2FlmZqyHJM"
 videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
@@ -85,6 +87,8 @@ Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder me
 Op 11 december kreeg Anara Chillwind een tweede ronde nerfs. Singularity, Starfall en Lunar Venting doen 35% minder schade, en Singularity en Starfall kun je nu resisten. Lunar Mark komt 7 seconden later, raakt 5 spelers in plaats van 6 en doet 4% minder schade; Starfall begint 2 seconden later, terwijl Lunar Fire 2 seconden sneller komt.
 
 Sinds de hotfixes van 14 december doen de Underdusk Frenzies veel minder meleeschade, en bij het vliegpunt van de Summit of Eternity staan meer wachters. Meer in [ons bericht](/nl/news/winters-chill-now-scales-with-frostbolt-cast-time/).
+
+Sinds de reset van 15 december doet <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> van Bandalar nog eens 15% minder schade, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1271357"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Collapsing Star</a> en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1294914"><img class="wf-wh__icon" src="/wh/inv_engineering_90_blackhole.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Umbral Collapse</a> van Anara Chillwind 10% minder, met Collapsing Star op 4 spelers in plaats van 5, en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> van The Wild King 15% minder. De Council of Thorns veranderde niet. Meer in [ons bericht](/nl/news/six-raid-bosses-hit-softer-after-the-reset/).
 
 ### Bandalar
 
