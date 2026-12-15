@@ -44,8 +44,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
-video: "oBYBrhAdIfI"
-videoTitle: "How to get to Mount Hyjal in WoW Forever"
+video: "x2FlmZqyHJM"
+videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
 Hyjal Summit es la primera banda para 20 jugadores de WoW Forever y es totalmente nueva. Está en la cima de Mount Hyjal, junto al Árbol del Mundo Nordrassil, donde el poder de la cumbre se está drenando. La banda abrió el 9 de diciembre, y esta guía crece a medida que los grupos descubren más.
 

@@ -43,8 +43,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
-video: "oBYBrhAdIfI"
-videoTitle: "How to get to Mount Hyjal in WoW Forever"
+video: "x2FlmZqyHJM"
+videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
 Hyjal Summit is the first raid for 20 players in WoW Forever and is completely new. It lies at the peak of Mount Hyjal, near the World Tree Nordrassil, where the power of the summit is being drained. The raid opened on 9 December, and this guide grows as groups find out more.
 

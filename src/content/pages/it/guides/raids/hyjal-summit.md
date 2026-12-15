@@ -44,8 +44,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/elder-minderel/"
   - name: "Wowhead, hotfixes of 14 December"
     url: "https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230"
-video: "oBYBrhAdIfI"
-videoTitle: "How to get to Mount Hyjal in WoW Forever"
+video: "x2FlmZqyHJM"
+videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
 Hyjal Summit è la prima incursione per 20 giocatori di WoW Forever ed è del tutto nuova. Si trova in cima a Mount Hyjal, vicino all’Albero del Mondo Nordrassil, dove il potere della vetta viene prosciugato. L’incursione ha aperto il 9 dicembre, e questa guida cresce man mano che i gruppi scoprono di più.
 
