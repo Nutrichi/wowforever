@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -82,7 +82,7 @@ Hyjal Summit opent met Bandalar, de Summit Guardian, een centaur die The Rootspi
 
 De 13 bazen zijn Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound en The Wild King. Elk pad heeft drie bazen. Zijn ze alle negen dood, dan opent de cirkel onder Bandalar de weg naar de laatste drie in The Rootspire. De guild Vexillum [speelde de raid als eerste uit](/nl/news/vexillum-is-first-to-clear-hyjal-summit/), in de nacht na de opening.
 
-Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder meleeschade, en Bandalar, Ancient of Decay en Anara Chillwind hebben 20% minder health. De quest The Wild King Must Die geeft nog geen beloning; Blizzard lost dat volgende week op en geeft de beloningen later aan iedereen die hem al afrondde. Alle wijzigingen staan in [onze post over de nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
+Sinds de hotfixes van 10 december doet elke vijand in Hyjal Summit 25% minder meleeschade, en Bandalar, Ancient of Decay en Anara Chillwind hebben 20% minder health. De quest <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Must Die</a> geeft nu de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=294110"><img class="wf-wh__icon" src="/wh/inv_misc_bag_12.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Big Bauble Bag</a>, een tas met 22 slots; had je hem al af voor de fix, dan ligt de tas klaar bij Rix Xizzix, de Lost and Found-verkoper in Booty Bay ([meer](/nl/news/big-bauble-bag-22-slots-from-the-wild-king/)). Alle wijzigingen staan in [onze post over de nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 Op 11 december kreeg Anara Chillwind een tweede ronde nerfs. Singularity, Starfall en Lunar Venting doen 35% minder schade, en Singularity en Starfall kun je nu resisten. Lunar Mark komt 7 seconden later, raakt 5 spelers in plaats van 6 en doet 4% minder schade; Starfall begint 2 seconden later, terwijl Lunar Fire 2 seconden sneller komt.
 

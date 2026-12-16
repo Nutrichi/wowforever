@@ -3,7 +3,7 @@ title: "Guida a Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: accesso, 13 boss, percorsi, Taldramir"
 description: "Hyjal Summit in WoW Forever: dove si trova l’incursione da 20, il punto di volo, i 13 boss e i tre percorsi, le fiale Natural e il bastone leggendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
@@ -82,7 +82,7 @@ Hyjal Summit si apre con Bandalar, il Summit Guardian, un centauro che sorveglia
 
 I 13 boss sono Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound e The Wild King. Ogni sentiero ha tre boss. Quando sono morti tutti e nove, il cerchio sotto Bandalar apre la strada agli ultimi tre in The Rootspire. La gilda Vexillum ha [completato per prima l'incursione](/it/news/vexillum-is-first-to-clear-hyjal-summit/), nella notte dopo l'apertura.
 
-Dagli hotfix del 10 dicembre ogni nemico di Hyjal Summit infligge il 25% di danni in mischia in meno, e Bandalar, Ancient of Decay e Anara Chillwind hanno il 20% di salute in meno. La missione The Wild King Must Die non dà ancora ricompense; Blizzard la sistema la settimana prossima e darà le ricompense più tardi a chi l'ha già completata. Tutte le modifiche sono nel [nostro articolo sui nerf](/it/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
+Dagli hotfix del 10 dicembre ogni nemico di Hyjal Summit infligge il 25% di danni in mischia in meno, e Bandalar, Ancient of Decay e Anara Chillwind hanno il 20% di salute in meno. La missione <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Must Die</a> ora dà la <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=294110"><img class="wf-wh__icon" src="/wh/inv_misc_bag_12.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Big Bauble Bag</a>, una borsa da 22 posti; se l'avevi completata prima della correzione, la borsa ti aspetta da Rix Xizzix, il venditore degli oggetti smarriti a Booty Bay ([altro](/it/news/big-bauble-bag-22-slots-from-the-wild-king/)). Tutte le modifiche sono nel [nostro articolo sui nerf](/it/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 L'11 dicembre Anara Chillwind ha ricevuto un secondo giro di nerf. Singularity, Starfall e Lunar Venting infliggono il 35% di danni in meno, e ora Singularity e Starfall si possono resistere. Lunar Mark arriva 7 secondi più tardi, colpisce 5 giocatori invece di 6 e infligge il 4% di danni in meno; Starfall inizia 2 secondi più tardi, mentre Lunar Fire arriva 2 secondi prima.
 

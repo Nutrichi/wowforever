@@ -147,6 +147,8 @@ export const hubCategories: HubCategory[] = [
       { key: '/forever', label: 'cardForever', image: '2026-09-17-wow-forever-cinematic-hunter-and-bear.jpg' },
       // De rulesets (27 oktober 2026).
       { key: 'rulesets', image: '2026-09-21-wow-forever-ruleset-hero.jpg' },
+      // Hardcore: regels, overleven, uitwegen per class, RestedXP (Nutri, 16 december 2026).
+      { key: 'hardcore', image: '2026-09-21-wow-forever-ruleset-selection.png', isNew: true },
       // PvP: Rank Points, Honor, ranks, battlegrounds (9 november 2026).
       { key: 'pvp', image: '2026-10-07-wow-forever-alterac-valley-pvp.jpg', isNew: true },
       // Feast of Winter Veil: quests, recepten, cadeaus, pets (15 december 2026).

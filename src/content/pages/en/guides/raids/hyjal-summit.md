@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -81,7 +81,7 @@ Hyjal Summit opens with Bandalar, the Summit Guardian, a centaur who guards The 
 
 The 13 bosses are Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound and The Wild King. Each path has three bosses. When all nine are dead, the circle under Bandalar opens the way to the last three in The Rootspire. The guild Vexillum was the [first to clear the raid](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened.
 
-Since the hotfixes of 10 December every enemy in Hyjal Summit deals 25% less melee damage, and Bandalar, Ancient of Decay and Anara Chillwind have 20% less health. The quest The Wild King Must Die gives no reward yet; Blizzard fixes it next week and grants the rewards later to everyone who already finished it. All changes are in [our post about the nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
+Since the hotfixes of 10 December every enemy in Hyjal Summit deals 25% less melee damage, and Bandalar, Ancient of Decay and Anara Chillwind have 20% less health. The quest <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Must Die</a> now rewards the <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=294110"><img class="wf-wh__icon" src="/wh/inv_misc_bag_12.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Big Bauble Bag</a>, a bag with 22 slots; if you finished it before the fix, the bag waits at Rix Xizzix, the Lost and Found vendor in Booty Bay ([more](/news/big-bauble-bag-22-slots-from-the-wild-king/)). All changes are in [our post about the nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/).
 
 On 11 December Anara Chillwind got a second round of nerfs. Singularity, Starfall and Lunar Venting deal 35% less damage, and Singularity and Starfall can now be resisted. Lunar Mark comes 7 seconds later, hits 5 players instead of 6 and deals 4% less damage; Starfall starts 2 seconds later, while Lunar Fire comes 2 seconds sooner.
 

@@ -149,6 +149,7 @@ export const restedxpPages = [
   'guides/zephras-isle',
   'guides/riverglades',
   'guides/journey',
+  'guides/hardcore',
 ];
 
 /**
