@@ -1,14 +1,14 @@
 ---
 title: "Restoration Druid: la guida alle cure per WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenti, macro e FAQ"
-description: "Il Restoration Druid in WoW Forever: cosa cambia per il guaritore, punti di forza e debolezze, la build standard 11/0/40, la Dual Specialization, macro utili, i riquadri delle unità e le domande più frequenti."
+description: "Il Restoration Druid in WoW Forever: cosa cambia per il guaritore, punti di forza e debolezze, la build standard 13/0/38, la Dual Specialization, macro utili, i riquadri delle unità e le domande più frequenti."
 short: "Restoration Druid"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
   - q: "Qual è la migliore build di talenti per un Restoration Druid in WoW Forever?"
-    a: "La maggior parte dei Restoration Druid gioca 11 punti in Balance, 0 in Feral Combat e 40 in Restoration, con Improved Regrowth e Wild Growth. I punti in Balance servono soprattutto per Nature's Splendor."
+    a: "La maggior parte dei Restoration Druid gioca 13 punti in Balance, 0 in Feral Combat e 38 in Restoration, con Improved Regrowth e Wild Growth. I punti in Balance servono soprattutto per Nature's Splendor."
   - q: "Swiftmend consuma ancora l'HoT?"
     a: "No. In WoW Forever Swiftmend non consuma più il Rejuvenation o il Regrowth che usa. Serve però un Rejuvenation o un Regrowth sul bersaglio, e deve essere il tuo HoT: quello di un altro Druid non conta. Wild Growth non conta."
   - q: "Healing Touch vale ancora la pena?"
@@ -28,6 +28,8 @@ faq:
 sources:
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/druid/restoration/enchants-consumables-pve-healer"
+  - name: "Wowhead, talent builds"
+    url: "https://www.wowhead.com/forever/guide/classes/druid/restoration/talent-builds-pve-healer"
   - name: "Wowhead, stat priority"
     url: "https://www.wowhead.com/forever/guide/classes/druid/restoration/stat-priority-pve-healer"
   - name: "Wowhead, rotation and cooldowns"
@@ -75,14 +77,14 @@ Il Restoration Druid di WoW Forever resta un guaritore che anticipa i danni, con
 
 Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon, una per livellare e una per il PvP. Ogni build si apre nel nostro calcolatore di talenti.
 
-### Build da raid e dungeon, 11/0/40
+### Build da raid e dungeon, 13/0/38
 
-11 punti in Balance e 40 in Restoration, per dungeon e raid. [Apri la build nel calcolatore di talenti](/it/talents/druid/?t=05302001--5553005123113051).
+13 punti in Balance e 38 in Restoration, per dungeon e raid. Dato che Wild Growth ricava il doppio dal tuo spell power, questa build Restoration profonda è la scelta migliore per i raid. [Apri la build nel calcolatore di talenti](/it/talents/druid/?t=55002001--5553005103113051).
 
 | Talent | Punti |
 |---|---|
+| **Improved Wrath** | 5/5 |
 | **Genesis** | 5/5 |
-| **Moonglow** | 3/3 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
 | **Nature's Focus** | 5/5 |
@@ -91,7 +93,6 @@ Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon,
 | **Reflection** | 3/3 |
 | **Gift of Nature** | 5/5 |
 | **Bloom** | 1/1 |
-| **Tranquil Spirit** | 2/5 |
 | **Improved Rejuvenation** | 3/3 |
 | **Swiftmend** | 1/1 |
 | **Nature's Swiftness** | 1/1 |
@@ -103,7 +104,7 @@ Con 21 punti in Balance per Improved Wrath, Moonglow e Insect Swarm, questa buil
 
 Per i dungeon, una build con Feral Combat ti fa passare a felino o orso quando le cure sono tranquille, o se cade il tank (0/32/19). [Aprila nel calcolatore di talenti](/it/talents/druid/?t=-55000032023012125001-05530011031).
 
-Gli 11 punti in Balance arrivano a Nature's Splendor, con Genesis per i tuoi HoT e Nature's Majesty per il critico. In Restoration i punti vanno a cure e mana invece che a Cat Form. Metti più punti in Tranquil Spirit quando Healing Touch si mangia gran parte del tuo mana. Nei raid lascia stare Tranquility per ora: cura solo il tuo gruppo, chiede otto secondi di canalizzazione e cura meno degli altri incantesimi. Sposta i punti invece di aggiungerli, e tieni Wild Growth e Living Spirit, il talento prima.
+I 13 punti in Balance arrivano a Nature's Splendor, con Genesis per i tuoi HoT, Nature's Majesty per il critico e Improved Wrath, che rende Wrath un riempitivo economico capace di attivare Omen of Clarity. In Restoration i punti vanno a cure e mana invece che a Cat Form. Non ti serve Wrath? Metti allora tre di quei punti altrove in Balance e due in Tranquil Spirit, utile quando Healing Touch si mangia gran parte del tuo mana. Nei raid lascia stare Tranquility per ora: cura solo il tuo gruppo, chiede otto secondi di canalizzazione e cura meno degli altri incantesimi. Sposta i punti invece di aggiungerli, e tieni Wild Growth e Living Spirit, il talento prima.
 
 ### Build per livellare, 9/32/10
 
@@ -141,7 +142,7 @@ Il miglior incantamento per slot. Mettili sull’equipaggiamento che terrai per 
 | **Gambe** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=15406"><img class="wf-wh__icon" src="/wh/temp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcane Amalgamation</a> |
 | **Piedi** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1328948"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Speed</a> |
 
-<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> è l’incantamento più forte per Restoration. L’effetto scatta spesso e aggiunge in media circa il 20% alla tua Spirit, e cura più perfino di <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248636"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Mighty Healing Power</a> su un’arma a due mani. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219579"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Off-Hand - Wisdom</a> è la scelta più economica per la mano secondaria.
+<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248757"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Insight</a> è l’incantamento più forte per Restoration. L’effetto scatta spesso e aggiunge in media circa il 20% alla tua Spirit, e cura più perfino di <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248636"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Mighty Healing Power</a> su un’arma a due mani. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219579"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Off-Hand - Wisdom</a> è la scelta più economica per la mano secondaria, e <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248498"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Bracer - Lesser Healing Power</a> fa risparmiare oro sui bracciali.
 
 | Tipo | Scelta migliore |
 |---|---|
@@ -150,7 +151,7 @@ Il miglior incantamento per slot. Mettili sull’equipaggiamento che terrai per 
 | **Elisir** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250333"><img class="wf-wh__icon" src="/wh/inv_potion_150.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Cleric's Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250348"><img class="wf-wh__icon" src="/wh/inv_potion_163.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Whale</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250338"><img class="wf-wh__icon" src="/wh/inv_potion_165.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Sages</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20004"><img class="wf-wh__icon" src="/wh/inv_potion_82.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Troll's Blood Elixir</a> |
 | **Buff dell’arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20747"><img class="wf-wh__icon" src="/wh/inv_potion_99.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Mana Oil</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> |
 | **Cibo** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249870"><img class="wf-wh__icon" src="/wh/inv_drink_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Sage's Tea</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249876"><img class="wf-wh__icon" src="/wh/inv_drink_15_color04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wicked Smoothie</a> |
-| **Alcolici** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a>, o <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> se ti serve Tempra |
+| **Alcolici** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a>, o <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> se ti serve Tempra (più economico: <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18269"><img class="wf-wh__icon" src="/wh/inv_drink_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Green Grog</a>) |
 | **Blasted Lands** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8424"><img class="wf-wh__icon" src="/wh/inv_misc_food_30.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gizzard Gum</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8423"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cerebral Cortex Compound</a> |
 
 I consumabili per un raid al livello 60, i più importanti per primi. Mentre sali di livello bastano i ranghi inferiori della stessa pozione e dello stesso olio. Senza un Priest nel raid, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11563"><img class="wf-wh__icon" src="/wh/inv_misc_gem_crystal_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crystal Force</a> dà Spirito in più. Durante Winter Veil, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21519"><img class="wf-wh__icon" src="/wh/inv_misc_herb_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mistletoe</a> dà 20 Spirito in aggiunta a ogni altro buff di Spirito, ma si usa solo su un altro giocatore.

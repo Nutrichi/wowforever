@@ -3,7 +3,7 @@ title: "Demonology Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "De Demonology Warlock in WoW Forever: de build voor level 60 met Demonic Brand, Demonic Knowledge en Soul Link, de rotatie, threat, demons, Life Tap, stats en races."
 short: "Demonology Warlock"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -64,7 +64,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 ### Raidbuild, 2/31/18
 
-2 punten in Affliction, 31 in Demonology en 18 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=011-0305003201220301351-0050055003).
+2 punten in Affliction, 31 in Demonology en 18 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=011-0305003201221201351-0050325003).
 
 | Talent | Punten |
 |---|---|
@@ -77,17 +77,19 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Demonic Sacrifice** | 1/1 |
 | **Master Summoner** | 2/2 |
 | **Decimation** | 2/2 |
-| **Demonic Brand** | 3/3 |
+| **Fel Domination** | 1/1 |
+| **Demonic Brand** | 2/3 |
 | **Soul Link** | 1/1 |
 | **Demonic Knowledge** | 3/3 |
 | **Master Demonologist** | 5/5 |
 | **Demonic Pact** | 1/1 |
 | **Bane** | 5/5 |
-| **Aftermath** | 5/5 |
+| **Cataclysm** | 3/3 |
+| **Aftermath** | 2/5 |
 | **Ruin** | 5/5 |
 | **Agonizing Flames** | 3/3 |
 
-De Shadow-build is hetzelfde idee voor Shadow Bolt in plaats van vuurspells (2/31/18). [Open hem in de talentcalculator](/nl/talents/warlock/?t=011-0005003231220301351-0550005003).
+De Shadow-build is hetzelfde idee voor Shadow Bolt in plaats van vuurspells (2/31/18). [Open hem in de talentcalculator](/nl/talents/warlock/?t=011-0015003121221301351-0550005003).
 
 ### Levelbuild, 41/10/0
 

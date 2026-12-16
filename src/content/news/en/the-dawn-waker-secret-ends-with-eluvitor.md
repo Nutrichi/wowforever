@@ -26,3 +26,24 @@ Only one player in the raid needs Quel'Serrar, from <a href="https://www.wowhead
 ## The rewards
 
 <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=284042"><img class="wf-wh__icon" src="/wh/trade_archaeology_engravedscimitarpommel.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eluvi'tor</a> is a main hand sword of item level 52. Its use effect gives 25 Spirit and lets all your health regeneration work in combat for 20 seconds, every 3 minutes. Shortly after, a <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=282291"><img class="wf-wh__icon" src="/wh/spell_frost_wisp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shen'dorei Wisp</a> lands in your bags as a pet. It lights up with Ancient Wisdom at some places in Azeroth, so the story may go on. The first six parts are in [our earlier post](/news/the-dawn-waker-secret-is-not-solved-yet/).
+
+## Where the wisp reacts
+
+Players are now mapping where the Shen'dorei Wisp gains Ancient Wisdom. What it reacts to, is not known yet. NPCs from the chain also have new lines once you hold Eluvi'tor.
+
+| Zone | Spots |
+|---|---|
+| **Ashenvale** | Zoram Strand (12.4, 31.8), Ruins of Stardust, Shrine of Aessina, Satyrnaar, Bough Shadow, Night Run, The Howling Vale, Bathran's Haunt, Demon Fall Canyon, Ruins of Ordil'Aran |
+| **Azshara** | Ruins of Eldarath, Temple of Arkkoran |
+| **Darkshore** | Ameth'Aran, Bashal'Aran, Grove of the Ancients, Ruins of Mathystra, Tower of Althalaxx |
+| **Desolace** | Ethel Rethor (41.6, 32.0), Sargeron (72.3, 21.6), Tethris Aran (53.8, 12.8), Valley of Bones |
+| **Eastern Plaguelands** | Kris Goldenlight (46.4, 16.1) |
+| **Felwood** | Jaedenar, Ruins of Constellas, Irontree Woods, Jadefire Run, Jadefire Glen, Morlos'Aran |
+| **Feralas** | Feathermoon Stronghold, Sardor Isle, Dire Maul graveyard (53.8, 48.2), Ruins of Isildien, Twin Colossals, Dream Bough (51.6, 45.7) |
+| **Hyjal** | 32.9, 76.4; 35.9, 76.1; Deadwood Den (30.6, 60.4) |
+| **Teldrassil** | The Oracle Glade, Ban'ethil Barrow Den |
+| **The Hinterlands** | Quel'Danil Lodge |
+| **Winterspring** | Lake Kel'Theril, Barrow Deeps |
+| **Zephras Isle** | Shadowgale Forest |
+
+The wisp also lights up when you cross from the Timbermaw Hold tunnel into Moonglade, between Feralas and Desolace, and from Teldrassil into Darnassus. At Seradane in The Hinterlands it does nothing.

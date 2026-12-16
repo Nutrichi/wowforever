@@ -27,3 +27,24 @@ Nur ein Spieler im Raid braucht Quel'Serrar, aus <a href="https://www.wowhead.co
 ## Die Belohnungen
 
 <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=284042"><img class="wf-wh__icon" src="/wh/trade_archaeology_engravedscimitarpommel.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eluvi'tor</a> ist ein Schwert für die Waffenhand auf Itemlevel 52. Sein Benutzeffekt gibt 25 Willenskraft und lässt deine gesamte Gesundheitsregeneration 20 Sekunden lang im Kampf wirken, alle 3 Minuten. Kurz danach landet ein <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=282291"><img class="wf-wh__icon" src="/wh/spell_frost_wisp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shen'dorei Wisp</a> als Haustier in deinen Taschen. Er leuchtet an manchen Orten in Azeroth mit Ancient Wisdom auf, die Geschichte geht also vielleicht weiter. Die ersten sechs Teile stehen in [unserem früheren Beitrag](/de/news/the-dawn-waker-secret-is-not-solved-yet/).
+
+## Wo der Irrwisch reagiert
+
+Spieler kartieren gerade, wo der Shen'dorei Wisp Ancient Wisdom erhält. Worauf er reagiert, ist noch nicht bekannt. NPCs aus der Kette haben auch neue Texte, sobald du Eluvi'tor hast.
+
+| Zone | Orte |
+|---|---|
+| **Ashenvale** | Zoram Strand (12.4, 31.8), Ruins of Stardust, Shrine of Aessina, Satyrnaar, Bough Shadow, Night Run, The Howling Vale, Bathran's Haunt, Demon Fall Canyon, Ruins of Ordil'Aran |
+| **Azshara** | Ruins of Eldarath, Temple of Arkkoran |
+| **Darkshore** | Ameth'Aran, Bashal'Aran, Grove of the Ancients, Ruins of Mathystra, Tower of Althalaxx |
+| **Desolace** | Ethel Rethor (41.6, 32.0), Sargeron (72.3, 21.6), Tethris Aran (53.8, 12.8), Valley of Bones |
+| **Eastern Plaguelands** | Kris Goldenlight (46.4, 16.1) |
+| **Felwood** | Jaedenar, Ruins of Constellas, Irontree Woods, Jadefire Run, Jadefire Glen, Morlos'Aran |
+| **Feralas** | Feathermoon Stronghold, Sardor Isle, Dire Maul graveyard (53.8, 48.2), Ruins of Isildien, Twin Colossals, Dream Bough (51.6, 45.7) |
+| **Hyjal** | 32.9, 76.4; 35.9, 76.1; Deadwood Den (30.6, 60.4) |
+| **Teldrassil** | The Oracle Glade, Ban'ethil Barrow Den |
+| **The Hinterlands** | Quel'Danil Lodge |
+| **Winterspring** | Lake Kel'Theril, Barrow Deeps |
+| **Zephras Isle** | Shadowgale Forest |
+
+Der Irrwisch leuchtet auch auf, wenn du vom Tunnel von Timbermaw Hold nach Moonglade gehst, zwischen Feralas und Desolace und von Teldrassil nach Darnassus. Bei Seradane in The Hinterlands passiert nichts.

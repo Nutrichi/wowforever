@@ -1,0 +1,611 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "warrior",
+ "spec": "fury",
+ "role": "Melee DPS",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-15",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Lionheart Helm",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Helm of Glory",
+     "source": "Onyxia in Onyxia's Lair"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Amulet of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+    },
+    {
+     "name": "Beads of Ogre Might",
+     "source": "Reward from the quest Falrin's Vendetta"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Shoulders of Glory",
+     "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Dark Warder's Pauldrons",
+     "source": "Warder Stilgiss in Blackrock Depths"
+    },
+    {
+     "name": "Truestrike Shoulders",
+     "source": "Pyroguard Emberseer in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Eskhandar's Pelt",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Cloak of the Unerring",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Howler's Furs",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Warplate of Burden",
+     "source": "Raid drop in Raid and boss not confirmed yet"
+    },
+    {
+     "name": "Timbermaw Tunic",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Dawn Armor",
+     "source": "Crafted with Leatherworking"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Nightwarden Bindings",
+     "source": "Sonya Darkhallow in The Barrow Deeps"
+    },
+    {
+     "name": "Bearclaw Bracers",
+     "source": "Elder Minderel in Hyjal Summit"
+    },
+    {
+     "name": "Bracers of Royal Authority",
+     "source": "Onyxia in Onyxia's Lair"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Great-Horn Gauntlets",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Raider Gauntlets",
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
+    },
+    {
+     "name": "Devilsaur Gauntlets",
+     "source": "Crafted with Leatherworking"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Moonsplitter Cord",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Valiant's Waistguard",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
+     "name": "Premier Knight-Captain's Plate Girdle",
+     "source": "PvP vendor in Rank 9"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Mortal King Legguards",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Sentinel's Plate Legguards",
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Furbolg Berserker's Boots",
+     "source": "Trash Drop (Blackmaw Hold)"
+    },
+    {
+     "name": "Battleboots of Heroism",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Battlechaser's Greaves",
+     "source": "Trash drop in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Magni's Will",
+     "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Don Julio's Band",
+     "source": "Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) in Alterac Valley"
+    },
+    {
+     "name": "Magni's Will",
+     "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Seal of the Dawn",
+     "source": "Reward from the quest The Active Agent"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
+    },
+    {
+     "name": "Seal of the Dawn",
+     "source": "Reward from the quest The Active Agent"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Persuader",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Ironfoe",
+     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
+    },
+    {
+     "name": "Dal'Rend's Sacred Charge",
+     "source": "Warchief Rend Blackhand in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Persuader",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Flurry Axe",
+     "source": "World drop"
+    },
+    {
+     "name": "Stormstrike Hammer",
+     "source": "Alterac Valley Revered"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Destiny",
+     "source": "World drop"
+    },
+    {
+     "name": "Blackblade of Shahram",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "The Unstoppable Force",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Ranged",
+   "items": [
+    {
+     "name": "Bloodseeker",
+     "source": "Reward from the quest Hero of the Stormpike"
+    },
+    {
+     "name": "Blackcrow",
+     "source": "Shadow Hunter Vosh'gajin in Blackrock Spire"
+    },
+    {
+     "name": "Satyr's Bow",
+     "source": "Zevrim Thornhoof in Dire Maul"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "source": "The Wild King"
+    },
+    {
+     "name": "Lionheart Helm",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Helm of Glory",
+     "source": "Onyxia"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
+    },
+    {
+     "name": "Amulet of the Darkmoon",
+     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+    },
+    {
+     "name": "Beads of Ogre Might",
+     "source": "Reward from the quest Falrin's Vendetta"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Shoulders of Glory",
+     "source": "Kathris"
+    },
+    {
+     "name": "Dark Warder's Pauldrons",
+     "source": "Warder Stilgiss"
+    },
+    {
+     "name": "Truestrike Shoulders",
+     "source": "Pyroguard Emberseer"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Eskhandar's Pelt",
+     "source": "Chillhowl"
+    },
+    {
+     "name": "Cloak of the Unerring",
+     "source": "Tracker Stillwind"
+    },
+    {
+     "name": "Howler's Furs",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Warplate of Burden",
+     "source": "Unknown Boss"
+    },
+    {
+     "name": "Timbermaw Tunic",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Dawn Armor",
+     "source": "Crafted with Leatherworking"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Nightwarden Bindings",
+     "source": "Sonya Darkhallow"
+    },
+    {
+     "name": "Bearclaw Bracers",
+     "source": "Elder Minderel"
+    },
+    {
+     "name": "Bracers of Royal Authority",
+     "source": "Onyxia"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Great-Horn Gauntlets",
+     "source": "Sylvestris Dusksong"
+    },
+    {
+     "name": "Raider Gauntlets",
+     "source": "Creeg Bothunk"
+    },
+    {
+     "name": "Devilsaur Gauntlets",
+     "source": "Crafted with Leatherworking"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Moonsplitter Cord",
+     "source": "Anara Chillwind"
+    },
+    {
+     "name": "Valiant's Waistguard",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
+     "name": "Premier Knight-Captain's Plate Girdle",
+     "source": "Rank 9 PvP"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Mortal King Legguards",
+     "source": "The Wild King"
+    },
+    {
+     "name": "Outrider's Plate Legguards",
+     "source": "Warsong Gulch Exalted"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Furbolg Berserker's Boots",
+     "source": "Blackmaw Hold"
+    },
+    {
+     "name": "Battleboots of Heroism",
+     "source": "Warrior T0.5 questline"
+    },
+    {
+     "name": "Battlechaser's Greaves",
+     "source": "Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Magni's Will",
+     "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Don Julio's Band",
+     "source": "Grunnda Wolfheart or Gaelden Hammersmith"
+    },
+    {
+     "name": "Magni's Will",
+     "source": "Reward from the quest The Princess's Surprise"
+    },
+    {
+     "name": "Painweaver Band",
+     "source": "General Drakkisath"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Seal of the Dawn",
+     "source": "Reward from the quest The Active Agent"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak"
+    },
+    {
+     "name": "Seal of the Dawn",
+     "source": "Reward from the quest The Active Agent"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Persuader",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Ironfoe",
+     "source": "Emperor Dagran Thaurissan"
+    },
+    {
+     "name": "Dal'Rend's Sacred Charge",
+     "source": "Warchief Rend Blackhand"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Persuader",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Flurry Axe",
+     "source": "World drop"
+    },
+    {
+     "name": "Stormstrike Hammer",
+     "source": "Alterac Valley Revered"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Destiny",
+     "source": "World drop"
+    },
+    {
+     "name": "Blackblade of Shahram",
+     "source": "General Drakkisath"
+    },
+    {
+     "name": "The Unstoppable Force",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Ranged",
+   "items": [
+    {
+     "name": "Bloodseeker",
+     "source": "Reward from the quest Hero of the Stormpike"
+    },
+    {
+     "name": "Blackcrow",
+     "source": "Shadow Hunter Vosh'gajin"
+    },
+    {
+     "name": "Satyr's Bow",
+     "source": "Zevrim Thornhoof"
+    }
+   ]
+  }
+ ]
+}

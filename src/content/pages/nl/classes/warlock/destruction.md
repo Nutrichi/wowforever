@@ -3,7 +3,7 @@ title: "Destruction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "De Destruction Warlock in WoW Forever: de build voor level 60 met Bane, Aftermath, Shadowburn en Conflagrate, de rotatie, Hellfire in dungeons, mana, threat, stats en races."
 short: "Destruction Warlock"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -34,7 +34,7 @@ De Destruction Warlock in WoW Forever steekt alles in brand en blaast het op. Je
 | | |
 |---|---|
 | Rol | Ranged burst en areaschade, het sterkst in dungeons |
-| Build op level 60 | 14/4/33 |
+| Build op level 60 | 18/0/33 |
 | Belangrijkste talenten | Bane, Aftermath, Shadowburn, Conflagrate, Agonizing Flames, Suppression |
 | Sterk in | Burst met Conflagrate en Shadowburn, Hellfire tegen packs |
 | Zwak in | Mana, threat, stilstaan |
@@ -64,18 +64,18 @@ De Destruction Warlock in WoW Forever steekt alles in brand en blaast het op. Je
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-#### Raidbuild, 14/4/33
+#### Raidbuild, 18/0/33
 
-14 punten in Affliction, 4 in Demonology en 33 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=2530000013-0004-0050355103101351).
+18 punten in Affliction, geen in Demonology en 33 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=25500000132--0050355103101351).
 
 | Talent | Punten |
 |---|---|
 | **Improved Life Tap** | 2/2 |
 | **Suppression** | 5/5 |
-| **Improved Corruption** | 3/5 |
+| **Improved Corruption** | 5/5 |
 | **Amplify Curse** | 1/1 |
 | **Pandemic** | 3/3 |
-| **Unholy Power** | 4/5 |
+| **Malevolence** | 2/5 |
 | **Bane** | 5/5 |
 | **Cataclysm** | 3/3 |
 | **Aftermath** | 5/5 |

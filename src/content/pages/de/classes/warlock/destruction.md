@@ -3,7 +3,7 @@ title: "Destruction-Warlock-Guide für WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: Builds, Conflagrate, Hellfire"
 description: "Der Destruction Warlock in WoW Forever: der Build für Level 60 mit Bane, Aftermath, Shadowburn und Conflagrate, die Rotation, Hellfire in Dungeons, Mana, Bedrohung, Werte und Völker."
 short: "Destruction Warlock"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: de
 manual: true
 faq:
@@ -34,7 +34,7 @@ Der Destruction Warlock in WoW Forever setzt alles in Brand. Du verteilst Immola
 | | |
 |---|---|
 | Rolle | Fernkampf-Burst und Flächenschaden, am stärksten in Dungeons |
-| Build auf Level 60 | 14/4/33 |
+| Build auf Level 60 | 18/0/33 |
 | Wichtige Talente | Bane, Aftermath, Shadowburn, Conflagrate, Agonizing Flames, Suppression |
 | Stärke | Burst mit Conflagrate und Shadowburn, Hellfire gegen Gruppen |
 | Schwäche | Mana, Bedrohung, Stillstehen |
@@ -64,18 +64,18 @@ Der Destruction Warlock in WoW Forever setzt alles in Brand. Du verteilst Immola
 
 Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und Dungeons, einer zum Leveln und einer für PvP. Jeder Build öffnet sich in unserem Talentrechner.
 
-#### Raid-Build, 14/4/33
+#### Raid-Build, 18/0/33
 
-14 Punkte in Affliction, 4 in Demonology und 33 in Destruction. [Raid-Build im Talentrechner öffnen](/de/talents/warlock/?t=2530000013-0004-0050355103101351).
+18 Punkte in Affliction, keine in Demonology und 33 in Destruction. [Raid-Build im Talentrechner öffnen](/de/talents/warlock/?t=25500000132--0050355103101351).
 
 | Talent | Punkte |
 |---|---|
 | **Improved Life Tap** | 2/2 |
 | **Suppression** | 5/5 |
-| **Improved Corruption** | 3/5 |
+| **Improved Corruption** | 5/5 |
 | **Amplify Curse** | 1/1 |
 | **Pandemic** | 3/3 |
-| **Unholy Power** | 4/5 |
+| **Malevolence** | 2/5 |
 | **Bane** | 5/5 |
 | **Cataclysm** | 3/3 |
 | **Aftermath** | 5/5 |

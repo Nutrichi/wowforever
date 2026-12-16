@@ -27,3 +27,24 @@ Un seul joueur du raid a besoin de Quel'Serrar, via <a href="https://www.wowhead
 ## Les récompenses
 
 <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=284042"><img class="wf-wh__icon" src="/wh/trade_archaeology_engravedscimitarpommel.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eluvi'tor</a> est une épée de main droite de niveau d'objet 52. Son effet donne 25 d'Esprit et laisse toute votre régénération de vie fonctionner en combat pendant 20 secondes, toutes les 3 minutes. Peu après, un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=282291"><img class="wf-wh__icon" src="/wh/spell_frost_wisp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shen'dorei Wisp</a> atterrit dans vos sacs comme mascotte. Il s'illumine d'Ancient Wisdom à certains endroits d'Azeroth, l'histoire n'est donc peut-être pas finie. Les six premières parties sont dans [notre article précédent](/fr/news/the-dawn-waker-secret-is-not-solved-yet/).
+
+## Où le feu follet réagit
+
+Les joueurs cartographient en ce moment les endroits où le Shen'dorei Wisp gagne Ancient Wisdom. On ne sait pas encore à quoi il réagit. Les PNJ de la chaîne ont aussi de nouvelles répliques une fois que vous avez Eluvi'tor.
+
+| Zone | Endroits |
+|---|---|
+| **Ashenvale** | Zoram Strand (12.4, 31.8), Ruins of Stardust, Shrine of Aessina, Satyrnaar, Bough Shadow, Night Run, The Howling Vale, Bathran's Haunt, Demon Fall Canyon, Ruins of Ordil'Aran |
+| **Azshara** | Ruins of Eldarath, Temple of Arkkoran |
+| **Darkshore** | Ameth'Aran, Bashal'Aran, Grove of the Ancients, Ruins of Mathystra, Tower of Althalaxx |
+| **Desolace** | Ethel Rethor (41.6, 32.0), Sargeron (72.3, 21.6), Tethris Aran (53.8, 12.8), Valley of Bones |
+| **Eastern Plaguelands** | Kris Goldenlight (46.4, 16.1) |
+| **Felwood** | Jaedenar, Ruins of Constellas, Irontree Woods, Jadefire Run, Jadefire Glen, Morlos'Aran |
+| **Feralas** | Feathermoon Stronghold, Sardor Isle, Dire Maul graveyard (53.8, 48.2), Ruins of Isildien, Twin Colossals, Dream Bough (51.6, 45.7) |
+| **Hyjal** | 32.9, 76.4; 35.9, 76.1; Deadwood Den (30.6, 60.4) |
+| **Teldrassil** | The Oracle Glade, Ban'ethil Barrow Den |
+| **The Hinterlands** | Quel'Danil Lodge |
+| **Winterspring** | Lake Kel'Theril, Barrow Deeps |
+| **Zephras Isle** | Shadowgale Forest |
+
+Le feu follet s'illumine aussi quand vous passez du tunnel de Timbermaw Hold à Moonglade, entre Feralas et Desolace, et de Teldrassil à Darnassus. À Seradane, dans The Hinterlands, il ne fait rien.

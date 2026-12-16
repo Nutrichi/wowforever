@@ -3,7 +3,7 @@ title: "Guide du Demonology Warlock dans WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock : builds, Demonic Brand, démons"
 description: "Le Demonology Warlock dans WoW Forever : le build niveau 60 avec Demonic Brand, Demonic Knowledge et Soul Link, la rotation, la menace, les démons, Life Tap, les stats et les races."
 short: "Demonology Warlock"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: fr
 manual: true
 faq:
@@ -64,7 +64,7 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 
 ### Build de raid, 2/31/18
 
-2 points en Affliction, 31 en Demonology et 18 en Destruction. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warlock/?t=011-0305003201220301351-0050055003).
+2 points en Affliction, 31 en Demonology et 18 en Destruction. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warlock/?t=011-0305003201221201351-0050325003).
 
 | Talent | Points |
 |---|---|
@@ -77,17 +77,19 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Demonic Sacrifice** | 1/1 |
 | **Master Summoner** | 2/2 |
 | **Decimation** | 2/2 |
-| **Demonic Brand** | 3/3 |
+| **Fel Domination** | 1/1 |
+| **Demonic Brand** | 2/3 |
 | **Soul Link** | 1/1 |
 | **Demonic Knowledge** | 3/3 |
 | **Master Demonologist** | 5/5 |
 | **Demonic Pact** | 1/1 |
 | **Bane** | 5/5 |
-| **Aftermath** | 5/5 |
+| **Cataclysm** | 3/3 |
+| **Aftermath** | 2/5 |
 | **Ruin** | 5/5 |
 | **Agonizing Flames** | 3/3 |
 
-Le build Shadow suit la même idée avec Shadow Bolt au lieu des sorts de feu (2/31/18). [L’ouvrir dans le calculateur de talents](/fr/talents/warlock/?t=011-0005003231220301351-0550005003).
+Le build Shadow suit la même idée avec Shadow Bolt au lieu des sorts de feu (2/31/18). [L’ouvrir dans le calculateur de talents](/fr/talents/warlock/?t=011-0015003121221301351-0550005003).
 
 ### Build de leveling, 41/10/0
 

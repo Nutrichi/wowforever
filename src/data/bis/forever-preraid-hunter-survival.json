@@ -5,7 +5,7 @@
  "spec": "survival",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-07",
+ "updated": "2026-12-13",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -48,11 +48,11 @@
    "items": [
     {
      "name": "Darkspear Epaulets",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted) 18g 96s 16c"
+     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
     },
     {
      "name": "Theramore Epaulets",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), 17g 26s 1c"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
     },
     {
      "name": "Death's Clutch",
@@ -95,7 +95,7 @@
     },
     {
      "name": "Beastmaster's Bindings",
-     "source": "Quest Vendor: 25g"
+     "source": "Quest Vendor"
     },
     {
      "name": "Slashclaw Bracers",
@@ -125,7 +125,7 @@
     },
     {
      "name": "Defiler's Chain Girdle",
-     "source": "Rutherford Twing (Arathi Highlands), The Defilers (Honored), 7g 96s 84c"
+     "source": "Rutherford Twing (Arathi Highlands), The Defilers (Honored)"
     }
    ]
   },
@@ -168,7 +168,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), 75g 55s 55c Frostwolf Clan (Horde) (Exalted), 75g 55s 55c"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Amalgam's Band",
@@ -203,20 +203,12 @@
     {
      "name": "Heart of Wyrmthalak",
      "source": "Overlord Wyrmthalak (Blackrock Spire)"
-    },
-    {
-     "name": "Blackhand's Breadth",
-     "source": "Quest (Blackrock Spire)"
     }
    ]
   },
   {
    "slot": "Trinket 2",
    "items": [
-    {
-     "name": "Highborne Research Tablet",
-     "source": "Reward from the quest Your Final Reward"
-    },
     {
      "name": "Blackhand's Breadth",
      "source": "Quest (Blackrock Spire)"
@@ -237,23 +229,6 @@
     {
      "name": "Dal'Rend's Sacred Charge",
      "source": "Warchief Rend Blackhand (Blackrock Spire)"
-    }
-   ]
-  },
-  {
-   "slot": "Off-Hand",
-   "items": [
-    {
-     "name": "Distracting Dagger",
-     "source": "Prince Tortheldrin (Dire Maul)"
-    },
-    {
-     "name": "Alcor's Sunrazor",
-     "source": "Blackhand Assassin (Blackrock Spire)"
-    },
-    {
-     "name": "Bonescraper",
-     "source": "Baron Rivendare (Stratholme)"
     }
    ]
   },

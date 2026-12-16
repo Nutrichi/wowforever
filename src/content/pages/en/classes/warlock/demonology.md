@@ -3,7 +3,7 @@ title: "Demonology Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "The Demonology Warlock in WoW Forever: the level 60 build with Demonic Brand, Demonic Knowledge and Soul Link, the rotation, threat, demons, Life Tap, stats and races."
 short: "Demonology Warlock"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 faq:
   - q: "Can the Succubus tank in WoW Forever?"
@@ -63,7 +63,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 
 ### Raid build, 2/31/18
 
-2 points in Affliction, 31 in Demonology and 18 in Destruction. [Open the raid build in the talent calculator](/talents/warlock/?t=011-0305003201220301351-0050055003).
+2 points in Affliction, 31 in Demonology and 18 in Destruction. [Open the raid build in the talent calculator](/talents/warlock/?t=011-0305003201221201351-0050325003).
 
 | Talent | Points |
 |---|---|
@@ -76,17 +76,19 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Demonic Sacrifice** | 1/1 |
 | **Master Summoner** | 2/2 |
 | **Decimation** | 2/2 |
-| **Demonic Brand** | 3/3 |
+| **Fel Domination** | 1/1 |
+| **Demonic Brand** | 2/3 |
 | **Soul Link** | 1/1 |
 | **Demonic Knowledge** | 3/3 |
 | **Master Demonologist** | 5/5 |
 | **Demonic Pact** | 1/1 |
 | **Bane** | 5/5 |
-| **Aftermath** | 5/5 |
+| **Cataclysm** | 3/3 |
+| **Aftermath** | 2/5 |
 | **Ruin** | 5/5 |
 | **Agonizing Flames** | 3/3 |
 
-The Shadow build is the same idea for Shadow Bolt instead of fire spells (2/31/18). [Open it in the talent calculator](/talents/warlock/?t=011-0005003231220301351-0550005003).
+The Shadow build is the same idea for Shadow Bolt instead of fire spells (2/31/18). [Open it in the talent calculator](/talents/warlock/?t=011-0015003121221301351-0550005003).
 
 ### Leveling build, 41/10/0
 

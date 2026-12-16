@@ -27,3 +27,24 @@ Solo un giocatore dell'incursione ha bisogno di Quel'Serrar, da <a href="https:/
 ## Le ricompense
 
 <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=284042"><img class="wf-wh__icon" src="/wh/trade_archaeology_engravedscimitarpommel.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eluvi'tor</a> è una spada a una mano principale di livello oggetto 52. Il suo effetto dà 25 di Spirito e fa funzionare tutta la rigenerazione della salute in combattimento per 20 secondi, ogni 3 minuti. Poco dopo, un <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=282291"><img class="wf-wh__icon" src="/wh/spell_frost_wisp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shen'dorei Wisp</a> finisce nelle tue borse come mascotte. Si illumina di Ancient Wisdom in alcuni punti di Azeroth, quindi la storia forse continua. Le prime sei parti sono nel [nostro articolo precedente](/it/news/the-dawn-waker-secret-is-not-solved-yet/).
+
+## Dove reagisce il fuoco fatuo
+
+I giocatori stanno mappando i punti in cui lo Shen'dorei Wisp ottiene Ancient Wisdom. A cosa reagisca, non è ancora noto. Anche i PNG della catena hanno nuove battute quando hai Eluvi'tor.
+
+| Zona | Punti |
+|---|---|
+| **Ashenvale** | Zoram Strand (12.4, 31.8), Ruins of Stardust, Shrine of Aessina, Satyrnaar, Bough Shadow, Night Run, The Howling Vale, Bathran's Haunt, Demon Fall Canyon, Ruins of Ordil'Aran |
+| **Azshara** | Ruins of Eldarath, Temple of Arkkoran |
+| **Darkshore** | Ameth'Aran, Bashal'Aran, Grove of the Ancients, Ruins of Mathystra, Tower of Althalaxx |
+| **Desolace** | Ethel Rethor (41.6, 32.0), Sargeron (72.3, 21.6), Tethris Aran (53.8, 12.8), Valley of Bones |
+| **Eastern Plaguelands** | Kris Goldenlight (46.4, 16.1) |
+| **Felwood** | Jaedenar, Ruins of Constellas, Irontree Woods, Jadefire Run, Jadefire Glen, Morlos'Aran |
+| **Feralas** | Feathermoon Stronghold, Sardor Isle, Dire Maul graveyard (53.8, 48.2), Ruins of Isildien, Twin Colossals, Dream Bough (51.6, 45.7) |
+| **Hyjal** | 32.9, 76.4; 35.9, 76.1; Deadwood Den (30.6, 60.4) |
+| **Teldrassil** | The Oracle Glade, Ban'ethil Barrow Den |
+| **The Hinterlands** | Quel'Danil Lodge |
+| **Winterspring** | Lake Kel'Theril, Barrow Deeps |
+| **Zephras Isle** | Shadowgale Forest |
+
+Il fuoco fatuo si illumina anche quando passi dal tunnel di Timbermaw Hold a Moonglade, tra Feralas e Desolace, e da Teldrassil a Darnassus. A Seradane, in The Hinterlands, non fa nulla.

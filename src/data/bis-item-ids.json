@@ -31374,7 +31374,7 @@
     },
     "Beastmaster's Bindings": {
       "kind": "item",
-      "id": 22011,
+      "id": 226885,
       "icon": "inv_bracer_17",
       "quality": 3
     },
@@ -32334,8 +32334,8 @@
     },
     "Totem of the Storm": {
       "kind": "item",
-      "id": 23199,
-      "icon": "inv_relics_totemofrage",
+      "id": 272432,
+      "icon": "spell_shaman_stormtotem",
       "quality": 3
     },
     "Totem of Thunder": {
@@ -36464,6 +36464,78 @@
       "kind": "item",
       "id": 278455,
       "icon": "inv_boots_cloth_05",
+      "quality": 4
+    },
+    "Thaloruun, Crown of the Wild King": {
+      "kind": "item",
+      "id": 278488,
+      "icon": "inv_helm_armor_wildkingc60_d_01",
+      "quality": 4
+    },
+    "Helm of Glory": {
+      "kind": "item",
+      "id": 280904,
+      "icon": "inv_helm_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Shoulders of Glory": {
+      "kind": "item",
+      "id": 280903,
+      "icon": "inv_shoulder_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Eskhandar's Pelt": {
+      "kind": "item",
+      "id": 18204,
+      "icon": "inv_misc_cape_07",
+      "quality": 4
+    },
+    "Cloak of the Unerring": {
+      "kind": "item",
+      "id": 278412,
+      "icon": "inv_cape_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Warplate of Burden": {
+      "kind": "item",
+      "id": 278452,
+      "icon": "inv_chest_plate12",
+      "quality": 4
+    },
+    "Nightwarden Bindings": {
+      "kind": "item",
+      "id": 278977,
+      "icon": "inv_bracer_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Bearclaw Bracers": {
+      "kind": "item",
+      "id": 278322,
+      "icon": "inv_bracer_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Bracers of Royal Authority": {
+      "kind": "item",
+      "id": 278549,
+      "icon": "inv_bracer_14",
+      "quality": 4
+    },
+    "Great-Horn Gauntlets": {
+      "kind": "item",
+      "id": 278537,
+      "icon": "inv_gauntlets_31",
+      "quality": 4
+    },
+    "Moonsplitter Cord": {
+      "kind": "item",
+      "id": 278308,
+      "icon": "inv_belt_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Mortal King Legguards": {
+      "kind": "item",
+      "id": 278486,
+      "icon": "inv_pants_plate_05",
       "quality": 4
     }
   }

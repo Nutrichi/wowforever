@@ -5,7 +5,7 @@
  "spec": "enhancement",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-08",
+ "updated": "2026-12-12",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -247,10 +247,6 @@
   {
    "slot": "Totem",
    "items": [
-    {
-     "name": "Totem of the Storm",
-     "source": "World drop"
-    },
     {
      "name": "Totem of the Storm",
      "source": "World drop"
