@@ -3,7 +3,7 @@ title: "Arms Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Arms Warrior: build voor level 60, Rend, Overpower en Rage"
 description: "De Arms Warrior in WoW Forever: de build voor level 60 met Bloodthrill, Improved Slam en Sweeping Strikes, de rotatie, Rend en Overpower, Rage, stats en races."
 short: "Arms Warrior"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -29,16 +29,12 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
 ---
-> **Live sinds 15 december** (16 december in Europa): Spearing Strike geeft 15 Rage in plaats van het te kosten, heeft een cooldown van 15 seconden (was 20) en doet zijn extra schade ook tegen doelen met een fysiek absorbschild, en Mortal Strike doet 150% wapenschade (was 100%). De tabellen hieronder kunnen voorlopig nog de oude waarden tonen, meer in [ons bericht](/nl/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/blizzard-raises-class-damage-and-monster-health/).
-
 De Arms Warrior in WoW Forever zwaait met één groot, traag wapen. Rend blijft bloeden, Overpower licht keer op keer op, en elke slag haalt een zichtbaar stuk van de vijand af. Veel talenten leunen naar PvP, wat Arms de vanzelfsprekende keuze maakt voor battlegrounds. Deze gids behandelt de build voor level 60, de rotatie, Rend en Overpower, Rage, stats, wapens en races.
 
 | | |
 |---|---|
 | Rol | Melee-schade met een tweehandig wapen |
-| Build op level 60 | 32/17/2 |
+| Build op level 60 | 32/18/1 |
 | Belangrijkste talenten | Improved Rend, Improved Overpower, Bloodthrill, Improved Slam, Impale, Two-Handed Weapon Specialization |
 | Sterk in | Grote klappen, sterke cleave met Sweeping Strikes |
 | Zwak in | Traag spel, aanvallen die beter passen bij PvP |
@@ -50,7 +46,7 @@ De Arms Warrior in WoW Forever zwaait met één groot, traag wapen. Rend blijft 
 - **Bloodthrill is nieuw.** Main hand-aanvallen op een doelwit met jouw Rend hebben 20% kans om Overpower bruikbaar te maken, bij 2/2.
 - **Improved Rend** geeft Rend 35% meer bloedschade bij 3/3.
 - **Improved Slam doet veel meer.** Kortere cast en global cooldown, geen onderbroken slag en 5 seconden kortere cooldown.
-- **Spearing Strike is nieuw.** 75% wapenschade, en 75% extra tegen Giants, Dragonkin en doelwitten op een mount, die het van hun mount haalt.
+- **Spearing Strike is nieuw.** 75% wapenschade, en 75% extra tegen Giants, Dragonkin, doelwitten op een mount, die het van hun mount haalt, en doelwitten met een Physical absorb shield. Het geeft 15 Rage en heeft 15 seconden cooldown.
 - **Impale** geeft je aanvallen nu 20% meer bonus op critical strike-schade bij 2/2.
 - **Weaponmaster is nieuw.** Een bonus per wapentype: critical strike chance met bijlen en polearms, armorpenetratie met maces en staven, extra aanvallen met zwaarden.
 
@@ -66,9 +62,9 @@ De Arms Warrior in WoW Forever zwaait met één groot, traag wapen. Rend blijft 
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-### Raidbuild, 32/17/2
+### Raidbuild, 32/18/1
 
-32 punten in Arms, 17 in Fury en 2 in Protection. [Open de raidbuild in de talentcalculator](/nl/talents/warrior/?t=30303213132215201-05500005002-2).
+32 punten in Arms, 18 in Fury en 1 in Protection. [Open de raidbuild in de talentcalculator](/nl/talents/warrior/?t=30303213132215201-05050005012-1).
 
 | Talent | Punten |
 |---|---|
@@ -87,14 +83,17 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Improved Slam** | 2/2 |
 | **Mortal Strike** | 1/1 |
 | **Cruelty** | 5/5 |
-| **Lingering Rage** | 5/5 |
+| **Unbridled Wrath** | 5/5 |
 | **Enrage** | 5/5 |
+| **Reckless Swings** | 1/1 |
 | **Improved Execute** | 2/2 |
-| **Improved Bloodrage** | 2/2 |
+| **Improved Bloodrage** | 1/2 |
+
+Twee punten zijn vrij te kiezen. Lingering Rage in plaats van Unbridled Wrath geeft meer schade buiten de baasgevechten; op één baas is Unbridled Wrath maar ongeveer 0,3% beter. Een tweede punt in Improved Bloodrage in plaats van Reckless Swings is eenvoudiger als Arms nieuw voor je is.
 
 ### Levelbuild, 35/16/0
 
-De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open hem in de talentcalculator](/nl/talents/warrior/?t=05323213032215201-05500105). De [levelbuild voor de Warrior](/nl/leveling/warrior/) geeft het talent voor elk level.
+De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open hem in de talentcalculator](/nl/talents/warrior/?t=04323213132215201-05500105). De [levelbuild voor de Warrior](/nl/leveling/warrior/) geeft het talent voor elk level.
 
 ### PvP-build, 35/16/0
 
@@ -110,21 +109,25 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | **Improved Slam** | Maakt van Slam een bijna instant filler die je slag niet reset |
 | **Impale** | 20% meer bonus op critical strike-schade voor je aanvallen |
 | **Two-Handed Weapon Specialization** | 6% meer schade met tweehandige wapens bij 3/3 |
-| **Mortal Strike** | Een van je sterkste aanvallen in elke situatie |
+| **Mortal Strike** | 150% wapenschade, een van je sterkste aanvallen in elke situatie |
 | **Weaponmaster** | Een bonus per wapentype |
 
 ## Rotatie
 
 Vanaf de tuning van 15 december (16 december in Europa) geeft Spearing Strike 15 Rage in plaats van Rage te kosten, en raakt Mortal Strike voor 150% wapenschade. Deze volgorde houdt daar al rekening mee.
 
-1. Houd Rend op het doelwit.
-2. Spearing Strike, zolang je minder dan 85 Rage hebt.
-3. Mortal Strike.
-4. Overpower telkens het oplicht.
-5. Slam.
-6. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
-7. Heroic Strike boven 50 Rage, maar niet in de Execute-fase onder 20%.
-8. Thunder Clap en Demoralizing Shout, als je de enige Warrior bent.
+1. Battle Shout voor het gevecht.
+2. Reckless Swings 0,75 seconden voor je aanvalt, zoals bij de pull of nadat je uit een mechaniek bent gelopen.
+3. Houd Rend op het doelwit.
+4. Spearing Strike, zolang je minder dan 85 Rage hebt.
+5. Mortal Strike.
+6. Overpower telkens het oplicht.
+7. Execute onder 20%.
+8. Slam.
+9. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
+10. Heroic Strike boven 50 Rage, maar niet in de Execute-fase onder 20%.
+11. Reckless Swings.
+12. Thunder Clap en Demoralizing Shout, als je de enige Warrior bent.
 
 Tegen meerdere vijanden spaar je Rage op voor Sweeping Strikes, en dan volgen Sweeping Strikes, Mortal Strike, Overpower en Whirlwind. Cleave alleen boven 50 Rage, zolang Sweeping Strikes nog meer dan 5 seconden weg is. Houd Battle Shout op.
 
@@ -132,7 +135,7 @@ Tegen meerdere vijanden spaar je Rage op voor Sweeping Strikes, en dan volgen Sw
 
 - **Retaliation** en **Shield Wall** als jij het doelwit bent.
 - **Berserker Rage** om Fear- en Incapacitate-effecten te negeren.
-- **Recklessness** is de sterkste schade-cooldown in het spel.
+- **Recklessness** is de sterkste schade-cooldown in het spel. Gebruik hem als twee dingen samenvallen: een trinketproc met Sweeping Strikes, of de Execute-fase terwijl de baas extra schade krijgt.
 - **Bloodrage** vrij gebruiken, voor extra Rage.
 
 ## Beweging

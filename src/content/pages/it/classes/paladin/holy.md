@@ -3,7 +3,7 @@ title: "Holy Paladin in WoW Forever: la guida"
 metaTitle: "WoW Forever Holy Paladin: build da guaritore, magie e mana"
 description: "L'Holy Paladin in WoW Forever: la build da guaritore di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze."
 short: "Holy Paladin"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "L'Holy Paladin ha una cura di gruppo?"
     a: "Sì, ma un solo incantesimo: Light's Vigil. Il tuo prossimo Holy Shock sul bersaglio cura tutto il suo gruppo. È costoso, quindi tienilo per quando il gruppo ne ha davvero bisogno."
   - q: "Cosa fa Infusion of Light?"
-    a: "Un Holy Shock o un Flash of Light critico rende il tuo prossimo Holy Light più veloce di 1 secondo entro 15 secondi. Usa subito quell'Holy Light."
+    a: "Un Holy Shock o un Flash of Light critico rende ogni Holy Light più veloce di 1 secondo per 15 secondi. Lancia i tuoi Holy Light in quel tempo."
   - q: "Quale sigillo usa un Holy Paladin?"
     a: "Di solito Seal of Wisdom, per Judgement of Wisdom sul boss, che restituisce mana al gruppo. Seal of Light è un'opzione negli scontri con tanti piccoli danni ad area."
   - q: "Di quali stats ha bisogno un Holy Paladin?"
@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Attivo dal 15 dicembre** (il 16 dicembre in Europa): Holy Shock cura il doppio prima del potere magico, Oath of Light dà di più e non costa mana, Infusion of Light dura tutti i 15 secondi senza cariche, Illumination restituisce il 70% (prima il 50%) e Light's Vigil costa il 20% in meno. Le tabelle qui sotto possono mostrare ancora i vecchi valori per ora, di più nel [nostro articolo](/it/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Aggiornamento del 7 dicembre:** dal 7 dicembre Holy Shock cura il 20% in più prima dei modificatori, e Oath of Light dà circa il 50% in più. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 L'Holy Paladin di WoW Forever è il guaritore più semplice del gioco. Lanci cure con tempo di lancio, curi per numeri grandi e vivi di critici, che ti restituiscono mana grazie a Illumination. Niente cure nel tempo, niente scudi: curi ciò che è ferito. Questa guida copre la build di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze.
 
 | | |
@@ -102,10 +98,10 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **Spiritual Focus** | Il 70% di probabilità di non perdere tempo di lancio quando subisci danni, per Flash of Light, Holy Light e Light's Vigil |
 | **Reverence** | Il 30% della tua rigenerazione di mana continua mentre lanci |
 | **Purifying Power** | Cleanse e Purify costano il 20% in meno, Exorcism e Holy Wrath tornano il 33% prima |
-| **Infusion of Light** | Un Holy Shock o Flash of Light critico rende il prossimo Holy Light più veloce di 1 secondo |
-| **Illumination** | Una cura critica restituisce mana pari al 50% del costo base dell'incantesimo |
+| **Infusion of Light** | Un Holy Shock o Flash of Light critico rende ogni Holy Light più veloce di 1 secondo per 15 secondi |
+| **Illumination** | Una cura critica restituisce mana pari al 70% del costo base dell'incantesimo |
 | **Divine Favor** | Il tuo prossimo Flash of Light, Holy Light o Holy Shock è critico |
-| **Divine Precision** | Il 18% di probabilità di colpire in più con gli incantesimi Sacri, perché Judgement e Holy Shock vadano a segno |
+| **Divine Precision** | L'8% di probabilità di colpire in più con gli incantesimi Sacri, perché Judgement e Holy Shock vadano a segno |
 | **Holy Shock** | Una scarica istantanea di danni Sacri su un nemico, o una cura istantanea su un alleato |
 | **Holy Power** | Il 15% di critico in più per Holy Shock e Holy Strike, il 5% per tutti gli altri incantesimi |
 | **Light's Vigil** | Il tuo prossimo Holy Shock sul bersaglio non ha tempo di recupero e cura tutto il suo gruppo |

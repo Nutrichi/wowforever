@@ -106,8 +106,6 @@ Der Wrack-PvP-Build geht für Wrack tiefer in Affliction (31/7/13). [Im Talentre
 
 ## Rotation
 
-> **Update vom 10. November:** Ein Hotfix hat Wrack und Soul Siphon geändert, und die Rotation unten folgt ihm, mehr in [unserem Beitrag](/de/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
-
 **Ein Gegner**
 1. Schick deinen Dämon los.
 2. Pull mit <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>. Die ersten Ticks sind schwach, das gibt deinem Dämon Zeit, Bedrohung aufzubauen.

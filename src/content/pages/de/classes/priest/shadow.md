@@ -31,8 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Update vom 7. Dezember:** Seit dem 7. Dezember gibt Shadow Weaving 3% Schattenschaden pro Stapel, und Improved Mind Flay erhöht jeden weiteren Tick um 18/25%. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Der Shadow Priest in WoW Forever macht Schattenschaden mit zwei Zaubern, die Schaden über Zeit verursachen, Mind Blast und Mind Flay, und heilt gleichzeitig die Gruppe mit Vampiric Embrace. Mana ist selten ein Problem. Mobilität schon: Der Priest hat dafür kaum Mittel. Dieser Guide behandelt den Build, die Rotation, Shadowform, Mana, Werte und Ausrüstung.
 
 | | |

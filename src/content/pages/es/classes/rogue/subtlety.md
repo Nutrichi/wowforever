@@ -27,10 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Actualización del 7 de diciembre:** desde el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%). Hemorrhage hace un 145% del daño del arma, un 210% con daga, y aumenta Rupture y Garrote un 40%. Boot Knife abarata 10 de Energy el siguiente remate, y el límite de Death Mark sube un 50%. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
-
 El Subtlety Rogue de WoW Forever tiene dos builds de PvE de verdad. Una reparte enormes Ambush críticos, y Ghostly Strike te deja usar Ambush en combate. La otra se basa en sangrados, con Hemorrhage y un Rupture más fuerte. Las dos terminan en Death Mark, un remate que guarda tu daño y lo suelta más tarde. Los venenos ahora hacen críticos y escalan con el poder de ataque. Esta guía cubre las builds para el nivel 60, las rotaciones, la energía, los venenos, la supervivencia, los stats y las razas.
 
 | | |

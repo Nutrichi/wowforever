@@ -29,8 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
-> **Actualización del 6 de diciembre:** desde los hotfixes del 4 de diciembre, Arcane Shot hace un 30% menos de daño, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia, Lone Wolf da un 15%, Volley tiene un tiempo de reutilización de 30 segundos, Summon Hawk hace un 25% menos y Strider Kick comparte su tiempo de reutilización con Aimed Shot y Multi-Shot. Esta guía sigue los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 El Survival Hunter de WoW Forever lucha a distancia y cuerpo a cuerpo. Intercalas Raptor Strike, Mongoose Bite y el nuevo Strider Kick entre tus disparos, o te quedas cuerpo a cuerpo todo el combate. Los nuevos talentos refuerzan mucho los ataques cuerpo a cuerpo y las trampas, y Lone Wolf suma daño sin mascota. Esta guía cubre la build de nivel 60, la rotación, el melee weaving, el maná, los stats y las razas.
 
 | | |

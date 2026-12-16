@@ -3,7 +3,7 @@ title: "Alcaz Prison"
 metaTitle: "Gids voor Alcaz Prison in WoW Forever: ingang, trash, bazen"
 description: "Hoe je Alcaz Prison op Alcaz Island in WoW Forever bereikt, op welke trash je let, de vijf bazen en waarom je The Questioner laat leven voor het speeltje."
 short: "Gids"
-updated: 2026-11-22
+updated: 2026-12-16
 lang: nl
 manual: true
 sources:
@@ -48,6 +48,8 @@ Van de gevangenis op Alcaz Island werd lang gezegd dat ze belangrijke gevangenen
 
 Vijf bazen. Dood The Questioner niet voor de rest van de dungeon leeg is, zie hieronder.
 
+De route: vanaf de ingang rechtdoor voor Tidemistress Ca'zass, links voor Overseer Wrex. Zijn Overseer's Keyring opent de rechterkant: The Questioner achter de deur rechts, en de trap af door de Maximum Security-deur naar Katerina the Cleaner en Zarla Ober.
+
 ### 1. Tidemistress Ca'zass
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=255997">Tidemistress Ca'zass</a> vecht met twee Strashaz Enchantresses: dood die eerst of hou ze buiten met crowd control. Haar Frostbolt Volley raakt de hele groep, Frost Nova zet spelers vast en ze legt Blizzard op zichzelf. Trek haar uit de Blizzard, en een Paladin of Priest haalt de Frost Nova weg bij wie vastzit. Haar hoofd is voor A Bit of Wet Work en A Little Payback.
@@ -70,4 +72,4 @@ Vijf bazen. Dood The Questioner niet voor de rest van de dungeon leeg is, zie hi
 
 ## Het geheime vermommingsspeeltje
 
-Hier begint een verborgen reeks die eindigt met de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279471"><img class="wf-wh__icon" src="/wh/achievement_boss_edwinvancleef.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Alcaz Operative Insignia</a>, een speeltje dat je 10 minuten vermomt als Defias-agent. Maak de dungeon leeg zonder The Questioner te doden, neem <a href="https://www.wowhead.com/forever/quest=96335">The Man in the Iron Chains</a> aan het eind, en volg dan het spoor naar Moonbrook in Westfall en verder naar Stormwind (Alliance) of Booty Bay (Horde) voor een <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=279450"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fractured Insignia</a>. Zes daarvan maken het speeltje. De stappen staan in [de post over het speeltje](/nl/news/alcaz-prison-hides-a-defias-disguise-toy/).
+Hier begint een verborgen reeks die eindigt met de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279471"><img class="wf-wh__icon" src="/wh/achievement_boss_edwinvancleef.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Alcaz Operative Insignia</a>, een speeltje dat je 10 minuten vermomt als Defias-agent. Maak de dungeon leeg zonder The Questioner te doden, neem <a href="https://www.wowhead.com/forever/quest=96335">The Man in the Iron Chains</a> aan het eind, en volg dan het spoor naar Moonbrook in Westfall en verder naar Stormwind (Alliance) of Booty Bay (Horde) voor een <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=279450"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fractured Insignia</a>. Zes daarvan maken het speeltje. De stappen staan in [de post over het speeltje](/nl/news/alcaz-prison-hides-a-defias-disguise-toy/). Elk personage krijgt maar één Fractured Insignia, dus zes betekent alts, vrienden of het Auction House, zie [onze post](/nl/news/the-alcaz-toy-needs-six-characters-or-gold/).

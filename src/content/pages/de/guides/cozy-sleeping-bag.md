@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: die ganze Questreihe in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: Orte, Koordinaten und Belohnungen"
 description: "Jeder Schritt der Cozy-Sleeping-Bag-Reihe in WoW Forever, mit den Koordinaten, dem getrennten Start für Allianz und Horde, den Quests der Reihe nach und dem, was der Weg einbringt."
 short: "Cozy Sleeping Bag"
-updated: 2026-11-12
+updated: 2026-12-16
 lang: de
 manual: true
 faq:
@@ -23,15 +23,13 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
 ---
-> **Update 18. November:** Seit den Hotfixes vom 17. November funktioniert der Schlafsack nicht mehr auf einem Reittier, lässt sich nur an bestimmten Stellen ablegen, wie Jägerfallen, und gibt eine Resting-Aura, solange du in seinem Bereich bist.
-
 Die [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) ist ein Gegenstand, mit dem du dich überall hinlegen und beim Rasten Bonuserfahrung mitnehmen kannst. Sie tauchte in Season of Discovery auf und ist in WoW Forever zurück, am Ende einer Questreihe, die durch das halbe Azeroth führt. Spieler fanden sie auf der Beta; Blizzard hat sie nicht angekündigt.
 
 Für den Start braucht es Stufe 14.
 
 ## Was der Schlafsack macht
 
-Roll ihn aus und leg dich hinein. Jede Minute Rast gibt 1 Prozent Bonuserfahrung, bis zu 3 Prozent. Der Buff hält zwei Stunden, der Gegenstand geht eine Stunde auf Abklingzeit. Solange du im Sack liegst, zählst du zudem als ausgeruht. Wie er mit Erholungs-EP, Essen und Lagern zusammenwirkt, steht im [Erfahrungsguide](/de/guides/experience/).
+Roll ihn aus und leg dich hinein. Das geht nur an bestimmten Stellen, wie bei einer Jägerfalle, und nicht auf einem Reittier. Jede Minute Rast gibt 1 Prozent Bonuserfahrung, bis zu 3 Prozent. Der Buff hält zwei Stunden, der Gegenstand geht eine Stunde auf Abklingzeit. Solange du im Sack liegst, zählst du zudem als ausgeruht. Wie er mit Erholungs-EP, Essen und Lagern zusammenwirkt, steht im [Erfahrungsguide](/de/guides/experience/).
 
 **Kein eigener Schlafsack?** Du kannst dich auch in den Schlafsack eines anderen Spielers legen, solange ihr in derselben Gruppe seid. Du bekommst denselben Buff ohne die Questreihe. Siehst du jemanden im Schlafsack liegen, frag nach einer Einladung. [Mehr in unserem Beitrag](/de/news/no-sleeping-bag-use-one-from-your-party/).
 

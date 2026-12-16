@@ -151,10 +151,6 @@ Pour le Jubling, achetez deux <a class="wf-wh wf-q1" href="https://www.wowhead.c
 
 ## Decks Darkmoon et bijoux
 
-> **Mise à jour du 9 décembre :** les decks fonctionnent à partir du 9 décembre, environ deux heures avant l'ouverture des raids, dit Blizzard. Soit vers 13 h PST, 22 h heure belge, plus dans [notre article](/fr/news/darkmoon-decks-open-two-hours-before-the-raids/).
-
-> **Mise à jour du 6 décembre :** les decks ne peuvent pas encore être complétés. Les cartes tombent, mais la quête pour un deck complet ne démarre pas. C'est voulu, dit un maître de jeu de Blizzard ; on ne sait pas quand les decks arriveront, plus de détails dans [notre article](/fr/news/darkmoon-decks-are-not-available-yet/).
-
 Les cartes Darkmoon tombent sur les ennemis de niveau 45 à 60 partout en Azeroth. Un deck demande l'As et les cartes 2 à 8. Les cartes numérotées tombent sur les humanoïdes et les morts-vivants, l'As sur quelques ennemis précis. Cartes et decks s'échangent, pas le bijou. Remettez le deck à <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 
 | Deck | L'As tombe sur | Bijou |

@@ -27,10 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
 ---
-> **Update 7 december:** sinds 7 december krijgen Rogues meer schade (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture en Garrote +18%). Hemorrhage doet 145% wapenschade, 210% met een dagger, en verhoogt Rupture en Garrote met 40%. Boot Knife maakt de volgende finisher 10 Energy goedkoper, en het plafond van Death Mark gaat 50% omhoog. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
-
 De Subtlety Rogue in WoW Forever heeft twee echte PvE-builds. De ene deelt enorme kritieke Ambushes uit, en Ghostly Strike laat je Ambush in gevecht gebruiken. De andere bouwt op bleeds, met Hemorrhage en een sterkere Rupture. Beide eindigen in Death Mark, een finishing move die je schade opslaat en later loslaat. Poisons landen nu critical strikes en schalen met attack power. Deze gids behandelt de builds voor level 60, de rotaties, Energy, poisons, overleven, stats en races.
 
 | | |

@@ -8,7 +8,7 @@ lang: "it"
 manual: true
 faq:
   - q: "Quante cavalcature ci sono in WoW Forever?"
-    a: "I file di gioco contengono 133 cavalcature: 41 nuove e 92 da Classic."
+    a: "I file di gioco contengono 135 cavalcature: 43 nuove e 92 da Classic."
   - q: "Le cavalcature valgono per tutto l'account in WoW Forever?"
     a: "Le descrizioni segnano le cavalcature come valide per tutto l'account, e l'oggetto insegna la cavalcatura invece di evocarla dalle borse."
   - q: "Quali cavalcature sono nuove in WoW Forever?"
@@ -18,11 +18,11 @@ sources:
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
 ---
 
-World of Warcraft: Forever ha 133 cavalcature nei suoi file: 41 nuove e 92 da Classic. Questa guida le elenca tutte con la loro provenienza, e ogni cavalcatura ha una pagina propria con l'oggetto, la fonte e i requisiti.
+World of Warcraft: Forever ha 135 cavalcature nei suoi file: 43 nuove e 92 da Classic. Questa guida le elenca tutte con la loro provenienza, e ogni cavalcatura ha una pagina propria con l'oggetto, la fonte e i requisiti.
 
 In WoW Forever l'oggetto insegna la cavalcatura: diventa un incantesimo, non occupa più spazio nelle borse e vale per ogni personaggio dell'account, secondo le descrizioni. La maggior parte delle cavalcature richiede ancora l'abilità di monta della propria razza, come Ram Riding o la nuova Galestrider Riding degli Skyborne. La prima cavalcatura è gratis: dal livello 40 una missione della tua razza, come Your First Horse, te ne fa scegliere una. Costi, istruttori e la cavalcatura gratis per razza sono nella [guida all’equitazione](/it/guides/riding/).
 
-L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Per 49 cavalcature i file contengono la cavalcatura, ma non si sa ancora da dove venga; hanno una sezione propria e verranno aggiornate appena cambierà.
+L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Per 51 cavalcature i file contengono la cavalcatura, ma non si sa ancora da dove venga; hanno una sezione propria e verranno aggiornate appena cambierà.
 
 ## Nuove in WoW Forever
 
@@ -141,7 +141,9 @@ L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Pe
 | [Dark Skeletal Horse](/it/guides/mounts/dark-skeletal-horse/ "wh:item=265839:q4:ability_mount_undeadhorse") | Non ancora noto |  |
 | [Frost Ram](/it/guides/mounts/frost-ram/ "wh:item=13329:q4:ability_mount_mountainram") | Non ancora noto |  |
 | [Frostsaber](/it/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Non ancora noto |  |
+| [Golden Rooster](/it/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Non ancora noto |  |
 | [Golden Sabercat](/it/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Non ancora noto |  |
+| [Golden Sea Turtle](/it/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Non ancora noto |  |
 | [Gray Druid Moose](/it/guides/mounts/gray-druid-moose/) | Non ancora noto |  |
 | [Gray Wolf](/it/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Non ancora noto |  |
 | [Green Devilsaur](/it/guides/mounts/green-devilsaur/) | Non ancora noto |  |

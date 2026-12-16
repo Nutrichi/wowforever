@@ -23,8 +23,6 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
 ---
-> **Aggiornamento del 7 dicembre:** dal 7 dicembre Righteous Fury aggiunge l'80% di minaccia, Seal of Fury, Judgement of Fury e Holy Shield fanno circa il 18% di danni in meno, Seal of Fury trasforma il 100% dei suoi danni in assorbimento e Improved Righteous Fury riduce i danni subiti del 4/8/12%. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Il Protection Paladin di WoW Forever è il tank con scudo, barra del mana e danni Sacri. Per anni alla specializzazione è mancata una cosa per essere benvenuta nei raid: una provocazione. Forever la risolve con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, e gli alberi dei talenti aggiungono riduzione dei danni e aiuto con il mana. Questa guida tratta i cambiamenti, sei build per il livello 60, la rotazione, i cooldown, i sigilli, le statistiche e le razze.
 
 | | |

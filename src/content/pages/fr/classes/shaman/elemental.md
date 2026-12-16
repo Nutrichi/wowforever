@@ -31,10 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Mise à jour du 7 décembre :** depuis le 7 décembre Call of Thunder réduit aussi de moitié le coût en mana de Lightning Bolt et Chain Lightning, et Lightning Mastery a un temps de recharge de 2 minutes. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/shamans-lose-lava-burst-before-the-launch/).
-
 L'Elemental Shaman de WoW Forever combat à distance avec la foudre et le feu. La spé démarre lentement, mais une fois Call of Thunder et Lightning Overload dans votre build, les gros coups critiques et les Lightning Bolt en plus de Lightning Overload s'enchaînent vite. Vos totems vous ouvrent tous les groupes. Ce guide couvre le build niveau 60, les talents clés, la rotation, les totems, le mana, les stats et les races.
 
 | | |

@@ -27,10 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/combat/"
 ---
-> **Aggiornamento del 7 dicembre:** dal 7 dicembre i Rogue guadagnano danni (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture e Garrote +18%), e Aggression aumenta Eviscerate e Sinister Strike del 10/20/30%. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Aggiornamento del 4 novembre:** le build e i talenti qui sotto seguono i nuovi alberi delle note di sviluppo del 2 novembre, di più nel [nostro articolo](/it/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
-
 Il Combat Rogue di WoW Forever infligge danni enormi con gli attacchi automatici e ha un forte picco di danni con Blade Flurry e Adrenaline Rush. Forever riunisce tutte le vecchie specializzazioni d'arma in un solo talento, Hack and Slash, quindi ora va bene ogni tipo d'arma. I veleni possono fare critici e scalano con il potere d'attacco, e Combat è l'unica specializzazione del Rogue che colpisce più bersagli. Questa guida copre una build di livello 60, due di livello 60, la rotazione, l'energia, i veleni, le stats e le razze.
 
 | | |

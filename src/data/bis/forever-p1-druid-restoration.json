@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -21,8 +21,8 @@
      "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Feralheart Headdress",
-     "source": "Tier 0.5 quest chain"
+     "name": "Headdress of Enduring Faith",
+     "source": "Elder Minderel (Hyjal Summit)"
     }
    ]
   },
@@ -30,16 +30,16 @@
    "slot": "Neck",
    "items": [
     {
+     "name": "Umbrinoth's Heart",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    },
+    {
      "name": "Animated Chain Necklace",
      "source": "Ramstein the Gorger (Stratholme Undead)"
     },
     {
      "name": "Heart of the Fiend",
      "source": "Kirtonos the Herald (Scholomance)"
-    },
-    {
-     "name": "Jeweled Amulet of Cainwyn",
-     "source": "World drop"
     }
    ]
   },
@@ -55,8 +55,8 @@
      "source": "Anara Chillwind (Hyjal Summit)"
     },
     {
-     "name": "Sunken Spaulders",
-     "source": "Gharalis the Abyssal (Hyjal Summit)"
+     "name": "Spritewing Mantle",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
     }
    ]
   },
@@ -85,12 +85,12 @@
      "source": "The Wild King (Hyjal Summit)"
     },
     {
-     "name": "Embrace of the Wind Serpent",
-     "source": "Shade of Hakkar (The Temple of Atal'Hakkar)"
-    },
-    {
      "name": "Robe of Unseen Whispers",
      "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Echoesworn Brigandine",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
     }
    ]
   },
@@ -153,11 +153,11 @@
      "source": "Source not listed yet"
     },
     {
-     "name": "Chaps of Faded Reverie",
+     "name": "Lucid Slumber Leggings",
      "source": "Source not listed yet"
     },
     {
-     "name": "Lucid Slumber Leggings",
+     "name": "Chaps of Faded Reverie",
      "source": "Source not listed yet"
     }
    ]
@@ -167,15 +167,15 @@
    "items": [
     {
      "name": "Footpads of the Sisterhood",
+     "source": "Council of Thorns (Hyjal Summit)"
+    },
+    {
+     "name": "Footwraps of Serenity",
+     "source": "Council of Thorns (Hyjal Summit)"
+    },
+    {
+     "name": "Sayaadstep Sandals",
      "source": "Source not listed yet"
-    },
-    {
-     "name": "Feralheart Sandals",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Blackthorne Boots",
-     "source": "Elder Minderel (Hyjal Summit)"
     }
    ]
   },
@@ -252,15 +252,15 @@
    "items": [
     {
      "name": "Fang of the Forlorn",
-     "source": "Source not listed yet"
-    },
-    {
-     "name": "Premier Grand Marshal's Warhammer",
-     "source": "Rank 14 PvP Vendor"
+     "source": "Elder Minderel (Hyjal Summit)"
     },
     {
      "name": "Matron's Call",
      "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Premier Grand Marshal's Warhammer",
+     "source": "Rank 14 PvP Vendor"
     }
    ]
   },
@@ -289,12 +289,12 @@
      "source": "Legendary Questline (Hyjal Summit)"
     },
     {
-     "name": "Gallowsbough",
-     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
-    },
-    {
      "name": "Bough of the World Tree",
      "source": "Legendary Questline (Hyjal Summit)"
+    },
+    {
+     "name": "Twisted Bough of the World Tree",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
     }
    ]
   },

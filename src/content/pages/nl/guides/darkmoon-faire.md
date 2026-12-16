@@ -151,10 +151,6 @@ Voor de Jubling koop je twee <a class="wf-wh wf-q1" href="https://www.wowhead.co
 
 ## Darkmoon-decks en trinkets
 
-> **Update 9 december:** decks werken vanaf 9 december, zo'n twee uur voor de raids openen, zegt Blizzard. Dat is rond 13.00 uur PST, 22.00 uur Belgische tijd, meer in [onze post](/nl/news/darkmoon-decks-open-two-hours-before-the-raids/).
-
-> **Update 6 december:** decks kan je nog niet vervolledigen. De kaarten vallen, maar de quest voor een volledig deck start niet. Dat is de bedoeling, zegt een game master van Blizzard; wanneer de decks komen, is niet bekend, meer in [onze post](/nl/news/darkmoon-decks-are-not-available-yet/).
-
 Darkmoon-kaarten vallen bij vijanden van level 45 tot 60 overal in Azeroth. Een deck vraagt de Ace en de kaarten 2 tot 8. De genummerde kaarten vallen bij humanoids en undead, de Ace bij een paar vaste vijanden. Kaarten en decks zijn verhandelbaar, de trinket niet. Lever het deck in bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 
 | Deck | Ace valt bij | Trinket |

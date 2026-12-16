@@ -151,10 +151,6 @@ Para el Jubling, compra dos <a class="wf-wh wf-q1" href="https://www.wowhead.com
 
 ## Mazos Darkmoon y abalorios
 
-> **Actualización del 9 de diciembre:** los mazos funcionan desde el 9 de diciembre, unas dos horas antes de que abran las bandas, dice Blizzard. Es hacia las 13.00 PST, las 22.00 hora belga, más en [nuestra noticia](/es/news/darkmoon-decks-open-two-hours-before-the-raids/).
-
-> **Actualización del 6 de diciembre:** los mazos todavía no se pueden completar. Las cartas caen, pero la misión para un mazo completo no empieza. Es intencionado, dice un maestro de juego de Blizzard; cuándo llegarán los mazos no se sabe, más en [nuestro artículo](/es/news/darkmoon-decks-are-not-available-yet/).
-
 Las cartas Darkmoon caen de enemigos de nivel 45 a 60 por todo Azeroth. Un mazo pide el As y las cartas 2 a 8. Las cartas numeradas caen de humanoides y no-muertos, el As de unos pocos enemigos concretos. Cartas y mazos se pueden comerciar; el abalorio no. Entrega el mazo a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 
 | Mazo | El As cae de | Abalorio |

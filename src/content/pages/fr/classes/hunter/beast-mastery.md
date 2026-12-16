@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
 ---
-> **Mise à jour du 6 décembre :** depuis les correctifs du 4 décembre, Arcane Shot inflige environ 30 % de dégâts en moins, Hunter's Mark et Trueshot Aura donnent 90 de puissance d'attaque à distance, Lone Wolf donne 15 %, Volley a un temps de recharge de 30 secondes, Summon Hawk inflige environ 25 % de moins et Strider Kick partage son temps de recharge avec Aimed Shot et Multi-Shot. Ce guide suit les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Avec le Beast Mastery Hunter de WoW Forever, vos bêtes font une grande partie du travail. Votre familier retient le monstre pendant que vous tirez, Summon Hawk ajoute deux faucons au combat, et Bestial Wrath rend votre familier inarrêtable pendant 18 secondes. La spécialisation est donc excellente en solo et facile à apprendre, avec de la profondeur dans la gestion du familier. Ce guide couvre le build niveau 60, la rotation, les familiers, le mana, les stats et les races.
 
 | | |

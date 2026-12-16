@@ -3,7 +3,7 @@ title: "Alcaz Prison"
 metaTitle: "Guide d'Alcaz Prison pour WoW Forever : entrée, trash, boss"
 description: "Comment rejoindre Alcaz Prison sur Alcaz Island dans WoW Forever, les monstres à surveiller, ses cinq boss et pourquoi laisser The Questioner en vie pour le jouet."
 short: "Guide"
-updated: 2026-11-22
+updated: 2026-12-16
 lang: fr
 manual: true
 sources:
@@ -48,6 +48,8 @@ On a longtemps dit que la prison d'Alcaz Island retenait des prisonniers importa
 
 Cinq boss. Ne tuez pas The Questioner avant que le reste du donjon soit nettoyé, voir plus bas.
 
+Le parcours : tout droit depuis l’entrée pour Tidemistress Ca'zass, à gauche pour Overseer Wrex. Son Overseer's Keyring ouvre le côté droit : The Questioner derrière la porte de droite, puis l’escalier et la porte Maximum Security vers Katerina the Cleaner et Zarla Ober.
+
 ### 1. Tidemistress Ca'zass
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=255997">Tidemistress Ca'zass</a> se bat avec deux Strashaz Enchantresses : tuez-les d'abord ou gardez-les hors du combat avec un contrôle. Sa Frostbolt Volley touche tout le groupe, Frost Nova immobilise les joueurs et elle lance Blizzard sur elle-même. Sortez-la du Blizzard, et un paladin ou un prêtre retire la Frost Nova des joueurs bloqués. Sa tête sert pour A Bit of Wet Work et A Little Payback.
@@ -70,4 +72,4 @@ Cinq boss. Ne tuez pas The Questioner avant que le reste du donjon soit nettoyé
 
 ## Le jouet de déguisement secret
 
-Une chaîne cachée commence ici et se termine par le <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279471"><img class="wf-wh__icon" src="/wh/achievement_boss_edwinvancleef.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Alcaz Operative Insignia</a>, un jouet qui vous déguise en agent Defias pendant 10 minutes. Nettoyez le donjon sans tuer The Questioner, prenez <a href="https://www.wowhead.com/forever/quest=96335">The Man in the Iron Chains</a> à la fin, puis suivez la piste jusqu'à Moonbrook en Westfall et ensuite Stormwind (Alliance) ou Booty Bay (Horde) pour un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=279450"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fractured Insignia</a>. Il en faut six pour le jouet. Les étapes sont dans [l'article sur le jouet](/fr/news/alcaz-prison-hides-a-defias-disguise-toy/).
+Une chaîne cachée commence ici et se termine par le <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279471"><img class="wf-wh__icon" src="/wh/achievement_boss_edwinvancleef.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Alcaz Operative Insignia</a>, un jouet qui vous déguise en agent Defias pendant 10 minutes. Nettoyez le donjon sans tuer The Questioner, prenez <a href="https://www.wowhead.com/forever/quest=96335">The Man in the Iron Chains</a> à la fin, puis suivez la piste jusqu'à Moonbrook en Westfall et ensuite Stormwind (Alliance) ou Booty Bay (Horde) pour un <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=279450"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fractured Insignia</a>. Il en faut six pour le jouet. Les étapes sont dans [l'article sur le jouet](/fr/news/alcaz-prison-hides-a-defias-disguise-toy/). Chaque personnage n’obtient qu’un seul Fractured Insignia, donc six demandent des rerolls, des amis ou l’hôtel des ventes, voir [notre article](/fr/news/the-alcaz-toy-needs-six-characters-or-gold/).

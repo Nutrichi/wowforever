@@ -29,8 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
-> **Update vom 6. Dezember:** Seit den Hotfixes vom 4. Dezember macht Arcane Shot etwa 30% weniger Schaden, Hunter's Mark und Trueshot Aura geben 90 Distanzangriffskraft, Lone Wolf gibt 15%, Volley hat 30 Sekunden Abklingzeit, Summon Hawk macht etwa 25% weniger, und Strider Kick teilt seine Abklingzeit mit Aimed Shot und Multi-Shot. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Der Survival Hunter in WoW Forever kämpft auf Distanz und im Nahkampf. Du webst Raptor Strike, Mongoose Bite und den neuen Strider Kick zwischen deine Schüsse, oder du bleibst den ganzen Kampf im Nahkampf. Neue Talente machen Nahkampfangriffe und Fallen deutlich stärker, und Lone Wolf bringt Schaden ohne Begleiter. Dieser Guide behandelt den Build für Level 60, die Rotation, Melee Weaving, Mana, Werte und Völker.
 
 | | |

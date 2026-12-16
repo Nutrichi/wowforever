@@ -22,8 +22,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/leveling/"
 ---
-> **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/blizzard-raises-class-damage-and-monster-health/).
-
 The Warrior grows with every level. At the start you mostly press Heroic Strike and keep Rend ticking. More instant attacks follow as you level, and with the big talents from level 40 you really feel what the class can do. You choose between Arms, Fury and Protection, and all three level well. This guide covers the builds, the rotation, the key levels, the class quests and how stances and Rage work.
 
 | | |

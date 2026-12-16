@@ -8,7 +8,7 @@ lang: "fr"
 manual: true
 faq:
   - q: "Combien de montures compte WoW Forever ?"
-    a: "Les fichiers du jeu contiennent 133 montures : 41 nouvelles et 92 de Classic."
+    a: "Les fichiers du jeu contiennent 135 montures : 43 nouvelles et 92 de Classic."
   - q: "Les montures sont-elles liées au compte dans WoW Forever ?"
     a: "Les infobulles indiquent que les montures valent pour tout le compte, et l'objet apprend la monture au lieu de l'invoquer depuis vos sacs."
   - q: "Quelles montures sont nouvelles dans WoW Forever ?"
@@ -18,11 +18,11 @@ sources:
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
 ---
 
-World of Warcraft: Forever compte 133 montures dans ses fichiers : 41 nouvelles et 92 de Classic. Ce guide les liste toutes avec leur origine, et chaque monture a sa propre page avec l'objet, la source et ses prérequis.
+World of Warcraft: Forever compte 135 montures dans ses fichiers : 43 nouvelles et 92 de Classic. Ce guide les liste toutes avec leur origine, et chaque monture a sa propre page avec l'objet, la source et ses prérequis.
 
 Dans WoW Forever, l'objet apprend la monture : elle devient un sort, ne prend plus de place dans vos sacs et compte pour chaque personnage du compte, d'après les infobulles. La plupart des montures demandent toujours la compétence de monte de leur race, comme Ram Riding ou la nouvelle Galestrider Riding des Skyborne. Votre première monture est gratuite : dès le niveau 40, une quête de votre race, comme Your First Horse, vous en fait choisir une. Les coûts, les maîtres et la monture gratuite par race sont dans le [guide de l’équitation](/fr/guides/riding/).
 
-La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 49 montures, les fichiers contiennent la monture, mais on ne sait pas encore d'où elle vient ; elles ont leur propre section et seront mises à jour dès que cela change.
+La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 51 montures, les fichiers contiennent la monture, mais on ne sait pas encore d'où elle vient ; elles ont leur propre section et seront mises à jour dès que cela change.
 
 ## Nouvelles dans WoW Forever
 
@@ -141,7 +141,9 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 4
 | [Dark Skeletal Horse](/fr/guides/mounts/dark-skeletal-horse/ "wh:item=265839:q4:ability_mount_undeadhorse") | Pas encore connue |  |
 | [Frost Ram](/fr/guides/mounts/frost-ram/ "wh:item=13329:q4:ability_mount_mountainram") | Pas encore connue |  |
 | [Frostsaber](/fr/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Pas encore connue |  |
+| [Golden Rooster](/fr/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Pas encore connue |  |
 | [Golden Sabercat](/fr/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Pas encore connue |  |
+| [Golden Sea Turtle](/fr/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Pas encore connue |  |
 | [Gray Druid Moose](/fr/guides/mounts/gray-druid-moose/) | Pas encore connue |  |
 | [Gray Wolf](/fr/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Pas encore connue |  |
 | [Green Devilsaur](/fr/guides/mounts/green-devilsaur/) | Pas encore connue |  |

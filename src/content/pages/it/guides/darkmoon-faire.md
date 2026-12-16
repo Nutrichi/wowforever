@@ -151,10 +151,6 @@ Per il Jubling, compra due <a class="wf-wh wf-q1" href="https://www.wowhead.com/
 
 ## Mazzi Darkmoon e monili
 
-> **Aggiornamento del 9 dicembre:** i mazzi funzionano dal 9 dicembre, circa due ore prima che aprano le incursioni, dice Blizzard. Cioè verso le 13.00 PST, le 22.00 ora belga, di più nel [nostro articolo](/it/news/darkmoon-decks-open-two-hours-before-the-raids/).
-
-> **Aggiornamento del 6 dicembre:** i mazzi non si possono ancora completare. Le carte cadono, ma la missione per un mazzo completo non parte. È voluto, dice un game master di Blizzard; quando arriveranno i mazzi non si sa, di più nel [nostro articolo](/it/news/darkmoon-decks-are-not-available-yet/).
-
 Le carte Darkmoon cadono dai nemici di livello 45-60 in tutta Azeroth. Un mazzo richiede l'Asso e le carte dal 2 all'8. Le carte numerate cadono da umanoidi e non morti, l'Asso da pochi nemici precisi. Carte e mazzi si possono scambiare, il monile no. Consegna il mazzo a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 
 | Mazzo | L'Asso cade da | Monile |

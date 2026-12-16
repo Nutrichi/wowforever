@@ -150,10 +150,6 @@ For the Jubling, buy two <a class="wf-wh wf-q1" href="https://www.wowhead.com/fo
 
 ## Darkmoon decks and trinkets
 
-> **Update 9 December:** decks work from 9 December, about two hours before the raids open, says Blizzard. That is about 13.00 PST, 22.00 Belgian time, more in [our post](/news/darkmoon-decks-open-two-hours-before-the-raids/).
-
-> **Update 6 December:** decks cannot be completed yet. The cards drop, but the quest for a full deck does not start. That is intended, says a Blizzard game master; when the decks arrive is not known, more in [our post](/news/darkmoon-decks-are-not-available-yet/).
-
 Darkmoon cards drop from enemies of level 45 to 60 across Azeroth. A deck needs the Ace and the cards 2 to 8. The numbered cards drop from humanoids and undead, the Ace from a few set enemies. Cards and decks can be traded; the trinket cannot. Turn the deck in at <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a>.
 
 | Deck | Ace drops from | Trinket |

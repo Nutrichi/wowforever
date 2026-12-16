@@ -3,13 +3,15 @@ title: "Blackmaw Hold"
 metaTitle: "Blackmaw Hold quests in WoW Forever: givers, tasks, rewards"
 description: "The ten quests of Blackmaw Hold in WoW Forever: five for both factions from the Timbermaw at Ursolan, and Blackmaw Magic and Get to the Roots of It per faction."
 short: "Quests"
-updated: 2026-12-06
+updated: 2026-12-16
 lang: en
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/blackmaw-hold/"
+  - name: "Warcraft Tavern, quests"
+    url: "https://www.warcrafttavern.com/forever/guides/blackmaw-hold-quests/"
 dungeon:
   slug: "blackmaw-hold"
   tab: "quests"
@@ -21,5 +23,7 @@ The best reward comes from Blackmaw Reclamation: a choice of four rings for the 
 A Lost Memento starts from the Feathered Charm Necklace, which random monsters inside drop. It is not a shared drop: only one player can loot it.
 
 Feeding Time! starts inside. Monsters all over the dungeon drop <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249695"><img class="wf-wh__icon" src="/wh/inv_misc_food_83_talbuksteak.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fel-Tainted Flesh</a>, and the Flesh-Eating Lasher by the pond between Elder Shaman Bloodmane and the Blackmaw Behemoth takes it. You can repeat it: each <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249900"><img class="wf-wh__icon" src="/wh/inv_farm_goldenseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Regurgitated Seed Pod</a> holds herbs and sometimes a <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=249898"><img class="wf-wh__icon" src="/wh/inv_10_herb_seed_magiccolor3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wilted Lashling Bud</a>, which teaches the Wilted Lashling pet.
+
+**Blackmaw Pouches** from Ekkal asks for five pouches that every monster inside can drop. After the first turn-in you can repeat it for Timbermaw Hold reputation, and the pouches can be traded or bought at the Auction House. The necklace for **A Lost Memento** only drops from satyrs and imps once you are Neutral with Timbermaw Hold; Unele in Azshara (/way 43.2 18.1) takes it. For **The Twin Bears**, the Totem of Ursoc stands just outside Clawbert's arena and the Totem of Ursol in the room of Elder Shaman Bloodmane.
 
 Bosses, trash and the entrance are in the [guide](/guides/dungeons/blackmaw-hold/guide/).

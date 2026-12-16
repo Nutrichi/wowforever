@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: la guida"
 metaTitle: "WoW Forever Restoration Shaman: build da guaritore, totem, mana"
 description: "Il Restoration Shaman in WoW Forever: la build da guaritore di livello 60, Water Shield, Riptide e Chain Heal, i totem, il mana, le stats e le razze."
 short: "Restoration Shaman"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Cosa cambia per il Restoration Shaman in Forever?"
     a: "Riptide, Water Shield e Mindfulness. I totem ora funzionano per tutto il raid, e Totemic Call porta da te i tuoi totem attivi. Le cure al passaggio del mouse sono integrate nel gioco."
   - q: "Cosa fa Riptide?"
-    a: "Una cura nel tempo istantanea di 15 secondi, e Chain Heal lanciato direttamente su quel bersaglio cura il 25% in più. Dalle note di sviluppo del 2 novembre non cura più subito e ha una ricarica di 12 secondi."
+    a: "Una cura istantanea che cura una volta subito e poi per 15 secondi, con una ricarica di 8 secondi. Chain Heal lanciato direttamente su quel bersaglio cura il 50% in più."
   - q: "Come fa un Restoration Shaman a tenere il mana?"
     a: "Spirit sull'equipaggiamento, Mindfulness per il 50% della rigenerazione di mana mentre lanci, Water Shield con le cure critiche, Mana Spring Totem sempre e Mana Tide Totem quando il gruppo resta a secco."
   - q: "Quali stats servono a un Restoration Shaman?"
@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
-> **Attivo dal 15 dicembre** (il 16 dicembre in Europa): Riptide ha un tempo di recupero di 8 secondi (prima 12), cura subito una volta, riceve il doppio dal potere magico e aggiunge il 50% a Chain Heal. Purification rende anche Healing Wave e Chain Heal fino a 0,5 secondi più veloci, Tidal Focus risparmia fino al 10% di mana e Mana Tide Totem dà il 25% in più. Le tabelle qui sotto possono mostrare ancora i vecchi valori per ora, di più nel [nostro articolo](/it/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Aggiornamento del 4 novembre:** le build e i talenti qui sotto seguono i nuovi alberi delle note di sviluppo del 2 novembre, di più nel [nostro articolo](/it/news/shamans-lose-lava-burst-before-the-launch/).
-
 Il Restoration Shaman di WoW Forever cura con pochi incantesimi semplici e riempie il resto con l'utilità. Chain Heal è la grande cura di gruppo, Lesser Healing Wave salva un bersaglio in difficoltà, e i tuoi totem potenziano tutto il raid. Le novità di Forever sono Riptide, Water Shield e Mindfulness, che affrontano il problema più antico della spec: il mana. Questa guida copre la build di livello 60, i talenti chiave, la priorità di cura, i totem, il mana, le stats e le razze.
 
 | | |
@@ -101,17 +97,17 @@ Un’altra build da raid mette 41 punti in Restoration e solo 10 in Enhancement 
 | Talento | Cosa fa in Forever |
 |---|---|
 | **Improved Healing Wave** | Healing Wave si lancia 0,5 secondi più in fretta |
-| **Tidal Focus** | A 3/5: gli incantesimi di cura costano il 3% di mana in meno, e il 3% di probabilità di colpire in più |
+| **Tidal Focus** | A 3/5: gli incantesimi di cura costano il 6% di mana in meno, e il 3% di probabilità di colpire in più |
 | **Mindfulness** | Il 50% della tua rigenerazione di mana continua mentre lanci |
 | **Ancestral Healing** | Una cura critica aumenta l'armatura del bersaglio del 25% per 15 secondi |
 | **Water Shield** | Tre sfere d'acqua; un colpo subito o un incantesimo critico restituisce il 2% del tuo mana massimo per sfera |
 | **Tidal Mastery** | Fino al 5% di probabilità di critico in più per gli incantesimi di cura |
 | **Restorative Totems** | A 4/5: Mana Spring Totem più forte del 20%, Healing Stream Totem più forte del 40% |
-| **Mana Tide Totem** | Un totem che restituisce 88 mana ogni 3 secondi per 12 secondi al gruppo entro 30 metri |
+| **Mana Tide Totem** | Un totem che restituisce 110 mana ogni 3 secondi per 12 secondi al gruppo entro 30 metri |
 | **Nature's Swiftness** | Il tuo prossimo incantesimo di Nature con tempo di lancio è istantaneo |
-| **Riptide** | Una cura nel tempo di 15 secondi, ricarica di 12 secondi, e il 25% di cura in più da Chain Heal su quel bersaglio |
+| **Riptide** | Una cura diretta più una cura nel tempo di 15 secondi, ricarica di 8 secondi, e il 50% di cura in più da Chain Heal su quel bersaglio |
 
-Water Shield non dà mana passivo in Forever, ma con tante cure critiche si fa sentire. Riptide è l'ultimo talento dell'albero, nella settima fila.
+Water Shield non dà mana passivo in Forever, ma con tante cure critiche si fa sentire. Purification rende anche Healing Wave e Chain Heal fino a 0,5 secondi più veloci. Riptide è l'ultimo talento dell'albero, nella settima fila.
 
 ## Priorità di cura
 

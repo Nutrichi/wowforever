@@ -3,7 +3,7 @@ title: "Arms Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Arms Warrior: level 60 build, Rend, Overpower and Rage"
 description: "The Arms Warrior in WoW Forever: the level 60 build with Bloodthrill, Improved Slam and Sweeping Strikes, the rotation, Rend and Overpower, Rage, stats and races."
 short: "Arms Warrior"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 faq:
   - q: "Is Arms Warrior good in WoW Forever?"
@@ -28,16 +28,12 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
 ---
-> **Live since 15 December** (16 December in Europe): Spearing Strike gives 15 Rage instead of costing it, has a 15 second cooldown (was 20) and also deals its extra damage to targets with a Physical absorb shield, and Mortal Strike deals 150% weapon damage (was 100%). The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/blizzard-raises-class-damage-and-monster-health/).
-
 The Arms Warrior in WoW Forever swings one big, slow weapon. Rend keeps bleeding, Overpower lights up again and again, and every hit takes a visible chunk off the enemy. Many of its talents lean towards PvP, which makes Arms the natural pick for battlegrounds. This guide covers the level 60 build, rotation, Rend and Overpower, Rage, stats, weapons and races.
 
 | | |
 |---|---|
 | Role | Melee damage with a two-handed weapon |
-| Build at level 60 | 32/17/2 |
+| Build at level 60 | 32/18/1 |
 | Key talents | Improved Rend, Improved Overpower, Bloodthrill, Improved Slam, Impale, Two-Handed Weapon Specialization |
 | Strength | Big hits, strong cleave with Sweeping Strikes |
 | Weakness | Slow play, abilities that suit PvP better |
@@ -49,7 +45,7 @@ The Arms Warrior in WoW Forever swings one big, slow weapon. Rend keeps bleeding
 - **Bloodthrill is new.** Main hand attacks on a target with your Rend have a 20% chance to make Overpower usable, at 2/2.
 - **Improved Rend** gives Rend 35% more bleed damage at 3/3.
 - **Improved Slam does much more.** Shorter cast and global cooldown, no interrupted swing and a 5 seconds shorter cooldown.
-- **Spearing Strike is new.** 75% weapon damage, and 75% extra against Giants, Dragonkin and mounted targets, which it pulls off their mount.
+- **Spearing Strike is new.** 75% weapon damage, and 75% extra against Giants, Dragonkin, mounted targets, which it pulls off their mount, and targets with a Physical absorb shield. It gives 15 Rage and has a 15 second cooldown.
 - **Impale** now gives your abilities a 20% bigger critical strike damage bonus at 2/2.
 - **Weaponmaster is new.** A bonus per weapon type: critical strike chance with axes and polearms, armor penetration with maces and staves, extra attacks with swords.
 
@@ -65,9 +61,9 @@ The Arms Warrior in WoW Forever swings one big, slow weapon. Rend keeps bleeding
 
 Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
-### Raid build, 32/17/2
+### Raid build, 32/18/1
 
-32 points in Arms, 17 in Fury and 2 in Protection. [Open the raid build in the talent calculator](/talents/warrior/?t=30303213132215201-05500005002-2).
+32 points in Arms, 18 in Fury and 1 in Protection. [Open the raid build in the talent calculator](/talents/warrior/?t=30303213132215201-05050005012-1).
 
 | Talent | Points |
 |---|---|
@@ -86,14 +82,17 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Improved Slam** | 2/2 |
 | **Mortal Strike** | 1/1 |
 | **Cruelty** | 5/5 |
-| **Lingering Rage** | 5/5 |
+| **Unbridled Wrath** | 5/5 |
 | **Enrage** | 5/5 |
+| **Reckless Swings** | 1/1 |
 | **Improved Execute** | 2/2 |
-| **Improved Bloodrage** | 2/2 |
+| **Improved Bloodrage** | 1/2 |
+
+Two points are flexible. Lingering Rage instead of Unbridled Wrath gives more damage outside boss fights; on a single boss Unbridled Wrath is only about 0.3% better. A second point in Improved Bloodrage instead of Reckless Swings is simpler if Arms is new to you.
 
 ### Leveling build, 35/16/0
 
-The leveling build takes the talents that help you kill alone first. [Open it in the talent calculator](/talents/warrior/?t=05323213032215201-05500105). The [Warrior level build](/leveling/warrior/) gives the talent for every level.
+The leveling build takes the talents that help you kill alone first. [Open it in the talent calculator](/talents/warrior/?t=04323213132215201-05500105). The [Warrior level build](/leveling/warrior/) gives the talent for every level.
 
 ### PvP build, 35/16/0
 
@@ -109,21 +108,25 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | **Improved Slam** | Makes Slam an almost instant filler that does not reset your swing |
 | **Impale** | A 20% bigger critical strike damage bonus for your abilities |
 | **Two-Handed Weapon Specialization** | 6% more damage with two-handed weapons at 3/3 |
-| **Mortal Strike** | One of your strongest attacks in any situation |
+| **Mortal Strike** | 150% weapon damage, one of your strongest attacks in any situation |
 | **Weaponmaster** | A bonus per weapon type |
 
 ## Rotation
 
 From the tuning of 15 December (16 December in Europe), Spearing Strike gives 15 Rage instead of costing Rage, and Mortal Strike hits for 150% weapon damage. This order already counts on that.
 
-1. Keep Rend on the target.
-2. Spearing Strike, as long as you have less than 85 Rage.
-3. Mortal Strike.
-4. Overpower whenever it lights up.
-5. Slam.
-6. Keep 5 stacks of Sunder Armor up, unless a Protection or Fury Warrior does it.
-7. Heroic Strike above 50 Rage, but not in the Execute phase below 20%.
-8. Thunder Clap and Demoralizing Shout, if you are the only Warrior.
+1. Battle Shout before combat.
+2. Reckless Swings 0.75 seconds before you engage, such as at the pull or after you walk out of a mechanic.
+3. Keep Rend on the target.
+4. Spearing Strike, as long as you have less than 85 Rage.
+5. Mortal Strike.
+6. Overpower whenever it lights up.
+7. Execute below 20%.
+8. Slam.
+9. Keep 5 stacks of Sunder Armor up, unless a Protection or Fury Warrior does it.
+10. Heroic Strike above 50 Rage, but not in the Execute phase below 20%.
+11. Reckless Swings.
+12. Thunder Clap and Demoralizing Shout, if you are the only Warrior.
 
 Against several enemies, pool Rage before Sweeping Strikes, then use Sweeping Strikes, Mortal Strike, Overpower and Whirlwind. Cleave only above 50 Rage, while Sweeping Strikes is more than 5 seconds away. Keep Battle Shout up.
 
@@ -131,7 +134,7 @@ Against several enemies, pool Rage before Sweeping Strikes, then use Sweeping St
 
 - **Retaliation** and **Shield Wall** when you are the target.
 - **Berserker Rage** to ignore Fear and Incapacitate effects.
-- **Recklessness** is the strongest damage cooldown in the game.
+- **Recklessness** is the strongest damage cooldown in the game. Use it when two things come together: a trinket proc with Sweeping Strikes, or the Execute phase while the boss takes extra damage.
 - **Bloodrage** freely, for extra Rage.
 
 ## Movement

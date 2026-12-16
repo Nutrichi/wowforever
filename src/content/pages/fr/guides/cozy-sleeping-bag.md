@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag : la chaîne de quêtes complète dans WoW Forever"
 metaTitle: "Cozy Sleeping Bag dans WoW Forever : lieux, coordonnées et récompenses"
 description: "Chaque étape de la chaîne du Cozy Sleeping Bag dans WoW Forever, avec les coordonnées, le départ séparé pour l’Alliance et la Horde, les quêtes dans l’ordre et ce que rapporte le trajet."
 short: "Cozy Sleeping Bag"
-updated: 2026-11-12
+updated: 2026-12-16
 lang: fr
 manual: true
 faq:
@@ -23,15 +23,13 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
 ---
-> **Mise à jour du 18 novembre :** depuis les correctifs du 17 novembre, le sac de couchage ne marche plus sur une monture, ne se pose qu'à certains endroits, comme les pièges de chasseur, et donne une aura Resting tant que vous êtes dans sa zone.
-
 Le [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) est un objet qui permet de s’allonger n’importe où et de gagner de l’expérience bonus pendant le repos. Il est apparu dans Season of Discovery et il revient dans WoW Forever, au bout d’une chaîne de quêtes qui traverse la moitié d’Azeroth. Des joueurs l’ont trouvé sur la bêta ; Blizzard ne l’a pas annoncé.
 
 Il faut être niveau 14 pour commencer.
 
 ## Ce que fait le sac de couchage
 
-Déroulez-le et allongez-vous dedans. Chaque minute de repos donne 1 pour cent d’expérience bonus, jusqu’à 3 pour cent. Le buff tient deux heures et l’objet passe une heure en temps de recharge. Tant que vous êtes dans le sac, vous comptez aussi comme reposé. Comment il se cumule avec l’XP reposée, la nourriture et les camps est expliqué dans le [guide de l’expérience](/fr/guides/experience/).
+Déroulez-le et allongez-vous dedans. Il ne se pose qu’à certains endroits, comme un piège de chasseur, et pas sur une monture. Chaque minute de repos donne 1 pour cent d’expérience bonus, jusqu’à 3 pour cent. Le buff tient deux heures et l’objet passe une heure en temps de recharge. Tant que vous êtes dans le sac, vous comptez aussi comme reposé. Comment il se cumule avec l’XP reposée, la nourriture et les camps est expliqué dans le [guide de l’expérience](/fr/guides/experience/).
 
 **Pas de sac à vous ?** Vous pouvez aussi vous allonger dans le sac de couchage d'un autre joueur, tant que vous êtes dans le même groupe. Vous obtenez le même buff sans faire la chaîne. Vous voyez quelqu'un dans un sac ? Demandez une invitation. [Plus dans notre article](/fr/news/no-sleeping-bag-use-one-from-your-party/).
 

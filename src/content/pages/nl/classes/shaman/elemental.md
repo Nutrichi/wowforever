@@ -31,10 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
 ---
-> **Update 7 december:** sinds 7 december halveert Call of Thunder ook de manakost van Lightning Bolt en Chain Lightning, en heeft Lightning Mastery een cooldown van 2 minuten. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/shamans-lose-lava-burst-before-the-launch/).
-
 De Elemental Shaman in WoW Forever vecht op afstand met bliksem en vuur. De spec begint traag, maar zodra Call of Thunder en Lightning Overload in je build zitten, stapelen de grote critical hits en de extra Lightning Bolts van Lightning Overload zich snel op. Met je totems ben je in elke groep welkom. Deze gids gaat over de build voor level 60, de belangrijkste talenten, de rotatie, totems, mana, stats en races.
 
 | | |

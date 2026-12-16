@@ -8,7 +8,7 @@ lang: "nl"
 manual: true
 faq:
   - q: "Hoeveel mounts zijn er in WoW Forever?"
-    a: "In de spelbestanden staan 133 mounts: 41 nieuwe en 92 uit Classic."
+    a: "In de spelbestanden staan 135 mounts: 43 nieuwe en 92 uit Classic."
   - q: "Gelden mounts voor het hele account in WoW Forever?"
     a: "De tooltips markeren mounts als geldig voor het hele account, en het item leert je de mount in plaats van hem uit je tassen op te roepen."
   - q: "Welke mounts zijn nieuw in WoW Forever?"
@@ -18,11 +18,11 @@ sources:
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
 ---
 
-World of Warcraft: Forever heeft 133 mounts in zijn bestanden: 41 nieuwe en 92 uit Classic. Deze gids zet ze allemaal op een rij met waar ze vandaan komen, en elke mount heeft een eigen pagina met het item, de bron en wat hij vraagt.
+World of Warcraft: Forever heeft 135 mounts in zijn bestanden: 43 nieuwe en 92 uit Classic. Deze gids zet ze allemaal op een rij met waar ze vandaan komen, en elke mount heeft een eigen pagina met het item, de bron en wat hij vraagt.
 
 In WoW Forever leert het item je de mount: hij wordt een spreuk, neemt geen plaats meer in je tassen en telt voor elk personage op het account, volgens de tooltips. De meeste mounts vragen nog de rijvaardigheid van hun ras, zoals Ram Riding of de nieuwe Galestrider Riding van de Skyborne. Je eerste mount is gratis: vanaf level 40 laat een quest van je ras, zoals Your First Horse, je er een kiezen. Kosten, trainers en de gratis mount per ras staan in de [rijgids](/nl/guides/riding/).
 
-De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 49 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
+De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
 
 ## Nieuw in WoW Forever
 
@@ -141,7 +141,9 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 49 m
 | [Dark Skeletal Horse](/nl/guides/mounts/dark-skeletal-horse/ "wh:item=265839:q4:ability_mount_undeadhorse") | Nog niet bekend |  |
 | [Frost Ram](/nl/guides/mounts/frost-ram/ "wh:item=13329:q4:ability_mount_mountainram") | Nog niet bekend |  |
 | [Frostsaber](/nl/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Nog niet bekend |  |
+| [Golden Rooster](/nl/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Nog niet bekend |  |
 | [Golden Sabercat](/nl/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Nog niet bekend |  |
+| [Golden Sea Turtle](/nl/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Nog niet bekend |  |
 | [Gray Druid Moose](/nl/guides/mounts/gray-druid-moose/) | Nog niet bekend |  |
 | [Gray Wolf](/nl/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Nog niet bekend |  |
 | [Green Devilsaur](/nl/guides/mounts/green-devilsaur/) | Nog niet bekend |  |

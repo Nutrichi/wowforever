@@ -33,8 +33,6 @@ sources:
 video: "fki2RRDQKVE"
 videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
-> **Update vom 7. Dezember:** Seit dem 7. Dezember bekommen Bären Natural Reaction mit 2/4/6/8/10% Ausweichen, Thick Hide mit 1/2/3 Rüstung pro Level und ein Lacerate mit 20% Waffenschaden pro Stapel, während Maul, Lacerate und Primal Bite weniger Bedrohung pro Schadenspunkt erzeugen. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Der Feral Druid in WoW Forever ist zwei Specs in einer: eine Katze, die mit Energie und Combo Points Nahkampfschaden macht, und ein Bär, der mit Wut tankt. Du kannst für eine der beiden bauen oder beide behalten. Das alte Powershifting ist weg, aber Shifting Power wandelt Mana in Energie um, und du kannst Verbrauchsgüter nutzen und mit den meisten NPCs sprechen, ohne die Form zu verlassen. Dieser Guide behandelt vier Builds für Level 60, die wichtigsten Talente, beide Rotationen, Ressourcen, Werte und Völker.
 
 | | |

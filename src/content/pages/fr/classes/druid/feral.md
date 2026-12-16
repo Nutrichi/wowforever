@@ -33,8 +33,6 @@ sources:
 video: "fki2RRDQKVE"
 videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
-> **Mise à jour du 7 décembre :** depuis le 7 décembre les ours ont Natural Reaction avec 2/4/6/8/10 % d'esquive, Thick Hide avec 1/2/3 d'armure par niveau et un Lacerate à 20 % des dégâts de l'arme par cumul, tandis que Maul, Lacerate et Primal Bite génèrent moins de menace par point de dégâts. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Le Feral Druid de WoW Forever, ce sont deux specs en une : un félin qui fait des dégâts en mêlée avec l'Énergie et les Combo Points, et un ours qui tanke avec la Rage. Vous pouvez construire pour l'un des deux ou garder les deux. Le vieux powershifting a disparu, mais Shifting Power transforme le mana en Énergie, et vous pouvez utiliser des consommables et parler à la plupart des PNJ sans quitter votre forme. Ce guide couvre quatre builds niveau 60, les talents clés, les deux rotations, les ressources, les stats et les races.
 
 | | |

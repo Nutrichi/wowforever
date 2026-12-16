@@ -3,7 +3,7 @@ title: "Guide du Discipline Priest dans WoW Forever"
 metaTitle: "WoW Forever Discipline Priest : build 31/20/0, Penance et stats"
 description: "Le Discipline Priest dans WoW Forever : le build 31/20/0 pour le niveau 60, Penance, Divine Aegis, Renewed Hope et Power Infusion, soins de tank, mana, stats et races."
 short: "Discipline Priest"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: fr
 manual: true
 faq:
@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/discipline/"
 ---
-> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Soul Warding rend Power Word: Shield 60 % moins cher (contre 15 %), Penance soigne deux fois plus, et Power Infusion s'applique toujours aussi à vous et renforce désormais Power Word: Shield. Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 Le Discipline Priest de WoW Forever protège et soigne, avec Penance comme nouveau soin de burst et Divine Aegis qui transforme les soins critiques en boucliers supplémentaires. C’est le meilleur soigneur de tank des trois spés de Priest, et Power Infusion rend un autre lanceur de sorts bien plus fort. Ce guide couvre le build, les soins selon la situation, le mana, les stats et l’équipement.
 
 | | |
@@ -44,10 +42,10 @@ Le Discipline Priest de WoW Forever protège et soigne, avec Penance comme nouve
 ## Ce qui change pour Discipline
 
 - **Penance est nouveau.** Trois salves de lumière sacrée sur 2 secondes qui soignent un allié ou blessent un ennemi.
-- **Soul Warding est nouveau.** Power Word: Shield a un temps de recharge réduit de 4 secondes et coûte 15 % de mana en moins.
+- **Soul Warding est nouveau.** Power Word: Shield a un temps de recharge réduit de 4 secondes et coûte 60 % de mana en moins.
 - **Renewed Hope est nouveau.** 10 % de chances de critique en plus pour les soins directs sur les cibles avec Weakened Soul, et Weakened Soul expire 5 secondes plus tôt.
 - **Divine Aegis est nouveau.** Un soin critique non périodique donne aussi un bouclier de 15 % du soin, jusqu’à 1 200 dégâts.
-- **Power Infusion passe à 20 % pendant 15 secondes.** Plus de puissance des sorts et de soins pour la cible.
+- **Power Infusion passe à 20 % pendant 15 secondes.** Plus de puissance des sorts et de soins pour la cible et toujours pour vous aussi, et Power Word: Shield en profite également.
 - **Meditation est plus fort.** 50 % de votre régénération de mana continue pendant l’incantation.
 - **Twin Disciplines est nouveau.** 5 % de dégâts et de soins en plus pour vos sorts instantanés.
 
@@ -107,7 +105,7 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Penance** | Un soin de burst canalisé, ou des dégâts sur un ennemi s’il le faut |
 | **Renewed Hope** | Plus de soins critiques sur les cibles protégées, et le bouclier suivant plus tôt |
 | **Divine Aegis** | Chaque soin critique non périodique laisse un bouclier en plus |
-| **Power Infusion** | 20 % de puissance des sorts et de soins en plus pendant 15 secondes sur la cible de votre choix |
+| **Power Infusion** | 20 % de puissance des sorts et de soins en plus pendant 15 secondes sur la cible de votre choix et sur vous |
 | **Inspiration** | 25 % d’armure en plus pendant 15 secondes après un soin critique non périodique. Presque tous vos soins comptent |
 
 ## Les soins selon la situation

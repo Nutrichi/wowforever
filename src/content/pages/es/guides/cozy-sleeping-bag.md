@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: la cadena de misiones completa en WoW Forever"
 metaTitle: "Cozy Sleeping Bag en WoW Forever: lugares, coordenadas y recompensas"
 description: "Cada paso de la cadena del Cozy Sleeping Bag en WoW Forever, con las coordenadas, el inicio distinto para Alianza y Horda, las misiones en orden y lo que da el recorrido."
 short: "Cozy Sleeping Bag"
-updated: 2026-11-12
+updated: 2026-12-16
 lang: es
 manual: true
 faq:
@@ -23,15 +23,13 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
 ---
-> **Actualización del 18 de noviembre:** desde los arreglos del 17 de noviembre el saco de dormir ya no funciona montado, solo se coloca en ciertos sitios, como las trampas de cazador, y da un aura Resting mientras estás en su área.
-
 El [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) es un objeto que te deja tumbarte en cualquier sitio y ganar experiencia extra mientras descansas. Apareció en Season of Discovery y vuelve en WoW Forever, al final de una cadena de misiones que cruza medio Azeroth. Lo encontraron los jugadores en la beta; Blizzard no lo ha anunciado.
 
 Hay que ser nivel 14 para empezar.
 
 ## Qué hace el saco de dormir
 
-Despliégalo y túmbate dentro. Cada minuto de descanso da un 1 por ciento de experiencia extra, hasta un 3 por ciento. El efecto aguanta dos horas y el objeto entra en una hora de reutilización. Mientras estás en el saco también cuentas como descansado. Cómo se acumula con la experiencia de descanso, la comida y los campamentos se explica en la [guía de experiencia](/es/guides/experience/).
+Despliégalo y túmbate dentro. Solo se puede colocar en ciertos sitios, como una trampa de cazador, y no sobre una montura. Cada minuto de descanso da un 1 por ciento de experiencia extra, hasta un 3 por ciento. El efecto aguanta dos horas y el objeto entra en una hora de reutilización. Mientras estás en el saco también cuentas como descansado. Cómo se acumula con la experiencia de descanso, la comida y los campamentos se explica en la [guía de experiencia](/es/guides/experience/).
 
 **¿No tienes saco propio?** También puedes tumbarte en el saco de dormir de otro jugador, siempre que estés en su mismo grupo. Recibes el mismo efecto sin hacer la cadena. ¿Ves a alguien descansando en un saco? Pide una invitación. [Más en nuestra noticia](/es/news/no-sleeping-bag-use-one-from-your-party/).
 

@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/assassination/"
 ---
-> **Actualización del 7 de diciembre:** desde el 7 de diciembre los Rogues ganan daño (Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture y Garrote +18%), y Mutilate hace un 100% del daño del arma y un 50% más a objetivos envenenados. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
-
 El Assassination Rogue de WoW Forever es el envenenador. Venom refuerza tus venenos tras cada Shank, Mutilate da a las dagas su propio generador de puntos de combo desde el nivel 40, y los venenos ahora pueden hacer críticos. No necesitas trucos de Stealth ni simples ataques automáticos para hacer daño. Esta guía cubre dos builds de nivel 60, la rotación, la energía, los venenos, la supervivencia, los stats y las razas.
 
 | | |

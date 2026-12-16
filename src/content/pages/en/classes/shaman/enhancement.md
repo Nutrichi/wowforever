@@ -30,12 +30,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update 7 December:** since 7 December Maelstrom Weapon also gives 1/3/5/7/9% spell hit, and Lightning Bolt deals 3/6/9/12/15% more damage per stack. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Update 12 November:** after a delay, the hotfix of 10 November only reached the realms on 12 November at 19.45 Belgian time. It changed Stormstrike, Mental Dexterity and Maelstrom Weapon, and a weapon imbue now works next to a weapon totem. This guide follows the new values, more in [our post](/news/enhancement-changes-go-live-two-days-late/).
-
-> **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/shamans-lose-lava-burst-before-the-launch/).
-
 The Enhancement Shaman in WoW Forever fights in melee and mixes in spells. A slow two-handed weapon with Windfury Weapon delivers the big hits, while Stormstrike and Maelstrom Weapon add Lightning Bolt to the rotation. Totems make you welcome in every group. This guide covers the level 60 build, the key talents, the rotation, totems, mana, tanking, stats and races.
 
 | | |
@@ -176,8 +170,6 @@ Tanking works while you level, with drawbacks: no real taunt, no defensive coold
 - **Abilities:** Rockbiter Weapon for damage and threat, Lightning Shield always up, Earth Shock on cooldown for extra threat. The rest of the rotation stays the same. Add Stoneskin Totem when you can.
 
 ## Stats and gear
-
-> **Update 10 November:** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=280604"><img class="wf-wh__icon" src="/wh/inv_mace_42.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rage of the Storm</a> now has +16 Strength instead of +12 Intellect, and a speed of 3.6, more in [our post](/news/rage-of-the-storm-swaps-intellect-for-strength/). Strength is now the strongest stat for Enhancement, more in [the post about the hotfix](/news/enhancement-shamans-turn-back-to-windfury/).
 
 At level 60 the priority is: hit up to 8%, expertise up to 6.5%, critical strike chance, Strength, Intellect, spell penetration, haste, Agility, spell damage, attack power, Spirit, Stamina. What each stat does:
 

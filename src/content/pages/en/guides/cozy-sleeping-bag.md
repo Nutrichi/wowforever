@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: the full quest chain in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: locations, coordinates and rewards"
 description: "Every step of the Cozy Sleeping Bag chain in WoW Forever, with the coordinates, the separate start for Alliance and Horde, the quests in order and what the trail pays out."
 short: "Cozy Sleeping Bag"
-updated: 2026-11-12
+updated: 2026-12-16
 lang: en
 faq:
   - q: "What level do you need for the Cozy Sleeping Bag?"
@@ -22,15 +22,13 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
 ---
-> **Update 18 November:** since the hotfixes of 17 November the sleeping bag no longer works while mounted, can only be placed in certain spots, like hunter traps, and gives a Resting aura while you are inside its area.
-
 The [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) is an item that lets you lie down anywhere and pick up bonus experience while you rest. It first appeared in Season of Discovery and it is back in WoW Forever, at the end of a quest chain that runs across half of Azeroth. Players found it on the beta; Blizzard has not announced it.
 
 You need to be level 14 to start.
 
 ## What the sleeping bag does
 
-Unfurl it and lie in it. Every minute spent resting gives 1 percent bonus experience, stacking up to 3 percent. The buff holds for two hours, and the item goes on a one-hour cooldown. While you lie in the bag you also count as rested. How it stacks with rested XP, food and camps is in the [experience guide](/guides/experience/).
+Unfurl it and lie in it. You can only place it in certain spots, like a hunter trap, and not while mounted. Every minute spent resting gives 1 percent bonus experience, stacking up to 3 percent. The buff holds for two hours, and the item goes on a one-hour cooldown. While you lie in the bag you also count as rested. How it stacks with rested XP, food and camps is in the [experience guide](/guides/experience/).
 
 **No bag of your own?** You can also lie in the sleeping bag of another player, as long as you are in the same party. You get the same buff without walking the chain. See someone resting in a bag, ask for an invite. [More in our post](/news/no-sleeping-bag-use-one-from-your-party/).
 

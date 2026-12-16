@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: de volledige questreeks in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: locaties, coordinaten en beloningen"
 description: "Elke stap van de Cozy Sleeping Bag-reeks in WoW Forever, met de coordinaten, het aparte begin voor Alliance en Horde, de quests op volgorde en wat de tocht opbrengt."
 short: "Cozy Sleeping Bag"
-updated: 2026-11-12
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -23,15 +23,13 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
 ---
-> **Update 18 november:** sinds de hotfixes van 17 november werkt de slaapzak niet meer op een mount, kan hij alleen op bepaalde plekken liggen, net als hunter traps, en geeft hij een Resting-aura zolang je in zijn gebied bent.
-
 De [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) is een item waarmee je overal kan gaan liggen en tijdens het rusten extra ervaring oppikt. Hij dook op in Season of Discovery en is terug in WoW Forever, aan het eind van een questreeks die over het halve Azeroth loopt. Spelers vonden hem op de beta; Blizzard heeft hem niet aangekondigd.
 
 Je moet level 14 zijn om te beginnen.
 
 ## Wat de slaapzak doet
 
-Rol hem uit en ga erin liggen. Elke minuut rust geeft 1 procent extra ervaring, tot 3 procent. De buff houdt twee uur aan en het item gaat een uur op cooldown. Zolang je in de zak ligt, tel je bovendien als rested. Hoe dat stapelt met rested XP, eten en kampen, staat in de [ervaringsgids](/nl/guides/experience/).
+Rol hem uit en ga erin liggen. Dat kan alleen op bepaalde plekken, zoals bij een hunter trap, en niet op een mount. Elke minuut rust geeft 1 procent extra ervaring, tot 3 procent. De buff houdt twee uur aan en het item gaat een uur op cooldown. Zolang je in de zak ligt, tel je bovendien als rested. Hoe dat stapelt met rested XP, eten en kampen, staat in de [ervaringsgids](/nl/guides/experience/).
 
 **Zelf geen slaapzak?** Je kunt ook in de slaapzak van een andere speler gaan liggen, zolang je in dezelfde party zit. Je krijgt dezelfde buff zonder de questketen te lopen. Zie je iemand in een slaapzak liggen, vraag dan om een invite. [Meer in onze post](/nl/news/no-sleeping-bag-use-one-from-your-party/).
 

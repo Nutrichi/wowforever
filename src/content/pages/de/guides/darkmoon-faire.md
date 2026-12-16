@@ -151,10 +151,6 @@ Für den Jubling kaufst du zwei <a class="wf-wh wf-q1" href="https://www.wowhead
 
 ## Darkmoon-Decks und Schmuckstücke
 
-> **Update vom 9. Dezember:** Decks funktionieren ab dem 9. Dezember, etwa zwei Stunden bevor die Raids öffnen, sagt Blizzard. Das ist gegen 13.00 Uhr PST, 22.00 Uhr belgischer Zeit, mehr in [unserem Beitrag](/de/news/darkmoon-decks-open-two-hours-before-the-raids/).
-
-> **Update vom 6. Dezember:** Decks lassen sich noch nicht vervollständigen. Die Karten droppen, aber die Quest für ein volles Deck startet nicht. Das ist so gewollt, sagt ein Game Master von Blizzard; wann die Decks kommen, ist nicht bekannt, mehr in [unserem Beitrag](/de/news/darkmoon-decks-are-not-available-yet/).
-
 Darkmoon-Karten fallen bei Gegnern der Stufe 45 bis 60 überall in Azeroth. Ein Deck braucht das Ass und die Karten 2 bis 8. Die nummerierten Karten fallen bei Humanoiden und Untoten, das Ass bei ein paar festen Gegnern. Karten und Decks sind handelbar, das Schmuckstück nicht. Gib das Deck bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14847">Professor Thaddeus Paleo</a> ab.
 
 | Deck | Ass fällt bei | Schmuckstück |

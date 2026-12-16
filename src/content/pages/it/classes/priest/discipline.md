@@ -3,7 +3,7 @@ title: "Guida al Discipline Priest in WoW Forever"
 metaTitle: "WoW Forever Discipline Priest: build 31/20/0, Penance e stats"
 description: "Il Discipline Priest in WoW Forever: la build 31/20/0 per il livello 60, Penance, Divine Aegis, Renewed Hope e Power Infusion, cure del tank, mana, stats e razze."
 short: "Discipline Priest"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/discipline/"
 ---
-> **Attivo dal 15 dicembre** (il 16 dicembre in Europa): Soul Warding rende Power Word: Shield più economico del 60% (prima del 15%), Penance cura il doppio, e Power Infusion si applica sempre anche a te e ora potenzia Power Word: Shield. Le tabelle qui sotto possono mostrare ancora i vecchi valori per ora, di più nel [nostro articolo](/it/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 Il Discipline Priest di WoW Forever protegge con gli scudi e cura, con Penance come nuova cura burst e Divine Aegis che trasforma le cure critiche in scudi extra. È il miglior guaritore del tank delle tre spec del Priest, e Power Infusion rende molto più forte un altro incantatore. Questa guida tratta la build, le cure in ogni situazione, il mana, le stats e l’equipaggiamento.
 
 | | |
@@ -44,10 +42,10 @@ Il Discipline Priest di WoW Forever protegge con gli scudi e cura, con Penance c
 ## Cosa cambia per Discipline
 
 - **Penance è nuovo.** Tre raffiche di luce sacra in 2 secondi che curano un alleato o danneggiano un nemico.
-- **Soul Warding è nuovo.** Power Word: Shield ha 4 secondi di tempo di recupero in meno e costa il 15% di mana in meno.
+- **Soul Warding è nuovo.** Power Word: Shield ha 4 secondi di tempo di recupero in meno e costa il 60% di mana in meno.
 - **Renewed Hope è nuovo.** Il 10% di probabilità di critico in più per le cure dirette sui bersagli con Weakened Soul, e Weakened Soul scade 5 secondi prima.
 - **Divine Aegis è nuovo.** Una cura critica non periodica dà anche uno scudo pari al 15% della cura, fino a 1.200 danni.
-- **Power Infusion passa al 20% per 15 secondi.** Più potere magico e cure per il bersaglio.
+- **Power Infusion passa al 20% per 15 secondi.** Più potere magico e cure per il bersaglio e sempre anche per te, e anche Power Word: Shield ne beneficia.
 - **Meditation è più forte.** Il 50% della rigenerazione del mana continua mentre lanci.
 - **Twin Disciplines è nuovo.** Il 5% di danni e cure in più dai tuoi incantesimi istantanei.
 
@@ -107,7 +105,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **Penance** | Una cura burst canalizzata, o danni a un nemico se serve |
 | **Renewed Hope** | Più cure critiche sui bersagli protetti, e lo scudo successivo prima |
 | **Divine Aegis** | Ogni cura critica non periodica lascia uno scudo extra |
-| **Power Infusion** | Il 20% di potere magico e cure in più per 15 secondi sul bersaglio che scegli |
+| **Power Infusion** | Il 20% di potere magico e cure in più per 15 secondi sul bersaglio che scegli e su di te |
 | **Inspiration** | Il 25% di armatura in più per 15 secondi dopo una cura critica non periodica. Quasi tutte le tue cure contano |
 
 ## Le cure in ogni situazione

@@ -26,8 +26,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-> **Update 6 December:** since the hotfixes of 4 December, Arcane Shot deals about 30% less damage, Hunter's Mark and Trueshot Aura give 90 ranged attack power, Lone Wolf gives 15%, Volley has a 30 second cooldown, Summon Hawk deals about 25% less and Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. This guide follows the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a pet or send it away: Lone Wolf gives you 15% more damage without one, and Sniper Shot is a new long-range shot at the bottom of the tree. You keep every Hunter tool for pulls, crowd control and Feign Death, but the focus is your own ranged damage. This guide covers the level 60 build, the rotation, mana, stats and races.
 
 | | |

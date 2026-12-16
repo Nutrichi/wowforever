@@ -24,8 +24,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
 ---
-> **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/rogues-get-shank-and-death-mark-in-a-big-rework/).
-
 The Rogue was never the easiest class to level, but WoW Forever helps. Poisons can crit, single target damage is higher and each spec has its own identity. You choose between Assassination, Combat and two kinds of Subtlety. This guide covers the four builds, the rotation, the key levels, the poison quests, weapons and professions.
 
 | | |

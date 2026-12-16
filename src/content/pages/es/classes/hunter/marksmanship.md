@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-> **Actualización del 6 de diciembre:** desde los hotfixes del 4 de diciembre, Arcane Shot hace un 30% menos de daño, Hunter's Mark y Trueshot Aura dan 90 de poder de ataque a distancia, Lone Wolf da un 15%, Volley tiene un tiempo de reutilización de 30 segundos, Summon Hawk hace un 25% menos y Strider Kick comparte su tiempo de reutilización con Aimed Shot y Multi-Shot. Esta guía sigue los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 15% más de daño sin ella, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
 
 | | |

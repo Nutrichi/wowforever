@@ -32,8 +32,6 @@ sources:
 video: "fki2RRDQKVE"
 videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
-> **Update 7 December:** since 7 December bears get Natural Reaction with 2/4/6/8/10% dodge, Thick Hide with 1/2/3 armor per level and a Lacerate with 20% weapon damage per stack, while Maul, Lacerate and Primal Bite make less threat per point of damage. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 The Feral Druid in WoW Forever is two specs in one: a cat that deals melee damage with Energy and Combo Points, and a bear that tanks with Rage. You can build for one of them or keep both. The old powershifting is gone, but Shifting Power turns mana into Energy, and you can use consumables and talk to most NPCs without leaving form. This guide covers four builds for level 60, the key talents, both rotations, resources, stats and races.
 
 | | |

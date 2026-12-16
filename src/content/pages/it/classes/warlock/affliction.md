@@ -106,8 +106,6 @@ La build PvP Wrack va più a fondo in Affliction per Wrack (31/7/13). [Aprila ne
 
 ## Rotazione
 
-> **Aggiornamento del 10 novembre:** un hotfix ha cambiato Wrack e Soul Siphon, e la rotazione qui sotto lo segue, di più nel [nostro articolo](/it/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
-
 **Un nemico**
 1. Manda il tuo demone.
 2. Fai pull con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>. I primi tick sono deboli, il che dà al tuo demone il tempo di prendere minaccia.

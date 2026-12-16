@@ -30,8 +30,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Update 7 December:** since 7 December Shadow Weaving gives 3% Shadow damage per stack, and Improved Mind Flay raises each next tick by 18/25%. The tables below already show the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 The Shadow Priest in WoW Forever deals Shadow damage with two damage over time spells, Mind Blast and Mind Flay, and heals the party at the same time through Vampiric Embrace. Mana is rarely a problem. Movement is: the Priest has almost no tools for it. This guide covers the build, rotation, Shadowform, mana, stats and gear.
 
 | | |

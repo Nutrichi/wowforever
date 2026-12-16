@@ -3,7 +3,7 @@ title: "Fury Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: level 60 build, rotation and Rage"
 description: "The Fury Warrior in WoW Forever: the level 60 build with Cruelty, Unbridled Wrath and Death Wish, the rotation, Rage, stance dancing, stats, weapons and races."
 short: "Fury Warrior"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 faq:
   - q: "Is Fury Warrior good in WoW Forever?"
@@ -28,10 +28,6 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Live since 15 December** (16 December in Europe): Enrage gets a second part: any hit you take still has a 30% chance to give up to 10% more Physical damage, and a critical hit against you now always gives up to 25%, for 12 seconds. The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Update 4 November:** the builds and talents below follow the new trees from the development notes of 2 November, more in [our post](/news/blizzard-raises-class-damage-and-monster-health/).
-
 The Fury Warrior in WoW Forever is the berserker: two weapons, fast swings and a Rage bar that fills with every critical strike. The rotation is quick and reactive, and Cleave and Whirlwind make Fury one of the best specs against several enemies. This guide covers the level 60 build, rotation, Rage, stance dancing, stats, weapons and races.
 
 | | |
@@ -50,7 +46,7 @@ The Fury Warrior in WoW Forever is the berserker: two weapons, fast swings and a
 - **Unbridled Wrath** now has a 60% chance to give 1 extra Rage on every melee hit at 5/5.
 - **Furious Precision is new.** 10% more chance to hit with your off-hand at 3/3.
 - **Dual Wield Specialization does more.** 25% more off-hand damage and 50% more Rage from off-hand attacks.
-- **Enrage** gives a 30% chance for 10% more physical damage for 12 seconds after you take a hit.
+- **Enrage** gives a 30% chance for up to 10% more physical damage after any hit you take, and always up to 25% after a critical hit against you, for 12 seconds.
 - **Death Wish** gives 20% more physical damage and Fear immunity for 30 seconds, but you take 5% more damage.
 - **Bloodthirst is no longer based on your weapon.** It deals 45% of your attack power plus 30, which makes it strong with one-handed weapons, and gives 10% movement speed.
 

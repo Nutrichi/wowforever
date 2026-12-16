@@ -31,12 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Mise à jour du 7 décembre :** depuis le 7 décembre Maelstrom Weapon donne aussi 1/3/5/7/9 % de toucher des sorts, et Lightning Bolt inflige 3/6/9/12/15 % de dégâts en plus par cumul. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Mise à jour du 12 novembre :** après un retard, le hotfix du 10 novembre n'est arrivé sur les royaumes que le 12 novembre à 19 h 45, heure belge. Il a modifié Stormstrike, Mental Dexterity et Maelstrom Weapon, et un enchantement d'arme fonctionne maintenant avec un totem d'arme. Ce guide suit les nouvelles valeurs, plus de détails dans [notre article](/fr/news/enhancement-changes-go-live-two-days-late/).
-
-> **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/shamans-lose-lava-burst-before-the-launch/).
-
 L'Enhancement Shaman de WoW Forever combat au corps à corps et y mêle des sorts. Une arme à deux mains lente avec Windfury Weapon porte les gros coups, tandis que Stormstrike et Maelstrom Weapon ajoutent Lightning Bolt à la rotation. Les totems vous rendent bienvenu dans chaque groupe. Ce guide couvre le build niveau 60, les talents clés, la rotation, les totems, le mana, le tanking, les stats et les races.
 
 | | |
@@ -177,8 +171,6 @@ Le tanking fonctionne pendant le leveling, avec des inconvénients : pas de vrai
 - **Capacités :** Rockbiter Weapon pour les dégâts et la menace, Lightning Shield toujours actif, Earth Shock dès que possible pour la menace. Le reste de la rotation ne change pas. Ajoutez Stoneskin Totem quand vous le pouvez.
 
 ## Stats et équipement
-
-> **Mise à jour du 10 novembre :** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=280604"><img class="wf-wh__icon" src="/wh/inv_mace_42.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rage of the Storm</a> a désormais +16 Strength au lieu de +12 Intellect, et une vitesse de 3.6, plus de détails dans [notre article](/fr/news/rage-of-the-storm-swaps-intellect-for-strength/). Strength est maintenant la meilleure stat de l'Enhancement, plus de détails dans [l'article sur le hotfix](/fr/news/enhancement-shamans-turn-back-to-windfury/).
 
 Au niveau 60, l’ordre est : toucher jusqu’à 8 %, expertise jusqu’à 6,5 %, critique, Force, Intelligence, pénétration des sorts, hâte, Agilité, dégâts des sorts, puissance d’attaque, Esprit, Endurance. Ce que fait chaque stat :
 

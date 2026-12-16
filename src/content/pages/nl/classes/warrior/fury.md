@@ -3,7 +3,7 @@ title: "Fury Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Fury Warrior: build voor level 60, rotatie en Rage"
 description: "De Fury Warrior in WoW Forever: de build voor level 60 met Cruelty, Unbridled Wrath en Death Wish, de rotatie, Rage, stance dancing, stats, wapens en races."
 short: "Fury Warrior"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -29,10 +29,6 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Live sinds 15 december** (16 december in Europa): Enrage krijgt een tweede deel: elke klap die je krijgt heeft nog altijd 30% kans op tot 10% meer fysieke schade, en een kritieke treffer tegen jou geeft nu altijd tot 25%, 12 seconden lang. De tabellen hieronder kunnen voorlopig nog de oude waarden tonen, meer in [ons bericht](/nl/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/blizzard-raises-class-damage-and-monster-health/).
-
 De Fury Warrior in WoW Forever is de berserker: twee wapens, snelle slagen en een Rage-balk die vol loopt met elke critical strike. De rotatie is snel en reactief, en Cleave en Whirlwind maken Fury een van de beste specs tegen meerdere vijanden. Deze gids behandelt de build voor level 60, de rotatie, Rage, stance dancing, stats, wapens en races.
 
 | | |
@@ -51,7 +47,7 @@ De Fury Warrior in WoW Forever is de berserker: twee wapens, snelle slagen en ee
 - **Unbridled Wrath** heeft nu 60% kans op 1 extra Rage bij elke melee-treffer bij 5/5.
 - **Furious Precision is nieuw.** 10% meer kans om te raken met je off-hand bij 3/3.
 - **Dual Wield Specialization doet meer.** 25% meer off-hand-schade en 50% meer Rage van off-hand-aanvallen.
-- **Enrage** geeft 30% kans op 10% meer fysieke schade voor 12 seconden nadat je geraakt wordt.
+- **Enrage** geeft 30% kans op tot 10% meer fysieke schade na elke klap die je krijgt, en altijd tot 25% na een kritieke klap tegen jou, voor 12 seconden.
 - **Death Wish** geeft 20% meer fysieke schade en immuniteit voor Fear voor 30 seconden, maar je krijgt 5% meer schade.
 - **Bloodthirst hangt niet meer af van je wapen.** Het doet 45% van je attack power plus 30, wat het sterk maakt met eenhandige wapens, en geeft 10% bewegingssnelheid.
 

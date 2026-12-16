@@ -5,7 +5,7 @@
  "spec": "fury",
  "role": "Melee DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -30,16 +30,16 @@
    "slot": "Neck",
    "items": [
     {
+     "name": "Locket of Forbidden Love",
+     "source": "Ravus and Darlissa in The Barrow Deeps"
+    },
+    {
+     "name": "Onyxia Tooth Pendant",
+     "source": "Reward from the quest For All To See or Celebrating Good Times"
+    },
+    {
      "name": "Mark of Fordring",
      "source": "Reward from the quest In Dreams"
-    },
-    {
-     "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
-    },
-    {
-     "name": "Beads of Ogre Might",
-     "source": "Reward from the quest Falrin's Vendetta"
     }
    ]
   },
@@ -82,7 +82,7 @@
    "items": [
     {
      "name": "Warplate of Burden",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Source not listed yet"
     },
     {
      "name": "Timbermaw Tunic",
@@ -149,12 +149,12 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Devilsaur Leggings",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Mortal King Legguards",
      "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Sentinel's Plate Legguards",
@@ -166,16 +166,16 @@
    "slot": "Feet",
    "items": [
     {
+     "name": "Greaves of Glory",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
      "name": "Furbolg Berserker's Boots",
      "source": "Trash Drop (Blackmaw Hold)"
     },
     {
      "name": "Battleboots of Heroism",
      "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Battlechaser's Greaves",
-     "source": "Trash drop in Blackrock Depths"
     }
    ]
   },
@@ -183,16 +183,16 @@
    "slot": "Ring 1",
    "items": [
     {
+     "name": "Band of Fallen Ambition",
+     "source": "Source not listed yet"
+    },
+    {
      "name": "Cutthroat's Signet",
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Magni's Will",
-     "source": "Reward from the quest The Princess's Surprise"
-    },
-    {
-     "name": "Painweaver Band",
-     "source": "General Drakkisath in Blackrock Spire"
+     "name": "Don Julio's Band",
+     "source": "Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) in Alterac Valley"
     }
    ]
   },
@@ -200,16 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
+     "name": "Ring of Last Light",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
      "name": "Don Julio's Band",
      "source": "Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) in Alterac Valley"
-    },
-    {
-     "name": "Magni's Will",
-     "source": "Reward from the quest The Princess's Surprise"
-    },
-    {
-     "name": "Painweaver Band",
-     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -217,8 +217,12 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Blackhand's Breadth",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Darkmoon Card: Maelstrom",
+     "source": "Reward from the quest Darkmoon Elementals Deck"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Seal of the Dawn",
@@ -229,6 +233,10 @@
   {
    "slot": "Trinket 2",
    "items": [
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
     {
      "name": "Heart of Wyrmthalak",
      "source": "Overlord Wyrmthalak in Blackrock Spire"
@@ -243,16 +251,16 @@
    "slot": "Main-Hand",
    "items": [
     {
+     "name": "Deathbringer",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Yjn'raathma, Sword of the Still Wind",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
      "name": "Persuader",
      "source": "Crafted with Blacksmithing"
-    },
-    {
-     "name": "Ironfoe",
-     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
-    },
-    {
-     "name": "Dal'Rend's Sacred Charge",
-     "source": "Warchief Rend Blackhand in Blackrock Spire"
     }
    ]
   },
@@ -260,16 +268,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Yjn'raathma, Sword of the Still Wind",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
      "name": "Persuader",
      "source": "Crafted with Blacksmithing"
     },
     {
      "name": "Flurry Axe",
      "source": "World drop"
-    },
-    {
-     "name": "Stormstrike Hammer",
-     "source": "Alterac Valley Revered"
     }
    ]
   },
@@ -277,16 +285,16 @@
    "slot": "Two-Hand",
    "items": [
     {
+     "name": "Wyr'raendor, the Rotcleaver",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
      "name": "Destiny",
      "source": "World drop"
     },
     {
      "name": "Blackblade of Shahram",
      "source": "General Drakkisath in Blackrock Spire"
-    },
-    {
-     "name": "The Unstoppable Force",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     }
    ]
   },
@@ -294,16 +302,16 @@
    "slot": "Ranged",
    "items": [
     {
+     "name": "Crystalstring Hornbow",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
      "name": "Bloodseeker",
      "source": "Reward from the quest Hero of the Stormpike"
     },
     {
      "name": "Blackcrow",
      "source": "Shadow Hunter Vosh'gajin in Blackrock Spire"
-    },
-    {
-     "name": "Satyr's Bow",
-     "source": "Zevrim Thornhoof in Dire Maul"
     }
    ]
   }
@@ -314,7 +322,7 @@
    "items": [
     {
      "name": "Thaloruun, Crown of the Wild King",
-     "source": "The Wild King"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Lionheart Helm",
@@ -322,7 +330,7 @@
     },
     {
      "name": "Helm of Glory",
-     "source": "Onyxia"
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -330,16 +338,16 @@
    "slot": "Neck",
    "items": [
     {
+     "name": "Locket of Forbidden Love",
+     "source": "Ravus and Darlissa in The Barrow Deeps"
+    },
+    {
+     "name": "Onyxia Tooth Pendant",
+     "source": "Reward from the quest For All To See or Celebrating Good Times"
+    },
+    {
      "name": "Mark of Fordring",
      "source": "Reward from the quest In Dreams"
-    },
-    {
-     "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
-    },
-    {
-     "name": "Beads of Ogre Might",
-     "source": "Reward from the quest Falrin's Vendetta"
     }
    ]
   },
@@ -348,15 +356,15 @@
    "items": [
     {
      "name": "Shoulders of Glory",
-     "source": "Kathris"
+     "source": "Kathris in Hyjal Summit"
     },
     {
      "name": "Dark Warder's Pauldrons",
-     "source": "Warder Stilgiss"
+     "source": "Warder Stilgiss in Blackrock Depths"
     },
     {
      "name": "Truestrike Shoulders",
-     "source": "Pyroguard Emberseer"
+     "source": "Pyroguard Emberseer in Blackrock Spire"
     }
    ]
   },
@@ -365,11 +373,11 @@
    "items": [
     {
      "name": "Eskhandar's Pelt",
-     "source": "Chillhowl"
+     "source": "Chillhowl in The Barrow Deeps"
     },
     {
      "name": "Cloak of the Unerring",
-     "source": "Tracker Stillwind"
+     "source": "Tracker Stillwind in Hyjal Summit"
     },
     {
      "name": "Howler's Furs",
@@ -382,7 +390,7 @@
    "items": [
     {
      "name": "Warplate of Burden",
-     "source": "Unknown Boss"
+     "source": "Source not listed yet"
     },
     {
      "name": "Timbermaw Tunic",
@@ -399,15 +407,15 @@
    "items": [
     {
      "name": "Nightwarden Bindings",
-     "source": "Sonya Darkhallow"
+     "source": "Sonya Darkhallow in The Barrow Deeps"
     },
     {
      "name": "Bearclaw Bracers",
-     "source": "Elder Minderel"
+     "source": "Elder Minderel in Hyjal Summit"
     },
     {
      "name": "Bracers of Royal Authority",
-     "source": "Onyxia"
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -416,11 +424,11 @@
    "items": [
     {
      "name": "Great-Horn Gauntlets",
-     "source": "Sylvestris Dusksong"
+     "source": "Sylvestris Dusksong in Hyjal Summit"
     },
     {
      "name": "Raider Gauntlets",
-     "source": "Creeg Bothunk"
+     "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     },
     {
      "name": "Devilsaur Gauntlets",
@@ -433,7 +441,7 @@
    "items": [
     {
      "name": "Moonsplitter Cord",
-     "source": "Anara Chillwind"
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Valiant's Waistguard",
@@ -441,7 +449,7 @@
     },
     {
      "name": "Premier Knight-Captain's Plate Girdle",
-     "source": "Rank 9 PvP"
+     "source": "PvP vendor in Rank 9"
     }
    ]
   },
@@ -449,12 +457,12 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Devilsaur Leggings",
-     "source": "Crafted with Leatherworking"
+     "name": "Mortal King Legguards",
+     "source": "The Wild King in Hyjal Summit"
     },
     {
-     "name": "Mortal King Legguards",
-     "source": "The Wild King"
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Outrider's Plate Legguards",
@@ -466,16 +474,16 @@
    "slot": "Feet",
    "items": [
     {
+     "name": "Greaves of Glory",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
      "name": "Furbolg Berserker's Boots",
-     "source": "Blackmaw Hold"
+     "source": "Trash Drop (Blackmaw Hold)"
     },
     {
      "name": "Battleboots of Heroism",
-     "source": "Warrior T0.5 questline"
-    },
-    {
-     "name": "Battlechaser's Greaves",
-     "source": "Blackrock Depths"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -483,16 +491,16 @@
    "slot": "Ring 1",
    "items": [
     {
+     "name": "Band of Fallen Ambition",
+     "source": "Source not listed yet"
+    },
+    {
      "name": "Cutthroat's Signet",
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Magni's Will",
-     "source": "Reward from the quest The Princess's Surprise"
-    },
-    {
-     "name": "Painweaver Band",
-     "source": "General Drakkisath"
+     "name": "Don Julio's Band",
+     "source": "Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) in Alterac Valley"
     }
    ]
   },
@@ -500,16 +508,16 @@
    "slot": "Ring 2",
    "items": [
     {
+     "name": "Ring of Last Light",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
      "name": "Don Julio's Band",
-     "source": "Grunnda Wolfheart or Gaelden Hammersmith"
-    },
-    {
-     "name": "Magni's Will",
-     "source": "Reward from the quest The Princess's Surprise"
-    },
-    {
-     "name": "Painweaver Band",
-     "source": "General Drakkisath"
+     "source": "Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) in Alterac Valley"
     }
    ]
   },
@@ -517,8 +525,12 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Blackhand's Breadth",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Darkmoon Card: Maelstrom",
+     "source": "Reward from the quest Darkmoon Elementals Deck"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Seal of the Dawn",
@@ -530,8 +542,12 @@
    "slot": "Trinket 2",
    "items": [
     {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
      "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak"
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Seal of the Dawn",
@@ -543,16 +559,16 @@
    "slot": "Main-Hand",
    "items": [
     {
+     "name": "Deathbringer",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Yjn'raathma, Sword of the Still Wind",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
      "name": "Persuader",
      "source": "Crafted with Blacksmithing"
-    },
-    {
-     "name": "Ironfoe",
-     "source": "Emperor Dagran Thaurissan"
-    },
-    {
-     "name": "Dal'Rend's Sacred Charge",
-     "source": "Warchief Rend Blackhand"
     }
    ]
   },
@@ -560,16 +576,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Yjn'raathma, Sword of the Still Wind",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
      "name": "Persuader",
      "source": "Crafted with Blacksmithing"
     },
     {
      "name": "Flurry Axe",
      "source": "World drop"
-    },
-    {
-     "name": "Stormstrike Hammer",
-     "source": "Alterac Valley Revered"
     }
    ]
   },
@@ -577,16 +593,16 @@
    "slot": "Two-Hand",
    "items": [
     {
+     "name": "Wyr'raendor, the Rotcleaver",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
      "name": "Destiny",
      "source": "World drop"
     },
     {
      "name": "Blackblade of Shahram",
-     "source": "General Drakkisath"
-    },
-    {
-     "name": "The Unstoppable Force",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -594,16 +610,16 @@
    "slot": "Ranged",
    "items": [
     {
+     "name": "Crystalstring Hornbow",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
      "name": "Bloodseeker",
      "source": "Reward from the quest Hero of the Stormpike"
     },
     {
      "name": "Blackcrow",
-     "source": "Shadow Hunter Vosh'gajin"
-    },
-    {
-     "name": "Satyr's Bow",
-     "source": "Zevrim Thornhoof"
+     "source": "Shadow Hunter Vosh'gajin in Blackrock Spire"
     }
    ]
   }

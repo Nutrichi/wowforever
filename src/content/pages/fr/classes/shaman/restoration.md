@@ -3,7 +3,7 @@ title: "Restoration Shaman dans WoW Forever : le guide"
 metaTitle: "WoW Forever Restoration Shaman : build de soins, totems, mana"
 description: "Le Restoration Shaman dans WoW Forever : le build de soins niveau 60, Water Shield, Riptide et Chain Heal, les totems, le mana, les stats et les races."
 short: "Restoration Shaman"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: fr
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Qu'est-ce qui change pour le Restoration Shaman dans Forever ?"
     a: "Riptide, Water Shield et Mindfulness. Les totems marchent maintenant pour tout le raid, et Totemic Call ramène vos totems actifs vers vous. Les soins au survol de la souris sont intégrés au jeu."
   - q: "Que fait Riptide ?"
-    a: "Un soin sur la durée instantané de 15 secondes, et un Chain Heal lancé directement sur cette cible soigne 25 % de plus. Depuis les notes de développement du 2 novembre, il ne soigne plus immédiatement et a une recharge de 12 secondes."
+    a: "Un soin instantané qui soigne une fois tout de suite puis sur 15 secondes, avec une recharge de 8 secondes. Un Chain Heal lancé directement sur cette cible soigne 50 % de plus."
   - q: "Comment un Restoration Shaman garde-t-il son mana ?"
     a: "Spirit sur l'équipement, Mindfulness pour 50 % de votre régénération de mana pendant l'incantation, Water Shield sur les soins critiques, Mana Spring Totem en permanence et Mana Tide Totem quand le groupe est à sec."
   - q: "Quelles stats pour un Restoration Shaman ?"
@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
-> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Riptide a un temps de recharge de 8 secondes (contre 12), soigne une fois tout de suite, reçoit deux fois plus de la puissance des sorts et ajoute 50 % à Chain Heal. Purification rend aussi Healing Wave et Chain Heal jusqu'à 0,5 seconde plus rapides, Tidal Focus économise jusqu'à 10 % de mana et Mana Tide Totem donne 25 % de plus. Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/shamans-lose-lava-burst-before-the-launch/).
-
 Le Restoration Shaman de WoW Forever soigne avec quelques sorts simples et comble le reste avec de l'utilitaire. Chain Heal est le grand soin de groupe, Lesser Healing Wave sauve une cible en difficulté, et vos totems renforcent tout le raid. Nouveaux dans Forever : Riptide, Water Shield et Mindfulness, qui s'attaquent au plus vieux problème de la spec, le mana. Ce guide couvre le build niveau 60, les talents clés, la priorité de soins, les totems, le mana, les stats et les races.
 
 | | |
@@ -101,17 +97,17 @@ Un autre build de raid met 41 points en Restoration et seulement 10 en Enhanceme
 | Talent | Ce qu'il fait dans Forever |
 |---|---|
 | **Improved Healing Wave** | Healing Wave s'incante 0,5 seconde plus vite |
-| **Tidal Focus** | À 3/5 : les sorts de soins coûtent 3 % de mana en moins, et 3 % de chances de toucher en plus |
+| **Tidal Focus** | À 3/5 : les sorts de soins coûtent 6 % de mana en moins, et 3 % de chances de toucher en plus |
 | **Mindfulness** | 50 % de votre régénération de mana continue pendant l'incantation |
 | **Ancestral Healing** | Un soin critique augmente l'armure de la cible de 25 % pendant 15 secondes |
 | **Water Shield** | Trois globes d'eau ; un coup reçu ou un sort critique rend 2 % de votre mana maximum par globe |
 | **Tidal Mastery** | Jusqu'à 5 % de chances de critique en plus pour les sorts de soins |
 | **Restorative Totems** | À 4/5 : Mana Spring Totem 20 % plus fort, Healing Stream Totem 40 % plus fort |
-| **Mana Tide Totem** | Un totem qui rend 88 mana toutes les 3 secondes pendant 12 secondes au groupe à 30 mètres |
+| **Mana Tide Totem** | Un totem qui rend 110 mana toutes les 3 secondes pendant 12 secondes au groupe à 30 mètres |
 | **Nature's Swiftness** | Votre prochain sort de Nature avec temps d'incantation devient instantané |
-| **Riptide** | Un soin sur la durée de 15 secondes, recharge de 12 secondes, et 25 % de soins en plus pour Chain Heal sur cette cible |
+| **Riptide** | Un soin direct plus un soin sur la durée de 15 secondes, recharge de 8 secondes, et 50 % de soins en plus pour Chain Heal sur cette cible |
 
-Water Shield ne donne pas de mana passif dans Forever, mais avec beaucoup de soins critiques, ça finit par compter. Riptide est le dernier talent de l'arbre, au septième rang.
+Water Shield ne donne pas de mana passif dans Forever, mais avec beaucoup de soins critiques, ça finit par compter. Purification rend aussi Healing Wave et Chain Heal jusqu'à 0,5 seconde plus rapides. Riptide est le dernier talent de l'arbre, au septième rang.
 
 ## Priorité de soins
 

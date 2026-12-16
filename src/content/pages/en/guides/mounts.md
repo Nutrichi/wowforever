@@ -7,7 +7,7 @@ updated: 2026-11-27
 lang: "en"
 faq:
   - q: "How many mounts are in WoW Forever?"
-    a: "133 mounts are in the game files: 41 new ones and 92 from Classic."
+    a: "135 mounts are in the game files: 43 new ones and 92 from Classic."
   - q: "Are mounts account-wide in WoW Forever?"
     a: "The tooltips mark mounts as account-wide, and the item teaches the mount instead of summoning it from your bags."
   - q: "Which mounts are new in WoW Forever?"
@@ -17,11 +17,11 @@ sources:
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
 ---
 
-World of Warcraft: Forever has 133 mounts in its files: 41 new ones and 92 from Classic. This guide lists all of them with where they come from, and every mount has a page of its own with the item, the source and what it needs.
+World of Warcraft: Forever has 135 mounts in its files: 43 new ones and 92 from Classic. This guide lists all of them with where they come from, and every mount has a page of its own with the item, the source and what it needs.
 
 In WoW Forever the item teaches the mount: it becomes a spell, no longer takes a spot in your bags and counts for every character on the account, according to the tooltips. Most mounts still need the riding skill of their race, such as Ram Riding or the new Galestrider Riding of the Skyborne. Your first mount is free: from level 40 a quest of your race, such as Your First Horse, lets you pick one. Costs, trainers and the free mount per race are in the [riding guide](/guides/riding/).
 
-The list comes from the game files and the item database of WoW Forever. For 49 mounts the files hold the mount, but where it comes from is not known yet; they have their own section and get updated as soon as that changes.
+The list comes from the game files and the item database of WoW Forever. For 51 mounts the files hold the mount, but where it comes from is not known yet; they have their own section and get updated as soon as that changes.
 
 ## New in WoW Forever
 
@@ -140,7 +140,9 @@ The list comes from the game files and the item database of WoW Forever. For 49 
 | [Dark Skeletal Horse](/guides/mounts/dark-skeletal-horse/ "wh:item=265839:q4:ability_mount_undeadhorse") | Not known yet |  |
 | [Frost Ram](/guides/mounts/frost-ram/ "wh:item=13329:q4:ability_mount_mountainram") | Not known yet |  |
 | [Frostsaber](/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Not known yet |  |
+| [Golden Rooster](/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Not known yet |  |
 | [Golden Sabercat](/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Not known yet |  |
+| [Golden Sea Turtle](/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Not known yet |  |
 | [Gray Druid Moose](/guides/mounts/gray-druid-moose/) | Not known yet |  |
 | [Gray Wolf](/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Not known yet |  |
 | [Green Devilsaur](/guides/mounts/green-devilsaur/) | Not known yet |  |

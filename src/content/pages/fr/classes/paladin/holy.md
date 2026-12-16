@@ -3,7 +3,7 @@ title: "Holy Paladin dans WoW Forever : le guide"
 metaTitle: "WoW Forever Holy Paladin : build de soins, sorts et mana"
 description: "Le Holy Paladin dans WoW Forever : le build de soins niveau 60, Holy Shock et Light's Vigil, la priorité de soins, le mana, les sceaux, les stats et les races."
 short: "Holy Paladin"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: fr
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Le Holy Paladin a-t-il un soin de groupe ?"
     a: "Oui, mais un seul sort : Light's Vigil. Votre prochain Holy Shock sur la cible soigne tout son groupe. Il est cher, gardez-le pour les moments où le groupe en a vraiment besoin."
   - q: "Que fait Infusion of Light ?"
-    a: "Un Holy Shock ou un Flash of Light critique rend votre prochain Holy Light 1 seconde plus rapide dans les 15 secondes. Lancez ce Holy Light tout de suite."
+    a: "Un Holy Shock ou un Flash of Light critique rend chaque Holy Light 1 seconde plus rapide pendant 15 secondes. Lancez vos Holy Light pendant ce temps."
   - q: "Quel sceau utilise un Holy Paladin ?"
     a: "Le plus souvent Seal of Wisdom, pour Judgement of Wisdom sur le boss, qui rend du mana à votre groupe. Seal of Light est une option dans les combats avec beaucoup de petits dégâts de zone."
   - q: "De quelles stats un Holy Paladin a-t-il besoin ?"
@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Holy Shock soigne deux fois plus avant la puissance des sorts, Oath of Light donne plus et ne coûte plus de mana, Infusion of Light dure les 15 secondes entières sans charges, Illumination rend 70 % (contre 50 %) et Light's Vigil coûte 20 % de moins. Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Mise à jour du 7 décembre :** depuis le 7 décembre Holy Shock soigne 20 % de plus avant modificateurs, et Oath of Light donne environ 50 % de plus. Les tableaux ci-dessous montrent déjà les nouvelles valeurs, plus de détails dans [notre article](/fr/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Le Holy Paladin de WoW Forever est le soigneur le plus simple du jeu. Vous lancez des soins avec temps d'incantation, soignez pour de gros chiffres et vivez des coups critiques, qui vous rendent du mana grâce à Illumination. Pas de soins sur la durée, pas de boucliers : vous soignez ce qui est blessé. Ce guide couvre le build niveau 60, Holy Shock et Light's Vigil, la priorité de soins, le mana, les sceaux, les stats et les races.
 
 | | |
@@ -102,8 +98,8 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Spiritual Focus** | 70 % de chances de ne pas perdre de temps d'incantation quand vous subissez des dégâts, pour Flash of Light, Holy Light et Light's Vigil |
 | **Reverence** | 30 % de votre régénération de mana continue pendant l'incantation |
 | **Purifying Power** | Cleanse et Purify coûtent 20 % de moins, Exorcism et Holy Wrath reviennent 33 % plus vite |
-| **Infusion of Light** | Un Holy Shock ou un Flash of Light critique rend votre prochain Holy Light 1 seconde plus rapide |
-| **Illumination** | Un soin critique rend un mana égal à 50 % du coût de base du sort |
+| **Infusion of Light** | Un Holy Shock ou un Flash of Light critique rend chaque Holy Light 1 seconde plus rapide pendant 15 secondes |
+| **Illumination** | Un soin critique rend un mana égal à 70 % du coût de base du sort |
 | **Divine Favor** | Votre prochain Flash of Light, Holy Light ou Holy Shock est critique |
 | **Divine Precision** | 8 % de chances de toucher en plus avec les sorts du Sacré, pour que Judgement et Holy Shock portent |
 | **Holy Shock** | Une décharge instantanée de dégâts du Sacré sur un ennemi, ou un soin instantané sur un allié |

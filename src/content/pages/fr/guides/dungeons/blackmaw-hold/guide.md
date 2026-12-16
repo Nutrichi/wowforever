@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Guide de Blackmaw Hold pour WoW Forever : entrée, trash, boss"
 description: "Comment rejoindre Blackmaw Hold en Azshara dans WoW Forever, les monstres à surveiller et comment battre ses sept boss et quatre rares, jusqu'à Varrox Bleakhoof."
 short: "Guide"
-updated: 2026-12-06
+updated: 2026-12-16
 lang: fr
 manual: true
 sources:
@@ -47,13 +47,15 @@ Le grand groupe de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forev
 
 Sept boss et quatre rares. Varrox Bleakhoof est le dernier, au fond d'un trou dans la salle de Clawbert.
 
-### 1. Withermaw
+L’ordre ci-dessous suit le parcours. Impaan attend sur le Defiled Peak, en haut du chemin en spirale à l’est de l’entrée. Viennent ensuite Withermaw dans la Festering Grotto et Bonesnout dans son fourré. Dans la forteresse elle-même, l’Unbound Spirit se trouve dans un passage latéral au sud, puis Elder Shaman Bloodmane, le Flesh-Eating Lasher et Clawbert. **Raccourci :** depuis le rebord juste devant l’entrée de la forteresse, sautez avec <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=130"><img class="wf-wh__icon" src="/wh/spell_magic_featherfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Slow Fall</a> ou le Walk on Air des Skyborne pour atterrir près de Clawbert et sauter presque tout le donjon. Après Varrox, nagez dans les scintillements et sautez : un courant d’air vous ramène dans la salle de Clawbert.
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247195">Withermaw</a> attend dans la Festering Grotto. Des Flesh Maggots arrivent pendant tout le combat, il frappe le tank avec Maul et son Intimidating Roar fait fuir tout le groupe pendant 8 secondes. Posez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8143"><img class="wf-wh__icon" src="/wh/spell_nature_tremortotem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tremor Totem</a> ou demandez à un prêtre de lancer <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6346"><img class="wf-wh__icon" src="/wh/spell_holy_excorcism.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear Ward</a> sur le soigneur, pour que le tank continue d'être soigné. Les larves ont peu de vie : tuez-les à mesure qu'elles arrivent. Withermaw lâche les Claws of the Great Bear pour la quête Claws That Rend, Tusks that Gore.
-
-### 2. Impaan the Imprisoner
+### 1. Impaan the Imprisoner
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247206">Impaan the Imprisoner</a> patrouille dans l'un des bosquets et lance des Shadow Bolts sur le tank. Son Imps! invoque trois diablotins qui réduisent ses dégâts subis de 99 %, alors tuez d'abord les diablotins, puis le boss. Nettoyez la zone avant de l'attirer.
+
+### 2. Withermaw
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247195">Withermaw</a> attend dans la Festering Grotto. Des Flesh Maggots arrivent pendant tout le combat, il frappe le tank avec Maul et son Intimidating Roar fait fuir tout le groupe pendant 8 secondes. Posez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8143"><img class="wf-wh__icon" src="/wh/spell_nature_tremortotem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tremor Totem</a> ou demandez à un prêtre de lancer <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6346"><img class="wf-wh__icon" src="/wh/spell_holy_excorcism.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear Ward</a> sur le soigneur, pour que le tank continue d'être soigné. Les larves ont peu de vie : tuez-les à mesure qu'elles arrivent. Withermaw lâche les Claws of the Great Bear pour la quête Claws That Rend, Tusks that Gore.
 
 ### 3. Bonesnout the Unbroken
 
@@ -63,13 +65,15 @@ Sept boss et quatre rares. Varrox Bleakhoof est le dernier, au fond d'un trou da
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247231">Unbound Spirit</a> commence quand vous parlez à <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=248765">Elder Bramblesnap</a>. En phase 1, trois Profane Totems protègent l'esprit, et Elder Bramblesnap les canalise un par un pour que vous puissiez les briser. Pendant ce temps, des Ethereal Beasts arrivent et l'esprit lance Fire Nova sur tout le groupe. Le tank prend les bêtes, les autres frappent le totem, et après chaque totem le groupe tue les bêtes. La phase 2 commence quand le troisième totem se brise : l'esprit a peu de vie et n'ajoute que Fireball sur le tank.
 
-### 5. Clawbert et le Blackmaw Behemoth
+### 5. Elder Shaman Bloodmane
+
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> n'est pas difficile. Il invoque deux Feral Spirits au début, lance Purge et Chain Lightning. Depuis les correctifs du 4 décembre, son Purge ne retire plus les améliorations des joueurs. Tuez d'abord le boss, puis les loups : ils restent quand il meurt. Il lâche le Blackmaw Ritual Totem pour la quête Blackmaw Magic.
+
+### 6. Clawbert et le Blackmaw Behemoth
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247996">Clawbert</a> chevauche le <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247207">Blackmaw Behemoth</a>, un énorme furbolg qu'il croit contrôler. Chacun a sa propre vie ; tuez Clawbert d'abord. Il lance Lightning Bolt, le Behemoth le fait tournoyer comme Improvised Weapon et réduit vos dégâts avec un rugissement. Quand Clawbert meurt, le Behemoth le mange et reprend son Lightning Bolt, plus une attaque tournoyante lente qui suit le tank : sortez-en.
 
-### 6. Elder Shaman Bloodmane
-
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247209">Elder Shaman Bloodmane</a> n'est pas difficile. Il invoque deux Feral Spirits au début, lance Purge et Chain Lightning. Depuis les correctifs du 4 décembre, son Purge ne retire plus les améliorations des joueurs. Tuez d'abord le boss, puis les loups : ils restent quand il meurt. Il lâche le Blackmaw Ritual Totem pour la quête Blackmaw Magic.
+Clawbert lance aussi Restore, qui soigne entièrement le Behemoth et ne peut pas être interrompu : raison de plus d’ignorer le Behemoth. Interrompez son Bestial Roar. Après avoir mangé Clawbert, le Behemoth se soigne à nouveau entièrement et son Thunder Roar étourdit tout le monde dans une large zone : interrompez-le aussi.
 
 ### 7. Varrox Bleakhoof
 
@@ -83,3 +87,5 @@ Quatre rares peuvent apparaître. Ils se battent plutôt comme des monstres nomm
 - **Tunnelweb Matriarch** : une araignée camouflée, facile à manquer. Elle empoisonne les joueurs et les immobilise 10 secondes dans une Web.
 - **<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247412">Mopes</a>** : seulement Shadow Bolt.
 - **<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=269111">Gortek the Apprentice</a>** : Lightning Bolt et Earth Shock. Interrompez le Lightning Bolt.
+
+Où ils apparaissent : <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247412">Mopes</a> sur le Defiled Peak après Impaan, la Tunnelweb Matriarch dans la Festering Grotto et <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=269111">Gortek the Apprentice</a> près de la rampe juste avant Clawbert.

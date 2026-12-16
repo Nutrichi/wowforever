@@ -106,8 +106,6 @@ De Wrack-PvP-build gaat dieper in Affliction voor Wrack (31/7/13). [Open hem in 
 
 ## Rotatie
 
-> **Update 10 november:** een hotfix veranderde Wrack en Soul Siphon, en de rotatie hieronder volgt die, meer in [onze post](/nl/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
-
 **Eén vijand**
 1. Stuur je demon erop af.
 2. Pull met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>. De eerste tikken zijn zwak, wat je demon tijd geeft om threat te pakken.

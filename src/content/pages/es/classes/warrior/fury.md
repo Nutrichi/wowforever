@@ -3,7 +3,7 @@ title: "Guía del Fury Warrior en WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: build de nivel 60, rotación y Rage"
 description: "El Fury Warrior en WoW Forever: la build de nivel 60 con Cruelty, Unbridled Wrath y Death Wish, la rotación, la Rage, el stance dancing, los stats, las armas y las razas."
 short: "Fury Warrior"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: es
 manual: true
 faq:
@@ -29,10 +29,6 @@ sources:
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
-> **Activo desde el 15 de diciembre** (el 16 de diciembre en Europa): Enrage gana una segunda parte: cualquier golpe recibido sigue teniendo un 30% de probabilidad de dar hasta un 10% más de daño físico, y un golpe crítico recibido ahora da siempre hasta un 25%, durante 12 segundos. Las tablas de abajo pueden mostrar todavía los valores antiguos, más en [nuestra noticia](/es/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/blizzard-raises-class-damage-and-monster-health/).
-
 El Fury Warrior de WoW Forever es el berserker: dos armas, golpes rápidos y una barra de Rage que se llena con cada crítico. La rotación es rápida y reactiva, y Cleave y Whirlwind hacen de Fury una de las mejores specs contra varios enemigos. Esta guía cubre la build de nivel 60, la rotación, la Rage, el stance dancing, los stats, las armas y las razas.
 
 | | |
@@ -51,7 +47,7 @@ El Fury Warrior de WoW Forever es el berserker: dos armas, golpes rápidos y una
 - **Unbridled Wrath** tiene ahora un 60% de probabilidad de dar 1 Rage extra en cada golpe cuerpo a cuerpo a 5/5.
 - **Furious Precision es nuevo.** Un 10% más de probabilidad de golpe con la mano secundaria a 3/3.
 - **Dual Wield Specialization hace más.** Un 25% más de daño con la mano secundaria y un 50% más de Rage de sus ataques.
-- **Enrage** da un 30% de probabilidad de un 10% más de daño físico durante 12 segundos tras recibir un golpe.
+- **Enrage** da un 30% de probabilidad de hasta un 10% más de daño físico tras cada golpe que recibes, y siempre hasta un 25% tras un golpe crítico contra ti, durante 12 segundos.
 - **Death Wish** da un 20% más de daño físico e inmunidad al miedo durante 30 segundos, pero recibes un 5% más de daño.
 - **Bloodthirst ya no depende de tu arma.** Hace el 45% de tu poder de ataque más 30, lo que lo hace fuerte con armas de una mano, y da un 10% de velocidad de movimiento.
 

@@ -36537,6 +36537,114 @@
       "id": 278486,
       "icon": "inv_pants_plate_05",
       "quality": 4
+    },
+    "Headdress of Enduring Faith": {
+      "kind": "item",
+      "id": 278318,
+      "icon": "inv_helmet_23",
+      "quality": 4
+    },
+    "Spritewing Mantle": {
+      "kind": "item",
+      "id": 278263,
+      "icon": "inv_shoulder_05",
+      "quality": 4
+    },
+    "Echoesworn Brigandine": {
+      "kind": "item",
+      "id": 278255,
+      "icon": "inv_chest_plate06",
+      "quality": 4
+    },
+    "Sayaadstep Sandals": {
+      "kind": "item",
+      "id": 278556,
+      "icon": "inv_boots_cloth_13",
+      "quality": 4
+    },
+    "Umbrinoth's Heart": {
+      "kind": "item",
+      "id": 278913,
+      "icon": "inv_misc_organ_01",
+      "quality": 4
+    },
+    "Twisted Bough of the World Tree": {
+      "kind": "item",
+      "id": 266151,
+      "icon": "7957679",
+      "quality": 4
+    },
+    "Deepburn Mantle": {
+      "kind": "item",
+      "id": 278946,
+      "icon": "inv_shoulder_03",
+      "quality": 4
+    },
+    "Gloves of Distant Self": {
+      "kind": "item",
+      "id": 278971,
+      "icon": "inv_gauntlets_20",
+      "quality": 4
+    },
+    "Signet of Darkhallow": {
+      "kind": "item",
+      "id": 278981,
+      "icon": "inv_jewelry_ring_16",
+      "quality": 4
+    },
+    "Greaves of Glory": {
+      "kind": "item",
+      "id": 280900,
+      "icon": "inv_boot_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Locket of Forbidden Love": {
+      "kind": "item",
+      "id": 279498,
+      "icon": "inv_jewelry_necklace_05",
+      "quality": 4
+    },
+    "Onyxia Tooth Pendant": {
+      "kind": "item",
+      "id": 18404,
+      "icon": "inv_jewelry_necklace_09",
+      "quality": 4
+    },
+    "Band of Fallen Ambition": {
+      "kind": "item",
+      "id": 280212,
+      "icon": "inv_jewelry_ring_ahnqiraj_05",
+      "quality": 4
+    },
+    "Ring of Last Light": {
+      "kind": "item",
+      "id": 278311,
+      "icon": "inv_jewelry_ring_34",
+      "quality": 4
+    },
+    "Deathbringer": {
+      "kind": "item",
+      "id": 17068,
+      "icon": "inv_axe_09",
+      "quality": 4
+    },
+    "Yjn'raathma, Sword of the Still Wind": {
+      "kind": "item",
+      "id": 278224,
+      "icon": "inv_sword_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Wyr'raendor, the Rotcleaver": {
+      "kind": "item",
+      "id": 278217,
+      "icon": "inv_axe_2h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Crystalstring Hornbow": {
+      "kind": "item",
+      "id": 278666,
+      "icon": "inv_bow_1h_raidbarrowc60_d_01",
+      "quality": 4
     }
   }
 }

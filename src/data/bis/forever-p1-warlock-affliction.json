@@ -5,7 +5,7 @@
  "spec": "affliction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Source not listed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Deepburn Mantle",
+     "source": "Source not listed yet"
+    },
+    {
      "name": "Demonheart Spaulders",
      "source": "Kathris in Hyjal Summit"
     },
     {
      "name": "Dreamless Sky Epaulets",
      "source": "Gharalis the Abyssal in Hyjal Summit"
-    },
-    {
-     "name": "Mantle of the Timbermaw",
-     "source": "Crafted, pattern from Timbermaw Hold (Revered)"
     }
    ]
   },
@@ -65,7 +65,7 @@
    "items": [
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Fel Cape",
@@ -102,12 +102,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Tearfall Bracers",
-     "source": "The Unforgiven in Stratholme"
-    },
-    {
      "name": "Moonwake Bands",
      "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
     }
    ]
   },
@@ -115,8 +115,8 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Demonheart Gloves",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "name": "Gloves of Distant Self",
+     "source": "Source not listed yet"
     },
     {
      "name": "Mirewoven Mitts",
@@ -187,12 +187,12 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
-    },
-    {
      "name": "Watcher's Signet of Brilliance",
      "source": "The Watchers (Revered)"
+    },
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
     }
    ]
   },
@@ -200,16 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
-    },
-    {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
+     "name": "Signet of Darkhallow",
+     "source": "Source not listed yet"
     },
     {
      "name": "Watcher's Signet of Brilliance",
      "source": "The Watchers (Revered)"
+    },
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
     }
    ]
   },
@@ -339,7 +339,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Source not listed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -355,16 +355,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Deepburn Mantle",
+     "source": "Source not listed yet"
+    },
+    {
      "name": "Demonheart Spaulders",
      "source": "Kathris in Hyjal Summit"
     },
     {
      "name": "Dreamless Sky Epaulets",
      "source": "Gharalis the Abyssal in Hyjal Summit"
-    },
-    {
-     "name": "Mantle of the Timbermaw",
-     "source": "Crafted, pattern from Timbermaw Hold (Revered)"
     }
    ]
   },
@@ -373,7 +373,7 @@
    "items": [
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Fel Cape",
@@ -410,12 +410,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Tearfall Bracers",
-     "source": "The Unforgiven in Stratholme"
-    },
-    {
      "name": "Moonwake Bands",
      "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
     }
    ]
   },
@@ -423,8 +423,8 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Demonheart Gloves",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "name": "Gloves of Distant Self",
+     "source": "Source not listed yet"
     },
     {
      "name": "Mirewoven Mitts",
@@ -495,12 +495,12 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
-    },
-    {
      "name": "Watcher's Signet of Brilliance",
      "source": "The Watchers (Revered)"
+    },
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
     }
    ]
   },
@@ -508,16 +508,16 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Emperor's Seal",
-     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
-    },
-    {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
+     "name": "Signet of Darkhallow",
+     "source": "Source not listed yet"
     },
     {
      "name": "Watcher's Signet of Brilliance",
      "source": "The Watchers (Revered)"
+    },
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
     }
    ]
   },

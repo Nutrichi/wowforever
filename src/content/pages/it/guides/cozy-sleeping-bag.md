@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: la catena di missioni completa in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: luoghi, coordinate e ricompense"
 description: "Ogni passo della catena del Cozy Sleeping Bag in WoW Forever, con le coordinate, la partenza separata per Alleanza e Orda, le missioni in ordine e quello che rende il percorso."
 short: "Cozy Sleeping Bag"
-updated: 2026-11-12
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
@@ -23,15 +23,13 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
 ---
-> **Aggiornamento del 18 novembre:** dagli hotfix del 17 novembre il sacco a pelo non funziona più in sella, si piazza solo in certi punti, come le trappole dei cacciatori, e dà un'aura Resting finché sei nella sua area.
-
 Il [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) è un oggetto che ti permette di sdraiarti ovunque e raccogliere esperienza bonus mentre riposi. È comparso in Season of Discovery ed è tornato in WoW Forever, alla fine di una catena di missioni che attraversa mezza Azeroth. L’hanno trovato i giocatori sulla beta; Blizzard non l’ha annunciato.
 
 Serve il livello 14 per cominciare.
 
 ## Cosa fa il sacco a pelo
 
-Srotolalo e sdraiati dentro. Ogni minuto di riposo dà l’1 per cento di esperienza bonus, fino al 3 per cento. Il buff tiene due ore e l’oggetto va un’ora in recupero. Finché sei nel sacco conti anche come riposato. Come si somma all’esperienza riposata, al cibo e ai campi è spiegato nella [guida all’esperienza](/it/guides/experience/).
+Srotolalo e sdraiati dentro. Si può piazzare solo in certi punti, come una trappola da cacciatore, e non in sella. Ogni minuto di riposo dà l’1 per cento di esperienza bonus, fino al 3 per cento. Il buff tiene due ore e l’oggetto va un’ora in recupero. Finché sei nel sacco conti anche come riposato. Come si somma all’esperienza riposata, al cibo e ai campi è spiegato nella [guida all’esperienza](/it/guides/experience/).
 
 **Niente sacco tuo?** Puoi anche sdraiarti nel sacco a pelo di un altro giocatore, purché tu sia nello stesso gruppo. Ottieni lo stesso buff senza fare la catena. Vedi qualcuno che riposa in un sacco? Chiedi un invito. [Di più nella nostra notizia](/it/news/no-sleeping-bag-use-one-from-your-party/).
 

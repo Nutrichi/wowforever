@@ -3,7 +3,7 @@ title: "Holy Paladin en WoW Forever: la guía"
 metaTitle: "WoW Forever Holy Paladin: build de sanación, hechizos y maná"
 description: "El Holy Paladin en WoW Forever: la build de sanación de nivel 60, Holy Shock y Light's Vigil, la prioridad de curación, el maná, los sellos, los stats y las razas."
 short: "Holy Paladin"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: es
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "¿Tiene el Holy Paladin una cura de grupo?"
     a: "Sí, pero un solo hechizo: Light's Vigil. Tu siguiente Holy Shock en el objetivo cura a todo su grupo. Es caro, así que guárdalo para cuando el grupo de verdad lo necesite."
   - q: "¿Qué hace Infusion of Light?"
-    a: "Un Holy Shock o un Flash of Light crítico hace tu siguiente Holy Light 1 segundo más rápido en los 15 segundos siguientes. Usa ese Holy Light enseguida."
+    a: "Un Holy Shock o un Flash of Light crítico hace cada Holy Light 1 segundo más rápido durante 15 segundos. Lanza tus Holy Light en ese tiempo."
   - q: "¿Qué sello usa un Holy Paladin?"
     a: "Casi siempre Seal of Wisdom, para dejar Judgement of Wisdom en el jefe, que devuelve maná a tu grupo. Seal of Light es una opción en combates con mucho daño pequeño en área."
   - q: "¿Qué stats necesita un Holy Paladin?"
@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
 ---
-> **Activo desde el 15 de diciembre** (el 16 de diciembre en Europa): Holy Shock cura el doble antes del poder con hechizos, Oath of Light da más y no cuesta maná, Infusion of Light dura los 15 segundos completos sin cargas, Illumination devuelve el 70% (antes el 50%) y Light's Vigil cuesta un 20% menos. Las tablas de abajo pueden mostrar todavía los valores antiguos, más en [nuestra noticia](/es/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Actualización del 7 de diciembre:** desde el 7 de diciembre Holy Shock cura un 20% más antes de modificadores, y Oath of Light da un 50% más. Las tablas de abajo ya muestran los nuevos valores, más en [nuestro artículo](/es/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 El Holy Paladin de WoW Forever es el sanador más sencillo del juego. Lanzas curas con tiempo de lanzamiento, curas por cifras grandes y vives de los críticos, que te devuelven maná gracias a Illumination. No tienes curación en el tiempo ni escudos: curas lo que está herido. Esta guía cubre la build de nivel 60, Holy Shock y Light's Vigil, la prioridad de curación, el maná, los sellos, los stats y las razas.
 
 | | |
@@ -102,10 +98,10 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | **Spiritual Focus** | Un 70% de probabilidad de no perder tiempo de lanzamiento al recibir daño, para Flash of Light, Holy Light y Light's Vigil |
 | **Reverence** | El 30% de tu regeneración de maná sigue mientras lanzas |
 | **Purifying Power** | Cleanse y Purify cuestan un 20% menos, Exorcism y Holy Wrath vuelven un 33% antes |
-| **Infusion of Light** | Un Holy Shock o Flash of Light crítico hace tu siguiente Holy Light 1 segundo más rápido |
-| **Illumination** | Una cura crítica devuelve maná igual al 50% del coste base del hechizo |
+| **Infusion of Light** | Un Holy Shock o Flash of Light crítico hace cada Holy Light 1 segundo más rápido durante 15 segundos |
+| **Illumination** | Una cura crítica devuelve maná igual al 70% del coste base del hechizo |
 | **Divine Favor** | Tu siguiente Flash of Light, Holy Light o Holy Shock es crítico |
-| **Divine Precision** | Un 18% más de probabilidad de golpe con hechizos Sagrados, para que Judgement y Holy Shock impacten |
+| **Divine Precision** | Un 8% más de probabilidad de golpe con hechizos Sagrados, para que Judgement y Holy Shock impacten |
 | **Holy Shock** | Una descarga instantánea de daño Sagrado a un enemigo, o una cura instantánea a un aliado |
 | **Holy Power** | Un 15% más de crítico para Holy Shock y Holy Strike, un 5% para los demás hechizos |
 | **Light's Vigil** | Tu siguiente Holy Shock en el objetivo no tiene reutilización y cura a todo su grupo |

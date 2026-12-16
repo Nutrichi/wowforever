@@ -25,8 +25,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/leveling/"
 ---
-> **Actualización del 4 de noviembre:** las builds y talentos de abajo siguen los árboles nuevos de las notas de desarrollo del 2 de noviembre, más en [nuestra noticia](/es/news/shamans-lose-lava-burst-before-the-launch/).
-
 El Shaman de WoW Forever es bienvenido en cualquier grupo: fuertes beneficios de tótems, un Ghost Wolf instantáneo con Improved Ghost Wolf y tres especializaciones que funcionan todas. Puedes ser un guerrero de hechizos cuerpo a cuerpo, un lanzador que arroja rayos y fuego, o un sanador. Esta guía cubre la rotación inicial, las builds de talentos, los niveles clave, las misiones de tótems, las armas de Call of Air, las zonas, el equipo, los tótems y el maná.
 
 | | |

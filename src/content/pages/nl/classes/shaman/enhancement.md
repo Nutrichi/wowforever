@@ -31,12 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update 7 december:** sinds 7 december geeft Maelstrom Weapon ook 1/3/5/7/9% spell hit, en doet Lightning Bolt 3/6/9/12/15% meer schade per stack. De tabellen hieronder tonen al de nieuwe waarden, meer in [onze post](/nl/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Update 12 november:** door een vertraging kwam de hotfix van 10 november pas op 12 november om 19.45 Belgische tijd op de realms. Hij veranderde Stormstrike, Mental Dexterity en Maelstrom Weapon, en een weapon imbue werkt nu naast een wapentotem. Deze gids volgt de nieuwe waarden, meer in [onze post](/nl/news/enhancement-changes-go-live-two-days-late/).
-
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/shamans-lose-lava-burst-before-the-launch/).
-
 De Enhancement Shaman in WoW Forever vecht in melee en mengt er spells door. Een traag tweehandig wapen met Windfury Weapon levert de grote klappen, terwijl Stormstrike en Maelstrom Weapon Lightning Bolt aan de rotatie toevoegen. Totems maken je welkom in elke groep. Deze gids behandelt de build voor level 60, de belangrijkste talenten, de rotatie, totems, mana, tanken, stats en races.
 
 | | |
@@ -177,8 +171,6 @@ Tanken werkt tijdens het levelen, met nadelen: geen echte taunt, geen verdedigen
 - **Vaardigheden:** Rockbiter Weapon voor damage en threat, Lightning Shield altijd actief, Earth Shock zodra hij klaar is voor extra threat. De rest van de rotatie blijft gelijk. Zet Stoneskin Totem neer als het kan.
 
 ## Stats en gear
-
-> **Update 10 november:** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=280604"><img class="wf-wh__icon" src="/wh/inv_mace_42.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rage of the Storm</a> heeft nu +16 Strength in plaats van +12 Intellect, en een snelheid van 3.6, meer in [onze post](/nl/news/rage-of-the-storm-swaps-intellect-for-strength/). Strength is nu de sterkste stat voor Enhancement, meer in [de post over de hotfix](/nl/news/enhancement-shamans-turn-back-to-windfury/).
 
 Op level 60 is de volgorde: hit tot 8%, expertise tot 6,5%, critical strike chance, Strength, Intellect, spell penetration, haste, Agility, spell damage, attack power, Spirit, Stamina. Wat elke stat doet:
 

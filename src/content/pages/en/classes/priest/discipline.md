@@ -3,7 +3,7 @@ title: "Discipline Priest guide for WoW Forever"
 metaTitle: "WoW Forever Discipline Priest: 31/20/0 build, Penance and stats"
 description: "The Discipline Priest in WoW Forever: the 31/20/0 build for level 60, Penance, Divine Aegis, Renewed Hope and Power Infusion, tank healing, mana, stats and races."
 short: "Discipline Priest"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 faq:
   - q: "Is Discipline Priest good in WoW Forever?"
@@ -26,8 +26,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/discipline/"
 ---
-> **Live since 15 December** (16 December in Europe): Soul Warding makes Power Word: Shield 60% cheaper (was 15%), Penance heals twice as much, and Power Infusion always buffs you as well and now boosts Power Word: Shield. The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 The Discipline Priest in WoW Forever shields and heals, with Penance as a new burst heal and Divine Aegis that turns critical heals into extra shields. It is the best tank healer of the three Priest specs, and Power Infusion makes another caster a lot stronger. This guide covers the build, healing per situation, mana, stats and gear.
 
 | | |
@@ -43,10 +41,10 @@ The Discipline Priest in WoW Forever shields and heals, with Penance as a new bu
 ## What changes for Discipline
 
 - **Penance is new.** Three bursts of holy light over 2 seconds that heal an ally or damage an enemy.
-- **Soul Warding is new.** Power Word: Shield gets a 4 seconds shorter cooldown and costs 15% less mana.
+- **Soul Warding is new.** Power Word: Shield gets a 4 seconds shorter cooldown and costs 60% less mana.
 - **Renewed Hope is new.** 10% more critical strike chance for direct heals on targets with Weakened Soul, and Weakened Soul runs out 5 seconds sooner.
 - **Divine Aegis is new.** A non-periodic critical heal also gives a shield for 15% of the healing, up to 1,200 damage.
-- **Power Infusion is now 20% for 15 seconds.** More spell damage and healing for the target.
+- **Power Infusion is now 20% for 15 seconds.** More spell damage and healing for the target and always for you as well, and Power Word: Shield gains from it too.
 - **Meditation is stronger.** 50% of your mana regeneration keeps going while you cast.
 - **Twin Disciplines is new.** 5% more damage and healing from your instant spells.
 
@@ -106,7 +104,7 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | **Penance** | A channeled burst heal, or damage on an enemy in a pinch |
 | **Renewed Hope** | More critical heals on shielded targets, and the next shield sooner |
 | **Divine Aegis** | Every non-periodic critical heal leaves an extra shield |
-| **Power Infusion** | 20% more spell damage and healing for 15 seconds on a target of your choice |
+| **Power Infusion** | 20% more spell damage and healing for 15 seconds on a target of your choice and on yourself |
 | **Inspiration** | 25% more Armor for 15 seconds after a non-periodic critical heal. Almost all your heals count |
 
 ## Healing per situation

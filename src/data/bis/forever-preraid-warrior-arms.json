@@ -5,7 +5,7 @@
  "spec": "arms",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -255,6 +255,23 @@
      "source": "Baron Rivendare"
     }
    ]
+  },
+  {
+   "slot": "Ranged",
+   "items": [
+    {
+     "name": "Bloodseeker",
+     "source": "Reward from the quest Hero of the Stormpike or Hero of the Frostwolf"
+    },
+    {
+     "name": "Satyr's Bow",
+     "source": "Zevrim Thornhoof"
+    },
+    {
+     "name": "Deep Jungle Rifle",
+     "source": "Thunderhoof"
+    }
+   ]
   }
  ],
  "horde": [
@@ -502,6 +519,23 @@
     {
      "name": "Runeblade of Baron Rivendare",
      "source": "Baron Rivendare"
+    }
+   ]
+  },
+  {
+   "slot": "Ranged",
+   "items": [
+    {
+     "name": "Bloodseeker",
+     "source": "Reward from the quest Hero of the Stormpike or Hero of the Frostwolf"
+    },
+    {
+     "name": "Satyr's Bow",
+     "source": "Zevrim Thornhoof"
+    },
+    {
+     "name": "Deep Jungle Rifle",
+     "source": "Thunderhoof"
     }
    ]
   }

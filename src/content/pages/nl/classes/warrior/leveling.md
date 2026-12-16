@@ -23,8 +23,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/leveling/"
 ---
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/blizzard-raises-class-damage-and-monster-health/).
-
 De Warrior groeit met elk level. In het begin druk je vooral Heroic Strike en laat je Rend tikken. Er komen meer instant aanvallen bij naarmate je levelt, en met de grote talenten vanaf level 40 voel je echt wat de class kan. Je kiest tussen Arms, Fury en Protection, en alle drie levelen goed. Deze gids behandelt de builds, de rotatie, de belangrijke levels, de classquests en hoe stances en Rage werken.
 
 | | |

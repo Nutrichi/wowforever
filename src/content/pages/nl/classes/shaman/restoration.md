@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: de gids"
 metaTitle: "WoW Forever Restoration Shaman: healbuild, totems, mana"
 description: "De Restoration Shaman in WoW Forever: de healbuild voor level 60, Water Shield, Riptide en Chain Heal, totems, mana, stats en races."
 short: "Restoration Shaman"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Wat is nieuw voor de Restoration Shaman in Forever?"
     a: "Riptide, Water Shield en Mindfulness. Totems werken nu voor de hele raid, en Totemic Call haalt je actieve totems naar je toe. Mouseover-healing zit in het spel zelf."
   - q: "Wat doet Riptide?"
-    a: "Een instant heal over time van 15 seconden, en Chain Heal die je rechtstreeks op dat doelwit cast, heelt 25% meer. Sinds de ontwikkelnotities van 2 november heelt hij niet meer meteen en heeft hij een cooldown van 12 seconden."
+    a: "Een instant heal die meteen één keer heelt en daarna over 15 seconden, met een cooldown van 8 seconden. Chain Heal die je rechtstreeks op dat doelwit cast, heelt 50% meer."
   - q: "Hoe houdt een Restoration Shaman zijn mana op peil?"
     a: "Spirit op gear, Mindfulness voor 50% van je manaregeneratie terwijl je cast, Water Shield bij kritieke heals, altijd Mana Spring Totem en Mana Tide Totem als de groep droogvalt."
   - q: "Welke stats heeft een Restoration Shaman nodig?"
@@ -29,10 +29,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/restoration/"
 ---
-> **Live sinds 15 december** (16 december in Europa): Riptide heeft een cooldown van 8 seconden (was 12), healt meteen één keer, krijgt dubbel zoveel uit spell power en geeft Chain Heal 50% meer. Purification maakt Healing Wave en Chain Heal ook tot 0,5 seconden sneller, Tidal Focus bespaart tot 10% mana en Mana Tide Totem geeft 25% meer. De tabellen hieronder kunnen voorlopig nog de oude waarden tonen, meer in [ons bericht](/nl/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Update 4 november:** de builds en talenten hieronder volgen de nieuwe bomen uit de ontwikkelnotities van 2 november, meer in [onze post](/nl/news/shamans-lose-lava-burst-before-the-launch/).
-
 De Restoration Shaman in WoW Forever heelt met een paar eenvoudige spells en vult de rest op met utility. Chain Heal is de grote groepsheal, Lesser Healing Wave redt een doelwit in nood, en je totems buffen de hele raid. Nieuw in Forever zijn Riptide, Water Shield en Mindfulness, die het oudste probleem van de spec aanpakken: mana. Deze gids behandelt de build voor level 60, de belangrijkste talenten, de healprioriteit, totems, mana, stats en races.
 
 | | |
@@ -101,17 +97,17 @@ Een andere raidbuild zet 41 punten in Restoration en maar 10 in Enhancement (0/1
 | Talent | Wat het doet in Forever |
 |---|---|
 | **Improved Healing Wave** | Healing Wave cast 0,5 seconden sneller |
-| **Tidal Focus** | Op 3/5: healspells kosten 3% minder mana, en 3% meer kans om te raken |
+| **Tidal Focus** | Op 3/5: healspells kosten 6% minder mana, en 3% meer kans om te raken |
 | **Mindfulness** | 50% van je manaregeneratie loopt door terwijl je cast |
 | **Ancestral Healing** | Een kritieke heal verhoogt de armor van het doelwit 15 seconden met 25% |
 | **Water Shield** | Drie waterbollen; een treffer op jou of een kritieke spell geeft per bol 2% van je maximale mana terug |
 | **Tidal Mastery** | Tot 5% meer critical strike chance voor healspells |
 | **Restorative Totems** | Op 4/5: Mana Spring Totem 20% sterker, Healing Stream Totem 40% sterker |
-| **Mana Tide Totem** | Een totem die 12 seconden lang elke 3 seconden 88 mana teruggeeft aan de groep binnen 30 yards |
+| **Mana Tide Totem** | Een totem die 12 seconden lang elke 3 seconden 110 mana teruggeeft aan de groep binnen 30 yards |
 | **Nature's Swiftness** | Je volgende Nature-spell met een casttijd is instant |
-| **Riptide** | Een heal over time van 15 seconden, 12 seconden cooldown, en 25% meer genezing van Chain Heal op dat doelwit |
+| **Riptide** | Een directe heal plus een heal over time van 15 seconden, 8 seconden cooldown, en 50% meer genezing van Chain Heal op dat doelwit |
 
-Water Shield geeft in Forever geen passieve mana, maar met veel kritieke heals telt het op. Riptide is het laatste talent van de boom, in de zevende rij.
+Water Shield geeft in Forever geen passieve mana, maar met veel kritieke heals telt het op. Purification maakt Healing Wave en Chain Heal ook tot 0,5 seconden sneller. Riptide is het laatste talent van de boom, in de zevende rij.
 
 ## Healprioriteit
 

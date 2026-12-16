@@ -28,8 +28,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
 ---
-> **Update 6 December:** since the hotfixes of 4 December, Arcane Shot deals about 30% less damage, Hunter's Mark and Trueshot Aura give 90 ranged attack power, Lone Wolf gives 15%, Volley has a 30 second cooldown, Summon Hawk deals about 25% less and Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. This guide follows the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 The Survival Hunter in WoW Forever fights at range and in melee. You weave Raptor Strike, Mongoose Bite and the new Strider Kick into your shots, or you stay in melee the whole fight. New talents make melee attacks and traps much stronger, and Lone Wolf adds damage without a pet. This guide covers the level 60 build, the rotation, melee weaving, mana, stats and races.
 
 | | |

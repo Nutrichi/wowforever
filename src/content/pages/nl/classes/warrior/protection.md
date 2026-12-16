@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/protection/"
 ---
-> **Live sinds 15 december** (16 december in Europa): Iron Will wordt een talent van 3 punten dat Fear- en Stun-effecten tot 15% korter maakt (was 5 punten voor dezelfde 15%). De tabellen hieronder kunnen voorlopig nog de oude waarden tonen, meer in [ons bericht](/nl/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 De Protection Warrior in WoW Forever is de klassieke ridder: zware armor, een groot shield en geen magie, alleen kreten, stampen en klappen. Nieuwe talenten geven Rage bij elke block, dodge en parry, en Vanguard laat je chargen in Defensive Stance. Deze gids behandelt de build voor level 60, de threat-rotatie, debuffs, Rage, stats, gear en races.
 
 | | |

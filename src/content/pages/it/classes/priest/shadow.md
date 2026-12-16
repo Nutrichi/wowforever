@@ -31,8 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
 ---
-> **Aggiornamento del 7 dicembre:** dal 7 dicembre Shadow Weaving dà il 3% di danni da ombra per accumulo, e Improved Mind Flay aumenta ogni tick successivo del 18/25%. Le tabelle qui sotto mostrano già i nuovi valori, di più nel [nostro articolo](/it/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 Lo Shadow Priest di WoW Forever infligge danni d’Ombra con due incantesimi di danno nel tempo, Mind Blast e Mind Flay, e intanto cura il gruppo con Vampiric Embrace. Il mana è raramente un problema. La mobilità sì: il Priest non ha quasi strumenti per muoversi. Questa guida tratta la build, la rotazione, Shadowform, il mana, le stats e l’equipaggiamento.
 
 | | |

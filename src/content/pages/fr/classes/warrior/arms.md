@@ -3,7 +3,7 @@ title: "Guide de l’Arms Warrior dans WoW Forever"
 metaTitle: "WoW Forever Arms Warrior : build niveau 60, Rend, Overpower et Rage"
 description: "L’Arms Warrior dans WoW Forever : le build niveau 60 avec Bloodthrill, Improved Slam et Sweeping Strikes, la rotation, Rend et Overpower, la Rage, les stats et les races."
 short: "Arms Warrior"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: fr
 manual: true
 faq:
@@ -29,16 +29,12 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
 ---
-> **En jeu depuis le 15 décembre** (le 16 décembre en Europe) : Spearing Strike génère 15 Rage au lieu d'en coûter, a un temps de recharge de 15 secondes (contre 20) et inflige aussi ses dégâts en plus aux cibles avec un bouclier d'absorption physique, et Mortal Strike inflige 150 % des dégâts de l'arme (contre 100 %). Les tableaux ci-dessous peuvent encore montrer les anciennes valeurs pour l'instant, plus dans [notre article](/fr/news/healer-buffs-and-warrior-changes-are-now-live/).
-
-> **Mise à jour du 4 novembre :** les builds et talents ci-dessous suivent les nouveaux arbres des notes de développement du 2 novembre, plus de détails dans [notre article](/fr/news/blizzard-raises-class-damage-and-monster-health/).
-
 L’Arms Warrior de WoW Forever manie une grande arme lente. Rend continue de saigner, Overpower s’allume encore et encore, et chaque coup arrache un morceau visible à l’ennemi. Beaucoup de ses talents penchent vers le PvP, ce qui fait d’Arms le choix naturel pour les champs de bataille. Ce guide couvre le build niveau 60, la rotation, Rend et Overpower, la Rage, les stats, les armes et les races.
 
 | | |
 |---|---|
 | Rôle | Dégâts en mêlée avec une arme à deux mains |
-| Build au niveau 60 | 32/17/2 |
+| Build au niveau 60 | 32/18/1 |
 | Talents clés | Improved Rend, Improved Overpower, Bloodthrill, Improved Slam, Impale, Two-Handed Weapon Specialization |
 | Force | Gros coups, cleave fort avec Sweeping Strikes |
 | Faiblesse | Jeu lent, techniques plus adaptées au PvP |
@@ -50,7 +46,7 @@ L’Arms Warrior de WoW Forever manie une grande arme lente. Rend continue de sa
 - **Bloodthrill est nouveau.** Les attaques de main droite sur une cible avec votre Rend ont 20 % de chances de rendre Overpower utilisable, à 2/2.
 - **Improved Rend** donne à Rend 35 % de dégâts de saignement en plus à 3/3.
 - **Improved Slam fait bien plus.** Incantation et temps de recharge global plus courts, coup non interrompu et temps de recharge réduit de 5 secondes.
-- **Spearing Strike est nouveau.** 75 % des dégâts de l’arme, et 75 % de plus contre les Géants, les Draconiens et les cibles montées, qu’il fait descendre de leur monture.
+- **Spearing Strike est nouveau.** 75 % des dégâts de l’arme, et 75 % de plus contre les Géants, les Draconiens, les cibles montées, qu’il fait descendre de leur monture, et les cibles avec un bouclier d’absorption Physique. Il rapporte 15 Rage et a une recharge de 15 secondes.
 - **Impale** augmente maintenant de 20 % le bonus de dégâts critiques de vos techniques à 2/2.
 - **Weaponmaster est nouveau.** Un bonus par type d’arme : critiques avec haches et armes d’hast, pénétration d’armure avec masses et bâtons, attaques en plus avec épées.
 
@@ -66,9 +62,9 @@ L’Arms Warrior de WoW Forever manie une grande arme lente. Rend continue de sa
 
 Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
 
-### Build de raid, 32/17/2
+### Build de raid, 32/18/1
 
-32 points en Arms, 17 en Fury et 2 en Protection. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warrior/?t=30303213132215201-05500005002-2).
+32 points en Arms, 18 en Fury et 1 en Protection. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warrior/?t=30303213132215201-05050005012-1).
 
 | Talent | Points |
 |---|---|
@@ -87,14 +83,17 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Improved Slam** | 2/2 |
 | **Mortal Strike** | 1/1 |
 | **Cruelty** | 5/5 |
-| **Lingering Rage** | 5/5 |
+| **Unbridled Wrath** | 5/5 |
 | **Enrage** | 5/5 |
+| **Reckless Swings** | 1/1 |
 | **Improved Execute** | 2/2 |
-| **Improved Bloodrage** | 2/2 |
+| **Improved Bloodrage** | 1/2 |
+
+Deux points sont libres. Lingering Rage à la place d’Unbridled Wrath donne plus de dégâts hors des combats de boss ; sur un seul boss, Unbridled Wrath n’est meilleur que d’environ 0,3 %. Un second point dans Improved Bloodrage à la place de Reckless Swings est plus simple si Arms est nouveau pour vous.
 
 ### Build de leveling, 35/16/0
 
-Le build de leveling prend d’abord les talents qui aident à tuer seul. [L’ouvrir dans le calculateur de talents](/fr/talents/warrior/?t=05323213032215201-05500105). Le [build de leveling du Warrior](/fr/leveling/warrior/) donne le talent de chaque niveau.
+Le build de leveling prend d’abord les talents qui aident à tuer seul. [L’ouvrir dans le calculateur de talents](/fr/talents/warrior/?t=04323213132215201-05500105). Le [build de leveling du Warrior](/fr/leveling/warrior/) donne le talent de chaque niveau.
 
 ### Build PvP, 35/16/0
 
@@ -110,21 +109,25 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Improved Slam** | Fait de Slam un remplissage presque instantané qui ne réinitialise pas votre coup |
 | **Impale** | 20 % de bonus de dégâts critiques en plus pour vos techniques |
 | **Two-Handed Weapon Specialization** | 6 % de dégâts en plus avec les armes à deux mains à 3/3 |
-| **Mortal Strike** | L’une de vos attaques les plus fortes en toute situation |
+| **Mortal Strike** | 150 % des dégâts de l’arme, l’une de vos attaques les plus fortes en toute situation |
 | **Weaponmaster** | Un bonus par type d’arme |
 
 ## Rotation
 
 À partir du réglage du 15 décembre (16 décembre en Europe), Spearing Strike donne 15 points de Rage au lieu d’en coûter, et Mortal Strike frappe pour 150 % des dégâts de l’arme. Cet ordre en tient déjà compte.
 
-1. Gardez Rend sur la cible.
-2. Spearing Strike, tant que vous avez moins de 85 de Rage.
-3. Mortal Strike.
-4. Overpower dès qu’il s’allume.
-5. Slam.
-6. Gardez 5 cumuls de Sunder Armor, sauf si un Guerrier Protection ou Fury s’en charge.
-7. Heroic Strike au-dessus de 50 de Rage, mais pas en phase d’Execute sous 20 %.
-8. Thunder Clap et Demoralizing Shout, si vous êtes le seul Guerrier.
+1. Battle Shout avant le combat.
+2. Reckless Swings 0,75 seconde avant d’engager, par exemple au pull ou après être sorti d’une mécanique.
+3. Gardez Rend sur la cible.
+4. Spearing Strike, tant que vous avez moins de 85 de Rage.
+5. Mortal Strike.
+6. Overpower dès qu’il s’allume.
+7. Execute sous 20 %.
+8. Slam.
+9. Gardez 5 cumuls de Sunder Armor, sauf si un Guerrier Protection ou Fury s’en charge.
+10. Heroic Strike au-dessus de 50 de Rage, mais pas en phase d’Execute sous 20 %.
+11. Reckless Swings.
+12. Thunder Clap et Demoralizing Shout, si vous êtes le seul Guerrier.
 
 Contre plusieurs ennemis, gardez de la Rage avant Sweeping Strikes, puis enchaînez Sweeping Strikes, Mortal Strike, Overpower et Whirlwind. Cleave seulement au-dessus de 50 de Rage, tant que Sweeping Strikes revient dans plus de 5 secondes. Gardez Battle Shout actif.
 
@@ -132,7 +135,7 @@ Contre plusieurs ennemis, gardez de la Rage avant Sweeping Strikes, puis enchaî
 
 - **Retaliation** et **Shield Wall** quand c’est vous la cible.
 - **Berserker Rage** pour ignorer les effets de peur et de neutralisation.
-- **Recklessness** est le temps de recharge offensif le plus fort du jeu.
+- **Recklessness** est le temps de recharge offensif le plus fort du jeu. Utilisez-le quand deux choses se rejoignent : un proc de bijou avec Sweeping Strikes, ou la phase d’Execute pendant que le boss subit des dégâts supplémentaires.
 - **Bloodrage** librement, pour plus de Rage.
 
 ## Mobilité

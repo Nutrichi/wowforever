@@ -1213,6 +1213,34 @@
    }
   },
   {
+   "slug": "golden-rooster",
+   "name": "Golden Rooster",
+   "icon": "8426877",
+   "quality": 4,
+   "new": true,
+   "kind": "unknown",
+   "zones": [],
+   "level": 60,
+   "riding": "Journeyman Riding",
+   "fast": false,
+   "source": {
+    "en": "Not known yet",
+    "nl": "Nog niet bekend",
+    "fr": "Pas encore connue",
+    "es": "Aún no se sabe",
+    "it": "Non ancora noto",
+    "de": "Noch nicht bekannt"
+   },
+   "where": {
+    "en": "",
+    "nl": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "de": ""
+   }
+  },
+  {
    "slug": "golden-sabercat",
    "name": "Golden Sabercat",
    "icon": "ability_mount_jungletiger",
@@ -1222,6 +1250,34 @@
    "zones": [],
    "level": null,
    "riding": null,
+   "fast": false,
+   "source": {
+    "en": "Not known yet",
+    "nl": "Nog niet bekend",
+    "fr": "Pas encore connue",
+    "es": "Aún no se sabe",
+    "it": "Non ancora noto",
+    "de": "Noch nicht bekannt"
+   },
+   "where": {
+    "en": "",
+    "nl": "",
+    "fr": "",
+    "es": "",
+    "it": "",
+    "de": ""
+   }
+  },
+  {
+   "slug": "golden-sea-turtle",
+   "name": "Golden Sea Turtle",
+   "icon": "8517112",
+   "quality": 4,
+   "new": true,
+   "kind": "unknown",
+   "zones": [],
+   "level": 60,
+   "riding": "Journeyman Riding",
    "fast": false,
    "source": {
     "en": "Not known yet",

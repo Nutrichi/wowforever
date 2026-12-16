@@ -40,6 +40,9 @@ const size = wide ? 22 : 20;
 
 <style>
   .wf-rxp {
+    /* Nooit krimpen (Nutri, 16 december 2026): in fr/es/it/de liep de langere tekst in Safari over de rand
+       zodra de balk vol zat. Past hij niet, dan laat SecondBar eerst Ko-fi, zoeken en Journey wijken. */
+    flex: none;
     display: inline-flex;
     align-items: center;
     gap: 7px;

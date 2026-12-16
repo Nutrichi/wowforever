@@ -26,8 +26,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/protection/"
 ---
-> **Live since 15 December** (16 December in Europe): Iron Will becomes a 3 point talent that shortens Fear and Stun effects by up to 15% (was 5 points for the same 15%). The tables below may still show the old values for now, more in [our post](/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 The Protection Warrior in WoW Forever is the classic knight: heavy armor, a big shield and no magic, only shouts, stomps and blows. New talents give Rage for every block, dodge and parry, and Vanguard lets you Charge in Defensive Stance. This guide covers the level 60 build, threat rotation, debuffs, Rage, stats, gear and races.
 
 | | |

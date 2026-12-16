@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/protection/"
 ---
-> **Attivo dal 15 dicembre** (il 16 dicembre in Europa): Iron Will diventa un talento da 3 punti che accorcia gli effetti di Fear e Stun fino al 15% (prima 5 punti per lo stesso 15%). Le tabelle qui sotto possono mostrare ancora i vecchi valori per ora, di più nel [nostro articolo](/it/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 Il Protection Warrior di WoW Forever è il cavaliere classico: armatura pesante, un grande scudo e niente magia, solo grida, pestoni e colpi. Nuovi talenti danno Rage a ogni blocco, schivata e parata, e Vanguard ti lascia caricare in Defensive Stance. Questa guida tratta la build di livello 60, la rotazione della minaccia, gli indebolimenti, la Rage, le stats, l’equipaggiamento e le razze.
 
 | | |

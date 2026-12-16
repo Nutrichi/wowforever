@@ -8,7 +8,7 @@ lang: "de"
 manual: true
 faq:
   - q: "Wie viele Reittiere gibt es in WoW Forever?"
-    a: "Die Spieldateien enthalten 133 Reittiere: 41 neue und 92 aus Classic."
+    a: "Die Spieldateien enthalten 135 Reittiere: 43 neue und 92 aus Classic."
   - q: "Sind Reittiere in WoW Forever accountweit?"
     a: "Die Tooltips kennzeichnen Reittiere als accountweit, und der Gegenstand lehrt das Reittier, statt es aus den Taschen zu rufen."
   - q: "Welche Reittiere sind neu in WoW Forever?"
@@ -18,11 +18,11 @@ sources:
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
 ---
 
-World of Warcraft: Forever hat 133 Reittiere in seinen Dateien: 41 neue und 92 aus Classic. Dieser Guide listet sie alle mit ihrer Herkunft, und jedes Reittier hat eine eigene Seite mit dem Gegenstand, der Quelle und den Voraussetzungen.
+World of Warcraft: Forever hat 135 Reittiere in seinen Dateien: 43 neue und 92 aus Classic. Dieser Guide listet sie alle mit ihrer Herkunft, und jedes Reittier hat eine eigene Seite mit dem Gegenstand, der Quelle und den Voraussetzungen.
 
 In WoW Forever lehrt der Gegenstand das Reittier: Es wird ein Zauber, belegt keinen Platz mehr in den Taschen und gilt für jeden Charakter des Accounts, laut den Tooltips. Die meisten Reittiere verlangen weiter die Reitfertigkeit ihres Volkes, etwa Ram Riding oder die neue Galestrider Riding der Skyborne. Dein erstes Reittier ist gratis: Ab Stufe 40 lässt dich eine Quest deines Volkes, etwa Your First Horse, eines auswählen. Kosten, Lehrer und das Gratis-Reittier pro Volk stehen im [Reit-Guide](/de/guides/riding/).
 
-Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei 49 Reittieren enthalten die Dateien das Reittier, aber woher es stammt, ist noch nicht bekannt; sie haben einen eigenen Abschnitt und werden aktualisiert, sobald sich das ändert.
+Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei 51 Reittieren enthalten die Dateien das Reittier, aber woher es stammt, ist noch nicht bekannt; sie haben einen eigenen Abschnitt und werden aktualisiert, sobald sich das ändert.
 
 ## Neu in WoW Forever
 
@@ -141,7 +141,9 @@ Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forev
 | [Dark Skeletal Horse](/de/guides/mounts/dark-skeletal-horse/ "wh:item=265839:q4:ability_mount_undeadhorse") | Noch nicht bekannt |  |
 | [Frost Ram](/de/guides/mounts/frost-ram/ "wh:item=13329:q4:ability_mount_mountainram") | Noch nicht bekannt |  |
 | [Frostsaber](/de/guides/mounts/frostsaber/ "wh:item=12302:q4:ability_mount_whitetiger") | Noch nicht bekannt |  |
+| [Golden Rooster](/de/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Noch nicht bekannt |  |
 | [Golden Sabercat](/de/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Noch nicht bekannt |  |
+| [Golden Sea Turtle](/de/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Noch nicht bekannt |  |
 | [Gray Druid Moose](/de/guides/mounts/gray-druid-moose/) | Noch nicht bekannt |  |
 | [Gray Wolf](/de/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Noch nicht bekannt |  |
 | [Green Devilsaur](/de/guides/mounts/green-devilsaur/) | Noch nicht bekannt |  |

@@ -3,7 +3,7 @@ title: "Discipline-Priest-Guide für WoW Forever"
 metaTitle: "WoW Forever Discipline Priest: 31/20/0-Build, Penance und Werte"
 description: "Der Discipline Priest in WoW Forever: der Build 31/20/0 für Level 60, Penance, Divine Aegis, Renewed Hope und Power Infusion, Tankheilung, Mana, Werte und Völker."
 short: "Discipline Priest"
-updated: 2026-12-15
+updated: 2026-12-16
 lang: de
 manual: true
 faq:
@@ -27,8 +27,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/discipline/"
 ---
-> **Live seit dem 15. Dezember** (in Europa am 16. Dezember): Soul Warding macht Power Word: Shield 60% billiger (vorher 15%), Penance heilt doppelt so viel, und Power Infusion wirkt immer auch auf dich und verstärkt jetzt Power Word: Shield. Die Tabellen unten zeigen vorerst eventuell noch die alten Werte, mehr in [unserem Beitrag](/de/news/healer-buffs-and-warrior-changes-are-now-live/).
-
 Der Discipline Priest in WoW Forever schildet und heilt, mit Penance als neuer Burst-Heilung und Divine Aegis, das kritische Heilungen in zusätzliche Schilde verwandelt. Er ist der beste Tankheiler der drei Priest-Spezialisierungen, und Power Infusion macht einen anderen Zauberer deutlich stärker. Dieser Guide behandelt den Build, Heilung je nach Lage, Mana, Werte und Ausrüstung.
 
 | | |
@@ -44,10 +42,10 @@ Der Discipline Priest in WoW Forever schildet und heilt, mit Penance als neuer B
 ## Was sich für Discipline ändert
 
 - **Penance ist neu.** Drei Stöße heiligen Lichts über 2 Sekunden, die einen Verbündeten heilen oder einem Gegner Schaden zufügen.
-- **Soul Warding ist neu.** Power Word: Shield hat 4 Sekunden weniger Abklingzeit und kostet 15 % weniger Mana.
+- **Soul Warding ist neu.** Power Word: Shield hat 4 Sekunden weniger Abklingzeit und kostet 60 % weniger Mana.
 - **Renewed Hope ist neu.** 10 % mehr kritische Trefferchance für Direktheilungen auf Ziele mit Weakened Soul, und Weakened Soul läuft 5 Sekunden früher aus.
 - **Divine Aegis ist neu.** Eine nicht periodische kritische Heilung gibt auch einen Schild über 15 % der Heilung, bis zu 1.200 Schaden.
-- **Power Infusion gibt jetzt 20 % für 15 Sekunden.** Mehr Zaubermacht und Heilung für das Ziel.
+- **Power Infusion gibt jetzt 20 % für 15 Sekunden.** Mehr Zaubermacht und Heilung für das Ziel und immer auch für dich, und auch Power Word: Shield profitiert davon.
 - **Meditation ist stärker.** 50 % deiner Manaregeneration laufen beim Zaubern weiter.
 - **Twin Disciplines ist neu.** 5 % mehr Schaden und Heilung deiner Spontanzauber.
 
@@ -107,7 +105,7 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 | **Penance** | Eine kanalisierte Burst-Heilung, oder Schaden auf einen Gegner, wenn es sein muss |
 | **Renewed Hope** | Mehr kritische Heilungen auf geschildete Ziele, und der nächste Schild früher |
 | **Divine Aegis** | Jede nicht periodische kritische Heilung hinterlässt einen zusätzlichen Schild |
-| **Power Infusion** | 20 % mehr Zaubermacht und Heilung für 15 Sekunden auf einem Ziel deiner Wahl |
+| **Power Infusion** | 20 % mehr Zaubermacht und Heilung für 15 Sekunden auf einem Ziel deiner Wahl und auf dir selbst |
 | **Inspiration** | 25 % mehr Rüstung für 15 Sekunden nach einer nicht periodischen kritischen Heilung. Fast alle deine Heilungen zählen |
 
 ## Heilung je nach Lage

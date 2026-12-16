@@ -26,8 +26,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
 ---
-> **Update 6 December:** since the hotfixes of 4 December, Arcane Shot deals about 30% less damage, Hunter's Mark and Trueshot Aura give 90 ranged attack power, Lone Wolf gives 15%, Volley has a 30 second cooldown, Summon Hawk deals about 25% less and Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. This guide follows the new values, more in [our post](/news/hunters-lose-damage-and-rogues-hit-harder/).
-
 The Beast Mastery Hunter in WoW Forever lets your pets do a large share of the work. Your pet holds the monster while you shoot, Summon Hawk adds two hawks to the fight, and Bestial Wrath makes your pet unstoppable for 18 seconds. That makes the spec excellent for solo play and easy to learn, with depth in how you handle your pet. This guide covers the level 60 build, the rotation, pets, mana, stats and races.
 
 | | |

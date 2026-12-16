@@ -31,12 +31,6 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
 ---
-> **Update vom 7. Dezember:** Seit dem 7. Dezember gibt Maelstrom Weapon auch 1/3/5/7/9% Zaubertrefferchance, und Lightning Bolt macht pro Stapel 3/6/9/12/15% mehr Schaden. Die Tabellen unten zeigen schon die neuen Werte, mehr in [unserem Beitrag](/de/news/hunters-lose-damage-and-rogues-hit-harder/).
-
-> **Update vom 12. November:** Nach einer Verzögerung kam der Hotfix vom 10. November erst am 12. November um 19.45 Uhr belgischer Zeit auf die Realms. Er hat Stormstrike, Mental Dexterity und Maelstrom Weapon geändert, und eine Waffenverzauberung wirkt jetzt neben einem Waffentotem. Dieser Guide folgt den neuen Werten, mehr in [unserem Beitrag](/de/news/enhancement-changes-go-live-two-days-late/).
-
-> **Update vom 4. November:** Builds und Talente unten folgen den neuen Bäumen aus den Entwicklungsnotizen vom 2. November, mehr in [unserem Beitrag](/de/news/shamans-lose-lava-burst-before-the-launch/).
-
 Der Enhancement Shaman in WoW Forever kämpft im Nahkampf und mischt Zauber hinein. Eine langsame Zweihandwaffe mit Windfury Weapon liefert die großen Treffer, während Stormstrike und Maelstrom Weapon Lightning Bolt in die Rotation bringen. Totems machen dich in jeder Gruppe willkommen. Diese Guide behandelt den Build für Level 60, die wichtigsten Talente, die Rotation, Totems, Mana, Tanken, Werte und Völker.
 
 | | |
@@ -177,8 +171,6 @@ Tanken funktioniert beim Leveln, mit Nachteilen: kein echter Taunt, kein defensi
 - **Fähigkeiten:** Rockbiter Weapon für Schaden und Bedrohung, Lightning Shield immer aktiv, Earth Shock, sobald er bereit ist, für zusätzliche Bedrohung. Der Rest der Rotation bleibt gleich. Stelle Stoneskin Totem auf, wenn du kannst.
 
 ## Werte und Ausrüstung
-
-> **Update vom 10. November:** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=280604"><img class="wf-wh__icon" src="/wh/inv_mace_42.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rage of the Storm</a> hat jetzt +16 Strength statt +12 Intellect und ein Tempo von 3.6, mehr in [unserem Beitrag](/de/news/rage-of-the-storm-swaps-intellect-for-strength/). Strength ist jetzt der stärkste Wert für Enhancement, mehr im [Beitrag zum Hotfix](/de/news/enhancement-shamans-turn-back-to-windfury/).
 
 Auf Level 60 ist die Reihenfolge: Trefferchance bis 8 %, Waffenkunde bis 6,5 %, kritische Trefferchance, Stärke, Intelligenz, Zauberdurchschlagskraft, Tempo, Beweglichkeit, Zauberschaden, Angriffskraft, Willenskraft, Ausdauer. Was jeder Wert bringt:
 
