@@ -1,0 +1,302 @@
+{
+  "expansion": "forever",
+  "phase": "p1",
+  "class": "warrior",
+  "spec": "protection",
+  "role": "Tank",
+  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+  "updated": "2026-12-16",
+  "enchants": [],
+  "gems": [],
+  "slots": [
+    {
+      "slot": "Head",
+      "items": [
+        {
+          "name": "Greathelm of Glory",
+          "source": "Onyxia in Onyxia's Lair"
+        },
+        {
+          "name": "Thaloruun, Crown of the Wild King",
+          "source": "Valdrus Blackthorne in Mount Hyjal"
+        },
+        {
+          "name": "Helm of the Unbreakable",
+          "source": "Elder Minderel in Mount Hyjal"
+        }
+      ]
+    },
+    {
+      "slot": "Neck",
+      "items": [
+        {
+          "name": "Amulet of the Darkmoon",
+          "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+        },
+        {
+          "name": "Beads of Ogre Might",
+          "source": "Reward from the quest Falrin's Vendetta"
+        },
+        {
+          "name": "Mark of Fordring",
+          "source": "Reward from the quest In Dreams"
+        }
+      ]
+    },
+    {
+      "slot": "Shoulders",
+      "items": [
+        {
+          "name": "Pauldrons of Glory",
+          "source": "Kathris in Hyjal Summit"
+        },
+        {
+          "name": "Thundercrest Pauldrons",
+          "source": "Sylvestris Dusksong in Mount Hyjal"
+        },
+        {
+          "name": "Premier Marshal's Plate Shoulderguards",
+          "source": "Rank 13 PVP"
+        }
+      ]
+    },
+    {
+      "slot": "Back",
+      "items": [
+        {
+          "name": "Cloak of the Unerring",
+          "source": "Tracker Stillwind in Mount Hyjal"
+        },
+        {
+          "name": "Cloak of the Verdant Conclave",
+          "source": "Mave Whisperwind in Mount Hyjal"
+        },
+        {
+          "name": "Regent's Veil",
+          "source": "Onyxia in Onyxia's Lair"
+        }
+      ]
+    },
+    {
+      "slot": "Chest",
+      "items": [
+        {
+          "name": "Breastplate of Glory",
+          "source": "Valdrus Blackthorne in Mount Hyjal (Token)"
+        },
+        {
+          "name": "Warden's Resolve",
+          "source": "The Barrow Deeps"
+        },
+        {
+          "name": "Premier Warlord's Mortarplate Armor",
+          "source": "Rank 13 PVP"
+        }
+      ]
+    },
+    {
+      "slot": "Wrists",
+      "items": [
+        {
+          "name": "Bracers of Royal Authority",
+          "source": "Onyxia in Onyxia's Lair"
+        },
+        {
+          "name": "Bearclaw Bracers",
+          "source": "Elder Minderel in Mount Hyjal"
+        },
+        {
+          "name": "Marshal's Plate Bracers",
+          "source": "Rank 8 PVP"
+        }
+      ]
+    },
+    {
+      "slot": "Hands",
+      "items": [
+        {
+          "name": "Gauntlets of Glory",
+          "source": "The Barrow Deeps"
+        },
+        {
+          "name": "Talons of the Iron Raven",
+          "source": "The Barrow Deeps"
+        },
+        {
+          "name": "Premier Champion's Mortarplate Gauntlets",
+          "source": "Rank 10 PVP"
+        }
+      ]
+    },
+    {
+      "slot": "Waist",
+      "items": [
+        {
+          "name": "Valiant's Waistguard",
+          "source": "Reals vendor in Booty Bay (100 Reals)"
+        },
+        {
+          "name": "Brigam Girdle",
+          "source": "General Drakkisath"
+        },
+        {
+          "name": "Waistguard of Heroism",
+          "source": "Tier 0.5 quest chain"
+        }
+      ]
+    },
+    {
+      "slot": "Legs",
+      "items": [
+        {
+          "name": "Handcrafted Mastersmith Leggings",
+          "source": "Goraluk Anvilcrack"
+        },
+        {
+          "name": "Sentinel's Plate Legguards",
+          "source": "Silverwing Sentinels (Exalted)"
+        },
+        {
+          "name": "Legguards of Heroism",
+          "source": "Tier 0.5 quest chain"
+        }
+      ]
+    },
+    {
+      "slot": "Feet",
+      "items": [
+        {
+          "name": "Furbolg Berserker's Boots",
+          "source": "Blackmaw Hold"
+        },
+        {
+          "name": "Sabatons of Heroism",
+          "source": "Tier 0.5 quest chain"
+        },
+        {
+          "name": "Ribsteel Footguards",
+          "source": "Urok Doomhowl"
+        }
+      ]
+    },
+    {
+      "slot": "Ring 1",
+      "items": [
+        {
+          "name": "Don Julio's Band",
+          "source": "Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde) in Alterac Valley"
+        },
+        {
+          "name": "Blackstone Ring",
+          "source": "Princess Theradras"
+        },
+        {
+          "name": "Magni's Will",
+          "source": "Reward from the quest The Princess's Surprise"
+        }
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "items": [
+        {
+          "name": "Cutthroat's Signet",
+          "source": "Reals vendor in Booty Bay (75 Reals)"
+        },
+        {
+          "name": "Blackstone Ring",
+          "source": "Princess Theradras"
+        },
+        {
+          "name": "Magni's Will",
+          "source": "Reward from the quest The Princess's Surprise"
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 1",
+      "items": [
+        {
+          "name": "Adaptive Combat Assistant",
+          "source": "Reals vendor in Booty Bay (125 Reals)"
+        },
+        {
+          "name": "Heart of Wyrmthalak",
+          "source": "Overlord Wyrmthalak in Blackrock Spire"
+        },
+        {
+          "name": "Darkmoon Card: Maelstrom",
+          "source": "Elementals Deck"
+        }
+      ]
+    },
+    {
+      "slot": "Trinket 2",
+      "items": [
+        {
+          "name": "Royal Seal of Eldre'Thalas",
+          "source": "Reward from the quest Codex of Defense"
+        },
+        {
+          "name": "Heart of Wyrmthalak",
+          "source": "Overlord Wyrmthalak in Blackrock Spire"
+        },
+        {
+          "name": "Darkmoon Card: Maelstrom",
+          "source": "Elementals Deck"
+        }
+      ]
+    },
+    {
+      "slot": "Main-Hand",
+      "items": [
+        {
+          "name": "Ironfoe",
+          "source": "Emperor Dagran Thaurissan"
+        },
+        {
+          "name": "Iceblade Hacker",
+          "source": "Ras Frostwhisper"
+        },
+        {
+          "name": "Persuader",
+          "source": "Crafted with Blacksmithing"
+        }
+      ]
+    },
+    {
+      "slot": "Off-Hand",
+      "items": [
+        {
+          "name": "The Immovable Object",
+          "source": "Stormpike Guard (Exalted)"
+        },
+        {
+          "name": "Intricately Runed Shield",
+          "source": "Ras Frostwhisper"
+        },
+        {
+          "name": "Avalanchion's Stony Hide",
+          "source": "Avalanchion"
+        }
+      ]
+    },
+    {
+      "slot": "Ranged",
+      "items": [
+        {
+          "name": "Satyr's Bow",
+          "source": "Zevrim Thornhoof"
+        },
+        {
+          "name": "Deep Jungle Rifle",
+          "source": "Thunderhoof"
+        },
+        {
+          "name": "Bloodseeker",
+          "source": "Reward from the quest Hero of the Stormpike"
+        }
+      ]
+    }
+  ]
+}

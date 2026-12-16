@@ -119,15 +119,16 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 1. Battle Shout avant le combat.
 2. Reckless Swings 0,75 seconde avant d’engager, par exemple au pull ou après être sorti d’une mécanique.
 3. Gardez Rend sur la cible.
-4. Spearing Strike, tant que vous avez moins de 85 de Rage.
+4. Gardez 5 cumuls de Sunder Armor, sauf si un Guerrier Protection ou Fury s’en charge.
 5. Mortal Strike.
 6. Overpower dès qu’il s’allume.
 7. Execute sous 20 %.
 8. Slam.
-9. Gardez 5 cumuls de Sunder Armor, sauf si un Guerrier Protection ou Fury s’en charge.
-10. Heroic Strike au-dessus de 50 de Rage, mais pas en phase d’Execute sous 20 %.
-11. Reckless Swings.
-12. Thunder Clap et Demoralizing Shout, si vous êtes le seul Guerrier.
+9. Spearing Strike, tant que vous avez moins de 85 de Rage.
+10. Hamstring au-dessus de 45 de Rage, comme remplissage bon marché entre vos grosses attaques.
+11. Heroic Strike au-dessus de 50 de Rage, mais pas en phase d’Execute sous 20 %.
+12. Reckless Swings.
+13. Thunder Clap et Demoralizing Shout, si vous êtes le seul Guerrier.
 
 Contre plusieurs ennemis, gardez de la Rage avant Sweeping Strikes, puis enchaînez Sweeping Strikes, Mortal Strike, Overpower et Whirlwind. Cleave seulement au-dessus de 50 de Rage, tant que Sweeping Strikes revient dans plus de 5 secondes. Gardez Battle Shout actif.
 

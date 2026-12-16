@@ -5,7 +5,7 @@
  "spec": "destruction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -14,7 +14,7 @@
    "items": [
     {
      "name": "Demonheart Skullcap",
-     "source": "Onyxia Onyxia's Lair Helm token"
+     "source": "Onyxia in Onyxia's Lair"
     },
     {
      "name": "Crown of the Hollow Queen",
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Source not listed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -51,8 +51,8 @@
      "source": "Kathris in Hyjal Summit"
     },
     {
-     "name": "Dreamless Sky Epaulets",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "name": "Deepburn Mantle",
+     "source": "Unknown in The Barrow Deeps"
     }
    ]
   },
@@ -60,12 +60,12 @@
    "slot": "Back",
    "items": [
     {
-     "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
-    },
-    {
      "name": "Decayer's Drape",
      "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian in Hyjal Summit"
     },
     {
      "name": "Arcanoweave Cloak",
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Source not listed yet"
     }
    ]
   },
@@ -111,8 +111,12 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Gloves of Distant Self",
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
      "name": "Demonheart Gloves",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     }
    ]
   },
@@ -160,10 +164,6 @@
     {
      "name": "Blackthorne Boots",
      "source": "Elder Minderel in Hyjal Summit"
-    },
-    {
-     "name": "Footwraps of Serenity",
-     "source": "Raid drop in Raid and boss not confirmed yet"
     }
    ]
   },
@@ -171,22 +171,9 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
+     "name": "Signet of Darkhallow",
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
-    {
-     "name": "Watcher's Signet of Brilliance",
-     "source": "The Watchers (Revered)"
-    },
-    {
-     "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    }
-   ]
-  },
-  {
-   "slot": "Ring 2",
-   "items": [
     {
      "name": "Warden's Signet of Brilliance",
      "source": "The Watchers (Exalted)"
@@ -194,10 +181,23 @@
     {
      "name": "Watcher's Signet of Brilliance",
      "source": "The Watchers (Revered)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
     },
     {
-     "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -205,12 +205,12 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Prism of Duality",
-     "source": "Anara Chillwind in Hyjal Summit"
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Royal Seal of Eldre'Thalas",
-     "source": "Reward from the quest Harnessing Shadows"
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Briarwood Reed",
@@ -222,12 +222,12 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
-    },
-    {
      "name": "Royal Seal of Eldre'Thalas",
      "source": "Reward from the quest Harnessing Shadows"
+    },
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Briarwood Reed",
@@ -277,6 +277,10 @@
      "source": "Kathris in Hyjal Summit"
     },
     {
+     "name": "Parallax",
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
      "name": "Key to the Kingdom",
      "source": "Onyxia in Onyxia's Lair"
     }
@@ -323,7 +327,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -343,8 +347,8 @@
      "source": "Kathris in Hyjal Summit"
     },
     {
-     "name": "Dreamless Sky Epaulets",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "name": "Deepburn Mantle",
+     "source": "Raid drop Raid and boss not confirmed yet"
     }
    ]
   },
@@ -352,12 +356,12 @@
    "slot": "Back",
    "items": [
     {
-     "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
-    },
-    {
      "name": "Decayer's Drape",
      "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian in Hyjal Summit"
     },
     {
      "name": "Arcanoweave Cloak",
@@ -395,7 +399,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     }
    ]
   },
@@ -403,8 +407,12 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Gloves of Distant Self",
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
      "name": "Demonheart Gloves",
-     "source": "Raid drop in Raid and boss not confirmed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     }
    ]
   },
@@ -452,10 +460,6 @@
     {
      "name": "Blackthorne Boots",
      "source": "Elder Minderel in Hyjal Summit"
-    },
-    {
-     "name": "Footwraps of Serenity",
-     "source": "Raid drop in Raid and boss not confirmed yet"
     }
    ]
   },
@@ -463,22 +467,9 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
+     "name": "Signet of Darkhallow",
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
-    {
-     "name": "Watcher's Signet of Brilliance",
-     "source": "The Watchers (Revered)"
-    },
-    {
-     "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    }
-   ]
-  },
-  {
-   "slot": "Ring 2",
-   "items": [
     {
      "name": "Warden's Signet of Brilliance",
      "source": "The Watchers (Exalted)"
@@ -486,10 +477,23 @@
     {
      "name": "Watcher's Signet of Brilliance",
      "source": "The Watchers (Revered)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
     },
     {
-     "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "source": "The Watchers (Revered)"
     }
    ]
   },
@@ -497,12 +501,12 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Prism of Duality",
-     "source": "Anara Chillwind in Hyjal Summit"
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Royal Seal of Eldre'Thalas",
-     "source": "Reward from the quest Harnessing Shadows"
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Briarwood Reed",
@@ -514,12 +518,12 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
-    },
-    {
      "name": "Royal Seal of Eldre'Thalas",
      "source": "Reward from the quest Harnessing Shadows"
+    },
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Briarwood Reed",
@@ -540,7 +544,7 @@
     },
     {
      "name": "Premier High Warlord's Spellblade",
-     "source": "PvP vendor in Rank 14"
+     "source": "PvP vendor Rank 14"
     }
    ]
   },
@@ -567,6 +571,10 @@
     {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Parallax",
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Key to the Kingdom",

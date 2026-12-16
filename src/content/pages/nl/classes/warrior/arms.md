@@ -119,15 +119,16 @@ Vanaf de tuning van 15 december (16 december in Europa) geeft Spearing Strike 15
 1. Battle Shout voor het gevecht.
 2. Reckless Swings 0,75 seconden voor je aanvalt, zoals bij de pull of nadat je uit een mechaniek bent gelopen.
 3. Houd Rend op het doelwit.
-4. Spearing Strike, zolang je minder dan 85 Rage hebt.
+4. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
 5. Mortal Strike.
 6. Overpower telkens het oplicht.
 7. Execute onder 20%.
 8. Slam.
-9. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
-10. Heroic Strike boven 50 Rage, maar niet in de Execute-fase onder 20%.
-11. Reckless Swings.
-12. Thunder Clap en Demoralizing Shout, als je de enige Warrior bent.
+9. Spearing Strike, zolang je minder dan 85 Rage hebt.
+10. Hamstring boven 45 Rage, als goedkope vulling tussen je grote aanvallen.
+11. Heroic Strike boven 50 Rage, maar niet in de Execute-fase onder 20%.
+12. Reckless Swings.
+13. Thunder Clap en Demoralizing Shout, als je de enige Warrior bent.
 
 Tegen meerdere vijanden spaar je Rage op voor Sweeping Strikes, en dan volgen Sweeping Strikes, Mortal Strike, Overpower en Whirlwind. Cleave alleen boven 50 Rage, zolang Sweeping Strikes nog meer dan 5 seconden weg is. Houd Battle Shout op.
 

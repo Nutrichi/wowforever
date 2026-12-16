@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18467,
+      "id": 18466,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -36644,6 +36644,210 @@
       "kind": "item",
       "id": 278666,
       "icon": "inv_bow_1h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Manaflare Crown": {
+      "kind": "item",
+      "id": 280455,
+      "icon": "inv_helm_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Manaflare Mantle": {
+      "kind": "item",
+      "id": 280454,
+      "icon": "inv_shoulder_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Manaflare Robes": {
+      "kind": "item",
+      "id": 280450,
+      "icon": "inv_chest_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Parallax": {
+      "kind": "item",
+      "id": 278671,
+      "icon": "inv_staff_04",
+      "quality": 4
+    },
+    "Greathelm of the Colossus": {
+      "kind": "item",
+      "id": 278258,
+      "icon": "inv_helmet_01",
+      "quality": 4
+    },
+    "Thundercrest Pauldrons": {
+      "kind": "item",
+      "id": 278297,
+      "icon": "inv_shoulder_26",
+      "quality": 4
+    },
+    "Omenfur Pelt": {
+      "kind": "item",
+      "id": 278962,
+      "icon": "inv_cape_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Vest of the Lightless Sky": {
+      "kind": "item",
+      "id": 278509,
+      "icon": "inv_chest_leather_02",
+      "quality": 4
+    },
+    "Grips of Fading Life": {
+      "kind": "item",
+      "id": 278239,
+      "icon": "inv_gauntlets_28",
+      "quality": 4
+    },
+    "Gloves of Stolen Divinity": {
+      "kind": "item",
+      "id": 280209,
+      "icon": "inv_gauntlets_25",
+      "quality": 4
+    },
+    "Shattering Star Girdle": {
+      "kind": "item",
+      "id": 278303,
+      "icon": "inv_belt_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Undertow Legplates": {
+      "kind": "item",
+      "id": 278932,
+      "icon": "inv_pants_plate_10",
+      "quality": 4
+    },
+    "Legplates of Glory": {
+      "kind": "item",
+      "id": 280901,
+      "icon": "inv_pant_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Pulsewalker Boots": {
+      "kind": "item",
+      "id": 278919,
+      "icon": "inv_boots_chain_05",
+      "quality": 4
+    },
+    "Stillwater Striders": {
+      "kind": "item",
+      "id": 278930,
+      "icon": "inv_boots_cloth_12",
+      "quality": 4
+    },
+    "Eskhandar's Collar": {
+      "kind": "item",
+      "id": 18205,
+      "icon": "inv_belt_12",
+      "quality": 4
+    },
+    "Riptide Pendant": {
+      "kind": "item",
+      "id": 278933,
+      "icon": "inv_jewelry_necklace_29",
+      "quality": 4
+    },
+    "Loop of Lingering Echoes": {
+      "kind": "item",
+      "id": 278433,
+      "icon": "inv_jewelry_ring_39",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Claymore": {
+      "kind": "item",
+      "id": 272851,
+      "icon": "inv_sword_39",
+      "quality": 4
+    },
+    "Drazhuul, Harvester of Empires": {
+      "kind": "item",
+      "id": 278678,
+      "icon": "inv_spear_03",
+      "quality": 4
+    },
+    "Premier High Warlord's Greatsword": {
+      "kind": "item",
+      "id": 272604,
+      "icon": "inv_sword_48",
+      "quality": 4
+    },
+    "Greathelm of Glory": {
+      "kind": "item",
+      "id": 280910,
+      "icon": "inv_helm_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Helm of the Unbreakable": {
+      "kind": "item",
+      "id": 278315,
+      "icon": "inv_helmet_25",
+      "quality": 4
+    },
+    "Pauldrons of Glory": {
+      "kind": "item",
+      "id": 280909,
+      "icon": "inv_shoulder_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier Marshal's Plate Shoulderguards": {
+      "kind": "item",
+      "id": 272789,
+      "icon": "inv_shoulder_20",
+      "quality": 4
+    },
+    "Cloak of the Verdant Conclave": {
+      "kind": "item",
+      "id": 278446,
+      "icon": "inv_misc_cape_09",
+      "quality": 4
+    },
+    "Regent's Veil": {
+      "kind": "item",
+      "id": 278550,
+      "icon": "inv_cape_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Breastplate of Glory": {
+      "kind": "item",
+      "id": 280902,
+      "icon": "inv_chest_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Warden's Resolve": {
+      "kind": "item",
+      "id": 278979,
+      "icon": "inv_chest_plate16",
+      "quality": 4
+    },
+    "Premier Warlord's Mortarplate Armor": {
+      "kind": "item",
+      "id": 272506,
+      "icon": "inv_chest_plate16",
+      "quality": 4
+    },
+    "Marshal's Plate Bracers": {
+      "kind": "item",
+      "id": 16481,
+      "icon": "inv_bracer_18",
+      "quality": 4
+    },
+    "Gauntlets of Glory": {
+      "kind": "item",
+      "id": 280899,
+      "icon": "inv_glove_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Talons of the Iron Raven": {
+      "kind": "item",
+      "id": 279503,
+      "icon": "inv_gauntlets_13",
+      "quality": 4
+    },
+    "Premier Champion's Mortarplate Gauntlets": {
+      "kind": "item",
+      "id": 272513,
+      "icon": "inv_gauntlets_10",
       "quality": 4
     }
   }

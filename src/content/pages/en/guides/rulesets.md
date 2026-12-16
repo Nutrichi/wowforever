@@ -3,18 +3,20 @@ title: "Rulesets in WoW Forever: Normal, PvP, RP, RP-PvP and Hardcore"
 metaTitle: "WoW Forever rulesets: Normal, PvP, RP, RP-PvP and Hardcore"
 description: "Which ruleset to pick in WoW Forever: open world PvP, one faction on PvP, name rules on Roleplay, permanent death on Hardcore, and what you can never change later."
 short: "Rulesets"
-updated: 2026-10-27
+updated: 2026-12-16
 lang: en
 faq:
   - q: "Can I move a character to another ruleset in WoW Forever?"
     a: "No. The choice is permanent. The only exception is Hardcore: a Hardcore character that dies can move to any other ruleset and play on there."
   - q: "Can I play with a friend on another ruleset?"
-    a: "No. Groups, dungeons and raids stay inside one ruleset. Only battlegrounds mix players from several rulesets, and Hardcore stays apart even there."
+    a: "No. Groups, dungeons and raids stay inside one ruleset. Only battlegrounds mix players from several rulesets, and Hardcore has no battlegrounds at all."
   - q: "Can I make Horde and Alliance characters on the PvP ruleset?"
     a: "No. On PvP you pick one faction for all your characters. On Normal, Roleplay and Hardcore you can make both."
   - q: "Which rulesets are there at launch?"
-    a: "Normal, PvP, Roleplay and Roleplay-PvP on 4 November. Hardcore follows some time after launch."
+    a: "Normal, PvP, Roleplay and Roleplay-PvP on 4 November. Hardcore follows on 4 February at 15:00 Pacific time, midnight in Belgium, and is on the PTR now."
 sources:
+  - name: "Blizzard, the Hardcore ruleset"
+    url: "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4"
   - name: "Blizzard, choose your ruleset"
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24302070/choose-your-ruleset-in-world-of-warcraft-forever"
   - name: "Blizzard, the Roleplay-PvP ruleset"
@@ -30,14 +32,14 @@ Each region has one realm per ruleset. If you want to play with friends, agree o
 
 | | Normal | PvP | Roleplay | RP-PvP | Hardcore |
 |---|---|---|---|---|---|
-| Open world PvP | When you choose it | Always outside your own territory | When you choose it | Always outside your own territory | When you choose it |
+| Open world PvP | When you choose it | Always outside your own territory | When you choose it | Always outside your own territory | Only after you type /pvp |
 | Factions per player | Both | One | Both | Not confirmed | Both |
 | Name rules | Standard | Standard | Stricter | Stricter | Standard |
 | Death | You come back | You come back | You come back | You come back | Permanent |
 | Legacy and Collections | Shared | Shared | Shared | Shared | Only what you earn on Hardcore |
-| Available | At launch | At launch | At launch | At launch | After launch |
+| Available | At launch | At launch | At launch | At launch | 4 February |
 
-Battlegrounds are the one place where rulesets meet: they can mix players from several rulesets, except Hardcore.
+Battlegrounds are the one place where rulesets meet: they can mix players from several rulesets. Hardcore has no battlegrounds at all.
 
 ## Normal
 
@@ -61,7 +63,11 @@ The rules of Roleplay and of PvP together. Blizzard [added it late](/news/foreve
 
 Death is permanent. A character that dies cannot play on Hardcore again, but can move to any other ruleset, PvP included, and play on there. That move only goes one way.
 
-Legacy Points and Collections work apart on Hardcore. What you earn there counts for your other rulesets too, but nothing from the other rulesets carries over to Hardcore. Hardcore arrives some time after launch; Blizzard has given no date.
+Legacy Points and Collections work apart on Hardcore. Nothing from the other rulesets carries over to Hardcore. Points from achievements that also exist elsewhere do carry over from Hardcore to your other rulesets, but the 12 Hardcore-only points stay there. Hardcore goes live on 4 February at 15:00 Pacific time, which is midnight in Belgium.
+
+Hardcore gets 12 Legacy achievements of its own, each worth a Legacy Point. Seven are for reaching level 10, 20, 30, 40 and 50, and level 30 and 60 together with Self-Found. Five ask for a solo kill with its quest before a set level: King Bangalash (Big Game Hunter, before 40), Overlord Kilgar (Bring Me His Head, 46), Overseer Maltorius (WANTED: Overseer Maltorius, 48), Myzrael (Summoning the Princess, 48) and the Spectral Frostwyrm (Soldier's Solace, 58). More in [our post](/news/hardcore-brings-12-legacy-points-of-its-own/).
+
+The other rules: open world PvP only after you type /pvp, no battlegrounds, most monsters reset when you pull them out of their area, a dungeon lockout of at least 24 hours below level 60, no dungeons for level 60 players together with lower levels, and no Hearthstone for Paladins under a bubble. A Duel to the Death (/makgora) is fought to a permanent death. Self-Found blocks mail, the Auction House and trade. At level 60 you earn the title the Undying, or the Lone Survivor with Self-Found, and both also work on the other rulesets. All rules in [our post](/news/hardcore-goes-live-on-4-february/).
 
 ## Changing your ruleset
 

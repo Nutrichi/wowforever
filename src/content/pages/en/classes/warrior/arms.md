@@ -118,15 +118,16 @@ From the tuning of 15 December (16 December in Europe), Spearing Strike gives 15
 1. Battle Shout before combat.
 2. Reckless Swings 0.75 seconds before you engage, such as at the pull or after you walk out of a mechanic.
 3. Keep Rend on the target.
-4. Spearing Strike, as long as you have less than 85 Rage.
+4. Keep 5 stacks of Sunder Armor up, unless a Protection or Fury Warrior does it.
 5. Mortal Strike.
 6. Overpower whenever it lights up.
 7. Execute below 20%.
 8. Slam.
-9. Keep 5 stacks of Sunder Armor up, unless a Protection or Fury Warrior does it.
-10. Heroic Strike above 50 Rage, but not in the Execute phase below 20%.
-11. Reckless Swings.
-12. Thunder Clap and Demoralizing Shout, if you are the only Warrior.
+9. Spearing Strike, as long as you have less than 85 Rage.
+10. Hamstring above 45 Rage, as a cheap filler between your big attacks.
+11. Heroic Strike above 50 Rage, but not in the Execute phase below 20%.
+12. Reckless Swings.
+13. Thunder Clap and Demoralizing Shout, if you are the only Warrior.
 
 Against several enemies, pool Rage before Sweeping Strikes, then use Sweeping Strikes, Mortal Strike, Overpower and Whirlwind. Cleave only above 50 Rage, while Sweeping Strikes is more than 5 seconds away. Keep Battle Shout up.
 

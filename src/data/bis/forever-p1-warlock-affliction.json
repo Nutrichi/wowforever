@@ -48,15 +48,11 @@
    "items": [
     {
      "name": "Deepburn Mantle",
-     "source": "Source not listed yet"
+     "source": "Unknown in The Barrow Deeps"
     },
     {
      "name": "Demonheart Spaulders",
      "source": "Kathris in Hyjal Summit"
-    },
-    {
-     "name": "Dreamless Sky Epaulets",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
     }
    ]
   },
@@ -65,11 +61,11 @@
    "items": [
     {
      "name": "Astral Veil",
-     "source": "Time-Lost Battalion in Hyjal Summit"
+     "source": "Vaelorian in Hyjal Summit"
     },
     {
      "name": "Fel Cape",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
     },
     {
      "name": "Sapphiron Drape",
@@ -89,8 +85,8 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Robe of Winter Night",
-     "source": "Crafted with Tailoring"
+     "name": "Demonheart Robes",
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -99,7 +95,7 @@
    "items": [
     {
      "name": "Dryad's Wrist Bindings",
-     "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
+     "source": "Silverwing Sentinels in Exalted Warsong Outriders - Exalted"
     },
     {
      "name": "Moonwake Bands",
@@ -116,15 +112,15 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
+     "name": "Demonheart Gloves",
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Mirewoven Mitts",
      "source": "Old Gloomlurker in Hyjal Summit"
-    },
-    {
-     "name": "Felcloth Gloves",
-     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -201,7 +197,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Watcher's Signet of Brilliance",
@@ -294,7 +290,7 @@
     },
     {
      "name": "Ironbark Staff",
-     "source": "The Defilers or The League of Arathor (Exalted)"
+     "source": "The League of Arathor in Exalted The Defilers - Exalted (PvP Reputation)"
     }
    ]
   },
@@ -339,7 +335,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -356,15 +352,11 @@
    "items": [
     {
      "name": "Deepburn Mantle",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Demonheart Spaulders",
      "source": "Kathris in Hyjal Summit"
-    },
-    {
-     "name": "Dreamless Sky Epaulets",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
     }
    ]
   },
@@ -373,11 +365,11 @@
    "items": [
     {
      "name": "Astral Veil",
-     "source": "Time-Lost Battalion in Hyjal Summit"
+     "source": "Vaelorian in Hyjal Summit"
     },
     {
      "name": "Fel Cape",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
     },
     {
      "name": "Sapphiron Drape",
@@ -397,8 +389,8 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Robe of Winter Night",
-     "source": "Crafted with Tailoring"
+     "name": "Demonheart Robes",
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -424,15 +416,15 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
+     "name": "Demonheart Gloves",
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Mirewoven Mitts",
      "source": "Old Gloomlurker in Hyjal Summit"
-    },
-    {
-     "name": "Felcloth Gloves",
-     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -509,7 +501,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Watcher's Signet of Brilliance",
@@ -564,7 +556,7 @@
     },
     {
      "name": "Premier High Warlord's Spellblade",
-     "source": "PvP vendor in Rank 14"
+     "source": "PvP vendor Rank 14"
     },
     {
      "name": "Sageblade",

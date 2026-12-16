@@ -119,15 +119,16 @@ Dalla regolazione del 15 dicembre (16 dicembre in Europa), Spearing Strike dà 1
 1. Battle Shout prima del combattimento.
 2. Reckless Swings 0,75 secondi prima di attaccare, per esempio al pull o dopo essere uscito da una meccanica.
 3. Tieni Rend sul bersaglio.
-4. Spearing Strike, finché hai meno di 85 di Rage.
+4. Tieni 5 cumuli di Sunder Armor, a meno che non lo faccia un Guerriero Protection o Fury.
 5. Mortal Strike.
 6. Overpower ogni volta che si illumina.
 7. Execute sotto il 20%.
 8. Slam.
-9. Tieni 5 cumuli di Sunder Armor, a meno che non lo faccia un Guerriero Protection o Fury.
-10. Heroic Strike sopra 50 di Rage, ma non nella fase di Execute sotto il 20%.
-11. Reckless Swings.
-12. Thunder Clap e Demoralizing Shout, se sei l’unico Guerriero.
+9. Spearing Strike, finché hai meno di 85 di Rage.
+10. Hamstring sopra 45 di Rage, come riempitivo economico tra i tuoi attacchi grandi.
+11. Heroic Strike sopra 50 di Rage, ma non nella fase di Execute sotto il 20%.
+12. Reckless Swings.
+13. Thunder Clap e Demoralizing Shout, se sei l’unico Guerriero.
 
 Contro più nemici, accumula Rage prima di Sweeping Strikes, poi usa Sweeping Strikes, Mortal Strike, Overpower e Whirlwind. Cleave solo sopra 50 di Rage, finché a Sweeping Strikes mancano più di 5 secondi. Tieni attivo Battle Shout.
 

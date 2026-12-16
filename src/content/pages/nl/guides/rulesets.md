@@ -3,19 +3,21 @@ title: "Rulesets in WoW Forever: Normal, PvP, RP, RP-PvP en Hardcore"
 metaTitle: "Rulesets in WoW Forever: Normal, PvP, RP, RP-PvP en Hardcore"
 description: "Welke ruleset kies je in WoW Forever: open PvP in de wereld, één factie op PvP, naamregels op Roleplay, definitief dood op Hardcore, en wat je later nooit meer verandert."
 short: "Rulesets"
-updated: 2026-10-27
+updated: 2026-12-16
 lang: nl
 manual: true
 faq:
   - q: "Kan ik een personage naar een andere ruleset verhuizen in WoW Forever?"
     a: "Nee. De keuze is definitief. De enige uitzondering is Hardcore: een Hardcore-personage dat sterft, kan naar elke andere ruleset verhuizen en daar verder spelen."
   - q: "Kan ik samenspelen met een vriend op een andere ruleset?"
-    a: "Nee. Groepen, dungeons en raids blijven binnen één ruleset. Alleen battlegrounds mengen spelers van meerdere rulesets, en Hardcore blijft ook daar apart."
+    a: "Nee. Groepen, dungeons en raids blijven binnen één ruleset. Alleen battlegrounds mengen spelers van meerdere rulesets, en Hardcore heeft helemaal geen battlegrounds."
   - q: "Kan ik op de PvP-ruleset Horde- en Alliance-personages maken?"
     a: "Nee. Op PvP kies je één factie voor al je personages. Op Normal, Roleplay en Hardcore kun je beide maken."
   - q: "Welke rulesets zijn er bij de launch?"
-    a: "Normal, PvP, Roleplay en Roleplay-PvP op 4 november. Hardcore volgt ergens na de launch."
+    a: "Normal, PvP, Roleplay en Roleplay-PvP op 4 november. Hardcore volgt op 4 februari om 15.00 uur Pacific-tijd, middernacht in België, en staat nu op de PTR."
 sources:
+  - name: "Blizzard, de Hardcore-ruleset"
+    url: "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4"
   - name: "Blizzard, choose your ruleset"
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24302070/choose-your-ruleset-in-world-of-warcraft-forever"
   - name: "Blizzard, the Roleplay-PvP ruleset"
@@ -31,14 +33,14 @@ Elke regio heeft één realm per ruleset. Wil je met vrienden spelen, spreek dan
 
 | | Normal | PvP | Roleplay | RP-PvP | Hardcore |
 |---|---|---|---|---|---|
-| Open PvP in de wereld | Als je het kiest | Altijd buiten je eigen gebied | Als je het kiest | Altijd buiten je eigen gebied | Als je het kiest |
+| Open PvP in de wereld | Als je het kiest | Altijd buiten je eigen gebied | Als je het kiest | Altijd buiten je eigen gebied | Pas nadat je /pvp typt |
 | Facties per speler | Beide | Eén | Beide | Niet bevestigd | Beide |
 | Naamregels | Gewoon | Gewoon | Strenger | Strenger | Gewoon |
 | Dood | Je komt terug | Je komt terug | Je komt terug | Je komt terug | Definitief |
 | Legacy en Collections | Gedeeld | Gedeeld | Gedeeld | Gedeeld | Alleen wat je op Hardcore verdient |
-| Beschikbaar | Bij de launch | Bij de launch | Bij de launch | Bij de launch | Na de launch |
+| Beschikbaar | Bij de launch | Bij de launch | Bij de launch | Bij de launch | 4 februari |
 
-Battlegrounds zijn de enige plek waar rulesets elkaar ontmoeten: ze kunnen spelers van meerdere rulesets mengen, behalve Hardcore.
+Battlegrounds zijn de enige plek waar rulesets elkaar ontmoeten: ze kunnen spelers van meerdere rulesets mengen. Hardcore heeft helemaal geen battlegrounds.
 
 ## Normal
 
@@ -62,7 +64,11 @@ De regels van Roleplay en van PvP samen. Blizzard [voegde hem laat toe](/nl/news
 
 De dood is definitief. Een personage dat sterft, kan niet meer op Hardcore spelen, maar wel naar elke andere ruleset verhuizen, PvP inbegrepen, en daar verder spelen. Die verhuizing gaat maar één kant op.
 
-Legacy Points en Collections werken apart op Hardcore. Wat je daar verdient, telt ook voor je andere rulesets, maar niets van de andere rulesets gaat mee naar Hardcore. Hardcore komt ergens na de launch; Blizzard gaf geen datum.
+Legacy Points en Collections werken apart op Hardcore. Niets van de andere rulesets gaat mee naar Hardcore. Punten van achievements die ook elders bestaan, gaan wel van Hardcore mee naar je andere rulesets, maar de 12 punten die alleen op Hardcore bestaan, blijven daar. Hardcore gaat live op 4 februari om 15.00 uur Pacific-tijd, dat is middernacht in België.
+
+Hardcore krijgt 12 eigen Legacy-achievements, elk goed voor een Legacy Point. Zeven zijn voor level 10, 20, 30, 40 en 50, en voor level 30 en 60 samen met Self-Found. Vijf vragen een solo kill met zijn quest voor een bepaald level: King Bangalash (Big Game Hunter, voor 40), Overlord Kilgar (Bring Me His Head, 46), Overseer Maltorius (WANTED: Overseer Maltorius, 48), Myzrael (Summoning the Princess, 48) en de Spectral Frostwyrm (Soldier's Solace, 58). Meer in [ons bericht](/nl/news/hardcore-brings-12-legacy-points-of-its-own/).
+
+De andere regels: PvP in de open wereld pas nadat je /pvp typt, geen battlegrounds, de meeste monsters resetten als je ze uit hun gebied trekt, een dungeon-lockout van minstens 24 uur onder level 60, geen dungeons voor spelers van level 60 samen met lagere levels, en geen Hearthstone voor Paladins onder een bubble. Een Duel to the Death (/makgora) wordt uitgevochten tot een permanente dood. Self-Found blokkeert post, het Auction House en handel. Op level 60 verdien je de titel the Undying, of the Lone Survivor met Self-Found, en beide werken ook op de andere rulesets. Alle regels in [ons bericht](/nl/news/hardcore-goes-live-on-4-february/).
 
 ## Van ruleset veranderen
 

@@ -3,19 +3,21 @@ title: "I ruleset di WoW Forever: Normal, PvP, RP, RP-PvP e Hardcore"
 metaTitle: "Ruleset di WoW Forever: Normal, PvP, RP, RP-PvP e Hardcore"
 description: "Quale ruleset scegliere in WoW Forever: PvP nel mondo, una sola fazione in PvP, regole sui nomi in Roleplay, morte definitiva in Hardcore e cosa non potrai mai cambiare."
 short: "Ruleset"
-updated: 2026-10-27
+updated: 2026-12-16
 lang: it
 manual: true
 faq:
   - q: "Posso spostare un personaggio su un altro ruleset in WoW Forever?"
     a: "No. La scelta è definitiva. L’unica eccezione è Hardcore: un personaggio Hardcore che muore può passare a qualsiasi altro ruleset e continuare a giocare lì."
   - q: "Posso giocare con un amico su un altro ruleset?"
-    a: "No. Gruppi, dungeon e raid restano dentro un solo ruleset. Solo i campi di battaglia mescolano giocatori di più ruleset, e Hardcore resta a parte anche lì."
+    a: "No. Gruppi, dungeon e raid restano dentro un solo ruleset. Solo i campi di battaglia mescolano giocatori di più ruleset, e Hardcore non ha campi di battaglia."
   - q: "Posso creare personaggi dell’Orda e dell’Alleanza sul ruleset PvP?"
     a: "No. In PvP scegli una fazione per tutti i tuoi personaggi. In Normal, Roleplay e Hardcore puoi crearli entrambi."
   - q: "Quali ruleset ci sono al lancio?"
-    a: "Normal, PvP, Roleplay e Roleplay-PvP il 4 novembre. Hardcore arriverà qualche tempo dopo il lancio."
+    a: "Normal, PvP, Roleplay e Roleplay-PvP il 4 novembre. Hardcore arriva il 4 febbraio alle 15:00 ora del Pacifico, mezzanotte in Belgio, ed è ora sul PTR."
 sources:
+  - name: "Blizzard, il ruleset Hardcore"
+    url: "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4"
   - name: "Blizzard, choose your ruleset"
     url: "https://worldofwarcraft.blizzard.com/en-us/news/24302070/choose-your-ruleset-in-world-of-warcraft-forever"
   - name: "Blizzard, the Roleplay-PvP ruleset"
@@ -31,14 +33,14 @@ Ogni regione ha un reame per ruleset. Se vuoi giocare con gli amici, mettetevi d
 
 | | Normal | PvP | Roleplay | RP-PvP | Hardcore |
 |---|---|---|---|---|---|
-| PvP nel mondo | Se lo scegli | Sempre fuori dal tuo territorio | Se lo scegli | Sempre fuori dal tuo territorio | Se lo scegli |
+| PvP nel mondo | Se lo scegli | Sempre fuori dal tuo territorio | Se lo scegli | Sempre fuori dal tuo territorio | Solo dopo /pvp |
 | Fazioni per giocatore | Entrambe | Una | Entrambe | Non confermato | Entrambe |
 | Regole sui nomi | Normali | Normali | Più severe | Più severe | Normali |
 | Morte | Torni | Torni | Torni | Torni | Definitiva |
 | Legacy e Collections | Condivisi | Condivisi | Condivisi | Condivisi | Solo ciò che guadagni in Hardcore |
-| Disponibile | Al lancio | Al lancio | Al lancio | Al lancio | Dopo il lancio |
+| Disponibile | Al lancio | Al lancio | Al lancio | Al lancio | 4 febbraio |
 
-I campi di battaglia sono l’unico posto dove i ruleset si incontrano: possono mescolare giocatori di più ruleset, tranne Hardcore.
+I campi di battaglia sono l’unico posto dove i ruleset si incontrano: possono mescolare giocatori di più ruleset. Hardcore non ha campi di battaglia.
 
 ## Normal
 
@@ -62,7 +64,11 @@ Le regole di Roleplay e di PvP insieme. Blizzard l’ha [aggiunto tardi](/it/new
 
 La morte è definitiva. Un personaggio che muore non può più giocare in Hardcore, ma può passare a qualsiasi altro ruleset, PvP compreso, e continuare a giocare lì. Il passaggio va in un solo senso.
 
-Legacy Points e Collections funzionano a parte in Hardcore. Ciò che guadagni lì vale anche per gli altri ruleset, ma niente degli altri ruleset passa a Hardcore. Hardcore arriva qualche tempo dopo il lancio; Blizzard non ha dato una data.
+Legacy Points e Collections funzionano a parte in Hardcore. Niente degli altri ruleset passa a Hardcore. I punti di imprese che esistono anche altrove passano da Hardcore agli altri ruleset, ma i 12 punti solo di Hardcore restano lì. Hardcore arriva il 4 febbraio alle 15:00 ora del Pacifico, cioè a mezzanotte in Belgio.
+
+Hardcore riceve 12 imprese Legacy tutte sue, ognuna vale un Legacy Point. Sette sono per i livelli 10, 20, 30, 40 e 50, e per i livelli 30 e 60 insieme a Self-Found. Cinque chiedono un'uccisione in solitaria con la sua missione prima di un certo livello: King Bangalash (Big Game Hunter, prima del 40), Overlord Kilgar (Bring Me His Head, 46), Overseer Maltorius (WANTED: Overseer Maltorius, 48), Myzrael (Summoning the Princess, 48) e lo Spectral Frostwyrm (Soldier's Solace, 58). Di più nella [nostra notizia](/it/news/hardcore-brings-12-legacy-points-of-its-own/).
+
+Le altre regole: PvP nel mondo solo dopo /pvp, niente campi di battaglia, quasi tutti i mostri si resettano se li porti fuori dalla loro zona, un blocco dei dungeon di almeno 24 ore sotto il livello 60, niente dungeon per giocatori di livello 60 insieme a livelli più bassi, e niente Pietra del ritorno per i Paladini sotto una bolla. Un Duel to the Death (/makgora) finisce con una morte definitiva. Self-Found blocca posta, casa d’aste e scambi. Al livello 60 ottieni il titolo the Undying, o the Lone Survivor con Self-Found, e valgono anche sugli altri ruleset. Tutte le regole nella [nostra notizia](/it/news/hardcore-goes-live-on-4-february/).
 
 ## Cambiare ruleset
 

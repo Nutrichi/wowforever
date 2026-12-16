@@ -119,15 +119,16 @@ Ab dem Tuning vom 15. Dezember (16. Dezember in Europa) gibt Spearing Strike 15 
 1. Battle Shout vor dem Kampf.
 2. Reckless Swings 0,75 Sekunden bevor du angreifst, etwa beim Pull oder nachdem du aus einer Mechanik gelaufen bist.
 3. Halte Rend auf dem Ziel.
-4. Spearing Strike, solange du weniger als 85 Rage hast.
+4. Halte 5 Stapel Sunder Armor aufrecht, außer ein Protection- oder Fury-Krieger macht das.
 5. Mortal Strike.
 6. Overpower, sobald es aufleuchtet.
 7. Execute unter 20 %.
 8. Slam.
-9. Halte 5 Stapel Sunder Armor aufrecht, außer ein Protection- oder Fury-Krieger macht das.
-10. Heroic Strike über 50 Rage, aber nicht in der Execute-Phase unter 20 %.
-11. Reckless Swings.
-12. Thunder Clap und Demoralizing Shout, wenn du der einzige Krieger bist.
+9. Spearing Strike, solange du weniger als 85 Rage hast.
+10. Hamstring über 45 Rage, als günstiger Lückenfüller zwischen deinen großen Angriffen.
+11. Heroic Strike über 50 Rage, aber nicht in der Execute-Phase unter 20 %.
+12. Reckless Swings.
+13. Thunder Clap und Demoralizing Shout, wenn du der einzige Krieger bist.
 
 Gegen mehrere Gegner sparst du Rage vor Sweeping Strikes, dann folgen Sweeping Strikes, Mortal Strike, Overpower und Whirlwind. Cleave nur über 50 Rage, solange Sweeping Strikes noch mehr als 5 Sekunden entfernt ist. Halte Battle Shout aufrecht.
 
