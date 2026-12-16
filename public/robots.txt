@@ -1,7 +1,9 @@
 # wowforever.be
 #
-# Alles mag gelezen worden, behalve /privacy (PROJECT_SPEC.md paragraaf 11.1:
-# die pagina staat op noindex en hoort nergens in een index).
+# Alles mag gelezen worden. /privacy en /support staan op noindex en horen
+# nergens in een index, maar ze staan hier bewust NIET op Disallow: Google moet
+# ze kunnen lezen om de noindex te zien. Met een Disallow indexeert Google het
+# kale adres toch ("Indexed, though blocked by robots.txt", Nutri, 16 december 2026).
 #
 # De crawlers van taalmodellen staan er met hun naam bij. Dat verandert niets
 # aan de regel hierboven, maar sommige van die bots lezen alleen hun eigen
@@ -10,8 +12,6 @@
 
 User-agent: *
 Allow: /
-Disallow: /privacy
-Disallow: /support
 
 User-agent: GPTBot
 Allow: /
