@@ -108,6 +108,41 @@ export type ApiSlot = {
   pane: PaneSlot | null;
   /** De opties, de beste eerst. */
   items: ApiItem[];
+  /**
+   * Alleen bij een lijst met beide wapenopstellingen (17 december 2026): bij welke
+   * opstelling deze rij hoort. Zie `weapons` op de lijst.
+   */
+  setup?: WeaponSetup;
+};
+
+/*
+ * Twee wapenopstellingen in één lijst (Nutri, 17 december 2026: "How come the bis resto druid
+ * weapon is not the legendary staff in the app?"). Een lijst kan een rij Two-Hand hebben naast
+ * Main-Hand en Off-Hand. Vroeger kregen Main-Hand en Two-Hand allebei het vakje mainHand, en de
+ * app nam de eerste: het tweehandige wapen verdween dan helemaal, ook Taldramir bij Resto Druid.
+ *
+ * Nu krijgt alleen de beste opstelling de vakjes; de rijen van de andere opstelling hebben
+ * `pane: null` en staan dus onder het pane (ook in oudere versies van de app). Elke rij van een
+ * opstelling draagt `setup`, en de lijst zegt in `weapons` welke de beste is, zodat de app
+ * tussen beide kan wisselen.
+ *
+ * Welke opstelling de beste is: de bron rangschikt elke wapenrij apart en zegt het niet. Een
+ * legendarisch tweehandig wapen (kwaliteit 5) wint altijd; anders blijft het bij main hand en
+ * off hand, tenzij TWO_HAND_BEST hieronder de lijst noemt.
+ */
+export type WeaponSetup = 'twoHand' | 'oneHand';
+const TWO_HAND_BEST = new Set<string>([
+  // 17 December 2026: the gear overview at the top of the Wowhead BiS page has the staff as weapon
+  // (Soulrip Staff). Resto Druid (Taldramir) needs no line: a legendary wins anyway. Holy Paladin
+  // and Holy Priest have main hand and off hand there; Elemental, the Warlocks and Fury have no
+  // overview, so they stay on main hand and off hand.
+  'forever-p1-druid-balance',
+  'forever-p1-mage-arcane',
+  'forever-p1-priest-shadow',
+]);
+const SETUP_OF: Record<string, WeaponSetup> = {
+  twoHand: 'twoHand', staff: 'twoHand',
+  mainHand: 'oneHand', offHand: 'oneHand', oneHand: 'oneHand', shield: 'oneHand',
 };
 
 export type ApiBisList = {
@@ -121,6 +156,8 @@ export type ApiBisList = {
   /** De adressen van de volledige lijst op de site, per taal. */
   url: Record<string, string>;
   slots: ApiSlot[];
+  /** Alleen bij beide wapenopstellingen: de beste, en welke opstellingen er zijn. */
+  weapons?: { best: WeaponSetup; setups: WeaponSetup[] };
   /** `rank` (Forever): 1 the best enchant for the slot, 2 the alternative or budget option. */
   enchants: { slot: string; name: string; source?: string; rank?: number; id?: number; icon?: string }[];
   gems: { color: string; name: string }[];
@@ -143,6 +180,32 @@ function item(era: BisEra, raw: { name: string; source?: string }, cls?: string)
   return out;
 }
 
+/** De slots van een lijst, met de wapenopstellingen (zie WeaponSetup hierboven). */
+function weaponSlots(list: BisList): { slots: ApiSlot[]; weapons?: ApiBisList['weapons'] } {
+  const slots: ApiSlot[] = list.slots.map((slot) => {
+    const parts = slotParts(slot.slot);
+    return {
+      label: parts.raw,
+      key: parts.key,
+      pane: (parts.key && paneOf[parts.key]) || null,
+      items: slot.items.map((raw) => item(list.era, raw, list.class)),
+    };
+  });
+  const setupOf = (s: ApiSlot) => (s.key ? SETUP_OF[s.key] : undefined);
+  const two = slots.filter((s) => setupOf(s) === 'twoHand' && s.pane);
+  const one = slots.filter((s) => setupOf(s) === 'oneHand' && s.pane);
+  if (!two.length || !one.some((s) => s.pane === 'mainHand')) return { slots };
+  const legendary = two.some((s) => s.items[0]?.quality === 5);
+  const best: WeaponSetup = legendary || TWO_HAND_BEST.has(apiBisId(list)) ? 'twoHand' : 'oneHand';
+  for (const s of slots) {
+    const setup = setupOf(s);
+    if (!setup || !s.pane) continue;
+    s.setup = setup;
+    if (setup !== best) s.pane = null;
+  }
+  return { slots, weapons: { best, setups: ['twoHand', 'oneHand'] } };
+}
+
 /** Eén lijst, klaar om in het character pane gezet te worden. */
 export function apiBisList(list: BisList, urls: Record<string, string>): ApiBisList {
   const notes: Record<string, string[]> = {};
@@ -157,15 +220,7 @@ export function apiBisList(list: BisList, urls: Record<string, string>): ApiBisL
     role: list.role,
     updated: list.updated,
     url: urls,
-    slots: list.slots.map((slot) => {
-      const parts = slotParts(slot.slot);
-      return {
-        label: parts.raw,
-        key: parts.key,
-        pane: (parts.key && paneOf[parts.key]) || null,
-        items: slot.items.map((raw) => item(list.era, raw, list.class)),
-      };
-    }),
+    ...weaponSlots(list),
     enchants: list.enchants.map((enchant) => {
       const entry = wowheadEntry(list.era, 'enchant', enchant.name);
       return {
