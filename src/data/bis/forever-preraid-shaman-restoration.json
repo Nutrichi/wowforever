@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-11-29",
+ "updated": "2026-12-16",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of The Five Thunders",
-     "source": "Reward from the quest An Earnest Proposition (Tier 0.5 quest chain)"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Bleak Howler Armguards",

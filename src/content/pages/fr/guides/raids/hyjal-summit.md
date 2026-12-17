@@ -3,7 +3,7 @@ title: "Guide de Hyjal Summit dans WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit : accès, 13 boss, chemins, Taldramir"
 description: "Hyjal Summit dans WoW Forever : où se trouve le raid à 20, le point de vol, les 13 boss et les trois chemins, les flacons Natural et le bâton légendaire Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-16
+updated: 2026-12-17
 lang: fr
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Où est le point de vol le plus proche de Hyjal Summit ?"
     a: "Fayran Elthas sur Mount Hyjal, en /way 68.6 44.0, pour l’Alliance comme pour la Horde."
 sources:
+  - name: "Blizzard, correctifs du 16 décembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -89,6 +91,8 @@ Le 11 décembre, Anara Chillwind a reçu une deuxième série de nerfs. Singular
 Depuis les hotfixes du 14 décembre, les Underdusk Frenzies infligent beaucoup moins de dégâts en mêlée, et davantage de gardes se tiennent au point de vol du Summit of Eternity. Plus d'infos dans [notre article](/fr/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 Depuis la réinitialisation du 15 décembre, chaque ennemi hors boss a 15 % de vie en moins. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> de Bandalar inflige encore 15 % de dégâts en moins. Fragmented Soul de Kathris a 20 % de vie en moins, Mycosis de l'Ancient of Decay inflige 33 % de moins et Boiling Scream de Gharalis 20 % de moins. Lunar Mark d'Anara Chillwind touche 4 joueurs au lieu de 5 et inflige 10 % de moins, Lunar Bombardment 15 % de moins. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> de The Wild King inflige 15 % de moins et ses Wild Spirits ont 25 % de vie en moins. Le Council of Thorns n'a pas changé, et Jereman ne disparaît plus après la mort d'un boss d'aile. Plus dans [notre article](/fr/news/six-raid-bosses-hit-softer-after-the-reset/).
+
+Depuis les correctifs du 16 décembre, chaque ennemi qui n'est pas un boss a encore 15% de vie en moins et inflige 10% de dégâts de mêlée en moins. Le Wild King a 60% de vie en moins et inflige 30% de dégâts de mêlée en moins. Vaelorian, Basaltus et Astraea du Time-Lost Battalion ont 40% de vie en moins, l'Ancient of Decay 35% avec deux fois moins de champignons, et Sylvestris Dusksong, Stormwraith et Tracker Stillwind 30%. Kathris, Elder Minderel et Nythus ont 20% de vie en moins, le Council of Thorns 15%, et Bandalar, Old Gloomlurker et Gharalis infligent 30% de dégâts de mêlée en moins. Beaucoup de techniques touchent moins de joueurs, comme Lunar Mark (3 au lieu de 6) et Mass Insect Swarm (5 au lieu de 10). Les Hyjal Berries tombent aussi sur les Hyjal Bears et les Deadwood Furbolgs. Tous les chiffres sont dans [notre article](/fr/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 

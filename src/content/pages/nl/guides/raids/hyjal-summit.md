@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-16
+updated: 2026-12-17
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Waar is het dichtste vliegpunt bij Hyjal Summit?"
     a: "Fayran Elthas op Mount Hyjal, op /way 68.6 44.0, voor Alliance en Horde."
 sources:
+  - name: "Blizzard, hotfixes 16 december"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -89,6 +91,8 @@ Op 11 december kreeg Anara Chillwind een tweede ronde nerfs. Singularity, Starfa
 Sinds de hotfixes van 14 december doen de Underdusk Frenzies veel minder meleeschade, en bij het vliegpunt van de Summit of Eternity staan meer wachters. Meer in [ons bericht](/nl/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 Sinds de reset van 15 december heeft elke vijand die geen baas is 15% minder health. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> van Bandalar doet nog eens 15% minder schade. Fragmented Soul van Kathris heeft 20% minder health, Mycosis van de Ancient of Decay doet 33% minder en Boiling Scream van Gharalis 20% minder. Lunar Mark van Anara Chillwind raakt 4 spelers in plaats van 5 en doet 10% minder, Lunar Bombardment 15% minder. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> van The Wild King doet 15% minder en zijn Wild Spirits hebben 25% minder health. De Council of Thorns veranderde niet, en Jereman verdwijnt niet meer na de dood van een vleugelbaas. Meer in [ons bericht](/nl/news/six-raid-bosses-hit-softer-after-the-reset/).
+
+Sinds de hotfixes van 16 december heeft elke vijand die geen baas is nog eens 15% minder health en doet hij 10% minder melee-schade. De Wild King heeft 60% minder health en doet 30% minder melee-schade. Vaelorian, Basaltus en Astraea van het Time-Lost Battalion hebben 40% minder health, de Ancient of Decay 35% minder met half zoveel paddenstoelen, en Sylvestris Dusksong, Stormwraith en Tracker Stillwind 30% minder. Kathris, Elder Minderel en Nythus hebben 20% minder health, de Council of Thorns 15% minder, en Bandalar, Old Gloomlurker en Gharalis doen 30% minder melee-schade. Veel aanvallen raken nu minder spelers, zoals Lunar Mark (3 in plaats van 6) en Mass Insect Swarm (5 in plaats van 10). Hyjal Berries vallen nu ook bij Hyjal Bears en Deadwood Furbolgs. Alle cijfers staan in [ons bericht](/nl/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 

@@ -3,7 +3,7 @@ title: "Guide zu Onyxia's Lair in WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: Zugang, Attunement, Phasen, Beute"
 description: "Onyxia's Lair in WoW Forever: wo der Raid liegt, das ganze Attunement für die Drakefire Amulet für Allianz und Horde, die drei Phasen, die Beute und der wöchentliche Reset."
 short: "Onyxia's Lair"
-updated: 2026-12-13
+updated: 2026-12-17
 lang: de
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
@@ -18,6 +18,8 @@ faq:
   - q: "Wie viele Spieler braucht Onyxia's Lair?"
     a: "Es ist ein Raid für 40 Spieler auf Level 60, mit einem einzigen Boss: Onyxia."
 sources:
+  - name: "Blizzard, Hotfixes 16. Dezember"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern, Onyxia"
     url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, die Raids vom 9. Dezember"
@@ -101,6 +103,8 @@ Onyxia macht schweren Feuerschaden. Blizzard rät, vorher Feuerresistenz aufzuba
 | **3** | 40 % bis 0 % | Wieder am Boden. Bellowing Roar fürchtet den Raid und der Boden bricht aus. |
 
 Plant für Phase 3 Fear Ward, Tremor Totem oder Berserker Rage für die Tanks. Kein Raidboss vom 9. Dezember ist gegen Schaden immun, sagte Blizzard in [Podcastfolge 9](/de/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), Blutungen wirken also.
+
+Seit den Hotfixes vom 16. Dezember hat Onyxia 33% weniger Gesundheit, ihre Onyxian Lair Guards und Welpen 30% weniger ([unser Beitrag](/de/news/the-wild-king-loses-60-percent-health/)).
 
 Alle außer dem Haupttank stehen an ihren Seiten: Cleave, Flame Breath und Wing Buffet treffen vor ihr, Tail Sweep hinter ihr. Knock Away kostet den Tank 25 % Bedrohung, aber anders als in Classic lässt sich Onyxia in Forever spotten. In Phase 2 schlüpfen Welpen aus den Eiern an den Wänden; die Tanks sammeln sie, und Flächenschaden erledigt sie. Fireball und Engulfing Flames treffen auch Spieler in der Nähe, verteilt euch also. Sie zielen auf den Spieler mit der meisten Bedrohung und löschen diese, also muss ein Tank sie wieder aufnehmen, wenn sie für Phase 3 landet. Stellt euch dann zwischen die glühenden Risse, denn der Boden bricht bei jedem Bellowing Roar aus. Nehmt 2 bis 3 Tanks und 8 bis 12 Heiler mit.
 

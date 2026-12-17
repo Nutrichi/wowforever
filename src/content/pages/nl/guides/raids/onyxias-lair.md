@@ -3,7 +3,7 @@ title: "Gids voor Onyxia's Lair in WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: attunement, ligging, fases en loot"
 description: "Onyxia's Lair in WoW Forever: waar de raid ligt, de volledige attunement voor de Drakefire Amulet voor Alliance en Horde, de drie fases, de loot en de wekelijkse reset."
 short: "Onyxia's Lair"
-updated: 2026-12-13
+updated: 2026-12-17
 lang: nl
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
@@ -18,6 +18,8 @@ faq:
   - q: "Hoeveel spelers heeft Onyxia's Lair nodig?"
     a: "Het is een raid voor 40 spelers op level 60, met één baas: Onyxia."
 sources:
+  - name: "Blizzard, hotfixes 16 december"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern, Onyxia"
     url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, de raids van 9 december"
@@ -101,6 +103,8 @@ Onyxia doet zware vuurschade. Blizzard raadt aan om vooraf fire resistance op te
 | **3** | 40% tot 0% | Weer op de grond. Bellowing Roar fear't de raid en de vloer barst open. |
 
 Plan voor fase 3 Fear Ward, Tremor Totem of Berserker Rage voor de tanks. Geen enkele raidbaas van 9 december is immuun voor schade, zei Blizzard in [podcastaflevering 9](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), dus bleeds werken.
+
+Sinds de hotfixes van 16 december heeft Onyxia 33% minder health, en haar Onyxian Lair Guards en whelps 30% minder ([ons bericht](/nl/news/the-wild-king-loses-60-percent-health/)).
 
 Iedereen behalve de main tank staat aan haar zijkanten: Cleave, Flame Breath en Wing Buffet raken voor haar, Tail Sweep achter haar. Knock Away kost de tank 25% threat, maar anders dan in Classic kun je Onyxia in Forever wel taunten. In fase 2 komen whelps uit de eieren langs de muren; de tanks verzamelen ze en AoE ruimt ze op. Fireball en Engulfing Flames raken ook wie dichtbij staat, dus verspreid je. Ze mikken op de speler met de meeste threat en wissen die threat, dus een tank moet haar opnieuw oppakken als ze landt voor fase 3. Sta dan tussen de gloeiende scheuren, want de vloer barst open bij elke Bellowing Roar. Neem 2 tot 3 tanks en 8 tot 12 healers mee.
 

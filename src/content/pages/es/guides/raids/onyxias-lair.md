@@ -3,7 +3,7 @@ title: "Guía de Onyxia's Lair en WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: acceso, attunement, fases y botín"
 description: "Onyxia's Lair en WoW Forever: dónde está la banda, el attunement completo de la Drakefire Amulet para Alianza y Horda, las tres fases, el botín y el reinicio semanal."
 short: "Onyxia's Lair"
-updated: 2026-12-13
+updated: 2026-12-17
 lang: es
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
@@ -18,6 +18,8 @@ faq:
   - q: "¿Cuántos jugadores necesita Onyxia's Lair?"
     a: "Es una banda para 40 jugadores a nivel 60, con un solo jefe: Onyxia."
 sources:
+  - name: "Blizzard, correcciones del 16 de diciembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern, Onyxia"
     url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, las bandas del 9 de diciembre"
@@ -101,6 +103,8 @@ Onyxia hace mucho daño de fuego. Blizzard aconseja subir la resistencia al fueg
 | **3** | 40 % a 0 % | De nuevo en el suelo. Bellowing Roar asusta a la banda y el suelo entra en erupción. |
 
 Para la fase 3, prevé Fear Ward, Tremor Totem o Berserker Rage para los tanques. Ningún jefe de las bandas del 9 de diciembre es inmune al daño, dijo Blizzard en [el episodio 9 del pódcast](/es/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), así que los sangrados funcionan.
+
+Desde las correcciones del 16 de diciembre Onyxia tiene un 33% menos de salud, y sus Onyxian Lair Guards y crías un 30% menos ([nuestro artículo](/es/news/the-wild-king-loses-60-percent-health/)).
 
 Todos menos el tanque principal se colocan a sus lados: Cleave, Flame Breath y Wing Buffet golpean delante de ella, Tail Sweep detrás. Knock Away le quita al tanque el 25 % de la amenaza, pero a diferencia de Classic, en Forever se puede provocar a Onyxia. En la fase 2 salen crías de los huevos junto a las paredes; los tanques las juntan y el daño de área acaba con ellas. Fireball y Engulfing Flames también alcanzan a quien esté cerca, así que separaos. Apuntan al jugador con más amenaza y borran esa amenaza, así que un tanque tiene que recogerla otra vez cuando aterriza para la fase 3. Entonces colocaos entre las grietas brillantes, porque el suelo entra en erupción con cada Bellowing Roar. Llevad de 2 a 3 tanques y de 8 a 12 sanadores.
 

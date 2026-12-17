@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18466,
+      "id": 18467,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -31632,7 +31632,7 @@
     },
     "Dryad's Wrist Bindings": {
       "kind": "item",
-      "id": 19595,
+      "id": 19596,
       "icon": "inv_bracer_13",
       "quality": 4
     },
@@ -36848,6 +36848,96 @@
       "kind": "item",
       "id": 272513,
       "icon": "inv_gauntlets_10",
+      "quality": 4
+    },
+    "Manaflare Gloves": {
+      "kind": "item",
+      "id": 280451,
+      "icon": "inv_glove_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Manaflare Boots": {
+      "kind": "item",
+      "id": 280452,
+      "icon": "inv_boot_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Footpads of Final Judgment": {
+      "kind": "item",
+      "id": 278976,
+      "icon": "inv_boots_cloth_01",
+      "quality": 4
+    },
+    "Circlet of Preserved Moments": {
+      "kind": "item",
+      "id": 278940,
+      "icon": "inv_helmet_08",
+      "quality": 4
+    },
+    "Halo of Conviction": {
+      "kind": "item",
+      "id": 280918,
+      "icon": "inv_helm_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Pauldrons of Conviction": {
+      "kind": "item",
+      "id": 280917,
+      "icon": "inv_shoulder_r_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Robes of Conviction": {
+      "kind": "item",
+      "id": 280912,
+      "icon": "inv_robe_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Handguards of Conviction": {
+      "kind": "item",
+      "id": 280913,
+      "icon": "inv_glove_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Gloves of Flourishing Grace": {
+      "kind": "item",
+      "id": 278407,
+      "icon": "inv_gauntlets_06",
+      "quality": 4
+    },
+    "Sash of the Broodmother": {
+      "kind": "item",
+      "id": 278548,
+      "icon": "inv_belt_30",
+      "quality": 4
+    },
+    "Legwraps of Gathering Flame": {
+      "kind": "item",
+      "id": 278970,
+      "icon": "inv_pants_11",
+      "quality": 4
+    },
+    "Leggings of Conviction": {
+      "kind": "item",
+      "id": 280915,
+      "icon": "inv_pant_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Torch of Light": {
+      "kind": "item",
+      "id": 279246,
+      "icon": "inv_torch_lit",
+      "quality": 4
+    },
+    "Wand of Pale Light": {
+      "kind": "item",
+      "id": 278305,
+      "icon": "inv_wand_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Demonheart Leggings": {
+      "kind": "item",
+      "id": 280886,
+      "icon": "inv_pant_cloth_raidwarlockhyjalc60_d_01",
       "quality": 4
     }
   }

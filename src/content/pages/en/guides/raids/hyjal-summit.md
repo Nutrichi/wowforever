@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-16
+updated: 2026-12-17
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -15,6 +15,8 @@ faq:
   - q: "Where is the closest flight path to Hyjal Summit?"
     a: "Fayran Elthas on Mount Hyjal, at /way 68.6 44.0, for Alliance and Horde alike."
 sources:
+  - name: "Blizzard, hotfixes 16 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -88,6 +90,8 @@ On 11 December Anara Chillwind got a second round of nerfs. Singularity, Starfal
 Since the hotfixes of 14 December the Underdusk Frenzies deal much less melee damage, and more guards stand at the flight path of the Summit of Eternity. More in [our post](/news/winters-chill-now-scales-with-frostbolt-cast-time/).
 
 Since the reset of 15 December every non-boss enemy has 15% less health. Bandalar's <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> deals another 15% less damage. Kathris's Fragmented Soul has 20% less health, Mycosis of the Ancient of Decay deals 33% less and Boiling Scream of Gharalis 20% less. Anara Chillwind's Lunar Mark hits 4 players instead of 5 and deals 10% less, and Lunar Bombardment 15% less. The Wild King's <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> deals 15% less and his Wild Spirits have 25% less health. The Council of Thorns did not change, and Jereman no longer leaves after a wing boss dies. More in [our post](/news/six-raid-bosses-hit-softer-after-the-reset/).
+
+Since the hotfixes of 16 December every non-boss enemy has another 15% less health and deals 10% less melee damage. The Wild King has 60% less health and deals 30% less melee damage. Vaelorian, Basaltus and Astraea of the Time-Lost Battalion have 40% less health, the Ancient of Decay 35% less with half as many mushrooms, and Sylvestris Dusksong, Stormwraith and Tracker Stillwind 30% less. Kathris, Elder Minderel and Nythus have 20% less health, the Council of Thorns 15% less, and Bandalar, Old Gloomlurker and Gharalis deal 30% less melee damage. Many abilities now hit fewer players, such as Lunar Mark (3 instead of 6) and Mass Insect Swarm (5 instead of 10). Hyjal Berries also drop from Hyjal Bears and Deadwood Furbolgs now. All numbers are in [our post](/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 

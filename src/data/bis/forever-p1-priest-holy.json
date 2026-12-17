@@ -1,0 +1,303 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "priest",
+ "spec": "holy",
+ "role": "Healer",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-16",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Headdress of Enduring Faith",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Circlet of Preserved Moments",
+     "source": "The Barrow Deeps"
+    },
+    {
+     "name": "Halo of Conviction",
+     "source": "Corrupted Helm of the Sentinel: Onyxia (Onyxia's Lair)"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Jeweled Amulet of Cainwyn",
+     "source": "World drop"
+    },
+    {
+     "name": "Umbrinoth's Heart",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    },
+    {
+     "name": "Whisperchain Amulet",
+     "source": "Kathris (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Pauldrons of Conviction",
+     "source": "Corrupted Pauldrons of the Sentinel: Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Shoulders of the First Priestess",
+     "source": "Anara Chillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Spritewing Mantle",
+     "source": "Vaelorian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Shroud of Vitality",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Drape of Recovery",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Soulwoven Drape",
+     "source": "Vectus (Scholomance)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Truefaith Vestments",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robe of Unseen Whispers",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Robes of Conviction",
+     "source": "Corrupted Chestguard of the Sentinel: The Wild King (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Shackles of Lost Sisters",
+     "source": "Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Specterskin Bracers",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    },
+    {
+     "name": "Rootsilk Cuffs",
+     "source": "Trash Drop (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Handguards of Conviction",
+     "source": "Corrupted Gloves of the Sentinel: Ravus (The Barrow Deeps)"
+    },
+    {
+     "name": "Last Seer's Handwraps",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Gloves of Flourishing Grace",
+     "source": "Mave Whisperwind (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of Restorative Gales",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Sash of the Broodmother",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Stagspeaker Sash",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Lucid Slumber Leggings",
+     "source": "Dreambound Cache (Hyjal Summit)"
+    },
+    {
+     "name": "Legwraps of Gathering Flame",
+     "source": "Source not listed yet"
+    },
+    {
+     "name": "Leggings of Conviction",
+     "source": "Corrupted Leggings of the Sentinel: Sonya Darkhallow (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Footwraps of Serenity",
+     "source": "Lady Starsong (Hyjal Summit)"
+    },
+    {
+     "name": "Blackthorne Boots",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Sayaadstep Sandals",
+     "source": "The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Astraea's Promise",
+     "source": "Vaelorian (Hyjal Summit)"
+    },
+    {
+     "name": "Darkened Apotheosis Signet",
+     "source": "The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "Nelanna Keeneye (Winterspring): The Watchers (Exalted)"
+    },
+    {
+     "name": "Darkened Apotheosis Signet",
+     "source": "The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Fang of the Forlorn",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Matron's Call",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Lorespinner",
+     "source": "Reward from the quest Lethtendris's Web"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Penelope's Rose",
+     "source": "Reward from the quest Kirtonos the Herald"
+    },
+    {
+     "name": "Despair's End",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Stormpike Guard (Exalted) or Frostwolf Clan (Alterac Valley)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Gallowsbough",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Staff of Metanoia",
+     "source": "Jandice Barov (Scholomance)"
+    },
+    {
+     "name": "Redemption",
+     "source": "Cannon Master Willey (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Torch of Light",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Wand of Pale Light",
+     "source": "Anara Chillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Sorrow's Reflection",
+     "source": "Well of Sorrow (The Barrow Deeps)"
+    }
+   ]
+  }
+ ]
+}

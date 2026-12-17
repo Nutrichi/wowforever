@@ -3,7 +3,7 @@ title: "Onyxia's Lair guide for WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: attunement, location, phases, loot"
 description: "Onyxia's Lair in WoW Forever: where it is, the full Drakefire Amulet attunement for Alliance and Horde, the three phases, the loot and the weekly reset."
 short: "Onyxia's Lair"
-updated: 2026-12-13
+updated: 2026-12-17
 lang: en
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
@@ -17,6 +17,8 @@ faq:
   - q: "How many players does Onyxia's Lair need?"
     a: "It is a raid for 40 players at level 60, with one boss: Onyxia."
 sources:
+  - name: "Blizzard, hotfixes 16 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern, Onyxia"
     url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, the raids of 9 December"
@@ -100,6 +102,8 @@ Onyxia deals heavy fire damage. Blizzard advises building fire resistance before
 | **3** | 40% to 0% | On the ground again. Bellowing Roar fears the raid and the floor erupts. |
 
 For phase 3, plan Fear Ward, Tremor Totem or Berserker Rage for the tanks. No raid boss of 9 December is immune to damage, Blizzard said in [podcast episode 9](/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), so bleeds work.
+
+Since the hotfixes of 16 December Onyxia has 33% less health, and her Onyxian Lair Guards and whelps 30% less ([our post](/news/the-wild-king-loses-60-percent-health/)).
 
 Everyone except the main tank stands at her sides: Cleave, Flame Breath and Wing Buffet hit in front of her, Tail Sweep behind her. Knock Away costs the tank 25% threat, but unlike in Classic, Onyxia can be taunted in Forever. In phase 2 whelps hatch from the eggs along the walls; the tanks gather them and AoE kills them. Fireball and Engulfing Flames splash, so spread out. They target the player with the most threat and wipe that threat, so a tank has to pick her up again when she lands for phase 3. Then stand between the glowing cracks, because the floor erupts with every Bellowing Roar. Bring 2 to 3 tanks and 8 to 12 healers.
 

@@ -5,7 +5,7 @@
  "spec": "destruction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -14,15 +14,15 @@
    "items": [
     {
      "name": "Demonheart Skullcap",
-     "source": "Onyxia in Onyxia's Lair"
+     "source": "Onyxia Onyxia's Lair Helm token"
     },
     {
      "name": "Crown of the Hollow Queen",
      "source": "Chillhowl in The Barrow Deeps"
     },
     {
-     "name": "Tempestwing Circlet",
-     "source": "Sylvestris Dusksong in Hyjal Summit"
+     "name": "Spellweaver's Turban",
+     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -52,7 +52,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "Unknown in The Barrow Deeps"
+     "source": "Raid drop Raid and boss not confirmed yet"
     }
    ]
   },
@@ -60,12 +60,12 @@
    "slot": "Back",
    "items": [
     {
-     "name": "Decayer's Drape",
-     "source": "Ancient of Decay in Hyjal Summit"
-    },
-    {
      "name": "Astral Veil",
      "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Decayer's Drape",
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Arcanoweave Cloak",
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Source not listed yet"
+     "source": "Raid drop Raid and boss not confirmed yet"
     }
    ]
   },
@@ -113,6 +113,10 @@
     {
      "name": "Gloves of Distant Self",
      "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
     },
     {
      "name": "Demonheart Gloves",
@@ -141,16 +145,12 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Demonheart Leggings",
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
      "name": "Wildweave Pants",
      "source": "Tracker Stillwind in Hyjal Summit"
-    },
-    {
-     "name": "Dreadspun Legwraps",
-     "source": "Khalith the Dreadspinner in The Barrow Deeps"
-    },
-    {
-     "name": "Moonscribe Trousers",
-     "source": "Vaelorian in Hyjal Summit"
     }
    ]
   },
@@ -248,7 +248,7 @@
     },
     {
      "name": "Premier Grand Marshal's Mageblade",
-     "source": "PvP vendor in Rank 14"
+     "source": "PvP vendor Rank 14"
     }
    ]
   },
@@ -317,8 +317,8 @@
      "source": "Chillhowl in The Barrow Deeps"
     },
     {
-     "name": "Tempestwing Circlet",
-     "source": "Sylvestris Dusksong in Hyjal Summit"
+     "name": "Spellweaver's Turban",
+     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -356,12 +356,12 @@
    "slot": "Back",
    "items": [
     {
-     "name": "Decayer's Drape",
-     "source": "Ancient of Decay in Hyjal Summit"
-    },
-    {
      "name": "Astral Veil",
      "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Decayer's Drape",
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Arcanoweave Cloak",
@@ -411,6 +411,10 @@
      "source": "Raid drop Raid and boss not confirmed yet"
     },
     {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
+    },
+    {
      "name": "Demonheart Gloves",
      "source": "Raid drop Raid and boss not confirmed yet"
     }
@@ -437,16 +441,12 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Demonheart Leggings",
+     "source": "Raid drop Raid and boss not confirmed yet"
+    },
+    {
      "name": "Wildweave Pants",
      "source": "Tracker Stillwind in Hyjal Summit"
-    },
-    {
-     "name": "Dreadspun Legwraps",
-     "source": "Khalith the Dreadspinner in The Barrow Deeps"
-    },
-    {
-     "name": "Moonscribe Trousers",
-     "source": "Vaelorian in Hyjal Summit"
     }
    ]
   },

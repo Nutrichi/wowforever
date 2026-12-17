@@ -3,7 +3,7 @@ title: "Guida a Onyxia's Lair in WoW Forever"
 metaTitle: "WoW Forever Onyxia's Lair: accesso, attunement, fasi e bottino"
 description: "Onyxia's Lair in WoW Forever: dove si trova l’incursione, l’attunement completo della Drakefire Amulet per Alleanza e Orda, le tre fasi, il bottino e il reset settimanale."
 short: "Onyxia's Lair"
-updated: 2026-12-13
+updated: 2026-12-17
 lang: it
 video: "IZuGLEq_FNc"
 videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
@@ -18,6 +18,8 @@ faq:
   - q: "Quanti giocatori servono per Onyxia's Lair?"
     a: "È un’incursione per 40 giocatori al livello 60, con un solo boss: Onyxia."
 sources:
+  - name: "Blizzard, correzioni del 16 dicembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern, Onyxia"
     url: "https://www.warcrafttavern.com/forever/guides/onyxias-lair/"
   - name: "Blizzard Entertainment, le incursioni del 9 dicembre"
@@ -101,6 +103,8 @@ Onyxia infligge pesanti danni da fuoco. Blizzard consiglia di aumentare la resis
 | **3** | Dal 40% allo 0% | Di nuovo a terra. Bellowing Roar spaventa l’incursione e il pavimento erutta. |
 
 Per la fase 3, preparate Fear Ward, Tremor Totem o Berserker Rage per i tank. Nessun boss delle incursioni del 9 dicembre è immune ai danni, ha detto Blizzard nell’[episodio 9 del podcast](/it/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), quindi i sanguinamenti funzionano.
+
+Dalle correzioni del 16 dicembre Onyxia ha il 33% di salute in meno, e le sue Onyxian Lair Guards e i draghetti il 30% ([il nostro articolo](/it/news/the-wild-king-loses-60-percent-health/)).
 
 Tutti tranne il tank principale stanno ai suoi lati: Cleave, Flame Breath e Wing Buffet colpiscono davanti a lei, Tail Sweep dietro. Knock Away toglie al tank il 25% di minaccia, ma a differenza di Classic, in Forever Onyxia può essere provocata. Nella fase 2 dalle uova lungo le pareti escono dei draghetti; i tank li raccolgono e i danni ad area li finiscono. Fireball ed Engulfing Flames colpiscono anche chi è vicino, quindi sparpagliatevi. Prendono di mira il giocatore con più minaccia e la azzerano, quindi un tank deve riprenderla quando atterra per la fase 3. Mettetevi allora tra le crepe luminose, perché il pavimento erutta a ogni Bellowing Roar. Portate da 2 a 3 tank e da 8 a 12 guaritori.
 
