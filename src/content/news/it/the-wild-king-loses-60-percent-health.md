@@ -1,6 +1,6 @@
 ---
-title: "Il Wild King perde il 60% della sua salute"
-description: "I nerf promessi sono attivi: quasi ogni boss di Hyjal Summit e dei Barrow Deeps perde salute e danni, il Wild King il 60% della sua salute, Onyxia un terzo."
+title: "Nerf attivi: il Wild King perde il 40%"
+description: "I nerf promessi sono attivi: quasi ogni boss di Hyjal Summit e dei Barrow Deeps perde salute e danni, il Wild King il 40% della sua salute, Onyxia un terzo."
 date: 2026-12-17T08:40:00+01:00
 category: forever
 lang: it
@@ -13,7 +13,7 @@ tags: ["forever", "raid", "hotfix"]
 featured: false
 draft: false
 ---
-Blizzard ha mantenuto la parola. Con le correzioni del 16 dicembre quasi ogni boss di Hyjal Summit e dei Barrow Deeps ha perso gran parte della sua salute e dei suoi danni, come [annunciato il giorno prima](/it/news/almost-every-raid-boss-gets-a-big-nerf/). Il taglio più grande tocca l'ultimo boss di Hyjal Summit: il Wild King ha il 60% di salute in meno e fa il 30% di danni in mischia in meno. Onyxia ha un terzo di salute in meno.
+Blizzard ha mantenuto la parola. Con le correzioni del 16 dicembre quasi ogni boss di Hyjal Summit e dei Barrow Deeps ha perso gran parte della sua salute e dei suoi danni, come [annunciato il giorno prima](/it/news/almost-every-raid-boss-gets-a-big-nerf/). Il taglio più grande tocca l'ultimo boss di Hyjal Summit: il Wild King ha il 40% di salute in meno e fa il 30% di danni in mischia in meno. Le note dicevano 60%, ma [i log mostrano 40%](/it/news/the-wild-king-lost-40-percent-not-60/). Onyxia ha un terzo di salute in meno.
 
 In entrambe le incursioni ogni nemico che non è un boss ha il 15% di salute in meno e fa il 10% di danni in mischia in meno. In più, quasi ogni boss ha ricevuto la sua lista.
 
@@ -21,7 +21,7 @@ In entrambe le incursioni ogni nemico che non è un boss ha il 15% di salute in 
 
 | Boss | Modifiche principali |
 |---|---|
-| **The Wild King** | 60% di salute in meno, 30% di mischia in meno, Dreamfall -60%, Dire Laceration da -35 a -40%, Silken Tombs -30% e Wild Spirits -25% di salute, Detonate -50% |
+| **The Wild King** | 40% di salute in meno (60% secondo le note), 30% di mischia in meno, Dreamfall -60%, Dire Laceration da -35 a -40%, Silken Tombs -30% e Wild Spirits -25% di salute, Detonate -50% |
 | **Time-Lost Battalion** | Vaelorian, Basaltus e Astraea -40% di salute e -20% di mischia, Prismatic Aegis assorbe il 40% in meno, Boulder Toss -60%, Fel Kindling su 5 giocatori invece di 6 |
 | **Ancient of Decay** | -35% di salute, -30% di mischia, Mycosis -40%, metà dei funghi, Spore Explosion -60% e non si somma più |
 | **Sylvestris Dusksong** | Sylvestris e Stormwraith -30% di salute, Ricochet e Shoot -40%, Ruination su 5 giocatori invece di 8 |
@@ -29,7 +29,7 @@ In entrambe le incursioni ogni nemico che non è un boss ha il 15% di salute in 
 | **Council of Thorns** | -15% di salute, Treants a metà, Hurricane -40% e rallenta la metà, Mass Insect Swarm su 5 giocatori invece di 10, Empowering Roar 5% invece di 10% |
 | **Tracker Stillwind** | -30% di salute, niente più Thrash né Biting Chill, Serrated Barb e Multi-Shot da -25 a -30% |
 | **Elder Minderel** | -20% di salute, Moonfire e Enfeeble -35%, Huntress Glaives rimbalzano su 2 bersagli invece di 4 |
-| **Nythus the Dreambound** | -20% di salute, -25% di mischia, Rootbound Agony e Emerald Lightning -40%, Crushing Brambles non si può più stordire |
+| **Nythus the Dreambound** | -20% di salute, -25% di mischia, Rootbound Agony e Emerald Lightning -40%, Crushing Brambles -30% di salute, non si può più stordire e colpisce il 35% più forte invece del 10% meno |
 | **Anara Chillwind** | -10% di salute, Lunar Mark su 3 giocatori invece di 6, Starfall -30%, le Expulsions arrivano a 10 metri invece di 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | -30% di mischia, più da -25 a -50% sui loro grandi attacchi |
 

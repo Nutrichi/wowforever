@@ -31632,7 +31632,7 @@
     },
     "Dryad's Wrist Bindings": {
       "kind": "item",
-      "id": 19596,
+      "id": 19595,
       "icon": "inv_bracer_13",
       "quality": 4
     },
@@ -36938,6 +36938,30 @@
       "kind": "item",
       "id": 280886,
       "icon": "inv_pant_cloth_raidwarlockhyjalc60_d_01",
+      "quality": 4
+    },
+    "Darlissa's Embrace": {
+      "kind": "item",
+      "id": 278964,
+      "icon": "inv_chest_cloth_17",
+      "quality": 4
+    },
+    "Songwood Grasps": {
+      "kind": "item",
+      "id": 278941,
+      "icon": "inv_gauntlets_14",
+      "quality": 4
+    },
+    "Footpads of Secret Trysts": {
+      "kind": "item",
+      "id": 278966,
+      "icon": "inv_boots_03",
+      "quality": 4
+    },
+    "Inverted Stopwatch": {
+      "kind": "item",
+      "id": 278975,
+      "icon": "inv_misc_pocketwatch_02",
       "quality": 4
     }
   }

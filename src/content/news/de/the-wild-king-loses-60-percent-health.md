@@ -1,6 +1,6 @@
 ---
-title: "Der Wild King verliert 60% seiner Gesundheit"
-description: "Die angekündigten Raid-Nerfs sind live: Fast jeder Boss in Hyjal Summit und den Barrow Deeps verlor Gesundheit und Schaden, der Wild King 60%, Onyxia ein Drittel."
+title: "Raid-Nerfs live: Wild King verliert 40%"
+description: "Die angekündigten Raid-Nerfs sind live: Fast jeder Boss in Hyjal Summit und den Barrow Deeps verlor Gesundheit und Schaden, der Wild King 40%, Onyxia ein Drittel."
 date: 2026-12-17T08:40:00+01:00
 category: forever
 lang: de
@@ -13,7 +13,7 @@ tags: ["forever", "raid", "hotfix"]
 featured: false
 draft: false
 ---
-Blizzard hat Wort gehalten. Mit den Hotfixes vom 16. Dezember verlor fast jeder Boss in Hyjal Summit und den Barrow Deeps einen großen Teil seiner Gesundheit und seines Schadens, wie [einen Tag vorher angekündigt](/de/news/almost-every-raid-boss-gets-a-big-nerf/). Am stärksten trifft es den letzten Boss von Hyjal Summit: Der Wild King hat 60% weniger Gesundheit und macht 30% weniger Nahkampfschaden. Onyxia hat ein Drittel weniger Gesundheit.
+Blizzard hat Wort gehalten. Mit den Hotfixes vom 16. Dezember verlor fast jeder Boss in Hyjal Summit und den Barrow Deeps einen großen Teil seiner Gesundheit und seines Schadens, wie [einen Tag vorher angekündigt](/de/news/almost-every-raid-boss-gets-a-big-nerf/). Am stärksten trifft es den letzten Boss von Hyjal Summit: Der Wild King hat 40% weniger Gesundheit und macht 30% weniger Nahkampfschaden. Die Notizen sagten 60%, aber [die Logs zeigen 40%](/de/news/the-wild-king-lost-40-percent-not-60/). Onyxia hat ein Drittel weniger Gesundheit.
 
 In beiden Schlachtzügen hat jeder Gegner, der kein Boss ist, 15% weniger Gesundheit und macht 10% weniger Nahkampfschaden. Dazu bekam fast jeder Boss seine eigene Liste.
 
@@ -21,7 +21,7 @@ In beiden Schlachtzügen hat jeder Gegner, der kein Boss ist, 15% weniger Gesund
 
 | Boss | Wichtigste Änderungen |
 |---|---|
-| **The Wild King** | 60% weniger Gesundheit, 30% weniger Nahkampf, Dreamfall 60% weniger, Dire Laceration 35 bis 40% weniger, Silken Tombs 30% und Wild Spirits 25% weniger Gesundheit, Detonate 50% weniger |
+| **The Wild King** | 40% weniger Gesundheit (laut Notizen 60%), 30% weniger Nahkampf, Dreamfall 60% weniger, Dire Laceration 35 bis 40% weniger, Silken Tombs 30% und Wild Spirits 25% weniger Gesundheit, Detonate 50% weniger |
 | **Time-Lost Battalion** | Vaelorian, Basaltus und Astraea 40% weniger Gesundheit und 20% weniger Nahkampf, Prismatic Aegis absorbiert 40% weniger, Boulder Toss 60% weniger, Fel Kindling auf 5 statt 6 Spieler |
 | **Ancient of Decay** | 35% weniger Gesundheit, 30% weniger Nahkampf, Mycosis 40% weniger, halb so viele Pilze, Spore Explosion 60% weniger und stapelt nicht mehr |
 | **Sylvestris Dusksong** | Sylvestris und Stormwraith 30% weniger Gesundheit, Ricochet und Shoot 40% weniger, Ruination auf 5 statt 8 Spieler |
@@ -29,7 +29,7 @@ In beiden Schlachtzügen hat jeder Gegner, der kein Boss ist, 15% weniger Gesund
 | **Council of Thorns** | 15% weniger Gesundheit, Treants die Hälfte, Hurricane 40% weniger und halb so stark verlangsamend, Mass Insect Swarm auf 5 statt 10 Spieler, Empowering Roar 5% statt 10% |
 | **Tracker Stillwind** | 30% weniger Gesundheit, kein Thrash und kein Biting Chill mehr, Serrated Barb und Multi-Shot 25 bis 30% weniger |
 | **Elder Minderel** | 20% weniger Gesundheit, Moonfire und Enfeeble 35% weniger, Huntress Glaives springen auf 2 statt 4 Ziele |
-| **Nythus the Dreambound** | 20% weniger Gesundheit, 25% weniger Nahkampf, Rootbound Agony und Emerald Lightning 40% weniger, Crushing Brambles nicht mehr betäubbar |
+| **Nythus the Dreambound** | 20% weniger Gesundheit, 25% weniger Nahkampf, Rootbound Agony und Emerald Lightning 40% weniger, Crushing Brambles 30% weniger Gesundheit, nicht mehr betäubbar und 35% stärker statt 10% schwächer |
 | **Anara Chillwind** | 10% weniger Gesundheit, Lunar Mark auf 3 statt 6 Spieler, Starfall 30% weniger, die Expulsions reichen 10 statt 20 Meter |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% weniger Nahkampf, dazu 25 bis 50% weniger bei ihren großen Fähigkeiten |
 

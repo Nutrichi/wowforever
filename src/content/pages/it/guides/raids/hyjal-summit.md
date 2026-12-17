@@ -18,6 +18,8 @@ faq:
 sources:
   - name: "Blizzard, correzioni del 16 dicembre"
     url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+  - name: "Wowhead, modifiche agli ultimi due boss"
+    url: "https://www.wowhead.com/forever/news/additional-changes-to-last-two-bosses-of-hyjal-summit-384276"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -92,7 +94,7 @@ Dagli hotfix del 14 dicembre gli Underdusk Frenzies infliggono molti meno danni 
 
 Dal reset del 15 dicembre ogni nemico che non è un boss ha il 15% di salute in meno. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> di Bandalar fa un altro 15% di danni in meno. Fragmented Soul di Kathris ha il 20% di salute in meno, Mycosis dell'Ancient of Decay fa il 33% in meno e Boiling Scream di Gharalis il 20% in meno. Lunar Mark di Anara Chillwind colpisce 4 giocatori invece di 5 e fa il 10% in meno, Lunar Bombardment il 15% in meno. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> di The Wild King fa il 15% in meno e i suoi Wild Spirits hanno il 25% di salute in meno. Il Council of Thorns non è cambiato, e Jereman non sparisce più dopo la morte di un boss d'ala. Di più nel [nostro articolo](/it/news/six-raid-bosses-hit-softer-after-the-reset/).
 
-Dalle correzioni del 16 dicembre ogni nemico che non è un boss ha un altro 15% di salute in meno e fa il 10% di danni in mischia in meno. Il Wild King ha il 60% di salute in meno e fa il 30% di danni in mischia in meno. Vaelorian, Basaltus e Astraea del Time-Lost Battalion hanno il 40% di salute in meno, l'Ancient of Decay il 35% con metà dei funghi, e Sylvestris Dusksong, Stormwraith e Tracker Stillwind il 30%. Kathris, Elder Minderel e Nythus hanno il 20% di salute in meno, il Council of Thorns il 15%, e Bandalar, Old Gloomlurker e Gharalis fanno il 30% di danni in mischia in meno. Molte abilità ora colpiscono meno giocatori, come Lunar Mark (3 invece di 6) e Mass Insect Swarm (5 invece di 10). Le Hyjal Berries ora cadono anche dagli Hyjal Bears e dai Deadwood Furbolgs. Tutti i numeri sono nel [nostro articolo](/it/news/the-wild-king-loses-60-percent-health/).
+Dalle correzioni del 16 dicembre ogni nemico che non è un boss ha un altro 15% di salute in meno e fa il 10% di danni in mischia in meno. Il Wild King ha il 40% di salute in meno (60% secondo le note) e fa il 30% di danni in mischia in meno. Crushing Brambles di Nythus ha il 30% di salute in meno ma colpisce il 35% più forte, non il 10% meno come annunciato. Vaelorian, Basaltus e Astraea del Time-Lost Battalion hanno il 40% di salute in meno, l'Ancient of Decay il 35% con metà dei funghi, e Sylvestris Dusksong, Stormwraith e Tracker Stillwind il 30%. Kathris, Elder Minderel e Nythus hanno il 20% di salute in meno, il Council of Thorns il 15%, e Bandalar, Old Gloomlurker e Gharalis fanno il 30% di danni in mischia in meno. Molte abilità ora colpiscono meno giocatori, come Lunar Mark (3 invece di 6) e Mass Insect Swarm (5 invece di 10). Le Hyjal Berries ora cadono anche dagli Hyjal Bears e dai Deadwood Furbolgs. Tutti i numeri sono nel [nostro articolo](/it/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 
@@ -205,7 +207,7 @@ Quattro druidi condividono un’unica riserva di salute. Ognuno ha un’aura di 
 
 **Rootbound Agony** danneggia l’incursione per tutto lo scontro. I giocatori a distanza si allargano per le catene di **Emerald Lightning**.
 
-- **Crushing Brambles** blocca 6 giocatori e li schiaccia per 20 secondi. Uccidete le radici o controllatele; anche il tank può restare preso.
+- **Crushing Brambles** blocca 6 giocatori e li schiaccia per 20 secondi. Uccidete subito le radici, con tutta l'incursione: non si possono più stordire e dal 16 dicembre ogni tick fa circa 1.600 danni da Natura. Tenete pronta una pozione di salute; anche il tank può restare preso.
 - **Breath of Decay** è un cono frontale che aumenta del 60% i danni da natura subiti e si accumula. Cambiate tank a 2 cumuli.
 - A mana piena lancia **Unstable Dream**: una spinta all’indietro, poi 30 secondi con il 1000% di rigenerazione di mana in più e il 15% di celerità. Poi arriva **Dreamless Waking**: resta stordito 10 secondi e subisce il doppio dei danni. Tenete i cooldown per quel momento.
 - I giocatori segnalano un bug: dopo un ciclo il suo mana non si riempie più.

@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -52,7 +52,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -69,7 +69,7 @@
     },
     {
      "name": "Arcanoweave Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "Pix Xizzix Stranglethorn Vale [money items=226404,75]"
     }
    ]
   },
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -112,7 +112,7 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Gloves of Spell Mastery",
@@ -120,7 +120,7 @@
     },
     {
      "name": "Demonheart Gloves",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -146,11 +146,15 @@
    "items": [
     {
      "name": "Demonheart Leggings",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Wildweave Pants",
      "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
     }
    ]
   },
@@ -164,6 +168,10 @@
     {
      "name": "Blackthorne Boots",
      "source": "Elder Minderel in Hyjal Summit"
+    },
+    {
+     "name": "Footpads of Final Judgment",
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -172,7 +180,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -206,7 +214,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "Pix Xizzix Stranglethorn Vale [money items=226404,125]"
     },
     {
      "name": "Prism of Duality",
@@ -278,7 +286,7 @@
     },
     {
      "name": "Parallax",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Key to the Kingdom",
@@ -327,7 +335,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Shockseed Amulet",
@@ -348,7 +356,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -365,7 +373,7 @@
     },
     {
      "name": "Arcanoweave Cloak",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "source": "Pix Xizzix Stranglethorn Vale [money items=226404,75]"
     }
    ]
   },
@@ -399,7 +407,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -408,7 +416,7 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Gloves of Spell Mastery",
@@ -416,7 +424,7 @@
     },
     {
      "name": "Demonheart Gloves",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -442,11 +450,15 @@
    "items": [
     {
      "name": "Demonheart Leggings",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Wildweave Pants",
      "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
     }
    ]
   },
@@ -460,6 +472,10 @@
     {
      "name": "Blackthorne Boots",
      "source": "Elder Minderel in Hyjal Summit"
+    },
+    {
+     "name": "Footpads of Final Judgment",
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -468,7 +484,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -502,7 +518,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "source": "Pix Xizzix Stranglethorn Vale [money items=226404,125]"
     },
     {
      "name": "Prism of Duality",
@@ -574,7 +590,7 @@
     },
     {
      "name": "Parallax",
-     "source": "Raid drop Raid and boss not confirmed yet"
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
      "name": "Key to the Kingdom",

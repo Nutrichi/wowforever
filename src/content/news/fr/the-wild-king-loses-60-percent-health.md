@@ -1,6 +1,6 @@
 ---
-title: "Le Wild King perd 60% de sa vie"
-description: "Les nerfs promis sont en ligne : presque tous les boss de Hyjal Summit et des Barrow Deeps perdent vie et dégâts, le Wild King 60% de sa vie, Onyxia un tiers."
+title: "Nerfs en ligne : le Wild King perd 40% de vie"
+description: "Les nerfs promis sont en ligne : presque tous les boss de Hyjal Summit et des Barrow Deeps perdent vie et dégâts, le Wild King 40% de sa vie, Onyxia un tiers."
 date: 2026-12-17T08:40:00+01:00
 category: forever
 lang: fr
@@ -13,7 +13,7 @@ tags: ["forever", "raid", "hotfix"]
 featured: false
 draft: false
 ---
-Blizzard a tenu parole. Avec les correctifs du 16 décembre, presque tous les boss de Hyjal Summit et des Barrow Deeps ont perdu une grande partie de leur vie et de leurs dégâts, comme [annoncé la veille](/fr/news/almost-every-raid-boss-gets-a-big-nerf/). La plus grosse coupe touche le dernier boss de Hyjal Summit : le Wild King a 60% de vie en moins et inflige 30% de dégâts de mêlée en moins. Onyxia a un tiers de vie en moins.
+Blizzard a tenu parole. Avec les correctifs du 16 décembre, presque tous les boss de Hyjal Summit et des Barrow Deeps ont perdu une grande partie de leur vie et de leurs dégâts, comme [annoncé la veille](/fr/news/almost-every-raid-boss-gets-a-big-nerf/). La plus grosse coupe touche le dernier boss de Hyjal Summit : le Wild King a 40% de vie en moins et inflige 30% de dégâts de mêlée en moins. Les notes disaient 60%, mais [les logs montrent 40%](/fr/news/the-wild-king-lost-40-percent-not-60/). Onyxia a un tiers de vie en moins.
 
 Dans les deux raids, chaque ennemi qui n'est pas un boss a 15% de vie en moins et inflige 10% de dégâts de mêlée en moins. En plus, presque chaque boss a reçu sa propre liste.
 
@@ -21,7 +21,7 @@ Dans les deux raids, chaque ennemi qui n'est pas un boss a 15% de vie en moins e
 
 | Boss | Principaux changements |
 |---|---|
-| **The Wild King** | 60% de vie en moins, 30% de mêlée en moins, Dreamfall -60%, Dire Laceration -35 à -40%, Silken Tombs -30% et Wild Spirits -25% de vie, Detonate -50% |
+| **The Wild King** | 40% de vie en moins (60% selon les notes), 30% de mêlée en moins, Dreamfall -60%, Dire Laceration -35 à -40%, Silken Tombs -30% et Wild Spirits -25% de vie, Detonate -50% |
 | **Time-Lost Battalion** | Vaelorian, Basaltus et Astraea -40% de vie et -20% de mêlée, Prismatic Aegis absorbe 40% de moins, Boulder Toss -60%, Fel Kindling sur 5 joueurs au lieu de 6 |
 | **Ancient of Decay** | -35% de vie, -30% de mêlée, Mycosis -40%, deux fois moins de champignons, Spore Explosion -60% et ne se cumule plus |
 | **Sylvestris Dusksong** | Sylvestris et Stormwraith -30% de vie, Ricochet et Shoot -40%, Ruination sur 5 joueurs au lieu de 8 |
@@ -29,7 +29,7 @@ Dans les deux raids, chaque ennemi qui n'est pas un boss a 15% de vie en moins e
 | **Council of Thorns** | -15% de vie, Treants -50%, Hurricane -40% et ralentit deux fois moins, Mass Insect Swarm sur 5 joueurs au lieu de 10, Empowering Roar 5% au lieu de 10% |
 | **Tracker Stillwind** | -30% de vie, plus de Thrash ni de Biting Chill, Serrated Barb et Multi-Shot -25 à -30% |
 | **Elder Minderel** | -20% de vie, Moonfire et Enfeeble -35%, Huntress Glaives rebondissent sur 2 cibles au lieu de 4 |
-| **Nythus the Dreambound** | -20% de vie, -25% de mêlée, Rootbound Agony et Emerald Lightning -40%, Crushing Brambles ne peut plus être étourdi |
+| **Nythus the Dreambound** | -20% de vie, -25% de mêlée, Rootbound Agony et Emerald Lightning -40%, Crushing Brambles -30% de vie, ne peut plus être étourdi et frappe 35% plus fort au lieu de 10% moins fort |
 | **Anara Chillwind** | -10% de vie, Lunar Mark sur 3 joueurs au lieu de 6, Starfall -30%, les Expulsions portent à 10 mètres au lieu de 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | -30% de mêlée, plus -25 à -50% sur leurs grosses attaques |
 

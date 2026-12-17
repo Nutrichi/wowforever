@@ -18,6 +18,8 @@ faq:
 sources:
   - name: "Blizzard, hotfixes 16 december"
     url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+  - name: "Wowhead, wijzigingen aan de laatste twee bazen"
+    url: "https://www.wowhead.com/forever/news/additional-changes-to-last-two-bosses-of-hyjal-summit-384276"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -92,7 +94,7 @@ Sinds de hotfixes van 14 december doen de Underdusk Frenzies veel minder meleesc
 
 Sinds de reset van 15 december heeft elke vijand die geen baas is 15% minder health. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> van Bandalar doet nog eens 15% minder schade. Fragmented Soul van Kathris heeft 20% minder health, Mycosis van de Ancient of Decay doet 33% minder en Boiling Scream van Gharalis 20% minder. Lunar Mark van Anara Chillwind raakt 4 spelers in plaats van 5 en doet 10% minder, Lunar Bombardment 15% minder. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> van The Wild King doet 15% minder en zijn Wild Spirits hebben 25% minder health. De Council of Thorns veranderde niet, en Jereman verdwijnt niet meer na de dood van een vleugelbaas. Meer in [ons bericht](/nl/news/six-raid-bosses-hit-softer-after-the-reset/).
 
-Sinds de hotfixes van 16 december heeft elke vijand die geen baas is nog eens 15% minder health en doet hij 10% minder melee-schade. De Wild King heeft 60% minder health en doet 30% minder melee-schade. Vaelorian, Basaltus en Astraea van het Time-Lost Battalion hebben 40% minder health, de Ancient of Decay 35% minder met half zoveel paddenstoelen, en Sylvestris Dusksong, Stormwraith en Tracker Stillwind 30% minder. Kathris, Elder Minderel en Nythus hebben 20% minder health, de Council of Thorns 15% minder, en Bandalar, Old Gloomlurker en Gharalis doen 30% minder melee-schade. Veel aanvallen raken nu minder spelers, zoals Lunar Mark (3 in plaats van 6) en Mass Insect Swarm (5 in plaats van 10). Hyjal Berries vallen nu ook bij Hyjal Bears en Deadwood Furbolgs. Alle cijfers staan in [ons bericht](/nl/news/the-wild-king-loses-60-percent-health/).
+Sinds de hotfixes van 16 december heeft elke vijand die geen baas is nog eens 15% minder health en doet hij 10% minder melee-schade. De Wild King heeft 40% minder health (de notities zeiden 60%) en doet 30% minder melee-schade. Crushing Brambles bij Nythus heeft 30% minder health maar raakt 35% harder, niet 10% zachter zoals aangekondigd. Vaelorian, Basaltus en Astraea van het Time-Lost Battalion hebben 40% minder health, de Ancient of Decay 35% minder met half zoveel paddenstoelen, en Sylvestris Dusksong, Stormwraith en Tracker Stillwind 30% minder. Kathris, Elder Minderel en Nythus hebben 20% minder health, de Council of Thorns 15% minder, en Bandalar, Old Gloomlurker en Gharalis doen 30% minder melee-schade. Veel aanvallen raken nu minder spelers, zoals Lunar Mark (3 in plaats van 6) en Mass Insect Swarm (5 in plaats van 10). Hyjal Berries vallen nu ook bij Hyjal Bears en Deadwood Furbolgs. Alle cijfers staan in [ons bericht](/nl/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 
@@ -205,7 +207,7 @@ Vier druids delen één pot health. Elk heeft een aura van 20 yards, dus houd ze
 
 **Rootbound Agony** doet het hele gevecht schade aan de raid. Ranged spelers verspreiden zich voor de ketens van **Emerald Lightning**.
 
-- **Crushing Brambles** zet 6 spelers vast en plet ze 20 seconden. Dood de wortels of houd ze met crowd control in toom; ook de tank kan vast komen te zitten.
+- **Crushing Brambles** zet 6 spelers vast en plet ze 20 seconden. Dood de wortels meteen, met de hele raid: ze zijn niet meer te stunnen en sinds 16 december doet elke tik zo'n 1.600 Nature-schade. Hou een health potion klaar; ook de tank kan vast komen te zitten.
 - **Breath of Decay** is een kegel vooraan die de Nature-schade met 60% verhoogt en stapelt. Wissel van tank bij 2 stacks.
 - Bij volle mana cast hij **Unstable Dream**: een knockback en dan 30 seconden 1000% meer mana regeneration en 15% haste. Daarna volgt **Dreamless Waking**: hij is 10 seconden gestund en krijgt dubbele schade. Spaar je cooldowns daarvoor.
 - Spelers melden een bug: na één cyclus loopt zijn mana niet meer vol.

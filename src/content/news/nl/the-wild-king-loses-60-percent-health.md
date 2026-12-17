@@ -1,6 +1,6 @@
 ---
-title: "De Wild King verliest 60% van zijn health"
-description: "De beloofde raidnerfs zijn live: bijna elke baas in Hyjal Summit en de Barrow Deeps verloor health en schade, de Wild King 60% van zijn health, Onyxia een derde."
+title: "Raidnerfs live: Wild King verliest 40% health"
+description: "De beloofde raidnerfs zijn live: bijna elke baas in Hyjal Summit en de Barrow Deeps verloor health en schade, de Wild King 40% van zijn health, Onyxia een derde."
 date: 2026-12-17T08:40:00+01:00
 category: forever
 lang: nl
@@ -13,7 +13,7 @@ tags: ["forever", "raid", "hotfix"]
 featured: false
 draft: false
 ---
-Blizzard hield woord. Met de hotfixes van 16 december verloor bijna elke baas in Hyjal Summit en de Barrow Deeps een groot deel van zijn health en schade, zoals [een dag eerder aangekondigd](/nl/news/almost-every-raid-boss-gets-a-big-nerf/). De grootste snoei is voor de laatste baas van Hyjal Summit: de Wild King heeft 60% minder health en doet 30% minder melee-schade. Onyxia heeft een derde minder health.
+Blizzard hield woord. Met de hotfixes van 16 december verloor bijna elke baas in Hyjal Summit en de Barrow Deeps een groot deel van zijn health en schade, zoals [een dag eerder aangekondigd](/nl/news/almost-every-raid-boss-gets-a-big-nerf/). De grootste snoei is voor de laatste baas van Hyjal Summit: de Wild King heeft 40% minder health en doet 30% minder melee-schade. De notities zeiden 60%, maar [de logs tonen 40%](/nl/news/the-wild-king-lost-40-percent-not-60/). Onyxia heeft een derde minder health.
 
 In beide raids heeft elke vijand die geen baas is 15% minder health en doet hij 10% minder melee-schade. Daarbovenop kreeg bijna elke baas zijn eigen lijst.
 
@@ -21,7 +21,7 @@ In beide raids heeft elke vijand die geen baas is 15% minder health en doet hij 
 
 | Baas | Belangrijkste wijzigingen |
 |---|---|
-| **The Wild King** | 60% minder health, 30% minder melee, Dreamfall 60% minder, Dire Laceration 35 tot 40% minder, Silken Tombs 30% en Wild Spirits 25% minder health, Detonate 50% minder |
+| **The Wild King** | 40% minder health (de notities zeiden 60%), 30% minder melee, Dreamfall 60% minder, Dire Laceration 35 tot 40% minder, Silken Tombs 30% en Wild Spirits 25% minder health, Detonate 50% minder |
 | **Time-Lost Battalion** | Vaelorian, Basaltus en Astraea 40% minder health en 20% minder melee, Prismatic Aegis absorbeert 40% minder, Boulder Toss 60% minder, Fel Kindling op 5 spelers in plaats van 6 |
 | **Ancient of Decay** | 35% minder health, 30% minder melee, Mycosis 40% minder, half zoveel paddenstoelen, Spore Explosion 60% minder en stapelt niet meer |
 | **Sylvestris Dusksong** | Sylvestris en Stormwraith 30% minder health, Ricochet en Shoot 40% minder, Ruination op 5 spelers in plaats van 8 |
@@ -29,7 +29,7 @@ In beide raids heeft elke vijand die geen baas is 15% minder health en doet hij 
 | **Council of Thorns** | 15% minder health, Treants de helft, Hurricane 40% minder en half zo traag, Mass Insect Swarm op 5 spelers in plaats van 10, Empowering Roar 5% in plaats van 10% |
 | **Tracker Stillwind** | 30% minder health, geen Thrash of Biting Chill meer, Serrated Barb en Multi-Shot 25 tot 30% minder |
 | **Elder Minderel** | 20% minder health, Moonfire en Enfeeble 35% minder, Huntress Glaives springen naar 2 doelen in plaats van 4 |
-| **Nythus the Dreambound** | 20% minder health, 25% minder melee, Rootbound Agony en Emerald Lightning 40% minder, Crushing Brambles niet meer te stunnen |
+| **Nythus the Dreambound** | 20% minder health, 25% minder melee, Rootbound Agony en Emerald Lightning 40% minder, Crushing Brambles 30% minder health, niet meer te stunnen en 35% harder in plaats van 10% zachter |
 | **Anara Chillwind** | 10% minder health, Lunar Mark op 3 spelers in plaats van 6, Starfall 30% minder, de Expulsions reiken 10 yards in plaats van 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% minder melee, plus 25 tot 50% minder op hun grote aanvallen |
 

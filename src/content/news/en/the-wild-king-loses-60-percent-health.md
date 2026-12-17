@@ -1,6 +1,6 @@
 ---
-title: "The Wild King loses 60% of his health"
-description: "The promised raid nerfs are live: almost every boss in Hyjal Summit and the Barrow Deeps lost health and damage, the Wild King 60% of his health, Onyxia a third."
+title: "Raid nerfs live: the Wild King loses 40% health"
+description: "The promised raid nerfs are live: almost every boss in Hyjal Summit and the Barrow Deeps lost health and damage, the Wild King 40% of his health, Onyxia a third."
 date: 2026-12-17T08:40:00+01:00
 category: forever
 lang: en
@@ -12,7 +12,7 @@ tags: ["forever", "raid", "hotfix"]
 featured: false
 draft: false
 ---
-Blizzard kept its word. With the hotfixes of 16 December almost every boss in Hyjal Summit and the Barrow Deeps lost a big part of its health and damage, as [announced a day earlier](/news/almost-every-raid-boss-gets-a-big-nerf/). The biggest cut goes to the last boss of Hyjal Summit: the Wild King has 60% less health and deals 30% less melee damage. Onyxia has a third less health.
+Blizzard kept its word. With the hotfixes of 16 December almost every boss in Hyjal Summit and the Barrow Deeps lost a big part of its health and damage, as [announced a day earlier](/news/almost-every-raid-boss-gets-a-big-nerf/). The biggest cut goes to the last boss of Hyjal Summit: the Wild King has 40% less health and deals 30% less melee damage. The notes said 60%, but [the logs show 40%](/news/the-wild-king-lost-40-percent-not-60/). Onyxia has a third less health.
 
 In both raids every enemy that is not a boss has 15% less health and deals 10% less melee damage. On top of that, almost every boss got its own list.
 
@@ -20,7 +20,7 @@ In both raids every enemy that is not a boss has 15% less health and deals 10% l
 
 | Boss | Main changes |
 |---|---|
-| **The Wild King** | 60% less health, 30% less melee, Dreamfall 60% less, Dire Laceration 35 to 40% less, Silken Tombs 30% and Wild Spirits 25% less health, Detonate 50% less |
+| **The Wild King** | 40% less health (the notes said 60%), 30% less melee, Dreamfall 60% less, Dire Laceration 35 to 40% less, Silken Tombs 30% and Wild Spirits 25% less health, Detonate 50% less |
 | **Time-Lost Battalion** | Vaelorian, Basaltus and Astraea 40% less health and 20% less melee, Prismatic Aegis absorbs 40% less, Boulder Toss 60% less, Fel Kindling on 5 players instead of 6 |
 | **Ancient of Decay** | 35% less health, 30% less melee, Mycosis 40% less, half as many mushrooms, Spore Explosion 60% less and no longer stacks |
 | **Sylvestris Dusksong** | Sylvestris and Stormwraith 30% less health, Ricochet and Shoot 40% less, Ruination on 5 players instead of 8 |
@@ -28,7 +28,7 @@ In both raids every enemy that is not a boss has 15% less health and deals 10% l
 | **Council of Thorns** | 15% less health, Treants half, Hurricane 40% less and half as slow, Mass Insect Swarm on 5 players instead of 10, Empowering Roar 5% instead of 10% |
 | **Tracker Stillwind** | 30% less health, no more Thrash or Biting Chill, Serrated Barb and Multi-Shot 25 to 30% less |
 | **Elder Minderel** | 20% less health, Moonfire and Enfeeble 35% less, Huntress Glaives jump to 2 targets instead of 4 |
-| **Nythus the Dreambound** | 20% less health, 25% less melee, Rootbound Agony and Emerald Lightning 40% less, Crushing Brambles can no longer be stunned |
+| **Nythus the Dreambound** | 20% less health, 25% less melee, Rootbound Agony and Emerald Lightning 40% less, Crushing Brambles 30% less health, can no longer be stunned and hits 35% harder instead of 10% softer |
 | **Anara Chillwind** | 10% less health, Lunar Mark on 3 players instead of 6, Starfall 30% less, the Expulsions reach 10 yards instead of 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% less melee, plus 25 to 50% less on their big abilities |
 

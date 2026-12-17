@@ -1,7 +1,7 @@
 ---
 title: "Holy Priest in WoW Forever: de gids"
-metaTitle: "WoW Forever Holy Priest: 17/34/0-build, healing en stats"
-description: "De Holy Priest in WoW Forever: de build 17/34/0 voor level 60, Prayer of Mending en Litany of Light, tank- en groepshealing, mana, stats en races."
+metaTitle: "WoW Forever Holy Priest: 20/31/0-build, healing en stats"
+description: "De Holy Priest in WoW Forever: de build 20/31/0 voor level 60, Prayer of Mending en Litany of Light, tank- en groepshealing, mana, stats en races."
 short: "Holy Priest"
 updated: 2026-12-17
 lang: nl
@@ -32,7 +32,7 @@ De Holy Priest in WoW Forever is een healer met een antwoord op elke wonde: Rene
 | | |
 |---|---|
 | Rol | Healer, het sterkst in groeps- en raidhealing |
-| Build voor level 60 | 17/34/0 |
+| Build voor level 60 | 20/31/0 |
 | Belangrijkste talenten | Improved Renew, Spiritual Guidance, Litany of Light, Spiritual Healing, Prayer of Mending, Meditation |
 | Sterk in | Een heel degelijke raidhealer met veel middelen |
 | Zwak in | Bijna geen beweging, toeval in Prayer of Mending |
@@ -60,31 +60,35 @@ De Holy Priest in WoW Forever is een healer met een antwoord op elke wonde: Rene
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-### Raidbuild, 17/34/0
+### Raidbuild, 20/31/0
 
-17 punten in Discipline en 34 in Holy. [Open de raidbuild in de talentcalculator](/nl/talents/priest/?t=00500503103-23505003030121531).
+20 punten in Discipline en 31 in Holy, de build voor de meeste raids. Divine Fury maakt Greater Heal 0,5 seconden sneller, zodat je een tank zelf overeind houdt, en Inner Focus maakt je volgende spell gratis met 25% meer critkans. Soul Warding haalt de cooldown van Power Word: Shield weg en maakt hem 60% goedkoper. [Open de raidbuild in de talentcalculator](/nl/talents/priest/?t=00500502133001-33205003030111531).
 
 | Talent | Punten |
 |---|---|
 | **Twin Disciplines** | 5/5 |
 | **Mental Strength** | 5/5 |
-| **Mental Agility** | 3/3 |
+| **Mental Agility** | 2/3 |
 | **Inner Focus** | 1/1 |
+| **Improved Power Word: Shield** | 3/3 |
 | **Meditation** | 3/3 |
-| **Twilight Focus** | 2/3 |
+| **Soul Warding** | 1/1 |
+| **Twilight Focus** | 3/3 |
 | **Improved Renew** | 3/3 |
-| **Holy Specialization** | 5/5 |
+| **Holy Specialization** | 2/5 |
 | **Divine Fury** | 5/5 |
 | **Inspiration** | 3/3 |
 | **Improved Healing** | 3/3 |
 | **Holy Binding** | 1/1 |
-| **Litany of Light** | 2/2 |
+| **Litany of Light** | 1/2 |
 | **Spirit of Redemption** | 1/1 |
 | **Spiritual Guidance** | 5/5 |
 | **Spiritual Healing** | 3/3 |
 | **Prayer of Mending** | 1/1 |
 
-Voor dungeons verschuift een variant een paar punten: [open de dungeonbuild](/nl/talents/priest/?t=005005031330001-0350500303012143).
+**Variant voor meer healing.** In een georganiseerde raid waar je mede-healers de tank overeind houden, ruil je Divine Fury en Inner Focus voor Holy Specialization 5/5 (3% meer crit), Holy Nova en Holy Reach (10% meer bereik voor Holy Nova en Prayer of Healing). Greater Heal duurt dan weer 3 seconden. [Open de variant](/nl/talents/priest/?t=00500503033001-33500103130111531).
+
+Voor dungeons gaat 21/30/0 in Discipline tot Penance en houdt Inner Focus en Divine Fury, voor meer middelen in een kleine groep: [open de dungeonbuild](/nl/talents/priest/?t=005005031330001-0350500303012143).
 
 ### Levelbuild, 16/0/35
 

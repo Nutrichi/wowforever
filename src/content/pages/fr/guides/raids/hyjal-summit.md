@@ -18,6 +18,8 @@ faq:
 sources:
   - name: "Blizzard, correctifs du 16 décembre"
     url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+  - name: "Wowhead, changements des deux derniers boss"
+    url: "https://www.wowhead.com/forever/news/additional-changes-to-last-two-bosses-of-hyjal-summit-384276"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -92,7 +94,7 @@ Depuis les hotfixes du 14 décembre, les Underdusk Frenzies infligent beaucoup m
 
 Depuis la réinitialisation du 15 décembre, chaque ennemi hors boss a 15 % de vie en moins. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> de Bandalar inflige encore 15 % de dégâts en moins. Fragmented Soul de Kathris a 20 % de vie en moins, Mycosis de l'Ancient of Decay inflige 33 % de moins et Boiling Scream de Gharalis 20 % de moins. Lunar Mark d'Anara Chillwind touche 4 joueurs au lieu de 5 et inflige 10 % de moins, Lunar Bombardment 15 % de moins. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> de The Wild King inflige 15 % de moins et ses Wild Spirits ont 25 % de vie en moins. Le Council of Thorns n'a pas changé, et Jereman ne disparaît plus après la mort d'un boss d'aile. Plus dans [notre article](/fr/news/six-raid-bosses-hit-softer-after-the-reset/).
 
-Depuis les correctifs du 16 décembre, chaque ennemi qui n'est pas un boss a encore 15% de vie en moins et inflige 10% de dégâts de mêlée en moins. Le Wild King a 60% de vie en moins et inflige 30% de dégâts de mêlée en moins. Vaelorian, Basaltus et Astraea du Time-Lost Battalion ont 40% de vie en moins, l'Ancient of Decay 35% avec deux fois moins de champignons, et Sylvestris Dusksong, Stormwraith et Tracker Stillwind 30%. Kathris, Elder Minderel et Nythus ont 20% de vie en moins, le Council of Thorns 15%, et Bandalar, Old Gloomlurker et Gharalis infligent 30% de dégâts de mêlée en moins. Beaucoup de techniques touchent moins de joueurs, comme Lunar Mark (3 au lieu de 6) et Mass Insect Swarm (5 au lieu de 10). Les Hyjal Berries tombent aussi sur les Hyjal Bears et les Deadwood Furbolgs. Tous les chiffres sont dans [notre article](/fr/news/the-wild-king-loses-60-percent-health/).
+Depuis les correctifs du 16 décembre, chaque ennemi qui n'est pas un boss a encore 15% de vie en moins et inflige 10% de dégâts de mêlée en moins. Le Wild King a 40% de vie en moins (60% selon les notes) et inflige 30% de dégâts de mêlée en moins. Crushing Brambles sur Nythus a 30% de vie en moins mais frappe 35% plus fort, et non 10% moins fort comme annoncé. Vaelorian, Basaltus et Astraea du Time-Lost Battalion ont 40% de vie en moins, l'Ancient of Decay 35% avec deux fois moins de champignons, et Sylvestris Dusksong, Stormwraith et Tracker Stillwind 30%. Kathris, Elder Minderel et Nythus ont 20% de vie en moins, le Council of Thorns 15%, et Bandalar, Old Gloomlurker et Gharalis infligent 30% de dégâts de mêlée en moins. Beaucoup de techniques touchent moins de joueurs, comme Lunar Mark (3 au lieu de 6) et Mass Insect Swarm (5 au lieu de 10). Les Hyjal Berries tombent aussi sur les Hyjal Bears et les Deadwood Furbolgs. Tous les chiffres sont dans [notre article](/fr/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 
@@ -205,7 +207,7 @@ Quatre druides partagent une seule réserve de vie. Chacun a une aura de 20 mèt
 
 **Rootbound Agony** blesse le raid pendant tout le combat. Les joueurs à distance s’écartent pour les chaînes d’**Emerald Lightning**.
 
-- **Crushing Brambles** immobilise 6 joueurs et les écrase pendant 20 secondes. Tuez les racines ou contrôlez-les ; le tank peut aussi être pris.
+- **Crushing Brambles** immobilise 6 joueurs et les écrase pendant 20 secondes. Tuez les racines tout de suite, avec tout le raid : elles ne peuvent plus être étourdies et depuis le 16 décembre chaque tick inflige environ 1 600 dégâts de Nature. Gardez une potion de soins prête ; le tank peut aussi être pris.
 - **Breath of Decay** est un cône frontal qui augmente de 60 % les dégâts de nature subis et se cumule. Changez de tank à 2 cumuls.
 - Mana pleine, il lance **Unstable Dream** : un recul, puis 30 secondes avec 1000 % de régénération de mana en plus et 15 % de hâte. Vient ensuite **Dreamless Waking** : il est étourdi 10 secondes et subit le double de dégâts. Gardez vos cooldowns pour ce moment.
 - Des joueurs signalent un bug : après un cycle, sa mana ne remonte plus.

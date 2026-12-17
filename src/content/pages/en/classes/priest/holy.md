@@ -1,7 +1,7 @@
 ---
 title: "Holy Priest guide for WoW Forever"
-metaTitle: "WoW Forever Holy Priest: 17/34/0 build, healing and stats"
-description: "The Holy Priest in WoW Forever: the 17/34/0 build for level 60, Prayer of Mending and Litany of Light, tank and group healing, mana, stats and races."
+metaTitle: "WoW Forever Holy Priest: 20/31/0 build, healing and stats"
+description: "The Holy Priest in WoW Forever: the 20/31/0 build for level 60, Prayer of Mending and Litany of Light, tank and group healing, mana, stats and races."
 short: "Holy Priest"
 updated: 2026-12-17
 lang: en
@@ -31,7 +31,7 @@ The Holy Priest in WoW Forever is a healer with an answer for every injury: Rene
 | | |
 |---|---|
 | Role | Healer, best at group and raid healing |
-| Build for level 60 | 17/34/0 |
+| Build for level 60 | 20/31/0 |
 | Key talents | Improved Renew, Spiritual Guidance, Litany of Light, Spiritual Healing, Prayer of Mending, Meditation |
 | Strength | A very solid raid healer with many tools |
 | Weakness | Almost no movement, randomness in Prayer of Mending |
@@ -59,31 +59,35 @@ The Holy Priest in WoW Forever is a healer with an answer for every injury: Rene
 
 Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
-### Raid build, 17/34/0
+### Raid build, 20/31/0
 
-17 points in Discipline and 34 in Holy. [Open the raid build in the talent calculator](/talents/priest/?t=00500503103-23505003030121531).
+20 points in Discipline and 31 in Holy, the build for most raids. Divine Fury makes Greater Heal 0.5 seconds faster, so you can keep a tank up yourself, and Inner Focus makes your next spell free with 25% more crit chance. Soul Warding removes the cooldown of Power Word: Shield and makes it 60% cheaper. [Open the raid build in the talent calculator](/talents/priest/?t=00500502133001-33205003030111531).
 
 | Talent | Points |
 |---|---|
 | **Twin Disciplines** | 5/5 |
 | **Mental Strength** | 5/5 |
-| **Mental Agility** | 3/3 |
+| **Mental Agility** | 2/3 |
 | **Inner Focus** | 1/1 |
+| **Improved Power Word: Shield** | 3/3 |
 | **Meditation** | 3/3 |
-| **Twilight Focus** | 2/3 |
+| **Soul Warding** | 1/1 |
+| **Twilight Focus** | 3/3 |
 | **Improved Renew** | 3/3 |
-| **Holy Specialization** | 5/5 |
+| **Holy Specialization** | 2/5 |
 | **Divine Fury** | 5/5 |
 | **Inspiration** | 3/3 |
 | **Improved Healing** | 3/3 |
 | **Holy Binding** | 1/1 |
-| **Litany of Light** | 2/2 |
+| **Litany of Light** | 1/2 |
 | **Spirit of Redemption** | 1/1 |
 | **Spiritual Guidance** | 5/5 |
 | **Spiritual Healing** | 3/3 |
 | **Prayer of Mending** | 1/1 |
 
-For dungeons, a variant moves a few points: [open the dungeon build](/talents/priest/?t=005005031330001-0350500303012143).
+**Throughput variant.** In an organized raid where your co-healers keep the tank up, drop Divine Fury and Inner Focus for Holy Specialization 5/5 (3% more crit), Holy Nova and Holy Reach (10% more radius for Holy Nova and Prayer of Healing). Greater Heal is back to 3 seconds then. [Open the throughput build](/talents/priest/?t=00500503033001-33500103130111531).
+
+For dungeons, 21/30/0 goes as far as Penance in Discipline and keeps Inner Focus and Divine Fury, for more tools in a small group: [open the dungeon build](/talents/priest/?t=005005031330001-0350500303012143).
 
 ### Leveling build, 16/0/35
 

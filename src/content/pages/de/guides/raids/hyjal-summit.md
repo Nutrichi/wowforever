@@ -18,6 +18,8 @@ faq:
 sources:
   - name: "Blizzard, Hotfixes 16. Dezember"
     url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+  - name: "Wowhead, Änderungen an den letzten zwei Bossen"
+    url: "https://www.wowhead.com/forever/news/additional-changes-to-last-two-bosses-of-hyjal-summit-384276"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -92,7 +94,7 @@ Seit den Hotfixes vom 14. Dezember verursachen die Underdusk Frenzies deutlich w
 
 Seit dem Reset vom 15. Dezember hat jeder Gegner außer den Bossen 15 % weniger Gesundheit. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> von Bandalar macht weitere 15 % weniger Schaden. Fragmented Soul von Kathris hat 20 % weniger Gesundheit, Mycosis des Ancient of Decay macht 33 % weniger und Boiling Scream von Gharalis 20 % weniger. Lunar Mark von Anara Chillwind trifft 4 statt 5 Spieler und macht 10 % weniger, Lunar Bombardment 15 % weniger. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> von The Wild King macht 15 % weniger, und seine Wild Spirits haben 25 % weniger Gesundheit. Der Council of Thorns blieb gleich, und Jereman verschwindet nicht mehr nach dem Tod eines Flügelbosses. Mehr in [unserem Beitrag](/de/news/six-raid-bosses-hit-softer-after-the-reset/).
 
-Seit den Hotfixes vom 16. Dezember hat jeder Gegner, der kein Boss ist, noch einmal 15% weniger Gesundheit und macht 10% weniger Nahkampfschaden. Der Wild King hat 60% weniger Gesundheit und macht 30% weniger Nahkampfschaden. Vaelorian, Basaltus und Astraea vom Time-Lost Battalion haben 40% weniger Gesundheit, der Ancient of Decay 35% weniger bei halb so vielen Pilzen, und Sylvestris Dusksong, Stormwraith und Tracker Stillwind 30% weniger. Kathris, Elder Minderel und Nythus haben 20% weniger Gesundheit, der Council of Thorns 15% weniger, und Bandalar, Old Gloomlurker und Gharalis machen 30% weniger Nahkampfschaden. Viele Fähigkeiten treffen jetzt weniger Spieler, etwa Lunar Mark (3 statt 6) und Mass Insect Swarm (5 statt 10). Hyjal Berries fallen jetzt auch bei Hyjal Bears und Deadwood Furbolgs. Alle Zahlen stehen in [unserem Beitrag](/de/news/the-wild-king-loses-60-percent-health/).
+Seit den Hotfixes vom 16. Dezember hat jeder Gegner, der kein Boss ist, noch einmal 15% weniger Gesundheit und macht 10% weniger Nahkampfschaden. Der Wild King hat 40% weniger Gesundheit (laut Notizen 60%) und macht 30% weniger Nahkampfschaden. Crushing Brambles bei Nythus hat 30% weniger Gesundheit, trifft aber 35% härter statt wie angekündigt 10% schwächer. Vaelorian, Basaltus und Astraea vom Time-Lost Battalion haben 40% weniger Gesundheit, der Ancient of Decay 35% weniger bei halb so vielen Pilzen, und Sylvestris Dusksong, Stormwraith und Tracker Stillwind 30% weniger. Kathris, Elder Minderel und Nythus haben 20% weniger Gesundheit, der Council of Thorns 15% weniger, und Bandalar, Old Gloomlurker und Gharalis machen 30% weniger Nahkampfschaden. Viele Fähigkeiten treffen jetzt weniger Spieler, etwa Lunar Mark (3 statt 6) und Mass Insect Swarm (5 statt 10). Hyjal Berries fallen jetzt auch bei Hyjal Bears und Deadwood Furbolgs. Alle Zahlen stehen in [unserem Beitrag](/de/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 
@@ -205,7 +207,7 @@ Vier Druiden teilen sich einen Gesundheitspool. Jeder hat eine Aura von 20 Meter
 
 **Rootbound Agony** schadet dem Raid den ganzen Kampf über. Fernkämpfer verteilen sich für die Ketten von **Emerald Lightning**.
 
-- **Crushing Brambles** wurzelt 6 Spieler fest und zerquetscht sie 20 Sekunden lang. Tötet die Wurzeln oder kontrolliert sie; auch der Tank kann festsitzen.
+- **Crushing Brambles** wurzelt 6 Spieler fest und zerquetscht sie 20 Sekunden lang. Tötet die Wurzeln sofort, mit dem ganzen Raid: Sie lassen sich nicht mehr betäuben, und seit dem 16. Dezember macht jeder Tick rund 1.600 Naturschaden. Haltet einen Heiltrank bereit; auch der Tank kann festsitzen.
 - **Breath of Decay** ist ein Kegel nach vorn, der den erlittenen Naturschaden um 60 % erhöht und stapelt. Wechselt den Tank bei 2 Stapeln.
 - Bei vollem Mana wirkt er **Unstable Dream**: ein Rückstoß, dann 30 Sekunden mit 1000 % mehr Manaregeneration und 15 % Tempo. Danach folgt **Dreamless Waking**: Er ist 10 Sekunden betäubt und erleidet doppelten Schaden. Spart eure Cooldowns dafür.
 - Spieler melden einen Fehler: Nach einem Zyklus füllt sich sein Mana nicht mehr.

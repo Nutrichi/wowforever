@@ -1,7 +1,7 @@
 ---
 title: "Guida all’Holy Priest in WoW Forever"
-metaTitle: "WoW Forever Holy Priest: build 17/34/0, cure e stats"
-description: "L’Holy Priest in WoW Forever: la build 17/34/0 per il livello 60, Prayer of Mending e Litany of Light, cure del tank e del gruppo, mana, stats e razze."
+metaTitle: "WoW Forever Holy Priest: build 20/31/0, cure e stats"
+description: "L’Holy Priest in WoW Forever: la build 20/31/0 per il livello 60, Prayer of Mending e Litany of Light, cure del tank e del gruppo, mana, stats e razze."
 short: "Holy Priest"
 updated: 2026-12-17
 lang: it
@@ -32,7 +32,7 @@ L’Holy Priest di WoW Forever è un guaritore con una risposta per ogni ferita:
 | | |
 |---|---|
 | Ruolo | Guaritore, al meglio nelle cure di gruppo e d’incursione |
-| Build per il livello 60 | 17/34/0 |
+| Build per il livello 60 | 20/31/0 |
 | Talenti chiave | Improved Renew, Spiritual Guidance, Litany of Light, Spiritual Healing, Prayer of Mending, Meditation |
 | Punti forti | Un guaritore da incursione molto solido con molti strumenti |
 | Punti deboli | Quasi nessuna mobilità, casualità in Prayer of Mending |
@@ -60,31 +60,35 @@ L’Holy Priest di WoW Forever è un guaritore con una risposta per ogni ferita:
 
 Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon, una per livellare e una per il PvP. Ogni build si apre nel nostro calcolatore di talenti.
 
-### Build da raid, 17/34/0
+### Build da raid, 20/31/0
 
-17 punti in Discipline e 34 in Holy. [Apri la build da raid nel calcolatore di talenti](/it/talents/priest/?t=00500503103-23505003030121531).
+20 punti in Discipline e 31 in Holy, la build per la maggior parte delle incursioni. Divine Fury rende Greater Heal più veloce di 0,5 secondi, così tieni su un tank da solo, e Inner Focus rende gratis il tuo prossimo incantesimo con il 25% in più di probabilità di critico. Soul Warding toglie il tempo di recupero a Power Word: Shield e lo rende più economico del 60%. [Apri la build da raid nel calcolatore dei talenti](/it/talents/priest/?t=00500502133001-33205003030111531).
 
 | Talento | Punti |
 |---|---|
 | **Twin Disciplines** | 5/5 |
 | **Mental Strength** | 5/5 |
-| **Mental Agility** | 3/3 |
+| **Mental Agility** | 2/3 |
 | **Inner Focus** | 1/1 |
+| **Improved Power Word: Shield** | 3/3 |
 | **Meditation** | 3/3 |
-| **Twilight Focus** | 2/3 |
+| **Soul Warding** | 1/1 |
+| **Twilight Focus** | 3/3 |
 | **Improved Renew** | 3/3 |
-| **Holy Specialization** | 5/5 |
+| **Holy Specialization** | 2/5 |
 | **Divine Fury** | 5/5 |
 | **Inspiration** | 3/3 |
 | **Improved Healing** | 3/3 |
 | **Holy Binding** | 1/1 |
-| **Litany of Light** | 2/2 |
+| **Litany of Light** | 1/2 |
 | **Spirit of Redemption** | 1/1 |
 | **Spiritual Guidance** | 5/5 |
 | **Spiritual Healing** | 3/3 |
 | **Prayer of Mending** | 1/1 |
 
-Per i dungeon una variante sposta alcuni punti: [apri la build da dungeon](/it/talents/priest/?t=005005031330001-0350500303012143).
+**Variante per più cure.** In un'incursione organizzata dove gli altri guaritori tengono su il tank, scambia Divine Fury e Inner Focus con Holy Specialization 5/5 (3% di critico in più), Holy Nova e Holy Reach (10% di raggio in più per Holy Nova e Prayer of Healing). Greater Heal torna allora a 3 secondi. [Apri la variante](/it/talents/priest/?t=00500503033001-33500103130111531).
+
+Per i dungeon, 21/30/0 arriva fino a Penance in Discipline e tiene Inner Focus e Divine Fury, per più strumenti in un gruppo piccolo: [apri la build da dungeon](/it/talents/priest/?t=005005031330001-0350500303012143).
 
 ### Build per livellare, 16/0/35
 

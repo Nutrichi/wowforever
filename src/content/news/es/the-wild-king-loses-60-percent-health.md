@@ -1,6 +1,6 @@
 ---
-title: "El Wild King pierde el 60% de su salud"
-description: "Los nerfs prometidos ya están activos: casi todos los jefes de Hyjal Summit y Barrow Deeps pierden salud y daño, el Wild King un 60% de su salud y Onyxia un tercio."
+title: "Nerfs activos: el Wild King pierde un 40%"
+description: "Los nerfs prometidos ya están activos: casi todos los jefes de Hyjal Summit y Barrow Deeps pierden salud y daño, el Wild King un 40% de su salud y Onyxia un tercio."
 date: 2026-12-17T08:40:00+01:00
 category: forever
 lang: es
@@ -13,7 +13,7 @@ tags: ["forever", "raid", "hotfix"]
 featured: false
 draft: false
 ---
-Blizzard cumplió su palabra. Con las correcciones del 16 de diciembre casi todos los jefes de Hyjal Summit y Barrow Deeps perdieron gran parte de su salud y su daño, como [anunció un día antes](/es/news/almost-every-raid-boss-gets-a-big-nerf/). El mayor recorte es para el último jefe de Hyjal Summit: el Wild King tiene un 60% menos de salud y hace un 30% menos de daño cuerpo a cuerpo. Onyxia tiene un tercio menos de salud.
+Blizzard cumplió su palabra. Con las correcciones del 16 de diciembre casi todos los jefes de Hyjal Summit y Barrow Deeps perdieron gran parte de su salud y su daño, como [anunció un día antes](/es/news/almost-every-raid-boss-gets-a-big-nerf/). El mayor recorte es para el último jefe de Hyjal Summit: el Wild King tiene un 40% menos de salud y hace un 30% menos de daño cuerpo a cuerpo. Las notas decían un 60%, pero [los registros muestran un 40%](/es/news/the-wild-king-lost-40-percent-not-60/). Onyxia tiene un tercio menos de salud.
 
 En las dos bandas, cada enemigo que no es jefe tiene un 15% menos de salud y hace un 10% menos de daño cuerpo a cuerpo. Además, casi cada jefe recibió su propia lista.
 
@@ -21,7 +21,7 @@ En las dos bandas, cada enemigo que no es jefe tiene un 15% menos de salud y hac
 
 | Jefe | Cambios principales |
 |---|---|
-| **The Wild King** | 60% menos de salud, 30% menos cuerpo a cuerpo, Dreamfall 60% menos, Dire Laceration 35 a 40% menos, Silken Tombs 30% y Wild Spirits 25% menos de salud, Detonate 50% menos |
+| **The Wild King** | 40% menos de salud (las notas decían 60%), 30% menos cuerpo a cuerpo, Dreamfall 60% menos, Dire Laceration 35 a 40% menos, Silken Tombs 30% y Wild Spirits 25% menos de salud, Detonate 50% menos |
 | **Time-Lost Battalion** | Vaelorian, Basaltus y Astraea 40% menos de salud y 20% menos cuerpo a cuerpo, Prismatic Aegis absorbe un 40% menos, Boulder Toss 60% menos, Fel Kindling en 5 jugadores en vez de 6 |
 | **Ancient of Decay** | 35% menos de salud, 30% menos cuerpo a cuerpo, Mycosis 40% menos, la mitad de setas, Spore Explosion 60% menos y ya no se acumula |
 | **Sylvestris Dusksong** | Sylvestris y Stormwraith 30% menos de salud, Ricochet y Shoot 40% menos, Ruination en 5 jugadores en vez de 8 |
@@ -29,7 +29,7 @@ En las dos bandas, cada enemigo que no es jefe tiene un 15% menos de salud y hac
 | **Council of Thorns** | 15% menos de salud, Treants la mitad, Hurricane 40% menos y ralentiza la mitad, Mass Insect Swarm en 5 jugadores en vez de 10, Empowering Roar 5% en vez de 10% |
 | **Tracker Stillwind** | 30% menos de salud, ya sin Thrash ni Biting Chill, Serrated Barb y Multi-Shot 25 a 30% menos |
 | **Elder Minderel** | 20% menos de salud, Moonfire y Enfeeble 35% menos, Huntress Glaives saltan a 2 objetivos en vez de 4 |
-| **Nythus the Dreambound** | 20% menos de salud, 25% menos cuerpo a cuerpo, Rootbound Agony y Emerald Lightning 40% menos, Crushing Brambles ya no se puede aturdir |
+| **Nythus the Dreambound** | 20% menos de salud, 25% menos cuerpo a cuerpo, Rootbound Agony y Emerald Lightning 40% menos, Crushing Brambles 30% menos de salud, ya no se puede aturdir y golpea un 35% más en vez de un 10% menos |
 | **Anara Chillwind** | 10% menos de salud, Lunar Mark en 3 jugadores en vez de 6, Starfall 30% menos, las Expulsions alcanzan 10 metros en vez de 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% menos cuerpo a cuerpo, más 25 a 50% menos en sus grandes habilidades |
 

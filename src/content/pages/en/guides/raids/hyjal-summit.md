@@ -17,6 +17,8 @@ faq:
 sources:
   - name: "Blizzard, hotfixes 16 December"
     url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+  - name: "Wowhead, changes to the last two bosses"
+    url: "https://www.wowhead.com/forever/news/additional-changes-to-last-two-bosses-of-hyjal-summit-384276"
   - name: "Mobalytics, Hyjal Summit boss guides"
     url: "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
   - name: "Blizzard, raid items update"
@@ -91,7 +93,7 @@ Since the hotfixes of 14 December the Underdusk Frenzies deal much less melee da
 
 Since the reset of 15 December every non-boss enemy has 15% less health. Bandalar's <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1330887"><img class="wf-wh__icon" src="/wh/spell_nature_thorns.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thorns Aura</a> deals another 15% less damage. Kathris's Fragmented Soul has 20% less health, Mycosis of the Ancient of Decay deals 33% less and Boiling Scream of Gharalis 20% less. Anara Chillwind's Lunar Mark hits 4 players instead of 5 and deals 10% less, and Lunar Bombardment 15% less. The Wild King's <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1269185"><img class="wf-wh__icon" src="/wh/spell_druid_sunfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamfall</a> deals 15% less and his Wild Spirits have 25% less health. The Council of Thorns did not change, and Jereman no longer leaves after a wing boss dies. More in [our post](/news/six-raid-bosses-hit-softer-after-the-reset/).
 
-Since the hotfixes of 16 December every non-boss enemy has another 15% less health and deals 10% less melee damage. The Wild King has 60% less health and deals 30% less melee damage. Vaelorian, Basaltus and Astraea of the Time-Lost Battalion have 40% less health, the Ancient of Decay 35% less with half as many mushrooms, and Sylvestris Dusksong, Stormwraith and Tracker Stillwind 30% less. Kathris, Elder Minderel and Nythus have 20% less health, the Council of Thorns 15% less, and Bandalar, Old Gloomlurker and Gharalis deal 30% less melee damage. Many abilities now hit fewer players, such as Lunar Mark (3 instead of 6) and Mass Insect Swarm (5 instead of 10). Hyjal Berries also drop from Hyjal Bears and Deadwood Furbolgs now. All numbers are in [our post](/news/the-wild-king-loses-60-percent-health/).
+Since the hotfixes of 16 December every non-boss enemy has another 15% less health and deals 10% less melee damage. The Wild King has 40% less health (the notes said 60%) and deals 30% less melee damage. Crushing Brambles on Nythus has 30% less health but hits 35% harder, not 10% softer as announced. Vaelorian, Basaltus and Astraea of the Time-Lost Battalion have 40% less health, the Ancient of Decay 35% less with half as many mushrooms, and Sylvestris Dusksong, Stormwraith and Tracker Stillwind 30% less. Kathris, Elder Minderel and Nythus have 20% less health, the Council of Thorns 15% less, and Bandalar, Old Gloomlurker and Gharalis deal 30% less melee damage. Many abilities now hit fewer players, such as Lunar Mark (3 instead of 6) and Mass Insect Swarm (5 instead of 10). Hyjal Berries also drop from Hyjal Bears and Deadwood Furbolgs now. All numbers are in [our post](/news/the-wild-king-loses-60-percent-health/).
 
 ### Bandalar
 
@@ -204,7 +206,7 @@ Four druids share one health pool. Each has a 20-yard aura, so keep them apart.
 
 **Rootbound Agony** hurts the raid all fight. Ranged players spread for the chains of **Emerald Lightning**.
 
-- **Crushing Brambles** roots 6 players and crushes them for 20 seconds. Kill the roots or crowd control them; the tank can be caught too.
+- **Crushing Brambles** roots 6 players and crushes them for 20 seconds. Kill the roots at once, with the whole raid: they can no longer be stunned and since 16 December every tick hits for about 1,600 Nature damage. Keep a health potion ready; the tank can be caught too.
 - **Breath of Decay** is a frontal cone that raises Nature damage taken by 60% and stacks. Swap tanks at 2 stacks.
 - At full mana he casts **Unstable Dream**: a knockback, then 30 seconds with 1000% more mana regeneration and 15% haste. **Dreamless Waking** follows: he is stunned for 10 seconds and takes double damage. Save your cooldowns for it.
 - Players report a bug: after one cycle his mana stops filling.
