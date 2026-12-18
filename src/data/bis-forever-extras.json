@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-18",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -354,16 +354,6 @@
      "slot": "Feet",
      "name": "Enchant Boots - Speed",
      "rank": 2
-    },
-    {
-     "slot": "Two-Hand",
-     "name": "Enchant Weapon - Recovery",
-     "rank": 1
-    },
-    {
-     "slot": "Two-Hand",
-     "name": "Enchant 2H Weapon - Agility",
-     "rank": 2
     }
    ],
    "consumables": [
@@ -522,8 +512,13 @@
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Off-Hand - Wisdom",
+     "name": "Enchant Off-Hand - Excellent Spirit",
      "rank": 1
+    },
+    {
+     "slot": "Off-Hand",
+     "name": "Enchant Off-Hand - Wisdom",
+     "rank": 2
     },
     {
      "slot": "Two-Hand",
@@ -691,12 +686,12 @@
     },
     {
      "slot": "Ranged",
-     "name": "Sniper Scope",
+     "name": "SAF-T Ultra Precision Scope",
      "rank": 1
     },
     {
      "slot": "Ranged",
-     "name": "SAF-T Ultra Precision Scope",
+     "name": "Sniper Scope",
      "rank": 2
     }
    ],
@@ -758,8 +753,16 @@
      "name": "Demonic Rune"
     },
     {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
      "type": "oil",
      "name": "Lesser Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Flank au Poivre"
     },
     {
      "type": "food",
@@ -873,12 +876,12 @@
     },
     {
      "slot": "Ranged",
-     "name": "Sniper Scope",
+     "name": "SAF-T Ultra Precision Scope",
      "rank": 1
     },
     {
      "slot": "Ranged",
-     "name": "SAF-T Ultra Precision Scope",
+     "name": "Sniper Scope",
      "rank": 2
     }
    ],
@@ -940,8 +943,16 @@
      "name": "Demonic Rune"
     },
     {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
      "type": "oil",
      "name": "Lesser Mana Oil"
+    },
+    {
+     "type": "food",
+     "name": "Flank au Poivre"
     },
     {
      "type": "food",
@@ -1044,23 +1055,13 @@
      "rank": 2
     },
     {
-     "slot": "Off-Hand",
-     "name": "Enchant Weapon - Crusader",
+     "slot": "Ranged",
+     "name": "SAF-T Ultra Precision Scope",
      "rank": 1
-    },
-    {
-     "slot": "Off-Hand",
-     "name": "Enchant Weapon - Agility",
-     "rank": 2
     },
     {
      "slot": "Ranged",
      "name": "Sniper Scope",
-     "rank": 1
-    },
-    {
-     "slot": "Ranged",
-     "name": "SAF-T Ultra Precision Scope",
      "rank": 2
     }
    ],
@@ -1130,8 +1131,20 @@
      "name": "Demonic Rune"
     },
     {
+     "type": "rune",
+     "name": "Dark Rune"
+    },
+    {
+     "type": "oil",
+     "name": "Shadow Oil"
+    },
+    {
      "type": "stone",
-     "name": "Dense Sharpening Stone"
+     "name": "Elemental Sharpening Stone"
+    },
+    {
+     "type": "food",
+     "name": "Flank au Poivre"
     },
     {
      "type": "food",
@@ -1394,6 +1407,16 @@
      "slot": "Off-Hand",
      "name": "Enchant Off-Hand - Wisdom",
      "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Spellblasting",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Mighty Spell Power",
+     "rank": 2
     }
    ],
    "consumables": [
@@ -3031,7 +3054,7 @@
     },
     {
      "slot": "Hands",
-     "name": "Mystic Rugged Armor Kit",
+     "name": "Enchant Gloves - Minor Haste",
      "rank": 2
     },
     {
@@ -3066,7 +3089,7 @@
     },
     {
      "slot": "Off-Hand",
-     "name": "Enchant Shield - Law of Nature",
+     "name": "Enchant Shield - Critical Strike",
      "rank": 2
     },
     {
@@ -3432,12 +3455,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Defense",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 2
     },
     {
@@ -3492,8 +3515,13 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Revelation",
+     "name": "Enchant Weapon - Spell Power",
      "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
     },
     {
      "slot": "Off-Hand",
@@ -3589,12 +3617,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Defense",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 2
     },
     {
@@ -3649,8 +3677,13 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Revelation",
+     "name": "Enchant Weapon - Spell Power",
      "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
     },
     {
      "slot": "Off-Hand",
@@ -3754,12 +3787,12 @@
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Resistance",
+     "name": "Enchant Cloak - Superior Defense",
      "rank": 1
     },
     {
      "slot": "Back",
-     "name": "Enchant Cloak - Greater Defense",
+     "name": "Enchant Cloak - Greater Resistance",
      "rank": 2
     },
     {
@@ -3814,8 +3847,13 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Revelation",
+     "name": "Enchant Weapon - Spell Power",
      "rank": 1
+    },
+    {
+     "slot": "Main-Hand",
+     "name": "Enchant Weapon - Revelation",
+     "rank": 2
     },
     {
      "slot": "Off-Hand",
@@ -4160,6 +4198,10 @@
     }
    ],
    "consumables": [
+    {
+     "type": "flask",
+     "name": "Flask of Natural Aggression"
+    },
     {
      "type": "flask",
      "name": "Flask of the Titans"

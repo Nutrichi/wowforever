@@ -29,7 +29,7 @@ In beiden Schlachtzügen hat jeder Gegner, der kein Boss ist, 15% weniger Gesund
 | **Council of Thorns** | 15% weniger Gesundheit, Treants die Hälfte, Hurricane 40% weniger und halb so stark verlangsamend, Mass Insect Swarm auf 5 statt 10 Spieler, Empowering Roar 5% statt 10% |
 | **Tracker Stillwind** | 30% weniger Gesundheit, kein Thrash und kein Biting Chill mehr, Serrated Barb und Multi-Shot 25 bis 30% weniger |
 | **Elder Minderel** | 20% weniger Gesundheit, Moonfire und Enfeeble 35% weniger, Huntress Glaives springen auf 2 statt 4 Ziele |
-| **Nythus the Dreambound** | 20% weniger Gesundheit, 25% weniger Nahkampf, Rootbound Agony und Emerald Lightning 40% weniger, Crushing Brambles 30% weniger Gesundheit, nicht mehr betäubbar und 35% stärker statt 10% schwächer |
+| **Nythus the Dreambound** | 20% weniger Gesundheit, 25% weniger Nahkampf, Rootbound Agony und Emerald Lightning 40% weniger, Crushing Brambles 30% weniger Gesundheit, nicht mehr betäubbar Schadensänderung am 17. Dezember zurückgenommen |
 | **Anara Chillwind** | 10% weniger Gesundheit, Lunar Mark auf 3 statt 6 Spieler, Starfall 30% weniger, die Expulsions reichen 10 statt 20 Meter |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% weniger Nahkampf, dazu 25 bis 50% weniger bei ihren großen Fähigkeiten |
 

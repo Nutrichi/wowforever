@@ -13,6 +13,8 @@ faq:
     a: "De tooltips markeren mounts als geldig voor het hele account, en het item leert je de mount in plaats van hem uit je tassen op te roepen."
   - q: "Welke mounts zijn nieuw in WoW Forever?"
     a: "Onder meer de Galestriders van de Skyborne, die de nieuwe Galestrider Riding vragen, nieuwe Skeletal Horses en nieuwe Kodos."
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
@@ -22,7 +24,7 @@ World of Warcraft: Forever heeft 135 mounts in zijn bestanden: 43 nieuwe en 92 u
 
 In WoW Forever leert het item je de mount: hij wordt een spreuk, neemt geen plaats meer in je tassen en telt voor elk personage op het account, volgens de tooltips. De meeste mounts vragen nog de rijvaardigheid van hun ras, zoals Ram Riding of de nieuwe Galestrider Riding van de Skyborne. Je eerste mount is gratis: vanaf level 40 laat een quest van je ras, zoals Your First Horse, je er een kiezen. Kosten, trainers en de gratis mount per ras staan in de [rijgids](/nl/guides/riding/).
 
-De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
+De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 50 mounts staat de mount in de bestanden, maar is nog niet bekend waar hij vandaan komt; die staan in een eigen sectie en worden bijgewerkt zodra dat verandert.
 
 ## Nieuw in WoW Forever
 
@@ -30,6 +32,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 m
 |---|---|---|
 | [Black Skeletal Horse](/nl/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Quest: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/nl/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 goud | Zephras Isle |
+| [Gray Druid Moose](/nl/guides/mounts/gray-druid-moose/ "wh:item=280603:q4:7949972") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> | Hyjal Summit |
 | [Gray Warden Saber](/nl/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 goud | Winterspring |
 | [Lavender Kodo](/nl/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Quest: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/nl/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains en The Barrens |
@@ -144,7 +147,6 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Voor 51 m
 | [Golden Rooster](/nl/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Nog niet bekend |  |
 | [Golden Sabercat](/nl/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Nog niet bekend |  |
 | [Golden Sea Turtle](/nl/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Nog niet bekend |  |
-| [Gray Druid Moose](/nl/guides/mounts/gray-druid-moose/) | Nog niet bekend |  |
 | [Gray Wolf](/nl/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Nog niet bekend |  |
 | [Green Devilsaur](/nl/guides/mounts/green-devilsaur/) | Nog niet bekend |  |
 | [Green Druid Moose](/nl/guides/mounts/green-druid-moose/) | Nog niet bekend |  |

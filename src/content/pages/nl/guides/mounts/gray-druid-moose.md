@@ -1,34 +1,59 @@
 ---
 title: "Gray Druid Moose: zo krijg je de mount in WoW Forever"
 metaTitle: "Zo krijg je de mount Gray Druid Moose in WoW Forever"
-description: "Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever. Bron: Nog niet bekend."
+description: "Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever. Bron: Drop: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-10-09
+updated: 2026-12-17
 lang: "nl"
 manual: true
 faq:
   - q: "Hoe krijg je Gray Druid Moose in WoW Forever?"
-    a: "De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden. Het spel verbergt deze mount in de mountcollectie tot een personage hem geleerd heeft."
+    a: "Het is een heel zeldzame drop van The Wild King, de laatste baas van Hyjal Summit. Rijden vraagt Journeyman Riding, wat de meeste spelers epic riding noemen."
   - q: "Is Gray Druid Moose nieuw in WoW Forever?"
     a: "Ja. Gray Druid Moose is nieuw in WoW Forever en zat niet in Classic."
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
-    url: "https://www.wowhead.com/forever/spell=1309381"
+    url: "https://www.wowhead.com/forever/item=280603"
 ---
 
-Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever.
+Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever. Het is een mount vanaf level 60. Je leert hem van <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>.
+
+<div class="wf-items">
+<div class="wf-item"><img class="wf-item__icon" src="/wh/7949972.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280603">Gray Druid Moose Mount</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when used</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable moose.</span></div></div>
+</div>
 
 ## In het kort
 
 | | |
 |---|---|
-| Bron | Nog niet bekend |
+| Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
+| Bron | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Waar | Hyjal Summit |
+| Level | 60 |
+| Rijden | Journeyman Riding |
+| Snelheid | normaal |
 | Nieuw in Forever | ja |
+| Voor het hele account | ja, volgens de tooltip |
 
 ## Zo krijg je hem
 
-De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden.
+Hij valt bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, de laatste baas van Hyjal Summit. Het is een heel zeldzame drop, voor het eerst bevestigd op 17 december 2026.
+
+Rijden vraagt Journeyman Riding, wat de meeste spelers epic riding noemen.
 
 Het spel verbergt deze mount in de mountcollectie tot een personage hem geleerd heeft.
+
+## Meer mounts met Journeyman Riding
+
+- [Cerulean Prideclaw](/nl/guides/mounts/cerulean-prideclaw/)
+- [Crimson Rooster](/nl/guides/mounts/crimson-rooster/)
+- [Golden Rooster](/nl/guides/mounts/golden-rooster/)
+- [Golden Sea Turtle](/nl/guides/mounts/golden-sea-turtle/)
+- [Gray Warden Saber](/nl/guides/mounts/gray-warden-saber/)
+- [Pack Kodo](/nl/guides/mounts/pack-kodo/)
+- [Rivendare's Deathcharger](/nl/guides/mounts/rivendares-deathcharger/)
+- [Spectral Bear](/nl/guides/mounts/spectral-bear/)
 
 Elke mount van WoW Forever, met waar hij vandaan komt, staat in de [mountgids](/nl/guides/mounts/).

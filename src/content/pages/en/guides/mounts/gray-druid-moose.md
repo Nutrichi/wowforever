@@ -1,33 +1,58 @@
 ---
 title: "Gray Druid Moose: how to get the mount in WoW Forever"
 metaTitle: "How to get the Gray Druid Moose mount in WoW Forever"
-description: "Gray Druid Moose is a mount that is new in World of Warcraft: Forever. Source: Not known yet."
+description: "Gray Druid Moose is a mount that is new in World of Warcraft: Forever. Source: Drop: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-10-09
+updated: 2026-12-17
 lang: "en"
 faq:
   - q: "How do you get Gray Druid Moose in WoW Forever?"
-    a: "The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it. The game hides this mount in the mount collection until a character has learned it."
+    a: "It is a very rare drop from The Wild King, the last boss of Hyjal Summit. Riding it needs Journeyman Riding, the skill most players call epic riding."
   - q: "Is Gray Druid Moose new in WoW Forever?"
     a: "Yes. Gray Druid Moose is new in WoW Forever and was not in Classic."
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
-    url: "https://www.wowhead.com/forever/spell=1309381"
+    url: "https://www.wowhead.com/forever/item=280603"
 ---
 
-Gray Druid Moose is a mount that is new in World of Warcraft: Forever.
+Gray Druid Moose is a mount that is new in World of Warcraft: Forever. It is a mount from level 60. You learn it from <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>.
+
+<div class="wf-items">
+<div class="wf-item"><img class="wf-item__icon" src="/wh/7949972.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280603">Gray Druid Moose Mount</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when used</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable moose.</span></div></div>
+</div>
 
 ## In short
 
 | | |
 |---|---|
-| Source | Not known yet |
+| Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
+| Source | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Where | Hyjal Summit |
+| Level | 60 |
+| Riding | Journeyman Riding |
+| Speed | normal |
 | New in Forever | yes |
+| Account-wide | yes, according to the tooltip |
 
 ## How to get it
 
-The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it.
+It drops from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, the last boss of Hyjal Summit. It is a very rare drop, first confirmed on 17 December 2026.
+
+Riding it needs Journeyman Riding, the skill most players call epic riding.
 
 The game hides this mount in the mount collection until a character has learned it.
+
+## More mounts with Journeyman Riding
+
+- [Cerulean Prideclaw](/guides/mounts/cerulean-prideclaw/)
+- [Crimson Rooster](/guides/mounts/crimson-rooster/)
+- [Golden Rooster](/guides/mounts/golden-rooster/)
+- [Golden Sea Turtle](/guides/mounts/golden-sea-turtle/)
+- [Gray Warden Saber](/guides/mounts/gray-warden-saber/)
+- [Pack Kodo](/guides/mounts/pack-kodo/)
+- [Rivendare's Deathcharger](/guides/mounts/rivendares-deathcharger/)
+- [Spectral Bear](/guides/mounts/spectral-bear/)
 
 Every mount of WoW Forever, with where it comes from, is in the [mount guide](/guides/mounts/).

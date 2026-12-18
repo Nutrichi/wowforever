@@ -13,6 +13,9 @@ faq:
     a: "Die Spieldaten führen jedes Haustier als accountweit, und der Gegenstand bringt dir das Haustier bei, statt es aus den Taschen herbeizurufen. Blizzard hat den Teil mit dem Account nicht bestätigt."
   - q: "Welche Haustiere sind neu in WoW Forever?"
     a: "Unter anderem der Excitable Slime aus Undercity, das Baby Crocolisk aus den Kanälen von Stormwind, der Musical Gustjumper auf Zephras Isle und das Spectral Bear Cub, eine Legacy-Belohnung auf Stufe 25."
+toc: true
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"

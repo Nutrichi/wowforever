@@ -13,6 +13,9 @@ faq:
     a: "I dati del gioco segnano ogni mascotte come valida per tutto l'account, e l'oggetto insegna la mascotte invece di evocarla dalle borse. Blizzard non ha confermato la parte sull'account."
   - q: "Quali mascotte sono nuove in WoW Forever?"
     a: "Tra le altre l'Excitable Slime di Undercity, la Baby Crocolisk dei canali di Stormwind, il Musical Gustjumper su Zephras Isle e lo Spectral Bear Cub, una ricompensa Legacy al livello 25."
+toc: true
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"

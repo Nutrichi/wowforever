@@ -56,6 +56,6 @@ El objeto ahora enseña la montura: se convierte en un hechizo, ya no ocupa espa
 - [Swift Olive Raptor](/es/guides/mounts/swift-olive-raptor/)
 - [Swift Orange Raptor](/es/guides/mounts/swift-orange-raptor/)
 - [Turquoise Raptor](/es/guides/mounts/turquoise-raptor/)
-- [Venomhide Ravasaur](/es/guides/mounts/venomhide-ravasaur/)
+- [Violet Raptor](/es/guides/mounts/violet-raptor/)
 
 Todas las monturas de WoW Forever, con su origen, están en la [guía de monturas](/es/guides/mounts/).

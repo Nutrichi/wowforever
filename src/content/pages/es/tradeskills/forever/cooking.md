@@ -3,7 +3,7 @@ title: "Cooking en WoW Forever: comida con experiencia, hogueras y recetas"
 metaTitle: "Guía de Cooking de WoW Forever: bonus de XP, recetas y hogueras"
 description: "Cooking en WoW Forever: un 5 % más de experiencia con la comida, cada instructor, el libro Expert y la misión Artisan, cómo subir de 1 a 300, todas las recetas nuevas con su origen, las hogueras y los talentos de Legacy."
 short: "Cooking"
-updated: 2026-12-06
+updated: 2026-12-18
 lang: es
 faq:
   - q: "¿La comida cocinada da experiencia en WoW Forever?"
@@ -11,6 +11,8 @@ faq:
   - q: "¿Necesito Cooking para una hoguera?"
     a: "Sí. Cada hoguera del sistema de camping se fabrica con Cooking. La Basic Campfire no pide más habilidad que 1."
 sources:
+  - name: "Blizzard, correcciones del 17 de diciembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/cooking/"
   - name: "Warcraft Tavern, Cooking leveling"
@@ -175,6 +177,8 @@ Cada receta nueva de Forever con la habilidad que pide y de dónde sale. «Aún 
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250144"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a> | 275 | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8602">Monstrous Plaguebat</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250146"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a> | 275 | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249225">Ghostfang Alpha</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1255241"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansing Stew</a> | Aún no se sabe | Aún no se sabe |
+
+Desde el 17 de diciembre, ocho de estas recetas ya no son Bind on Pickup y se venden por 5 de plata, así que se pueden comerciar: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor y Clam Linguine.
 
 ## Hogueras
 

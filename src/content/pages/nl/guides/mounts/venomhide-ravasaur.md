@@ -3,12 +3,12 @@ title: "Venomhide Ravasaur: zo krijg je de mount in WoW Forever"
 metaTitle: "Zo krijg je de mount Venomhide Ravasaur in WoW Forever"
 description: "Venomhide Ravasaur is een mount die nieuw is in World of Warcraft: Forever. Bron: Nog niet bekend."
 short: "Venomhide Ravasaur"
-updated: 2026-10-09
+updated: 2026-12-18
 lang: "nl"
 manual: true
 faq:
   - q: "Hoe krijg je Venomhide Ravasaur in WoW Forever?"
-    a: "De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden. Rijden vraagt Raptor Riding."
+    a: "De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden."
   - q: "Is Venomhide Ravasaur nieuw in WoW Forever?"
     a: "Ja. Venomhide Ravasaur is nieuw in WoW Forever en zat niet in Classic."
 sources:
@@ -29,7 +29,6 @@ Venomhide Ravasaur is een mount die nieuw is in World of Warcraft: Forever. Het 
 | Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=46102"><img class="wf-wh__icon" src="/wh/ability_mount_raptor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whistle of the Venomhide Ravasaur</a> |
 | Bron | Nog niet bekend |
 | Level | 60 |
-| Rijden | Raptor Riding |
 | Snelheid | normaal |
 | Nieuw in Forever | ja |
 | Voor het hele account | ja, volgens de tooltip |
@@ -38,17 +37,6 @@ Venomhide Ravasaur is een mount die nieuw is in World of Warcraft: Forever. Het 
 
 De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden.
 
-Rijden vraagt Raptor Riding.
-
-## Meer mounts met Raptor Riding
-
-- [Black War Raptor](/nl/guides/mounts/black-war-raptor/)
-- [Emerald Raptor](/nl/guides/mounts/emerald-raptor/)
-- [Ivory Raptor](/nl/guides/mounts/ivory-raptor/)
-- [Mottled Red Raptor](/nl/guides/mounts/mottled-red-raptor/)
-- [Swift Blue Raptor](/nl/guides/mounts/swift-blue-raptor/)
-- [Swift Olive Raptor](/nl/guides/mounts/swift-olive-raptor/)
-- [Swift Orange Raptor](/nl/guides/mounts/swift-orange-raptor/)
-- [Turquoise Raptor](/nl/guides/mounts/turquoise-raptor/)
+Sinds de hotfixes van 17 december vraagt hij geen Raptor Riding meer, net als de Winterspring Frostsaber, en roep je hem net als andere mounts op in 3 seconden.
 
 Elke mount van WoW Forever, met waar hij vandaan komt, staat in de [mountgids](/nl/guides/mounts/).

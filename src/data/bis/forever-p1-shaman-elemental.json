@@ -5,7 +5,7 @@
  "spec": "elemental",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -15,6 +15,14 @@
     {
      "name": "Starsong Circlet",
      "source": "Council of Thorns in Hyjal Summit"
+    },
+    {
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Spiritcaller Headdress",
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -23,7 +31,15 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Source not listed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
+    },
+    {
+     "name": "Shockseed Amulet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Orb of the Darkmoon",
+     "source": "Darkmoon Faire 1200 Tickets in Orb of the Darkmoon"
     }
    ]
   },
@@ -33,6 +49,14 @@
     {
      "name": "Skyhowl Spaulder",
      "source": "Elder Tangleclaw in The Barrow Deeps"
+    },
+    {
+     "name": "Deepburn Mantle",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Auroral Epaulets",
+     "source": "Chillhowl in The Barrow Deeps"
     }
    ]
   },
@@ -42,6 +66,14 @@
     {
      "name": "Decayer's Drape",
      "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -49,8 +81,16 @@
    "slot": "Chest",
    "items": [
     {
+     "name": "Starshaper Vestments",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
      "name": "Robe of Withered Boughs",
      "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Breastplate of the Drowned Moon",
+     "source": "Well of Sorrow in The Barrow Deeps"
     }
    ]
   },
@@ -60,6 +100,14 @@
     {
      "name": "Vambraces of Echoing Stone",
      "source": "Amethrax in The Barrow Deeps"
+    },
+    {
+     "name": "Bracers of Elsewhere",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Bracers of the Unmade King",
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     }
    ]
   },
@@ -67,8 +115,16 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Grips of Influence",
-     "source": "Onyxia in Onyxia's Lair"
+     "name": "Legionmaster's Handgrips",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Songwood Grasps",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Gloves of Distant Self",
+     "source": "The Barrow Deeps, boss not confirmed yet"
     }
    ]
   },
@@ -78,6 +134,14 @@
     {
      "name": "Starcaller Cord",
      "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Wildkeeper's Cord",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -87,6 +151,14 @@
     {
      "name": "Miststalker Leggings",
      "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Leggings of Ancient Council",
+     "source": "Council of Thorns in Hyjal Summit"
     }
    ]
   },
@@ -96,6 +168,14 @@
     {
      "name": "Phasewalkers",
      "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Summitrider Footpads",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Footpads of Secret Trysts",
+     "source": "The Barrow Deeps, boss not confirmed yet"
     }
    ]
   },
@@ -103,8 +183,16 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Band of the Bound Wyrm",
-     "source": "Nythus the Dreambound in Hyjal Summit"
+     "name": "Signet of Darkhallow",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     }
    ]
   },
@@ -112,8 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
      "name": "Warden's Signet of Brilliance",
      "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     }
    ]
   },
@@ -123,6 +219,14 @@
     {
      "name": "Prism of Duality",
      "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Frost Shock and You"
+    },
+    {
+     "name": "Inverted Stopwatch",
+     "source": "The Barrow Deeps, boss not confirmed yet"
     }
    ]
   },
@@ -132,6 +236,14 @@
     {
      "name": "Weakness Analyzer",
      "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Frost Shock and You"
+    },
+    {
+     "name": "Inverted Stopwatch",
+     "source": "The Barrow Deeps, boss not confirmed yet"
     }
    ]
   },
@@ -141,6 +253,14 @@
     {
      "name": "Bandalar's Grasp",
      "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "The Tangleclaw",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    },
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Council of Thorns in Hyjal Summit"
     }
    ]
   },
@@ -150,6 +270,14 @@
     {
      "name": "Crystalline Rampart",
      "source": "Amethrax in The Barrow Deeps"
+    },
+    {
+     "name": "Therazane's Touch",
+     "source": "Alterac Valley Vendors Exalted"
+    },
+    {
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },
@@ -159,6 +287,314 @@
     {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Parallax",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Totem",
+   "items": [
+    {
+     "name": "Totem of the Storm",
+     "source": "World drop"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Starsong Circlet",
+     "source": "Council of Thorns in Hyjal Summit"
+    },
+    {
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Spiritcaller Headdress",
+     "source": "Onyxia in Onyxia's Lair"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "King's Covenant",
+     "source": "Valdrus Blackthorne in Hyjal Summit"
+    },
+    {
+     "name": "Shockseed Amulet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Orb of the Darkmoon",
+     "source": "Darkmoon Faire 1200 Tickets in Orb of the Darkmoon"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Skyhowl Spaulder",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    },
+    {
+     "name": "Deepburn Mantle",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Auroral Epaulets",
+     "source": "Chillhowl in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Decayer's Drape",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Starshaper Vestments",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Robe of Withered Boughs",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Breastplate of the Drowned Moon",
+     "source": "Well of Sorrow in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Vambraces of Echoing Stone",
+     "source": "Amethrax in The Barrow Deeps"
+    },
+    {
+     "name": "Bracers of Elsewhere",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Bracers of the Unmade King",
+     "source": "Valdrus Blackthorne in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Legionmaster's Handgrips",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Songwood Grasps",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Gloves of Distant Self",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Starcaller Cord",
+     "source": "Vaelorian in Hyjal Summit"
+    },
+    {
+     "name": "Wildkeeper's Cord",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Miststalker Leggings",
+     "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Leggings of Ancient Council",
+     "source": "Council of Thorns in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Phasewalkers",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Summitrider Footpads",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Footpads of Secret Trysts",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Signet of Darkhallow",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of the Bound Wyrm",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Frost Shock and You"
+    },
+    {
+     "name": "Inverted Stopwatch",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Frost Shock and You"
+    },
+    {
+     "name": "Inverted Stopwatch",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Bandalar's Grasp",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "The Tangleclaw",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    },
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Council of Thorns in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Crystalline Rampart",
+     "source": "Amethrax in The Barrow Deeps"
+    },
+    {
+     "name": "Therazane's Touch",
+     "source": "Alterac Valley Vendors Exalted"
+    },
+    {
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Soulrip Staff",
+     "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Parallax",
+     "source": "The Barrow Deeps, boss not confirmed yet"
     }
    ]
   },

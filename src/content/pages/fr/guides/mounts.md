@@ -13,6 +13,8 @@ faq:
     a: "Les infobulles indiquent que les montures valent pour tout le compte, et l'objet apprend la monture au lieu de l'invoquer depuis vos sacs."
   - q: "Quelles montures sont nouvelles dans WoW Forever ?"
     a: "Entre autres les Galestriders des Skyborne, qui demandent la nouvelle Galestrider Riding, de nouveaux Skeletal Horses et de nouveaux Kodos."
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
@@ -22,7 +24,7 @@ World of Warcraft: Forever compte 135 montures dans ses fichiers : 43 nouvelles 
 
 Dans WoW Forever, l'objet apprend la monture : elle devient un sort, ne prend plus de place dans vos sacs et compte pour chaque personnage du compte, d'après les infobulles. La plupart des montures demandent toujours la compétence de monte de leur race, comme Ram Riding ou la nouvelle Galestrider Riding des Skyborne. Votre première monture est gratuite : dès le niveau 40, une quête de votre race, comme Your First Horse, vous en fait choisir une. Les coûts, les maîtres et la monture gratuite par race sont dans le [guide de l’équitation](/fr/guides/riding/).
 
-La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 51 montures, les fichiers contiennent la monture, mais on ne sait pas encore d'où elle vient ; elles ont leur propre section et seront mises à jour dès que cela change.
+La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 50 montures, les fichiers contiennent la monture, mais on ne sait pas encore d'où elle vient ; elles ont leur propre section et seront mises à jour dès que cela change.
 
 ## Nouvelles dans WoW Forever
 
@@ -30,6 +32,7 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 5
 |---|---|---|
 | [Black Skeletal Horse](/fr/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Quête: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/fr/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 po | Zephras Isle |
+| [Gray Druid Moose](/fr/guides/mounts/gray-druid-moose/ "wh:item=280603:q4:7949972") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> | Hyjal Summit |
 | [Gray Warden Saber](/fr/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 po | Winterspring |
 | [Lavender Kodo](/fr/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Quête: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/fr/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains et The Barrens |
@@ -144,7 +147,6 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour 5
 | [Golden Rooster](/fr/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Pas encore connue |  |
 | [Golden Sabercat](/fr/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Pas encore connue |  |
 | [Golden Sea Turtle](/fr/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Pas encore connue |  |
-| [Gray Druid Moose](/fr/guides/mounts/gray-druid-moose/) | Pas encore connue |  |
 | [Gray Wolf](/fr/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Pas encore connue |  |
 | [Green Devilsaur](/fr/guides/mounts/green-devilsaur/) | Pas encore connue |  |
 | [Green Druid Moose](/fr/guides/mounts/green-druid-moose/) | Pas encore connue |  |

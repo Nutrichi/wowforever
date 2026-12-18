@@ -3,7 +3,7 @@ title: "Cooking in WoW Forever: experience food, campfires and recipes"
 metaTitle: "WoW Forever Cooking guide: XP bonus, changed recipes and campfires"
 description: "Cooking in WoW Forever: 5% bonus experience from food, every trainer, the Expert book and Artisan quest, leveling from 1 to 300, all new recipes with their source, the campfires and the Legacy perks."
 short: "Cooking"
-updated: 2026-12-06
+updated: 2026-12-18
 lang: en
 faq:
   - q: "Does cooked food give experience in WoW Forever?"
@@ -11,6 +11,8 @@ faq:
   - q: "Do I need Cooking for a campfire?"
     a: "Yes. Every campfire of the camping system is crafted with Cooking. The Basic Campfire needs no skill beyond 1."
 sources:
+  - name: "Blizzard, hotfixes of 17 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/cooking/"
   - name: "Warcraft Tavern, Cooking leveling"
@@ -174,6 +176,8 @@ Every new recipe of Forever with the skill it needs and where it comes from. "No
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250144"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a> | 275 | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8602">Monstrous Plaguebat</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250146"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a> | 275 | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249225">Ghostfang Alpha</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1255241"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansing Stew</a> | Not known yet | Not known yet |
+
+Since 17 December eight of these recipes are no longer Bind on Pickup and sell for 5 silver, so you can trade them: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor and Clam Linguine.
 
 ## Campfires
 

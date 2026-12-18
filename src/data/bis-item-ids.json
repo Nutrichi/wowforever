@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20069,
+      "id": 20220,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18467,
+      "id": 18471,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -32334,8 +32334,8 @@
     },
     "Totem of the Storm": {
       "kind": "item",
-      "id": 272432,
-      "icon": "spell_shaman_stormtotem",
+      "id": 23199,
+      "icon": "inv_relics_totemofrage",
       "quality": 3
     },
     "Totem of Thunder": {
@@ -36963,6 +36963,96 @@
       "id": 278975,
       "icon": "inv_misc_pocketwatch_02",
       "quality": 4
+    },
+    "Breastplate of the Drowned Moon": {
+      "kind": "item",
+      "id": 278931,
+      "icon": "inv_chest_chain_11",
+      "quality": 4
+    },
+    "Bracers of Elsewhere": {
+      "kind": "item",
+      "id": 278943,
+      "icon": "inv_bracer_05",
+      "quality": 4
+    },
+    "Legionmaster's Handgrips": {
+      "kind": "item",
+      "id": 278988,
+      "icon": "inv_glove_leather_skybornec60_b_01",
+      "quality": 4
+    },
+    "Leggings of Ancient Council": {
+      "kind": "item",
+      "id": 278443,
+      "icon": "inv_pants_mail_06",
+      "quality": 4
+    },
+    "Winterhide Cinch": {
+      "kind": "item",
+      "id": 278616,
+      "icon": "inv_belt_03",
+      "quality": 4
+    },
+    "Legguards of Glory": {
+      "kind": "item",
+      "id": 280907,
+      "icon": "inv_pant_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Earthshaker Sabatons": {
+      "kind": "item",
+      "id": 278961,
+      "icon": "inv_boots_plate_04",
+      "quality": 4
+    },
+    "Sabatons of Glory": {
+      "kind": "item",
+      "id": 280906,
+      "icon": "inv_boot_plate_raidwarriorhyjalc60_d_01",
+      "quality": 4
+    },
+    "Gorget of Remorse": {
+      "kind": "item",
+      "id": 278475,
+      "icon": "inv_jewelry_necklace_12",
+      "quality": 4
+    },
+    "Great Bear's Mark": {
+      "kind": "item",
+      "id": 278323,
+      "icon": "inv_jewelry_necklace_04",
+      "quality": 4
+    },
+    "Gloomrunner's Ring": {
+      "kind": "item",
+      "id": 278426,
+      "icon": "inv_jewelry_ring_08",
+      "quality": 4
+    },
+    "Enchant Off-Hand - Excellent Spirit": {
+      "kind": "spell",
+      "id": 1219578,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
+    },
+    "Flank au Poivre": {
+      "kind": "item",
+      "id": 250069,
+      "icon": "inv_misc_food_meat_cooked_06",
+      "quality": 1
+    },
+    "Shadow Oil": {
+      "kind": "item",
+      "id": 3824,
+      "icon": "inv_potion_23",
+      "quality": 1
+    },
+    "Enchant Shield - Critical Strike": {
+      "kind": "spell",
+      "id": 1220623,
+      "icon": "inv_enchant_formulasuperior_01",
+      "quality": null
     }
   }
 }

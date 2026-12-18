@@ -28,7 +28,7 @@ In both raids every enemy that is not a boss has 15% less health and deals 10% l
 | **Council of Thorns** | 15% less health, Treants half, Hurricane 40% less and half as slow, Mass Insect Swarm on 5 players instead of 10, Empowering Roar 5% instead of 10% |
 | **Tracker Stillwind** | 30% less health, no more Thrash or Biting Chill, Serrated Barb and Multi-Shot 25 to 30% less |
 | **Elder Minderel** | 20% less health, Moonfire and Enfeeble 35% less, Huntress Glaives jump to 2 targets instead of 4 |
-| **Nythus the Dreambound** | 20% less health, 25% less melee, Rootbound Agony and Emerald Lightning 40% less, Crushing Brambles 30% less health, can no longer be stunned and hits 35% harder instead of 10% softer |
+| **Nythus the Dreambound** | 20% less health, 25% less melee, Rootbound Agony and Emerald Lightning 40% less, Crushing Brambles 30% less health, can no longer be stunned damage change reverted on 17 December |
 | **Anara Chillwind** | 10% less health, Lunar Mark on 3 players instead of 6, Starfall 30% less, the Expulsions reach 10 yards instead of 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% less melee, plus 25 to 50% less on their big abilities |
 

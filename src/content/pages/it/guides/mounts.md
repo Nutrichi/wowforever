@@ -13,6 +13,8 @@ faq:
     a: "Le descrizioni segnano le cavalcature come valide per tutto l'account, e l'oggetto insegna la cavalcatura invece di evocarla dalle borse."
   - q: "Quali cavalcature sono nuove in WoW Forever?"
     a: "Tra le altre i Galestrider degli Skyborne, che richiedono la nuova Galestrider Riding, nuovi Skeletal Horse e nuovi Kodo."
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/mounts"
@@ -22,7 +24,7 @@ World of Warcraft: Forever ha 135 cavalcature nei suoi file: 43 nuove e 92 da Cl
 
 In WoW Forever l'oggetto insegna la cavalcatura: diventa un incantesimo, non occupa più spazio nelle borse e vale per ogni personaggio dell'account, secondo le descrizioni. La maggior parte delle cavalcature richiede ancora l'abilità di monta della propria razza, come Ram Riding o la nuova Galestrider Riding degli Skyborne. La prima cavalcatura è gratis: dal livello 40 una missione della tua razza, come Your First Horse, te ne fa scegliere una. Costi, istruttori e la cavalcatura gratis per razza sono nella [guida all’equitazione](/it/guides/riding/).
 
-L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Per 51 cavalcature i file contengono la cavalcatura, ma non si sa ancora da dove venga; hanno una sezione propria e verranno aggiornate appena cambierà.
+L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Per 50 cavalcature i file contengono la cavalcatura, ma non si sa ancora da dove venga; hanno una sezione propria e verranno aggiornate appena cambierà.
 
 ## Nuove in WoW Forever
 
@@ -30,6 +32,7 @@ L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Pe
 |---|---|---|
 | [Black Skeletal Horse](/it/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Missione: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/it/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 d'oro | Zephras Isle |
+| [Gray Druid Moose](/it/guides/mounts/gray-druid-moose/ "wh:item=280603:q4:7949972") | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> | Hyjal Summit |
 | [Gray Warden Saber](/it/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 d'oro | Winterspring |
 | [Lavender Kodo](/it/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Missione: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/it/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Mercante: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains e The Barrens |
@@ -144,7 +147,6 @@ L'elenco viene dai file di gioco e dal database degli oggetti di WoW Forever. Pe
 | [Golden Rooster](/it/guides/mounts/golden-rooster/ "wh:item=293261:q4:8426877") | Non ancora noto |  |
 | [Golden Sabercat](/it/guides/mounts/golden-sabercat/ "wh:spell=436329:q1:ability_mount_jungletiger") | Non ancora noto |  |
 | [Golden Sea Turtle](/it/guides/mounts/golden-sea-turtle/ "wh:item=293262:q4:8517112") | Non ancora noto |  |
-| [Gray Druid Moose](/it/guides/mounts/gray-druid-moose/) | Non ancora noto |  |
 | [Gray Wolf](/it/guides/mounts/gray-wolf/ "wh:item=1134:q1:ability_mount_whitedirewolf") | Non ancora noto |  |
 | [Green Devilsaur](/it/guides/mounts/green-devilsaur/) | Non ancora noto |  |
 | [Green Druid Moose](/it/guides/mounts/green-druid-moose/) | Non ancora noto |  |

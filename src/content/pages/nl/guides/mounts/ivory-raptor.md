@@ -56,6 +56,6 @@ Het item leert je nu de mount: hij wordt een spreuk, neemt geen plaats meer in j
 - [Swift Olive Raptor](/nl/guides/mounts/swift-olive-raptor/)
 - [Swift Orange Raptor](/nl/guides/mounts/swift-orange-raptor/)
 - [Turquoise Raptor](/nl/guides/mounts/turquoise-raptor/)
-- [Venomhide Ravasaur](/nl/guides/mounts/venomhide-ravasaur/)
+- [Violet Raptor](/nl/guides/mounts/violet-raptor/)
 
 Elke mount van WoW Forever, met waar hij vandaan komt, staat in de [mountgids](/nl/guides/mounts/).

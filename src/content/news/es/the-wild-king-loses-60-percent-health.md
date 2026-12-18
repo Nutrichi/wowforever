@@ -29,7 +29,7 @@ En las dos bandas, cada enemigo que no es jefe tiene un 15% menos de salud y hac
 | **Council of Thorns** | 15% menos de salud, Treants la mitad, Hurricane 40% menos y ralentiza la mitad, Mass Insect Swarm en 5 jugadores en vez de 10, Empowering Roar 5% en vez de 10% |
 | **Tracker Stillwind** | 30% menos de salud, ya sin Thrash ni Biting Chill, Serrated Barb y Multi-Shot 25 a 30% menos |
 | **Elder Minderel** | 20% menos de salud, Moonfire y Enfeeble 35% menos, Huntress Glaives saltan a 2 objetivos en vez de 4 |
-| **Nythus the Dreambound** | 20% menos de salud, 25% menos cuerpo a cuerpo, Rootbound Agony y Emerald Lightning 40% menos, Crushing Brambles 30% menos de salud, ya no se puede aturdir y golpea un 35% más en vez de un 10% menos |
+| **Nythus the Dreambound** | 20% menos de salud, 25% menos cuerpo a cuerpo, Rootbound Agony y Emerald Lightning 40% menos, Crushing Brambles 30% menos de salud, ya no se puede aturdir el cambio de daño se revirtió el 17 de diciembre |
 | **Anara Chillwind** | 10% menos de salud, Lunar Mark en 3 jugadores en vez de 6, Starfall 30% menos, las Expulsions alcanzan 10 metros en vez de 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% menos cuerpo a cuerpo, más 25 a 50% menos en sus grandes habilidades |
 

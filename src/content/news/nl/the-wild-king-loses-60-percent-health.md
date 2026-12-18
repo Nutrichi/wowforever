@@ -29,7 +29,7 @@ In beide raids heeft elke vijand die geen baas is 15% minder health en doet hij 
 | **Council of Thorns** | 15% minder health, Treants de helft, Hurricane 40% minder en half zo traag, Mass Insect Swarm op 5 spelers in plaats van 10, Empowering Roar 5% in plaats van 10% |
 | **Tracker Stillwind** | 30% minder health, geen Thrash of Biting Chill meer, Serrated Barb en Multi-Shot 25 tot 30% minder |
 | **Elder Minderel** | 20% minder health, Moonfire en Enfeeble 35% minder, Huntress Glaives springen naar 2 doelen in plaats van 4 |
-| **Nythus the Dreambound** | 20% minder health, 25% minder melee, Rootbound Agony en Emerald Lightning 40% minder, Crushing Brambles 30% minder health, niet meer te stunnen en 35% harder in plaats van 10% zachter |
+| **Nythus the Dreambound** | 20% minder health, 25% minder melee, Rootbound Agony en Emerald Lightning 40% minder, Crushing Brambles 30% minder health, niet meer te stunnen schadewijziging op 17 december teruggedraaid |
 | **Anara Chillwind** | 10% minder health, Lunar Mark op 3 spelers in plaats van 6, Starfall 30% minder, de Expulsions reiken 10 yards in plaats van 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% minder melee, plus 25 tot 50% minder op hun grote aanvallen |
 

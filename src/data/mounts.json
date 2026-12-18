@@ -1299,29 +1299,31 @@
   {
    "slug": "gray-druid-moose",
    "name": "Gray Druid Moose",
-   "icon": null,
-   "quality": 1,
+   "icon": "7949972",
+   "quality": 4,
    "new": true,
-   "kind": "unknown",
-   "zones": [],
-   "level": null,
-   "riding": null,
+   "kind": "drop",
+   "zones": [
+    "Hyjal Summit"
+   ],
+   "level": 60,
+   "riding": "Journeyman Riding",
    "fast": false,
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Drop: The Wild King",
+    "nl": "Drop: The Wild King",
+    "fr": "Butin: The Wild King",
+    "es": "Botín: The Wild King",
+    "it": "Bottino: The Wild King",
+    "de": "Beute: The Wild King"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Hyjal Summit",
+    "nl": "Hyjal Summit",
+    "fr": "Hyjal Summit",
+    "es": "Hyjal Summit",
+    "it": "Hyjal Summit",
+    "de": "Hyjal Summit"
    }
   },
   {
@@ -3544,7 +3546,7 @@
    "kind": "unknown",
    "zones": [],
    "level": 60,
-   "riding": "Raptor Riding",
+   "riding": null,
    "fast": false,
    "source": {
     "en": "Not known yet",

@@ -13,6 +13,9 @@ faq:
     a: "Los datos del juego marcan cada mascota como de toda la cuenta, y el objeto enseña la mascota en lugar de invocarla desde las bolsas. Blizzard no ha confirmado lo de la cuenta."
   - q: "¿Qué mascotas son nuevas en WoW Forever?"
     a: "Entre otras el Excitable Slime de Undercity, la Baby Crocolisk de los canales de Stormwind, el Musical Gustjumper de Zephras Isle y el Spectral Bear Cub, una recompensa Legacy al nivel 25."
+toc: true
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"

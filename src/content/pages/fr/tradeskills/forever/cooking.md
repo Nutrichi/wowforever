@@ -3,7 +3,7 @@ title: "Cooking dans WoW Forever : plats d’expérience, feux de camp et recett
 metaTitle: "Guide Cooking de WoW Forever : bonus d’XP, recettes, feux de camp"
 description: "Cooking dans WoW Forever : 5 % d’expérience en plus grâce aux plats, chaque maître, le livre Expert et la quête Artisan, la progression de 1 à 300, toutes les nouvelles recettes et leur source, les feux de camp et les talents Legacy."
 short: "Cooking"
-updated: 2026-12-06
+updated: 2026-12-18
 lang: fr
 faq:
   - q: "Les plats cuisinés donnent-ils de l’expérience dans WoW Forever ?"
@@ -11,6 +11,8 @@ faq:
   - q: "Faut-il Cooking pour un feu de camp ?"
     a: "Oui. Chaque feu de camp du système de camping se fabrique avec Cooking. Le Basic Campfire ne demande aucune compétence au-delà de 1."
 sources:
+  - name: "Blizzard, correctifs du 17 décembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/cooking/"
   - name: "Warcraft Tavern, Cooking leveling"
@@ -175,6 +177,8 @@ Chaque nouvelle recette de Forever avec la compétence demandée et sa source. �
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250144"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a> | 275 | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8602">Monstrous Plaguebat</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250146"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a> | 275 | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249225">Ghostfang Alpha</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1255241"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansing Stew</a> | Pas encore connu | Pas encore connu |
+
+Depuis le 17 décembre, huit de ces recettes ne sont plus Bind on Pickup et se vendent 5 pièces d'argent, vous pouvez donc les échanger : Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor et Clam Linguine.
 
 ## Feux de camp
 

@@ -3,12 +3,12 @@ title: "Venomhide Ravasaur: come ottenere la cavalcatura in WoW Forever"
 metaTitle: "Come ottenere la cavalcatura Venomhide Ravasaur in WoW Forever"
 description: "Venomhide Ravasaur è una cavalcatura nuova in World of Warcraft: Forever. Fonte: Non ancora noto."
 short: "Venomhide Ravasaur"
-updated: 2026-10-09
+updated: 2026-12-18
 lang: "it"
 manual: true
 faq:
   - q: "Come si ottiene Venomhide Ravasaur in WoW Forever?"
-    a: "I file di gioco di WoW Forever contengono questa cavalcatura, ma non si sa ancora da dove venga. Questa pagina verrà aggiornata appena i giocatori lo scopriranno. Cavalcarla richiede Raptor Riding."
+    a: "I file di gioco di WoW Forever contengono questa cavalcatura, ma non si sa ancora da dove venga. Questa pagina verrà aggiornata appena i giocatori lo scopriranno."
   - q: "Venomhide Ravasaur è nuova in WoW Forever?"
     a: "Sì. Venomhide Ravasaur è nuova in WoW Forever e non c'era in Classic."
 sources:
@@ -29,7 +29,6 @@ Venomhide Ravasaur è una cavalcatura nuova in World of Warcraft: Forever. È un
 | Oggetto | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=46102"><img class="wf-wh__icon" src="/wh/ability_mount_raptor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whistle of the Venomhide Ravasaur</a> |
 | Fonte | Non ancora noto |
 | Livello | 60 |
-| Cavalcare | Raptor Riding |
 | Velocità | normale |
 | Nuova in Forever | sì |
 | Per tutto l'account | sì, secondo la descrizione |
@@ -38,17 +37,6 @@ Venomhide Ravasaur è una cavalcatura nuova in World of Warcraft: Forever. È un
 
 I file di gioco di WoW Forever contengono questa cavalcatura, ma non si sa ancora da dove venga. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.
 
-Cavalcarla richiede Raptor Riding.
-
-## Altre cavalcature con Raptor Riding
-
-- [Black War Raptor](/it/guides/mounts/black-war-raptor/)
-- [Emerald Raptor](/it/guides/mounts/emerald-raptor/)
-- [Ivory Raptor](/it/guides/mounts/ivory-raptor/)
-- [Mottled Red Raptor](/it/guides/mounts/mottled-red-raptor/)
-- [Swift Blue Raptor](/it/guides/mounts/swift-blue-raptor/)
-- [Swift Olive Raptor](/it/guides/mounts/swift-olive-raptor/)
-- [Swift Orange Raptor](/it/guides/mounts/swift-orange-raptor/)
-- [Turquoise Raptor](/it/guides/mounts/turquoise-raptor/)
+Dalle correzioni del 17 dicembre non richiede più Raptor Riding, come il Winterspring Frostsaber, e si evoca in 3 secondi come le altre cavalcature.
 
 Ogni cavalcatura di WoW Forever, con la sua provenienza, è nella [guida alle cavalcature](/it/guides/mounts/).

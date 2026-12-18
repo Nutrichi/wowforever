@@ -1,6 +1,6 @@
 ---
 title: "Le Wild King a perdu 40% de vie, pas 60%"
-description: "Les logs montrent que les deux derniers boss de Hyjal Summit ne suivent pas les notes : le Wild King a perdu 40% de sa vie et Crushing Brambles de Nythus frappe plus fort."
+description: "Les logs montrent que les deux derniers boss de Hyjal Summit ne suivent pas les notes : le Wild King a perdu 40% de sa vie et un changement de Crushing Brambles de Nythus a depuis été annulé."
 date: 2026-12-17T16:30:00+01:00
 category: forever
 lang: fr
@@ -19,14 +19,8 @@ Les [nerfs de raid du 16 décembre](/fr/news/the-wild-king-loses-60-percent-heal
 
 Les notes promettaient 60% de vie en moins au dernier boss de Hyjal Summit. Dans les logs, le Wild King est passé de 3,98 millions à 2,39 millions de points de vie : 40% de moins. Les autres changements du combat sont bien là : 30% de mêlée en moins, Dreamfall 60% plus faible, Dire Laceration 35 à 40% plus faible, et des Silken Tombs et Wild Spirits plus fragiles. Le combat reste donc bien plus facile que la semaine dernière, juste plus long que ce que les notes laissaient croire.
 
-## Nythus : Crushing Brambles frappe plus fort
+## Nythus : le changement des Brambles est annulé
 
-Sur Nythus the Dreambound, Crushing Brambles devait infliger 10% de dégâts en moins. Ce n'est pas le cas. Les dégâts ont augmenté de 35% : un tick toutes les 1,5 seconde inflige maintenant 1 624 dégâts de Nature, contre 1 203 avant. C'est sans doute une erreur, mais pour l'instant cette partie du combat est plus dure.
+Sur Nythus the Dreambound, Crushing Brambles devait infliger 10% de dégâts en moins. Les dégâts ont au contraire augmenté de 35% : un tick toutes les 1,5 seconde infligeait 1 624 dégâts de Nature, contre 1 203 avant. Dans les correctifs du 17 décembre, Blizzard a retiré entièrement le changement, parce qu'il ne fonctionnait pas comme prévu. Depuis, les Brambles frappent aussi fort qu'avant le 16 décembre, et Blizzard a confirmé que les 60% du Wild King étaient une faute de frappe. Plus dans [notre article à ce sujet](/fr/news/nythus-brambles-change-is-rolled-back/).
 
-Les Brambles ne peuvent pas être résistées. Un DPS avec 5 000 à 6 000 points de vie meurt un tick plus tôt qu'avant. Ce qui aide :
-
-- **Tuez les Brambles tout de suite**, avec tout le raid. Elles ont 30% de vie en moins et Nythus 20%, changer de cible coûte donc peu.
-- **Gardez une potion de soins prête** si vous êtes pris.
-- **Soigneurs** : un joueur dans les Brambles a besoin d'aide tout de suite.
-
-Le reste des changements sur Nythus est appliqué comme prévu : 25% de mêlée en moins, Rootbound Agony et Emerald Lightning 40% plus faibles, et les Brambles ne peuvent plus être étourdies. Blizzard n'a pas encore dit s'il corrigera les deux boss. Notre guide de [Hyjal Summit](/fr/guides/raids/hyjal-summit/) a les bons chiffres.
+Le reste des changements sur Nythus reste comme prévu : 20% de vie en moins, 25% de mêlée en moins, Rootbound Agony et Emerald Lightning 40% plus faibles, et des Brambles avec 30% de vie en moins qui ne peuvent plus être étourdies. Notre guide de [Hyjal Summit](/fr/guides/raids/hyjal-summit/) a les bons chiffres.

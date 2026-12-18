@@ -3,7 +3,7 @@ title: "Cooking in WoW Forever: eten met experience, kampvuren en recepten"
 metaTitle: "WoW Forever Cooking-gids: XP-bonus, gewijzigde recepten en kampvuren"
 description: "Cooking in WoW Forever: 5% extra experience uit eten, elke trainer, het Expert-boek en de Artisan-quest, levelen van 1 tot 300, alle nieuwe recepten met hun bron, de kampvuren en de Legacy-perks."
 short: "Cooking"
-updated: 2026-12-06
+updated: 2026-12-18
 lang: nl
 faq:
   - q: "Geeft gekookt eten experience in WoW Forever?"
@@ -11,6 +11,8 @@ faq:
   - q: "Heb ik Cooking nodig voor een kampvuur?"
     a: "Ja. Elk kampvuur van het campingsysteem maak je met Cooking. Het Basic Campfire vraagt geen skill boven 1."
 sources:
+  - name: "Blizzard, hotfixes 17 december"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/cooking/"
   - name: "Warcraft Tavern, Cooking leveling"
@@ -175,6 +177,8 @@ Elk nieuw recept van Forever met de skill die het vraagt en waar het vandaan kom
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250144"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a> | 275 | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8602">Monstrous Plaguebat</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250146"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a> | 275 | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249225">Ghostfang Alpha</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1255241"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansing Stew</a> | Nog niet bekend | Nog niet bekend |
+
+Sinds 17 december zijn acht van deze recepten niet meer Bind on Pickup en verkopen ze voor 5 silver, dus je kan ze verhandelen: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor en Clam Linguine.
 
 ## Kampvuren
 

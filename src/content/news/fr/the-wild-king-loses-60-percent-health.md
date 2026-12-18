@@ -29,7 +29,7 @@ Dans les deux raids, chaque ennemi qui n'est pas un boss a 15% de vie en moins e
 | **Council of Thorns** | -15% de vie, Treants -50%, Hurricane -40% et ralentit deux fois moins, Mass Insect Swarm sur 5 joueurs au lieu de 10, Empowering Roar 5% au lieu de 10% |
 | **Tracker Stillwind** | -30% de vie, plus de Thrash ni de Biting Chill, Serrated Barb et Multi-Shot -25 à -30% |
 | **Elder Minderel** | -20% de vie, Moonfire et Enfeeble -35%, Huntress Glaives rebondissent sur 2 cibles au lieu de 4 |
-| **Nythus the Dreambound** | -20% de vie, -25% de mêlée, Rootbound Agony et Emerald Lightning -40%, Crushing Brambles -30% de vie, ne peut plus être étourdi et frappe 35% plus fort au lieu de 10% moins fort |
+| **Nythus the Dreambound** | -20% de vie, -25% de mêlée, Rootbound Agony et Emerald Lightning -40%, Crushing Brambles -30% de vie, ne peut plus être étourdi changement de dégâts annulé le 17 décembre |
 | **Anara Chillwind** | -10% de vie, Lunar Mark sur 3 joueurs au lieu de 6, Starfall -30%, les Expulsions portent à 10 mètres au lieu de 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | -30% de mêlée, plus -25 à -50% sur leurs grosses attaques |
 

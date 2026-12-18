@@ -55,6 +55,6 @@ The item now teaches the mount: it becomes a spell, no longer takes a spot in yo
 - [Swift Olive Raptor](/guides/mounts/swift-olive-raptor/)
 - [Swift Orange Raptor](/guides/mounts/swift-orange-raptor/)
 - [Turquoise Raptor](/guides/mounts/turquoise-raptor/)
-- [Venomhide Ravasaur](/guides/mounts/venomhide-ravasaur/)
+- [Violet Raptor](/guides/mounts/violet-raptor/)
 
 Every mount of WoW Forever, with where it comes from, is in the [mount guide](/guides/mounts/).

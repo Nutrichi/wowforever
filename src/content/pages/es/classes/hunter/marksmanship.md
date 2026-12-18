@@ -1,20 +1,20 @@
 ---
 title: "Marksmanship Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Marksmanship Hunter: build de nivel 60 y rotación"
-description: "El Marksmanship Hunter en WoW Forever: la build 5/46/0 para el nivel 60 con Lone Wolf y Sniper Shot, la rotación, el maná con Rapid Recuperation, los stats y las razas."
+description: "El Marksmanship Hunter en WoW Forever: la build 7/39/5 para el nivel 60 con Sniper Shot, la rotación, el maná con Rapid Recuperation, los stats y las razas."
 short: "Marksmanship Hunter"
-updated: 2026-12-07
+updated: 2026-12-18
 lang: es
 manual: true
 faq:
   - q: "¿Es bueno el Marksmanship Hunter en WoW Forever?"
-    a: "Sí. Es de las especializaciones con más daño del juego, sobre todo sin mascota gracias a Lone Wolf, y su rotación es fácil de aprender. Conservas todas las herramientas del Hunter para pulls, control y Feign Death."
+    a: "Sí. Es de las especializaciones con más daño del juego, sobre todo en grupo y en banda, y su rotación es fácil de aprender. Conservas todas las herramientas del Hunter para pulls, control y Feign Death."
   - q: "¿Qué hace Lone Wolf?"
-    a: "Es un talento nuevo de Marksmanship: infliges un 15% más de daño con todos los ataques mientras no tengas una mascota activa. Cambias la protección y la utilidad de una mascota por más daño propio."
+    a: "Es un talento nuevo de Marksmanship: infliges un 15% más de daño con todos los ataques mientras no tengas una mascota activa. Cambias la protección y la utilidad de una mascota por más daño propio. Por ahora hace menos daño que quedarte con tu mascota, así que la build de banda lo deja fuera."
   - q: "¿Qué es Sniper Shot?"
     a: "El nuevo último talento del árbol Marksmanship: un disparo de largo alcance con 4 segundos de lanzamiento y 15 de reutilización, hasta 45 metros, que además da 10 metros más de alcance a tus tres disparos siguientes."
   - q: "¿Se puede jugar Marksmanship con mascota?"
-    a: "Sí. Cambia Lone Wolf por un punto en Improved Tracking y quédate con tu mascota. Es más seguro en solitario, a costa de algo de daño."
+    a: "Sí, y la build de banda lo hace: por ahora una mascota da más daño que Lone Wolf. Focused Fire, de Beast Mastery, os da a ti y a tu mascota un 2% más de daño mientras esté fuera."
   - q: "¿Cómo mantiene el maná un Marksmanship Hunter?"
     a: "Rapid Recuperation deja que el 50% de tu regeneración de maná siga mientras lanzas mientras Serpent Sting esté en el objetivo, y Efficiency abarata tus disparos. Sniper Shot y Aimed Shot son caros, así que vigila tu maná en combates largos."
   - q: "¿Qué raza es mejor para un Marksmanship Hunter?"
@@ -27,26 +27,26 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 15% más de daño sin ella, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
+El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 15% más de daño sin ella, pero por ahora una mascota da más, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
 
 | | |
 |---|---|
 | Rol | Daño a distancia, con o sin mascota |
-| Build de nivel 60 | 5/46/0: Deadly Aspects de Beast Mastery y todo el árbol Marksmanship |
-| Talentos clave | Deadly Aspects, Lethal Attacks, Careful Aim, Rapid Killing, Mortal Shots, Rapid Recuperation, Barrage, Lone Wolf, Sniper Shot |
+| Build de nivel 60 | 7/39/5: Deadly Aspects y Focused Fire de Beast Mastery, el árbol Marksmanship e Improved Tracking |
+| Talentos clave | Deadly Aspects, Lethal Attacks, Careful Aim, Rapid Killing, Mortal Shots, Rapid Recuperation, Focused Fire, Sniper Shot |
 | Fortalezas | Daño muy alto, rotación sencilla, flexible con o sin mascota |
-| Debilidades | Sin mascota que te proteja, depende de estar quieto |
+| Debilidades | Depende de estar quieto, gasta mucho maná |
 | Subir de nivel | [Guía de leveling del Hunter](/es/classes/hunter/leveling/), [build de leveling del Hunter](/es/leveling/hunter/) |
 
 ## Fortalezas y debilidades
 
-**Daño muy alto.** Marksmanship es de las especializaciones más fuertes de WoW Forever, y sin mascota sobre todo en grupo y en banda.
+**Daño muy alto.** Marksmanship es de las especializaciones más fuertes de WoW Forever, sobre todo en grupo y en banda.
 
 **Fácil de aprender.** La rotación es corta. La posición, las reutilizaciones y no cortar tus disparos marcan la diferencia.
 
 **Flexible.** Lleva mascota en solitario, despídela para el máximo daño en grupo.
 
-**Sin mascota.** Con Lone Wolf nada aparta a un monstruo de ti. Un mal pull en el mundo abierto es más difícil de salvar.
+**Mucho maná.** Sniper Shot y Aimed Shot son caros, y los combates largos te vacían.
 
 **Estar quieto.** Haces más daño cuando puedes quedarte quieto y disparar. Los combates con mucho movimiento te cuestan daño.
 
@@ -56,24 +56,23 @@ El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar 
 
 Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas y mazmorras, una para subir de nivel y una para PvP. Cada build se abre en nuestra calculadora de talentos.
 
-### Build de banda, 5/41/5
+### Build de banda, 7/39/5
 
-5 puntos en Beast Mastery, 41 en Marksmanship y 5 en Survival. [Abre la build de banda en la calculadora de talentos](/es/talents/hunter/?t=5-00535525115021051-5).
+7 puntos en Beast Mastery, 39 en Marksmanship y 5 en Survival. [Abre la build de banda en la calculadora de talentos](/es/talents/hunter/?t=502-00535525015020051-5).
 
 | Talento | Puntos |
 |---|---|
 | **Deadly Aspects** | 5/5 |
+| **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
 | **Efficiency** | 5/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
-| **Lone Wolf** | 1/1 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
-| **Barrage** | 1/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -91,6 +90,7 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | Talento | Qué hace en Forever |
 |---|---|
 | **Deadly Aspects** | Con Aspect of the Hawk, Auto Shot tiene un 10% de probabilidad de aumentar tu velocidad de ataque a distancia un 30% durante 12 segundos |
+| **Focused Fire** | Tú y tu mascota infligís un 2% más de daño mientras la mascota esté fuera |
 | **Lethal Attacks** | Un 5% más de probabilidad de crítico con todos los ataques |
 | **Improved Stings** | Serpent Sting inflige un 20% más de daño, Viper Sting vuelve 6 segundos antes, Scorpid Sting dura 45 segundos más |
 | **Efficiency** | Disparos, picaduras y habilidades cuerpo a cuerpo cuestan un 15% menos de maná |
@@ -142,7 +142,7 @@ Marksmanship gasta mucho maná: Sniper Shot y Aimed Shot son caros y los dos est
 
 ## Con o sin mascota
 
-Lone Wolf te pide jugar sin mascota. En bandas y mazmorras es el máximo daño. En el mundo abierto, una mascota que aparte a los monstruos suele valer más: cambia Lone Wolf por un punto en Improved Tracking y quédate con tu mascota. Usa **Stay** y **Move To** para mantenerla fuera del daño en área.
+Lone Wolf da un 15% más de daño sin mascota, pero por ahora una mascota hace más, así que la build de banda la conserva y coge Focused Fire. En el mundo abierto una mascota además aparta a los monstruos de ti. Lone Wolf sigue en la build de PvP. Usa **Stay** y **Move To** para mantenerla fuera del daño en área.
 
 ## Stats y equipo
 
@@ -169,7 +169,7 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 | Hueco | Mejor opción |
 |---|---|
 | **Arma** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=27837"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Agility</a> |
-| **Arma a distancia** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10548"><img class="wf-wh__icon" src="/wh/inv_misc_spyglass_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Sniper Scope</a> |
+| **Arma a distancia** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279272"><img class="wf-wh__icon" src="/wh/inv_engineering_90_scope_blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">SAF-T Ultra Precision Scope</a> |
 | **Cabeza** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11647"><img class="wf-wh__icon" src="/wh/inv_misc_gem_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcanum of Voracity</a> |
 | **Cuello** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249059"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Agility</a> |
 | **Capa** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219587"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Agility</a> |
@@ -186,10 +186,11 @@ Para una banda a nivel 60:
 | **Munición** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=274387"><img class="wf-wh__icon" src="/wh/inv_ammo_arrow_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftfeather Arrow</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=274388"><img class="wf-wh__icon" src="/wh/inv_ammo_bullet_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Shot</a> |
 | **Frasco** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13511"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Distilled Wisdom</a> |
 | **Elixires** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8412"><img class="wf-wh__icon" src="/wh/inv_misc_dust_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ground Scorpok Assay</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250335"><img class="wf-wh__icon" src="/wh/inv_potion_45.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Fortitude</a> |
+| **Sin Mage ni Priest** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9179"><img class="wf-wh__icon" src="/wh/inv_potion_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Intellect</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250338"><img class="wf-wh__icon" src="/wh/inv_potion_165.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Sages</a> |
 | **Pociones** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> |
-| **Maná** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> |
-| **Mejora de arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20748"><img class="wf-wh__icon" src="/wh/inv_potion_100.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Mana Oil</a> |
-| **Comida** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250072"><img class="wf-wh__icon" src="/wh/inv_misc_food_49.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
+| **Maná** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a> |
+| **Mejora de arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20747"><img class="wf-wh__icon" src="/wh/inv_potion_99.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Mana Oil</a> |
+| **Comida** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250069"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250072"><img class="wf-wh__icon" src="/wh/inv_misc_food_49.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
 | **Explosivos** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18588"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ez-Thro Dynamite II</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> |
 
 ## Razas y profesiones

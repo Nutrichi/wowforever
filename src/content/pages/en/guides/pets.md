@@ -12,6 +12,9 @@ faq:
     a: "The game data marks every pet as account-wide, and the item teaches the pet instead of summoning it from your bags. Blizzard has not confirmed the account-wide part itself."
   - q: "Which pets are new in WoW Forever?"
     a: "Among others the Excitable Slime from Undercity, the Baby Crocolisk from the canals of Stormwind, the Musical Gustjumper on Zephras Isle and the Spectral Bear Cub, a Legacy reward at level 25."
+toc: true
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"

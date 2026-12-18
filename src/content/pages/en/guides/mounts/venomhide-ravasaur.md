@@ -3,11 +3,11 @@ title: "Venomhide Ravasaur: how to get the mount in WoW Forever"
 metaTitle: "How to get the Venomhide Ravasaur mount in WoW Forever"
 description: "Venomhide Ravasaur is a mount that is new in World of Warcraft: Forever. Source: Not known yet."
 short: "Venomhide Ravasaur"
-updated: 2026-10-09
+updated: 2026-12-18
 lang: "en"
 faq:
   - q: "How do you get Venomhide Ravasaur in WoW Forever?"
-    a: "The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it. Riding it needs Raptor Riding."
+    a: "The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it."
   - q: "Is Venomhide Ravasaur new in WoW Forever?"
     a: "Yes. Venomhide Ravasaur is new in WoW Forever and was not in Classic."
 sources:
@@ -28,7 +28,6 @@ Venomhide Ravasaur is a mount that is new in World of Warcraft: Forever. It is a
 | Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=46102"><img class="wf-wh__icon" src="/wh/ability_mount_raptor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whistle of the Venomhide Ravasaur</a> |
 | Source | Not known yet |
 | Level | 60 |
-| Riding | Raptor Riding |
 | Speed | normal |
 | New in Forever | yes |
 | Account-wide | yes, according to the tooltip |
@@ -37,17 +36,6 @@ Venomhide Ravasaur is a mount that is new in World of Warcraft: Forever. It is a
 
 The game files of WoW Forever hold this mount, but where it comes from is not known yet. This page gets updated as soon as players find it.
 
-Riding it needs Raptor Riding.
-
-## More mounts with Raptor Riding
-
-- [Black War Raptor](/guides/mounts/black-war-raptor/)
-- [Emerald Raptor](/guides/mounts/emerald-raptor/)
-- [Ivory Raptor](/guides/mounts/ivory-raptor/)
-- [Mottled Red Raptor](/guides/mounts/mottled-red-raptor/)
-- [Swift Blue Raptor](/guides/mounts/swift-blue-raptor/)
-- [Swift Olive Raptor](/guides/mounts/swift-olive-raptor/)
-- [Swift Orange Raptor](/guides/mounts/swift-orange-raptor/)
-- [Turquoise Raptor](/guides/mounts/turquoise-raptor/)
+Since the hotfixes of 17 December it no longer needs Raptor Riding, just like the Winterspring Frostsaber, and it is summoned in 3 seconds like other mounts.
 
 Every mount of WoW Forever, with where it comes from, is in the [mount guide](/guides/mounts/).

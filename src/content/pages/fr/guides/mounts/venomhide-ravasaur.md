@@ -3,12 +3,12 @@ title: "Venomhide Ravasaur : comment obtenir la monture dans WoW Forever"
 metaTitle: "Comment obtenir la monture Venomhide Ravasaur dans WoW Forever"
 description: "Venomhide Ravasaur est une monture nouvelle dans World of Warcraft: Forever. Source: Pas encore connue."
 short: "Venomhide Ravasaur"
-updated: 2026-10-09
+updated: 2026-12-18
 lang: "fr"
 manual: true
 faq:
   - q: "Comment obtenir Venomhide Ravasaur dans WoW Forever ?"
-    a: "Les fichiers du jeu WoW Forever contiennent cette monture, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront. La monter demande Raptor Riding."
+    a: "Les fichiers du jeu WoW Forever contiennent cette monture, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront."
   - q: "Venomhide Ravasaur est-elle nouvelle dans WoW Forever ?"
     a: "Oui. Venomhide Ravasaur est nouvelle dans WoW Forever et n'existait pas dans Classic."
 sources:
@@ -29,7 +29,6 @@ Venomhide Ravasaur est une monture nouvelle dans World of Warcraft: Forever. C'e
 | Objet | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=46102"><img class="wf-wh__icon" src="/wh/ability_mount_raptor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whistle of the Venomhide Ravasaur</a> |
 | Source | Pas encore connue |
 | Niveau | 60 |
-| Monte | Raptor Riding |
 | Vitesse | normale |
 | Nouvelle dans Forever | oui |
 | Pour tout le compte | oui, d'après l'infobulle |
@@ -38,17 +37,6 @@ Venomhide Ravasaur est une monture nouvelle dans World of Warcraft: Forever. C'e
 
 Les fichiers du jeu WoW Forever contiennent cette monture, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront.
 
-La monter demande Raptor Riding.
-
-## D'autres montures avec Raptor Riding
-
-- [Black War Raptor](/fr/guides/mounts/black-war-raptor/)
-- [Emerald Raptor](/fr/guides/mounts/emerald-raptor/)
-- [Ivory Raptor](/fr/guides/mounts/ivory-raptor/)
-- [Mottled Red Raptor](/fr/guides/mounts/mottled-red-raptor/)
-- [Swift Blue Raptor](/fr/guides/mounts/swift-blue-raptor/)
-- [Swift Olive Raptor](/fr/guides/mounts/swift-olive-raptor/)
-- [Swift Orange Raptor](/fr/guides/mounts/swift-orange-raptor/)
-- [Turquoise Raptor](/fr/guides/mounts/turquoise-raptor/)
+Depuis les correctifs du 17 décembre, il ne demande plus Raptor Riding, comme le Winterspring Frostsaber, et s'invoque en 3 secondes comme les autres montures.
 
 Chaque monture de WoW Forever, avec son origine, se trouve dans le [guide des montures](/fr/guides/mounts/).

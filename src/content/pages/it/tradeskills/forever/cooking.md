@@ -3,7 +3,7 @@ title: "Cooking in WoW Forever: cibo con esperienza, fuochi da campo e ricette"
 metaTitle: "Guida a Cooking di WoW Forever: bonus di XP, ricette e fuochi"
 description: "Cooking in WoW Forever: il 5% di esperienza in più dal cibo, ogni istruttore, il libro Expert e la missione Artisan, come salire da 1 a 300, tutte le nuove ricette con la fonte, i fuochi da campo e i talenti Legacy."
 short: "Cooking"
-updated: 2026-12-06
+updated: 2026-12-18
 lang: it
 faq:
   - q: "Il cibo cucinato dà esperienza in WoW Forever?"
@@ -11,6 +11,8 @@ faq:
   - q: "Serve Cooking per un fuoco da campo?"
     a: "Sì. Ogni fuoco del sistema di camping si crea con Cooking. Il Basic Campfire non chiede più di 1 di abilità."
 sources:
+  - name: "Blizzard, correzioni del 17 dicembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/cooking/"
   - name: "Warcraft Tavern, Cooking leveling"
@@ -175,6 +177,8 @@ Ogni nuova ricetta di Forever con l’abilità che richiede e da dove arriva. «
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250144"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a> | 275 | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8602">Monstrous Plaguebat</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250146"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a> | 275 | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249225">Ghostfang Alpha</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1255241"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansing Stew</a> | Non ancora noto | Non ancora noto |
+
+Dal 17 dicembre otto di queste ricette non sono più Bind on Pickup e si vendono per 5 d'argento, quindi si possono scambiare: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor e Clam Linguine.
 
 ## Fuochi da campo
 

@@ -29,7 +29,7 @@ In entrambe le incursioni ogni nemico che non è un boss ha il 15% di salute in 
 | **Council of Thorns** | -15% di salute, Treants a metà, Hurricane -40% e rallenta la metà, Mass Insect Swarm su 5 giocatori invece di 10, Empowering Roar 5% invece di 10% |
 | **Tracker Stillwind** | -30% di salute, niente più Thrash né Biting Chill, Serrated Barb e Multi-Shot da -25 a -30% |
 | **Elder Minderel** | -20% di salute, Moonfire e Enfeeble -35%, Huntress Glaives rimbalzano su 2 bersagli invece di 4 |
-| **Nythus the Dreambound** | -20% di salute, -25% di mischia, Rootbound Agony e Emerald Lightning -40%, Crushing Brambles -30% di salute, non si può più stordire e colpisce il 35% più forte invece del 10% meno |
+| **Nythus the Dreambound** | -20% di salute, -25% di mischia, Rootbound Agony e Emerald Lightning -40%, Crushing Brambles -30% di salute, non si può più stordire modifica ai danni annullata il 17 dicembre |
 | **Anara Chillwind** | -10% di salute, Lunar Mark su 3 giocatori invece di 6, Starfall -30%, le Expulsions arrivano a 10 metri invece di 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | -30% di mischia, più da -25 a -50% sui loro grandi attacchi |
 

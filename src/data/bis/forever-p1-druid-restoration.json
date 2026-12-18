@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -56,7 +56,7 @@
     },
     {
      "name": "Spritewing Mantle",
-     "source": "Time-Lost Battalion (Hyjal Summit)"
+     "source": "Vaelorian (Hyjal Summit)"
     }
    ]
   },
@@ -69,7 +69,7 @@
     },
     {
      "name": "Cloak of Wild Majesty",
-     "source": "Source not listed yet"
+     "source": "Valdrus Blackthorne (Hyjal Summit)"
     },
     {
      "name": "Hide of the Wild",
@@ -90,7 +90,7 @@
     },
     {
      "name": "Echoesworn Brigandine",
-     "source": "Time-Lost Battalion (Hyjal Summit)"
+     "source": "Vaelorian (Hyjal Summit)"
     }
    ]
   },
@@ -116,7 +116,7 @@
    "items": [
     {
      "name": "Grovekeeper Handguards",
-     "source": "Source not listed yet"
+     "source": "Ravus (The Barrow Deeps)"
     },
     {
      "name": "Hands of the Ancestors",
@@ -167,11 +167,11 @@
    "items": [
     {
      "name": "Footpads of the Sisterhood",
-     "source": "Council of Thorns (Hyjal Summit)"
+     "source": "Mave Whisperwind (Hyjal Summit)"
     },
     {
      "name": "Footwraps of Serenity",
-     "source": "Council of Thorns (Hyjal Summit)"
+     "source": "Lady Starsong (Hyjal Summit)"
     },
     {
      "name": "Sayaadstep Sandals",
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Astraea's Promise",
-     "source": "Time-Lost Battalion (Hyjal Summit)"
+     "source": "Vaelorian (Hyjal Summit)"
     },
     {
      "name": "Votive Ring",

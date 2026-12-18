@@ -56,6 +56,6 @@ Der Gegenstand lehrt jetzt das Reittier: Es wird ein Zauber, belegt keinen Platz
 - [Swift Olive Raptor](/de/guides/mounts/swift-olive-raptor/)
 - [Swift Orange Raptor](/de/guides/mounts/swift-orange-raptor/)
 - [Turquoise Raptor](/de/guides/mounts/turquoise-raptor/)
-- [Venomhide Ravasaur](/de/guides/mounts/venomhide-ravasaur/)
+- [Violet Raptor](/de/guides/mounts/violet-raptor/)
 
 Jedes Reittier von WoW Forever, mit seiner Herkunft, steht im [Reittier-Guide](/de/guides/mounts/).

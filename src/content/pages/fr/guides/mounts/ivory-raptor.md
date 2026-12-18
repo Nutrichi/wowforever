@@ -56,6 +56,6 @@ L'objet apprend maintenant la monture : elle devient un sort, ne prend plus de p
 - [Swift Olive Raptor](/fr/guides/mounts/swift-olive-raptor/)
 - [Swift Orange Raptor](/fr/guides/mounts/swift-orange-raptor/)
 - [Turquoise Raptor](/fr/guides/mounts/turquoise-raptor/)
-- [Venomhide Ravasaur](/fr/guides/mounts/venomhide-ravasaur/)
+- [Violet Raptor](/fr/guides/mounts/violet-raptor/)
 
 Chaque monture de WoW Forever, avec son origine, se trouve dans le [guide des montures](/fr/guides/mounts/).

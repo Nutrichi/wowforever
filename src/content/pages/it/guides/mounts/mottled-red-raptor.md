@@ -55,6 +55,6 @@ L'oggetto ora insegna la cavalcatura: diventa un incantesimo, non occupa più sp
 - [Swift Olive Raptor](/it/guides/mounts/swift-olive-raptor/)
 - [Swift Orange Raptor](/it/guides/mounts/swift-orange-raptor/)
 - [Turquoise Raptor](/it/guides/mounts/turquoise-raptor/)
-- [Venomhide Ravasaur](/it/guides/mounts/venomhide-ravasaur/)
+- [Violet Raptor](/it/guides/mounts/violet-raptor/)
 
 Ogni cavalcatura di WoW Forever, con la sua provenienza, è nella [guida alle cavalcature](/it/guides/mounts/).

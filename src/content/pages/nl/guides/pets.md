@@ -13,6 +13,9 @@ faq:
     a: "De spelgegevens markeren elke pet als geldig voor het hele account, en het item leert je de pet aan in plaats van hem uit je tassen op te roepen. Blizzard heeft het deel over het account zelf niet bevestigd."
   - q: "Welke pets zijn nieuw in WoW Forever?"
     a: "Onder meer de Excitable Slime uit Undercity, de Baby Crocolisk uit de kanalen van Stormwind, de Musical Gustjumper op Zephras Isle en de Spectral Bear Cub, een Legacy-beloning op level 25."
+toc: true
+video: "5WMAf1nK60o"
+videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/items/miscellaneous/companions"

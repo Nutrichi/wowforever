@@ -1,20 +1,20 @@
 ---
 title: "Marksmanship Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Marksmanship Hunter: build voor level 60 en rotatie"
-description: "De Marksmanship Hunter in WoW Forever: de build 5/46/0 voor level 60 met Lone Wolf en Sniper Shot, de rotatie, mana met Rapid Recuperation, stats en races."
+description: "De Marksmanship Hunter in WoW Forever: de build 7/39/5 voor level 60 met Sniper Shot, de rotatie, mana met Rapid Recuperation, stats en races."
 short: "Marksmanship Hunter"
-updated: 2026-12-07
+updated: 2026-12-18
 lang: nl
 manual: true
 faq:
   - q: "Is de Marksmanship Hunter goed in WoW Forever?"
-    a: "Ja. Het is een van de sterkste schade-specs van het spel, vooral zonder pet dankzij Lone Wolf, en de rotatie is makkelijk te leren. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death."
+    a: "Ja. Het is een van de sterkste schade-specs van het spel, vooral in groepen en raids, en de rotatie is makkelijk te leren. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death."
   - q: "Wat doet Lone Wolf?"
-    a: "Het is een nieuw talent in Marksmanship: je doet 15% meer schade met alle aanvallen zolang je geen actieve pet hebt. Je ruilt de bescherming en utility van een pet in voor meer eigen schade."
+    a: "Het is een nieuw talent in Marksmanship: je doet 15% meer schade met alle aanvallen zolang je geen actieve pet hebt. Je ruilt de bescherming en utility van een pet in voor meer eigen schade. Voorlopig doet het minder schade dan je pet houden, dus de raidbuild laat het weg."
   - q: "Wat is Sniper Shot?"
     a: "Het nieuwe laatste talent van de Marksmanship-boom: een shot op lange afstand met een casttijd van 4 seconden en een cooldown van 15 seconden, tot 45 meter, die je volgende drie shots ook 10 meter meer bereik geeft."
   - q: "Kan ik Marksmanship met een pet spelen?"
-    a: "Ja. Ruil Lone Wolf voor een punt in Improved Tracking en hou je pet. Dat is veiliger solo, ten koste van wat schade."
+    a: "Ja, en de raidbuild doet dat ook: voorlopig geeft een pet meer schade dan Lone Wolf. Focused Fire uit Beast Mastery geeft jou en je pet 2% meer schade zolang hij er is."
   - q: "Hoe houdt een Marksmanship Hunter zijn mana op peil?"
     a: "Rapid Recuperation laat 50% van je manaregeneratie doorlopen terwijl je cast, zolang Serpent Sting op het doelwit zit, en Efficiency maakt je shots goedkoper. Sniper Shot en Aimed Shot zijn duur, dus let op je mana in lange gevechten."
   - q: "Welk ras is het beste voor een Marksmanship Hunter?"
@@ -27,26 +27,26 @@ sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
 ---
-De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet spelen of hem wegsturen: Lone Wolf geeft je zonder pet 15% meer schade, en Sniper Shot is een nieuw shot op lange afstand onderaan de boom. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death, maar de focus ligt op je eigen ranged-schade. Deze gids behandelt de build voor level 60, de rotatie, mana, stats en races.
+De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet spelen of hem wegsturen: Lone Wolf geeft je zonder pet 15% meer schade, maar voorlopig geeft een pet meer, en Sniper Shot is een nieuw shot op lange afstand onderaan de boom. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death, maar de focus ligt op je eigen ranged-schade. Deze gids behandelt de build voor level 60, de rotatie, mana, stats en races.
 
 | | |
 |---|---|
 | Rol | Ranged-schade, met of zonder pet |
-| Build op level 60 | 5/46/0: Deadly Aspects uit Beast Mastery en de hele Marksmanship-boom |
-| Belangrijkste talenten | Deadly Aspects, Lethal Attacks, Careful Aim, Rapid Killing, Mortal Shots, Rapid Recuperation, Barrage, Lone Wolf, Sniper Shot |
+| Build op level 60 | 7/39/5: Deadly Aspects en Focused Fire uit Beast Mastery, de Marksmanship-boom en Improved Tracking |
+| Belangrijkste talenten | Deadly Aspects, Lethal Attacks, Careful Aim, Rapid Killing, Mortal Shots, Rapid Recuperation, Focused Fire, Sniper Shot |
 | Sterk in | Heel hoge schade, eenvoudige rotatie, flexibel met of zonder pet |
-| Zwak in | Geen pet die je beschermt, afhankelijk van stilstaan |
+| Zwak in | Afhankelijk van stilstaan, verbruikt veel mana |
 | Levelen | [Levelgids voor de Hunter](/nl/classes/hunter/leveling/), [levelbuild voor de Hunter](/nl/leveling/hunter/) |
 
 ## Sterktes en zwaktes
 
-**Heel hoge schade.** Marksmanship is een van de sterkste schade-specs in WoW Forever, en zonder pet vooral sterk in groepscontent en raids.
+**Heel hoge schade.** Marksmanship is een van de sterkste schade-specs in WoW Forever, en vooral sterk in groepscontent en raids.
 
 **Makkelijk te leren.** De rotatie is kort. Positie, cooldowns en je shots laten doorlopen maken het verschil.
 
 **Flexibel.** Hou een pet om solo te spelen, stuur hem weg voor de meeste schade in groepen.
 
-**Geen pet.** Met Lone Wolf houdt niets een monster van je weg. Een slechte pull in de open wereld is moeilijker te redden.
+**Veel mana.** Sniper Shot en Aimed Shot zijn duur, en lange gevechten putten je uit.
 
 **Stilstaan.** Je doet de meeste schade als je kunt blijven staan en schieten. Gevechten met veel beweging kosten je schade.
 
@@ -56,24 +56,23 @@ De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet 
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-### Raidbuild, 5/41/5
+### Raidbuild, 7/39/5
 
-5 punten in Beast Mastery, 41 in Marksmanship en 5 in Survival. [Open de raidbuild in de talentcalculator](/nl/talents/hunter/?t=5-00535525115021051-5).
+7 punten in Beast Mastery, 39 in Marksmanship en 5 in Survival. [Open de raidbuild in de talentcalculator](/nl/talents/hunter/?t=502-00535525015020051-5).
 
 | Talent | Punten |
 |---|---|
 | **Deadly Aspects** | 5/5 |
+| **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
 | **Efficiency** | 5/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
-| **Lone Wolf** | 1/1 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
-| **Barrage** | 1/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -91,6 +90,7 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | Talent | Wat het doet in Forever |
 |---|---|
 | **Deadly Aspects** | Met Aspect of the Hawk heeft Auto Shot 10% kans om je ranged attack speed 12 seconden met 30% te verhogen |
+| **Focused Fire** | Jij en je pet doen 2% meer schade zolang je pet er is |
 | **Lethal Attacks** | 5% meer critical strike chance met alle aanvallen |
 | **Improved Stings** | Serpent Sting doet 20% meer schade, Viper Sting komt 6 seconden sneller terug, Scorpid Sting duurt 45 seconden langer |
 | **Efficiency** | Shots, stings en melee-abilities kosten 15% minder mana |
@@ -142,7 +142,7 @@ Marksmanship verbruikt veel mana: Sniper Shot en Aimed Shot zijn duur en zitten 
 
 ## Met of zonder pet
 
-Lone Wolf vraagt je zonder pet te spelen. In raids en dungeons is dat de meeste schade. In de open wereld is een pet die monsters van je weghoudt vaak meer waard: ruil Lone Wolf voor een punt in Improved Tracking en hou je pet. Gebruik **Stay** en **Move To** om hem uit schade rondom te houden.
+Lone Wolf geeft zonder pet 15% meer schade, maar voorlopig doet een pet meer, dus de raidbuild houdt hem en neemt Focused Fire. In de open wereld houdt een pet ook monsters van je weg. Lone Wolf blijft in de PvP-build. Gebruik **Stay** en **Move To** om hem uit schade rondom te houden.
 
 ## Stats en gear
 
@@ -169,7 +169,7 @@ De beste enchant per slot. Zet ze op gear die je een tijd houdt; tijdens het lev
 | Slot | Beste |
 |---|---|
 | **Wapen** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=27837"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Agility</a> |
-| **Afstandswapen** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10548"><img class="wf-wh__icon" src="/wh/inv_misc_spyglass_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Sniper Scope</a> |
+| **Afstandswapen** | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=279272"><img class="wf-wh__icon" src="/wh/inv_engineering_90_scope_blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">SAF-T Ultra Precision Scope</a> |
 | **Hoofd** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11647"><img class="wf-wh__icon" src="/wh/inv_misc_gem_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcanum of Voracity</a> |
 | **Nek** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249059"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Agility</a> |
 | **Mantel** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219587"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Agility</a> |
@@ -186,10 +186,11 @@ Voor een raid op level 60:
 | **Munitie** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=274387"><img class="wf-wh__icon" src="/wh/inv_ammo_arrow_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftfeather Arrow</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=274388"><img class="wf-wh__icon" src="/wh/inv_ammo_bullet_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Shot</a> |
 | **Flask** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13511"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Distilled Wisdom</a> |
 | **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8412"><img class="wf-wh__icon" src="/wh/inv_misc_dust_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ground Scorpok Assay</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250335"><img class="wf-wh__icon" src="/wh/inv_potion_45.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Fortitude</a> |
+| **Zonder Mage of Priest** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9179"><img class="wf-wh__icon" src="/wh/inv_potion_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Intellect</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250338"><img class="wf-wh__icon" src="/wh/inv_potion_165.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Sages</a> |
 | **Potions** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> |
-| **Mana** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> |
-| **Wapenbuff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20748"><img class="wf-wh__icon" src="/wh/inv_potion_100.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Mana Oil</a> |
-| **Eten** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250072"><img class="wf-wh__icon" src="/wh/inv_misc_food_49.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
+| **Mana** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a> |
+| **Wapenbuff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20747"><img class="wf-wh__icon" src="/wh/inv_potion_99.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Mana Oil</a> |
+| **Eten** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250069"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250072"><img class="wf-wh__icon" src="/wh/inv_misc_food_49.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
 | **Explosieven** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18588"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ez-Thro Dynamite II</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> |
 
 ## Races en beroepen

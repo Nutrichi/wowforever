@@ -3,7 +3,7 @@ title: "Cooking in WoW Forever: Essen mit Erfahrung, Lagerfeuer und Rezepte"
 metaTitle: "WoW Forever Cooking-Guide: EP-Bonus, neue Rezepte und Lagerfeuer"
 description: "Cooking in WoW Forever: 5 % mehr Erfahrung aus Essen, jeder Lehrer, das Expert-Buch und die Artisan-Quest, Skillen von 1 bis 300, alle neuen Rezepte mit Quelle, die Lagerfeuer und die Legacy-Perks."
 short: "Cooking"
-updated: 2026-12-06
+updated: 2026-12-18
 lang: de
 faq:
   - q: "Gibt gekochtes Essen in WoW Forever Erfahrung?"
@@ -11,6 +11,8 @@ faq:
   - q: "Brauche ich Cooking für ein Lagerfeuer?"
     a: "Ja. Jedes Lagerfeuer des Camping-Systems stellst du mit Cooking her. Das Basic Campfire braucht keinen Skill über 1."
 sources:
+  - name: "Blizzard, Hotfixes 17. Dezember"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/1"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/cooking/"
   - name: "Warcraft Tavern, Cooking leveling"
@@ -175,6 +177,8 @@ Jedes neue Rezept von Forever mit dem nötigen Skill und seiner Quelle. „Noch 
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250144"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a> | 275 | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8602">Monstrous Plaguebat</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1250146"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a> | 275 | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249225">Ghostfang Alpha</a> |
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1255241"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansing Stew</a> | Noch nicht bekannt | Noch nicht bekannt |
+
+Seit dem 17. Dezember sind acht dieser Rezepte nicht mehr Bind on Pickup und verkaufen sich für 5 Silber, ihr könnt sie also handeln: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor und Clam Linguine.
 
 ## Lagerfeuer
 
