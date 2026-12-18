@@ -5,7 +5,7 @@
  "spec": "survival",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -168,7 +168,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
     },
     {
      "name": "Amalgam's Band",

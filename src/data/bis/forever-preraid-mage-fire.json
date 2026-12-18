@@ -5,7 +5,7 @@
  "spec": "fire",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,7 +39,7 @@
     },
     {
      "name": "Courier's Clasp",
-     "source": "Thrall Needs to Know Shaw Needs To Know"
+     "source": "Reward from the quest Thrall Needs to Know or Shaw Needs To Know"
     }
    ]
   },
@@ -188,7 +188,7 @@
     },
     {
      "name": "Songstone of Ironforge",
-     "source": "The Princess's Surprise The Princess Saved?"
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
      "name": "Don Mauricio's Band of Domination",
@@ -205,7 +205,7 @@
     },
     {
      "name": "Songstone of Ironforge",
-     "source": "The Princess's Surprise The Princess Saved?"
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
      "name": "Don Mauricio's Band of Domination",
@@ -218,7 +218,7 @@
    "items": [
     {
      "name": "Eye of the Beast",
-     "source": "For The Horde! General Drakkisath's Demise"
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
      "name": "Smolderweb's Eye",
@@ -226,7 +226,7 @@
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
     }
    ]
   },
@@ -243,7 +243,7 @@
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
     }
    ]
   },
@@ -343,7 +343,7 @@
     },
     {
      "name": "Courier's Clasp",
-     "source": "Thrall Needs to Know Shaw Needs To Know"
+     "source": "Reward from the quest Thrall Needs to Know or Shaw Needs To Know"
     }
    ]
   },
@@ -492,7 +492,7 @@
     },
     {
      "name": "Eye of Orgrimmar",
-     "source": "The Princess's Surprise The Princess Saved?"
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
      "name": "Don Mauricio's Band of Domination",
@@ -509,7 +509,7 @@
     },
     {
      "name": "Eye of Orgrimmar",
-     "source": "The Princess's Surprise The Princess Saved?"
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
      "name": "Don Mauricio's Band of Domination",
@@ -522,7 +522,7 @@
    "items": [
     {
      "name": "Eye of the Beast",
-     "source": "For The Horde! General Drakkisath's Demise"
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
      "name": "Smolderweb's Eye",
@@ -530,7 +530,7 @@
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
     }
    ]
   },
@@ -547,7 +547,7 @@
     },
     {
      "name": "Jewel of the Guard Captain",
-     "source": "Job Opening: Guard Captain of Revantusk Village Saving Sharpbeak"
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
     }
    ]
   },

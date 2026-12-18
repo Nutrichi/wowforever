@@ -3,17 +3,19 @@ title: "El camping en WoW Forever: hogueras, objetos de campamento y buffs"
 metaTitle: "Camping en WoW Forever: hogueras, objetos de campamento y buffs"
 description: "Cómo funciona el camping en WoW Forever: las tres hogueras, el buff de cada profesión, lo que cuesta cada objeto de campamento, los talleres de los niveles 2 y 3 y dónde caen los blueprints."
 short: "Camping"
-updated: 2026-11-30
+updated: 2026-12-18
 lang: es
 video: kYvgaUnDl7A
 faq:
   - q: "¿Necesito una profesión para recibir un buff de campamento?"
     a: "No. Quien se sienta un minuto en un campamento recibe los buffs de los objetos colocados allí, tenga las profesiones que tenga."
   - q: "¿Se acumulan los buffs de campamento con los buffs de clase?"
-    a: "No. Cada buff de campamento es una versión algo más débil de un buff de clase, como Arcane Intellect o Power Word: Fortitude, y no se acumula con él."
+    a: "No. Cada buff de campamento es una versión algo más débil de un buff de clase, como Arcane Intellect o Power Word: Fortitude, y no se acumula con él. Desde el 18 de diciembre el buff de clase ya no lo borra: el buff de campamento baja a 0 y vuelve a funcionar cuando termina el de clase."
   - q: "¿Cuántos objetos caben en un campamento?"
     a: "3 alrededor de una Basic Campfire, 5 alrededor de una Journeyman Campfire y 10 alrededor de una Expert Campfire. Cada personaje coloca un objeto, así que un campamento completo necesita varios jugadores."
 sources:
+  - name: "Blizzard, corrección de buffs de campamento del 18 de diciembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2454732/8"
   - name: "Warcraft Tavern, camping"
     url: "https://www.warcrafttavern.com/forever/guides/camping/"
   - name: "Warcraft Tavern, objetos de campamento"
@@ -67,7 +69,7 @@ El blueprint Journeyman cae en The Deadmines y Wailing Caverns, el blueprint Exp
 
 Cerca de un fuego recibes <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1283391"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campfirenearby.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Campfire Nearby</a>. Escribe /sit y, al cabo de un minuto, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1289723"><img class="wf-wh__icon" src="/wh/spell_fire_fire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Welcoming Campfire</a> se convierte en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229741"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campbenefits.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Benefits</a>, un único buff con todos los efectos del campamento. Pasa el ratón por encima para ver cuáles tienes. Volver a sentarte añade los efectos de los objetos colocados después.
 
-Cada buff de campamento es una copia más débil de un buff de clase y no se acumula con él. La Camp Tent es la única con su propia reutilización: después tienes <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> durante una hora.
+Cada buff de campamento es una copia más débil de un buff de clase y no se acumula con él. Desde una corrección del 18 de diciembre, el buff de clase ya no borra el de campamento. Este se queda con un valor de 0 y vuelve a funcionar en cuanto el de clase termina o se cancela, también con un rango más débil, mira [nuestra noticia](/es/news/camp-buffs-now-wait-under-a-class-buff/). La Camp Tent es la única con su propia reutilización: después tienes <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> durante una hora.
 
 ![Tres jugadores descansan junto a una hoguera con un botiquín en el polvo rojo de Durotar, una captura de la beta de World of Warcraft: Forever](../../../../assets/posts/2026-09-29-wow-forever-camp-in-durotar.jpg)
 

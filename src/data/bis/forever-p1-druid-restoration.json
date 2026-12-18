@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -150,7 +150,7 @@
    "items": [
     {
      "name": "Grovekeeper Legguards",
-     "source": "Source not listed yet"
+     "source": "Sonya Darkhallow in The Barrow Deeps"
     },
     {
      "name": "Lucid Slumber Leggings",
@@ -158,7 +158,7 @@
     },
     {
      "name": "Chaps of Faded Reverie",
-     "source": "Source not listed yet"
+     "source": "Nythus the Dreambound in Hyjal Summit"
     }
    ]
   },

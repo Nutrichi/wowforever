@@ -3,17 +3,19 @@ title: "Le camping dans WoW Forever : feux de camp, objets et buffs"
 metaTitle: "Camping dans WoW Forever : feux de camp, objets de camp et buffs"
 description: "Le fonctionnement du camping dans WoW Forever : les trois feux de camp, le buff de chaque métier, le coût de chaque objet de camp, les ateliers des paliers 2 et 3 et où tombent les blueprints."
 short: "Camping"
-updated: 2026-11-30
+updated: 2026-12-18
 lang: fr
 video: kYvgaUnDl7A
 faq:
   - q: "Faut-il un métier pour recevoir un buff de camp ?"
     a: "Non. Quiconque reste assis une minute à un campement reçoit les buffs des objets qui y sont posés, quels que soient ses métiers."
   - q: "Les buffs de camp se cumulent-ils avec les buffs de classe ?"
-    a: "Non. Chaque buff de camp est une version un peu plus faible d’un buff de classe, comme Arcane Intellect ou Power Word: Fortitude, et ne se cumule pas avec lui."
+    a: "Non. Chaque buff de camp est une version un peu plus faible d’un buff de classe, comme Arcane Intellect ou Power Word: Fortitude, et ne se cumule pas avec lui. Depuis le 18 décembre, le buff de classe ne l’efface plus : le buff de camp tombe à 0 et refonctionne quand le buff de classe se termine."
   - q: "Combien d’objets tiennent dans un camp ?"
     a: "3 autour d’un Basic Campfire, 5 autour d’un Journeyman Campfire et 10 autour d’un Expert Campfire. Chaque personnage pose un objet, donc un camp complet demande plusieurs joueurs."
 sources:
+  - name: "Blizzard, correctif des buffs de camp du 18 décembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2454732/8"
   - name: "Warcraft Tavern, camping"
     url: "https://www.warcrafttavern.com/forever/guides/camping/"
   - name: "Warcraft Tavern, objets de camp"
@@ -67,7 +69,7 @@ Le blueprint Journeyman tombe dans The Deadmines et Wailing Caverns, le blueprin
 
 Près d’un feu, vous recevez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1283391"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campfirenearby.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Campfire Nearby</a>. Tapez /sit, et au bout d’une minute <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1289723"><img class="wf-wh__icon" src="/wh/spell_fire_fire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Welcoming Campfire</a> devient <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229741"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campbenefits.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Benefits</a>, un seul buff qui réunit tous les effets du camp. Survolez-le pour voir lesquels vous avez. Se rasseoir ajoute les effets des objets posés plus tard.
 
-Chaque buff de camp est une copie plus faible d’un buff de classe et ne se cumule pas avec lui. La Camp Tent est la seule avec sa propre recharge : après elle, vous avez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> pendant une heure.
+Chaque buff de camp est une copie plus faible d’un buff de classe et ne se cumule pas avec lui. Depuis un correctif du 18 décembre, le buff de classe n’efface plus le buff de camp. Celui-ci reste sur vous avec une valeur de 0 et refonctionne dès que le buff de classe se termine ou est annulé, même avec un rang plus faible, voir [notre article](/fr/news/camp-buffs-now-wait-under-a-class-buff/). La Camp Tent est la seule avec sa propre recharge : après elle, vous avez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> pendant une heure.
 
 ![Trois joueurs se reposent près d’un feu de camp avec une trousse de soins dans la poussière rouge de Durotar, une capture de la bêta de World of Warcraft: Forever](../../../../assets/posts/2026-09-29-wow-forever-camp-in-durotar.jpg)
 

@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,7 +39,7 @@
     },
     {
      "name": "Great Bear's Mark",
-     "source": "Elder Minderel"
+     "source": "Elder Minderel in Mount Hyjal"
     }
    ]
   },
@@ -73,7 +73,7 @@
     },
     {
      "name": "Regent's Veil",
-     "source": "Onyxia"
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Bracers of Royal Authority",
-     "source": "Onyxia"
+     "source": "Onyxia in Onyxia's Lair"
     },
     {
      "name": "Bearclaw Bracers",
@@ -221,12 +221,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak"
+     "name": "Right Tusk of Umbrinoth",
+     "source": "Umbrinoth in The Barrow Deeps"
     },
     {
-     "name": "Darkmoon Card: Maelstrom",
-     "source": "Elementals Deck"
+     "name": "Seed of Eternity",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -238,12 +238,12 @@
      "source": "Reward from the quest Codex of Defense"
     },
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak"
+     "name": "Right Tusk of Umbrinoth",
+     "source": "Umbrinoth in The Barrow Deeps"
     },
     {
-     "name": "Darkmoon Card: Maelstrom",
-     "source": "Elementals Deck"
+     "name": "Seed of Eternity",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -252,15 +252,15 @@
    "items": [
     {
      "name": "Ironfoe",
-     "source": "Emperor Dagran Thaurissan"
+     "source": "Emperor Dagran Thaurissan in BRD"
     },
     {
-     "name": "Iceblade Hacker",
-     "source": "Ras Frostwhisper"
+     "name": "Deathbringer",
+     "source": "Onyxia in Onyxia's Lair"
     },
     {
-     "name": "Persuader",
-     "source": "Crafted with Blacksmithing"
+     "name": "Amalgamation Splitter",
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     }
    ]
   },
@@ -268,16 +268,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Bulwark of Lost Seasons",
+     "source": "Ancient of Decay in Mount Hyjal"
+    },
+    {
+     "name": "Premier Grand Marshal's Aegis",
+     "source": "Rank 14 PVP"
+    },
+    {
      "name": "The Immovable Object",
      "source": "Stormpike Guard (Exalted)"
-    },
-    {
-     "name": "Intricately Runed Shield",
-     "source": "Ras Frostwhisper"
-    },
-    {
-     "name": "Avalanchion's Stony Hide",
-     "source": "Avalanchion"
     }
    ]
   },
@@ -285,16 +285,16 @@
    "slot": "Ranged",
    "items": [
     {
-     "name": "Satyr's Bow",
-     "source": "Zevrim Thornhoof"
+     "name": "Crystalstring Hornbow",
+     "source": "Chillhowl in The Barrow Deeps"
     },
     {
-     "name": "Deep Jungle Rifle",
-     "source": "Thunderhoof"
+     "name": "Wraithfang Knives",
+     "source": "Vaelorian in Hyjal Summit"
     },
     {
-     "name": "Bloodseeker",
-     "source": "Reward from the quest Hero of the Stormpike"
+     "name": "Dragonslayer's Javelin",
+     "source": "Onyxia in Onyxia's Lair"
     }
    ]
   }

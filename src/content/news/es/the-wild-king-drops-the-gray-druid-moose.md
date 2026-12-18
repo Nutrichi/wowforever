@@ -41,10 +41,10 @@ En el vídeo:
 | Probabilidad | muy rara |
 | Nivel | 60 |
 | Equitación | Journeyman Riding, conocida como equitación épica |
-| Se liga | al usarlo |
+| Se liga | al recogerlo |
 | Para toda la cuenta | sí |
 
-La montura se liga al usarla, no al recogerla. Quien la gane puede dársela a otra persona de la hermandad, mientras nadie la haya aprendido.
+La montura se liga al recogerla. Los primeros días solo se ligaba al usarla y se podía comerciar, pero Blizzard lo cambió en silencio, mira [nuestra noticia](/es/news/the-gray-druid-moose-now-binds-on-pickup/).
 
 ## Los otros tres moose
 

@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18471,
+      "id": 18466,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -37053,6 +37053,294 @@
       "id": 1220623,
       "icon": "inv_enchant_formulasuperior_01",
       "quality": null
+    },
+    "Grovekeeper Headdress": {
+      "kind": "item",
+      "id": 280986,
+      "icon": "inv_helm_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Roostkeeper's Visage": {
+      "kind": "item",
+      "id": 278273,
+      "icon": "inv_helmet_17",
+      "quality": 4
+    },
+    "Grovekeeper Spaulders": {
+      "kind": "item",
+      "id": 280987,
+      "icon": "inv_shoulder_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Armor": {
+      "kind": "item",
+      "id": 280988,
+      "icon": "inv_robe_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Dreambound Husk": {
+      "kind": "item",
+      "id": 278429,
+      "icon": "inv_chest_leather_06",
+      "quality": 4
+    },
+    "Astral Bindings": {
+      "kind": "item",
+      "id": 278300,
+      "icon": "inv_bracer_08",
+      "quality": 4
+    },
+    "Bands of the Abyss": {
+      "kind": "item",
+      "id": 278435,
+      "icon": "inv_bracer_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier Legionnaire's Dragonhide Bracers": {
+      "kind": "item",
+      "id": 272518,
+      "icon": "inv_bracer_03",
+      "quality": 4
+    },
+    "Grovekeeper Gauntlets": {
+      "kind": "item",
+      "id": 280991,
+      "icon": "inv_glove_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Gloves of Bitter Service": {
+      "kind": "item",
+      "id": 278464,
+      "icon": "inv_gauntlets_21",
+      "quality": 4
+    },
+    "Lover's Guile": {
+      "kind": "item",
+      "id": 278965,
+      "icon": "inv_belt_25",
+      "quality": 4
+    },
+    "Cord of Ancient Burden": {
+      "kind": "item",
+      "id": 278497,
+      "icon": "inv_belt_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Leggings": {
+      "kind": "item",
+      "id": 280989,
+      "icon": "inv_pant_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Greatbear Legguards": {
+      "kind": "item",
+      "id": 278958,
+      "icon": "inv_pants_14",
+      "quality": 4
+    },
+    "Ashleaf Treads": {
+      "kind": "item",
+      "id": 278409,
+      "icon": "inv_boots_07",
+      "quality": 4
+    },
+    "Grovekeeper Treads": {
+      "kind": "item",
+      "id": 280990,
+      "icon": "inv_boot_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Ring of Root and Star": {
+      "kind": "item",
+      "id": 278506,
+      "icon": "inv_misc_root_02",
+      "quality": 4
+    },
+    "Nordrassil's Ward": {
+      "kind": "item",
+      "id": 279518,
+      "icon": "inv_jewelry_ring_64",
+      "quality": 4
+    },
+    "Idol of the Ursine Twins": {
+      "kind": "item",
+      "id": 279251,
+      "icon": "inv_misc_idol_04",
+      "quality": 4
+    },
+    "Seed of Eternity": {
+      "kind": "item",
+      "id": 278208,
+      "icon": "spell_lifegivingseed",
+      "quality": 4
+    },
+    "Mask of Festering Madness": {
+      "kind": "item",
+      "id": 278237,
+      "icon": "inv_misc_bandana_01",
+      "quality": 4
+    },
+    "Grimstitch Mask": {
+      "kind": "item",
+      "id": 280877,
+      "icon": "inv_helm_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Grimstitch Spaulders": {
+      "kind": "item",
+      "id": 280876,
+      "icon": "inv_shoulder_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Phantom Commander Cloak": {
+      "kind": "item",
+      "id": 278259,
+      "icon": "inv_cape_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Scarletfang Vest": {
+      "kind": "item",
+      "id": 278935,
+      "icon": "inv_chest_fur",
+      "quality": 4
+    },
+    "Grimstitch Gloves": {
+      "kind": "item",
+      "id": 280875,
+      "icon": "inv_glove_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Dusksong Dungarees": {
+      "kind": "item",
+      "id": 278294,
+      "icon": "inv_pants_08",
+      "quality": 4
+    },
+    "Grimstitch Pants": {
+      "kind": "item",
+      "id": 280872,
+      "icon": "inv_pant_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Sentinel's Leather Pants": {
+      "kind": "item",
+      "id": 22749,
+      "icon": "inv_pants_leather_12",
+      "quality": 4
+    },
+    "Grimstitch Boots": {
+      "kind": "item",
+      "id": 280878,
+      "icon": "inv_boot_leather_raidroguehyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovewalker Treads": {
+      "kind": "item",
+      "id": 278211,
+      "icon": "inv_boots_05",
+      "quality": 4
+    },
+    "Seed of Unreason": {
+      "kind": "item",
+      "id": 278271,
+      "icon": "inv_jewelry_necklace_01",
+      "quality": 4
+    },
+    "The Uncertain Circle": {
+      "kind": "item",
+      "id": 278945,
+      "icon": "inv_jewelry_ring_21",
+      "quality": 4
+    },
+    "Rumination": {
+      "kind": "item",
+      "id": 278218,
+      "icon": "inv_sword_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Stormwraith's Talon": {
+      "kind": "item",
+      "id": 278220,
+      "icon": "inv_hand_1h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Eskhandar's Left Claw": {
+      "kind": "item",
+      "id": 18202,
+      "icon": "inv_misc_monsterclaw_04",
+      "quality": 4
+    },
+    "Wraithfang Knives": {
+      "kind": "item",
+      "id": 278260,
+      "icon": "inv_throwingknife_04",
+      "quality": 4
+    },
+    "Defiler's Leather Shoulders": {
+      "kind": "item",
+      "id": 20194,
+      "icon": "inv_shoulder_24",
+      "quality": 4
+    },
+    "Premier High Warlord's Blade": {
+      "kind": "item",
+      "id": 272452,
+      "icon": "inv_sword_11",
+      "quality": 4
+    },
+    "Premier High Warlord's Razor": {
+      "kind": "item",
+      "id": 272596,
+      "icon": "inv_weapon_shortblade_13",
+      "quality": 4
+    },
+    "Dynastic Breastplate": {
+      "kind": "item",
+      "id": 279486,
+      "icon": "inv_chest_plate13",
+      "quality": 4
+    },
+    "Right Tusk of Umbrinoth": {
+      "kind": "item",
+      "id": 280573,
+      "icon": "inv_misc_horn_03",
+      "quality": 4
+    },
+    "Amalgamation Splitter": {
+      "kind": "item",
+      "id": 280207,
+      "icon": "spell_fire_enchantweapon",
+      "quality": 4
+    },
+    "Bulwark of Lost Seasons": {
+      "kind": "item",
+      "id": 278216,
+      "icon": "inv_shield_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Aegis": {
+      "kind": "item",
+      "id": 272838,
+      "icon": "inv_shield_05",
+      "quality": 4
+    },
+    "Dragonslayer's Javelin": {
+      "kind": "item",
+      "id": 228165,
+      "icon": "inv_spear_07",
+      "quality": 4
+    },
+    "Halberd of Regret": {
+      "kind": "item",
+      "id": 278228,
+      "icon": "inv_polearm_2h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Flame Wrath": {
+      "kind": "item",
+      "id": 11809,
+      "icon": "inv_spear_01",
+      "quality": 3
     }
   }
 }

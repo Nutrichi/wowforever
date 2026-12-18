@@ -41,10 +41,10 @@ Im Video:
 | Chance | sehr selten |
 | Stufe | 60 |
 | Reiten | Journeyman Riding, bekannt als episches Reiten |
-| Gebunden | beim Benutzen |
+| Gebunden | beim Aufheben |
 | Accountweit | ja |
 
-Das Reittier wird beim Benutzen gebunden, nicht beim Aufheben. Wer es gewinnt, kann es also noch an jemand anderen in der Gilde geben, solange es niemand gelernt hat.
+Das Reittier wird beim Aufheben gebunden. In den ersten Tagen band es erst beim Benutzen und ließ sich handeln, aber Blizzard hat das still geändert, siehe [unseren Beitrag](/de/news/the-gray-druid-moose-now-binds-on-pickup/).
 
 ## Die anderen drei Moose
 

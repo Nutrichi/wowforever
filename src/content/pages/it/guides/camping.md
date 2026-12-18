@@ -3,17 +3,19 @@ title: "Il camping in WoW Forever: fuochi da campo, oggetti e buff"
 metaTitle: "Camping in WoW Forever: fuochi da campo, oggetti da campo e buff"
 description: "Come funziona il camping in WoW Forever: i tre fuochi da campo, il buff di ogni professione, quanto costa ogni oggetto da campo, le postazioni dei livelli 2 e 3 e dove cadono i blueprint."
 short: "Camping"
-updated: 2026-11-30
+updated: 2026-12-18
 lang: it
 video: kYvgaUnDl7A
 faq:
   - q: "Serve una professione per ricevere un buff da campo?"
     a: "No. Chi resta seduto un minuto in un accampamento riceve i buff degli oggetti piazzati lì, qualunque professione abbia."
   - q: "I buff da campo si sommano ai buff di classe?"
-    a: "No. Ogni buff da campo è una versione un po’ più debole di un buff di classe, come Arcane Intellect o Power Word: Fortitude, e non si somma con esso."
+    a: "No. Ogni buff da campo è una versione un po’ più debole di un buff di classe, come Arcane Intellect o Power Word: Fortitude, e non si somma con esso. Dal 18 dicembre il buff di classe non lo toglie più: il buff da campo scende a 0 e torna a funzionare quando il buff di classe finisce."
   - q: "Quanti oggetti ci stanno in un accampamento?"
     a: "3 intorno a un Basic Campfire, 5 intorno a un Journeyman Campfire e 10 intorno a un Expert Campfire. Ogni personaggio piazza un oggetto, quindi un accampamento completo richiede più giocatori."
 sources:
+  - name: "Blizzard, correzione dei buff da campo del 18 dicembre"
+    url: "https://us.forums.blizzard.com/en/wow/t/2454732/8"
   - name: "Warcraft Tavern, camping"
     url: "https://www.warcrafttavern.com/forever/guides/camping/"
   - name: "Warcraft Tavern, oggetti da campo"
@@ -67,7 +69,7 @@ Il blueprint Journeyman cade in The Deadmines e Wailing Caverns, il blueprint Ex
 
 Vicino a un fuoco ricevi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1283391"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campfirenearby.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Campfire Nearby</a>. Scrivi /sit e, dopo un minuto, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1289723"><img class="wf-wh__icon" src="/wh/spell_fire_fire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Welcoming Campfire</a> diventa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229741"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campbenefits.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Benefits</a>, un solo buff con ogni effetto dell’accampamento. Passaci sopra col mouse per vedere quali hai. Rimetterti seduto aggiunge gli effetti degli oggetti piazzati dopo.
 
-Ogni buff da campo è una copia più debole di un buff di classe e non si somma con esso. La Camp Tent è l’unica con una ricarica propria: dopo di essa hai <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> per un’ora.
+Ogni buff da campo è una copia più debole di un buff di classe e non si somma con esso. Da una correzione del 18 dicembre il buff di classe non toglie più quello da campo. Questo resta su di te con un valore di 0 e torna a funzionare appena il buff di classe finisce o viene annullato, anche con un grado più debole, vedi [il nostro articolo](/it/news/camp-buffs-now-wait-under-a-class-buff/). La Camp Tent è l’unica con una ricarica propria: dopo di essa hai <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> per un’ora.
 
 ![Tre giocatori riposano accanto a un fuoco da campo con una cassetta di pronto soccorso nella polvere rossa di Durotar, un’immagine dalla beta di World of Warcraft: Forever](../../../../assets/posts/2026-09-29-wow-forever-camp-in-durotar.jpg)
 

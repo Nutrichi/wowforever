@@ -5,7 +5,7 @@
  "spec": "feral",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -184,11 +184,11 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
     },
     {
      "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels or Kelm Hargunth (The Barrens), Warsong Outriders (Honored) (Honored)"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -205,7 +205,7 @@
     },
     {
      "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels or Kelm Hargunth (The Barrens), Warsong Outriders (Honored) (Honored)"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -252,7 +252,7 @@
    "items": [
     {
      "name": "The Unstoppable Force",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
     },
     {
      "name": "Legionite Glaive",
@@ -458,11 +458,11 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
     },
     {
      "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels or Kelm Hargunth (The Barrens), Warsong Outriders (Honored) (Honored)"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -479,7 +479,7 @@
     },
     {
      "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels or Kelm Hargunth (The Barrens), Warsong Outriders (Honored) (Honored)"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -526,7 +526,7 @@
    "items": [
     {
      "name": "The Unstoppable Force",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
     },
     {
      "name": "Legionite Glaive",

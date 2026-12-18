@@ -3,17 +3,19 @@ title: "Camping in WoW Forever: Lagerfeuer, Lagerobjekte und Buffs"
 metaTitle: "WoW Forever Camping-Guide: Lagerfeuer, jedes Lagerobjekt und sein Buff"
 description: "So funktioniert Camping in WoW Forever: die drei Lagerfeuer, der Buff jedes Berufs, was jedes Lagerobjekt kostet, die Werkbänke von Stufe 2 und 3 und wo die Blueprints droppen."
 short: "Camping"
-updated: 2026-11-30
+updated: 2026-12-18
 lang: de
 video: kYvgaUnDl7A
 faq:
   - q: "Brauche ich einen Beruf für einen Lagerbuff?"
     a: "Nein. Wer eine Minute an einem Lagerplatz sitzt, bekommt die Buffs der dort aufgestellten Objekte, ganz gleich, welche Berufe er hat."
   - q: "Stapeln Lagerbuffs mit Klassenbuffs?"
-    a: "Nein. Jeder Lagerbuff ist eine etwas schwächere Version eines Klassenbuffs wie Arcane Intellect oder Power Word: Fortitude und stapelt nicht mit ihm."
+    a: "Nein. Jeder Lagerbuff ist eine etwas schwächere Version eines Klassenbuffs wie Arcane Intellect oder Power Word: Fortitude und stapelt nicht mit ihm. Seit dem 18. Dezember entfernt der Klassenbuff ihn nicht mehr: Der Lagerbuff fällt auf 0 und wirkt wieder, wenn der Klassenbuff endet."
   - q: "Wie viele Objekte passen in ein Lager?"
     a: "3 um ein Basic Campfire, 5 um ein Journeyman Campfire und 10 um ein Expert Campfire. Jeder Charakter stellt ein Objekt auf, ein volles Lager braucht also mehrere Spieler."
 sources:
+  - name: "Blizzard, Hotfix Lagerbuffs 18. Dezember"
+    url: "https://us.forums.blizzard.com/en/wow/t/2454732/8"
   - name: "Warcraft Tavern, Camping"
     url: "https://www.warcrafttavern.com/forever/guides/camping/"
   - name: "Warcraft Tavern, Lagerobjekte"
@@ -67,7 +69,7 @@ Der Journeyman-Blueprint droppt in The Deadmines und Wailing Caverns, der Expert
 
 An einem Feuer bekommst du <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1283391"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campfirenearby.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Campfire Nearby</a>. Tipp /sit, und nach einer Minute wird aus <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1289723"><img class="wf-wh__icon" src="/wh/spell_fire_fire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Welcoming Campfire</a> <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229741"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campbenefits.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Benefits</a>, ein Buff, der jeden Effekt des Lagers enthält. Fahr mit der Maus darüber, um zu sehen, welche du hast. Erneut hinsetzen fügt die Effekte später aufgestellter Objekte hinzu.
 
-Jeder Lagerbuff ist eine schwächere Kopie eines Klassenbuffs und stapelt nicht mit ihm. Das Camp Tent ist das einzige mit eigener Abklingzeit: danach hast du eine Stunde <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a>.
+Jeder Lagerbuff ist eine schwächere Kopie eines Klassenbuffs und stapelt nicht mit ihm. Seit einem Hotfix vom 18. Dezember entfernt der Klassenbuff den Lagerbuff nicht mehr. Der Lagerbuff bleibt mit einem Wert von 0 auf dir und wirkt wieder, sobald der Klassenbuff endet oder abgebrochen wird, auch bei einem schwächeren Rang, siehe [unseren Beitrag](/de/news/camp-buffs-now-wait-under-a-class-buff/). Das Camp Tent ist das einzige mit eigener Abklingzeit: danach hast du eine Stunde <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a>.
 
 ![Drei Spieler rasten an einem Lagerfeuer mit einer Verbandskiste im roten Staub von Durotar, ein Screenshot aus der Beta von World of Warcraft: Forever](../../../../assets/posts/2026-09-29-wow-forever-camp-in-durotar.jpg)
 

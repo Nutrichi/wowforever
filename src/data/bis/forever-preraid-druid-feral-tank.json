@@ -22,7 +22,7 @@
     },
     {
      "name": "Mask of the Unforgiven",
-     "source": "The Unforgiven"
+     "source": "The Unforgiven in Stratholme"
     }
    ]
   },
@@ -52,7 +52,7 @@
     },
     {
      "name": "Truestrike Shoulders",
-     "source": "Pyroguard Emberseer"
+     "source": "Pyroguard Emberseer in Blackrock Spire"
     }
    ]
   },
@@ -100,7 +100,7 @@
    "items": [
     {
      "name": "Slaghide Gauntlets",
-     "source": "Urok Doomhowl"
+     "source": "Urok Doomhowl in Blackrock Spire"
     },
     {
      "name": "Warden's Leather Gauntlets",
@@ -125,7 +125,7 @@
     },
     {
      "name": "Cloudrunner Girdle",
-     "source": "Quartermaster Zigris"
+     "source": "Quartermaster Zigris in Blackrock Spire"
     }
    ]
   },
@@ -172,7 +172,7 @@
     },
     {
      "name": "Naglering",
-     "source": "Golem Lord Argelmach"
+     "source": "Golem Lord Argelmach in Blackrock Depths"
     }
    ]
   },
@@ -189,7 +189,7 @@
     },
     {
      "name": "Naglering",
-     "source": "Golem Lord Argelmach"
+     "source": "Golem Lord Argelmach in Blackrock Depths"
     }
    ]
   },
@@ -232,7 +232,7 @@
    "items": [
     {
      "name": "Idol of Brutality",
-     "source": "Magistrate Barthilas"
+     "source": "Magistrate Barthilas in Stratholme"
     }
    ]
   }
@@ -251,7 +251,7 @@
     },
     {
      "name": "Mask of the Unforgiven",
-     "source": "The Unforgiven"
+     "source": "The Unforgiven in Stratholme"
     }
    ]
   },
@@ -281,7 +281,7 @@
     },
     {
      "name": "Truestrike Shoulders",
-     "source": "Pyroguard Emberseer"
+     "source": "Pyroguard Emberseer in Blackrock Spire"
     }
    ]
   },
@@ -329,7 +329,7 @@
    "items": [
     {
      "name": "Slaghide Gauntlets",
-     "source": "Urok Doomhowl"
+     "source": "Urok Doomhowl in Blackrock Spire"
     },
     {
      "name": "Warden's Leather Gauntlets",
@@ -354,7 +354,7 @@
     },
     {
      "name": "Cloudrunner Girdle",
-     "source": "Quartermaster Zigris"
+     "source": "Quartermaster Zigris in Blackrock Spire"
     }
    ]
   },
@@ -401,7 +401,7 @@
     },
     {
      "name": "Naglering",
-     "source": "Golem Lord Argelmach"
+     "source": "Golem Lord Argelmach in Blackrock Depths"
     }
    ]
   },
@@ -418,7 +418,7 @@
     },
     {
      "name": "Naglering",
-     "source": "Golem Lord Argelmach"
+     "source": "Golem Lord Argelmach in Blackrock Depths"
     }
    ]
   },
@@ -461,7 +461,7 @@
    "items": [
     {
      "name": "Idol of Brutality",
-     "source": "Magistrate Barthilas"
+     "source": "Magistrate Barthilas in Stratholme"
     }
    ]
   }

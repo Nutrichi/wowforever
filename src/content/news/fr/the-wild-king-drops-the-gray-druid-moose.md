@@ -41,10 +41,10 @@ Dans la vidéo :
 | Chance | très rare |
 | Niveau | 60 |
 | Monte | Journeyman Riding, la monte épique |
-| Lié | quand utilisé |
+| Lié | quand ramassé |
 | Pour tout le compte | oui |
 
-La monture se lie quand on l'utilise, pas quand on la ramasse. Celui qui la gagne peut donc encore la donner à quelqu'un d'autre de la guilde, tant que personne ne l'a apprise.
+La monture se lie quand on la ramasse. Les premiers jours, elle ne se liait qu'à l'utilisation et pouvait s'échanger, mais Blizzard l'a discrètement changé, voir [notre article](/fr/news/the-gray-druid-moose-now-binds-on-pickup/).
 
 ## Les trois autres moose
 

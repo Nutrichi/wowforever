@@ -41,10 +41,10 @@ Nel video:
 | Probabilità | molto rara |
 | Livello | 60 |
 | Cavalcare | Journeyman Riding, nota come cavalcatura epica |
-| Vincolato | all'uso |
+| Vincolato | alla raccolta |
 | Per tutto l'account | sì |
 
-La cavalcatura si vincola all'uso, non quando la raccogli. Chi la vince può quindi ancora darla a qualcun altro della gilda, finché nessuno l'ha imparata.
+La cavalcatura si vincola quando la raccogli. Nei primi giorni si vincolava solo all'uso e si poteva scambiare, ma Blizzard l'ha cambiato in silenzio, vedi [il nostro articolo](/it/news/the-gray-druid-moose-now-binds-on-pickup/).
 
 ## Gli altri tre moose
 

@@ -3,17 +3,19 @@ title: "Camping in WoW Forever: kampvuren, kampobjecten en buffs"
 metaTitle: "WoW Forever camping-gids: kampvuren, elk kampobject en zijn buff"
 description: "Hoe camping werkt in WoW Forever: de drie kampvuren, de buff van elk beroep, wat elk kampobject kost, de werkplaatsen van tier 2 en 3 en waar de blueprints vallen."
 short: "Camping"
-updated: 2026-11-30
+updated: 2026-12-18
 lang: nl
 video: kYvgaUnDl7A
 faq:
   - q: "Heb ik een beroep nodig voor een kampbuff?"
     a: "Nee. Wie een minuut bij een kampplaats zit, krijgt de buffs van de objecten die er staan, welke beroepen hij ook heeft."
   - q: "Stapelen kampbuffs met class-buffs?"
-    a: "Nee. Elke kampbuff is een iets zwakkere versie van een class-buff, zoals Arcane Intellect of Power Word: Fortitude, en stapelt er niet mee."
+    a: "Nee. Elke kampbuff is een iets zwakkere versie van een class-buff, zoals Arcane Intellect of Power Word: Fortitude, en stapelt er niet mee. Sinds 18 december haalt de class-buff hem niet meer weg: de kampbuff zakt naar 0 en werkt weer als de class-buff afloopt."
   - q: "Hoeveel objecten passen in een kamp?"
     a: "3 rond een Basic Campfire, 5 rond een Journeyman Campfire en 10 rond een Expert Campfire. Elk personage zet een object neer, dus voor een vol kamp heb je meerdere spelers nodig."
 sources:
+  - name: "Blizzard, hotfix kampbuffs 18 december"
+    url: "https://us.forums.blizzard.com/en/wow/t/2454732/8"
   - name: "Warcraft Tavern, camping"
     url: "https://www.warcrafttavern.com/forever/guides/camping/"
   - name: "Warcraft Tavern, kampobjecten"
@@ -67,7 +69,7 @@ De Journeyman-blueprint valt in The Deadmines en Wailing Caverns, de Expert-blue
 
 Bij een vuur krijg je <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1283391"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campfirenearby.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Campfire Nearby</a>. Typ /sit, en na een minuut wordt <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1289723"><img class="wf-wh__icon" src="/wh/spell_fire_fire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Welcoming Campfire</a> tot <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229741"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campbenefits.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Benefits</a>, een buff die elk effect van het kamp bevat. Ga er met de muis over om te zien welke je hebt. Opnieuw gaan zitten voegt de effecten toe van objecten die later zijn neergezet.
 
-Elke kampbuff is een zwakkere kopie van een class-buff en stapelt er niet mee. De Camp Tent is de enige met een eigen cooldown: daarna krijg je een uur <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a>.
+Elke kampbuff is een zwakkere kopie van een class-buff en stapelt er niet mee. Sinds een hotfix van 18 december haalt de class-buff de kampbuff niet meer weg. De kampbuff blijft op je staan met een waarde van 0 en werkt weer zodra de class-buff afloopt of weggeklikt wordt, ook als de class-buff een zwakkere rank is, zie [onze post](/nl/news/camp-buffs-now-wait-under-a-class-buff/). De Camp Tent is de enige met een eigen cooldown: daarna krijg je een uur <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a>.
 
 ![Drie spelers rusten bij een kampvuur met een verbanddoos in het rode stof van Durotar, een schermafdruk uit de beta van World of Warcraft: Forever](../../../../assets/posts/2026-09-29-wow-forever-camp-in-durotar.jpg)
 

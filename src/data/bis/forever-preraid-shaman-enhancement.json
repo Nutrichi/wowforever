@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "Nacreous Shell Necklace",
-     "source": "Cannon Master Willey"
+     "source": "Cannon Master Willey in Stratholme"
     },
     {
      "name": "Beads of Ogre Might",
@@ -56,7 +56,7 @@
     },
     {
      "name": "Death's Clutch",
-     "source": "Ras Frostwhisper"
+     "source": "Ras Frostwhisper in Scholomance"
     }
    ]
   },
@@ -73,7 +73,7 @@
     },
     {
      "name": "Cape of the Black Baron",
-     "source": "Baron Rivendare"
+     "source": "Baron Rivendare in Stratholme"
     }
    ]
   },
@@ -171,7 +171,7 @@
     },
     {
      "name": "Greaves of Withering Despair",
-     "source": "High Interrogator Gerstahn"
+     "source": "High Interrogator Gerstahn in Blackrock Depths"
     }
    ]
   },
@@ -210,7 +210,7 @@
     },
     {
      "name": "Hand of Justice",
-     "source": "Emperor Dagran Thaurissan"
+     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
     }
    ]
   },
@@ -219,11 +219,11 @@
    "items": [
     {
      "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak"
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Hand of Justice",
-     "source": "Emperor Dagran Thaurissan"
+     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
     }
    ]
   },
@@ -240,7 +240,7 @@
     },
     {
      "name": "Flameslash Crescent",
-     "source": "Impaan the Imprisoner"
+     "source": "Impaan the Imprisoner in Blackmaw Hold"
     }
    ]
   },

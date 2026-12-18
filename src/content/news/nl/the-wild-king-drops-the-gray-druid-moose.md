@@ -41,10 +41,10 @@ In de video:
 | Kans | heel zeldzaam |
 | Level | 60 |
 | Rijden | Journeyman Riding, bekend als epic riding |
-| Gebonden | bij gebruik |
+| Gebonden | bij oprapen |
 | Voor je hele account | ja |
 
-De mount wordt gebonden bij gebruik, niet bij het oprapen. Wie hem wint, kan hem dus nog aan iemand anders in de guild geven, zolang niemand hem geleerd heeft.
+De mount wordt gebonden bij het oprapen. De eerste dagen werd hij pas gebonden bij gebruik en kon hij verhandeld worden, maar Blizzard paste dat stil aan, zie [onze post](/nl/news/the-gray-druid-moose-now-binds-on-pickup/).
 
 ## De andere drie moose
 

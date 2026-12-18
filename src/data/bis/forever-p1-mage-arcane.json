@@ -5,7 +5,7 @@
  "spec": "arcane",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -52,7 +52,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth in The Barrow Deeps"
     },
     {
      "name": "Dreamless Sky Epaulets",
@@ -68,12 +68,12 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Spritecaster Cape",
-     "source": "Houndmaster Grebmar in Blackrock Depths"
+     "name": "Astral Veil",
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
-     "name": "Shroud of the Exile",
-     "source": "Reward from the quest In Dreams"
+     "name": "Spritecaster Cape",
+     "source": "Houndmaster Grebmar in Blackrock Depths"
     }
    ]
   },
@@ -120,7 +120,7 @@
     },
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Gloves of Spell Mastery",
@@ -136,12 +136,12 @@
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Webwoven Sash",
-     "source": "Khalith the Dreadspinner in The Barrow Deeps"
+     "name": "Cincture of Possession",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
     },
     {
-     "name": "Ban'thok Sash",
-     "source": "Ok'thor the Breaker Arena in Blackrock Depths"
+     "name": "Webwoven Sash",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
     }
    ]
   },
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow in The Barrow Deeps"
     },
     {
      "name": "Channeler's Ring",
@@ -221,12 +221,12 @@
      "source": "Anara Chillwind in Hyjal Summit"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
@@ -238,12 +238,12 @@
      "source": "General Drakkisath in Blackrock Spire"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
@@ -257,6 +257,10 @@
     {
      "name": "Astralthorn Dagger",
      "source": "Lady Starsong in Hyjal Summit"
+    },
+    {
+     "name": "Sageblade",
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },
@@ -285,8 +289,12 @@
      "source": "Kathris in Hyjal Summit"
     },
     {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     }
    ]
   },
@@ -352,7 +360,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth in The Barrow Deeps"
     },
     {
      "name": "Dreamless Sky Epaulets",
@@ -368,12 +376,12 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Spritecaster Cape",
-     "source": "Houndmaster Grebmar in Blackrock Depths"
+     "name": "Astral Veil",
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
-     "name": "Shroud of the Exile",
-     "source": "Reward from the quest In Dreams"
+     "name": "Spritecaster Cape",
+     "source": "Houndmaster Grebmar in Blackrock Depths"
     }
    ]
   },
@@ -420,7 +428,7 @@
     },
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Gloves of Spell Mastery",
@@ -436,12 +444,12 @@
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Webwoven Sash",
-     "source": "Khalith the Dreadspinner in The Barrow Deeps"
+     "name": "Cincture of Possession",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
     },
     {
-     "name": "Ban'thok Sash",
-     "source": "Ok'thor the Breaker Arena in Blackrock Depths"
+     "name": "Webwoven Sash",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
     }
    ]
   },
@@ -484,7 +492,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow in The Barrow Deeps"
     },
     {
      "name": "Channeler's Ring",
@@ -521,12 +529,12 @@
      "source": "Anara Chillwind in Hyjal Summit"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
@@ -538,12 +546,12 @@
      "source": "General Drakkisath in Blackrock Spire"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Jewel of the Guard Captain",
-     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
@@ -557,6 +565,10 @@
     {
      "name": "Astralthorn Dagger",
      "source": "Lady Starsong in Hyjal Summit"
+    },
+    {
+     "name": "Sageblade",
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },
@@ -585,8 +597,12 @@
      "source": "Kathris in Hyjal Summit"
     },
     {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     }
    ]
   },

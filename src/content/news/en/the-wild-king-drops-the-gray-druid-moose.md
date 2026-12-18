@@ -40,10 +40,10 @@ In the video:
 | Chance | very rare |
 | Level | 60 |
 | Riding | Journeyman Riding, known as epic riding |
-| Binds | when used |
+| Binds | when picked up |
 | Account-wide | yes |
 
-The mount binds when used, not when picked up. So whoever wins it can still hand it to someone else in the guild, as long as nobody has learned it yet.
+The mount binds when picked up. In the first days it bound only when used and could be traded, but Blizzard quietly changed that, see [our post](/news/the-gray-druid-moose-now-binds-on-pickup/).
 
 ## The other three moose
 

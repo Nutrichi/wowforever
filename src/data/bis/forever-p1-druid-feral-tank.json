@@ -1,0 +1,559 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "druid",
+ "spec": "feral-tank",
+ "role": "Tank",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-18",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "source": "Valdrus Blackthorne in Hyjal Summit"
+    },
+    {
+     "name": "Grovekeeper Headdress",
+     "source": "Corrupted Helm of the Warden from Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Roostkeeper's Visage",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Gorget of Remorse",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Great Bear's Mark",
+     "source": "Elder Minderel in The Barrow Deeps"
+    },
+    {
+     "name": "Locket of Forbidden Love",
+     "source": "Darlissa in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Grovekeeper Spaulders",
+     "source": "Corrupted Pauldrons of the Warden from Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Highlander's Leather Shoulders",
+     "source": "The League of Arathor (Exalted)"
+    },
+    {
+     "name": "Feralheart Pauldrons",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Cloak of the Verdant Conclave",
+     "source": "Mave Whisperwind in Hyjal Summit"
+    },
+    {
+     "name": "Cloak of the Unerring",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Regent's Veil",
+     "source": "Onyxia in Onyxia's Lair"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Grovekeeper Armor",
+     "source": "Corrupted Chestguard of the Warden from The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Vest of the Lightless Sky",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Dreambound Husk",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Astral Bindings",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Bands of the Abyss",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Premier Legionnaire's Dragonhide Bracers",
+     "source": "PvP Rank 8 PvP Rank 8"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Grovekeeper Gauntlets",
+     "source": "Corrupted Gloves of the Warden, drop not found yet"
+    },
+    {
+     "name": "Talons of the Iron Raven",
+     "source": "Sonya Darkhallow in The Barrow Deeps (Unconfirmed)"
+    },
+    {
+     "name": "Gloves of Bitter Service",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Lover's Guile",
+     "source": "Darlissa in The Barrow Deeps"
+    },
+    {
+     "name": "Cord of Ancient Burden",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Dinosaur Hide Belt",
+     "source": "The Shaper's Terrace (Zone Drop BOE)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Grovekeeper Leggings",
+     "source": "Corrupted Leggings of the Warden, drop not found yet"
+    },
+    {
+     "name": "Greatbear Legguards",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    },
+    {
+     "name": "Sentinel's Lizardhide Pants",
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Ashleaf Treads",
+     "source": "Mave Whisperwind in Hyjal Summit"
+    },
+    {
+     "name": "Grovekeeper Treads",
+     "source": "Corrupted Boots of the Warden from Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Feralheart Treads",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Ring of Root and Star",
+     "source": "Baelin Ashleaf (Council of Thorns) Hyjal Summit"
+    },
+    {
+     "name": "Warden's Signet of Vigilance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Ring of Last Light",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Nordrassil's Ward",
+     "source": "Hyjal Summit (Trash Drop)"
+    },
+    {
+     "name": "Warden's Signet of Vigilance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Ring of Last Light",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Seed of Eternity",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Glimmering Mithril Insignia",
+     "source": "Reward from the quest Did You Lose This? in Blacksmithing"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Halberd of Regret",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Unyielding Maul",
+     "source": "Gordok Tribute"
+    },
+    {
+     "name": "Flame Wrath",
+     "source": "Ambassador Flamelash in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Idol",
+   "items": [
+    {
+     "name": "Idol of Brutality",
+     "source": "Magistrate Barthilas in Stratholme"
+    },
+    {
+     "name": "Enraged Idol",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Idol of the Ursine Twins",
+     "source": "Crafted"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "source": "Valdrus Blackthorne in Hyjal Summit"
+    },
+    {
+     "name": "Grovekeeper Headdress",
+     "source": "Corrupted Helm of the Warden from Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Roostkeeper's Visage",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Gorget of Remorse",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Great Bear's Mark",
+     "source": "Elder Minderel in The Barrow Deeps"
+    },
+    {
+     "name": "Locket of Forbidden Love",
+     "source": "Darlissa in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Grovekeeper Spaulders",
+     "source": "Corrupted Pauldrons of the Warden from Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Highlander's Leather Shoulders",
+     "source": "The League of Arathor (Exalted)"
+    },
+    {
+     "name": "Feralheart Pauldrons",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Cloak of the Verdant Conclave",
+     "source": "Mave Whisperwind in Hyjal Summit"
+    },
+    {
+     "name": "Cloak of the Unerring",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Regent's Veil",
+     "source": "Onyxia in Onyxia's Lair"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Grovekeeper Armor",
+     "source": "Corrupted Chestguard of the Warden from The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Vest of the Lightless Sky",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Dreambound Husk",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Astral Bindings",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Bands of the Abyss",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Premier Legionnaire's Dragonhide Bracers",
+     "source": "PvP Rank 8 PvP Rank 8"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Grovekeeper Gauntlets",
+     "source": "Corrupted Gloves of the Warden, drop not found yet"
+    },
+    {
+     "name": "Talons of the Iron Raven",
+     "source": "Sonya Darkhallow in The Barrow Deeps (Unconfirmed)"
+    },
+    {
+     "name": "Gloves of Bitter Service",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Lover's Guile",
+     "source": "Darlissa in The Barrow Deeps"
+    },
+    {
+     "name": "Cord of Ancient Burden",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Dinosaur Hide Belt",
+     "source": "The Shaper's Terrace (Zone Drop BOE)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Grovekeeper Leggings",
+     "source": "Corrupted Leggings of the Warden, drop not found yet"
+    },
+    {
+     "name": "Greatbear Legguards",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    },
+    {
+     "name": "Outrider's Lizardhide Pants",
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Ashleaf Treads",
+     "source": "Mave Whisperwind in Hyjal Summit"
+    },
+    {
+     "name": "Grovekeeper Treads",
+     "source": "Corrupted Boots of the Warden from Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Feralheart Treads",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Ring of Root and Star",
+     "source": "Baelin Ashleaf (Council of Thorns) Hyjal Summit"
+    },
+    {
+     "name": "Warden's Signet of Vigilance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Ring of Last Light",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Nordrassil's Ward",
+     "source": "Hyjal Summit (Trash Drop)"
+    },
+    {
+     "name": "Warden's Signet of Vigilance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Ring of Last Light",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Seed of Eternity",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Glimmering Mithril Insignia",
+     "source": "Reward from the quest Did You Lose This? in Blacksmithing"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Halberd of Regret",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Unyielding Maul",
+     "source": "Gordok Tribute"
+    },
+    {
+     "name": "Flame Wrath",
+     "source": "Ambassador Flamelash in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Idol",
+   "items": [
+    {
+     "name": "Idol of Brutality",
+     "source": "Magistrate Barthilas in Stratholme"
+    },
+    {
+     "name": "Enraged Idol",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Idol of the Ursine Twins",
+     "source": "Crafted"
+    }
+   ]
+  }
+ ]
+}

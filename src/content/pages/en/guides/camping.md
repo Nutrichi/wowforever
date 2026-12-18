@@ -3,17 +3,19 @@ title: "Camping in WoW Forever: campfires, camp objects and buffs"
 metaTitle: "WoW Forever camping guide: campfires, every camp object and its buff"
 description: "How camping works in WoW Forever: the three campfires, the buff of every profession, what each camp object costs, the tier 2 and 3 workstations and where the blueprints drop."
 short: "Camping"
-updated: 2026-11-30
+updated: 2026-12-18
 lang: en
 video: kYvgaUnDl7A
 faq:
   - q: "Do I need a profession to get a camp buff?"
     a: "No. Anyone who sits at a campsite for a minute gets the buffs of the objects placed there, whatever professions they have."
   - q: "Do camp buffs stack with class buffs?"
-    a: "No. Each camp buff is a slightly weaker version of a class buff, such as Arcane Intellect or Power Word: Fortitude, and does not stack with it."
+    a: "No. Each camp buff is a slightly weaker version of a class buff, such as Arcane Intellect or Power Word: Fortitude, and does not stack with it. Since 18 December the class buff no longer removes it: the camp buff drops to 0 and works again when the class buff ends."
   - q: "How many objects fit in one camp?"
     a: "3 around a Basic Campfire, 5 around a Journeyman Campfire and 10 around an Expert Campfire. Each character places one object, so a full camp needs several players."
 sources:
+  - name: "Blizzard, camp buffs hotfix of 18 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/2454732/8"
   - name: "Warcraft Tavern, camping"
     url: "https://www.warcrafttavern.com/forever/guides/camping/"
   - name: "Warcraft Tavern, camp objects"
@@ -67,7 +69,7 @@ The Journeyman blueprint drops in The Deadmines and Wailing Caverns, the Expert 
 
 Near a fire you get <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1283391"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campfirenearby.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Campfire Nearby</a>. Type /sit, and after a minute <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1289723"><img class="wf-wh__icon" src="/wh/spell_fire_fire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Welcoming Campfire</a> turns into <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229741"><img class="wf-wh__icon" src="/wh/inv_camelot_camping_campbenefits.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Camp Benefits</a>, one buff that holds every effect of the camp. Hover over it to see which ones you have. Sitting down again adds the effects of objects placed later.
 
-Each camp buff is a weaker copy of a class buff and does not stack with it. The Camp Tent is the only one with a cooldown of its own: after it you get <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> for an hour.
+Each camp buff is a weaker copy of a class buff and does not stack with it. Since a hotfix of 18 December the class buff no longer removes the camp buff. The camp buff stays on you with a value of 0 and works again once the class buff ends or is cancelled, also when the class buff is a weaker rank, see [our post](/news/camp-buffs-now-wait-under-a-class-buff/). The Camp Tent is the only one with a cooldown of its own: after it you get <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1229451"><img class="wf-wh__icon" src="/wh/xpbonus_icon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boosted Rest</a> for an hour.
 
 ![Three players resting at a campfire with a first aid kit in the red dust of Durotar, a screenshot from the beta of World of Warcraft: Forever](../../../../assets/posts/2026-09-29-wow-forever-camp-in-durotar.jpg)
 

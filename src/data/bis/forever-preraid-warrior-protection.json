@@ -18,7 +18,7 @@
     },
     {
      "name": "Helm of the Executioner",
-     "source": "Baron Rivendare"
+     "source": "Baron Rivendare in Stratholme"
     },
     {
      "name": "Faceguard of Heroism",
@@ -65,7 +65,7 @@
    "items": [
     {
      "name": "Shifting Cloak",
-     "source": "Crafted"
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Stoneskin Gargoyle Cape",
@@ -116,7 +116,7 @@
     },
     {
      "name": "Reiver Claws",
-     "source": "Overlord Wyrmthalak"
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Octofinger Gauntlets",
@@ -133,7 +133,7 @@
     },
     {
      "name": "Brigam Girdle",
-     "source": "General Drakkisath"
+     "source": "General Drakkisath in Blackrock Spire"
     },
     {
      "name": "Waistguard of Heroism",
@@ -171,7 +171,7 @@
     },
     {
      "name": "Ribsteel Footguards",
-     "source": "Urok Doomhowl"
+     "source": "Urok Doomhowl in Blackrock Spire"
     }
    ]
   },
@@ -188,7 +188,7 @@
     },
     {
      "name": "Painweaver Band",
-     "source": "General Drakkisath"
+     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -205,7 +205,7 @@
     },
     {
      "name": "Painweaver Band",
-     "source": "General Drakkisath"
+     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -218,7 +218,7 @@
     },
     {
      "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak"
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Darkmoon Card: Maelstrom",
@@ -235,7 +235,7 @@
     },
     {
      "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak"
+     "source": "Overlord Wyrmthalak in Blackrock Spire"
     },
     {
      "name": "Darkmoon Card: Maelstrom",
@@ -248,11 +248,11 @@
    "items": [
     {
      "name": "Ironfoe",
-     "source": "Emperor Dagran Thaurissan"
+     "source": "Emperor Dagran Thaurissan in Blackrock Depths"
     },
     {
      "name": "Iceblade Hacker",
-     "source": "Ras Frostwhisper"
+     "source": "Ras Frostwhisper in Scholomance"
     },
     {
      "name": "Persuader",
@@ -269,7 +269,7 @@
     },
     {
      "name": "Intricately Runed Shield",
-     "source": "Ras Frostwhisper"
+     "source": "Ras Frostwhisper in Scholomance"
     },
     {
      "name": "Avalanchion's Stony Hide",
