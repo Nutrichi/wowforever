@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de negen bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-18
+updated: 2026-12-19
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Hoe vaak reset de Barrow Deeps?"
     a: "Eén keer per week, zoals elke raid in Forever. In Classic resetten de kleine raids om de drie dagen."
 sources:
+  - name: "Blizzard, hotfixes 18 december"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/29"
   - name: "Wowhead, meer raiddrops uit de Barrow Deeps"
     url: "https://www.wowhead.com/forever/news/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops-384295"
   - name: "Blizzard, hotfixes 16 en 17 december"
@@ -118,6 +120,8 @@ Sinds de reset van 15 december heeft elke vijand die geen baas is 15% minder hea
 Sinds de hotfixes van 16 december heeft elke vijand die geen baas is nog eens 15% minder health en doet hij 10% minder melee-schade, en bijna elke baas verloor veel meer. Ravus en Darlissa hebben 40% minder health en melee-schade, Amethrax, Del'lynar Songwood en Sonya Darkhallow 20% minder health, Chillhowl 14% minder, en de Well of Sorrow gaat 60 seconden later in enrage. Crystal Revenants zijn nu immuun voor crowd control, en Hungering Felhounds kun je niet meer subjugaten of fearen. Umbrinoth bleef gelijk. Alle cijfers staan in [ons bericht](/nl/news/the-wild-king-loses-60-percent-health/). De Alliance-guild POLAR was de [eerste die alle negen bazen versloeg](/nl/news/polar-is-first-to-clear-the-barrow-deeps/), Umbrinoth inbegrepen.
 
 Sinds de hotfixes van 17 december kan wie in de raid sterft als geest praten met een spookachtige <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265729">Fallen Warden</a> bij de ingang in Winterspring. Die teleporteert de geest naar de ingang in Mount Hyjal. Spelers die Conqueror of the Deeps niet kregen na hun kill op Del'lynar Songwood en Sonya Darkhallow, hebben hem nu, maar het Legacy-punt komt pas bij hun volgende volledige clear. De zwakke <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=269027"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Sonya's Darkened Glaive</a> van Sonya Darkhallow start een verborgen questketen die bij Umbrinoth eindigt met <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=276786"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Quel'Shalla, the Perfect Darkness</a>, zie [ons bericht](/nl/news/sonyas-darkened-glaive-hides-a-secret-quest/).
+
+Sinds de hotfixes van 18 december blijven spelers niet meer vastzitten in combat in de Seat of the Raven. De Cache of the Wardens van Sonya Darkhallow zit niet meer op slot als hij verschijnt, en iedereen die meevocht, kan hem looten.
 
 ![Twee furbolgs voor een ronde houten deur in een donkere grot van de Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 

@@ -5,7 +5,7 @@
  "spec": "destruction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     }
    ]
   },
@@ -115,12 +115,12 @@
      "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
-     "name": "Gloves of Spell Mastery",
-     "source": "Crafted with Tailoring"
+     "name": "Grips of Tortured Worlds",
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
-     "name": "Demonheart Gloves",
-     "source": "Raid drop, boss not confirmed yet"
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -136,8 +136,8 @@
      "source": "Khalith the Dreadspinner in The Barrow Deeps"
     },
     {
-     "name": "Cincture of Possession",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "name": "Defiance Waistcord",
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -286,7 +286,7 @@
     },
     {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Key to the Kingdom",
@@ -335,7 +335,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -407,7 +407,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     }
    ]
   },
@@ -419,12 +419,12 @@
      "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
-     "name": "Gloves of Spell Mastery",
-     "source": "Crafted with Tailoring"
+     "name": "Grips of Tortured Worlds",
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
-     "name": "Demonheart Gloves",
-     "source": "Raid drop, boss not confirmed yet"
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -440,8 +440,8 @@
      "source": "Khalith the Dreadspinner in The Barrow Deeps"
     },
     {
-     "name": "Cincture of Possession",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "name": "Defiance Waistcord",
+     "source": "Raid drop, boss not confirmed yet"
     }
    ]
   },
@@ -590,7 +590,7 @@
     },
     {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Key to the Kingdom",

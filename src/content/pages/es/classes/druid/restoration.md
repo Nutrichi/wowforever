@@ -1,14 +1,14 @@
 ---
 title: "Restoration Druid: la guía de sanación para WoW Forever"
 metaTitle: "Restoration Druid en WoW Forever: build, talentos, macros y FAQ"
-description: "El Restoration Druid en WoW Forever: qué cambia para el sanador, puntos fuertes y débiles, la build estándar 13/0/38, la Dual Specialization, macros útiles, marcos de unidad y las preguntas más frecuentes."
+description: "El Restoration Druid en WoW Forever: qué cambia para el sanador, puntos fuertes y débiles, la build estándar 11/0/40, la Dual Specialization, macros útiles, marcos de unidad y las preguntas más frecuentes."
 short: "Restoration Druid"
-updated: 2026-12-16
+updated: 2026-12-19
 lang: es
 manual: true
 faq:
   - q: "¿Cuál es la mejor build de talentos para un Restoration Druid en WoW Forever?"
-    a: "La mayoría de los Restoration Druids juegan 13 puntos en Balance, 0 en Feral Combat y 38 en Restoration, con Improved Regrowth y Wild Growth. Los puntos en Balance sirven sobre todo para Nature's Splendor."
+    a: "La mayoría de los Restoration Druids juegan 11 puntos en Balance, 0 en Feral Combat y 40 en Restoration, con Improved Regrowth, Wild Growth y Tranquil Spirit. Los puntos en Balance sirven sobre todo para Nature's Splendor."
   - q: "¿Swiftmend sigue consumiendo el HoT?"
     a: "No. En WoW Forever, Swiftmend ya no consume el Rejuvenation o el Regrowth que usa. Eso sí, necesita un Rejuvenation o un Regrowth sobre el objetivo, y tiene que ser tu propio HoT: el de otro Druid no cuenta. Wild Growth no cuenta."
   - q: "¿Merece la pena Healing Touch?"
@@ -77,14 +77,14 @@ El Restoration Druid de WoW Forever sigue siendo un sanador que se adelanta al d
 
 Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas y mazmorras, una para subir de nivel y una para PvP. Cada build se abre en nuestra calculadora de talentos.
 
-### Build de banda y mazmorra, 13/0/38
+### Build de banda y mazmorra, 11/0/40
 
-13 puntos en Balance y 38 en Restoration, para mazmorras y bandas. Como Wild Growth saca el doble de tu spell power, esta build profunda de Restoration es la mejor opción para bandas. [Abre la build en la calculadora de talentos](/es/talents/druid/?t=55002001--5553005103113051).
+11 puntos en Balance y 40 en Restoration. Como Wild Growth saca el doble de tu spell power, esta build profunda de Restoration es la mejor opción para bandas. [Abre la build en la calculadora de talentos](/es/talents/druid/?t=05302001--5553005123113051).
 
 | Talent | Puntos |
 |---|---|
-| **Improved Wrath** | 5/5 |
 | **Genesis** | 5/5 |
+| **Moonglow** | 3/3 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
 | **Nature's Focus** | 5/5 |
@@ -93,6 +93,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Reflection** | 3/3 |
 | **Gift of Nature** | 5/5 |
 | **Bloom** | 1/1 |
+| **Tranquil Spirit** | 2/5 |
 | **Improved Rejuvenation** | 3/3 |
 | **Swiftmend** | 1/1 |
 | **Nature's Swiftness** | 1/1 |
@@ -104,7 +105,7 @@ Con 21 puntos en Balance por Improved Wrath, Moonglow e Insect Swarm, esta build
 
 Para mazmorras, una build con Feral Combat te deja pasar a felino u oso cuando la sanación está tranquila, o si cae el tanque (0/32/19). [Ábrela en la calculadora de talentos](/es/talents/druid/?t=-55000032023012125001-05530011031).
 
-Los 13 puntos en Balance llegan a Nature's Splendor, con Genesis para tus HoTs, Nature's Majesty para el crítico e Improved Wrath, que convierte Wrath en un relleno barato que puede activar Omen of Clarity. En Restoration los puntos van a sanación y maná en lugar de a Cat Form. ¿No usas Wrath? Pon entonces tres de esos puntos en otro talento de Balance y dos en Tranquil Spirit, que ayuda si Healing Touch se come gran parte de tu maná. En banda, deja Tranquility de lado por ahora: solo sana a tu grupo, pide ocho segundos de canalización y sana menos que tus otros hechizos. Mueve puntos en vez de añadirlos, y conserva Wild Growth y Living Spirit, el talento anterior.
+Los 11 puntos en Balance llegan a Nature's Splendor, con Genesis para tus HoTs, Nature's Majesty para el crítico y Moonglow para hechizos más baratos. En Restoration los puntos van a sanación y maná en lugar de a Cat Form, y dos a Tranquil Spirit, que ayuda si Healing Touch se come gran parte de tu maná. ¿Quieres un relleno barato entre sanaciones? Coge Improved Wrath 5/5 en lugar de Moonglow y Tranquil Spirit: Wrath cuesta entonces poco y puede activar Omen of Clarity. En banda, deja Tranquility de lado por ahora: solo sana a tu grupo, pide ocho segundos de canalización y sana menos que tus otros hechizos. Mueve puntos en vez de añadirlos, y conserva Wild Growth y Living Spirit, el talento anterior.
 
 ### Build para subir de nivel, 9/32/10
 

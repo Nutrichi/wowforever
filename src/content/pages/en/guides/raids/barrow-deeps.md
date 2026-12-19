@@ -3,7 +3,7 @@ title: "Barrow Deeps guide for WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entrances, bosses, The Watchers, door"
 description: "The Barrow Deeps raid in WoW Forever: the three entrances, the nine bosses, the locked door and the Brooch of the Wardens, reputation with The Watchers and its rings."
 short: "Barrow Deeps"
-updated: 2026-12-18
+updated: 2026-12-19
 lang: en
 faq:
   - q: "How many players is the Barrow Deeps?"
@@ -15,6 +15,8 @@ faq:
   - q: "How often does the Barrow Deeps reset?"
     a: "Once a week, like every raid in Forever. In Classic the small raids reset every three days."
 sources:
+  - name: "Blizzard, hotfixes 18 December"
+    url: "https://us.forums.blizzard.com/en/wow/t/2403040/29"
   - name: "Wowhead, more Barrow Deeps raid drops"
     url: "https://www.wowhead.com/forever/news/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops-384295"
   - name: "Blizzard, hotfixes 16 and 17 December"
@@ -117,6 +119,8 @@ Since the reset of 15 December every non-boss enemy has 15% less health. <a clas
 Since the hotfixes of 16 December every non-boss enemy has another 15% less health and deals 10% less melee damage, and almost every boss lost a lot more. Ravus and Darlissa have 40% less health and melee damage, Amethrax, Del'lynar Songwood and Sonya Darkhallow 20% less health, Chillhowl 14% less, and the Well of Sorrow enrages 60 seconds later. Crystal Revenants are now immune to crowd control, and Hungering Felhounds can no longer be subjugated or feared. Umbrinoth did not change. All numbers are in [our post](/news/the-wild-king-loses-60-percent-health/). The Alliance guild POLAR was the [first to clear all nine bosses](/news/polar-is-first-to-clear-the-barrow-deeps/), Umbrinoth included.
 
 Since the hotfixes of 17 December a player who dies inside the raid can talk to a ghostly <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265729">Fallen Warden</a> near the Winterspring entrance while in ghost form. It teleports the spirit to the Mount Hyjal entrance. Players who did not get Conqueror of the Deeps after killing Del'lynar Songwood and Sonya Darkhallow now have it, but the Legacy point only comes with their next full clear. The weak <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=269027"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Sonya's Darkened Glaive</a> of Sonya Darkhallow starts a hidden quest chain that ends at Umbrinoth with <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=276786"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidbarrowc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Quel'Shalla, the Perfect Darkness</a>, see [our post](/news/sonyas-darkened-glaive-hides-a-secret-quest/).
+
+Since the hotfixes of 18 December players no longer get stuck in combat in the Seat of the Raven. The Cache of the Wardens of Sonya Darkhallow is no longer locked when it appears, and everyone who took part in the fight can loot it.
 
 ![Two furbolgs in front of a round wooden door in a dark cave of the Barrow Deeps](../../../../../assets/posts/2026-10-21-wow-forever-raids-barrow-deeps-furbolg-door.jpg)
 

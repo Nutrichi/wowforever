@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,16 +13,16 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Stalwart Helm",
-     "source": "Crafted with Blacksmithing"
+     "name": "Justice Greathelm",
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
     },
     {
-     "name": "Enriched Thorium Helm",
-     "source": "Crafted"
+     "name": "Helm of the Empty Vessel",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
     },
     {
-     "name": "Soulforge Faceguard",
-     "source": "Tier 0.5 quest chain"
+     "name": "Helm of the Unbreakable",
+     "source": "Elder Minderel in Hyjal Summit"
     }
    ]
   },
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
-     "name": "Stockade Pauldrons",
-     "source": "World drop"
+     "name": "Thundercrest Pauldrons",
+     "source": "Sylvestris Dusksong in Mount Hyjal"
     },
     {
-     "name": "Soulforge Spaulders",
-     "source": "Tier 0.5 quest chain"
+     "name": "Justice Pauldrons",
+     "source": "Kathris in Mount Hyjal"
     },
     {
-     "name": "Soulforge Pauldrons",
-     "source": "Tier 0.5 quest chain"
+     "name": "Pauldrons of Zin-Azshari",
+     "source": "Vaelorian in Mount Hyjal"
     }
    ]
   },
@@ -68,12 +68,12 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Shifting Cloak",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Redoubt Cloak",
      "source": "Mizzle the Crafty (Dire Maul)"
+    },
+    {
+     "name": "Shifting Cloak",
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -132,16 +132,16 @@
    "slot": "Waist",
    "items": [
     {
+     "name": "Warder's Waistguard",
+     "source": "Crafted"
+    },
+    {
      "name": "Vindicator's Belt",
      "source": "Reals vendor in Booty Bay (100 Reals)"
     },
     {
      "name": "Deathbone Girdle",
      "source": "Several bosses in Scholomance"
-    },
-    {
-     "name": "Soulforge Belt",
-     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -183,16 +183,16 @@
    "slot": "Ring 1",
    "items": [
     {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard (Exalted)"
+    },
+    {
      "name": "Drakeclaw Band",
      "source": "Weaver (Sunken Temple)"
     },
     {
-     "name": "Don Mauricio's Band of Domination",
-     "source": "Darkmaster Gandling (Scholomance)"
-    },
-    {
-     "name": "Naglering",
-     "source": "Golem Lord Argelmach (BRD)"
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak (Blackrock Spire)"
     }
    ]
   },
@@ -200,16 +200,16 @@
    "slot": "Ring 2",
    "items": [
     {
+     "name": "Ring of Awareness",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Drakeclaw Band",
+     "source": "Weaver (Sunken Temple)"
+    },
+    {
      "name": "Rune Band of Wizardry",
      "source": "Lord Valthalak (Blackrock Spire)"
-    },
-    {
-     "name": "Don Mauricio's Band of Domination",
-     "source": "Darkmaster Gandling (Scholomance)"
-    },
-    {
-     "name": "Naglering",
-     "source": "Golem Lord Argelmach (BRD)"
     }
    ]
   },

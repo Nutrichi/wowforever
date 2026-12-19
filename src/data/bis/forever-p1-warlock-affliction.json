@@ -5,7 +5,7 @@
  "spec": "affliction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -68,12 +68,12 @@
      "source": "Vaelorian in Hyjal Summit"
     },
     {
-     "name": "Fel Cape",
-     "source": "Crafted"
+     "name": "Drape of the Black March",
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
-     "name": "Sapphiron Drape",
-     "source": "Onyxia in Onyxia's Lair"
+     "name": "Fel Cape",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -218,7 +218,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Pix Xizzix Stranglethorn Vale [money items=226404,125]"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Eye of the Beast",
@@ -339,7 +339,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -376,12 +376,12 @@
      "source": "Vaelorian in Hyjal Summit"
     },
     {
-     "name": "Fel Cape",
-     "source": "Crafted"
+     "name": "Drape of the Black March",
+     "source": "Raid drop, boss not confirmed yet"
     },
     {
-     "name": "Sapphiron Drape",
-     "source": "Onyxia in Onyxia's Lair"
+     "name": "Fel Cape",
+     "source": "Crafted with Tailoring"
     }
    ]
   },
@@ -526,7 +526,7 @@
    "items": [
     {
      "name": "Weakness Analyzer",
-     "source": "Pix Xizzix Stranglethorn Vale [money items=226404,125]"
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
      "name": "Eye of the Beast",

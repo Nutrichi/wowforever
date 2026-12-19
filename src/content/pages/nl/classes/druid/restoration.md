@@ -1,14 +1,14 @@
 ---
 title: "Restoration Druid: de healgids voor WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenten, macro's en FAQ"
-description: "De Restoration Druid in WoW Forever: wat er verandert voor de healer, sterktes en zwaktes, de standaardbuild 13/0/38, Dual Specialization, nuttige macro's, unit frames en de meest gestelde vragen."
+description: "De Restoration Druid in WoW Forever: wat er verandert voor de healer, sterktes en zwaktes, de standaardbuild 11/0/40, Dual Specialization, nuttige macro's, unit frames en de meest gestelde vragen."
 short: "Restoration Druid"
-updated: 2026-12-16
+updated: 2026-12-19
 lang: nl
 manual: true
 faq:
   - q: "Wat is de beste talentbuild voor een Restoration Druid in WoW Forever?"
-    a: "De meeste Restoration Druids spelen 13 punten in Balance, 0 in Feral Combat en 38 in Restoration, met Improved Regrowth en Wild Growth. De punten in Balance dienen vooral voor Nature's Splendor."
+    a: "De meeste Restoration Druids spelen 11 punten in Balance, 0 in Feral Combat en 40 in Restoration, met Improved Regrowth, Wild Growth en Tranquil Spirit. De punten in Balance dienen vooral voor Nature's Splendor."
   - q: "Verbruikt Swiftmend nog de HoT?"
     a: "Nee. In WoW Forever verbruikt Swiftmend de Rejuvenation of Regrowth niet meer. Hij heeft wel een Rejuvenation of Regrowth op het doelwit nodig, en het moet je eigen HoT zijn: die van een andere Druid telt niet. Wild Growth telt niet."
   - q: "Is Healing Touch nog de moeite?"
@@ -77,14 +77,14 @@ De Restoration Druid in WoW Forever blijft een healer die de schade voor is, met
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-### Raid- en dungeonbuild, 13/0/38
+### Raid- en dungeonbuild, 11/0/40
 
-13 punten in Balance en 38 in Restoration, voor dungeons en raids. Omdat Wild Growth twee keer zoveel uit je spell power haalt, is deze diepe Restoration-build de beste keuze voor raids. [Open de build in de talentcalculator](/nl/talents/druid/?t=55002001--5553005103113051).
+11 punten in Balance en 40 in Restoration. Omdat Wild Growth twee keer zoveel uit je spell power haalt, is deze diepe Restoration-build de beste keuze voor raids. [Open de build in de talentcalculator](/nl/talents/druid/?t=05302001--5553005123113051).
 
 | Talent | Punten |
 |---|---|
-| **Improved Wrath** | 5/5 |
 | **Genesis** | 5/5 |
+| **Moonglow** | 3/3 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
 | **Nature's Focus** | 5/5 |
@@ -93,6 +93,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Reflection** | 3/3 |
 | **Gift of Nature** | 5/5 |
 | **Bloom** | 1/1 |
+| **Tranquil Spirit** | 2/5 |
 | **Improved Rejuvenation** | 3/3 |
 | **Swiftmend** | 1/1 |
 | **Nature's Swiftness** | 1/1 |
@@ -104,7 +105,7 @@ Met 21 punten in Balance voor Improved Wrath, Moonglow en Insect Swarm laat deze
 
 Voor dungeons laat een build met Feral Combat je wisselen naar cat of bear als het healen rustig is, of als de tank sneuvelt (0/32/19). [Open hem in de talentcalculator](/nl/talents/druid/?t=-55000032023012125001-05530011031).
 
-De 13 punten in Balance komen tot Nature's Splendor, met Genesis voor je HoTs, Nature's Majesty voor critical strike chance en Improved Wrath, waardoor Wrath een goedkope filler wordt die Omen of Clarity kan activeren. In Restoration gaan de punten naar healing en mana in plaats van naar Cat Form. Heb je Wrath niet nodig? Zet dan drie van die punten elders in Balance en twee in Tranquil Spirit, wat helpt als Healing Touch een groot deel van je mana opeet. Laat Tranquility in raids voorlopig liggen: hij healt alleen je party, vraagt acht seconden channelen en healt minder dan je andere spells. Verschuif punten in plaats van ze erbij te zetten, en hou Wild Growth en Living Spirit, het talent ervoor.
+De 11 punten in Balance komen tot Nature's Splendor, met Genesis voor je HoTs, Nature's Majesty voor critical strike chance en Moonglow voor goedkopere spells. In Restoration gaan de punten naar healing en mana in plaats van naar Cat Form, en twee naar Tranquil Spirit, wat helpt als Healing Touch een groot deel van je mana opeet. Wil je een goedkope filler tussen je heals? Neem dan Improved Wrath 5/5 in plaats van Moonglow en Tranquil Spirit: Wrath kost dan weinig en kan Omen of Clarity activeren. Laat Tranquility in raids voorlopig liggen: hij healt alleen je party, vraagt acht seconden channelen en healt minder dan je andere spells. Verschuif punten in plaats van ze erbij te zetten, en hou Wild Growth en Living Spirit, het talent ervoor.
 
 ### Levelbuild, 9/32/10
 

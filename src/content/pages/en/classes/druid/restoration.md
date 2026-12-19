@@ -1,13 +1,13 @@
 ---
 title: "Restoration Druid: the healing guide for WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talents, macros and FAQ"
-description: "The Restoration Druid in WoW Forever: what changes for the healer, strengths and weaknesses, the standard 13/0/38 build, Dual Specialization, useful macros, unit frames and the most asked questions."
+description: "The Restoration Druid in WoW Forever: what changes for the healer, strengths and weaknesses, the standard 11/0/40 build, Dual Specialization, useful macros, unit frames and the most asked questions."
 short: "Restoration Druid"
-updated: 2026-12-16
+updated: 2026-12-19
 lang: en
 faq:
   - q: "What is the best talent build for a Restoration Druid in WoW Forever?"
-    a: "Most Restoration Druids run 13 points in Balance, 0 in Feral Combat and 38 in Restoration, with Improved Regrowth and Wild Growth. The points in Balance mainly serve Nature's Splendor."
+    a: "Most Restoration Druids run 11 points in Balance, 0 in Feral Combat and 40 in Restoration, with Improved Regrowth, Wild Growth and Tranquil Spirit. The points in Balance mainly serve Nature's Splendor."
   - q: "Does Swiftmend still consume the HoT?"
     a: "No. In WoW Forever Swiftmend no longer consumes the Rejuvenation or Regrowth it uses. It does need a Rejuvenation or Regrowth on the target, and it must be your own HoT: one from another Druid does not count. Wild Growth does not count."
   - q: "Is Healing Touch still worth casting?"
@@ -76,14 +76,14 @@ The Restoration Druid in WoW Forever is still a healer who works ahead of the da
 
 Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
-### Raid and dungeon build, 13/0/38
+### Raid and dungeon build, 11/0/40
 
-13 points in Balance and 38 in Restoration, for dungeons and raids. Since Wild Growth gets twice as much from your spell power, this deep Restoration build is the best choice for raids. [Open the build in the talent calculator](/talents/druid/?t=55002001--5553005103113051).
+11 points in Balance and 40 in Restoration. Since Wild Growth gets twice as much from your spell power, this deep Restoration build is the best choice for raids. [Open the build in the talent calculator](/talents/druid/?t=05302001--5553005123113051).
 
 | Talent | Points |
 |---|---|
-| **Improved Wrath** | 5/5 |
 | **Genesis** | 5/5 |
+| **Moonglow** | 3/3 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
 | **Nature's Focus** | 5/5 |
@@ -92,6 +92,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Reflection** | 3/3 |
 | **Gift of Nature** | 5/5 |
 | **Bloom** | 1/1 |
+| **Tranquil Spirit** | 2/5 |
 | **Improved Rejuvenation** | 3/3 |
 | **Swiftmend** | 1/1 |
 | **Nature's Swiftness** | 1/1 |
@@ -103,7 +104,7 @@ With 21 points in Balance for Improved Wrath, Moonglow and Insect Swarm, this ra
 
 For dungeons, a build with Feral Combat lets you switch to cat or bear when the healing is calm, or when the tank goes down (0/32/19). [Open it in the talent calculator](/talents/druid/?t=-55000032023012125001-05530011031).
 
-The 13 points in Balance reach Nature's Splendor, with Genesis for your HoTs, Nature's Majesty for critical strike chance and Improved Wrath, which makes Wrath a cheap filler that can trigger Omen of Clarity. In Restoration the points go to healing and mana instead of Cat Form. No use for Wrath? Move three of those points elsewhere in Balance and two to Tranquil Spirit, which helps when Healing Touch eats a large part of your mana. In raids, skip Tranquility for now: it only heals your party, needs eight seconds of channeling and heals less than your other spells. Move points around instead of adding them, and keep Wild Growth and Living Spirit, the talent before it.
+The 11 points in Balance reach Nature's Splendor, with Genesis for your HoTs, Nature's Majesty for critical strike chance and Moonglow for cheaper spells. In Restoration the points go to healing and mana instead of Cat Form, and two go to Tranquil Spirit, which helps when Healing Touch eats a large part of your mana. Want a cheap filler between heals? Take Improved Wrath 5/5 instead of Moonglow and Tranquil Spirit: Wrath then costs little and can trigger Omen of Clarity. In raids, skip Tranquility for now: it only heals your party, needs eight seconds of channeling and heals less than your other spells. Move points around instead of adding them, and keep Wild Growth and Living Spirit, the talent before it.
 
 ### Leveling build, 9/32/10
 

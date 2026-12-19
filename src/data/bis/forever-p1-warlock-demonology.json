@@ -5,7 +5,7 @@
  "spec": "demonology",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     }
    ]
   },
@@ -278,7 +278,7 @@
    "items": [
     {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Soulrip Staff",
@@ -331,7 +331,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -403,7 +403,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Valdrus Blackthorne in Hyjal Summit"
     }
    ]
   },
@@ -578,7 +578,7 @@
    "items": [
     {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Soulrip Staff",

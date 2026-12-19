@@ -1,0 +1,627 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "mage",
+ "spec": "frost",
+ "role": "Ranged DPS",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-19",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Manaflare Crown",
+     "source": "Onyxia in Onyxia's Lair Corrupted Helm of the Warden"
+    },
+    {
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Tempestwing Circlet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Shockseed Amulet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "King's Covenant",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Star of Mystaria",
+     "source": "Balnazzar in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Manaflare Mantle",
+     "source": "Kathris in Hyjal Summit Corrupted Pauldrons of the Warden"
+    },
+    {
+     "name": "Deepburn Mantle",
+     "source": "Umbrinoth in The Barrow Deeps"
+    },
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Cloak of Wild Majesty",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Decayer's Drape",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Robe of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Manaflare Robes",
+     "source": "The Wild King in Hyjal Summit Corrupted Chestguard of the Warden"
+    },
+    {
+     "name": "Vest of Unshackled Beasts",
+     "source": "Elder Minderel in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Bracers of the Unmade King",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Warsong Gulch Exalted Reputation"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Manaflare Gloves",
+     "source": "Ravus in The Barrow Deeps Corrupted Gloves of the Warden"
+    },
+    {
+     "name": "Gloves of Distant Self",
+     "source": "Del'lynar Songwood in The Barrow Deeps"
+    },
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Cincture of Possession",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Webwoven Sash",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Manaflare Pants",
+     "source": "Sonya Darkhallow in The Barrow Deeps Corrupted Leggings of the Warden"
+    },
+    {
+     "name": "Moonscribe Trousers",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    },
+    {
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Manaflare Boots",
+     "source": "Tracker Stillwind in Hyjal Summit Corrupted Boots of the Warden"
+    },
+    {
+     "name": "Footpads of Final Judgment",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Signet of Darkhallow",
+     "source": "Sonya Darkhallow in The Barrow Deeps"
+    },
+    {
+     "name": "Dragonslayer's Signet",
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+    },
+    {
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Dragonslayer's Signet",
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+    },
+    {
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Draconic Infused Emblem",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Draconic Infused Emblem",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Dream's Divide",
+     "source": "Trash Mobs in Hyjal Summit"
+    },
+    {
+     "name": "Eventide Blade",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Lady Starsong in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Ancient Cornerstone Grimoire",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Therazane's Touch",
+     "source": "Alterac Valley Exalted"
+    },
+    {
+     "name": "Obsidian Bauble",
+     "source": "Pusillin in Dire Maul East"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Ironbark Staff",
+     "source": "Arathi Basin Reputation Exalted"
+    },
+    {
+     "name": "Headmaster's Charge",
+     "source": "Darkmaster Gandling in Scholomance"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Wand of Forgotten Wails",
+     "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Bonecreeper Stylus",
+     "source": "Darkmaster Gandling in Scholomance"
+    },
+    {
+     "name": "Oblivion's Touch",
+     "source": "Death Knight Darkreaver in Scholomance"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Manaflare Crown",
+     "source": "Onyxia in Onyxia's Lair Corrupted Helm of the Warden"
+    },
+    {
+     "name": "Crown of the Hollow Queen",
+     "source": "Chillhowl in The Barrow Deeps"
+    },
+    {
+     "name": "Tempestwing Circlet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Shockseed Amulet",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "King's Covenant",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Star of Mystaria",
+     "source": "Balnazzar in Stratholme"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Manaflare Mantle",
+     "source": "Kathris in Hyjal Summit Corrupted Pauldrons of the Warden"
+    },
+    {
+     "name": "Deepburn Mantle",
+     "source": "Umbrinoth in The Barrow Deeps"
+    },
+    {
+     "name": "Dreamless Sky Epaulets",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Cloak of Wild Majesty",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Decayer's Drape",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Robe of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Manaflare Robes",
+     "source": "The Wild King in Hyjal Summit Corrupted Chestguard of the Warden"
+    },
+    {
+     "name": "Vest of Unshackled Beasts",
+     "source": "Elder Minderel in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Bracers of the Unmade King",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "Dryad's Wrist Bindings",
+     "source": "Warsong Gulch Exalted Reputation"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Manaflare Gloves",
+     "source": "Ravus in The Barrow Deeps Corrupted Gloves of the Warden"
+    },
+    {
+     "name": "Gloves of Distant Self",
+     "source": "Del'lynar Songwood in The Barrow Deeps"
+    },
+    {
+     "name": "Gloves of Spell Mastery",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of the Archmage",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Cincture of Possession",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Webwoven Sash",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Manaflare Pants",
+     "source": "Sonya Darkhallow in The Barrow Deeps Corrupted Leggings of the Warden"
+    },
+    {
+     "name": "Moonscribe Trousers",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    },
+    {
+     "name": "Dreadspun Legwraps",
+     "source": "Khalith the Dreadspinner in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Manaflare Boots",
+     "source": "Tracker Stillwind in Hyjal Summit Corrupted Boots of the Warden"
+    },
+    {
+     "name": "Footpads of Final Judgment",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Signet of Darkhallow",
+     "source": "Sonya Darkhallow in The Barrow Deeps"
+    },
+    {
+     "name": "Dragonslayer's Signet",
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Dragonslayer's Signet",
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+    },
+    {
+     "name": "Eye of Orgrimmar",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Draconic Infused Emblem",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Draconic Infused Emblem",
+     "source": "General Drakkisath in Blackrock Spire"
+    },
+    {
+     "name": "Jewel of the Guard Captain",
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village or Saving Sharpbeak"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Dream's Divide",
+     "source": "Trash Mobs in Hyjal Summit"
+    },
+    {
+     "name": "Eventide Blade",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Astralthorn Dagger",
+     "source": "Lady Starsong in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Ancient Cornerstone Grimoire",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Therazane's Touch",
+     "source": "Alterac Valley Exalted"
+    },
+    {
+     "name": "Obsidian Bauble",
+     "source": "Pusillin in Dire Maul East"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Key to the Kingdom",
+     "source": "Onyxia in Onyxia's Lair"
+    },
+    {
+     "name": "Ironbark Staff",
+     "source": "Arathi Basin Reputation Exalted"
+    },
+    {
+     "name": "Headmaster's Charge",
+     "source": "Darkmaster Gandling in Scholomance"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Wand of Forgotten Wails",
+     "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Bonecreeper Stylus",
+     "source": "Darkmaster Gandling in Scholomance"
+    },
+    {
+     "name": "Oblivion's Touch",
+     "source": "Death Knight Darkreaver in Scholomance"
+    }
+   ]
+  }
+ ]
+}

@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20220,
+      "id": 20069,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18466,
+      "id": 18467,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -37341,6 +37341,60 @@
       "id": 11809,
       "icon": "inv_spear_01",
       "quality": 3
+    },
+    "Manaflare Pants": {
+      "kind": "item",
+      "id": 280453,
+      "icon": "inv_pant_cloth_raidmagehyjalc60_d_01",
+      "quality": 4
+    },
+    "Drape of the Black March": {
+      "kind": "item",
+      "id": 278917,
+      "icon": "inv_cape_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Grips of Tortured Worlds": {
+      "kind": "item",
+      "id": 278923,
+      "icon": "inv_gauntlets_24",
+      "quality": 4
+    },
+    "Defiance Waistcord": {
+      "kind": "item",
+      "id": 278986,
+      "icon": "inv_belt_29",
+      "quality": 4
+    },
+    "Dragonslayer's Signet": {
+      "kind": "item",
+      "id": 18403,
+      "icon": "inv_jewelry_ring_27",
+      "quality": 4
+    },
+    "Justice Greathelm": {
+      "kind": "item",
+      "id": 280937,
+      "icon": "inv_helm_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Helm of the Empty Vessel": {
+      "kind": "item",
+      "id": 278432,
+      "icon": "inv_helmet_13",
+      "quality": 4
+    },
+    "Justice Pauldrons": {
+      "kind": "item",
+      "id": 280942,
+      "icon": "inv_shoulder_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Pauldrons of Zin-Azshari": {
+      "kind": "item",
+      "id": 278526,
+      "icon": "inv_shoulder_21",
+      "quality": 4
     }
   }
 }
