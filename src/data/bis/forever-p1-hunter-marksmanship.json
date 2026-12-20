@@ -1,0 +1,269 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "hunter",
+ "spec": "marksmanship",
+ "role": "Ranged DPS",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-20",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Black Dragonscale Helm",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Wildstalker's Helm",
+     "source": "Reward from the quest The Eyes of the Spire"
+    },
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "source": "Valdrus Blackthorne (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Locket of Forbidden Love",
+     "source": "Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Seed of Unreason",
+     "source": "Ancient of Decay (Hyjal Summit)"
+    },
+    {
+     "name": "Mark of Fordring",
+     "source": "Reward from the quest In Dreams"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Wildstalker's Spaulders",
+     "source": "Reward from the quest The Weight of the World"
+    },
+    {
+     "name": "Darkspear Epaulets",
+     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted), 17g"
+    },
+    {
+     "name": "Theramore Epaulets",
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), 19g"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Omenfur Pelt",
+     "source": "Elder Tangleclaw (The Barrow Deeps)"
+    },
+    {
+     "name": "Eskhandar's Pelt",
+     "source": "Chillhowl (The Barrow Deeps)"
+    },
+    {
+     "name": "Phantom Commander Cloak",
+     "source": "Vaelorian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Dawn Armor",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Scarletfang Vest",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Cuirass of the Broken Oath",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Kindred Bands",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Nightwarden Bindings",
+     "source": "Cache of the Warden"
+    },
+    {
+     "name": "Destructive Bindings",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Longwatch Handguards",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    },
+    {
+     "name": "Gloves of Stolen Divinity",
+     "source": "Valdrus Blackthorne (Hyjal Summit)"
+    },
+    {
+     "name": "Wildstalker's Gauntlets",
+     "source": "Corrupted Gloves of the Warden, drop not found yet"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Moonsplitter Cord",
+     "source": "Anara Chillwind (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Leggings of Borrowed Flesh",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Outrider's Chain Leggings",
+     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted), 25g"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Wildstalker's Greaves",
+     "source": "Corrupted Boots of the Warden from Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Boots of Emerald Lightning",
+     "source": "Dreambound Cache"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Loop of Lingering Echoes",
+     "source": "Gharalis the Abyssal in Hyjal Summit"
+    },
+    {
+     "name": "Band of Fallen Ambition",
+     "source": "Valdrus Blackthorne (Hyjal Summit)"
+    },
+    {
+     "name": "Gloomrunner's Ring",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard (Alliance) (Alterac Mountains) (Exalted), 68g Frostwolf Clan (Horde) (Alterac Mountains) (Exalted), 68g"
+    },
+    {
+     "name": "Band of Fallen Ambition",
+     "source": "Valdrus Blackthorne (Hyjal Summit)"
+    },
+    {
+     "name": "Gloomrunner's Ring",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Arcanite Dragonling",
+     "source": "Crafted with Engineering"
+    },
+    {
+     "name": "Behemoth Bones",
+     "source": "Blackmaw Behemoth"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+    },
+    {
+     "name": "Arcanite Dragonling",
+     "source": "Crafted with Engineering"
+    },
+    {
+     "name": "Behemoth Bones",
+     "source": "Blackmaw Behemoth"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Blackmaw Chopper",
+     "source": "Elder Tangleclaw (The Barrow Deeps)"
+    },
+    {
+     "name": "Beastslayer's Trident",
+     "source": "Reward from the quest Mapping the Way Forward or The Dark Crystal"
+    },
+    {
+     "name": "Legionite Glaive",
+     "source": "Crafted with Blacksmithing"
+    }
+   ]
+  },
+  {
+   "slot": "Ranged",
+   "items": [
+    {
+     "name": "Buriza-Do Kyanon",
+     "source": "Cache of the Warden"
+    },
+    {
+     "name": "Featherstorm Longbow",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Premier High Warlord's Recurve",
+     "source": "Sergeant Thunderhorn"
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,7 +39,7 @@
     },
     {
      "name": "Great Bear's Mark",
-     "source": "Elder Minderel in Mount Hyjal"
+     "source": "Elder Minderel in Hyjal Summit"
     }
    ]
   },
@@ -73,7 +73,7 @@
     },
     {
      "name": "Regent's Veil",
-     "source": "Onyxia in Onyxia's Lair"
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Bracers of Royal Authority",
-     "source": "Onyxia in Onyxia's Lair"
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
     },
     {
      "name": "Bearclaw Bracers",
@@ -256,7 +256,7 @@
     },
     {
      "name": "Deathbringer",
-     "source": "Onyxia in Onyxia's Lair"
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
     },
     {
      "name": "Amalgamation Splitter",
@@ -294,7 +294,7 @@
     },
     {
      "name": "Dragonslayer's Javelin",
-     "source": "Onyxia in Onyxia's Lair"
+     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
     }
    ]
   }

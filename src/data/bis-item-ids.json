@@ -30978,7 +30978,7 @@
     },
     "Ironbark Staff": {
       "kind": "item",
-      "id": 20069,
+      "id": 20220,
       "icon": "inv_wand_04",
       "quality": 4
     },
@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18467,
+      "id": 18469,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -37394,6 +37394,120 @@
       "kind": "item",
       "id": 278526,
       "icon": "inv_shoulder_21",
+      "quality": 4
+    },
+    "Wildstalker's Helm": {
+      "kind": "item",
+      "id": 280898,
+      "icon": "inv_helm_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Wildstalker's Spaulders": {
+      "kind": "item",
+      "id": 280897,
+      "icon": "inv_shoulder_l_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Cuirass of the Broken Oath": {
+      "kind": "item",
+      "id": 278275,
+      "icon": "inv_chest_chain_05",
+      "quality": 4
+    },
+    "Kindred Bands": {
+      "kind": "item",
+      "id": 278499,
+      "icon": "inv_bracer_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Destructive Bindings": {
+      "kind": "item",
+      "id": 278948,
+      "icon": "inv_bracer_01",
+      "quality": 4
+    },
+    "Longwatch Handguards": {
+      "kind": "item",
+      "id": 278205,
+      "icon": "inv_gauntlets_26",
+      "quality": 4
+    },
+    "Wildstalker's Gauntlets": {
+      "kind": "item",
+      "id": 280893,
+      "icon": "inv_glove_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Leggings of Borrowed Flesh": {
+      "kind": "item",
+      "id": 278436,
+      "icon": "inv_pants_03",
+      "quality": 4
+    },
+    "Outrider's Chain Leggings": {
+      "kind": "item",
+      "id": 22673,
+      "icon": "inv_pants_03",
+      "quality": 4
+    },
+    "Wildstalker's Greaves": {
+      "kind": "item",
+      "id": 280894,
+      "icon": "inv_boot_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Boots of Emerald Lightning": {
+      "kind": "item",
+      "id": 278444,
+      "icon": "inv_boots_chain_03",
+      "quality": 4
+    },
+    "Blackmaw Chopper": {
+      "kind": "item",
+      "id": 278669,
+      "icon": "inv_axe_2h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Buriza-Do Kyanon": {
+      "kind": "item",
+      "id": 278957,
+      "icon": "inv_bow_2h_skybornec60_b_01",
+      "quality": 4
+    },
+    "Featherstorm Longbow": {
+      "kind": "item",
+      "id": 278219,
+      "icon": "inv_bow_1h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier High Warlord's Recurve": {
+      "kind": "item",
+      "id": 272594,
+      "icon": "inv_weapon_bow_08",
+      "quality": 4
+    },
+    "Glacial Blade": {
+      "kind": "item",
+      "id": 19099,
+      "icon": "inv_weapon_shortblade_06",
+      "quality": 3
+    },
+    "Premier High Warlord's Quickblade": {
+      "kind": "item",
+      "id": 272684,
+      "icon": "inv_sword_05",
+      "quality": 4
+    },
+    "Hood of Fractured Halls": {
+      "kind": "item",
+      "id": 278972,
+      "icon": "inv_helmet_24",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Longsword": {
+      "kind": "item",
+      "id": 272693,
+      "icon": "inv_sword_11",
       "quality": 4
     }
   }

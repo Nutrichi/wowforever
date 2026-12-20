@@ -5,7 +5,7 @@
  "spec": "combat",
  "role": "Melee DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -116,7 +116,7 @@
    "items": [
     {
      "name": "Talons of the Iron Raven",
-     "source": "Unknown (The Barrow Deeps)"
+     "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Gloves of Stolen Divinity",
@@ -192,7 +192,7 @@
     },
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan Vendor: 80g (Exalted)"
     }
    ]
   },
@@ -209,7 +209,7 @@
     },
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan Vendor: 80g (Exalted)"
     }
    ]
   },
@@ -407,7 +407,7 @@
    "items": [
     {
      "name": "Talons of the Iron Raven",
-     "source": "Unknown (The Barrow Deeps)"
+     "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Gloves of Stolen Divinity",
@@ -483,7 +483,7 @@
     },
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan Vendor: 80g (Exalted)"
     }
    ]
   },
@@ -500,7 +500,7 @@
     },
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan Vendor: 80g (Exalted)"
     }
    ]
   },

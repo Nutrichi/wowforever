@@ -3,7 +3,7 @@ title: "Zul'Farrak"
 metaTitle: "Guida a Zul'Farrak per WoW Forever: percorso, evento e boss"
 description: "Come fare Zul'Farrak in WoW Forever: l’ingresso da Tanaris, l’evento delle scale con Sergeant Bly, evocare Gahz'rilla con il Mallet e ogni boss e raro."
 short: "Guida"
-updated: 2026-11-22
+updated: 2026-12-20
 lang: it
 manual: true
 sources:
@@ -81,6 +81,20 @@ Vedi l’evento delle scale qui sopra: parla prima con Weegli, poi uccidi la squ
 ### Chief Ukorz Sandscalp
 
 Aspetta dietro la porta saltata con <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7797">Ruuzlu</a>. Uccidi prima Ruuzlu. Gira il capo verso il muro: il suo Cleave colpisce chiunque abbia davanti.
+
+## Farmare oro in solitaria
+
+Al livello 60 Zul'Farrak è una delle migliori farm d'oro in solitaria. Nutri lo fa come Balance Druid con i world buff e chiude a 68 oro all'ora ai prezzi dei mercanti, circa 30 minuti per run. La parte più difficile è il salto sul muro vicino a Zum'rah: prima salta, poi premi indietro. Ogni passo è nel [nostro articolo sulla farm](/it/news/zul-farrak-pays-60-to-70-gold-an-hour/), altre farm nella [nostra guida per farmare oro](/it/guides/gold-farming/).
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 29 minuti.</span>
+    </span>
+  </button>
+</figure>
 
 ## I rari
 

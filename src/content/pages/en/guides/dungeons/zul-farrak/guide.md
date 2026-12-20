@@ -3,7 +3,7 @@ title: "Zul'Farrak"
 metaTitle: "Zul'Farrak guide for WoW Forever: route, event and bosses"
 description: "How to run Zul'Farrak in WoW Forever: the way in through Tanaris, the stairs event with Sergeant Bly, summoning Gahz'rilla with the Mallet and every boss and rare."
 short: "Guide"
-updated: 2026-11-22
+updated: 2026-12-20
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -80,6 +80,20 @@ See the stairs event above: talk to Weegli first, then kill the crew from healer
 ### Chief Ukorz Sandscalp
 
 He waits behind the blown door with <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=7797">Ruuzlu</a>. Kill Ruuzlu first. Turn the Chief to the wall: his Cleave hits everyone in front of him.
+
+## Solo gold farm
+
+At level 60 Zul'Farrak is one of the best solo gold farms. Nutri runs it as a Balance Druid with world buffs and ends at 68 gold per hour at vendor prices, about 30 minutes per run. The hardest part is the jump up the wall near Zum'rah: jump first, then press backwards. Every step is in [our post about the farm](/news/zul-farrak-pays-60-to-70-gold-an-hour/), more farms in [our gold farming guide](/guides/gold-farming/).
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 29 minutes.</span>
+    </span>
+  </button>
+</figure>
 
 ## The rares
 

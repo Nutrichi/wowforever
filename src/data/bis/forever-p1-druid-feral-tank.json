@@ -5,7 +5,7 @@
  "spec": "feral-tank",
  "role": "Tank",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -120,7 +120,7 @@
     },
     {
      "name": "Talons of the Iron Raven",
-     "source": "Sonya Darkhallow in The Barrow Deeps (Unconfirmed)"
+     "source": "Sonya Darkhallow in The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Gloves of Bitter Service",
@@ -394,7 +394,7 @@
     },
     {
      "name": "Talons of the Iron Raven",
-     "source": "Sonya Darkhallow in The Barrow Deeps (Unconfirmed)"
+     "source": "Sonya Darkhallow in The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Gloves of Bitter Service",
