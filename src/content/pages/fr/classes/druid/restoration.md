@@ -3,7 +3,7 @@ title: "Restoration Druid : le guide de soin pour WoW Forever"
 metaTitle: "Restoration Druid dans WoW Forever : build, talents, macros et FAQ"
 description: "Le Restoration Druid dans WoW Forever : ce qui change pour le soigneur, forces et faiblesses, le build standard 11/0/40, la Dual Specialization, des macros utiles, les cadres d'unité et les questions les plus fréquentes."
 short: "Restoration Druid"
-updated: 2026-12-19
+updated: 2026-12-21
 lang: fr
 manual: true
 faq:
@@ -117,7 +117,7 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 ## Soigner au niveau 60
 
-**Rangs des sorts.** Au niveau 60, vous utilisez Healing Touch rang 10, Rejuvenation rang 10, Regrowth rang 9 et Wild Growth rang 3. Gardez Healing Touch rang 8 pour un soin plus petit et Rejuvenation rang 9 pour des dégâts légers. Rejuvenation rang 1 coûte peu sur des dégâts légers et déclenche quand même Bloom à la fin, mais prenez un rang supérieur si la cible en a besoin.
+**Rangs des sorts.** Forever pénalise les rangs trop bas : un rang trop bas perd une partie de votre puissance des soins, donc les rangs les plus bas ne coûtent pas moins par point soigné. Le meilleur choix se situe juste avant le début de cette pénalité. Rejuvenation rang 7 soigne le plus par mana ; le rang 1 convient dans les moments calmes pour des procs de Bloom et d'Omen of Clarity bon marché. Regrowth rang 6 est le plus efficace, même si certains druides préfèrent le rang 7 dans les combats où le mana est serré. Wild Growth rang 1 soigne le plus par mana, mais lancez le rang le plus haut sur un proc d'Omen of Clarity. Évitez de lancer Healing Touch : seulement quand Regrowth est déjà sur la cible et que Swiftmend est en recharge, et alors au rang 8. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> rang 1 coûte peu dans les moments calmes et peut déclencher Omen of Clarity. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9863"><img class="wf-wh__icon" src="/wh/spell_nature_tranquility.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tranquility</a> est faible et peu pratique dans Forever : ignorez-le jusqu'à ce qu'il soit renforcé.
 
 **Wild Growth** se lance en 3 secondes, 2,5 secondes avec Naturalist 5/5, et soigne le groupe de votre cible pendant 7 secondes, avec les tics les plus forts au début. Commencez le sort pour qu'il arrive avec les dégâts, et choisissez le groupe qui en a besoin : il ne cherche pas tout seul les joueurs les plus blessés du raid. Avec Nature's Swiftness, il est instantané.
 

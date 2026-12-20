@@ -3,7 +3,7 @@ title: "Gray Druid Moose: how to get the mount in WoW Forever"
 metaTitle: "How to get the Gray Druid Moose mount in WoW Forever"
 description: "Gray Druid Moose is a mount that is new in World of Warcraft: Forever. Source: Drop: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-12-17
+updated: 2026-12-21
 lang: "en"
 faq:
   - q: "How do you get Gray Druid Moose in WoW Forever?"
@@ -29,6 +29,7 @@ Gray Druid Moose is a mount that is new in World of Warcraft: Forever. It is a m
 |---|---|
 | Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Source | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Drop chance | 0.78% |
 | Where | Hyjal Summit |
 | Level | 60 |
 | Riding | Journeyman Riding |
@@ -38,7 +39,17 @@ Gray Druid Moose is a mount that is new in World of Warcraft: Forever. It is a m
 
 ## How to get it
 
-It drops from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, the last boss of Hyjal Summit. It is a very rare drop, first confirmed on 17 December 2026.
+It drops from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, the last boss of Hyjal Summit. It is a very rare drop of 0.78%, first confirmed on 17 December 2026. Nutri won it that day and later rode it for the first time, see [our post](/news/the-wild-king-drops-the-gray-druid-moose/).
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
 
 Riding it needs Journeyman Riding, the skill most players call epic riding.
 

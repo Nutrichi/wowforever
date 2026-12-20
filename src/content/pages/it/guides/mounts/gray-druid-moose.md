@@ -3,7 +3,7 @@ title: "Gray Druid Moose: come ottenere la cavalcatura in WoW Forever"
 metaTitle: "Come ottenere la cavalcatura Gray Druid Moose in WoW Forever"
 description: "Gray Druid Moose è una cavalcatura nuova in World of Warcraft: Forever. Fonte: Bottino: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-12-17
+updated: 2026-12-21
 lang: "it"
 manual: true
 faq:
@@ -30,6 +30,7 @@ Gray Druid Moose è una cavalcatura nuova in World of Warcraft: Forever. È una 
 |---|---|
 | Oggetto | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Fonte | Bottino: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Probabilità di drop | 0,78% |
 | Dove | Hyjal Summit |
 | Livello | 60 |
 | Cavalcare | Journeyman Riding |
@@ -39,7 +40,17 @@ Gray Druid Moose è una cavalcatura nuova in World of Warcraft: Forever. È una 
 
 ## Come ottenerla
 
-La lascia <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, l'ultimo boss di Hyjal Summit. È un bottino molto raro, confermato per la prima volta il 17 dicembre 2026.
+La lascia <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, l'ultimo boss di Hyjal Summit. È un bottino molto raro, confermato per la prima volta il 17 dicembre 2026. Nutri l'ha vinta quel giorno e più tardi l'ha cavalcata per la prima volta, vedi [il nostro articolo](/it/news/the-wild-king-drops-the-gray-druid-moose/). La probabilità di drop è dello 0,78%.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 3 minuti.</span>
+    </span>
+  </button>
+</figure>
 
 Cavalcarla richiede Journeyman Riding, quella che quasi tutti chiamano cavalcatura epica.
 

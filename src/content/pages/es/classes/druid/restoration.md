@@ -3,7 +3,7 @@ title: "Restoration Druid: la guía de sanación para WoW Forever"
 metaTitle: "Restoration Druid en WoW Forever: build, talentos, macros y FAQ"
 description: "El Restoration Druid en WoW Forever: qué cambia para el sanador, puntos fuertes y débiles, la build estándar 11/0/40, la Dual Specialization, macros útiles, marcos de unidad y las preguntas más frecuentes."
 short: "Restoration Druid"
-updated: 2026-12-19
+updated: 2026-12-21
 lang: es
 manual: true
 faq:
@@ -117,7 +117,7 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 
 ## Sanar a nivel 60
 
-**Rangos de hechizos.** A nivel 60 usas Healing Touch rango 10, Rejuvenation rango 10, Regrowth rango 9 y Wild Growth rango 3. Guarda Healing Touch rango 8 para una sanación menor y Rejuvenation rango 9 para daño ligero. Rejuvenation rango 1 es barato con daño ligero y sigue activando Bloom al terminar, pero usa un rango más alto si el objetivo lo necesita.
+**Rangos de hechizos.** Forever penaliza los rangos bajos: un rango demasiado bajo pierde parte de tu poder de sanación, así que los rangos más bajos no salen más baratos por punto sanado. El punto óptimo está justo antes de que empiece esa penalización. Rejuvenation rango 7 sana más por maná; el rango 1 sirve en momentos tranquilos para procs baratos de Bloom y Omen of Clarity. Regrowth rango 6 es el más eficiente, aunque algunos druidas prefieren el rango 7 en combates con el maná justo. Wild Growth rango 1 sana más por maná, pero lanza el rango más alto con un proc de Omen of Clarity. Evita lanzar Healing Touch: solo si Regrowth ya está en el objetivo y Swiftmend está en reutilización, y entonces el rango 8. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> rango 1 cuesta poco en momentos tranquilos y puede activar Omen of Clarity. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9863"><img class="wf-wh__icon" src="/wh/spell_nature_tranquility.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tranquility</a> es débil y poco práctico en Forever: sáltalo hasta que lo mejoren.
 
 **Wild Growth** tarda 3 segundos en lanzarse, 2,5 segundos con Naturalist 5/5, y sana al grupo de tu objetivo durante 7 segundos, con los tics más fuertes al principio. Empieza el lanzamiento para que llegue con el daño, y elige el grupo que lo necesita: no busca por sí solo a los jugadores más heridos de la banda. Con Nature's Swiftness es instantáneo.
 

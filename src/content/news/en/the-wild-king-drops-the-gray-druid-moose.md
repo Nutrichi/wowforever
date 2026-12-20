@@ -31,13 +31,35 @@ In the video:
 - [18:45](https://www.youtube.com/watch?v=5WMAf1nK60o&t=1125s) Trading the mount
 - [19:00](https://www.youtube.com/watch?v=5WMAf1nK60o&t=1140s) The Gray Druid Moose loot
 
+## The first ride
+
+A few days later Nutri bought epic riding and rode the moose for the first time. As far as Nutri knows, nobody in the world rode it before. The drop chance in the tooltip is 0.78%, so fewer than 1 in 100 kills of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> gives one.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
+In the video:
+
+- [0:00](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=0s) The rarest mount
+- [0:17](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=17s) Learning epic riding
+- [1:43](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=103s) Learning the Gray Druid Moose
+- [2:04](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=124s) The first ride
+- [2:50](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=170s) Off a cliff by accident
+
 ## What you need
 
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Drops from | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, Hyjal Summit |
-| Chance | very rare |
+| Chance | 0.78%, very rare |
 | Level | 60 |
 | Riding | Journeyman Riding, known as epic riding |
 | Binds | when picked up |

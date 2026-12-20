@@ -3,7 +3,7 @@ title: "Gray Druid Moose : comment obtenir la monture dans WoW Forever"
 metaTitle: "Comment obtenir la monture Gray Druid Moose dans WoW Forever"
 description: "Gray Druid Moose est une monture nouvelle dans World of Warcraft: Forever. Source: Butin: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-12-17
+updated: 2026-12-21
 lang: "fr"
 manual: true
 faq:
@@ -30,6 +30,7 @@ Gray Druid Moose est une monture nouvelle dans World of Warcraft: Forever. C'est
 |---|---|
 | Objet | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Source | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Chance de butin | 0,78 % |
 | Où | Hyjal Summit |
 | Niveau | 60 |
 | Monte | Journeyman Riding |
@@ -39,7 +40,17 @@ Gray Druid Moose est une monture nouvelle dans World of Warcraft: Forever. C'est
 
 ## Comment l'obtenir
 
-Elle tombe sur <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, le dernier boss de Hyjal Summit. C'est un butin très rare, confirmé pour la première fois le 17 décembre 2026.
+Elle tombe sur <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, le dernier boss de Hyjal Summit. C'est un butin très rare, confirmé pour la première fois le 17 décembre 2026. Nutri l'a gagnée ce jour-là et l'a montée plus tard pour la première fois, voir [notre article](/fr/news/the-wild-king-drops-the-gray-druid-moose/). La chance de butin est de 0,78 %.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
 
 La monter demande Journeyman Riding, ce que la plupart des joueurs appellent la monte épique.
 

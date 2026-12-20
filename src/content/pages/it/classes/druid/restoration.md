@@ -3,7 +3,7 @@ title: "Restoration Druid: la guida alle cure per WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenti, macro e FAQ"
 description: "Il Restoration Druid in WoW Forever: cosa cambia per il guaritore, punti di forza e debolezze, la build standard 11/0/40, la Dual Specialization, macro utili, i riquadri delle unità e le domande più frequenti."
 short: "Restoration Druid"
-updated: 2026-12-19
+updated: 2026-12-21
 lang: it
 manual: true
 faq:
@@ -117,7 +117,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 
 ## Curare al livello 60
 
-**Gradi degli incantesimi.** Al livello 60 usi Healing Touch grado 10, Rejuvenation grado 10, Regrowth grado 9 e Wild Growth grado 3. Tieni Healing Touch grado 8 per una cura più piccola e Rejuvenation grado 9 per danni leggeri. Rejuvenation grado 1 costa poco sui danni leggeri e attiva comunque Bloom quando finisce, ma usa un grado più alto se il bersaglio ne ha bisogno.
+**Gradi degli incantesimi.** Forever penalizza i gradi bassi: un grado troppo basso perde parte del tuo potere curativo, quindi i gradi più bassi non costano meno per punto curato. Il punto migliore sta poco prima che inizi quella penalità. Rejuvenation grado 7 cura di più per mana; il grado 1 va bene nei momenti tranquilli per proc economici di Bloom e Omen of Clarity. Regrowth grado 6 è il più efficiente, anche se alcuni druidi preferiscono il grado 7 negli scontri con poco mana. Wild Growth grado 1 cura di più per mana, ma lancia il grado più alto con un proc di Omen of Clarity. Evita di lanciare Healing Touch: solo quando Regrowth è già sul bersaglio e Swiftmend è in ricarica, e allora al grado 8. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> grado 1 costa poco nei momenti tranquilli e può attivare Omen of Clarity. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9863"><img class="wf-wh__icon" src="/wh/spell_nature_tranquility.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tranquility</a> è debole e scomodo in Forever: saltalo finché non viene potenziato.
 
 **Wild Growth** si lancia in 3 secondi, 2,5 secondi con Naturalist 5/5, e cura il gruppo del bersaglio per 7 secondi, con i tick più forti all'inizio. Inizia il lancio perché arrivi con i danni, e scegli il gruppo che ne ha bisogno: non cerca da solo i giocatori più feriti del raid. Con Nature's Swiftness è istantaneo.
 

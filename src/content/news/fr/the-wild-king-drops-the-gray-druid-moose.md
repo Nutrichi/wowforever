@@ -32,13 +32,35 @@ Dans la vidéo :
 - [18:45](https://www.youtube.com/watch?v=5WMAf1nK60o&t=1125s) Donner la monture
 - [19:00](https://www.youtube.com/watch?v=5WMAf1nK60o&t=1140s) Le butin du Gray Druid Moose
 
+## La première course
+
+Quelques jours plus tard, Nutri a acheté l'epic riding et a monté le moose pour la première fois. À la connaissance de Nutri, personne au monde ne l'avait monté avant. La chance de butin dans l'infobulle est de 0,78 %, donc moins d'un kill de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> sur 100 en donne un.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
+Dans la vidéo :
+
+- [0:00](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=0s) La monture la plus rare
+- [0:17](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=17s) Apprendre l'epic riding
+- [1:43](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=103s) Apprendre le Gray Druid Moose
+- [2:04](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=124s) La première course
+- [2:50](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=170s) Chute d'une falaise par accident
+
 ## Ce qu'il vous faut
 
 | | |
 |---|---|
 | Objet | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Tombe sur | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, Hyjal Summit |
-| Chance | très rare |
+| Chance | 0,78 %, très rare |
 | Niveau | 60 |
 | Monte | Journeyman Riding, la monte épique |
 | Lié | quand ramassé |

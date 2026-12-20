@@ -3,7 +3,7 @@ title: "Gray Druid Moose: zo krijg je de mount in WoW Forever"
 metaTitle: "Zo krijg je de mount Gray Druid Moose in WoW Forever"
 description: "Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever. Bron: Drop: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-12-17
+updated: 2026-12-21
 lang: "nl"
 manual: true
 faq:
@@ -30,6 +30,7 @@ Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever. Het is
 |---|---|
 | Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Bron | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Dropkans | 0,78% |
 | Waar | Hyjal Summit |
 | Level | 60 |
 | Rijden | Journeyman Riding |
@@ -39,7 +40,17 @@ Gray Druid Moose is een mount die nieuw is in World of Warcraft: Forever. Het is
 
 ## Zo krijg je hem
 
-Hij valt bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, de laatste baas van Hyjal Summit. Het is een heel zeldzame drop, voor het eerst bevestigd op 17 december 2026.
+Hij valt bij <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, de laatste baas van Hyjal Summit. Het is een heel zeldzame drop van 0,78%, voor het eerst bevestigd op 17 december 2026. Nutri won hem die dag en reed er later voor het eerst op, zie [onze post](/nl/news/the-wild-king-drops-the-gray-druid-moose/).
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 3 minuten.</span>
+    </span>
+  </button>
+</figure>
 
 Rijden vraagt Journeyman Riding, wat de meeste spelers epic riding noemen.
 

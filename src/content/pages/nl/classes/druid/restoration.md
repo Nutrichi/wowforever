@@ -3,7 +3,7 @@ title: "Restoration Druid: de healgids voor WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenten, macro's en FAQ"
 description: "De Restoration Druid in WoW Forever: wat er verandert voor de healer, sterktes en zwaktes, de standaardbuild 11/0/40, Dual Specialization, nuttige macro's, unit frames en de meest gestelde vragen."
 short: "Restoration Druid"
-updated: 2026-12-19
+updated: 2026-12-21
 lang: nl
 manual: true
 faq:
@@ -117,7 +117,7 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 ## Healen op level 60
 
-**Spellranks.** Op level 60 gebruik je Healing Touch rank 10, Rejuvenation rank 10, Regrowth rank 9 en Wild Growth rank 3. Hou Healing Touch rank 8 voor een kleinere heal en Rejuvenation rank 9 voor lichte schade. Rank 1 Rejuvenation is goedkoop bij lichte schade en zet nog steeds Bloom in gang als hij afloopt, maar neem een hogere rank als het doelwit die nodig heeft.
+**Spellranks.** Forever heeft een straf op lage ranks: een te lage rank verliest een deel van je healing power, dus de laagste ranks zijn niet goedkoper per gehealde punt. Het beste punt ligt net voor die straf begint. Rejuvenation rank 7 healt het meest per mana; rank 1 is goed in rustige momenten voor goedkope Bloom- en Omen of Clarity-procs. Regrowth rank 6 is het efficiëntst, al verkiezen sommige druids rank 7 in gevechten waar mana krap is. Wild Growth rank 1 healt het meest per mana, maar cast de hoogste rank op een Omen of Clarity-proc. Cast Healing Touch liefst niet: alleen als Regrowth al op het doel staat en Swiftmend op cooldown is, en dan rank 8. Rank 1 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> in rustige momenten kost weinig en kan Omen of Clarity laten procken. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9863"><img class="wf-wh__icon" src="/wh/spell_nature_tranquility.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tranquility</a> is zwak en onhandig in Forever: sla hem over tot hij een buff krijgt.
 
 **Wild Growth** heeft 3 seconden cast, 2,5 seconden met Naturalist 5/5, en heelt de party van je doelwit over 7 seconden, met de sterkste ticks aan het begin. Begin de cast zodat hij landt als de schade binnenkomt, en kies de party die het nodig heeft: hij zoekt niet zelf de meest gewonde spelers in de raid. Met Nature's Swiftness is hij instant.
 

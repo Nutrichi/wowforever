@@ -3,7 +3,7 @@ title: "Gray Druid Moose: so bekommst du das Reittier in WoW Forever"
 metaTitle: "So bekommst du das Reittier Gray Druid Moose in WoW Forever"
 description: "Gray Druid Moose ist ein Reittier, das neu in World of Warcraft: Forever ist. Quelle: Beute: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-12-17
+updated: 2026-12-21
 lang: "de"
 manual: true
 faq:
@@ -30,6 +30,7 @@ Gray Druid Moose ist ein Reittier, das neu in World of Warcraft: Forever ist. Es
 |---|---|
 | Gegenstand | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Quelle | Beute: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Dropchance | 0,78% |
 | Wo | Hyjal Summit |
 | Stufe | 60 |
 | Reiten | Journeyman Riding |
@@ -39,7 +40,17 @@ Gray Druid Moose ist ein Reittier, das neu in World of Warcraft: Forever ist. Es
 
 ## So bekommst du es
 
-Es droppt bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, dem letzten Boss von Hyjal Summit. Es ist ein sehr seltener Drop, zum ersten Mal bestätigt am 17. Dezember 2026.
+Es droppt bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, dem letzten Boss von Hyjal Summit. Es ist ein sehr seltener Drop, zum ersten Mal bestätigt am 17. Dezember 2026. Nutri gewann es an diesem Tag und ritt es später zum ersten Mal, siehe [unseren Beitrag](/de/news/the-wild-king-drops-the-gray-druid-moose/). Die Dropchance liegt bei 0,78%.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 3 Minuten.</span>
+    </span>
+  </button>
+</figure>
 
 Zum Reiten braucht es Journeyman Riding, was die meisten Spieler epischen Reitskill nennen.
 

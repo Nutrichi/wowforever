@@ -3,7 +3,7 @@ title: "Restoration Druid: der Heilguide für WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: Build, Talente, Makros und FAQ"
 description: "Der Restoration Druid in WoW Forever: was sich für den Heiler ändert, Stärken und Schwächen, der Standardbuild 11/0/40, Dual Specialization, nützliche Makros, Unit Frames und die häufigsten Fragen."
 short: "Restoration Druid"
-updated: 2026-12-19
+updated: 2026-12-21
 lang: de
 manual: true
 faq:
@@ -117,7 +117,7 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 
 ## Heilen auf Level 60
 
-**Zauberränge.** Auf Level 60 nutzt du Healing Touch Rang 10, Rejuvenation Rang 10, Regrowth Rang 9 und Wild Growth Rang 3. Behalte Healing Touch Rang 8 für eine kleinere Heilung und Rejuvenation Rang 9 für leichten Schaden. Rejuvenation Rang 1 ist bei leichtem Schaden billig und löst beim Auslaufen trotzdem Bloom aus, aber nimm einen höheren Rang, wenn das Ziel ihn braucht.
+**Zauberränge.** Forever hat eine Strafe auf niedrige Ränge: Ein zu niedriger Rang verliert einen Teil deiner Heilkraft, also sind die niedrigsten Ränge pro geheiltem Punkt nicht billiger. Der beste Punkt liegt kurz bevor diese Strafe beginnt. Rejuvenation Rang 7 heilt am meisten pro Mana; Rang 1 ist in ruhigen Momenten gut für billige Bloom- und Omen of Clarity-Procs. Regrowth Rang 6 ist am effizientesten, auch wenn manche Druiden Rang 7 in Kämpfen mit knappem Mana bevorzugen. Wild Growth Rang 1 heilt am meisten pro Mana, aber wirk den höchsten Rang bei einem Omen of Clarity-Proc. Wirk Healing Touch möglichst nicht: nur wenn Regrowth schon auf dem Ziel ist und Swiftmend Abklingzeit hat, und dann Rang 8. Rang 1 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> kostet in ruhigen Momenten wenig und kann Omen of Clarity auslösen. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9863"><img class="wf-wh__icon" src="/wh/spell_nature_tranquility.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tranquility</a> ist in Forever schwach und umständlich: Lass ihn weg, bis er verstärkt wird.
 
 **Wild Growth** hat 3 Sekunden Zauberzeit, 2,5 Sekunden mit Naturalist 5/5, und heilt die Gruppe deines Ziels über 7 Sekunden, mit den stärksten Ticks am Anfang. Beginne den Zauber so, dass er landet, wenn der Schaden kommt, und wähle die Gruppe, die es braucht: Er sucht nicht selbst die am stärksten verletzten Spieler im Raid. Mit Nature's Swiftness ist er sofort.
 

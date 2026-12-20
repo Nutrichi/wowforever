@@ -3,7 +3,7 @@ title: "Gray Druid Moose: cómo conseguir la montura en WoW Forever"
 metaTitle: "Cómo conseguir la montura Gray Druid Moose en WoW Forever"
 description: "Gray Druid Moose es una montura nueva en World of Warcraft: Forever. Fuente: Botín: The Wild King."
 short: "Gray Druid Moose"
-updated: 2026-12-17
+updated: 2026-12-21
 lang: "es"
 manual: true
 faq:
@@ -30,6 +30,7 @@ Gray Druid Moose es una montura nueva en World of Warcraft: Forever. Es una mont
 |---|---|
 | Objeto | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Fuente | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
+| Probabilidad | 0,78 % |
 | Dónde | Hyjal Summit |
 | Nivel | 60 |
 | Equitación | Journeyman Riding |
@@ -39,7 +40,17 @@ Gray Druid Moose es una montura nueva en World of Warcraft: Forever. Es una mont
 
 ## Cómo conseguirla
 
-La suelta <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, el último jefe de Hyjal Summit. Es un botín muy raro, confirmado por primera vez el 17 de diciembre de 2026.
+La suelta <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, el último jefe de Hyjal Summit. Es un botín muy raro, confirmado por primera vez el 17 de diciembre de 2026. Nutri la ganó ese día y más tarde la montó por primera vez, mira [nuestro artículo](/es/news/the-wild-king-drops-the-gray-druid-moose/). La probabilidad de botín es del 0,78 %.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 3 minutos.</span>
+    </span>
+  </button>
+</figure>
 
 Montarla requiere Journeyman Riding, lo que la mayoría de jugadores llama equitación épica.
 

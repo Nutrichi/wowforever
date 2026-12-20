@@ -32,13 +32,35 @@ In de video:
 - [18:45](https://www.youtube.com/watch?v=5WMAf1nK60o&t=1125s) De mount doorgeven
 - [19:00](https://www.youtube.com/watch?v=5WMAf1nK60o&t=1140s) De loot van de Gray Druid Moose
 
+## De eerste rit
+
+Een paar dagen later kocht Nutri epic riding en reed voor het eerst op de moose. Voor zover Nutri weet, reed niemand ter wereld er eerder op. De dropkans op de tooltip is 0,78%, dus minder dan 1 op 100 kills van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> levert er een op.
+
+<figure class="wf-embed" data-wf-video="CcxhDB-j9Ow">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">World First Gray Druid Moose Mount? Rarest mount in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 3 minuten.</span>
+    </span>
+  </button>
+</figure>
+
+In de video:
+
+- [0:00](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=0s) De zeldzaamste mount
+- [0:17](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=17s) Epic riding leren
+- [1:43](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=103s) De Gray Druid Moose leren
+- [2:04](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=124s) De eerste rit
+- [2:50](https://www.youtube.com/watch?v=CcxhDB-j9Ow&t=170s) Per ongeluk van een klif
+
 ## Wat je nodig hebt
 
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
 | Valt bij | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, Hyjal Summit |
-| Kans | heel zeldzaam |
+| Kans | 0,78%, heel zeldzaam |
 | Level | 60 |
 | Rijden | Journeyman Riding, bekend als epic riding |
 | Gebonden | bij oprapen |

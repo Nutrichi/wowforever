@@ -3,7 +3,7 @@ title: "Restoration Druid: the healing guide for WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talents, macros and FAQ"
 description: "The Restoration Druid in WoW Forever: what changes for the healer, strengths and weaknesses, the standard 11/0/40 build, Dual Specialization, useful macros, unit frames and the most asked questions."
 short: "Restoration Druid"
-updated: 2026-12-19
+updated: 2026-12-21
 lang: en
 faq:
   - q: "What is the best talent build for a Restoration Druid in WoW Forever?"
@@ -116,7 +116,7 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 
 ## Healing at level 60
 
-**Spell ranks.** At level 60 you use Healing Touch rank 10, Rejuvenation rank 10, Regrowth rank 9 and Wild Growth rank 3. Keep Healing Touch rank 8 for a smaller heal and Rejuvenation rank 9 for light damage. Rank 1 Rejuvenation is cheap on light damage and still triggers Bloom when it runs out, but use a higher rank when the target needs it.
+**Spell ranks.** Forever has a downranking penalty: a rank that is too low loses part of your healing power, so the lowest ranks are not cheaper per point healed. The sweet spot sits just before that penalty starts. Rejuvenation rank 7 heals the most per mana; rank 1 is fine in quiet moments for cheap Bloom and Omen of Clarity procs. Regrowth rank 6 is the most efficient, though some druids prefer rank 7 in fights where mana is tight. Wild Growth rank 1 heals the most per mana, but cast the highest rank on an Omen of Clarity proc. Avoid hard-casting Healing Touch: only when Regrowth is already on the target and Swiftmend is on cooldown, and then rank 8. Rank 1 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> in quiet moments costs little and can proc Omen of Clarity. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9863"><img class="wf-wh__icon" src="/wh/spell_nature_tranquility.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Tranquility</a> is weak and clumsy in Forever: skip it until it gets a buff.
 
 **Wild Growth** takes 3 seconds to cast, 2.5 seconds with Naturalist 5/5, and heals the party of your target over 7 seconds, with the strongest ticks at the start. Start the cast so it lands as the damage comes in, and pick the party that needs it: it does not look for the most injured players in the raid. With Nature's Swiftness it is instant.
 
