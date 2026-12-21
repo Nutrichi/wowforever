@@ -13,7 +13,7 @@ tags: ["forever", "mounts", "raid"]
 featured: false
 draft: false
 ---
-> **Update 21 december:** Blizzard gaf de mount de naam Mossmane Groverunner. Het is dezelfde eland, zie de [mountpagina](/nl/guides/mounts/gray-druid-moose/).
+> **Update 21 december:** Blizzard gaf de mount de naam Mossmane Groverunner. Het is dezelfde eland, zie [onze post over de nieuwe naam](/nl/news/gray-druid-moose-renamed-to-mossmane-groverunner/) en de [mountpagina](/nl/guides/mounts/gray-druid-moose/).
 
 De <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> van The Wild King in Hyjal Summit is nu gebonden bij het oprapen. De eerste dagen werd hij pas gebonden bij gebruik, dus de gelukkige winnaar kon hem verhandelen of verkopen. In het Auction House ging hij naar verluidt weg voor zo'n 15.000 goud.
 

@@ -13,7 +13,7 @@ tags: ["forever", "mounts", "raid"]
 featured: false
 draft: false
 ---
-> **Mise à jour du 21 décembre :** Blizzard a renommé la monture en Mossmane Groverunner. C'est le même élan, voir sa [page de monture](/fr/guides/mounts/gray-druid-moose/).
+> **Mise à jour du 21 décembre :** Blizzard a renommé la monture en Mossmane Groverunner. C'est le même élan, voir [notre post sur le nouveau nom](/fr/news/gray-druid-moose-renamed-to-mossmane-groverunner/) et la [page de monture](/fr/guides/mounts/gray-druid-moose/).
 
 Le <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> de The Wild King dans Hyjal Summit se lie désormais quand on le ramasse. Les premiers jours, il ne se liait qu'à l'utilisation, donc l'heureux gagnant pouvait l'échanger ou le vendre. À l'hôtel des ventes, il serait parti pour environ 15 000 pièces d'or.
 

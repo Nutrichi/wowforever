@@ -13,7 +13,7 @@ tags: ["forever", "raid", "mounts"]
 featured: false
 draft: false
 ---
-> **Aggiornamento del 21 dicembre:** Blizzard ha rinominato la cavalcatura in Mossmane Groverunner. È lo stesso alce, vedi la sua [pagina della cavalcatura](/it/guides/mounts/gray-druid-moose/).
+> **Aggiornamento del 21 dicembre:** Blizzard ha rinominato la cavalcatura in Mossmane Groverunner. È lo stesso alce, vedi [il nostro post sul nuovo nome](/it/news/gray-druid-moose-renamed-to-mossmane-groverunner/) e la [pagina della cavalcatura](/it/guides/mounts/gray-druid-moose/).
 
 Nutri ha vinto il <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> il 17 dicembre 2026 da <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, l'ultimo boss di [Hyjal Summit](/it/guides/raids/hyjal-summit/). È un bottino molto raro, e la prima delle quattro cavalcature druid moose di WoW Forever con una fonte nota.
 

@@ -13,7 +13,7 @@ tags: ["forever", "mounts", "raid"]
 featured: false
 draft: false
 ---
-> **Update 21. Dezember:** Blizzard hat das Reittier in Mossmane Groverunner umbenannt. Es ist derselbe Elch, siehe die [Reittierseite](/de/guides/mounts/gray-druid-moose/).
+> **Update 21. Dezember:** Blizzard hat das Reittier in Mossmane Groverunner umbenannt. Es ist derselbe Elch, siehe [unseren Beitrag zum neuen Namen](/de/news/gray-druid-moose-renamed-to-mossmane-groverunner/) und die [Reittierseite](/de/guides/mounts/gray-druid-moose/).
 
 Der <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> von The Wild King in Hyjal Summit bindet jetzt beim Aufheben. In den ersten Tagen band er erst beim Benutzen, also konnte der glückliche Gewinner ihn handeln oder verkaufen. Im Auktionshaus ging er angeblich für etwa 15.000 Gold weg.
 
