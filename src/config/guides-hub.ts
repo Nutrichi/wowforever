@@ -72,6 +72,8 @@ export const hubCategories: HubCategory[] = [
       { key: 'raids/onyxias-lair', image: '2026-10-21-wow-forever-raids-onyxias-lair.jpg', levels: '60', isNew: true },
       { key: 'raids/barrow-deeps', image: '2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.jpg', levels: '60', isNew: true },
       { key: 'raids/hyjal-summit', image: '2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg', levels: '60', isNew: true },
+      // Taldramir, de legendary staf voor healers, elke stap (Nutri, 21 december 2026).
+      { key: 'raids/taldramir', image: '2026-12-03-wow-forever-taldramir-staff.jpg', levels: '60', isNew: true },
       // Dungeon Set 2 (Nutri, 28 november 2026: "5 is super important. It needs to be in depth and very good.").
       { key: 'dungeon-set-2', image: '2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.jpg', levels: '58-60', isNew: true },
       // Volgorde en levels uit het dungeonoverzicht van Wowhead (Nutri, 13 november 2026).

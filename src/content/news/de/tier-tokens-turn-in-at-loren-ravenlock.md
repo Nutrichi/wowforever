@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 21. Dezember:** Handschuhe und Beine fallen in den Barrow Deeps, und jeder Token hat eine eigene Dungeonquest. Alle sechs stehen in [unserem neuen Beitrag](/de/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+
 Ein Tier-Token von einem Raidboss in World of Warcraft: Forever ist noch kein Tier-Teil. Du bringst ihn zu Loren Ravenlock nahe dem Gipfel von Mount Hyjal, und die Quest dort verlangt zwei seltene Drops aus einem Dungeon auf Level 60.
 
 ## Was jeder Token braucht

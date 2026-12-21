@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Actualización del 21 de diciembre:** los guantes y las piernas caen en las Barrow Deeps, y cada token tiene su propia misión de mazmorra. Los seis están en [nuestra nueva noticia](/es/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+
 Un token de tier de un jefe de banda en World of Warcraft: Forever todavía no es una pieza de tier. Hay que llevarlo a Loren Ravenlock, en Mount Hyjal, y la misión pide dos botines raros de una mazmorra de nivel 60.
 
 ## Qué pide cada token

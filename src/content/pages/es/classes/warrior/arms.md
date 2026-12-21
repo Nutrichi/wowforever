@@ -3,7 +3,7 @@ title: "Guía del Arms Warrior en WoW Forever"
 metaTitle: "WoW Forever Arms Warrior: build de nivel 60, Rend, Overpower y Rage"
 description: "El Arms Warrior en WoW Forever: la build de nivel 60 con Bloodthrill, Improved Slam y Sweeping Strikes, la rotación, Rend y Overpower, la Rage, los stats y las razas."
 short: "Arms Warrior"
-updated: 2026-12-16
+updated: 2026-12-21
 lang: es
 manual: true
 faq:
@@ -118,15 +118,15 @@ Desde el ajuste del 15 de diciembre (16 de diciembre en Europa), Spearing Strike
 
 1. Battle Shout antes del combate.
 2. Reckless Swings 0,75 segundos antes de atacar, por ejemplo en el pull o después de salir de una mecánica.
-3. Mantén Rend en el objetivo.
-4. Mantén 5 acumulaciones de Sunder Armor, salvo que lo haga un Guerrero Protection o Fury.
+3. Mantén 5 acumulaciones de Sunder Armor, salvo que lo haga un Guerrero Protection o Fury.
+4. Slam.
 5. Mortal Strike.
-6. Overpower cada vez que se ilumine.
-7. Execute por debajo del 20 %.
-8. Slam.
+6. Mantén Rend en el objetivo.
+7. Overpower cada vez que se ilumine.
+8. Execute por debajo del 20 %.
 9. Spearing Strike, mientras tengas menos de 85 de Rage.
 10. Hamstring por encima de 45 de Rage, como relleno barato entre tus ataques grandes.
-11. Heroic Strike por encima de 50 de Rage, pero no en la fase de Execute por debajo del 20 %.
+11. Heroic Strike por encima de 70 de Rage, pero no en la fase de Execute por debajo del 20 %.
 12. Reckless Swings.
 13. Thunder Clap y Demoralizing Shout, si eres el único Guerrero.
 

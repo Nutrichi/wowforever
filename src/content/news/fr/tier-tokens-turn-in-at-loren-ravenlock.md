@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 21 décembre :** les gants et les jambières tombent dans les Barrow Deeps, et chaque token a sa propre quête de donjon. Les six sont dans [notre nouvel article](/fr/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+
 Un token de tier d'un boss de raid dans World of Warcraft: Forever n'est pas encore une pièce de tier. Il faut l'apporter à Loren Ravenlock sur Mount Hyjal, et la quête demande deux butins rares d'un donjon de niveau 60.
 
 ## Ce que demande chaque token

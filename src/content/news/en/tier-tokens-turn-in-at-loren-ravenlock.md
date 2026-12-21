@@ -12,6 +12,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 21 December:** the gloves and legs drop in the Barrow Deeps, and every token has its own dungeon quest. All six are in [our new post](/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+
 A Tier token from a raid boss in World of Warcraft: Forever is not a Tier piece yet. You take it to Loren Ravenlock near the summit of Mount Hyjal, and the quest there asks for two rare drops from a level 60 dungeon.
 
 ## What each token needs

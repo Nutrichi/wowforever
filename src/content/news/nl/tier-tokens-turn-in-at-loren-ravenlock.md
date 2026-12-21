@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Update 21 december:** de handschoenen en de broek vallen in de Barrow Deeps, en elke token heeft een eigen dungeonquest. Alle zes staan in [onze nieuwe post](/nl/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+
 Een tiertoken van een raidbaas in World of Warcraft: Forever is nog geen tierstuk. Je brengt hem naar Loren Ravenlock bij de top van Mount Hyjal, en de quest daar vraagt twee zeldzame drops uit een dungeon op level 60.
 
 ## Wat elke token vraagt

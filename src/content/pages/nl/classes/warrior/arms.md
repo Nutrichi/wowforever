@@ -3,7 +3,7 @@ title: "Arms Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Arms Warrior: build voor level 60, Rend, Overpower en Rage"
 description: "De Arms Warrior in WoW Forever: de build voor level 60 met Bloodthrill, Improved Slam en Sweeping Strikes, de rotatie, Rend en Overpower, Rage, stats en races."
 short: "Arms Warrior"
-updated: 2026-12-16
+updated: 2026-12-21
 lang: nl
 manual: true
 faq:
@@ -118,15 +118,15 @@ Vanaf de tuning van 15 december (16 december in Europa) geeft Spearing Strike 15
 
 1. Battle Shout voor het gevecht.
 2. Reckless Swings 0,75 seconden voor je aanvalt, zoals bij de pull of nadat je uit een mechaniek bent gelopen.
-3. Houd Rend op het doelwit.
-4. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
+3. Houd 5 stacks Sunder Armor op, tenzij een Protection- of Fury Warrior dat doet.
+4. Slam.
 5. Mortal Strike.
-6. Overpower telkens het oplicht.
-7. Execute onder 20%.
-8. Slam.
+6. Houd Rend op het doelwit.
+7. Overpower telkens het oplicht.
+8. Execute onder 20%.
 9. Spearing Strike, zolang je minder dan 85 Rage hebt.
 10. Hamstring boven 45 Rage, als goedkope vulling tussen je grote aanvallen.
-11. Heroic Strike boven 50 Rage, maar niet in de Execute-fase onder 20%.
+11. Heroic Strike boven 70 Rage, maar niet in de Execute-fase onder 20%.
 12. Reckless Swings.
 13. Thunder Clap en Demoralizing Shout, als je de enige Warrior bent.
 

@@ -3,7 +3,7 @@ title: "Arms Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Arms Warrior: level 60 build, Rend, Overpower and Rage"
 description: "The Arms Warrior in WoW Forever: the level 60 build with Bloodthrill, Improved Slam and Sweeping Strikes, the rotation, Rend and Overpower, Rage, stats and races."
 short: "Arms Warrior"
-updated: 2026-12-16
+updated: 2026-12-21
 lang: en
 faq:
   - q: "Is Arms Warrior good in WoW Forever?"
@@ -117,15 +117,15 @@ From the tuning of 15 December (16 December in Europe), Spearing Strike gives 15
 
 1. Battle Shout before combat.
 2. Reckless Swings 0.75 seconds before you engage, such as at the pull or after you walk out of a mechanic.
-3. Keep Rend on the target.
-4. Keep 5 stacks of Sunder Armor up, unless a Protection or Fury Warrior does it.
+3. Keep 5 stacks of Sunder Armor up, unless a Protection or Fury Warrior does it.
+4. Slam.
 5. Mortal Strike.
-6. Overpower whenever it lights up.
-7. Execute below 20%.
-8. Slam.
+6. Keep Rend on the target.
+7. Overpower whenever it lights up.
+8. Execute below 20%.
 9. Spearing Strike, as long as you have less than 85 Rage.
 10. Hamstring above 45 Rage, as a cheap filler between your big attacks.
-11. Heroic Strike above 50 Rage, but not in the Execute phase below 20%.
+11. Heroic Strike above 70 Rage, but not in the Execute phase below 20%.
 12. Reckless Swings.
 13. Thunder Clap and Demoralizing Shout, if you are the only Warrior.
 

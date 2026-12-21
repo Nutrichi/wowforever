@@ -13,6 +13,8 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 21 dicembre:** guanti e gambali cadono nelle Barrow Deeps, e ogni token ha una propria missione di dungeon. Tutti e sei sono nel [nostro nuovo articolo](/it/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+
 Un token di tier di un boss d'incursione in World of Warcraft: Forever non è ancora un pezzo di tier. Va portato a Loren Ravenlock su Mount Hyjal, e la missione chiede due bottini rari da un dungeon di livello 60.
 
 ## Cosa chiede ogni token
