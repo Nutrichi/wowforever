@@ -1,7 +1,7 @@
 ---
 title: "I Mage Fire e Arcane colpiscono più forte"
 description: "Blizzard aumenta dal 9 al 19% i danni di sette incantesimi Fire e Arcane del Mage con la manutenzione settimanale del 22 dicembre. A gennaio arriveranno altre modifiche alle classi."
-date: 2026-12-21T22:40:00+01:00
+date: 2026-12-21T22:05:00+01:00
 category: forever
 lang: it
 manual: true

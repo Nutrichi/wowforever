@@ -1,7 +1,7 @@
 ---
 title: "Los Mages Fire y Arcane pegan más fuerte"
 description: "Blizzard sube entre un 9 y un 19% el daño de siete hechizos Fire y Arcane del Mage con el mantenimiento semanal del 22 de diciembre. En enero llegarán más cambios de clases."
-date: 2026-12-21T22:40:00+01:00
+date: 2026-12-21T22:05:00+01:00
 category: forever
 lang: es
 manual: true

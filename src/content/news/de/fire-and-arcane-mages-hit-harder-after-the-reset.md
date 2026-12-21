@@ -1,7 +1,7 @@
 ---
 title: "Fire- und Arcane-Mages bekommen mehr Schaden"
 description: "Blizzard erhöht den Schaden von sieben Fire- und Arcane-Zaubern des Mages mit der wöchentlichen Wartung am 22. Dezember um 9 bis 19%. Im Januar folgen weitere Klassenänderungen."
-date: 2026-12-21T22:40:00+01:00
+date: 2026-12-21T22:05:00+01:00
 category: forever
 lang: de
 manual: true

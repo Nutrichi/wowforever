@@ -1,7 +1,7 @@
 ---
 title: "Fire and Arcane Mages hit harder after the reset"
 description: "Blizzard raises the damage of seven Fire and Arcane Mage spells by 9 to 19% with the weekly maintenance of 22 December. More class changes follow in January."
-date: 2026-12-21T22:40:00+01:00
+date: 2026-12-21T22:05:00+01:00
 category: forever
 lang: en
 image: ../../../assets/posts/2026-10-12-wow-forever-arcane-elemental.jpg

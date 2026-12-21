@@ -1,7 +1,7 @@
 ---
 title: "No WoW Token and no boost for Forever"
 description: "Blizzard confirms again that World of Warcraft: Forever gets no WoW Token and no character boost. The token in the game files has been there since the first build."
-date: 2026-12-21T22:41:00+01:00
+date: 2026-12-21T22:06:00+01:00
 category: forever
 lang: en
 image: ../../../assets/posts/2026-10-02-wow-forever-gold-pile.jpg

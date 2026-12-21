@@ -1,7 +1,7 @@
 ---
 title: "Fire- en Arcane Mages slaan harder na de reset"
 description: "Blizzard verhoogt de schade van zeven Fire- en Arcane-spells van de Mage met 9 tot 19% bij het wekelijkse onderhoud van 22 december. In januari volgen meer classwijzigingen."
-date: 2026-12-21T22:40:00+01:00
+date: 2026-12-21T22:05:00+01:00
 category: forever
 lang: nl
 manual: true

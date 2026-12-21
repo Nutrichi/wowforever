@@ -1,7 +1,7 @@
 ---
 title: "Les Mages Fire et Arcane frappent plus fort"
 description: "Blizzard augmente de 9 à 19% les dégâts de sept sorts Fire et Arcane du Mage avec la maintenance hebdomadaire du 22 décembre. D'autres changements de classes suivront en janvier."
-date: 2026-12-21T22:40:00+01:00
+date: 2026-12-21T22:05:00+01:00
 category: forever
 lang: fr
 manual: true

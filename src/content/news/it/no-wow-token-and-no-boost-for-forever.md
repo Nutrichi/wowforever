@@ -1,7 +1,7 @@
 ---
 title: "Niente WoW Token e niente boost per Forever"
 description: "Blizzard conferma di nuovo che World of Warcraft: Forever non avrà né WoW Token né boost del personaggio. Il gettone è nei file del gioco dalla prima build."
-date: 2026-12-21T22:41:00+01:00
+date: 2026-12-21T22:06:00+01:00
 category: forever
 lang: it
 manual: true
