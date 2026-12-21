@@ -12,6 +12,8 @@ tags: ["forever", "raid", "mounts"]
 featured: false
 draft: false
 ---
+> **Update 21 December:** Blizzard renamed the mount to Mossmane Groverunner. It is the same moose, see its [mount page](/guides/mounts/gray-druid-moose/).
+
 Nutri won the <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> on 17 December 2026 from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, the last boss of [Hyjal Summit](/guides/raids/hyjal-summit/). It is a very rare drop, and the first of the four druid moose mounts of WoW Forever whose source is known.
 
 <figure class="wf-embed" data-wf-video="5WMAf1nK60o">

@@ -13,6 +13,8 @@ tags: ["forever", "mounts", "raid"]
 featured: false
 draft: false
 ---
+> **Aggiornamento del 21 dicembre:** Blizzard ha rinominato la cavalcatura in Mossmane Groverunner. È lo stesso alce, vedi la sua [pagina della cavalcatura](/it/guides/mounts/gray-druid-moose/).
+
 Il <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> di The Wild King in Hyjal Summit ora si vincola quando lo raccogli. Nei primi giorni si vincolava solo all'uso, quindi il fortunato vincitore poteva scambiarlo o venderlo. All'asta pare sia andato via per circa 15.000 oro.
 
 ## Cosa è cambiato

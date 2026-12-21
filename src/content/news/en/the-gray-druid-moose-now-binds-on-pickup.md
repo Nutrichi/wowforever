@@ -12,6 +12,8 @@ tags: ["forever", "mounts", "raid"]
 featured: false
 draft: false
 ---
+> **Update 21 December:** Blizzard renamed the mount to Mossmane Groverunner. It is the same moose, see its [mount page](/guides/mounts/gray-druid-moose/).
+
 The <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> from The Wild King in Hyjal Summit now binds when picked up. In the first days it bound only when used, so the lucky winner could trade it or sell it. On the Auction House it reportedly went for about 15,000 gold.
 
 ## What changed

@@ -1,16 +1,18 @@
 ---
-title: "Gray Druid Moose : comment obtenir la monture dans WoW Forever"
-metaTitle: "Comment obtenir la monture Gray Druid Moose dans WoW Forever"
-description: "Gray Druid Moose est une monture nouvelle dans World of Warcraft: Forever. Source: Butin: The Wild King."
-short: "Gray Druid Moose"
+title: "Mossmane Groverunner : comment obtenir la monture dans WoW Forever"
+metaTitle: "Comment obtenir la monture Mossmane Groverunner dans WoW Forever"
+description: "Mossmane Groverunner est une monture nouvelle dans World of Warcraft: Forever. Source: Butin: The Wild King."
+short: "Mossmane Groverunner"
 updated: 2026-12-21
 lang: "fr"
 manual: true
 faq:
-  - q: "Comment obtenir Gray Druid Moose dans WoW Forever ?"
+  - q: "Comment obtenir Mossmane Groverunner dans WoW Forever ?"
     a: "C'est un butin très rare de The Wild King, le dernier boss de Hyjal Summit. La monter demande Journeyman Riding, ce que la plupart des joueurs appellent la monte épique."
-  - q: "Gray Druid Moose est-elle nouvelle dans WoW Forever ?"
-    a: "Oui. Gray Druid Moose est nouvelle dans WoW Forever et n'existait pas dans Classic."
+  - q: "Mossmane Groverunner est-elle nouvelle dans WoW Forever ?"
+    a: "Oui. Mossmane Groverunner est nouvelle dans WoW Forever et n'existait pas dans Classic."
+  - q: "Mossmane Groverunner est-elle la Gray Druid Moose ?"
+    a: "Oui. Blizzard a renommé la Gray Druid Moose en Mossmane Groverunner le 21 décembre 2026. C'est la même monture de The Wild King."
 video: "5WMAf1nK60o"
 videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
@@ -18,7 +20,7 @@ sources:
     url: "https://www.wowhead.com/forever/item=280603"
 ---
 
-Gray Druid Moose est une monture nouvelle dans World of Warcraft: Forever. C'est une monture à partir du niveau 60. Elle s'apprend avec <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>.
+Mossmane Groverunner est une monture nouvelle dans World of Warcraft: Forever. C'est une monture à partir du niveau 60. Elle s'apprend avec <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>. Blizzard l'a renommée le 21 décembre 2026 : jusque-là, elle s'appelait Gray Druid Moose.
 
 <div class="wf-items">
 <div class="wf-item"><img class="wf-item__icon" src="/wh/7949972.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280603">Gray Druid Moose Mount</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when picked up</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable moose.</span></div></div>

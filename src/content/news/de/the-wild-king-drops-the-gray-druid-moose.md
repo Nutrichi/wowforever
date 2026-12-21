@@ -13,6 +13,8 @@ tags: ["forever", "raid", "mounts"]
 featured: false
 draft: false
 ---
+> **Update 21. Dezember:** Blizzard hat das Reittier in Mossmane Groverunner umbenannt. Es ist derselbe Elch, siehe die [Reittierseite](/de/guides/mounts/gray-druid-moose/).
+
 Nutri gewann den <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> am 17. Dezember 2026 von <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, dem letzten Boss von [Hyjal Summit](/de/guides/raids/hyjal-summit/). Es ist ein sehr seltener Drop und das erste der vier Druid-Moose-Reittiere von WoW Forever, dessen Quelle bekannt ist.
 
 <figure class="wf-embed" data-wf-video="5WMAf1nK60o">

@@ -13,6 +13,8 @@ tags: ["forever", "raid", "mounts"]
 featured: false
 draft: false
 ---
+> **Mise à jour du 21 décembre :** Blizzard a renommé la monture en Mossmane Groverunner. C'est le même élan, voir sa [page de monture](/fr/guides/mounts/gray-druid-moose/).
+
 Nutri a gagné le <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> le 17 décembre 2026 sur <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a>, le dernier boss de [Hyjal Summit](/fr/guides/raids/hyjal-summit/). C'est un butin très rare, et la première des quatre montures druid moose de WoW Forever dont on connaît la source.
 
 <figure class="wf-embed" data-wf-video="5WMAf1nK60o">

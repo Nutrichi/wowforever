@@ -13,6 +13,8 @@ tags: ["forever", "mounts", "raid"]
 featured: false
 draft: false
 ---
+> **Actualización del 21 de diciembre:** Blizzard cambió el nombre de la montura a Mossmane Groverunner. Es el mismo alce, mira su [página de montura](/es/guides/mounts/gray-druid-moose/).
+
 El <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> de The Wild King en Hyjal Summit ahora se liga al recogerlo. Los primeros días solo se ligaba al usarlo, así que el afortunado ganador podía comerciarlo o venderlo. En la casa de subastas se vendió, al parecer, por unas 15.000 de oro.
 
 ## Qué cambió

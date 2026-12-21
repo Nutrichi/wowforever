@@ -1,15 +1,17 @@
 ---
-title: "Gray Druid Moose: how to get the mount in WoW Forever"
-metaTitle: "How to get the Gray Druid Moose mount in WoW Forever"
-description: "Gray Druid Moose is a mount that is new in World of Warcraft: Forever. Source: Drop: The Wild King."
-short: "Gray Druid Moose"
+title: "Mossmane Groverunner: how to get the mount in WoW Forever"
+metaTitle: "How to get the Mossmane Groverunner mount in WoW Forever"
+description: "Mossmane Groverunner is a mount that is new in World of Warcraft: Forever. Source: Drop: The Wild King."
+short: "Mossmane Groverunner"
 updated: 2026-12-21
 lang: "en"
 faq:
-  - q: "How do you get Gray Druid Moose in WoW Forever?"
+  - q: "How do you get Mossmane Groverunner in WoW Forever?"
     a: "It is a very rare drop from The Wild King, the last boss of Hyjal Summit. Riding it needs Journeyman Riding, the skill most players call epic riding."
-  - q: "Is Gray Druid Moose new in WoW Forever?"
-    a: "Yes. Gray Druid Moose is new in WoW Forever and was not in Classic."
+  - q: "Is Mossmane Groverunner new in WoW Forever?"
+    a: "Yes. Mossmane Groverunner is new in WoW Forever and was not in Classic."
+  - q: "Is Mossmane Groverunner the Gray Druid Moose?"
+    a: "Yes. Blizzard renamed the Gray Druid Moose to Mossmane Groverunner on 21 December 2026. It is the same mount from The Wild King."
 video: "5WMAf1nK60o"
 videoTitle: "I won the RAREST mount in WoW Forever"
 sources:
@@ -17,7 +19,7 @@ sources:
     url: "https://www.wowhead.com/forever/item=280603"
 ---
 
-Gray Druid Moose is a mount that is new in World of Warcraft: Forever. It is a mount from level 60. You learn it from <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>.
+Mossmane Groverunner is a mount that is new in World of Warcraft: Forever. It is a mount from level 60. You learn it from <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>. Blizzard renamed it on 21 December 2026: until then it was called Gray Druid Moose.
 
 <div class="wf-items">
 <div class="wf-item"><img class="wf-item__icon" src="/wh/7949972.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280603">Gray Druid Moose Mount</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when picked up</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable moose.</span></div></div>

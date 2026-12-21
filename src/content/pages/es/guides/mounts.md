@@ -32,7 +32,7 @@ La lista sale de los archivos del juego y de la base de objetos de WoW Forever. 
 |---|---|---|
 | [Black Skeletal Horse](/es/guides/mounts/black-skeletal-horse/ "wh:item=276063:q3:ability_mount_undeadhorse") | Misión: <a href="https://www.wowhead.com/forever/quest=96997">A Steed in Death as They Were in Life</a> |  |
 | [Empyrean Galestrider](/es/guides/mounts/empyrean-galestrider/ "wh:item=269681:q3:inv_craneskybornemount_c60_white") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=265756">Genn Fairweather</a>, 20 de oro | Zephras Isle |
-| [Gray Druid Moose](/es/guides/mounts/gray-druid-moose/ "wh:item=280603:q4:7949972") | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> | Hyjal Summit |
+| [Mossmane Groverunner](/es/guides/mounts/gray-druid-moose/ "wh:item=280603:q4:7949972") | Botín: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> | Hyjal Summit |
 | [Gray Warden Saber](/es/guides/mounts/gray-warden-saber/ "wh:item=280579:q4:7967614") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 de oro | Winterspring |
 | [Lavender Kodo](/es/guides/mounts/lavender-kodo/ "wh:item=277960:q3:ability_mount_kodo_01") | Misión: <a href="https://www.wowhead.com/forever/quest=97446">Your First Riding Kodo</a> |  |
 | [Pack Kodo](/es/guides/mounts/pack-kodo/ "wh:item=262766:q4:ability_mount_kodo_03") | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256400">Okamache</a>, 6000 Merchant's Favor | Redridge Mountains y The Barrens |
