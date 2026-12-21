@@ -1,14 +1,14 @@
 ---
 title: "Restoration Druid : le guide de soin pour WoW Forever"
 metaTitle: "Restoration Druid dans WoW Forever : build, talents, macros et FAQ"
-description: "Le Restoration Druid dans WoW Forever : ce qui change pour le soigneur, forces et faiblesses, le build standard 11/0/40, la Dual Specialization, des macros utiles, les cadres d'unité et les questions les plus fréquentes."
+description: "Le Restoration Druid dans WoW Forever : ce qui change pour le soigneur, forces et faiblesses, le build standard 13/0/38, la Dual Specialization, des macros utiles, les cadres d'unité et les questions les plus fréquentes."
 short: "Restoration Druid"
 updated: 2026-12-21
 lang: fr
 manual: true
 faq:
   - q: "Quel est le meilleur build de talents pour un Restoration Druid dans WoW Forever ?"
-    a: "La plupart des Restoration Druids jouent 11 points en Balance, 0 en Feral Combat et 40 en Restoration, avec Improved Regrowth, Wild Growth et Tranquil Spirit. Les points en Balance servent surtout à Nature's Splendor."
+    a: "La plupart des Restoration Druids jouent 13 points en Balance, 0 en Feral Combat et 38 en Restoration, avec Improved Regrowth, Wild Growth et Improved Wrath. Les points en Balance servent surtout à Nature's Splendor."
   - q: "Swiftmend consomme-t-il encore le HoT ?"
     a: "Non. Dans WoW Forever, Swiftmend ne consomme plus le Rejuvenation ou le Regrowth qu'il utilise. Il lui faut par contre un Rejuvenation ou un Regrowth sur la cible, et ce doit être votre propre HoT : celui d'un autre Druid ne compte pas. Wild Growth ne compte pas."
   - q: "Healing Touch vaut-il encore la peine ?"
@@ -44,7 +44,7 @@ Le Restoration Druid de WoW Forever reste un soigneur qui anticipe les dégâts,
 | | |
 |---|---|
 | Rôle | Soigneur, surtout fort en soin de raid |
-| Build standard | 11 Balance, 0 Feral Combat, 40 Restoration |
+| Build standard | 13 Balance, 0 Feral Combat, 38 Restoration |
 | Talents clés | Improved Regrowth, Wild Growth |
 | Points forts | Soin de raid, mobilité, utilitaires |
 | Points faibles | Pas de dissipation de Magie ni de Maladie, pas de boucliers |
@@ -77,14 +77,14 @@ Le Restoration Druid de WoW Forever reste un soigneur qui anticipe les dégâts,
 
 Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
 
-### Build de raid et de donjon, 11/0/40
+### Build de raid et de donjon, 13/0/38
 
-11 points en Balance et 40 en Restoration. Comme Wild Growth tire deux fois plus de votre spell power, ce build Restoration profond est le meilleur choix en raid. [Ouvrir le build dans le calculateur de talents](/fr/talents/druid/?t=05302001--5553005123113051).
+13 points en Balance et 38 en Restoration. Comme Wild Growth tire deux fois plus de votre spell power, ce build Restoration profond est le meilleur choix en raid. [Ouvrir le build dans le calculateur de talents](/fr/talents/druid/?t=55002001--5553005103113051).
 
 | Talent | Points |
 |---|---|
+| **Improved Wrath** | 5/5 |
 | **Genesis** | 5/5 |
-| **Moonglow** | 3/3 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
 | **Nature's Focus** | 5/5 |
@@ -93,7 +93,6 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Reflection** | 3/3 |
 | **Gift of Nature** | 5/5 |
 | **Bloom** | 1/1 |
-| **Tranquil Spirit** | 2/5 |
 | **Improved Rejuvenation** | 3/3 |
 | **Swiftmend** | 1/1 |
 | **Nature's Swiftness** | 1/1 |
@@ -105,7 +104,7 @@ Avec 21 points en Balance pour Improved Wrath, Moonglow et Insect Swarm, ce buil
 
 En donjon, un build avec Feral Combat vous permet de passer en félin ou en ours quand les soins sont calmes, ou si le tank tombe (0/32/19). [L’ouvrir dans le calculateur de talents](/fr/talents/druid/?t=-55000032023012125001-05530011031).
 
-Les 11 points en Balance atteignent Nature's Splendor, avec Genesis pour vos HoTs, Nature's Majesty pour le critique et Moonglow pour des sorts moins chers. En Restoration, les points vont aux soins et au mana plutôt qu'à Cat Form, et deux vont dans Tranquil Spirit, utile quand Healing Touch prend une grande part de votre mana. Envie d'un sort de remplissage bon marché entre deux soins ? Prenez Improved Wrath 5/5 à la place de Moonglow et Tranquil Spirit : Wrath coûte alors peu et peut déclencher Omen of Clarity. En raid, laissez Tranquility de côté pour l'instant : il ne soigne que votre groupe, demande huit secondes de canalisation et soigne moins que vos autres sorts. Déplacez des points au lieu d'en ajouter, et gardez Wild Growth et Living Spirit, le talent qui le précède.
+Les 13 points en Balance atteignent Nature's Splendor, avec Improved Wrath pour un sort de remplissage bon marché, Genesis pour vos HoTs et Nature's Majesty pour les chances de coup critique. Wrath coûte alors peu et peut déclencher Omen of Clarity ou Judgement of Wisdom entre vos soins. En Restoration, les points vont aux soins et au mana plutôt qu'à Cat Form. Pas besoin de ce remplissage ? Mettez alors les 5 points d'Improved Wrath dans Moonglow 3/3 et Tranquil Spirit 2/5 (11/0/40, [dans le calculateur de talents](/fr/talents/druid/?t=05302001--5553005123113051)). En raid, laissez Tranquility de côté pour l'instant : il ne soigne que votre groupe, demande huit secondes de canalisation et soigne moins que vos autres sorts. Déplacez des points au lieu d'en ajouter, et gardez Wild Growth et Living Spirit, le talent qui le précède.
 
 ### Build de leveling, 9/32/10
 
