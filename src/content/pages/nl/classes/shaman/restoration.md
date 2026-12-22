@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: de gids"
 metaTitle: "WoW Forever Restoration Shaman: healbuild, totems, mana"
 description: "De Restoration Shaman in WoW Forever: de healbuild voor level 60, Water Shield, Riptide en Chain Heal, totems, mana, stats en races."
 short: "Restoration Shaman"
-updated: 2026-12-16
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -157,6 +157,8 @@ Op level 60 is de volgorde: healing power, critical strike chance, haste, Intell
 **Wapen.** Healing power en spell power, dan Intellect. Een eenhandig wapen met een schild is meestal het best, maar een betere staf is ook goed.
 
 **Totems.** Het relic-slot van de Shaman. Nog zeldzaam; zoek er een die je mana helpt.
+
+**BiS.** De [pre-raid BiS-lijst](/nl/bis/forever/preraid/shaman-restoration/) en de [Phase 1 BiS-lijst](/nl/bis/forever/p1/shaman-restoration/) tonen naar welke items je toewerkt, van dungeons tot Hyjal Summit en de Barrow Deeps.
 
 ## Enchants en consumables
 

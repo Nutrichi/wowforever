@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: de legendary staf stap voor stap"
 metaTitle: "WoW Forever Taldramir: de legendary staf voor healers, elke stap"
 description: "Zo krijg je Taldramir, the Whispering Wood in WoW Forever: de Twisted Bough uit Hyjal Summit, de quests in Moonglade, 25 Undying Leaves, zes gecrafte vessels en wat nog niet bekend is."
 short: "Taldramir"
-updated: 2026-12-21
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Welke beroepen vraagt de questline van Taldramir?"
     a: "Zes vessels van crafters met 300 skill: Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking en Tailoring. Elke crafter heeft een Letter of Recommendation en een zeldzaam reagens uit een dungeon nodig."
 sources:
+  - name: "Mobalytics, how to get Taldramir"
+    url: "https://mobalytics.gg/wow-forever/guides/taldramir-legendary-staff"
   - name: "Method, how to get Taldramir"
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
@@ -64,7 +66,7 @@ Taldramir heeft 40 Intellect, 16 Spirit en tot 188 healing. Zijn healspells kunn
 
 Na het boek hebben Zavirax en Elaren elk een nieuwe quest.
 
-* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> van Zavirax vraagt 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Elke baas in Hyjal Summit kan er een laten vallen, dus dit kan een paar weken duren. Lever ze in bij Zavirax.
+* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> van Zavirax vraagt 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Elke baas in Hyjal Summit kan er een laten vallen, dus dit kan een paar weken duren. Lever ze in bij Zavirax. De bladeren zijn Bind on Pickup, dus de eigenaar van de staf moet ze alle 25 zelf looten.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> van Elaren geeft <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, het boodschappenlijstje voor de zes vessels. Lever de quest in bij het bevoorradingskamp van je factie: de [Azeroth Commerce Authority](/nl/reputations/azeroth-commerce-authority/) bij Three Corners in Redridge Mountains (/way 10.5 72.7), of [Durotar Supply and Logistics](/nl/reputations/durotar-supply-and-logistics/) net buiten de Crossroads (/way 50.0 29.2).
 * **Letters of Recommendation.** Elke craftvendor in het kamp verkoopt daarna een Letter of Recommendation voor zijn beroep. De brief is Bind on Equip en gaat naar een crafter met 300 skill. Of je een tweede brief kunt kopen nadat je er een gaf, is niet bekend.
 
@@ -80,6 +82,8 @@ Elke brief start een Prove Your Work-quest voor de crafter. Daarna leert de craf
 | Engineering | 1 Salt Shaker, 3 Thorium Tube, 5 Dense Dynamite |
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
+
+Dit is de lijst van de Horde. Of de Alliance precies hetzelfde nodig heeft, is niet bevestigd, dus kijk je quest na voor je iets koopt.
 
 | Vessel | Zeldzaam reagens | Dungeon | Quest-NPC |
 |---|---|---|---|
@@ -100,6 +104,8 @@ Elke brief start een Prove Your Work-quest voor de crafter. Daarna leert de craf
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
 Van de questlines zijn enkele details bekend. De Alchemist steekt in Jaedenar paddenstoelen in de juiste volgorde aan en craft bij de besmette moonwell daar. De Blacksmith heeft aambeeldplannen van 20 Dark Iron Bar nodig. De Enchanter heeft 4 Illusion Dust nodig voor een lantaarn en craft bij een Sacred Moonstone. De Engineer lost een pylonpuzzel op in Un'Goro Crater en bouwt een bom van 3 Fused Wiring, 1 Thorium Tube en 6 Dense Blasting Powder. De Tailor spint een Spool of Moonthread bij een moonwell, uit telkens 5 Linen, Woolen, Silk, Mageweave en Runecloth Moonthread.
+
+Reken op twee runs van de dungeon per crafter: het eerste zeldzame reagens lever je in voor het recept, het tweede gaat in de vessel. Bij de pylonpuzzel gaat het blauwe kristal in de noordelijke pylon, het rode in de oostelijke en het gele in de westelijke. De brazier maak je bij elk aambeeld; de lens, de drums en de shroud maak je waar je wil.
 
 ## Nog niet bekend: het ritueel, Archimonde en The Wild King
 

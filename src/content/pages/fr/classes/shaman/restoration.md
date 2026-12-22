@@ -3,7 +3,7 @@ title: "Restoration Shaman dans WoW Forever : le guide"
 metaTitle: "WoW Forever Restoration Shaman : build de soins, totems, mana"
 description: "Le Restoration Shaman dans WoW Forever : le build de soins niveau 60, Water Shield, Riptide et Chain Heal, les totems, le mana, les stats et les races."
 short: "Restoration Shaman"
-updated: 2026-12-16
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -157,6 +157,8 @@ Au niveau 60, l’ordre est : puissance des soins, critique, hâte, Intelligence
 **Arme.** Puissance de soins et puissance des sorts, puis Intellect. Une arme à une main avec un bouclier est souvent le mieux, mais un meilleur bâton fait aussi l'affaire.
 
 **Totems.** L'emplacement de relique du Shaman. Encore rares ; cherchez-en un qui aide votre mana.
+
+**BiS.** La [liste BiS pré-raid](/fr/bis/forever/preraid/shaman-restoration/) et la [liste BiS Phase 1](/fr/bis/forever/p1/shaman-restoration/) montrent les objets à viser, des donjons jusqu'à Hyjal Summit et les Barrow Deeps.
 
 ## Enchantements et consommables
 

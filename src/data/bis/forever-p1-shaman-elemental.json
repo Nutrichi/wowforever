@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -52,7 +52,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Auroral Epaulets",
@@ -69,7 +69,7 @@
     },
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Arcanoweave Cloak",
@@ -103,11 +103,11 @@
     },
     {
      "name": "Bracers of Elsewhere",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -116,15 +116,15 @@
    "items": [
     {
      "name": "Legionmaster's Handgrips",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Songwood Grasps",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -133,7 +133,7 @@
    "items": [
     {
      "name": "Starcaller Cord",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Wildkeeper's Cord",
@@ -175,7 +175,7 @@
     },
     {
      "name": "Footpads of Secret Trysts",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
     }
    ]
   },
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -226,7 +226,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -243,7 +243,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -294,7 +294,7 @@
     },
     {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -331,7 +331,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -369,7 +369,7 @@
     },
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Arcanoweave Cloak",
@@ -407,7 +407,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -433,7 +433,7 @@
    "items": [
     {
      "name": "Starcaller Cord",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Wildkeeper's Cord",

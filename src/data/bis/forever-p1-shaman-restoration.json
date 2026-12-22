@@ -1,0 +1,161 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "shaman",
+ "spec": "restoration",
+ "role": "Healer",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-22",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Circlet of Preserved Moments",
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Umbrinoth's Heart",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Final Bloom Spaulders",
+     "source": "The Wild King (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Shroud of Vitality",
+     "source": "Elder Minderel (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Gloomhide Chestguard",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Shackles of Lost Sisters",
+     "source": "Kathris (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Hands of the Ancestors",
+     "source": "Elder Tangleclaw (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of Restorative Gales",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Chaps of Faded Reverie",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Footpads of the Sisterhood",
+     "source": "Council of Thorns (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Astraea's Promise",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Gallowsbough",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Taldramir, the Whispering Wood",
+     "source": "Legendary questline (not a raid drop)"
+    }
+   ]
+  },
+  {
+   "slot": "Totem",
+   "items": [
+    {
+     "name": "Polished Driftwood Icon",
+     "source": "Crafted with Enchanting"
+    }
+   ]
+  }
+ ]
+}

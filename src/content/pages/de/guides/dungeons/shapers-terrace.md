@@ -1,9 +1,9 @@
 ---
 title: "Shaper's Terrace"
 metaTitle: "Shaper's Terrace in WoW Forever: Beute, Bosse und Drops"
-description: "Shaper's Terrace ist ein neuer Titanen-Dungeon für Level 58 bis 60 in Un'Goro Crater in WoW Forever. Die Beute ist noch nicht bekannt; vier Bosse sind beim Namen bekannt."
+description: "Die ganze Beute der zehn Bosse von Shaper's Terrace, einem Titanen-Dungeon für Level 58 bis 60 in Un'Goro Crater in WoW Forever, mit Trinket und Zauberstab von Bolt."
 short: "Shaper's Terrace"
-updated: 2026-10-30
+updated: 2026-12-22
 lang: de
 manual: true
 faq:
@@ -12,14 +12,18 @@ faq:
   - q: "Wo liegt Shaper's Terrace?"
     a: "In Un'Goro Crater, auf einem Hügel über Marshal's Refuge im Norden des Kraters, bei /way 48.1 6.1."
   - q: "Brauche ich die Kristalle aus Un'Goro?"
-    a: "Nimm sie mit. Laut Blizzard funktionieren die Power Crystals aus Un'Goro Crater an Konsolen im Dungeon. Was sie dort tun, ist noch nicht bekannt."
+    a: "Nimm 60 mit: 15 rote, 15 blaue, 15 grüne und 15 gelbe. Je 15 rufen einen der vier Panel-Bosse herbei. Du kannst sie auch im Dungeon sammeln."
   - q: "Was droppt Shaper's Terrace?"
-    a: "Noch nicht bekannt."
+    a: "Zehn Bosse lassen Beute fallen, vom Trinket Bolt's Charged Eyeball bis zum Stab Nanaya's Control Spire. Der letzte Boss, Nanaya, gibt auch Blueprint: Arcane Forge und Maker's Spark."
 sources:
+  - name: "Wowhead"
+    url: "https://www.wowhead.com/forever/guide/the-shapers-terrace-dungeon-overview-location-rewards"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/shapers-terrace/"
 dungeon:
   slug: "shapers-terrace"
   tab: "loot"
 ---
-Von Shaper's Terrace ist noch keine Beute bekannt. Diese Seite füllt sich, sobald Spieler ihn laufen.
+Alle zehn Bosse von Shaper's Terrace lassen Beute fallen. Bolt hat das einzige Trinket, und der letzte Boss Nanaya gibt auch einen Bauplan für Engineering und ein Reagenz zum Herstellen.
+
+Bei Vitrix stehen nur Gegenstände, die auch von Snowtalon, Cinder und Bolt kommen. Ob Vitrix sie wirklich fallen lässt, ist nicht bestätigt. Wie du die Bosse herbeirufst, steht im [Guide-Tab](/de/guides/dungeons/shapers-terrace/guide/).

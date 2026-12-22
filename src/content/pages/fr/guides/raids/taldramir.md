@@ -3,7 +3,7 @@ title: "Taldramir dans WoW Forever : le bâton légendaire étape par étape"
 metaTitle: "WoW Forever Taldramir : le bâton légendaire des soigneurs, chaque étape"
 description: "Comment obtenir Taldramir, the Whispering Wood dans WoW Forever : la Twisted Bough de Hyjal Summit, les quêtes à Moonglade, 25 Undying Leaves, six vessels fabriqués et ce qui reste inconnu."
 short: "Taldramir"
-updated: 2026-12-21
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Quels métiers demande la chaîne de Taldramir ?"
     a: "Six vessels d'artisans avec 300 de compétence : Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking et Tailoring. Chaque artisan a besoin d'une Letter of Recommendation et d'un composant rare venant d'un donjon."
 sources:
+  - name: "Mobalytics, how to get Taldramir"
+    url: "https://mobalytics.gg/wow-forever/guides/taldramir-legendary-staff"
   - name: "Method, how to get Taldramir"
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
@@ -64,7 +66,7 @@ Taldramir a 40 Intellect, 16 Spirit et jusqu'à 188 de soins. Ses sorts de soin 
 
 Après le livre, Zavirax et Elaren ont chacun une nouvelle quête.
 
-* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> de Zavirax demande 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Chaque boss de Hyjal Summit peut en lâcher une, cela peut donc prendre quelques semaines. Rends-les à Zavirax.
+* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> de Zavirax demande 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Chaque boss de Hyjal Summit peut en lâcher une, cela peut donc prendre quelques semaines. Rends-les à Zavirax. Les feuilles sont liées quand ramassées : le propriétaire du bâton doit donc ramasser les 25 lui-même.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> d'Elaren donne <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, la liste de courses des six vessels. Rends la quête au camp de ravitaillement de ta faction : l'[Azeroth Commerce Authority](/fr/reputations/azeroth-commerce-authority/) à Three Corners dans les Redridge Mountains (/way 10.5 72.7), ou [Durotar Supply and Logistics](/fr/reputations/durotar-supply-and-logistics/) juste à côté de la Crossroads (/way 50.0 29.2).
 * **Letters of Recommendation.** Chaque marchand d'artisanat du camp vend ensuite une Letter of Recommendation pour son métier. La lettre est liée quand équipée et va à un artisan avec 300 de compétence. On ne sait pas si l'on peut acheter une deuxième lettre après en avoir donné une.
 
@@ -80,6 +82,8 @@ Chaque lettre lance une quête Prove Your Work pour l'artisan. Ensuite, l'artisa
 | Engineering | 1 Salt Shaker, 3 Thorium Tube, 5 Dense Dynamite |
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
+
+C'est la liste de la Horde. Il n'est pas confirmé que l'Alliance ait besoin d'exactement la même chose, vérifie donc ta quête avant d'acheter quoi que ce soit.
 
 | Vessel | Composant rare | Donjon | PNJ de quête |
 |---|---|---|---|
@@ -100,6 +104,8 @@ Chaque lettre lance une quête Prove Your Work pour l'artisan. Ensuite, l'artisa
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
 Quelques détails des chaînes sont connus. L'alchimiste allume des champignons dans le bon ordre à Jaedenar et fabrique au puits de lune corrompu sur place. Le forgeron a besoin de plans d'enclume de 20 Dark Iron Bar. L'enchanteur a besoin de 4 Illusion Dust pour une lanterne et fabrique près d'une Sacred Moonstone. L'ingénieur résout une énigme de pylônes à Un'Goro Crater et construit une bombe de 3 Fused Wiring, 1 Thorium Tube et 6 Dense Blasting Powder. Le tailleur file une Spool of Moonthread à un puits de lune, avec 5 de chaque : Linen, Woolen, Silk, Mageweave et Runecloth Moonthread.
+
+Prévois deux passages dans le donjon par artisan : le premier composant rare est rendu pour la recette, le second va dans le vessel. Pour l'énigme des pylônes, le cristal bleu va dans le pylône nord, le rouge dans celui de l'est et le jaune dans celui de l'ouest. Le brazier se fabrique à n'importe quelle enclume ; la lens, les drums et le shroud se fabriquent n'importe où.
 
 ## Pas encore connu : le rituel, Archimonde et The Wild King
 

@@ -18,7 +18,7 @@
     },
     {
      "name": "Thaloruun, Crown of the Wild King",
-     "source": "Valdrus Blackthorne in Mount Hyjal"
+     "source": "The Wild King in Mount Hyjal"
     },
     {
      "name": "Helm of the Unbreakable",
@@ -69,7 +69,7 @@
     },
     {
      "name": "Cloak of the Verdant Conclave",
-     "source": "Mave Whisperwind in Mount Hyjal"
+     "source": "Council of Thorns in Mount Hyjal"
     },
     {
      "name": "Regent's Veil",
@@ -82,11 +82,11 @@
    "items": [
     {
      "name": "Breastplate of Glory",
-     "source": "Valdrus Blackthorne in Mount Hyjal (Token)"
+     "source": "The Wild King in Mount Hyjal (Token)"
     },
     {
      "name": "Warden's Resolve",
-     "source": "The Barrow Deeps"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Premier Warlord's Mortarplate Armor",
@@ -150,7 +150,7 @@
    "items": [
     {
      "name": "Mortal King Legguards",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Legplates of Glory",
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Band of Fallen Ambition",
-     "source": "The Barrow Deeps"
+     "source": "The Wild King (Hyjal Summit)"
     },
     {
      "name": "Warden's Signet of Vigilance",
@@ -260,7 +260,7 @@
     },
     {
      "name": "Amalgamation Splitter",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -290,7 +290,7 @@
     },
     {
      "name": "Wraithfang Knives",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Dragonslayer's Javelin",

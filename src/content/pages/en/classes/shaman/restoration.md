@@ -3,7 +3,7 @@ title: "Restoration Shaman guide for WoW Forever"
 metaTitle: "WoW Forever Restoration Shaman: healing build, totems, mana"
 description: "The Restoration Shaman in WoW Forever: the level 60 healing build, Water Shield, Riptide and Chain Heal, totems, mana, stats and races."
 short: "Restoration Shaman"
-updated: 2026-12-16
+updated: 2026-12-22
 lang: en
 faq:
   - q: "Is Restoration Shaman a good healer in WoW Forever?"
@@ -156,6 +156,8 @@ At level 60 the priority is: healing power, critical strike chance, haste, Intel
 **Weapon.** Healing power and spell power, then Intellect. A one-handed weapon with a shield is usually best, but a better staff is fine too.
 
 **Totems.** The relic slot of the Shaman. Still rare; look for one that helps your mana.
+
+**BiS.** The [pre-raid BiS list](/bis/forever/preraid/shaman-restoration/) and the [Phase 1 BiS list](/bis/forever/p1/shaman-restoration/) show which items to aim for, from dungeons up to Hyjal Summit and the Barrow Deeps.
 
 ## Enchants and consumables
 

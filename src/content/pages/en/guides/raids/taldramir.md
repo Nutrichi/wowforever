@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: the legendary staff step by step"
 metaTitle: "WoW Forever Taldramir: the legendary healer staff, every step"
 description: "How to get Taldramir, the Whispering Wood in WoW Forever: the Twisted Bough from Hyjal Summit, the quests in Moonglade, 25 Undying Leaves, six crafted vessels and what is still unknown."
 short: "Taldramir"
-updated: 2026-12-21
+updated: 2026-12-22
 lang: en
 faq:
   - q: "How do you start the Taldramir questline?"
@@ -15,6 +15,8 @@ faq:
   - q: "Which professions does the Taldramir questline need?"
     a: "Six vessels from crafters with 300 skill: Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking and Tailoring. Each crafter needs a Letter of Recommendation and a rare reagent from a dungeon."
 sources:
+  - name: "Mobalytics, how to get Taldramir"
+    url: "https://mobalytics.gg/wow-forever/guides/taldramir-legendary-staff"
   - name: "Method, how to get Taldramir"
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
@@ -63,7 +65,7 @@ Taldramir has 40 Intellect, 16 Spirit and up to 188 healing. Its healing spells 
 
 After the book, Zavirax and Elaren each have a new quest.
 
-* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> from Zavirax asks for 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Every boss in Hyjal Summit has a chance to drop one, so this can take a few weeks. Hand them in to Zavirax.
+* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> from Zavirax asks for 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Every boss in Hyjal Summit has a chance to drop one, so this can take a few weeks. Hand them in to Zavirax. The leaves are Bind on Pickup, so the owner of the staff has to loot all 25.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> from Elaren gives <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, the shopping list for the six vessels. Hand it in at the supply camp of your faction: the [Azeroth Commerce Authority](/reputations/azeroth-commerce-authority/) at Three Corners in Redridge Mountains (/way 10.5 72.7), or [Durotar Supply and Logistics](/reputations/durotar-supply-and-logistics/) outside the Crossroads (/way 50.0 29.2).
 * **Letters of Recommendation.** Every crafting vendor at the camp then sells a Letter of Recommendation for its profession. The letter is Bind on Equip and goes to a crafter with 300 skill. Whether you can buy a second letter after handing one out is not known.
 
@@ -79,6 +81,8 @@ Each letter starts a Prove Your Work quest for the crafter. After that the craft
 | Engineering | 1 Salt Shaker, 3 Thorium Tube, 5 Dense Dynamite |
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
+
+This is the list of the Horde. Whether the Alliance needs exactly the same is not confirmed, so check your quest before you buy anything.
 
 | Vessel | Rare reagent | Dungeon | Quest NPC |
 |---|---|---|---|
@@ -99,6 +103,8 @@ Each letter starts a Prove Your Work quest for the crafter. After that the craft
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
 A few details of the quest lines are known. The Alchemist lights mushrooms in the right order at Jaedenar and crafts at the corrupt moonwell there. The Blacksmith needs anvil plans of 20 Dark Iron Bar. The Enchanter needs 4 Illusion Dust for a lantern and crafts at a Sacred Moonstone. The Engineer solves a pylon puzzle in Un'Goro Crater and builds a bomb of 3 Fused Wiring, 1 Thorium Tube and 6 Dense Blasting Powder. The Tailor spins a Spool of Moonthread at a moonwell, from 5 each of Linen, Woolen, Silk, Mageweave and Runecloth Moonthread.
+
+Plan two runs of the dungeon per crafter: the first rare reagent is handed in for the recipe, the second goes into the vessel. In the pylon puzzle the blue crystal goes into the north pylon, the red one into the east and the yellow one into the west. The brazier can be made at any anvil; the lens, the drums and the shroud can be made anywhere.
 
 ## Not known yet: the ritual, Archimonde and The Wild King
 

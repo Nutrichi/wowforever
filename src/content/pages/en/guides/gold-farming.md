@@ -3,7 +3,7 @@ title: "Gold farming in WoW Forever: farms from level 16 to 60"
 metaTitle: "WoW Forever gold farming: the best farms from level 16 to 60"
 description: "Where to farm gold in WoW Forever: easy farms while you level, elementals in Arathi, Runecloth in Winterspring, a solo Zul'Farrak run of 60 to 70 gold an hour and profession cooldowns."
 short: "Gold farming"
-updated: 2026-12-20
+updated: 2026-12-22
 lang: en
 faq:
   - q: "What is the best gold farm in WoW Forever?"
@@ -13,6 +13,8 @@ faq:
   - q: "How many dungeons can you run per hour in WoW Forever?"
     a: "Five instances per hour, like Classic Era. A run of 30 minutes stays well below that limit."
 sources:
+  - name: "Wowhead, Shaper's Terrace"
+    url: "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
   - name: "Nutri on YouTube, the Zul'Farrak farm"
     url: "https://www.youtube.com/watch?v=qyiK84vnzew"
   - name: "Icy Veins, the elementals in Arathi"
@@ -74,3 +76,4 @@ A few crafts can only be made every two to four days and sell for good gold. Moo
 - **Blackmaw Hold.** A room of Blackmaw Devotees was farmed for silver and Motes of Unstable Magic. A hotfix took away their loot, and Blizzard took back the gold and [suspended the worst abusers](/news/blizzard-suspends-the-blackmaw-hold-gold-farmers/).
 - **Fast dungeon resets.** Since 23 November you can enter 5 instances per hour instead of 10, which [stops runs under 12 minutes](/news/dungeon-farms-under-12-minutes-hit-the-new-limit/) such as Krol'dok Stronghold.
 - **The Obsidian Sentinel.** The boss in Uldaman [drops loot again](/news/obsidian-sentinel-drops-loot-again-at-half-price/), but every item sells for half.
+- **Shaper's Terrace.** Mages pulled large groups alone and jumped over a crystal near the last boss, for 150 to 180 gold an hour. In December a hotfix gave the Lashers [a ranged Poison Bolt](/news/a-mage-gold-farm-in-shapers-terrace-is-hotfixed/).

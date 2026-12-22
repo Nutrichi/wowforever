@@ -3,7 +3,7 @@ title: "Farmare oro in WoW Forever: farm dal livello 16 al 60"
 metaTitle: "Farmare oro in WoW Forever: le migliori farm dal livello 16 al 60"
 description: "Dove farmare oro in WoW Forever: farm facili mentre sali di livello, elementali in Arathi, Runecloth a Winterspring, Zul'Farrak in solitaria per 60-70 oro all'ora e i tempi di recupero delle professioni."
 short: "Farmare oro"
-updated: 2026-12-20
+updated: 2026-12-22
 lang: it
 manual: true
 faq:
@@ -14,6 +14,8 @@ faq:
   - q: "Quanti dungeon all'ora in WoW Forever?"
     a: "Cinque istanze all'ora, come in Classic Era. Un run di 30 minuti resta ben sotto."
 sources:
+  - name: "Wowhead, Shaper's Terrace"
+    url: "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
   - name: "Nutri su YouTube, la farm di Zul'Farrak"
     url: "https://www.youtube.com/watch?v=qyiK84vnzew"
   - name: "Icy Veins, gli elementali di Arathi"
@@ -75,3 +77,4 @@ Alcune creazioni si possono fare solo ogni due-quattro giorni e rendono bene. Il
 - **Blackmaw Hold.** Una sala di Blackmaw Devotees veniva farmata per argento e Motes of Unstable Magic. Una correzione ha tolto il bottino, e Blizzard si è ripresa l'oro e ha [sospeso i peggiori abusatori](/it/news/blizzard-suspends-the-blackmaw-hold-gold-farmers/).
 - **Reset rapidi dei dungeon.** Dal 23 novembre puoi entrare in 5 istanze all'ora invece di 10, il che [ferma i run sotto i 12 minuti](/it/news/dungeon-farms-under-12-minutes-hit-the-new-limit/) come Krol'dok Stronghold.
 - **L'Obsidian Sentinel.** Il boss di Uldaman [lascia di nuovo bottino](/it/news/obsidian-sentinel-drops-loot-again-at-half-price/), ma ogni oggetto si vende a metà prezzo.
+- **Shaper's Terrace.** I Mage attiravano da soli grandi gruppi e saltavano sopra un cristallo vicino all'ultimo boss, per 150-180 monete d'oro all'ora. A dicembre una correzione ha dato ai Lasher [un Poison Bolt a distanza](/it/news/a-mage-gold-farm-in-shapers-terrace-is-hotfixed/).

@@ -3,7 +3,7 @@ title: "Goldfarmen in WoW Forever: Farmen von Level 16 bis 60"
 metaTitle: "Goldfarmen in WoW Forever: die besten Farmen von Level 16 bis 60"
 description: "Wo du in WoW Forever Gold farmst: leichte Farmen beim Leveln, Elementare in Arathi, Runecloth in Winterspring, Zul'Farrak solo für 60 bis 70 Gold pro Stunde und Berufs-Cooldowns."
 short: "Goldfarmen"
-updated: 2026-12-20
+updated: 2026-12-22
 lang: de
 manual: true
 faq:
@@ -14,6 +14,8 @@ faq:
   - q: "Wie viele Dungeons darfst du pro Stunde in WoW Forever?"
     a: "Fünf Instanzen pro Stunde, wie in Classic Era. Ein Run von 30 Minuten bleibt weit darunter."
 sources:
+  - name: "Wowhead, Shaper's Terrace"
+    url: "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
   - name: "Nutri auf YouTube, die Farm in Zul'Farrak"
     url: "https://www.youtube.com/watch?v=qyiK84vnzew"
   - name: "Icy Veins, die Elementare in Arathi"
@@ -75,3 +77,4 @@ Einige Herstellungen gehen nur alle zwei bis vier Tage und bringen gutes Gold. M
 - **Blackmaw Hold.** Ein Raum voller Blackmaw Devotees wurde für Silber und Motes of Unstable Magic gefarmt. Ein Hotfix nahm ihnen die Beute, und Blizzard holte das Gold zurück und [sperrte die schlimmsten Ausnutzer](/de/news/blizzard-suspends-the-blackmaw-hold-gold-farmers/).
 - **Schnelle Dungeon-Resets.** Seit dem 23. November darfst du 5 statt 10 Instanzen pro Stunde betreten, und das [stoppt Runs unter 12 Minuten](/de/news/dungeon-farms-under-12-minutes-hit-the-new-limit/) wie in Krol'dok Stronghold.
 - **Der Obsidian Sentinel.** Der Boss in Uldaman [droppt wieder Beute](/de/news/obsidian-sentinel-drops-loot-again-at-half-price/), aber jedes Item verkauft sich nur für die Hälfte.
+- **Shaper's Terrace.** Mages zogen dort allein große Gruppen und sprangen über einen Kristall beim letzten Boss, für 150 bis 180 Gold pro Stunde. Im Dezember gab ein Hotfix den Lashers [einen Poison Bolt aus der Entfernung](/de/news/a-mage-gold-farm-in-shapers-terrace-is-hotfixed/).

@@ -14,7 +14,7 @@
    "items": [
     {
      "name": "Starsong Circlet",
-     "source": "Lady Starsong in Hyjal Summit"
+     "source": "Council of Thorns (Hyjal Summit)"
     },
     {
      "name": "Crown of the Hollow Queen",
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -48,7 +48,7 @@
    "items": [
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Auroral Epaulets",
@@ -56,7 +56,7 @@
     },
     {
      "name": "Mantle of Malignant Ascension",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -69,7 +69,7 @@
     },
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Sapphiron Drape",
@@ -90,7 +90,7 @@
     },
     {
      "name": "Darlissa's Embrace",
-     "source": "Darlissa in The Barrow Deeps"
+     "source": "Ravus and Darlissa in The Barrow Deeps"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "items": [
     {
      "name": "Bracers of the Unmade King",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Tearfall Bracers",
@@ -116,11 +116,11 @@
    "items": [
     {
      "name": "Songwood Grasps",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Grips of Influence",
@@ -141,7 +141,7 @@
     },
     {
      "name": "Cincture of Possession",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
     }
    ]
   },
@@ -154,7 +154,7 @@
     },
     {
      "name": "Legwraps of Gathering Flame",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Cabochon-Stitched Leggings",
@@ -171,7 +171,7 @@
     },
     {
      "name": "Footpads of Secret Trysts",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
     },
     {
      "name": "Grovekeeper Stompers",
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -205,7 +205,7 @@
     },
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -226,7 +226,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -243,7 +243,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -256,7 +256,7 @@
     },
     {
      "name": "Astralthorn Dagger",
-     "source": "Lady Starsong in Hyjal Summit"
+     "source": "Council of Thorns (Hyjal Summit)"
     },
     {
      "name": "Bandalar's Grasp",
@@ -307,7 +307,7 @@
     },
     {
      "name": "Idol of the Wild Court",
-     "source": "Lady Starsong in Hyjal Summit"
+     "source": "Council of Thorns (Hyjal Summit)"
     },
     {
      "name": "Idol of the Moon",
@@ -339,7 +339,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -364,7 +364,7 @@
     },
     {
      "name": "Mantle of Malignant Ascension",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -377,7 +377,7 @@
     },
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Sapphiron Drape",
@@ -398,7 +398,7 @@
     },
     {
      "name": "Darlissa's Embrace",
-     "source": "Darlissa in The Barrow Deeps"
+     "source": "Ravus and Darlissa in The Barrow Deeps"
     }
    ]
   },
@@ -407,7 +407,7 @@
    "items": [
     {
      "name": "Bracers of the Unmade King",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Tearfall Bracers",

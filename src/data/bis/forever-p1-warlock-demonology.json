@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -48,11 +48,11 @@
    "items": [
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Dreamless Sky Epaulets",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "source": "Nythus the Dreambound (Hyjal Summit)"
     },
     {
      "name": "Demonheart Spaulders",
@@ -65,7 +65,7 @@
    "items": [
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Decayer's Drape",
@@ -103,7 +103,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -112,7 +112,7 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Mirewoven Mitts",
@@ -176,7 +176,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Channeler's Ring",
@@ -331,7 +331,7 @@
    "items": [
     {
      "name": "King's Covenant",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Shockseed Amulet",
@@ -365,7 +365,7 @@
    "items": [
     {
      "name": "Astral Veil",
-     "source": "Vaelorian in Hyjal Summit"
+     "source": "Time-Lost Battalion in Hyjal Summit"
     },
     {
      "name": "Decayer's Drape",
@@ -403,7 +403,7 @@
     },
     {
      "name": "Bracers of the Unmade King",
-     "source": "Valdrus Blackthorne in Hyjal Summit"
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },

@@ -3,7 +3,7 @@ title: "Goud farmen in WoW Forever: farms van level 16 tot 60"
 metaTitle: "Goud farmen in WoW Forever: de beste farms van level 16 tot 60"
 description: "Waar je goud farmt in WoW Forever: makkelijke farms tijdens het levelen, elementals in Arathi, Runecloth in Winterspring, Zul'Farrak solo voor 60 tot 70 goud per uur en beroepscooldowns."
 short: "Goud farmen"
-updated: 2026-12-20
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -14,6 +14,8 @@ faq:
   - q: "Hoeveel dungeons mag je per uur doen in WoW Forever?"
     a: "Vijf instances per uur, zoals in Classic Era. Een run van 30 minuten blijft ruim onder die grens."
 sources:
+  - name: "Wowhead, Shaper's Terrace"
+    url: "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
   - name: "Nutri op YouTube, de farm in Zul'Farrak"
     url: "https://www.youtube.com/watch?v=qyiK84vnzew"
   - name: "Icy Veins, de elementals in Arathi"
@@ -75,3 +77,4 @@ Een paar crafts kun je maar om de twee tot vier dagen maken, en ze brengen goed 
 - **Blackmaw Hold.** Een zaal Blackmaw Devotees werd gefarmd voor zilver en Motes of Unstable Magic. Een hotfix nam hun loot weg, en Blizzard haalde het goud terug en [schorste de ergste misbruikers](/nl/news/blizzard-suspends-the-blackmaw-hold-gold-farmers/).
 - **Snelle dungeonresets.** Sinds 23 november mag je 5 instances per uur in in plaats van 10, en dat [stopt runs onder 12 minuten](/nl/news/dungeon-farms-under-12-minutes-hit-the-new-limit/) zoals Krol'dok Stronghold.
 - **De Obsidian Sentinel.** De baas in Uldaman [laat weer loot vallen](/nl/news/obsidian-sentinel-drops-loot-again-at-half-price/), maar elk item verkoopt voor de helft.
+- **Shaper's Terrace.** Mages trokken er alleen grote groepen en sprongen over een kristal bij de laatste baas, voor 150 tot 180 goud per uur. In december gaf een hotfix de Lashers [een Poison Bolt van op afstand](/nl/news/a-mage-gold-farm-in-shapers-terrace-is-hotfixed/).

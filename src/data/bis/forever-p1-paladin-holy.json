@@ -1,603 +1,611 @@
 {
-  "expansion": "forever",
-  "phase": "p1",
-  "class": "paladin",
-  "spec": "holy",
-  "role": "Healer",
-  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
-  "updated": "2026-12-16",
-  "enchants": [],
-  "gems": [],
-  "slots": [
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "paladin",
+ "spec": "holy",
+ "role": "Healer",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-22",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
     {
-      "slot": "Head",
-      "items": [
-        {
-          "name": "Soulforge Crown",
-          "source": "Tier 0.5 quest chain"
-        },
-        {
-          "name": "Living Crown",
-          "source": "Crafted with Leatherworking"
-        },
-        {
-          "name": "Justice Headpiece",
-          "source": "Corrupted Helm of the Sentinel from Onyxia (Onyxia's Lair)"
-        }
-      ]
+     "name": "Hood of Twisted Renewal",
+     "source": "Ancient of Decay (Hyjal Summit)"
     },
     {
-      "slot": "Neck",
-      "items": [
-        {
-          "name": "Whisperchain Amulet",
-          "source": "Kathris (Hyjal Summit)"
-        },
-        {
-          "name": "Animated Chain Necklace",
-          "source": "Ramstein the Gorger (Stratholme)"
-        },
-        {
-          "name": "Jeweled Amulet of Cainwyn",
-          "source": "World drop"
-        }
-      ]
+     "name": "Soulforge Crown",
+     "source": "Tier 0.5 quest chain"
     },
     {
-      "slot": "Shoulders",
-      "items": [
-        {
-          "name": "Justice Epaulets",
-          "source": "Corrupted Pauldrons of the Sentinel from Kathris (Hyjal Summit)"
-        },
-        {
-          "name": "Theramore Mantle",
-          "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
-        },
-        {
-          "name": "Sunken Spaulders",
-          "source": "Gharalis the Abyssal (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Back",
-      "items": [
-        {
-          "name": "Hide of the Wild",
-          "source": "Crafted with Leatherworking"
-        },
-        {
-          "name": "Shroud of Vitality",
-          "source": "Elder Minderel (Hyjal Summit)"
-        },
-        {
-          "name": "Sapphiron Drape",
-          "source": "Onyxia in Onyxia's Lair"
-        }
-      ]
-    },
-    {
-      "slot": "Chest",
-      "items": [
-        {
-          "name": "Justice Tunic",
-          "source": "Corrupted Chestguard of the Sentinel from The Wild King (Hyjal Summit)"
-        },
-        {
-          "name": "Gloomhide Chestguard",
-          "source": "Old Gloomlurker (Hyjal Summit)"
-        },
-        {
-          "name": "Crownroar Chestplate",
-          "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
-        }
-      ]
-    },
-    {
-      "slot": "Wrists",
-      "items": [
-        {
-          "name": "Snowdrift Bindings",
-          "source": "Elder Minderel (Hyjal Summit)"
-        },
-        {
-          "name": "Deepwell Armguards",
-          "source": "Chillhowl (The Barrow Deeps)"
-        },
-        {
-          "name": "Rootsilk Cuffs",
-          "source": "Zone Drop (The Barrow Deeps)"
-        }
-      ]
-    },
-    {
-      "slot": "Hands",
-      "items": [
-        {
-          "name": "Premier Champion's Lamellar Gloves",
-          "source": "PvP"
-        },
-        {
-          "name": "Venomclasp Gauntlets",
-          "source": "Khalith the Dreadspinner (The Barrow Deeps)"
-        },
-        {
-          "name": "Hands of the Ancestors",
-          "source": "Elder Tangleclaw (The Barrow Deeps)"
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "items": [
-        {
-          "name": "Belt of Restorative Gales",
-          "source": "Sylvestris Dusksong (Hyjal Summit)"
-        },
-        {
-          "name": "Sash of Mercy",
-          "source": "World drop"
-        },
-        {
-          "name": "Girdle of Soothing Winds",
-          "source": "Sylvestris Dusksong (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Legs",
-      "items": [
-        {
-          "name": "Justice Legplates",
-          "source": "Corrupted Leggings of the Sentinel, drop not found yet"
-        },
-        {
-          "name": "Miststalker Leggings",
-          "source": "Old Gloomlurker in Hyjal Summit"
-        },
-        {
-          "name": "Martyr's Legplates",
-          "source": "Crafted with Blacksmithing"
-        }
-      ]
-    },
-    {
-      "slot": "Feet",
-      "items": [
-        {
-          "name": "Justice Treads",
-          "source": "Corrupted Boots of the Sentinel from Tracker Stillwind (Hyjal Summit)"
-        },
-        {
-          "name": "Broodweaver's Sabatons",
-          "source": "Khalith the Dreadspinner (The Barrow Deeps)"
-        },
-        {
-          "name": "Boots of Gentle Rain",
-          "source": "Gharalis the Abyssal (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Ring 1",
-      "items": [
-        {
-          "name": "Darkened Apotheosis Signet",
-          "source": "The Wild King (Hyjal Summit)"
-        },
-        {
-          "name": "Votive Ring",
-          "source": "Bandalar, Summit Guardian (Hyjal Summit)"
-        },
-        {
-          "name": "Fordring's Seal",
-          "source": "Reward from the quest In Dreams"
-        }
-      ]
-    },
-    {
-      "slot": "Ring 2",
-      "items": [
-        {
-          "name": "Warden's Signet of Resolve",
-          "source": "The Watchers (Exalted)"
-        },
-        {
-          "name": "Votive Ring",
-          "source": "Bandalar, Summit Guardian (Hyjal Summit)"
-        },
-        {
-          "name": "Fordring's Seal",
-          "source": "Reward from the quest In Dreams"
-        }
-      ]
-    },
-    {
-      "slot": "Trinket 1",
-      "items": [
-        {
-          "name": "Serenity Field",
-          "source": "Reals vendor in Booty Bay (125 Reals)"
-        },
-        {
-          "name": "Second Wind",
-          "source": "Golem Lord Argelmach (Blackrock Depths)"
-        },
-        {
-          "name": "Burst of Knowledge",
-          "source": "Ambassador Flamelash (Blackrock Depths)"
-        }
-      ]
-    },
-    {
-      "slot": "Trinket 2",
-      "items": [
-        {
-          "name": "Royal Seal of Eldre'Thalas",
-          "source": "Reward from the quest The Light and How To Swing It"
-        },
-        {
-          "name": "Second Wind",
-          "source": "Golem Lord Argelmach (Blackrock Depths)"
-        },
-        {
-          "name": "Burst of Knowledge",
-          "source": "Ambassador Flamelash (Blackrock Depths)"
-        }
-      ]
-    },
-    {
-      "slot": "Main-Hand",
-      "items": [
-        {
-          "name": "Matron's Call",
-          "source": "Onyxia (Onyxia's Lair)"
-        },
-        {
-          "name": "Masterwork Crimson Hammer",
-          "source": "Crimson Hammersmith (Stratholme)"
-        }
-      ]
-    },
-    {
-      "slot": "Off-Hand",
-      "items": [
-        {
-          "name": "Evergreen Shield",
-          "source": "Crafted with Blacksmithing"
-        },
-        {
-          "name": "Lei of the Lifegiver",
-          "source": "Frostwolf Clan / Stormpike Guard (Exalted)"
-        },
-        {
-          "name": "Despair's End",
-          "source": "Nythus the Dreambound (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Two-Hand",
-      "items": [
-        {
-          "name": "Hammer of the Grand Crusader",
-          "source": "Grand Crusader Dathrohan (Stratholme)"
-        }
-      ]
-    },
-    {
-      "slot": "Libram",
-      "items": [
-        {
-          "name": "Libram of Infusion",
-          "source": "Crafted with Enchanting"
-        },
-        {
-          "name": "Libram of Economy",
-          "source": "Reals vendor in Booty Bay (50 Reals)"
-        },
-        {
-          "name": "Libram of Holy Alacrity",
-          "source": "Crafted with Enchanting"
-        }
-      ]
+     "name": "Living Crown",
+     "source": "Crafted with Leatherworking"
     }
-  ],
-  "horde": [
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
     {
-      "slot": "Head",
-      "items": [
-        {
-          "name": "Soulforge Crown",
-          "source": "Tier 0.5 quest chain"
-        },
-        {
-          "name": "Living Crown",
-          "source": "Crafted with Leatherworking"
-        },
-        {
-          "name": "Justice Headpiece",
-          "source": "Corrupted Helm of the Sentinel from Onyxia (Onyxia's Lair)"
-        }
-      ]
+     "name": "Umbrinoth's Heart",
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
-      "slot": "Neck",
-      "items": [
-        {
-          "name": "Whisperchain Amulet",
-          "source": "Kathris (Hyjal Summit)"
-        },
-        {
-          "name": "Animated Chain Necklace",
-          "source": "Ramstein the Gorger (Stratholme)"
-        },
-        {
-          "name": "Jeweled Amulet of Cainwyn",
-          "source": "World drop"
-        }
-      ]
+     "name": "Whisperchain Amulet",
+     "source": "Kathris (Hyjal Summit)"
     },
     {
-      "slot": "Shoulders",
-      "items": [
-        {
-          "name": "Justice Epaulets",
-          "source": "Corrupted Pauldrons of the Sentinel from Kathris (Hyjal Summit)"
-        },
-        {
-          "name": "Darkspear Mantle",
-          "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
-        },
-        {
-          "name": "Sunken Spaulders",
-          "source": "Gharalis the Abyssal (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Back",
-      "items": [
-        {
-          "name": "Hide of the Wild",
-          "source": "Crafted with Leatherworking"
-        },
-        {
-          "name": "Shroud of Vitality",
-          "source": "Elder Minderel (Hyjal Summit)"
-        },
-        {
-          "name": "Sapphiron Drape",
-          "source": "Onyxia (Onyxia's Lair)"
-        }
-      ]
-    },
-    {
-      "slot": "Chest",
-      "items": [
-        {
-          "name": "Justice Tunic",
-          "source": "Corrupted Chestguard of the Sentinel from The Wild King (Hyjal Summit)"
-        },
-        {
-          "name": "Gloomhide Chestguard",
-          "source": "Old Gloomlurker (Hyjal Summit)"
-        },
-        {
-          "name": "Crownroar Chestplate",
-          "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
-        }
-      ]
-    },
-    {
-      "slot": "Wrists",
-      "items": [
-        {
-          "name": "Snowdrift Bindings",
-          "source": "Elder Minderel (Hyjal Summit)"
-        },
-        {
-          "name": "Deepwell Armguards",
-          "source": "Chillhowl (The Barrow Deeps)"
-        },
-        {
-          "name": "Rootsilk Cuffs",
-          "source": "Zone Drop (The Barrow Deeps)"
-        }
-      ]
-    },
-    {
-      "slot": "Hands",
-      "items": [
-        {
-          "name": "Premier Champion's Lamellar Gloves",
-          "source": "PvP"
-        },
-        {
-          "name": "Venomclasp Gauntlets",
-          "source": "Khalith the Dreadspinner (The Barrow Deeps)"
-        },
-        {
-          "name": "Hands of the Ancestors",
-          "source": "Elder Tangleclaw (The Barrow Deeps)"
-        }
-      ]
-    },
-    {
-      "slot": "Waist",
-      "items": [
-        {
-          "name": "Belt of Restorative Gales",
-          "source": "Sylvestris Dusksong (Hyjal Summit)"
-        },
-        {
-          "name": "Sash of Mercy",
-          "source": "World drop"
-        },
-        {
-          "name": "Girdle of Soothing Winds",
-          "source": "Sylvestris Dusksong (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Legs",
-      "items": [
-        {
-          "name": "Justice Legplates",
-          "source": "Corrupted Leggings of the Sentinel, drop not found yet"
-        },
-        {
-          "name": "Miststalker Leggings",
-          "source": "Old Gloomlurker (Hyjal Summit)"
-        },
-        {
-          "name": "Martyr's Legplates",
-          "source": "Crafted with Blacksmithing"
-        }
-      ]
-    },
-    {
-      "slot": "Feet",
-      "items": [
-        {
-          "name": "Justice Treads",
-          "source": "Corrupted Boots of the Sentinel from Tracker Stillwind (Hyjal Summit)"
-        },
-        {
-          "name": "Broodweaver's Sabatons",
-          "source": "Khalith the Dreadspinner (The Barrow Deeps)"
-        },
-        {
-          "name": "Boots of Gentle Rain",
-          "source": "Gharalis the Abyssal (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Ring 1",
-      "items": [
-        {
-          "name": "Darkened Apotheosis Signet",
-          "source": "The Wild King (Hyjal Summit)"
-        },
-        {
-          "name": "Votive Ring",
-          "source": "Bandalar, Summit Guardian (Hyjal Summit)"
-        },
-        {
-          "name": "Fordring's Seal",
-          "source": "Reward from the quest In Dreams"
-        }
-      ]
-    },
-    {
-      "slot": "Ring 2",
-      "items": [
-        {
-          "name": "Warden's Signet of Resolve",
-          "source": "The Watchers (Exalted)"
-        },
-        {
-          "name": "Votive Ring",
-          "source": "Bandalar, Summit Guardian (Hyjal Summit)"
-        },
-        {
-          "name": "Fordring's Seal",
-          "source": "Reward from the quest In Dreams"
-        }
-      ]
-    },
-    {
-      "slot": "Trinket 1",
-      "items": [
-        {
-          "name": "Serenity Field",
-          "source": "Reals vendor in Booty Bay (125 Reals)"
-        },
-        {
-          "name": "Second Wind",
-          "source": "Golem Lord Argelmach (Blackrock Depths)"
-        },
-        {
-          "name": "Burst of Knowledge",
-          "source": "Ambassador Flamelash (Blackrock Depths)"
-        }
-      ]
-    },
-    {
-      "slot": "Trinket 2",
-      "items": [
-        {
-          "name": "Royal Seal of Eldre'Thalas",
-          "source": "Reward from the quest The Light and How To Swing It"
-        },
-        {
-          "name": "Second Wind",
-          "source": "Golem Lord Argelmach (Blackrock Depths)"
-        },
-        {
-          "name": "Burst of Knowledge",
-          "source": "Ambassador Flamelash (Blackrock Depths)"
-        }
-      ]
-    },
-    {
-      "slot": "Main-Hand",
-      "items": [
-        {
-          "name": "Matron's Call",
-          "source": "Onyxia (Onyxia's Lair)"
-        },
-        {
-          "name": "Masterwork Crimson Hammer",
-          "source": "Crimson Hammersmith (Stratholme)"
-        }
-      ]
-    },
-    {
-      "slot": "Off-Hand",
-      "items": [
-        {
-          "name": "Evergreen Shield",
-          "source": "Crafted with Blacksmithing"
-        },
-        {
-          "name": "Lei of the Lifegiver",
-          "source": "Frostwolf Clan / Stormpike Guard (Exalted)"
-        },
-        {
-          "name": "Despair's End",
-          "source": "Nythus the Dreambound (Hyjal Summit)"
-        }
-      ]
-    },
-    {
-      "slot": "Two-Hand",
-      "items": [
-        {
-          "name": "Hammer of the Grand Crusader",
-          "source": "Grand Crusader Dathrohan (Stratholme)"
-        }
-      ]
-    },
-    {
-      "slot": "Libram",
-      "items": [
-        {
-          "name": "Libram of Infusion",
-          "source": "Crafted with Enchanting"
-        },
-        {
-          "name": "Libram of Economy",
-          "source": "Reals vendor in Booty Bay (50 Reals)"
-        },
-        {
-          "name": "Libram of Holy Alacrity",
-          "source": "Crafted with Enchanting"
-        }
-      ]
+     "name": "Animated Chain Necklace",
+     "source": "Ramstein the Gorger (Stratholme)"
     }
-  ]
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Spritewing Mantle",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
+    },
+    {
+     "name": "Justice Epaulets",
+     "source": "Corrupted Pauldrons of the Sentinel from Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Theramore Mantle",
+     "source": "Darkspear Raiders or Theramore Expeditionary Force (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Hide of the Wild",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Shroud of Vitality",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Sapphiron Drape",
+     "source": "Onyxia (Onyxia's Lair)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Gloomhide Chestguard",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Justice Tunic",
+     "source": "Corrupted Chestguard of the Sentinel from The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Crownroar Chestplate",
+     "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Snowdrift Bindings",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Deepwell Armguards",
+     "source": "Chillhowl (The Barrow Deeps)"
+    },
+    {
+     "name": "Rootsilk Cuffs",
+     "source": "Zone Drop (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Gloves of Flourishing Grace",
+     "source": "Council of Thorns (Hyjal Summit)"
+    },
+    {
+     "name": "Venomclasp Gauntlets",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Hands of the Ancestors",
+     "source": "Elder Tangleclaw (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Grovemender's Cinch",
+     "source": "Council of Thorns (Hyjal Summit)"
+    },
+    {
+     "name": "Belt of Restorative Gales",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Sash of Mercy",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Kilt of Eternal Devotion",
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Justice Legplates",
+     "source": "Corrupted Leggings of the Sentinel from Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Martyr's Legplates",
+     "source": "Crafted with Blacksmithing"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Broodweaver's Sabatons",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Justice Treads",
+     "source": "Corrupted Boots of the Sentinel from Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Boots of Gentle Rain",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Darkened Apotheosis Signet",
+     "source": "The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Astraea's Promise",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
+    },
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest The Light and How To Swing It"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Felbrand",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    },
+    {
+     "name": "Matron's Call",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Masterwork Crimson Hammer",
+     "source": "Crimson Hammersmith (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
+    },
+    {
+     "name": "Despair's End",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Hammer of the Grand Crusader",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Libram",
+   "items": [
+    {
+     "name": "Libram of Economy",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Libram of Infusion",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Libram of Holy Alacrity",
+     "source": "Crafted with Enchanting"
+    }
+   ]
+  }
+ ],
+ "horde": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Hood of Twisted Renewal",
+     "source": "Ancient of Decay (Hyjal Summit)"
+    },
+    {
+     "name": "Soulforge Crown",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Living Crown",
+     "source": "Crafted with Leatherworking"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Umbrinoth's Heart",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    },
+    {
+     "name": "Whisperchain Amulet",
+     "source": "Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Animated Chain Necklace",
+     "source": "Ramstein the Gorger (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Spritewing Mantle",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
+    },
+    {
+     "name": "Justice Epaulets",
+     "source": "Corrupted Pauldrons of the Sentinel from Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Darkspear Mantle",
+     "source": "Darkspear Raiders or Theramore Expeditionary Force (Exalted)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Hide of the Wild",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Shroud of Vitality",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Sapphiron Drape",
+     "source": "Onyxia (Onyxia's Lair)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Gloomhide Chestguard",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Justice Tunic",
+     "source": "Corrupted Chestguard of the Sentinel from The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Crownroar Chestplate",
+     "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Snowdrift Bindings",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Deepwell Armguards",
+     "source": "Chillhowl (The Barrow Deeps)"
+    },
+    {
+     "name": "Rootsilk Cuffs",
+     "source": "Zone Drop (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Gloves of Flourishing Grace",
+     "source": "Council of Thorns (Hyjal Summit)"
+    },
+    {
+     "name": "Venomclasp Gauntlets",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Hands of the Ancestors",
+     "source": "Elder Tangleclaw (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Grovemender's Cinch",
+     "source": "Council of Thorns (Hyjal Summit)"
+    },
+    {
+     "name": "Belt of Restorative Gales",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Sash of Mercy",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Kilt of Eternal Devotion",
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Justice Legplates",
+     "source": "Corrupted Leggings of the Sentinel from Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Martyr's Legplates",
+     "source": "Crafted with Blacksmithing"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Broodweaver's Sabatons",
+     "source": "Khalith the Dreadspinner (The Barrow Deeps)"
+    },
+    {
+     "name": "Justice Treads",
+     "source": "Corrupted Boots of the Sentinel from Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Boots of Gentle Rain",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Darkened Apotheosis Signet",
+     "source": "The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Astraea's Promise",
+     "source": "Time-Lost Battalion (Hyjal Summit)"
+    },
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest The Light and How To Swing It"
+    },
+    {
+     "name": "Second Wind",
+     "source": "Golem Lord Argelmach (Blackrock Depths)"
+    },
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Felbrand",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    },
+    {
+     "name": "Matron's Call",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Masterwork Crimson Hammer",
+     "source": "Crimson Hammersmith (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
+    },
+    {
+     "name": "Despair's End",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Hammer of the Grand Crusader",
+     "source": "Grand Crusader Dathrohan (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Libram",
+   "items": [
+    {
+     "name": "Libram of Economy",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    },
+    {
+     "name": "Libram of Infusion",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Libram of Holy Alacrity",
+     "source": "Crafted with Enchanting"
+    }
+   ]
+  }
+ ]
 }

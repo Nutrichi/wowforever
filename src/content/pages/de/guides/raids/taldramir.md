@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: der legendäre Stab Schritt für Schritt"
 metaTitle: "WoW Forever Taldramir: der legendäre Heilerstab, jeder Schritt"
 description: "So bekommst du Taldramir, the Whispering Wood in WoW Forever: die Twisted Bough aus Hyjal Summit, die Quests in Moonglade, 25 Undying Leaves, sechs hergestellte Vessels und was noch unbekannt ist."
 short: "Taldramir"
-updated: 2026-12-21
+updated: 2026-12-22
 lang: de
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Welche Berufe verlangt die Questreihe von Taldramir?"
     a: "Sechs Vessels von Handwerkern mit 300 Skill: Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking und Tailoring. Jeder Handwerker braucht einen Letter of Recommendation und ein seltenes Reagenz aus einem Dungeon."
 sources:
+  - name: "Mobalytics, how to get Taldramir"
+    url: "https://mobalytics.gg/wow-forever/guides/taldramir-legendary-staff"
   - name: "Method, how to get Taldramir"
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
@@ -64,7 +66,7 @@ Taldramir hat 40 Intellect, 16 Spirit und bis zu 188 Heilung. Seine Heilzauber k
 
 Nach dem Buch haben Zavirax und Elaren je eine neue Quest.
 
-* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> von Zavirax verlangt 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Jeder Boss in Hyjal Summit kann eines fallen lassen, das kann also ein paar Wochen dauern. Gib sie bei Zavirax ab.
+* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> von Zavirax verlangt 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Jeder Boss in Hyjal Summit kann eines fallen lassen, das kann also ein paar Wochen dauern. Gib sie bei Zavirax ab. Die Blätter werden beim Aufheben gebunden, der Besitzer des Stabs muss also alle 25 selbst looten.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> von Elaren gibt <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, die Einkaufsliste für die sechs Vessels. Gib die Quest im Versorgungslager deiner Fraktion ab: bei der [Azeroth Commerce Authority](/de/reputations/azeroth-commerce-authority/) in Three Corners in den Redridge Mountains (/way 10.5 72.7) oder bei [Durotar Supply and Logistics](/de/reputations/durotar-supply-and-logistics/) direkt vor der Crossroads (/way 50.0 29.2).
 * **Letters of Recommendation.** Jeder Berufshändler im Lager verkauft danach einen Letter of Recommendation für seinen Beruf. Der Brief wird beim Anlegen gebunden und geht an einen Handwerker mit 300 Skill. Ob man nach dem Weitergeben einen zweiten Brief kaufen kann, ist nicht bekannt.
 
@@ -80,6 +82,8 @@ Jeder Brief startet eine Prove-Your-Work-Quest für den Handwerker. Danach lernt
 | Engineering | 1 Salt Shaker, 3 Thorium Tube, 5 Dense Dynamite |
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
+
+Das ist die Liste der Horde. Ob die Allianz genau dasselbe braucht, ist nicht bestätigt, also sieh in deiner Quest nach, bevor du etwas kaufst.
 
 | Vessel | Seltenes Reagenz | Dungeon | Quest-NPC |
 |---|---|---|---|
@@ -100,6 +104,8 @@ Jeder Brief startet eine Prove-Your-Work-Quest für den Handwerker. Danach lernt
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
 Einige Details der Questreihen sind bekannt. Der Alchemist zündet in Jaedenar Pilze in der richtigen Reihenfolge an und stellt am verderbten Mondbrunnen dort her. Der Schmied braucht Ambosspläne aus 20 Dark Iron Bar. Der Verzauberer braucht 4 Illusion Dust für eine Laterne und stellt an einem Sacred Moonstone her. Der Ingenieur löst in Un'Goro Crater ein Pylonenrätsel und baut eine Bombe aus 3 Fused Wiring, 1 Thorium Tube und 6 Dense Blasting Powder. Der Schneider spinnt an einem Mondbrunnen eine Spool of Moonthread aus je 5 Linen, Woolen, Silk, Mageweave und Runecloth Moonthread.
+
+Plane pro Handwerker zwei Runs des Dungeons ein: Das erste seltene Reagenz wird für das Rezept abgegeben, das zweite kommt in das Vessel. Beim Pylonenrätsel kommt der blaue Kristall in den nördlichen Pylon, der rote in den östlichen und der gelbe in den westlichen. Das Brazier entsteht an jedem Amboss; Lens, Drums und Shroud lassen sich überall herstellen.
 
 ## Noch unbekannt: das Ritual, Archimonde und The Wild King
 

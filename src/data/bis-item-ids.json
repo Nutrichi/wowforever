@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18469,
+      "id": 18471,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -37509,6 +37509,48 @@
       "id": 272693,
       "icon": "inv_sword_11",
       "quality": 4
+    },
+    "Hood of Twisted Renewal": {
+      "kind": "item",
+      "id": 278247,
+      "icon": "inv_helmet_06",
+      "quality": 4
+    },
+    "Grovemender's Cinch": {
+      "kind": "item",
+      "id": 278392,
+      "icon": "inv_belt_23",
+      "quality": 4
+    },
+    "Kilt of Eternal Devotion": {
+      "kind": "item",
+      "id": 278967,
+      "icon": "inv_pants_mail_08",
+      "quality": 4
+    },
+    "Felbrand": {
+      "kind": "item",
+      "id": 278985,
+      "icon": "inv_sword_31",
+      "quality": 4
+    },
+    "Final Bloom Spaulders": {
+      "kind": "item",
+      "id": 278481,
+      "icon": "inv_misc_desecrated_mailshoulder",
+      "quality": 4
+    },
+    "Totem of Sustaining": {
+      "kind": "item",
+      "id": 23200,
+      "icon": "inv_relics_totemoflife",
+      "quality": 3
+    },
+    "Tidal Totem": {
+      "kind": "item",
+      "id": 272431,
+      "icon": "ability_shaman_manatidetotem",
+      "quality": 3
     }
   }
 }

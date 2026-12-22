@@ -3,7 +3,7 @@ title: "Farmer de l'or dans WoW Forever : du niveau 16 à 60"
 metaTitle: "Farmer de l'or dans WoW Forever : les meilleures farms du niveau 16 à 60"
 description: "Où farmer de l'or dans WoW Forever : des farms faciles en montant de niveau, des élémentaires en Arathi, du Runecloth à Winterspring, Zul'Farrak en solo pour 60 à 70 pièces d'or par heure et les temps de recharge des métiers."
 short: "Farmer de l'or"
-updated: 2026-12-20
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -14,6 +14,8 @@ faq:
   - q: "Combien de donjons par heure dans WoW Forever ?"
     a: "Cinq instances par heure, comme dans Classic Era. Un run de 30 minutes reste bien en dessous."
 sources:
+  - name: "Wowhead, Shaper's Terrace"
+    url: "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
   - name: "Nutri sur YouTube, la farm de Zul'Farrak"
     url: "https://www.youtube.com/watch?v=qyiK84vnzew"
   - name: "Icy Veins, les élémentaires d'Arathi"
@@ -75,3 +77,4 @@ Certaines fabrications ne se font que tous les deux à quatre jours et rapporten
 - **Blackmaw Hold.** Une salle de Blackmaw Devotees était farmée pour l'argent et les Motes of Unstable Magic. Un correctif leur a retiré leur butin, et Blizzard a repris l'or et [suspendu les pires abuseurs](/fr/news/blizzard-suspends-the-blackmaw-hold-gold-farmers/).
 - **Les resets rapides de donjons.** Depuis le 23 novembre, tu peux entrer dans 5 instances par heure au lieu de 10, ce qui [bloque les runs de moins de 12 minutes](/fr/news/dungeon-farms-under-12-minutes-hit-the-new-limit/) comme Krol'dok Stronghold.
 - **L'Obsidian Sentinel.** Le boss d'Uldaman [lâche de nouveau du butin](/fr/news/obsidian-sentinel-drops-loot-again-at-half-price/), mais chaque objet se vend moitié prix.
+- **Shaper's Terrace.** Des Mages y attiraient seuls de grands groupes et sautaient par-dessus un cristal près du dernier boss, pour 150 à 180 pièces d'or par heure. En décembre, un correctif a donné aux Lashers [un Poison Bolt à distance](/fr/news/a-mage-gold-farm-in-shapers-terrace-is-hotfixed/).

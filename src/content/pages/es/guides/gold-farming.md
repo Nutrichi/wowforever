@@ -3,7 +3,7 @@ title: "Farmear oro en WoW Forever: farms del nivel 16 al 60"
 metaTitle: "Farmear oro en WoW Forever: las mejores farms del nivel 16 al 60"
 description: "Dónde farmear oro en WoW Forever: farms fáciles mientras subes de nivel, elementales en Arathi, Runecloth en Winterspring, Zul'Farrak en solitario por 60 a 70 de oro por hora y los tiempos de reutilización de profesiones."
 short: "Farmear oro"
-updated: 2026-12-20
+updated: 2026-12-22
 lang: es
 manual: true
 faq:
@@ -14,6 +14,8 @@ faq:
   - q: "¿Cuántas mazmorras por hora en WoW Forever?"
     a: "Cinco instancias por hora, como en Classic Era. Un run de 30 minutos queda muy por debajo."
 sources:
+  - name: "Wowhead, Shaper's Terrace"
+    url: "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
   - name: "Nutri en YouTube, la farm de Zul'Farrak"
     url: "https://www.youtube.com/watch?v=qyiK84vnzew"
   - name: "Icy Veins, los elementales de Arathi"
@@ -75,3 +77,4 @@ Algunas creaciones solo se pueden hacer cada dos a cuatro días y se venden bien
 - **Blackmaw Hold.** Una sala de Blackmaw Devotees se farmeaba por plata y Motes of Unstable Magic. Una corrección les quitó el botín, y Blizzard recuperó el oro y [suspendió a los peores abusadores](/es/news/blizzard-suspends-the-blackmaw-hold-gold-farmers/).
 - **Reinicios rápidos de mazmorras.** Desde el 23 de noviembre puedes entrar en 5 instancias por hora en vez de 10, lo que [frena los runs de menos de 12 minutos](/es/news/dungeon-farms-under-12-minutes-hit-the-new-limit/) como Krol'dok Stronghold.
 - **El Obsidian Sentinel.** El jefe de Uldaman [vuelve a soltar botín](/es/news/obsidian-sentinel-drops-loot-again-at-half-price/), pero cada objeto se vende por la mitad.
+- **Shaper's Terrace.** Los Mages atraían solos grandes grupos y saltaban sobre un cristal cerca del último jefe, por 150 a 180 de oro por hora. En diciembre una corrección dio a los Lashers [un Poison Bolt a distancia](/es/news/a-mage-gold-farm-in-shapers-terrace-is-hotfixed/).

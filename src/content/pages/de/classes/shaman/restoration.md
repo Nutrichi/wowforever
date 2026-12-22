@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: der Guide"
 metaTitle: "WoW Forever Restoration Shaman: Heilbuild, Totems, Mana"
 description: "Der Restoration Shaman in WoW Forever: der Heilbuild für Level 60, Water Shield, Riptide und Chain Heal, Totems, Mana, Werte und Völker."
 short: "Restoration Shaman"
-updated: 2026-12-16
+updated: 2026-12-22
 lang: de
 manual: true
 faq:
@@ -157,6 +157,8 @@ Auf Level 60 ist die Reihenfolge: Heilkraft, kritische Trefferchance, Tempo, Int
 **Waffe.** Heilkraft und Zaubermacht, dann Intellect. Eine Einhandwaffe mit Schild ist meist am besten, aber ein besserer Stab geht auch.
 
 **Totems.** Der Reliktplatz des Shaman. Noch selten; such eines, das deinem Mana hilft.
+
+**BiS.** Die [Pre-Raid-BiS-Liste](/de/bis/forever/preraid/shaman-restoration/) und die [Phase-1-BiS-Liste](/de/bis/forever/p1/shaman-restoration/) zeigen, auf welche Gegenstände du hinarbeitest, von Dungeons bis Hyjal Summit und den Barrow Deeps.
 
 ## Verzauberungen und Verbrauchsgüter
 

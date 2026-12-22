@@ -116,6 +116,65 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v5
 
+  # Cloudflare Workers (docs/cloudflare/LEESMIJ.md, 13 december 2026): dezelfde
+  # build als static assets. wowforever.be draait hier, GitHub Pages is de
+  # reserve. Alleen bestanden, geen Worker-code (wrangler.jsonc), dus geen
+  # betaalde verzoeken.
+  #
+  # Sinds 22 december 2026 maakt een mislukte upload de run rood, net als een
+  # ontbrekend CLOUDFLARE_API_TOKEN: de bezoeker ziet dan nog de oude versie.
+  workers:
+    needs: build
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: De build van Pages ophalen
+        uses: actions/download-artifact@v5
+        with:
+          name: github-pages
+          path: artifact
+
+      - name: Naar Cloudflare Workers
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+          WRANGLER_HIDE_BANNER: 'true'
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error title=Workers niet gelukt::Geen CLOUDFLARE_API_TOKEN ingesteld, wowforever.be is niet bijgewerkt."
+            exit 1
+          fi
+          mkdir dist && tar -xf artifact/artifact.tar -C dist
+          echo "$(find dist -type f | wc -l) bestanden"
+          scripts/big-files.sh workers
+          if npx --yes wrangler@4 deploy > /tmp/wrangler.txt 2>&1; then
+            tail -20 /tmp/wrangler.txt
+          else
+            tail -40 /tmp/wrangler.txt
+            echo "::error title=Workers niet gelukt::wowforever.be is niet bijgewerkt. $(tail -3 /tmp/wrangler.txt | tr '\n' ' ')"
+            exit 1
+          fi
+
+  # IndexNow en het seintje aan de app, pas als de nieuwe versie op Cloudflare
+  # staat (22 december 2026). Vroeger hingen ze aan de Pages-job, en die loopt
+  # naast de upload: zoekmachines en de app konden dan te vroeg komen kijken.
+  # Bij een geplande run wordt workers overgeslagen; dan draait alleen het
+  # seintje aan de app. Mislukt workers, dan gebeurt hier niets.
+  announce:
+    needs: [build, workers]
+    if: >-
+      !cancelled() && needs.build.result == 'success' &&
+      (needs.workers.result == 'success' ||
+      (github.event_name == 'schedule' && needs.workers.result == 'skipped'))
+    runs-on: ubuntu-latest
+    steps:
       # IndexNow (8 oktober 2026): Bing en de andere zoekmachines van IndexNow
       # meteen laten weten welke posts nieuw zijn. ChatGPT Search en Copilot
       # lezen de index van Bing, dus zo vinden ook die een post snel.
@@ -134,8 +193,8 @@ jobs:
         env:
           INDEXNOW_KEY: af8e1bae12c985be4b0720e37bebd179
         run: |
-          # Even wachten tot GitHub Pages de nieuwe versie overal serveert.
-          sleep 60
+          # Even wachten tot Cloudflare de nieuwe versie overal serveert.
+          sleep 15
           urls=$(curl -s https://wowforever.be/news-sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//')
           for l in "" nl/ fr/ es/ it/ de/; do urls="$urls"$'\n'"https://wowforever.be/$l"; done
           # Ook elke pagina uit de sitemap met een lastmod van de laatste twee dagen
@@ -158,8 +217,9 @@ jobs:
 
       # De iOS-app een seintje geven dat er nieuws is.
       #
-      # Deze stap draait na elke geslaagde deploy, dus ook na de geplande runs
-      # voor Clips en Streams. De Edge Function haalt zelf het manifest op,
+      # Deze stap draait na elke geslaagde upload naar Cloudflare, en ook na de
+      # geplande runs voor Clips en Streams (als herkansing na een mislukte
+      # melding). De Edge Function haalt zelf het manifest op,
       # claimt de nieuwste post in sent_notifications en stuurt alleen als dat
       # claimen lukt. Twee builds achter elkaar leveren dus een melding, en nul
       # als er geen nieuwe post is.
@@ -212,47 +272,3 @@ jobs:
 
           echo "::warning title=Melding niet verstuurd::notify gaf $status. $antwoord"
           exit 0
-
-  # Cloudflare Workers (docs/cloudflare/LEESMIJ.md, stap C, 13 december 2026):
-  # dezelfde build als static assets naar wowforever.<account>.workers.dev, naast
-  # GitHub Pages. Alleen bestanden, geen Worker-code (wrangler.jsonc), dus geen
-  # betaalde verzoeken. Zonder CLOUDFLARE_API_TOKEN slaat de job zichzelf over.
-  # Mislukt de upload, dan blijft de run groen met een waarschuwing: Pages is
-  # tot stap D de echte site.
-  workers:
-    needs: build
-    if: github.event_name != 'schedule'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-
-      - name: De build van Pages ophalen
-        uses: actions/download-artifact@v5
-        with:
-          name: github-pages
-          path: artifact
-
-      - name: Naar Cloudflare Workers
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          WRANGLER_SEND_METRICS: 'false'
-          WRANGLER_HIDE_BANNER: 'true'
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "Geen CLOUDFLARE_API_TOKEN ingesteld; deze job doet niets."
-            exit 0
-          fi
-          mkdir dist && tar -xf artifact/artifact.tar -C dist
-          echo "$(find dist -type f | wc -l) bestanden"
-          scripts/big-files.sh workers
-          if npx --yes wrangler@4 deploy > /tmp/wrangler.txt 2>&1; then
-            tail -20 /tmp/wrangler.txt
-          else
-            tail -40 /tmp/wrangler.txt
-            echo "::warning title=Workers niet gelukt::$(tail -3 /tmp/wrangler.txt | tr '\n' ' ')"
-          fi

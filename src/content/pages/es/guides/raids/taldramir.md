@@ -3,7 +3,7 @@ title: "Taldramir en WoW Forever: el bastón legendario paso a paso"
 metaTitle: "WoW Forever Taldramir: el bastón legendario de sanadores, cada paso"
 description: "Cómo conseguir Taldramir, the Whispering Wood en WoW Forever: la Twisted Bough de Hyjal Summit, las misiones en Moonglade, 25 Undying Leaves, seis vessels fabricados y lo que aún no se sabe."
 short: "Taldramir"
-updated: 2026-12-21
+updated: 2026-12-22
 lang: es
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "¿Qué profesiones pide la cadena de Taldramir?"
     a: "Seis vessels de artesanos con 300 de habilidad: Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking y Tailoring. Cada artesano necesita una Letter of Recommendation y un componente raro de una mazmorra."
 sources:
+  - name: "Mobalytics, how to get Taldramir"
+    url: "https://mobalytics.gg/wow-forever/guides/taldramir-legendary-staff"
   - name: "Method, how to get Taldramir"
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
@@ -64,7 +66,7 @@ Taldramir tiene 40 Intellect, 16 Spirit y hasta 188 de sanación. Sus hechizos d
 
 Después del libro, Zavirax y Elaren tienen cada uno una misión nueva.
 
-* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> de Zavirax pide 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Cada jefe de Hyjal Summit puede soltar una, así que esto puede llevar unas semanas. Entrégaselas a Zavirax.
+* **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> de Zavirax pide 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Cada jefe de Hyjal Summit puede soltar una, así que esto puede llevar unas semanas. Entrégaselas a Zavirax. Las hojas se ligan al recogerlas, así que el dueño del bastón tiene que conseguir las 25.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> de Elaren da <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, la lista de la compra de los seis vessels. Entrega la misión en el campamento de suministros de tu facción: la [Azeroth Commerce Authority](/es/reputations/azeroth-commerce-authority/) en Three Corners, en Redridge Mountains (/way 10.5 72.7), o [Durotar Supply and Logistics](/es/reputations/durotar-supply-and-logistics/) justo fuera de la Crossroads (/way 50.0 29.2).
 * **Letters of Recommendation.** Cada vendedor de profesiones del campamento vende luego una Letter of Recommendation para su profesión. La carta se liga al equiparla y va a un artesano con 300 de habilidad. No se sabe si puedes comprar una segunda carta después de entregar una.
 
@@ -80,6 +82,8 @@ Cada carta inicia una misión Prove Your Work para el artesano. Después, el art
 | Engineering | 1 Salt Shaker, 3 Thorium Tube, 5 Dense Dynamite |
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
+
+Esta es la lista de la Horda. No está confirmado que la Alianza necesite exactamente lo mismo, así que mira tu misión antes de comprar nada.
 
 | Vessel | Componente raro | Mazmorra | PNJ de misión |
 |---|---|---|---|
@@ -100,6 +104,8 @@ Cada carta inicia una misión Prove Your Work para el artesano. Después, el art
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
 Se conocen algunos detalles de las cadenas. El alquimista enciende setas en el orden correcto en Jaedenar y fabrica en el pozo lunar corrupto de allí. El herrero necesita planos de yunque de 20 Dark Iron Bar. El encantador necesita 4 Illusion Dust para una linterna y fabrica junto a una Sacred Moonstone. El ingeniero resuelve un acertijo de pilones en Un'Goro Crater y construye una bomba de 3 Fused Wiring, 1 Thorium Tube y 6 Dense Blasting Powder. El sastre hila una Spool of Moonthread en un pozo lunar, con 5 de cada: Linen, Woolen, Silk, Mageweave y Runecloth Moonthread.
+
+Cuenta con dos visitas a la mazmorra por artesano: el primer componente raro se entrega por la receta y el segundo va en el vessel. En el acertijo de los pilones, el cristal azul va en el pilón norte, el rojo en el este y el amarillo en el oeste. El brazier se fabrica en cualquier yunque; la lens, los drums y el shroud, en cualquier sitio.
 
 ## Aún no se sabe: el ritual, Archimonde y The Wild King
 

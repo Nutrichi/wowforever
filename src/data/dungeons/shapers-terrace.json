@@ -3,32 +3,116 @@
  "levels": "58–60",
  "bosses": [
   {
-   "name": "Bolt",
-   "slug": "bolt",
-   "level": "",
-   "npc": null,
-   "items": []
-  },
-  {
    "name": "Cinder",
    "slug": "cinder",
    "level": "",
-   "npc": null,
-   "items": []
+   "npc": 261974,
+   "items": [
+    280028,
+    280029
+   ]
+  },
+  {
+   "name": "Titanosaur",
+   "slug": "titanosaur",
+   "level": "",
+   "npc": 253201,
+   "items": [
+    280010,
+    280011,
+    280009
+   ]
   },
   {
    "name": "Snowtalon",
    "slug": "snowtalon",
    "level": "",
-   "npc": null,
-   "items": []
+   "npc": 262297,
+   "items": [
+    280026,
+    280027
+   ]
+  },
+  {
+   "name": "Tor'Rel and Izha'Rel",
+   "slug": "torrel-and-izharel",
+   "level": "",
+   "npc": 261811,
+   "items": [
+    280013,
+    280014,
+    280012
+   ]
+  },
+  {
+   "name": "Vitrix",
+   "slug": "vitrix",
+   "level": "",
+   "npc": 272561,
+   "items": [
+    280026,
+    280027,
+    280028,
+    280031,
+    280032,
+    280029
+   ]
+  },
+  {
+   "name": "Direhorn Matriarch",
+   "slug": "direhorn-matriarch",
+   "level": "",
+   "npc": 262127,
+   "items": [
+    280045,
+    280022,
+    280021
+   ]
+  },
+  {
+   "name": "Thunderhoof",
+   "slug": "thunderhoof",
+   "level": "",
+   "npc": 261812,
+   "items": [
+    280019,
+    280018,
+    280020
+   ]
+  },
+  {
+   "name": "Venomridge",
+   "slug": "venomridge",
+   "level": "",
+   "npc": 261813,
+   "items": [
+    280016,
+    280017,
+    280015
+   ]
+  },
+  {
+   "name": "Bolt",
+   "slug": "bolt",
+   "level": "",
+   "npc": 262081,
+   "items": [
+    280031,
+    280032
+   ]
   },
   {
    "name": "Nanaya",
    "slug": "nanaya",
    "level": "",
-   "npc": null,
-   "items": []
+   "npc": 261809,
+   "items": [
+    280024,
+    280025,
+    280023,
+    273116,
+    273128
+   ]
   }
  ],
  "loose": [],
@@ -313,6 +397,32 @@
   "279904": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_shoulder_26.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=279904\">Crystalline Pauldrons</a><span class=\"wf-item__line wf-item__meta\">Item Level 62</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Shoulder</span><span>Mail</span></span><span class=\"wf-item__line\">274 Armor</span><span class=\"wf-item__line\">+19 Stamina</span><span class=\"wf-item__line\">Durability 70 / 70</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 0.5%.</span><span class=\"wf-item__line wf-item__use\">Equip: Increases damage and healing done by magical spells and effects by up to 15.</span></div></div>",
   "279906": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_boots_05.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=279906\">Potent Treads</a><span class=\"wf-item__line wf-item__meta\">Item Level 62</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Feet</span><span>Leather</span></span><span class=\"wf-item__line\">120 Armor</span><span class=\"wf-item__line\">+9 Strength</span><span class=\"wf-item__line\">+14 Stamina</span><span class=\"wf-item__line\">+11 Intellect</span><span class=\"wf-item__line\">Durability 50 / 50</span><span class=\"wf-item__line wf-item__use\">Equip: Increased Defense +7.</span></div></div>",
   "279932": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_helmet_29.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=279932\">Slime-Resistant Shroud</a><span class=\"wf-item__line wf-item__meta\">Item Level 62</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Head</span><span>Cloth</span></span><span class=\"wf-item__line\">71 Armor</span><span class=\"wf-item__line\">+16 Stamina</span><span class=\"wf-item__line\">+19 Intellect</span><span class=\"wf-item__line\">+11 Nature Resistance</span><span class=\"wf-item__line\">Durability 50 / 50</span><span class=\"wf-item__line wf-item__use\">Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.</span></div></div>",
-  "279902": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_pants_04.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=279902\">Reinforced Muck Protectors</a><span class=\"wf-item__line wf-item__meta\">Item Level 62</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Legs</span><span>Plate</span></span><span class=\"wf-item__line\">566 Armor</span><span class=\"wf-item__line\">+18 Strength</span><span class=\"wf-item__line\">+22 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line wf-item__use\">Equip: Increased Defense +8.</span></div></div>"
+  "279902": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_pants_04.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=279902\">Reinforced Muck Protectors</a><span class=\"wf-item__line wf-item__meta\">Item Level 62</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Legs</span><span>Plate</span></span><span class=\"wf-item__line\">566 Armor</span><span class=\"wf-item__line\">+18 Strength</span><span class=\"wf-item__line\">+22 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line wf-item__use\">Equip: Increased Defense +8.</span></div></div>",
+  "273116": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_garrison_blueprints3.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q2\" href=\"https://www.wowhead.com/forever/item=273116\">Blueprint: Arcane Forge</a><span class=\"wf-item__line wf-item__meta\">Item Level 60</span><span class=\"wf-item__line\">Requires Enchanting (300)</span><span class=\"wf-item__line wf-item__use\">Use: Teaches you how to place an Arcane Forge at a campsite.</span><span class=\"wf-item__line\">Craft an Arcane Forge.</span><span class=\"wf-item__line\">Arcane Forge</span><span class=\"wf-item__line wf-item__meta\">Item Level 60</span><span class=\"wf-item__line\">Requires Enchanting (300)</span><span class=\"wf-item__line wf-item__use\">Use: Places an Arcane Forge usable for recipes that require it, and provides all the benefits of an Enchanted Lute. Requires a Campfire nearby.</span><span class=\"wf-item__line\">May be placed over an Enchanted Lute to replace it. All camping features share a cooldown of 1 hour. (1 Hour Cooldown)</span><span class=\"wf-item__line\">Max Stack: 20</span><span class=\"wf-item__line\">Requires Maker's Spark, Large Brilliant Shard (2), Greater Eternal Essence (4)</span></div></div>",
+  "273128": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_enchant_essencecosmicgreater.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q2\" href=\"https://www.wowhead.com/forever/item=273128\">Maker's Spark</a><span class=\"wf-item__line wf-item__meta\">Item Level 60</span><span class=\"wf-item__line\">Crafting Reagent</span><span class=\"wf-item__line wf-item__meta\">\"A small spark of the Titans' power, enough to power an Arcane Forge.\"</span><span class=\"wf-item__line\">Max Stack: 20Dropped by: NanayaDrop Chance: 92.23%</span></div></div>",
+  "280009": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_jewelry_necklace_22.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280009\">Titanosaur Scale Pendant</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Neck</span><span></span></span><span class=\"wf-item__line\">+10 Stamina</span><span class=\"wf-item__line\">+8 Spirit</span><span class=\"wf-item__line\">+4 to All Resistances</span><span class=\"wf-item__line\">Requires Level 58</span></div></div>",
+  "280010": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_bracer_14.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280010\">Gargantuan Wristguards</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Wrist</span><span>Plate</span></span><span class=\"wf-item__line\">287 Armor</span><span class=\"wf-item__line\">+11 Stamina</span><span class=\"wf-item__line\">+5 Spirit</span><span class=\"wf-item__line\">Durability 45 / 45</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to hit by 0.8%.</span><span class=\"wf-item__line wf-item__use\">Equip: +20 Attack Power.</span></div></div>",
+  "280011": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_belt_24.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280011\">Deeproar Cord</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Waist</span><span>Cloth</span></span><span class=\"wf-item__line\">50 Armor</span><span class=\"wf-item__line\">+12 Intellect</span><span class=\"wf-item__line\">+14 Spirit</span><span class=\"wf-item__line\">Durability 30 / 30</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 1.0%.</span></div></div>",
+  "280012": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_sword_35.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280012\">Talon of Tor'Rel</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>One-Hand</span><span>Sword</span></span><span class=\"wf-item__row\"><span>52 - 97 Damage</span><span>Speed 1.80</span></span><span class=\"wf-item__line\">(41.39 damage per second)</span><span class=\"wf-item__line\">+5 Stamina</span><span class=\"wf-item__line\">Durability 90 / 90</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: +2 Weapon Damage.</span><span class=\"wf-item__line wf-item__use\">Equip: +16 Attack Power.</span></div></div>",
+  "280013": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_chest_chain_07.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280013\">Frostfang Mail Vest</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Chest</span><span>Mail</span></span><span class=\"wf-item__line\">370 Armor</span><span class=\"wf-item__line\">+17 Stamina</span><span class=\"wf-item__line\">Restores +8 mana per 5 sec.</span><span class=\"wf-item__line\">Durability 120 / 120</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.</span></div></div>",
+  "280014": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_shield_21.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280014\">Raptorscale Bulwark</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Off Hand</span><span>Shield</span></span><span class=\"wf-item__line\">2153 Armor</span><span class=\"wf-item__line\">40 Block</span><span class=\"wf-item__line\">+12 Strength</span><span class=\"wf-item__line\">+10 Nature Resistance</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increases your chance to Parry an attack by 0.6%.</span></div></div>",
+  "280015": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_jewelry_ring_41.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280015\">Venomvessel Ring</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__line\">Unique-Equipped</span><span class=\"wf-item__row\"><span>Finger</span><span></span></span><span class=\"wf-item__line\">+11 Stamina</span><span class=\"wf-item__line\">+9 Spirit</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to hit by 1.1%.</span></div></div>",
+  "280016": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_chest_plate07.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280016\">Spiderchitin Wrap</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Chest</span><span>Leather</span></span><span class=\"wf-item__line\">176 Armor</span><span class=\"wf-item__line\">+18 Strength</span><span class=\"wf-item__line\">+24 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increased Feral Combat +1.</span></div></div>",
+  "280017": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_boots_fabric_01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280017\">Octoclaw Chain Boots</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Feet</span><span>Mail</span></span><span class=\"wf-item__line\">255 Armor</span><span class=\"wf-item__line\">+11 Agility</span><span class=\"wf-item__line\">+16 Stamina</span><span class=\"wf-item__line\">+14 Intellect</span><span class=\"wf-item__line\">Durability 60 / 60</span><span class=\"wf-item__line\">Requires Level 58</span></div></div>",
+  "280018": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_mace_02.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280018\">Hammer of Thundering Hooves</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Two-Hand</span><span>Mace</span></span><span class=\"wf-item__row\"><span>142 - 214 Damage</span><span>Speed 3.30</span></span><span class=\"wf-item__line\">(53.94 damage per second)</span><span class=\"wf-item__line\">+24 Strength</span><span class=\"wf-item__line\">+17 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 1.0%.</span></div></div>",
+  "280019": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_helmet_56.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280019\">Dinofrill Casque</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Head</span><span>Mail</span></span><span class=\"wf-item__line\">301 Armor</span><span class=\"wf-item__line\">+17 Agility</span><span class=\"wf-item__line\">+24 Stamina</span><span class=\"wf-item__line\">Durability 70 / 70</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 1.0%.</span></div></div>",
+  "280020": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_weapon_rifle_04.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280020\">Deep Jungle Rifle</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Ranged</span><span>Gun</span></span><span class=\"wf-item__row\"><span>70 - 130 Damage</span><span>Speed 3.10</span></span><span class=\"wf-item__line\">(32.26 damage per second)</span><span class=\"wf-item__line\">+5 Stamina</span><span class=\"wf-item__line\">Durability 75 / 75</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to hit by 0.5%.</span><span class=\"wf-item__line wf-item__use\">Equip: +14 Attack Power.</span></div></div>",
+  "280021": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/spell_shadow_vampiricaura.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280021\">Tooth of the Matriarch</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>One-Hand</span><span>Dagger</span></span><span class=\"wf-item__row\"><span>49 - 92 Damage</span><span>Speed 1.70</span></span><span class=\"wf-item__line\">(41.47 damage per second)</span><span class=\"wf-item__line\">+10 Agility</span><span class=\"wf-item__line\">+7 Nature Resistance</span><span class=\"wf-item__line\">Durability 65 / 65</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 0.5%.</span></div></div>",
+  "280022": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_sword_33.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280022\">Scaleguard Scimitar</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>One-Hand</span><span>Sword</span></span><span class=\"wf-item__row\"><span>63 - 119 Damage</span><span>Speed 2.20</span></span><span class=\"wf-item__line\">(41.36 damage per second)</span><span class=\"wf-item__line\">+8 Stamina</span><span class=\"wf-item__line\">+12 Block Value</span><span class=\"wf-item__line\">Durability 90 / 90</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: +14 Attack Power.</span></div></div>",
+  "280023": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_jewelry_talisman_17.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280023\">Nanaya's Control Spire</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Two-Hand</span><span>Staff</span></span><span class=\"wf-item__row\"><span>102 - 154 Damage</span><span>Speed 3.20</span></span><span class=\"wf-item__line\">(40.00 damage per second)</span><span class=\"wf-item__line\">+19 Intellect</span><span class=\"wf-item__line\">Restores +7 mana per 5 sec.</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increases damage and healing done by magical spells and effects by up to 72.</span><span class=\"wf-item__line wf-item__use\">Equip: Your spells pierce 6 Magical Resistance.</span></div></div>",
+  "280024": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_pants_plate_01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280024\">Legplates of Reinforced Crystal</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Legs</span><span>Plate</span></span><span class=\"wf-item__line\">575 Armor</span><span class=\"wf-item__line\">+18 Strength</span><span class=\"wf-item__line\">+22 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 1.0%.</span></div></div>",
+  "280025": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_pants_cloth_18.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280025\">Leggings of Curation</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Legs</span><span>Cloth</span></span><span class=\"wf-item__line\">78 Armor</span><span class=\"wf-item__line\">+19 Stamina</span><span class=\"wf-item__line\">Restores +7 mana per 5 sec.</span><span class=\"wf-item__line\">Durability 65 / 65</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increases damage and healing done by magical spells and effects by up to 22.</span></div></div>",
+  "280026": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_gauntlets_26.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280026\">Albinofur Grips</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Hands</span><span>Mail</span></span><span class=\"wf-item__line\">231 Armor</span><span class=\"wf-item__line\">+12 Agility</span><span class=\"wf-item__line\">+18 Stamina</span><span class=\"wf-item__line\">Durability 40 / 40</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increased Bows +1.</span></div></div>",
+  "280027": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_chest_plate09.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280027\">Crownroar Chestplate</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Chest</span><span>Plate</span></span><span class=\"wf-item__line\">657 Armor</span><span class=\"wf-item__line\">+21 Spirit</span><span class=\"wf-item__line\">Durability 135 / 135</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 1.0%.</span><span class=\"wf-item__line wf-item__use\">Equip: Increases healing done by up to 40 and damage done by up to 13 for all magical spells and effects.</span></div></div>",
+  "280028": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_gauntlets_30.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280028\">Heartflame Gauntlets</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Hands</span><span>Plate</span></span><span class=\"wf-item__line\">410 Armor</span><span class=\"wf-item__line\">+14 Intellect</span><span class=\"wf-item__line\">Durability 45 / 45</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 1.0%.</span><span class=\"wf-item__line wf-item__use\">Equip: Increases damage done by Holy spells and effects by up to 18.</span></div></div>",
+  "280029": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_axe_09.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280029\">Cinderedge Crescent</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>One-Hand</span><span>Axe</span></span><span class=\"wf-item__row\"><span>69 - 129 Damage</span><span>Speed 2.40</span></span><span class=\"wf-item__line\">(41.25 damage per second)</span><span class=\"wf-item__line\">+10 Stamina</span><span class=\"wf-item__line\">Durability 90 / 90</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 0.5%.</span><span class=\"wf-item__line wf-item__use\">Equip: +14 Attack Power.</span></div></div>",
+  "280031": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_wand_04.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280031\">Sparklance Wand</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__row\"><span>Ranged</span><span>Wand</span></span><span class=\"wf-item__row\"><span>76 - 142 Nature Damage</span><span>Speed 1.70</span></span><span class=\"wf-item__line\">(64.12 damage per second)</span><span class=\"wf-item__line\">+4 Spirit</span><span class=\"wf-item__line\">Durability 65 / 65</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Improves your chance to get a critical strike by 0.5%.</span><span class=\"wf-item__line wf-item__use\">Equip: Increases damage done by Arcane spells and effects by up to 7.</span></div></div>",
+  "280032": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_misc_eye_01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280032\">Bolt's Charged Eyeball</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__line\">Unique-Equipped</span><span class=\"wf-item__row\"><span>Trinket</span><span></span></span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs. (Proc chance: 15%, 3s cooldown)</span></div></div>",
+  "280045": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_misc_cape_18.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=280045\">Regal Direhorn Drape</a><span class=\"wf-item__line wf-item__meta\">Item Level 63</span><span class=\"wf-item__line\">Binds when picked up</span><span class=\"wf-item__line\">Back</span><span class=\"wf-item__line\">45 Armor</span><span class=\"wf-item__line\">+11 Stamina</span><span class=\"wf-item__line\">Requires Level 58</span><span class=\"wf-item__line wf-item__use\">Equip: Increases damage and healing done by magical spells and effects by up to 12.</span><span class=\"wf-item__line wf-item__use\">Equip: +18 Attack Power.</span></div></div>"
  }
 }
