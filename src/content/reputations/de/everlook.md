@@ -14,6 +14,8 @@ rewards: "Keine Belohnungen pro Rufstufe; ab Friendly helfen dir die Wachen, und
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/classic/guide/neutral-faction-reputation-overview-wow-classic"
+video: "oBYBrhAdIfI"
+videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
 Everlook ist ein Handelsposten der Goblins des Steamwheedle Cartel, am Kreuzungspunkt der wichtigsten Handelswege von Winterspring. Der Ort gehört zum Kartell, zusammen mit [Booty Bay](/de/reputations/booty-bay/), [Gadgetzan](/de/reputations/gadgetzan/) und [Ratchet](/de/reputations/ratchet/). Der Ruf steht Allianz und Horde gleichermaßen offen. Jeder Charakter beginnt auf Neutral.
 

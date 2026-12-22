@@ -22,3 +22,15 @@ Le gilde dell'Alleanza Numen e Progress hanno guidato per gran parte della notte
 Onyxia's Lair, quasi invariata da Classic, è già caduta per molte gilde. Barrow Deeps non è ancora stata completata: gli ultimi tre boss sono dietro una porta che chiede reputazione con The Watchers, e nessuno li raggiunge la prima settimana. Come [il trash accelera la cosa](/it/news/barrow-deeps-trash-gives-reputation-to-friendly/) è nel nostro altro articolo.
 
 La struttura dell'incursione, i primi boss e il bottino trovato finora sono nella nostra [guida di Hyjal Summit](/it/guides/raids/hyjal-summit/).
+
+Otto boss di Hyjal Summit in una sera, visti da un Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 265 minuti.</span>
+    </span>
+  </button>
+</figure>

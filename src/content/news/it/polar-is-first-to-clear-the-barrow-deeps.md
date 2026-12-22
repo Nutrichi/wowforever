@@ -27,3 +27,15 @@ POLAR è stata anche la prima a battere Sonya Darkhallow, il boss che tutti cred
 Gli ultimi quattro boss sono dietro una porta chiusa. Per aprirla un'incursione deve essere Honored con The Watchers, e alle gilde migliori è servito fino al reset settimanale del 15 dicembre. Dai [nerf del 16 dicembre](/it/news/the-wild-king-loses-60-percent-health/) Ravus e Darlissa hanno il 40% di salute in meno e Sonya Darkhallow il 20%, ma Umbrinoth è rimasto com'era.
 
 La porta, la reputazione e ogni boss sono nella nostra [guida ai Barrow Deeps](/it/guides/raids/barrow-deeps/).
+
+I primi boss delle Barrow Deeps prima dei nerf, visti da un healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 201 minuti.</span>
+    </span>
+  </button>
+</figure>

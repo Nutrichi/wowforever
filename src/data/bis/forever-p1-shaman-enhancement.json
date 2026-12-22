@@ -1,0 +1,285 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "shaman",
+ "spec": "enhancement",
+ "role": "Melee DPS",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-16",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Black Dragonscale Helm",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Spiritcaller Crown",
+     "source": "Onyxia (Onyxia's Lair)"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Locket of Forbidden Love",
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Nacreous Shell Necklace",
+     "source": "Cannon Master Willey in Stratholme"
+    },
+    {
+     "name": "King's Covenant",
+     "source": "The Wild King (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Spiritcaller Spaulders",
+     "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Spaulders of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Pauldrons of the Hollow God",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Astral Veil",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    },
+    {
+     "name": "Arcanoweave Cloak",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Cloak of the Unerring",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Spiritcaller Armor",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Chain of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Chain of the Dark Elder",
+     "source": "Elder Minderel in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Vambraces of Echoing Stone",
+     "source": "Amethrax in The Barrow Deeps"
+    },
+    {
+     "name": "Kindred Bands",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Bands of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Spiritcaller Grips",
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Gauntlets of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Songwood Grasps",
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Moonsplitter Cord",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Girdle of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Warbelt of the Wildlord",
+     "source": "Elder Tangleclaw in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Spiritcaller Leggings",
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Ironfeather Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Moonscribe Trousers",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Spiritcaller Treads",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Treads of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Boots of Emerald Lightning",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Ring of Violet Diamonds",
+     "source": "Amethrax in The Barrow Deeps"
+    },
+    {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    },
+    {
+     "name": "Signet of Darkhallow",
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Band of Fallen Ambition",
+     "source": "The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    },
+    {
+     "name": "Signet of Darkhallow",
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+    },
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+    },
+    {
+     "name": "Darkmoon Card: Maelstrom",
+     "source": "Reward from the quest Darkmoon Elementals Deck"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Prism of Duality",
+     "source": "Anara Chillwind in Hyjal Summit"
+    },
+    {
+     "name": "Blackhand's Breadth",
+     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+    },
+    {
+     "name": "Darkmoon Card: Maelstrom",
+     "source": "Reward from the quest Darkmoon Elementals Deck"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Wyr'raendor, the Rotcleaver",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "The Unstoppable Force",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    },
+    {
+     "name": "Abysswalker Greathammer",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    }
+   ]
+  },
+  {
+   "slot": "Totem",
+   "items": [
+    {
+     "name": "Totem of the Maelstrom",
+     "source": "Reals vendor in Booty Bay"
+    },
+    {
+     "name": "Totem of the Storm",
+     "source": "World drop"
+    },
+    {
+     "name": "Totem of Rage",
+     "source": "Magmus (Blackrock Depths)"
+    }
+   ]
+  }
+ ]
+}

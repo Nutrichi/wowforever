@@ -33,6 +33,18 @@ In beiden Schlachtzügen hat jeder Gegner, der kein Boss ist, 15% weniger Gesund
 | **Anara Chillwind** | 10% weniger Gesundheit, Lunar Mark auf 3 statt 6 Spieler, Starfall 30% weniger, die Expulsions reichen 10 statt 20 Meter |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% weniger Nahkampf, dazu 25 bis 50% weniger bei ihren großen Fähigkeiten |
 
+Der Kill von The Wild King und der Drop des Moose, aus dem Raid von Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 20 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## The Barrow Deeps
 
 | Boss | Wichtigste Änderungen |

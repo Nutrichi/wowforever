@@ -3,7 +3,7 @@ title: "Dire Maul East"
 metaTitle: "Guide zu Dire Maul East für WoW Forever: Route, Pusillin und Bosse"
 description: "So spielst du Dire Maul East in WoW Forever: die drei Eingänge, die Jagd auf Pusillin für den Crescent Key, Old Ironbark und jeder Boss bis Alzzin the Wildshaper."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -55,6 +55,6 @@ Räume zuerst die Warpwood Crushers auf der Rampe ab, sonst greifen sie mit ein.
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der fünf Quests in den Daten von Forever.
-- **Die Beute**: Keiner der 24 Gegenstände aus Classic steht schon in den Daten von Forever.
-- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. In Classic wurde hier Isalien für die Quests von Tier 0.5 beschworen; ob es diese Quests in Forever gibt, ist nicht bekannt.
+- **Die Belohnungen** von <a href="https://www.wowhead.com/forever/quest=5526">Shards of the Felvine</a>.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
+- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> wird im Raum von <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> für [Dungeon Set 2](/de/guides/dungeon-set-2/) beschworen.

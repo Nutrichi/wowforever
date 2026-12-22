@@ -36,6 +36,18 @@ Un panel muestra el siguiente paso y una flecha marca el camino. Journey detecta
 
 Journey funciona sin TomTom y convive con Questie y ElvUI. Las misiones difíciles se pueden saltar, y la ruta se adapta cuando una misión ya no está disponible. Los pasos indican la recompensa de misión para tu clase.
 
+Journey en 9 minutos, analizado por Nutri:
+
+<figure class="wf-embed" data-wf-video="rqPdJwVbzcI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Journey: Review of the Leveling Addon for WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 9 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Quién hace las rutas
 
 Las rutas para Forever son de Alenya, speedrunner de Classic que lleva ocho años escribiendo guías de 1 a 60, con un equipo de speedrunners con récords y expertos en clases.

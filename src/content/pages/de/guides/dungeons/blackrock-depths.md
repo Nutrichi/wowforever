@@ -1,9 +1,9 @@
 ---
 title: "Blackrock Depths"
 metaTitle: "Blackrock Depths in WoW Forever: Beute, Bosse und Drops"
-description: "Die Beute von Blackrock Depths in WoW Forever: die 29 Gegenstände aus dem Journal von Classic, die in den Daten von Forever stehen, und die Drops aller neunzehn Kämpfe, die noch fehlen."
+description: "Die Beute von Blackrock Depths in WoW Forever: jeder Gegenstand in den Daten von Forever für alle neunzehn Kämpfe, und die Drops aus Classic, die noch fehlen."
 short: "Blackrock Depths"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: de
 manual: true
 faq:

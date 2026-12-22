@@ -128,6 +128,18 @@ Per la build in solitaria: un Rejuvenation veloce e Swiftmend ti curano, e torni
 
 Tieni da parte abbastanza energia per rimettere un sanguinamento appena finisce, ma non rinnovarlo prima. Sui mostri che muoiono in fretta, salta i sanguinamenti e resta su Shred o Claw. Con Clearcasting, sempre Shred. Ferocious Bite solo per finire un bersaglio che muore entro 3 secondi quando hai più di 3 punti combo.
 
+Una run completa di Zul'Farrak come Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 76 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Rotazione da orso
 
 1. Tieni Thorns su di te.

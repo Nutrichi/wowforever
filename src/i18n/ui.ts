@@ -178,6 +178,7 @@ export const ui = {
     'crumb.label': 'Breadcrumb',
     'crumb.home': 'Home',
 
+    'post.by': 'By {name}',
     'post.readingTime': '{n} min read',
     'post.source': 'Source:',
     'post.like': 'Like this post',
@@ -353,6 +354,7 @@ export const ui = {
     'crumb.label': 'Kruimelpad',
     'crumb.home': 'Home',
 
+    'post.by': 'Door {name}',
     'post.readingTime': '{n} min lezen',
     'post.source': 'Bron:',
     'post.like': 'Deze post liken',
@@ -528,6 +530,7 @@ export const ui = {
     'crumb.label': 'Fil d’Ariane',
     'crumb.home': 'Accueil',
 
+    'post.by': 'Par {name}',
     'post.readingTime': '{n} min de lecture',
     'post.source': 'Source :',
     'post.like': 'Aimer cet article',
@@ -703,6 +706,7 @@ export const ui = {
     'crumb.label': 'Ruta de navegación',
     'crumb.home': 'Inicio',
 
+    'post.by': 'Por {name}',
     'post.readingTime': '{n} min de lectura',
     'post.source': 'Fuente:',
     'post.like': 'Dar me gusta a esta entrada',
@@ -878,6 +882,7 @@ export const ui = {
     'crumb.label': 'Percorso di navigazione',
     'crumb.home': 'Home',
 
+    'post.by': 'Di {name}',
     'post.readingTime': '{n} min di lettura',
     'post.source': 'Fonte:',
     'post.like': 'Metti mi piace a questo articolo',
@@ -1053,6 +1058,7 @@ export const ui = {
     'crumb.label': 'Brotkrumennavigation',
     'crumb.home': 'Start',
 
+    'post.by': 'Von {name}',
     'post.readingTime': '{n} Min. Lesezeit',
     'post.source': 'Quelle:',
     'post.like': 'Diesen Beitrag liken',

@@ -16,6 +16,8 @@ manual: true
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/blackrock-spire/"
+video: "O7LIcTVI2wk"
+videoTitle: "Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever"
 ---
 Blackrock Spire es el bastión de la Dark Horde dentro de Blackrock Mountain. Es una sola instancia grande con dos alas que cuentan como mazmorras separadas: Lower Blackrock Spire para 5 jugadores y, encima, Upper Blackrock Spire, que necesita una llave.
 

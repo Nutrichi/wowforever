@@ -1,0 +1,76 @@
+---
+/*
+ * The sidebar of a guide: a video of Nutri and the Contents (Nutri, 18 November 2026). Until
+ * 22 December 2026 this sat in SitePage.astro; since then the reputation pages use it too.
+ */
+import type { Locale } from '../i18n/ui';
+import { pageT } from '../i18n/pages';
+
+interface Props {
+  locale: Locale;
+  video: { id: string; title: string } | null;
+  toc?: { slug: string; text: string }[];
+}
+
+const { locale, video, toc = [] } = Astro.props;
+const t = pageT(locale);
+---
+
+{/* The sidebar shows the video; the same video in the text would show twice, so it hides there. */}
+{video && <style set:html={`:is(.wf-gsplit, .wf-gshell) .wf-gprose figure[data-wf-video="${video.id}"] { display: none; }`} />}
+<aside class="wf-gaside" data-pagefind-ignore>
+  {video && (
+    <figure class="wf-embed" data-wf-video={video.id}>
+      <button type="button" class="wf-embed__play">
+        <span class="wf-embed__icon" aria-hidden="true"></span>
+        <span class="wf-embed__text">
+          <span class="wf-embed__title">{video.title}</span>
+          <span class="wf-embed__meta">{t('playVideo')}</span>
+        </span>
+      </button>
+    </figure>
+  )}
+  {toc.length > 0 && (
+    <nav class="wf-toc" aria-label={t('tocTitle')} data-wf-toc>
+      <p class="wf-toc__title">{t('tocTitle')}</p>
+      <ol class="wf-toc__list">
+        {toc.map((h, i) => <li><a href={`#${h.slug}`} data-toc-link={h.slug}>{i + 1}. {h.text}</a></li>)}
+      </ol>
+      <a class="wf-toc__top" href="#">{t('backToTop')}</a>
+    </nav>
+  )}
+</aside>
+
+<script>
+  // The YouTube player loads when the video comes into view, like in a post.
+  import '../scripts/post-video';
+</script>
+
+<script>
+  // Highlight the section you are reading in the table of contents (Mobalytics style, 18 November 2026).
+  const toc = document.querySelector('[data-wf-toc]');
+  if (toc) {
+    const links = [...toc.querySelectorAll<HTMLAnchorElement>('[data-toc-link]')];
+    const heads = links
+      .map((link) => document.getElementById(link.dataset.tocLink ?? ''))
+      .filter((h): h is HTMLElement => !!h);
+    const list = toc.querySelector<HTMLElement>('.wf-toc__list');
+    let current = '';
+    const update = () => {
+      let id = heads[0]?.id ?? '';
+      for (const h of heads) if (h.getBoundingClientRect().top < Math.max(180, innerHeight * 0.35)) id = h.id;
+      if (id === current) return;
+      current = id;
+      for (const link of links) {
+        const on = link.dataset.tocLink === id;
+        link.classList.toggle('is-active', on);
+        if (on && list) {
+          const top = link.offsetTop - list.offsetTop - list.clientHeight / 2 + link.offsetHeight / 2;
+          list.scrollTo({ top, behavior: 'smooth' });
+        }
+      }
+    };
+    addEventListener('scroll', update, { passive: true });
+    update();
+  }
+</script>

@@ -19,6 +19,18 @@ Blizzard a rendu les premiers raids de World of Warcraft: Forever plus faciles l
 
 Beaucoup des premiers boss faisaient trop de dégâts ou avaient trop de points de vie, et demandaient trop de soins, explique Blizzard. Un groupe qui réussit dans Upper Blackrock Spire, Stratholme, Scholomance ou Shaper's Terrace doit vraiment progresser lors de sa première visite d'un grand raid. Les derniers boss de chaque raid restent un objectif à atteindre. Aggrend de Blizzard avait déjà dit sur X que les raids étaient « a bit harder than we expected ».
 
+Les premiers boss des Barrow Deeps avant les nerfs, vus par un soigneur :
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 201 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Barrow Deeps
 
 | Qui | Changement |

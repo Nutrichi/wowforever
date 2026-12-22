@@ -22,7 +22,7 @@
     },
     {
      "name": "Beastmaster's Cap",
-     "source": "Quest"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -95,7 +95,7 @@
     },
     {
      "name": "Beastmaster's Bindings",
-     "source": "Quest Vendor"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Slashclaw Bracers",
@@ -151,7 +151,7 @@
    "items": [
     {
      "name": "Beastmaster's Boots",
-     "source": "Quest"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Windreaver Greaves",
@@ -168,7 +168,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Amalgam's Band",

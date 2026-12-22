@@ -27,6 +27,18 @@ The <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><i
 
 Blizzard made the change without a hotfix note. The item itself now says Binds when picked up. Whoever sold a moose before the change keeps the gold, and whoever bought one keeps the mount.
 
+The kill of The Wild King and the drop of the moose, from the raid of Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Only the winner rides it now
 
 The moose is account-wide and needs level 60 and Journeyman Riding. Only the player who wins it in the raid can learn it now. Giving it to someone else in the guild is no longer possible, so the loot rules of the raid decide who gets it.

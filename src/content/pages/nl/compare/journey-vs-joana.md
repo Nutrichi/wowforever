@@ -22,6 +22,8 @@ sources:
     url: "https://www.joanasworld.com/"
   - name: "Journey FAQ"
     url: "https://getjourney.gg/support#faq"
+video: "rqPdJwVbzcI"
+videoTitle: "Journey: Review of the Leveling Addon for WoW Forever"
 ---
 Journey en Joana's Guides zijn met elkaar verbonden, maar het zijn twee producten. Joana's Guides helpt spelers sinds 2006 sneller levelen en wordt nog altijd ontwikkeld. Journey is nieuw en gebruikt dezelfde addontechniek voor World of Warcraft: Forever. Bij de launch volgen ze dezelfde routes; later gaan ze elk hun eigen weg.
 

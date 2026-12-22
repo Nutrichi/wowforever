@@ -36,6 +36,18 @@ Een paneel toont de volgende stap en een pijl wijst de weg. Journey herkent fact
 
 Journey werkt zonder TomTom en draait naast Questie en ElvUI. Moeilijke quests kan je overslaan, en de route past zich aan als een quest niet meer beschikbaar is. De stappen noemen de questbeloning voor je class.
 
+Journey in 9 minuten, besproken door Nutri:
+
+<figure class="wf-embed" data-wf-video="rqPdJwVbzcI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Journey: Review of the Leveling Addon for WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 9 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wie de routes maakt
 
 De routes voor Forever zijn van Alenya, een speedrunner in Classic die al acht jaar gidsen van 1 tot 60 schrijft, met een team van speedrunners met records en classexperts.

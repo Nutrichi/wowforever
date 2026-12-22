@@ -25,6 +25,18 @@ Vanaf level 56 krijg je in World of Warcraft: Forever met een korte questreeks g
 
 Alle drie vragen level 56. Reken op gevechten met de yeti's in de heuvels terwijl je de post zoekt.
 
+De hele weg naar Mount Hyjal, van Everlook tot het eerste vliegpunt in Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 12 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De beloningen
 
 De laatste quest geeft beide items, je hoeft niet te kiezen:

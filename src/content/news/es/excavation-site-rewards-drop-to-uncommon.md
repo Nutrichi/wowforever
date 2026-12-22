@@ -33,6 +33,18 @@ La Excavation Site abrió [una semana antes](/es/news/excavation-site-opens-city
 
 Hornbeam Heft e Ironwood Destroyer pierden daño de arma y reciben poder con hechizos en lugar de la mayoría de sus stats anteriores.
 
+Una run completa de la Excavation Site, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 25 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Dos amuletos y dos capas
 
 Amulet of Vengeance y Amulet of Forgiveness, ambos de nivel de objeto 43, también pasan de raros a poco comunes. Vengeance baja de 8 Strength y 10 Stamina a 6 y 7. Forgiveness cambia 8 Intellect y 10 Spirit por 7 Spirit, hasta 13 de sanación y hasta 4 de daño con hechizos. Qué misión los da, no está en los datos de la build.

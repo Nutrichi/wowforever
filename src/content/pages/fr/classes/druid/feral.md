@@ -128,6 +128,18 @@ Pour le build solo : un Rejuvenation rapide puis Swiftmend vous remettent sur pi
 
 Gardez assez d'Énergie pour remettre un saignement dès qu'il expire, mais ne le rafraîchissez pas avant. Sur les monstres qui meurent vite, oubliez les saignements et restez sur Shred ou Claw. Avec Clearcasting, toujours Shred. Ferocious Bite seulement pour achever une cible qui meurt dans les 3 secondes quand vous avez plus de 3 points de combo.
 
+Un run complet de Zul'Farrak en Feral Druid :
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 76 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Rotation en ours
 
 1. Gardez Thorns sur vous.

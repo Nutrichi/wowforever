@@ -3,7 +3,7 @@ title: "Dire Maul West"
 metaTitle: "Dire Maul West guide for WoW Forever: pylons, route and bosses"
 description: "How to run Dire Maul West in WoW Forever: the Crescent Key, the five pylons around the Prison of Immol'thar, every boss up to Prince Tortheldrin and the way into the Athenaeum."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -66,6 +66,6 @@ Put him in a corner. Arcane Blast knocks back and resets threat, so the tank tak
 
 ## What is not known yet
 
-- **The rewards** of the four quests in the Forever data.
+- **The rewards** of <a href="https://www.wowhead.com/forever/quest=7877">The Treasure of the Shen'dralar</a>.
 - **The loot**: none of the 33 Classic items is in the Forever data yet.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them. In Classic, Lord Hel'nurath was summoned in the prison for the last step of the Warlock epic mount; whether that quest exists in Forever is not known.

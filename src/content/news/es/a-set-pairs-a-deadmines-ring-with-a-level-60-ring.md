@@ -23,6 +23,18 @@ La otra mitad es el Band of the Better Half, en item level 70. Pide level 60 y l
 
 Los dos anillos se ligan al recogerlos y son unique-equipped, así que un personaje lleva uno de cada.
 
+Una run completa de las Deadmines, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 54 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Qué hace el conjunto
 
 Llevar los dos da dos bonos, tal como los muestra el juego:

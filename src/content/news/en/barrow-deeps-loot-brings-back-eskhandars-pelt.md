@@ -27,6 +27,18 @@ The first loot of the Barrow Deeps in World of Warcraft: Forever is known. Chill
 
 Nothing is known yet from Ravus and Darlissa, Del'lynar Songwood and Sonya Darkhallow.
 
+The first bosses of the Barrow Deeps before the nerfs, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 201 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Worth a closer look
 
 - **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>.** Plate boots with up to 66 healing at item level 75: a very rare drop, as some items in Hyjal Summit.

@@ -25,6 +25,18 @@ Green Druid Moose is een mount die nieuw is in World of Warcraft: Forever.
 | Bron | Nog niet bekend |
 | Nieuw in Forever | ja |
 
+De kill van The Wild King en de drop van de moose, uit de raid van Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 20 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Zo krijg je hem
 
 De spelbestanden van WoW Forever bevatten deze mount, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden.

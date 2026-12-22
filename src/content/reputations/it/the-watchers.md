@@ -19,6 +19,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, la fazione"
     url: "https://www.wowhead.com/forever/faction=2819"
+video: "YNR1UOrJOUI"
+videoTitle: "Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)"
 ---
 The Watchers sono i carcerieri e marshal elfi della notte che sorvegliano Barrow Deeps, l'incursione per 10 giocatori sotto Mount Hyjal. La loro reputazione serve a due cose: apre la porta degli ultimi tre boss dell'incursione e compra anelli. L'incursione è nella nostra [guida di Barrow Deeps](/it/guides/raids/barrow-deeps/).
 

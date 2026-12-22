@@ -15,6 +15,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/blackrock-spire/"
+video: "O7LIcTVI2wk"
+videoTitle: "Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever"
 ---
 Blackrock Spire is the stronghold of the Dark Horde inside Blackrock Mountain. It is one large instance in two wings that count as separate dungeons: Lower Blackrock Spire for 5 players, and Upper Blackrock Spire above it, which needs a key.
 

@@ -29,3 +29,15 @@ Umbrinoth is a long fight for Classic standards. In the first log, Ice Bear brou
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9179"><img class="wf-wh__icon" src="/wh/spell_shadow_teleport.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stun</a> | Enraged Felguards |
 
 There is no video of the fight yet. The door, the reputation and the five open bosses are in our [Barrow Deeps guide](/guides/raids/barrow-deeps/).
+
+The first bosses of the Barrow Deeps before the nerfs, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 201 minutes.</span>
+    </span>
+  </button>
+</figure>

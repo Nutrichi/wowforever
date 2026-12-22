@@ -21,6 +21,18 @@ Omen of Clarity es ahora básico y puede activarse con hechizos, unas dos veces 
 
 Los HoTs de varios Druids se acumulan sobre un objetivo, aunque un error todavía lo impide en algunos casos. Swiftmend usa entonces siempre el HoT con más poder de sanación, sin importar qué Druid lo lanzó. Regrowth cura mucho más que antes, y Feral Swiftness y Entangling Roots ya funcionan en interiores.
 
+Ocho jefes de Hyjal Summit en una noche, vistos por un Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 265 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## La build
 
 Gift of the Earthmother es el talento hito de los 11 puntos. Reduce el tiempo de reutilización global de Rejuvenation, Wild Growth y Swiftmend en 0,5 segundos, así que un Druid cubre una banda de HoTs mucho más rápido. Improved Regrowth es uno de los talentos con más valor por punto. Tranquil Spirit e Improved Tranquility pierden peso.

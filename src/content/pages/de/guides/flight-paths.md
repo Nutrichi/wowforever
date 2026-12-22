@@ -54,6 +54,30 @@ Auf der Karte ist eine blaue Linie eine Route der Alliance und eine rote Linie e
 
 Mount Hyjal ist der Abschluss des Levelns, mit einem Lager, in dem Horde und Alliance zusammensitzen. Beide Flugpunkte auf dem Berg dienen beiden Fraktionen, und Tainted Foothills ist für jede Seite mit Everlook in Winterspring verbunden.
 
+Der ganze Weg nach Mount Hyjal, von Everlook bis zum ersten Flugpunkt in Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 12 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
+Der Weg in die Riverglades, Schritt für Schritt:
+
+<figure class="wf-embed" data-wf-video="JYy08rjb3K4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to the Riverglades in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 6 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Eastern Kingdoms
 
 ![Die Flugrouten der Eastern Kingdoms in WoW Forever, von Light's Hope Chapel im Norden bis Booty Bay im Süden, mit den neuen Punkten Rog'mar und Farholde Keep in The Riverglades](../../../../assets/posts/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.jpg)

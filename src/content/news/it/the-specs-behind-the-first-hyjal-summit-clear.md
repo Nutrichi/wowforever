@@ -43,6 +43,18 @@ Vexillum ha cambiato alcuni giocatori tra un boss e l'altro, ma la maggior parte
 - **Nessun Priest Discipline.** Prayer of Mending è abbastanza forte da portare due Priest Holy.
 - **Due ibridi.** Il Druid Feral tankava quando serviva un secondo tank e faceva danni in Cat Form per il resto del tempo. Il Mage Fire lanciava Scorch invece di Fireball per durare di più con il mana.
 
+Otto boss di Hyjal Summit in una sera, visti da un Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 265 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cambi per un solo boss
 
 - Per il **Council of Thorns** il Paladin Holy ha lasciato il posto a uno Shaman Restoration, è entrato un Druid Balance in più con Overgrowth e un Warlock è passato a Demonology per tankare Lady Starsong.

@@ -22,6 +22,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warrior/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 El Warrior crece con cada nivel. Al principio pulsas sobre todo Heroic Strike y dejas que Rend haga efecto. Llegan más ataques instantáneos a medida que subes, y con los grandes talentos desde el nivel 40 notas de verdad lo que puede hacer la clase. Eliges entre Arms, Fury y Protection, y las tres suben bien. Esta guía cubre los builds, la rotación, los niveles clave, las misiones de clase y cómo funcionan las actitudes y la Rage.
 

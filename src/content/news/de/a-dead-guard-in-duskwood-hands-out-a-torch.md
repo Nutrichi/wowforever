@@ -23,6 +23,18 @@ Benutze die [Night Watchman's Torch](https://www.wowhead.com/forever/item=280612
 
 Die Fackel ist einzigartig und wird beim Aufheben gebunden, du trägst also nur eine. Wer sie löscht, kann in Duskwood eine neue holen.
 
+So bekommst du die Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 13 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wo der Wächter liegt
 
 Der Night Watch Guard hat keinen festen Platz. Spieler fanden ihn im Süden und Westen von Duskwood, am häufigsten bei Raven Hill, auf /way Duskwood 18.1 55.2. Weitere Sichtungen gibt es an der Kreuzung südlich des Twilight Grove, auf der Straße nach Süden Richtung Stranglethorn Vale und nordöstlich des Twilight Grove.

@@ -14,6 +14,8 @@ rewards: "Reins of the Winterspring Frostsaber, ein episches Reittier, auf Exalt
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/classic/faction=589/wintersaber-trainers"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 Die Wintersaber Trainers sind zwei Nachtelfen auf Frostsaber Rock in Winterspring, die die weißen Frostsäbler des Nordens aufziehen. Der Ruf ist nur für die Allianz und beginnt auf Neutral. Er hat eine einzige Belohnung, die Reins of the Winterspring Frostsaber, und einen einzigen Weg dorthin: dieselben wenigen Quests, sehr oft.
 

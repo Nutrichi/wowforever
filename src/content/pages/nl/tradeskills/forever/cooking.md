@@ -1,6 +1,6 @@
 ---
 title: "Cooking in WoW Forever: eten met experience, kampvuren en recepten"
-metaTitle: "WoW Forever Cooking-gids: XP-bonus, gewijzigde recepten en kampvuren"
+metaTitle: "WoW Forever Cooking-gids: levelen 1-300, recepten en XP-eten"
 description: "Cooking in WoW Forever: 5% extra experience uit eten, elke trainer, het Expert-boek en de Artisan-quest, levelen van 1 tot 300, alle nieuwe recepten met hun bron, de kampvuren en de Legacy-perks."
 short: "Cooking"
 updated: 2026-12-18
@@ -20,6 +20,8 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/professions/cooking/overview-leveling"
 manual: true
+video: "0Su2_6eVSpU"
+videoTitle: "WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)"
 ---
 Cooking is een secundair beroep, dus het kost je nooit een van je twee hoofdplaatsen. In WoW Forever telt het vanaf level 1: de meeste gerechten geven extra experience, en elk kamp begint met een kampvuur van Cooking.
 

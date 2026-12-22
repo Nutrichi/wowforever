@@ -27,6 +27,18 @@ Aucune route aérienne n’arrive encore à Dalaran.
 
 ![Le navire volant à quai à Dalaran, avec des voiles bleues et blanches, une capture de la bêta de World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-dalaran-flying-ship.jpg)
 
+Un run complet de la City of Dalaran, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 44 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Maîtres et services
 
 | Quoi | PNJ | Où |

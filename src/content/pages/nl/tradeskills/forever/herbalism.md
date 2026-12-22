@@ -1,6 +1,6 @@
 ---
 title: "Herbalism in WoW Forever: trainers, levelen en nieuwe kruiden"
-metaTitle: "WoW Forever Herbalism: trainers, levelen van 1 tot 300, nieuwe kruiden"
+metaTitle: "WoW Forever Herbalism-gids: levelen 1-300, trainers, nieuwe kruiden"
 description: "Herbalism in WoW Forever: elke trainer, de route van 1 tot 300, de sterkere racial van de Tauren, uitrusting die je skill verhoogt, zaden, Scarce-materialen, de nieuwe kruiden en de kampobjecten."
 short: "Herbalism"
 updated: 2026-12-18

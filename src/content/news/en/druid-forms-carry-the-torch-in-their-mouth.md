@@ -49,3 +49,15 @@ Players showed the torch in Cat Form and Travel Form. It works for Skyborne Drui
 </div>
 
 Where the guard lies and when he appears, is in the [guide to the Night Watchman's Torch](/guides/night-watchmans-torch/).
+
+How to get the Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 13 minutes.</span>
+    </span>
+  </button>
+</figure>

@@ -25,6 +25,18 @@ Blizzard traite Forever et le WoW moderne comme deux game types d'une même fami
 >
 > The AuraContainer/AuraButton changes introduced in 12.1.0 will be available as well, and you can expect similar UI changes in the future to be introduced to both Standard and Forever.
 
+Les cinq addons que Nutri utilise dans WoW Forever :
+
+<figure class="wf-embed" data-wf-video="UK0mZIoy9X0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The only 5 addons I use in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 7 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ce qui change pour les addons
 
 L'addon disarmament de Midnight porte sur les secret values. Le jeu cache des informations que les addons pouvaient lire auparavant, pour qu'un addon ne donne plus d'avantage.

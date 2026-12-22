@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,16 +13,16 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Justice Greathelm",
-     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+     "name": "Premier Field Marshal's Chevalier Faceguard",
+     "source": "PvP Rank 12"
     },
     {
-     "name": "Helm of the Empty Vessel",
-     "source": "Gharalis the Abyssal (Hyjal Summit)"
+     "name": "Stalwart Helm",
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Helm of the Unbreakable",
-     "source": "Elder Minderel in Hyjal Summit"
+     "name": "Enriched Thorium Helm",
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },
@@ -35,7 +35,7 @@
     },
     {
      "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     },
     {
      "name": "Nacreous Shell Necklace",
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
-     "name": "Thundercrest Pauldrons",
-     "source": "Sylvestris Dusksong in Mount Hyjal"
+     "name": "Stockade Pauldrons",
+     "source": "World drop"
     },
     {
-     "name": "Justice Pauldrons",
-     "source": "Kathris in Mount Hyjal"
+     "name": "Premier Marshal's Chevalier Pauldrons",
+     "source": "PvP Rank 13"
     },
     {
-     "name": "Pauldrons of Zin-Azshari",
-     "source": "Time-Lost Battalion in Mount Hyjal"
+     "name": "Soulforge Spaulders",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -90,7 +90,7 @@
     },
     {
      "name": "Enriched Thorium Breastplate",
-     "source": "Crafted"
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },
@@ -103,11 +103,11 @@
     },
     {
      "name": "Warder's Wristguards",
-     "source": "Crafted"
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Soulforge Bracers",
-     "source": "Reward from the quest An Earnest Proposition"
+     "name": "Iron-Wrought Cuffs",
+     "source": "Alcaz Prison"
     }
    ]
   },
@@ -120,7 +120,7 @@
     },
     {
      "name": "Warder's Gloves",
-     "source": "Crafted"
+     "source": "Crafted with Blacksmithing"
     },
     {
      "name": "Soulforge Gauntlets",
@@ -133,7 +133,7 @@
    "items": [
     {
      "name": "Warder's Waistguard",
-     "source": "Crafted"
+     "source": "Crafted with Blacksmithing"
     },
     {
      "name": "Vindicator's Belt",
@@ -153,12 +153,12 @@
      "source": "Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Soulforge Legguards",
-     "source": "Tier 0.5 quest chain"
+     "name": "Premier Marshal's Chevalier Legplates",
+     "source": "PvP Rank 12"
     },
     {
-     "name": "Enriched Thorium Leggings",
-     "source": "Crafted"
+     "name": "Soulforge Legguards",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -166,16 +166,16 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Soulforge Warboots",
+     "name": "Premier Knight-Champion's Chevalier Boots",
+     "source": "PvP Rank 9"
+    },
+    {
+     "name": "Depleted Thorium Sabatons",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Soulforge Sabatons",
      "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Warder's Sabatons",
-     "source": "Crafted"
-    },
-    {
-     "name": "Deathbone Sabatons",
-     "source": "Several bosses in Scholomance"
     }
    ]
   },
@@ -184,7 +184,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Drakeclaw Band",
@@ -214,6 +214,40 @@
    ]
   },
   {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "The Lion Horn of Stormwind",
+     "source": "World drop"
+    },
+    {
+     "name": "Defender's Grip Stabilizer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Defender's Grip Stabilizer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+    }
+   ]
+  },
+  {
    "slot": "Main-Hand",
    "items": [
     {
@@ -235,15 +269,15 @@
    "items": [
     {
      "name": "The Immovable Object",
-     "source": "Stormpike Guard (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    },
+    {
+     "name": "Blackskull Shield",
+     "source": "World drop"
     },
     {
      "name": "Draconian Deflector",
      "source": "General Drakkisath (Blackrock Spire)"
-    },
-    {
-     "name": "Draconian Aegis of the Legion",
-     "source": "Lord Valthalak (Blackrock Spire)"
     }
    ]
   },

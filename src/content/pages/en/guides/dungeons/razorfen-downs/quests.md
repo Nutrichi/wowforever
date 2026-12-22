@@ -12,6 +12,18 @@ dungeon:
   slug: "razorfen-downs"
   tab: "quests"
 ---
+Where to find the blood for the quest Agamaggan's Blood in Razorfen Downs:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 Razorfen Downs has nine quests in the Forever data. Six follow Classic; The Coldbringer's Eye is new, from Dalaran for the Alliance and from Mulgore for the Horde, and so is Agamaggan's Blood from Desolace:
 
 | Quest | Where it starts | Level | Reward |

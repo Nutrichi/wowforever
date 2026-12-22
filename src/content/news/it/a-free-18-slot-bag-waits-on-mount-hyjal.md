@@ -25,6 +25,18 @@ Dal livello 56, una breve catena di missioni di World of Warcraft: Forever ti re
 
 Tutte e tre richiedono il livello 56. Aspettati di combattere gli yeti delle colline mentre cerchi la posta.
 
+Tutta la strada per Mount Hyjal, da Everlook al primo punto di volo a Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 12 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Le ricompense
 
 L'ultima missione dà entrambi gli oggetti, non devi scegliere:

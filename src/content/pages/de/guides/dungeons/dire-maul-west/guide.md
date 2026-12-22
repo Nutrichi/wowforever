@@ -3,7 +3,7 @@ title: "Dire Maul West"
 metaTitle: "Guide zu Dire Maul West für WoW Forever: Pylonen, Route und Bosse"
 description: "So spielst du Dire Maul West in WoW Forever: der Crescent Key, die fünf Pylonen um die Prison of Immol'thar, jeder Boss bis Prince Tortheldrin und der Weg ins Athenaeum."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -67,6 +67,6 @@ Stell ihn in eine Ecke. Arcane Blast stößt zurück und setzt die Bedrohung zur
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der vier Quests in den Daten von Forever.
+- **Die Belohnungen** von <a href="https://www.wowhead.com/forever/quest=7877">The Treasure of the Shen'dralar</a>.
 - **Die Beute**: Keiner der 33 Gegenstände aus Classic steht schon in den Daten von Forever.
 - **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. In Classic wurde Lord Hel'nurath im Gefängnis für den letzten Schritt des epischen Reittiers des Warlocks beschworen; ob es diese Quest in Forever gibt, ist nicht bekannt.

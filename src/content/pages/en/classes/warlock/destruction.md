@@ -3,7 +3,7 @@ title: "Destruction Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "The Destruction Warlock in WoW Forever: the level 60 build with Bane, Aftermath, Shadowburn and Conflagrate, the rotation, Hellfire in dungeons, mana, threat, stats and races."
 short: "Destruction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: en
 faq:
   - q: "When does a Destruction Warlock get Conflagrate?"
@@ -133,6 +133,18 @@ Shadow Bolt is not very mana efficient. Solo, the drinking time after a pull can
 **Two enemies.** Put Immolate, Bane of Agony and Corruption on the second enemy and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> it. With Bane of Havoc, use that instead of Bane of Agony. Send your demon to the first, kill it with Shadow Bolt, Conflagrate and Shadowburn, and Fear the second again when it comes back.
 
 **Dungeons.** Give the tank about 5 seconds before your area damage. On trash, Immolate 2 enemies or more and skip Bane of Agony, Corruption and curses. On 3 or more grouped enemies, run in and channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1949"><img class="wf-wh__icon" src="/wh/spell_fire_incinerate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hellfire</a>. With Bane of Havoc and 4 or more enemies, put it first on the enemy your group kills last. On bosses, cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> in a group with many casters or <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> for mostly melee, then your DoTs and Shadow Bolt.
+
+### Raid rotation at level 60
+
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> as the pull starts and send your Succubus in. A macro with /petattack on Searing Pain keeps her on your target.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> if your raid gives you that curse.
+3. Cast Bane of Doom if the target lives longer than 60 seconds, otherwise <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+4. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> on cooldown for its 20% extra Fire damage. It takes a Soul Shard, and Shadow and Flame gives it back.
+5. Keep <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> on the target.
+6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> on cooldown for its 20% extra Shadow damage. Shadow and Flame keeps Immolate on the target.
+7. Fill with <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, and cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> below 50% mana.
+
+With several enemies, keep Bane of Havoc on one with a lot of health.
 
 ## Immolate, Conflagrate and Shadowburn
 

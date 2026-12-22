@@ -1,9 +1,9 @@
 ---
 title: "Blackfathom Deeps"
 metaTitle: "Misiones de Blackfathom Deeps en WoW Forever: pasos y recompensas"
-description: "Las once misiones de Blackfathom Deeps en WoW Forever: las de la Horde en Zoram'gar Outpost, las de la Alliance en Darnassus, Darkshore e Ironforge, y las recompensas."
+description: "Las 13 misiones de Blackfathom Deeps en WoW Forever: las de la Horde en Zoram'gar Outpost, las de la Alliance en Darnassus, Darkshore e Ironforge, y las recompensas."
 short: "Misiones"
-updated: 2026-10-19
+updated: 2026-12-22
 lang: es
 manual: true
 sources:

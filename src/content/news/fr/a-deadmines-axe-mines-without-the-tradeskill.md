@@ -23,6 +23,18 @@ Rockslicer est de niveau d’objet 23, demande le niveau 18 et se lie quand on l
 
 Les 30 charges n’apparaissent pas dans l’infobulle que voient les autres joueurs.
 
+Un run complet des Deadmines, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 54 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Pourquoi c’est l’Iron qui compte
 
 Un mineur a besoin de 125 de compétence pour toucher un Iron Deposit. Cette hache saute complètement cette condition. Un joueur qui a pris Engineering et Blacksmithing, deux tradeskills qui dévorent le minerai sans en récolter, peut en farmer quelques exemplaires et sortir son propre Iron tôt, au lieu de l’acheter à l’hôtel des ventes ou d’attendre un membre de guilde.

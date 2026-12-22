@@ -3,7 +3,7 @@ title: "Dire Maul East"
 metaTitle: "Guida a Dire Maul East per WoW Forever: percorso, Pusillin e boss"
 description: "Come fare Dire Maul East in WoW Forever: i tre ingressi, l’inseguimento di Pusillin per la Crescent Key, Old Ironbark e ogni boss fino ad Alzzin the Wildshaper."
 short: "Guida"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: it
 manual: true
 sources:
@@ -55,6 +55,6 @@ Ripulisci prima i Warpwood Crushers sulla rampa, altrimenti entrano nel combatti
 
 ## Cosa non si sa ancora
 
-- **Le ricompense** delle cinque missioni nei dati di Forever.
-- **Il bottino**: nessuno dei 24 oggetti di Classic è ancora nei dati di Forever.
-- **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno. In Classic qui si evocava Isalien per le missioni del Tier 0.5; non si sa se quelle missioni esistano in Forever.
+- **Le ricompense** di <a href="https://www.wowhead.com/forever/quest=5526">Shards of the Felvine</a>.
+- **Il bottino**: non tutti gli oggetti di Classic sono già nei dati di Forever; la lista del bottino mostra quelli che mancano.
+- **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> si evoca nella sala di <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> per il [Dungeon Set 2](/it/guides/dungeon-set-2/).

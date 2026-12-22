@@ -1,6 +1,6 @@
 ---
 title: "Mining in WoW Forever: trainers, levelen en nieuw erts"
-metaTitle: "WoW Forever Mining: trainers, levelen van 1 tot 300, aders en bars"
+metaTitle: "WoW Forever Mining-gids: levelen 1-300, trainers, aders en bars"
 description: "Mining in WoW Forever: elke trainer, levelen door te smelten tot 185 en door te minen tot 300, elke ader met zijn skill, de smelttabel, de nieuwe bars en het nieuwe erts, en de drie kampobjecten."
 short: "Mining"
 updated: 2026-11-19

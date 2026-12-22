@@ -21,6 +21,18 @@ Kijk vanaf de Great Forge naar de High Seat. Binnen in de hal van King Magni gaa
 
 ![De gang links binnen in de High Seat, de weg naar beneden naar Old Ironforge, een schermafdruk uit de beta van World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-hall-of-thanes-passage-to-old-ironforge.jpg)
 
+De weg naar binnen, de quests en een volledige run van de Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 25 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat de route leert
 
 - **Schiet op de vaten.** Naast een aantal groepen Dark Iron staan vaten Seaforium Blasting Powder. Een speler op afstand schiet erop en de groep krijgt de ontploffing. Schiet voor de groep van vier na de grot beide vaten tegelijk.

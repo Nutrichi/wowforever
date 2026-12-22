@@ -24,6 +24,18 @@ Clear Alcaz Prison, but leave the first boss, The Questioner, alive. At the end 
 
 From there the trail leads to Moonbrook in Westfall. Alliance players then go on to Stormwind, Horde players to Booty Bay. There you receive a <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=279450"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fractured Insignia</a>, which needs level 40. Six of them combine into the Alcaz Operative Insignia.
 
+A full run through Alcaz Prison, with a chapter per boss:
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 34 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What the toy does
 
 The Alcaz Operative Insignia is a toy that binds when picked up. It disguises you as a Defias operative from Alcaz Island for 10 minutes, with a cooldown of 30 minutes.

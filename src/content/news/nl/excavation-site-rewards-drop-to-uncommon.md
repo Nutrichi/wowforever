@@ -33,6 +33,18 @@ De Excavation Site opende [een week eerder](/nl/news/excavation-site-opens-city-
 
 Hornbeam Heft en Ironwood Destroyer verliezen wapenschade en krijgen spell power in plaats van de meeste oude stats.
 
+Een volledige run door de Excavation Site, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 25 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Twee amuletten en twee mantels
 
 Amulet of Vengeance en Amulet of Forgiveness, allebei van item level 43, gaan ook van rare naar uncommon. Vengeance zakt van 8 Strength en 10 Stamina naar 6 en 7. Forgiveness ruilt 8 Intellect en 10 Spirit in voor 7 Spirit, tot 13 genezing en tot 4 spellschade. Welke quest ze geeft, staat niet in de gegevens van de build.

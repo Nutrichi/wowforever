@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "De gids van Upper Blackrock Spire voor WoW Forever: route en bazen"
 description: "Zo speel je Upper Blackrock Spire in WoW Forever: de weg naar boven in Blackrock Mountain, de Seal of Ascension, Emberseer, de Rookery, Rend Blackhand en Gyth, The Beast en General Drakkisath."
 short: "Gids"
-updated: 2026-12-11
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -60,9 +60,20 @@ Ruim eerst de zaal op; er kunnen Blackhand Assassins verstopt zitten. Flamebreak
 
 Het zwaarste gevecht van de dungeon. Elke tank neemt een Chromatic Elite Guard; dood eerst de guards, dan Drakkisath. Draai hem weg van de groep door zijn breath en Cleave. Conflagration schakelt de tank even uit, dus de tweede tank taunt. In Classic liet een Hunter of Mage hem vaak rondlopen door de Furnace terwijl de guards stierven. Sinds de hotfix van 10 december komen de wachters terug als het gevecht reset, dus ze doden, Drakkisath resetten en hem alleen bevechten werkt niet meer. Rend Blackhand, Pyroguard Emberseer en Lord Valthalak tellen sinds dezelfde hotfix als elite.
 
+Lord Valthalak, de laatste baas van de questketen voor Tier 0.5, in 3 minuten:
+
+<figure class="wf-embed" data-wf-video="O7LIcTVI2wk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 3 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat nog niet bekend is
 
-- **De beloningen** van de twaalf quests in de data van Forever.
-- **De loot**: 37 van de 40 items uit Classic staan nog niet in de data van Forever.
-- **De groepsgrootte**: 10 spelers, zoals in Classic.
-- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. In Classic werd Lord Valthalak in de Furnace opgeroepen voor de quests van Tier 0.5; of die quests in Forever bestaan, is niet bekend.
+- **De beloningen** van <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
+- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> wordt in de zaal van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/).

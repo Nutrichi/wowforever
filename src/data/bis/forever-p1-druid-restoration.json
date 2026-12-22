@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -35,7 +35,7 @@
     },
     {
      "name": "Animated Chain Necklace",
-     "source": "Ramstein the Gorger (Stratholme Undead)"
+     "source": "Ramstein the Gorger (Stratholme)"
     },
     {
      "name": "Heart of the Fiend",
@@ -136,12 +136,12 @@
      "source": "Sylvestris Dusksong (Hyjal Summit)"
     },
     {
-     "name": "Stagspeaker Sash",
-     "source": "Gharalis the Abyssal (Hyjal Summit)"
+     "name": "Defiance Waistcord",
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
-     "name": "Sash of Mercy",
-     "source": "World drop"
+     "name": "Stagspeaker Sash",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
     }
    ]
   },
@@ -154,7 +154,7 @@
     },
     {
      "name": "Lucid Slumber Leggings",
-     "source": "Dreambound Cache (Hyjal Summit)"
+     "source": "Nythus the Dreambound (Hyjal Summit)"
     },
     {
      "name": "Chaps of Faded Reverie",

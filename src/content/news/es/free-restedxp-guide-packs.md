@@ -20,3 +20,15 @@ Los paquetes se instalan como cualquier otro addon, a través de la aplicación 
 El paquete de Classic sigue las zonas de subida de nivel del juego original. El paquete de TBC cubre Outland, y el de WotLK las rutas por Northrend.
 
 Las guías completas de RestedXP se venden por separado y contienen más rutas. Los paquetes gratuitos funcionan sin esa versión de pago.
+
+Cómo importar una guía de RestedXP en WoW Forever, con cada opción explicada:
+
+<figure class="wf-embed" data-wf-video="Zo8LDKebNxM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The FASTEST way to level in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 11 minutos.</span>
+    </span>
+  </button>
+</figure>

@@ -26,6 +26,18 @@ Mount Hyjal ist eine der neuen Zonen von World of Warcraft: Forever, mit Quests 
 
 Die Quest ist wiederholbar, du kannst also immer neue Tränke holen.
 
+Der ganze Weg nach Mount Hyjal, von Everlook bis zum ersten Flugpunkt in Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 12 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was der Trank macht
 
 Der Trank verringert 10 Minuten lang den Aggroradius der Kreaturen in Winterspring. Genug Zeit, um durch Darkwhisper Gorge nach Hyjal zu laufen. Ein paar Dinge solltest du wissen:

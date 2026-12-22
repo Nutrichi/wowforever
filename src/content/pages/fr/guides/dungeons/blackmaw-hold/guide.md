@@ -1,7 +1,7 @@
 ---
 title: "Blackmaw Hold"
-metaTitle: "Guide de Blackmaw Hold pour WoW Forever : entrée, trash, boss"
-description: "Comment rejoindre Blackmaw Hold en Azshara dans WoW Forever, les monstres à surveiller et comment battre ses sept boss et quatre rares, jusqu'à Varrox Bleakhoof."
+metaTitle: "Guide de Blackmaw Hold, WoW Forever : butin, tactiques, quêtes"
+description: "Blackmaw Hold dans WoW Forever : le butin par boss, toutes les quêtes pas à pas, comment battre ses sept boss et quatre rares, les monstres dangereux et l’accès."
 short: "Guide"
 updated: 2026-12-16
 lang: fr

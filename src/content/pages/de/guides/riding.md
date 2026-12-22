@@ -20,6 +20,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/unlocking-riding-skill-mounts"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/riding/"
+video: "CcxhDB-j9Ow"
+videoTitle: "World First Gray Druid Moose Mount? Rarest mount in WoW Forever"
 ---
 In WoW Forever reitest du ab Stufe 40. Jedes Volk hat einen eigenen Reitlehrer und Reittierhändler nahe seiner Hauptstadt, und dein erstes Reittier ist kostenlos. Dieser Guide zeigt, was Reiten kostet, wie das Gratis-Reittier funktioniert und wo jeder Lehrer steht.
 

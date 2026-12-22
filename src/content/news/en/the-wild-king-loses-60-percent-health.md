@@ -32,6 +32,18 @@ In both raids every enemy that is not a boss has 15% less health and deals 10% l
 | **Anara Chillwind** | 10% less health, Lunar Mark on 3 players instead of 6, Starfall 30% less, the Expulsions reach 10 yards instead of 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% less melee, plus 25 to 50% less on their big abilities |
 
+The kill of The Wild King and the drop of the moose, from the raid of Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## The Barrow Deeps
 
 | Boss | Main changes |

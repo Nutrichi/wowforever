@@ -23,6 +23,18 @@ Ga erin liggen en elke minuut geeft 1 procent extra ervaring, tot 3 procent. De 
 
 Drie procent is op zich bescheiden. Gestapeld met de 5 procent uit cooking en de rest van een volle buffset gaat het op een lange avond meetellen.
 
+Je eerste kamp in 5 stappen:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 9 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Waar het begint
 
 De Alliance start in Westfall, bij de Alexston Farmstead op /way 37 50, in het wrak van een kar. De Horde start in The Barrens, op de weg ten zuiden van Camp Taurajo op /way 46 74, in een uitgebrande toren. Allebei klikken ze op de Burned-Out Remains in het puin.

@@ -128,6 +128,18 @@ Voor de soloversie: een snelle Rejuvenation en Swiftmend helen je op, en dan ga 
 
 Spaar genoeg Energy om een bleed meteen terug te zetten zodra hij afloopt, maar ververs hem niet eerder. Op monsters die snel sterven, sla je de bleeds over en gebruik je alleen Shred of Claw. Met Clearcasting altijd Shred. Ferocious Bite alleen om een doelwit af te maken dat binnen 3 seconden sterft terwijl je meer dan 3 Combo Points hebt.
 
+Een volledige run door Zul'Farrak als Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 76 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Rotatie als bear
 
 1. Hou Thorns op jezelf.

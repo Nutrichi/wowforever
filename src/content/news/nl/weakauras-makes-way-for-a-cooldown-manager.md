@@ -23,6 +23,18 @@ De Cooldown Manager leest je buffs en actiebalken en toont de spells die je kies
 
 Een volledige vervanging is het niet. Eigen triggers, geavanceerde gevechtsinfo en hulp bij een rotatie kunnen onder de nieuwe regels niet.
 
+De vijf addons die Nutri wel gebruikt in WoW Forever:
+
+<figure class="wf-embed" data-wf-video="UK0mZIoy9X0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The only 5 addons I use in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 7 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Meer in het spel zelf
 
 In dezelfde Advanced Options staat een **Damage Meter**, met een keuzemenu voor wat hij toont en extra vensters achter het tandwiel. Een **Swing Timer** toont wanneer de volgende automatische aanval landt.

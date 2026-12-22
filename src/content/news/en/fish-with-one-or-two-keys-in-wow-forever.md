@@ -26,6 +26,18 @@ Now press your Fishing key, and when the bobber bobs, press your interact key. A
 
 You still have to equip your rod and put on a lure yourself.
 
+Fishing from 1 to 75 on Zephras Isle:
+
+<figure class="wf-embed" data-wf-video="0Su2_6eVSpU">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 53 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## One key, with an addon
 
 For true one-key fishing you need an addon. [OneCast](https://www.curseforge.com/wow/addons/onecast) is one of them. In its settings:

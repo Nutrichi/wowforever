@@ -27,3 +27,15 @@ POLAR también fue la primera en vencer a Sonya Darkhallow, el jefe que todos cr
 Los últimos cuatro jefes están tras una puerta cerrada. Para abrirla, una banda necesita Honored con The Watchers, y a las mejores hermandades eso les llevó hasta el reinicio semanal del 15 de diciembre. Desde los [nerfs del 16 de diciembre](/es/news/the-wild-king-loses-60-percent-health/) Ravus y Darlissa tienen un 40% menos de salud y Sonya Darkhallow un 20% menos, pero Umbrinoth sigue igual.
 
 La puerta, la reputación y cada jefe están en nuestra [guía de Barrow Deeps](/es/guides/raids/barrow-deeps/).
+
+Los primeros jefes de las Barrow Deeps antes de los nerfs, vistos por un sanador:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 201 minutos.</span>
+    </span>
+  </button>
+</figure>

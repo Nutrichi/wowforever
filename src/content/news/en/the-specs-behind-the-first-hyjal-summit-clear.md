@@ -42,6 +42,18 @@ Vexillum swapped a few players between bosses, but most fights used the same bas
 - **No Discipline Priest.** Prayer of Mending is strong enough to bring two Holy Priests instead.
 - **Two hybrids.** The Feral Druid tanked when a second tank was needed and dealt damage in Cat Form the rest of the time. The Fire Mage cast Scorch instead of Fireball to last longer on mana.
 
+Eight bosses of Hyjal Summit in one evening, seen from a Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 265 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Swaps for one boss
 
 - For the **Council of Thorns** the Holy Paladin made way for a Restoration Shaman, an extra Balance Druid came in with Overgrowth, and one Warlock went Demonology to tank Lady Starsong.

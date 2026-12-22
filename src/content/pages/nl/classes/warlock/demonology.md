@@ -3,7 +3,7 @@ title: "Demonology Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "De Demonology Warlock in WoW Forever: de build voor level 60 met Demonic Brand, Demonic Knowledge en Soul Link, de rotatie, threat, demons, Life Tap, stats en races."
 short: "Demonology Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -129,6 +129,17 @@ Improved Voidwalker maakt het schild van Sacrifice sterker, een goede keuze voor
 **Twee vijanden.** Zet Bane of Agony, Immolate en Corruption op de eerste en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> hem. Stuur je demon op de tweede af, zet je DoTs erop en brandmerk hem met Searing Pain. Fear de eerste opnieuw als hij terugkomt. Is de tweede dood, stuur je demon dan naar de eerste en brandmerk hem. Met een focus target en een modifier-toets cast je op de gefearde vijand zonder van doelwit te wisselen.
 
 **Dungeons.** Op bosses cast je <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> in een groep met veel casters, of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> in een groep met vooral melee. Sla curses over op trash. Stuur je demon erin na de tank, cast je DoTs, en sla ze over op vijanden die binnen ongeveer 12 seconden sterven. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> of Drain Life op het doelwit van de tank. In een groep loont Shadow Bolt, want je healer betaalt een deel van je Life Taps.
+
+### Raidrotatie op level 60
+
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> op het moment van de pull en stuur je Succubus erop af.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> voor de Demonic Brand, en opnieuw voor die afloopt.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> als je raid jou die curse geeft.
+4. Cast Bane of Doom als het doelwit langer dan 60 seconden leeft, anders <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+5. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> mag, maar hoeft niet.
+6. Vul op met Shadow Bolt, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> onder 50% mana.
+
+Soul Fire is hier de casttijd niet waard. Speel je Fire met de Imp, dan is Searing Pain je filler.
 
 ## Demonic Brand en threat
 

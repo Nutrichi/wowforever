@@ -25,3 +25,15 @@ La missione <a href="https://www.wowhead.com/forever/quest=99602">The Wild King 
 Avevi già completato la missione prima della correzione? La tua borsa ti aspetta da Rix Xizzix, il venditore degli oggetti smarriti a Booty Bay.
 
 Il Wild King è il boss più duro dell'incursione e ha già perso parte della sua forza in un [giro di nerf](/it/news/raids-lose-25-percent-melee-damage-in-a-hotfix/), e Blizzard ne prevede altri. Lo scontro, il bottino e il percorso nell'incursione sono nella nostra [guida a Hyjal Summit](/it/guides/raids/hyjal-summit/).
+
+L'uccisione di The Wild King e il drop del moose, dal raid di Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 20 minuti.</span>
+    </span>
+  </button>
+</figure>

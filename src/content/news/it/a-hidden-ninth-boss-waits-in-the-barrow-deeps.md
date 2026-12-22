@@ -30,3 +30,15 @@ Umbrinoth è uno scontro lungo per il Classic. Nel primo log, Ice Bear lo ha por
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9179"><img class="wf-wh__icon" src="/wh/spell_shadow_teleport.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stun</a> | Enraged Felguards |
 
 Non c'è ancora un video dello scontro. La porta, la reputazione e i cinque boss aperti sono nella nostra [guida di Barrow Deeps](/it/guides/raids/barrow-deeps/).
+
+I primi boss delle Barrow Deeps prima dei nerf, visti da un healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 201 minuti.</span>
+    </span>
+  </button>
+</figure>

@@ -1,7 +1,7 @@
 ---
 title: "Gnomeregan"
-metaTitle: "De gids van Gnomeregan voor WoW Forever: route, trash en bazen"
-description: "Zo speel je Gnomeregan in WoW Forever: de voor- en achterdeur bij het Train Depot, de weg naar binnen voor de Horde, de route over vier niveaus en de vijf bazen."
+metaTitle: "Gnomeregan-gids voor WoW Forever: kaart, buit per baas en quests"
+description: "Gnomeregan in WoW Forever: een kaart met elke baas, de buit per baas, alle quests stap voor stap en de route van het Train Depot tot Mekgineer Thermaplugg."
 short: "Gids"
 updated: 2026-11-07
 lang: nl

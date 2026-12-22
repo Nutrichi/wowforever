@@ -10,6 +10,7 @@
  * hoort niet in de Nederlandse feed. Ingeplande posts laat getPosts al weg.
  */
 
+import { isTopicOverview } from './guide-topics';
 import { getPosts } from './posts';
 import { getPages, pagePath } from './pages';
 import { pageImage } from './page-image';
@@ -104,7 +105,7 @@ export async function guidesRssResponse(locale: Locale, site: URL | undefined): 
   const t = useTranslations(locale);
 
   const guides = (await getPages(locale))
-    .filter((page) => !page.isFallback && page.key.startsWith('guides/'))
+    .filter((page) => !page.isFallback && page.key.startsWith('guides/') && !isTopicOverview(page.key))
     .sort((a, b) => b.updated.getTime() - a.updated.getTime())
     .slice(0, LIMIT);
   const built = guides[0]?.updated ?? new Date();

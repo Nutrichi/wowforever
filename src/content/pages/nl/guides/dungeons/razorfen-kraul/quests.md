@@ -1,9 +1,9 @@
 ---
 title: "Razorfen Kraul"
 metaTitle: "Quests van Razorfen Kraul in WoW Forever: stappen en beloning"
-description: "Alle acht de quests van Razorfen Kraul in WoW Forever: Blueleaf Tubers en de begeleiding van Willix, de quests per factie, de classquests voor Warriors en de beloningen."
+description: "Alle negen de quests van Razorfen Kraul in WoW Forever: Blueleaf Tubers en de begeleiding van Willix, de quests per factie, de classquests voor Warriors en de beloningen."
 short: "Quests"
-updated: 2026-10-19
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:

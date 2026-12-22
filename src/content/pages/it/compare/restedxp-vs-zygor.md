@@ -15,6 +15,8 @@ faq:
     a: "RestedXP ha percorsi Hardcore separati che evitano pull rischiosi e zone pericolose. Zygor si può usare anche sui reami Hardcore, ma i suoi percorsi non sono pensati per quella modalità."
   - q: "Serve Questie insieme a uno dei due?"
     a: "No. Entrambi mostrano da soli gli obiettivi. Alcuni giocatori usano comunque Questie per i segnalini sulla mappa delle missioni fuori dal percorso."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 RestedXP e Zygor sono addon a pagamento che mostrano nel gioco un percorso di livellamento, passo per passo. Entrambi puntano una freccia verso l'obiettivo successivo e seguono il registro delle missioni. Differiscono nell'impostazione: RestedXP è costruito attorno a percorsi di livellamento rapidi, mentre Zygor è un assistente più ampio che aiuta anche in altro oltre al livellamento.
 

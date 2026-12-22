@@ -21,6 +21,18 @@ Chaque métier fabrique trois objets pour un campement. Le palier 1 s’apprend 
 
 Un palier supérieur donne le même buff que le palier 1 et ajoute un atelier ou un service : un <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1263041"><img class="wf-wh__icon" src="/wh/inv_blacksmith_anvil.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Anvil</a> pour Blacksmithing, un <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1263034"><img class="wf-wh__icon" src="/wh/inv_robotpet.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Repair Bot</a> qui répare aussi, une <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1262980"><img class="wf-wh__icon" src="/wh/inv_misc_herb_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greenhouse</a> qui fait pousser des plantes à partir de graines.
 
+Votre premier camp en 5 étapes :
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Où tombent les blueprints
 
 | Blueprint | Où |

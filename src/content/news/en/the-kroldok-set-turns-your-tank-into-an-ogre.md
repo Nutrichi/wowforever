@@ -37,6 +37,18 @@ The set is made for Protection Warriors and Protection Paladins. A player shared
 
 The tooltip says nothing about an ogre. The change comes at 20 stacks, so 20 extra Stamina.
 
+A full run through Krol'dok Stronghold:
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 80 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## The five pieces
 
 | Piece | Item level | Where |

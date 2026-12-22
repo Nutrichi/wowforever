@@ -28,6 +28,18 @@ Der <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><i
 
 Blizzard hat die Änderung ohne Hotfix-Notiz gemacht. Auf dem Gegenstand selbst steht jetzt Binds when picked up. Wer vor der Änderung einen Elch verkauft hat, behält das Gold, und wer einen gekauft hat, behält das Reittier.
 
+Der Kill von The Wild King und der Drop des Moose, aus dem Raid von Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 20 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Nur der Gewinner reitet ihn noch
 
 Der Elch gilt accountweit und braucht Stufe 60 und Journeyman Riding. Nur der Spieler, der ihn im Raid gewinnt, kann ihn jetzt lernen. Ihn an jemand anderen in der Gilde zu geben, geht nicht mehr, also entscheiden die Lootregeln des Raids, wer ihn bekommt.

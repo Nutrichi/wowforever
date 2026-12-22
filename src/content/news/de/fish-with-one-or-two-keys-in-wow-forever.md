@@ -27,6 +27,18 @@ Drück jetzt deine Angeltaste, und wenn der Schwimmer zuckt, drück deine Intera
 
 Angel anlegen und Köder anbringen musst du weiterhin selbst.
 
+Fishing von 1 bis 75 auf Zephras Isle:
+
+<figure class="wf-embed" data-wf-video="0Su2_6eVSpU">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 53 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Eine Taste, mit Addon
 
 Für echtes Angeln mit einer Taste brauchst du ein Addon. [OneCast](https://www.curseforge.com/wow/addons/onecast) ist eines davon. In den Einstellungen:

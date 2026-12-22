@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
 metaTitle: "Sunken Temple in WoW Forever: Beute, Bosse und Drops"
-description: "Die Beute des Sunken Temple in WoW Forever: die Drops von Jammal'an the Prophet, den Wardens of the Dream, der Shade of Eranikus und dem Avatar of Hakkar, sieben davon in den Daten von Forever."
+description: "Die Beute des Sunken Temple in WoW Forever: die Drops von Jammal'an the Prophet, den Wardens of the Dream, der Shade of Eranikus und dem Avatar of Hakkar, die meisten davon in den Daten von Forever."
 short: "Sunken Temple"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: de
 manual: true
 faq:

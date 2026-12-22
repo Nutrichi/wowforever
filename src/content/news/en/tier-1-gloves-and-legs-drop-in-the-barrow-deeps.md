@@ -29,6 +29,18 @@ A token is not a piece yet. You take it to Loren Ravenlock near the summit of Mo
 
 The gloves tokens are <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> and <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a>, the legs tokens <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> and <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a>. Each token is [shared by three classes](/news/each-tier-token-is-shared-by-three-classes/): Harbinger for Warriors, Shamans and Warlocks, Sentinel for Paladins, Rogues and Priests, Warden for Hunters, Mages and Druids.
 
+The first bosses of the Barrow Deeps before the nerfs, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 201 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What it means for raiders
 
 The helm quest sends you back to Upper Blackrock Spire, the dungeon of the [attunement for Onyxia](/guides/raids/onyxias-lair/). The legs need a Tribute run in Dire Maul North. None of the six quests uses Blackmaw Hold, the new dungeon close to Hyjal Summit.

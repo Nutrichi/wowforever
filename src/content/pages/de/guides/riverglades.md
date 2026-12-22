@@ -1,7 +1,7 @@
 ---
 title: "Die Riverglades in WoW Forever: der Zonenguide"
-metaTitle: "WoW Forever Riverglades-Guide: Anreise, Quests, die Arena"
-description: "Die Riverglades in WoW Forever: zu Fuß oder per Schiff hin, Farholde Keep, Rog'mar und Powderfuse Port, Flugpunkte, Quests, der Bloodmaster's Ring und Krol'dok Stronghold."
+metaTitle: "WoW Forever Riverglades-Guide: Karte, Quests, Pets, Belohnungen"
+description: "Die Riverglades in WoW Forever: die Karte, alle Wege dorthin, die Gegenstände für die Quests, der Bloodmaster's Ring mit seinen Belohnungen und drei seltene Hunter-Pets."
 short: "Die Riverglades"
 updated: 2026-12-07
 lang: de
@@ -37,6 +37,9 @@ Die Riverglades sind eine neue Zone in WoW Forever, an der Ostküste der Östlic
 | Horde | Rog'mar, Bolder'ok Clan |
 | Neutral | Powderfuse Port, eine Goblinstadt |
 | Dungeon | [Krol'dok Stronghold](/de/guides/dungeons/kroldok-stronghold/), Stufe 40 bis 45 |
+| Belohnung | [Der Bloodmaster's Ring](#der-bloodmasters-ring): einer von drei Ringen |
+| Seltene Pets | [Ombassa, Trapclaw und Ghostmaw](#seltene-hunter-pets), Level 41 und 42 |
+| Quests | [Diese Gegenstände mitbringen](#quests) |
 
 ![Die Karte der Riverglades, mit den Badlands im Norden, den Burning Steppes im Westen und Redridge Mountains im Süden, und Bolder'ok, Rog'mar, Sunnyglade, Powderfuse Port und Farholde Keep](../../../../assets/posts/2026-11-14-wow-forever-riverglades-map.jpg)
 

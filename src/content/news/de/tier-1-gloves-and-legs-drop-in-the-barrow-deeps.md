@@ -30,6 +30,18 @@ Ein Token ist noch kein Teil. Du bringst ihn zu Loren Ravenlock nahe dem Gipfel 
 
 Die Handschuhtoken sind <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> und <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a>, die Beintoken <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> und <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a>. Jeder Token [gehört drei Klassen](/de/news/each-tier-token-is-shared-by-three-classes/): Harbinger für Warriors, Shamans und Warlocks, Sentinel für Paladins, Rogues und Priests, Warden für Hunters, Mages und Druids.
 
+Die ersten Bosse der Barrow Deeps vor den Nerfs, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 201 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was es für Raider bedeutet
 
 Die Helmquest schickt dich zurück nach Upper Blackrock Spire, in den Dungeon der [Einstimmung für Onyxia](/de/guides/raids/onyxias-lair/). Die Beine verlangen einen Tribute-Lauf in Dire Maul North. Keine der sechs Quests nutzt Blackmaw Hold, den neuen Dungeon nahe Hyjal Summit.

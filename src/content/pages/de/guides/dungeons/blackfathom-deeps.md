@@ -3,7 +3,7 @@ title: "Blackfathom Deeps"
 metaTitle: "Blackfathom Deeps in WoW Forever: Beute, Bosse und Drops"
 description: "Alle Beute in Blackfathom Deeps in WoW Forever: die Drops aller sieben Bosse von Ghamoo-ra bis Aku'mai, die neue Beute von Lorgus Jett, die blauen Drops der Monster und die Belohnungen der Quests."
 short: "Blackfathom Deeps"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: de
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Wo ist der Eingang von Blackfathom Deeps?"
     a: "Im Nordwesten von Ashenvale, in versunkenen Ruinen der Night Elves am Zoram Strand, bei /way 14.5 14.6. Schwimm durch das Becken am Grund und folge einer engen Höhle voller Elite-Naga bis zum Portal."
   - q: "Hat Blackfathom Deeps Quests für beide Fraktionen?"
-    a: "Ja. Die Horde hat sechs Quests und die Alliance fünf. Blackfathom Villainy gibt es in einer Version für jede Fraktion, und sie beginnt im Dungeon."
+    a: "Ja. Die Horde und die Alliance haben je sechs, dazu eine für beide. Blackfathom Villainy gibt es in einer Version für jede Fraktion, und sie beginnt im Dungeon."
   - q: "Hat sich die Beute von Blackfathom Deeps in WoW Forever geändert?"
     a: "Ja. Fast jede Bossbeute ist jetzt blau, und viele Gegenstände für Zauberer tauschen Intellect gegen Zauberschaden und Heilung. Strike of the Hydra bekam einen viel stärkeren Effekt."
 sources:

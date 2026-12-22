@@ -14,6 +14,7 @@
 
 import type { ImageMetadata } from 'astro';
 import { hubCategories } from '../config/guides-hub';
+import { topics } from '../config/guide-topics';
 import type { SitePage } from './pages';
 
 const imageFiles = import.meta.glob<{ default: ImageMetadata }>('../assets/posts/*.{jpg,jpeg,png,webp}', { eager: true });
@@ -55,6 +56,9 @@ export function pageImage(page: SitePage): ImageMetadata | undefined {
     const first = cards.find((c) => c.image)?.image;
     return first ? fileOf(first) : undefined;
   }
+  // Een onderwerp (/guides/raids/) neemt het beeld van zijn kaart op de hub.
+  const topic = topics.find((other) => page.key === `guides/${other.key}`);
+  if (topic) return fileOf(topic.image);
   const own = cardImage(page.key, false);
   if (own && fileOf(own)) return fileOf(own);
   const body = page.entry.body ?? '';

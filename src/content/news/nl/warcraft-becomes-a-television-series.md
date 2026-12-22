@@ -25,4 +25,4 @@ Xbox geeft nog geen datum, geen cast en geen verhaal. Over welk tijdperk van Aze
 
 Het is niet de eerste keer dat Warcraft het computerscherm verlaat. In 2016 kwam de film Warcraft van Duncan Jones in de bioscoop. Dat was een film, dit wordt een serie, met een andere studio en andere makers.
 
-Xbox zegt dat Warcraft spelers al meer dan dertig jaar een wereld om te verkennen en een community geeft, en wil met de serie nieuwe fans bereiken. Meer over World of Warcraft: Forever zelf staat in ons [nieuws](/nl/news/).
+Xbox zegt dat Warcraft spelers al meer dan dertig jaar een wereld om te verkennen en een community geeft, en wil met de serie nieuwe fans bereiken. Meer over World of Warcraft: Forever zelf staat in ons [nieuws](/nl/).

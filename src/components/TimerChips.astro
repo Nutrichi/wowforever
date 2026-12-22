@@ -8,7 +8,9 @@
  * - Eventchip (was de DMF-chip; Nutri, 15 december 2026: "also shows ingame events", niet breder, en bij
  *   hover hoelang het event nog loopt): de iconen van alle lopende events over elkaar, anders van het
  *   eerstvolgende, met "Live" en de tijd van het event dat het eerst sluit. Hover of focus toont per
- *   event de resterende tijd, plus het volgende event. Data in config/site.ts (`worldEvents`).
+ *   event de resterende tijd, plus het volgende event; elke regel is een link naar de gids van het event
+ *   (Nutri, 22 december 2026). Data in config/site.ts (`worldEvents`), met `guide` verplicht per event.
+ *   Met Tab sla je die links over (de tooltip sluit dan); Enter opent het paneel met dezelfde links.
  * - Regio: EU of US (Nutri: "EU and US, switchable"), standaard EU, onthouden in localStorage
  *   (`wf-region`). De build rekent in EU; het script zet alles meteen goed voor de bezoeker.
  *
@@ -106,25 +108,27 @@ const icon = (name: string) => `/wh/${name}.jpg`;
   </button>
 
   {chipEvs.length > 0 && (
-    <button type="button" class:list={['wf-chip', 'wf-chip--ev', { 'is-live': evLive }]} data-wf-toggle data-wf-ev aria-expanded="false" aria-controls="wf-timers-panel" aria-describedby="wf-ev-tip">
-      <span class="wf-chip__stack" aria-hidden="true" data-wf-ev-icons>
-        {chipEvs.slice(0, 3).map((e) => <img class="wf-chip__icon" src={icon(e.icon)} alt="" width="16" height="16" />)}
-      </span>
-      <span class="wf-chip__live" aria-hidden="true" data-wf-ev-live hidden={!evLive}><span class="wf-chip__dot"></span>{t('timers.live')}</span>
-      <span class="wf-chip__value wf-nums" aria-hidden="true">
-        <span data-wf-ev-d>{ev?.days}</span>{t('countdown.dayUnit')}<span data-wf-ev-h>{pad(ev?.hours ?? 0)}</span>{t('countdown.hourUnit')}
-      </span>
-      <span class="wf-sr" data-wf-ev-sr></span>
-      <span class="wf-evtip" id="wf-ev-tip" role="tooltip" data-wf-ev-tip>
+    <span class="wf-evwrap" data-wf-ev-wrap>
+      <button type="button" class:list={['wf-chip', 'wf-chip--ev', { 'is-live': evLive }]} data-wf-toggle data-wf-ev aria-expanded="false" aria-controls="wf-timers-panel">
+        <span class="wf-chip__stack" aria-hidden="true" data-wf-ev-icons>
+          {chipEvs.slice(0, 3).map((e) => <img class="wf-chip__icon" src={icon(e.icon)} alt="" width="16" height="16" />)}
+        </span>
+        <span class="wf-chip__live" aria-hidden="true" data-wf-ev-live hidden={!evLive}><span class="wf-chip__dot"></span>{t('timers.live')}</span>
+        <span class="wf-chip__value wf-nums" aria-hidden="true">
+          <span data-wf-ev-d>{ev?.days}</span>{t('countdown.dayUnit')}<span data-wf-ev-h>{pad(ev?.hours ?? 0)}</span>{t('countdown.hourUnit')}
+        </span>
+        <span class="wf-sr" data-wf-ev-sr></span>
+      </button>
+      <span class="wf-evtip" data-wf-ev-tip>
         {tipRows.map(({ e, live }) => (
-          <span class="wf-evtip__row">
+          <a class="wf-evtip__row" tabindex="-1" href={`${localizePath(e.guide.slice(1), locale)}/`}>
             <img src={icon(e.icon)} alt="" width="18" height="18" />
             <span class="wf-evtip__name">{e.name}</span>
             <span class:list={['wf-evtip__time', { 'is-next': !live }]}>{sayTime(live ? t('timers.endsIn') : t('timers.startsIn'), (live ? e.close : e.open) - now)}</span>
-          </span>
+          </a>
         ))}
       </span>
-    </button>
+    </span>
   )}
 
   <div class="wf-timers__panel" id="wf-timers-panel" role="dialog" aria-label={t('timers.openEvents')} hidden data-wf-panel>
@@ -196,7 +200,8 @@ const icon = (name: string) => `/wh/${name}.jpg`;
   .wf-chip__stack :global(.wf-chip__icon + .wf-chip__icon) { margin-left: -9px; }
 
   /* Tooltip bij hover of toetsenbordfocus: per event de resterende tijd. Weg zodra het paneel open is. */
-  .wf-chip--ev { position: relative; }
+  .wf-evwrap { position: relative; display: inline-flex; flex: none; }
+  .wf-evwrap[hidden] { display: none; }
   .wf-evtip {
     position: absolute;
     top: calc(100% + 8px);
@@ -204,9 +209,9 @@ const icon = (name: string) => `/wh/${name}.jpg`;
     z-index: 61;
     display: none;
     flex-direction: column;
-    gap: 6px;
+    gap: 2px;
     min-width: 230px;
-    padding: 9px 11px;
+    padding: 5px;
     background: linear-gradient(var(--wf-raised), var(--wf-raised)), var(--wf-bg);
     border: 1px solid var(--wf-border);
     border-radius: var(--wf-r-card);
@@ -214,14 +219,18 @@ const icon = (name: string) => `/wh/${name}.jpg`;
     font-size: 12px;
     color: var(--wf-text);
     text-align: left;
-    cursor: default;
+    white-space: nowrap;
   }
+  /* Brug over de opening tussen chip en tooltip, anders valt hij dicht onderweg naar een link. */
+  .wf-evtip::before { content: ''; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
   @media (hover: hover) {
-    .wf-chip--ev:hover .wf-evtip { display: flex; }
+    .wf-evwrap:hover .wf-evtip { display: flex; }
   }
-  .wf-chip--ev:focus-visible .wf-evtip { display: flex; }
-  .wf-chip--ev[aria-expanded='true'] .wf-evtip { display: none !important; }
-    :global(.wf-evtip__row) { display: grid; grid-template-columns: 18px 1fr; grid-template-rows: auto auto; column-gap: 8px; align-items: center; }
+  .wf-evwrap:has(:focus-visible) .wf-evtip { display: flex; }
+  .wf-chip--ev[aria-expanded='true'] + .wf-evtip { display: none !important; }
+  :global(.wf-evtip__row) { padding: 5px 7px; border-radius: var(--wf-r-field); color: inherit; text-decoration: none; display: grid; grid-template-columns: 18px 1fr; grid-template-rows: auto auto; column-gap: 8px; align-items: center; }
+  :global(.wf-evtip__row:hover), :global(.wf-evtip__row:focus-visible) { background: var(--wf-accent-wash); }
+  :global(.wf-evtip__row:hover .wf-evtip__name) { color: var(--wf-accent-bright); }
   :global(.wf-evtip__row img) { grid-row: span 2; border-radius: 3px; }
   :global(.wf-evtip__name) { font-weight: 600; }
   :global(.wf-evtip__time) { color: var(--wf-accent); }
@@ -434,7 +443,8 @@ const icon = (name: string) => `/wh/${name}.jpg`;
       const liveEvs = evs.filter((e) => e.open <= now).sort((x, y) => x.close - y.close);
       const nextEv = evs.filter((e) => e.open > now).sort((x, y) => x.open - y.open)[0];
       const chip = liveEvs.length ? liveEvs : nextEv ? [nextEv] : [];
-      if (evBtn) evBtn.hidden = !chip.length;
+      const evWrap = $('[data-wf-ev-wrap]');
+      if (evWrap) evWrap.hidden = !chip.length;
       if (chip.length) {
         const live = liveEvs.length > 0;
         const first = chip[0];
@@ -448,12 +458,19 @@ const icon = (name: string) => `/wh/${name}.jpg`;
           const el = img(e.icon, 16); el.className = 'wf-chip__icon'; return el;
         }));
         const rows = [...liveEvs.map((e) => ({ e, live: true })), ...(nextEv ? [{ e: nextEv, live: false }] : [])];
-        $('[data-wf-ev-tip]')?.replaceChildren(...rows.map(({ e, live: on }) => {
-          const row = span('wf-evtip__row', '');
-          row.append(img(e.icon, 18), span('wf-evtip__name', e.name),
-            span('wf-evtip__time' + (on ? '' : ' is-next'), sayEv(on ? C.text.endsIn : C.text.startsIn, (on ? e.close : e.open) - now)));
-          return row;
-        }));
+        // Alleen opnieuw tekenen als er iets verandert, zodat een link met focus of een klik niet verdwijnt.
+        const tip = $('[data-wf-ev-tip]');
+        const texts = rows.map(({ e, live: on }) => sayEv(on ? C.text.endsIn : C.text.startsIn, (on ? e.close : e.open) - now));
+        const sig = rows.map(({ e }, i) => `${e.key}${texts[i]}`).join('|');
+        if (tip && tip.dataset.sig !== sig) {
+          tip.dataset.sig = sig;
+          tip.replaceChildren(...rows.map(({ e, live: on }, i) => {
+            const row = document.createElement('a');
+            row.className = 'wf-evtip__row'; row.tabIndex = -1; row.href = `${prefix}${e.guide}/`;
+            row.append(img(e.icon, 18), span('wf-evtip__name', e.name), span('wf-evtip__time' + (on ? '' : ' is-next'), texts[i]));
+            return row;
+          }));
+        }
         set('[data-wf-ev-sr]', rows.map(({ e, live: on }) =>
           sayEv(on ? C.text.evLiveAria : C.text.evAria, (on ? e.close : e.open) - now, e.name)).join('. '));
       }

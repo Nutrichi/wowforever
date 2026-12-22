@@ -34,3 +34,15 @@ Veel groepen hadden nog bij elke pull <a class="wf-wh wf-q2" href="https://www.w
 Bandalar is de eerste baas van Hyjal Summit, en zijn Thorns Aura strafte melee-spelers zwaar. Ruinous Blight van Khalith was lastig voor groepen zonder poison dispel. Bij Elder Tangleclaw doet de Fire-totem nu minder pijn voor groepen die eerst een andere totem neerhalen.
 
 Blizzard loste ook drie bugs op: Del'lynar Songwood kon zijn gevecht niet afsluiten, Elder Tangleclaw kon midden in het gevecht resetten, en Jereman in Hyjal Summit verdween soms na de dood van een vleugelbaas. De Council of Thorns veranderde niet. De tactieken in onze gidsen voor [Hyjal Summit](/nl/guides/raids/hyjal-summit/) en [Barrow Deeps](/nl/guides/raids/barrow-deeps/) bevatten nu deze cijfers, en de classwijzigingen van dezelfde reset staan in [ons bericht over de healerbuffs](/nl/news/healer-buffs-and-warrior-changes-are-now-live/).
+
+Acht bazen van Hyjal Summit op een avond, gezien door een Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 265 minuten.</span>
+    </span>
+  </button>
+</figure>

@@ -25,6 +25,18 @@ Dès le niveau 56, une courte suite de quêtes de World of Warcraft: Forever vou
 
 Les trois demandent le niveau 56. Attendez-vous à combattre les yétis des collines en cherchant le courrier.
 
+Tout le trajet vers Mount Hyjal, d'Everlook au premier point de vol à Tainted Foothills :
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 12 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Les récompenses
 
 La dernière quête donne les deux objets, sans choix à faire :

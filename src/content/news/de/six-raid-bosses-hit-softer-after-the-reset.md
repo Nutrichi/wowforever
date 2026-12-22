@@ -34,3 +34,15 @@ Viele Gruppen brauchten bei jedem Pull noch <a class="wf-wh wf-q2" href="https:/
 Bandalar ist der erste Boss in Hyjal Summit, und seine Thorns Aura bestrafte Nahkämpfer hart. Ruinous Blight von Khalith war schwer für Gruppen ohne Giftentfernung. Bei Elder Tangleclaw tut das Feuer-Totem jetzt weniger weh, wenn eine Gruppe zuerst ein anderes Totem zerstört.
 
 Blizzard behob auch drei Fehler: Del'lynar Songwood konnte seinen Kampf nicht beenden, Elder Tangleclaw konnte sich mitten im Kampf zurücksetzen, und Jereman in Hyjal Summit verschwand manchmal nach dem Tod eines Flügelbosses. Der Council of Thorns blieb gleich. Die Taktiken in unseren Guides zu [Hyjal Summit](/de/guides/raids/hyjal-summit/) und den [Barrow Deeps](/de/guides/raids/barrow-deeps/) enthalten jetzt diese Zahlen, und die Klassenänderungen desselben Resets stehen in [unserem Beitrag zu den Heiler-Buffs](/de/news/healer-buffs-and-warrior-changes-are-now-live/).
+
+Acht Bosse von Hyjal Summit an einem Abend, aus der Sicht eines Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 265 Minuten.</span>
+    </span>
+  </button>
+</figure>

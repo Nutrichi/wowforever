@@ -3,7 +3,7 @@ title: "Stratholme Living"
 metaTitle: "Stratholme Living guide for WoW Forever: route, keys and bosses"
 description: "How to run the Living side of Stratholme in WoW Forever: the main gate, the Scarlet Key, the six postboxes and every boss up to Grand Crusader Dathrohan and Balnazzar."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern"
@@ -87,6 +87,5 @@ The fight starts easy. Then Dathrohan turns into the demon Balnazzar. Tank him i
 
 ## What is not known yet
 
-- **The rewards** of the six quests in the Forever data.
-- **The loot**: 33 of the 46 Classic items are not in the Forever data yet.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them. Jarien and Sothos are summoned in the room of Balnazzar for [Dungeon Set 2](/guides/dungeon-set-2/). Since the hotfixes of 1 December, their loot goes to the whole group.

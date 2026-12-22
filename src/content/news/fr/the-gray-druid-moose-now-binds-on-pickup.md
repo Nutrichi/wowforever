@@ -28,6 +28,18 @@ Le <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><im
 
 Blizzard a fait le changement sans note de correctif. L'objet lui-même indique désormais Binds when picked up. Ceux qui ont vendu un élan avant le changement gardent l'or, et ceux qui en ont acheté un gardent la monture.
 
+La mort de The Wild King et le butin du moose, dans le raid de Nutri :
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Seul le gagnant le monte désormais
 
 L'élan vaut pour tout le compte et demande le niveau 60 et Journeyman Riding. Seul le joueur qui le gagne dans le raid peut maintenant l'apprendre. Le donner à quelqu'un d'autre de la guilde n'est plus possible, ce sont donc les règles de butin du raid qui décident qui l'obtient.

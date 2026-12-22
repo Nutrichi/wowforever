@@ -22,6 +22,18 @@ The other half is the Band of the Better Half, at item level 70. It needs level 
 
 Both rings bind when picked up and are unique-equipped, so a character wears each of them once.
 
+A full run through the Deadmines, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 54 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What the set does
 
 Wearing both gives two bonuses, as the game shows them:

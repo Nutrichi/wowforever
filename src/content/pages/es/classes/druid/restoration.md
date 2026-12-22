@@ -124,6 +124,18 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 
 **Ídolos.** Mystic Mushroom, una creación de Enchanting ligada al recogerla con habilidad 130, da un 5 % de Espíritu, bueno para el maná y Bloom. Idol of Synthesis de Pix Xizzix reduce el tiempo de reutilización de Swiftmend por cada HoT tuyo sobre el objetivo, útil en un tanque que mantienes cubierto. Cuando abran las bandas, Idol of Swiftness quitará 3 segundos al tiempo de reutilización de Swiftmend; necesita Malleable Essence of Nature de las bandas.
 
+Todo el combate con 39 jugadores, visto por un sanador:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 14 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Encantamientos y consumibles
 
 El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un tiempo; mientras subes de nivel, las versiones más baratas del mismo encantamiento bastan.

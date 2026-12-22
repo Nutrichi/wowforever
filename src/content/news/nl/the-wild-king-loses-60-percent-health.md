@@ -33,6 +33,18 @@ In beide raids heeft elke vijand die geen baas is 15% minder health en doet hij 
 | **Anara Chillwind** | 10% minder health, Lunar Mark op 3 spelers in plaats van 6, Starfall 30% minder, de Expulsions reiken 10 yards in plaats van 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% minder melee, plus 25 tot 50% minder op hun grote aanvallen |
 
+De kill van The Wild King en de drop van de moose, uit de raid van Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 20 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## The Barrow Deeps
 
 | Baas | Belangrijkste wijzigingen |

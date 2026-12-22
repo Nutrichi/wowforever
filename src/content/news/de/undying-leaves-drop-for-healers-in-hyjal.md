@@ -27,3 +27,15 @@ Der Tooltip nennt es "a fallen leaf from Nordrassil, somehow thriving as though 
 Die drei Klassen sind dieselben wie bei <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a>, dem legendären Heilerstab von Forever. Dessen Questreihe beginnt mit dem <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> von Nythus the Dreambound. Dieser Stab hat jetzt Itemlevel 65 und einen Benutzen-Effekt, um mit den schlafenden Druiden in den Stormrage Barrow Dens zu sprechen, dem Ort in Moonglade, an dem das Ritual der Questreihe stattfindet. Ob die Blätter zur selben Questreihe gehören, sagt Blizzard nicht.
 
 Alles über den Stab steht in [unserem Beitrag über Taldramir](/de/news/taldramir-is-a-legendary-staff-for-healers/), die Beute pro Boss in [unserem Guide zu Hyjal Summit](/de/guides/raids/hyjal-summit/).
+
+Acht Bosse von Hyjal Summit an einem Abend, aus der Sicht eines Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 265 Minuten.</span>
+    </span>
+  </button>
+</figure>

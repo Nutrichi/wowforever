@@ -1,6 +1,6 @@
 ---
 title: "Mining in WoW Forever: trainers, leveling and new ores"
-metaTitle: "WoW Forever Mining: trainers, leveling 1 to 300, veins and new bars"
+metaTitle: "WoW Forever Mining guide: leveling 1-300, trainers, veins and bars"
 description: "Mining in WoW Forever: every trainer, leveling by smelting to 185 and by mining to 300, every vein with its skill, the smelting table, the new bars and ore, and the three camp objects."
 short: "Mining"
 updated: 2026-11-19

@@ -33,6 +33,18 @@ Blizzard a listé les changements dans les notes de développement sur les forum
 
 Comment rejoindre le donjon, par les égouts pour l’Alliance et avec une clé pour la Horde, se trouve dans le [guide de la City of Dalaran](/fr/guides/dungeons/city-of-dalaran/). Ses derniers boss sont au-dessus du niveau 30.
 
+Un run complet de la City of Dalaran, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 44 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Combat et Rage
 
 Les joueurs peuvent de nouveau changer plusieurs armes pendant un même global cooldown, par exemple avec une macro pour passer d’une arme à deux mains à une épée et un bouclier. Plusieurs bugs de la Rage reçue en subissant des dégâts sont corrigés. La Rage dépendait de la santé du joueur et non de celle de l’attaquant, donc plus de Stamina donnait moins de Rage. Les absorptions, les coups critiques et les coups écrasants comptent maintenant correctement.

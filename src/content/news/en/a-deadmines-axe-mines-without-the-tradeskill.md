@@ -22,6 +22,18 @@ Rockslicer is item level 23, needs level 18 and binds when picked up. It deals 5
 
 The 30 charges do not show on the tooltip other players see.
 
+A full run through the Deadmines, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 54 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Why the Iron matters
 
 A miner needs skill 125 to touch an Iron Deposit. This axe skips that requirement entirely. A player who picked Engineering and Blacksmithing, two tradeskills that eat ore and gather none, can farm a few copies and pull their own Iron early, instead of buying it at the auction house or waiting on a guildmate.

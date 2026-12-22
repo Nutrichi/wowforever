@@ -23,6 +23,18 @@ La Excavation Site de los Wetlands es para los niveles 26 a 31, según las notas
 
 Los monstruos y objetos de Hillsbrad Foothills, Ashenvale, los Wetlands, Duskwood y Thousand Needles reaparecen más rápido. Mulgore recibe la misión "Kyle's Gone Missing!", y las misiones de escolta se pueden volver a empezar con 25 o más misiones en el registro.
 
+Dónde encontrar la sangre para la misión Agamaggan's Blood en Razorfen Downs:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 3 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## JcJ
 
 El coste en Honor del equipo JcJ y de las fichas de mejora sube alrededor de un 50 % en la mayoría de los objetos. El tope de Honor pasa de 15 000 a 25 000 para dejar sitio a los nuevos precios.

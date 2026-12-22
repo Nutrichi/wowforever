@@ -27,6 +27,18 @@ Ora premi il tasto di pesca e, quando il galleggiante si muove, premi il tasto d
 
 Equipaggiare la canna e mettere l'esca resta compito tuo.
 
+Fishing da 1 a 75 su Zephras Isle:
+
+<figure class="wf-embed" data-wf-video="0Su2_6eVSpU">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 53 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Un tasto, con un addon
 
 Per pescare davvero con un solo tasto serve un addon. [OneCast](https://www.curseforge.com/wow/addons/onecast) è uno di questi. Nelle sue impostazioni:

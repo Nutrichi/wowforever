@@ -28,6 +28,18 @@ Si conosce il primo bottino di Barrow Deeps in World of Warcraft: Forever. Chill
 
 Di Ravus and Darlissa, Del'lynar Songwood e Sonya Darkhallow non si sa ancora nulla.
 
+I primi boss delle Barrow Deeps prima dei nerf, visti da un healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 201 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Da guardare meglio
 
 - **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>.** Stivali di piastre con fino a 66 di cure al livello 75: un bottino rarissimo, come alcuni oggetti di Hyjal Summit.

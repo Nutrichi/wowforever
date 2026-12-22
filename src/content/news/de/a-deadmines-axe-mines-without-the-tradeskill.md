@@ -23,6 +23,18 @@ Rockslicer hat Gegenstandsstufe 23, verlangt Stufe 18 und bindet beim Aufheben. 
 
 Die 30 Ladungen stehen nicht im Tooltip, den andere Spieler sehen.
 
+Ein kompletter Run durch die Deadmines, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 54 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Warum es um Iron geht
 
 Ein Miner braucht Fertigkeit 125, um an ein Iron Deposit zu kommen. Diese Axt überspringt diese Bedingung komplett. Wer Engineering und Blacksmithing gewählt hat, zwei Tradeskills, die Erz fressen und keines fördern, kann ein paar Exemplare farmen und früh eigenes Iron holen, statt es im Auktionshaus zu kaufen oder auf ein Gildenmitglied zu warten.

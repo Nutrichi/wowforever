@@ -19,6 +19,18 @@ Gute Nachrichten für alle, die in World of Warcraft: Forever mit einer Fackel d
 
 Spieler merkten diese Woche, dass die Fackel auf dem Reittier nicht mehr ging. In den Foren und auf Reddit fragten sie nach dem Grund. Ein Entwickler von Blizzard antwortete, dass das nicht gewollt war: Ein Bugfix hatte die Fackel aus Versehen blockiert. Ein Hotfix macht das jetzt rückgängig, und du leuchtest dir wieder auf dem Reittier und als Druid in Cat Form oder Travel Form den Weg.
 
+So bekommst du die Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 13 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## So bekommst du die Fackel
 
 Die Fackel kommt aus Duskwood. Suche einen gefallenen Wächter der Night Watch: Er gibt eine Quest, die du sofort abgibst, und die Fackel ist deine Belohnung. In Tiergestalt tragen Druids sie im Maul, ein Detail, um das Spieler in der Beta gebeten hatten.

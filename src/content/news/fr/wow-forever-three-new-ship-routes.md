@@ -23,3 +23,15 @@ La route depuis Menethil se fait en trois temps : le navire s'arrête à Southsh
 La troisième route ouvre le sud des deux continents. Steamwheedle Port est le quai des Riverglades, qui relie aussi Gadgetzan.
 
 Blizzard veut garder ce goût de l'exploration qui fait Classic, tout en facilitant le jeu entre amis. Maintenant que le jeu est lancé, chaque bateau et chaque zeppelin de Classic circule toujours, avec les mêmes escales. Chaque trajet, avec les maîtres de vol, figure dans le [guide des trajets aériens](/fr/guides/flight-paths/).
+
+Le chemin vers les Riverglades, étape par étape :
+
+<figure class="wf-embed" data-wf-video="JYy08rjb3K4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to the Riverglades in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 6 minutes.</span>
+    </span>
+  </button>
+</figure>

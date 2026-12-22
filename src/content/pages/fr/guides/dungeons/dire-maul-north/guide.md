@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Guide de Dire Maul North pour WoW Forever : parcours et boss"
 description: "Comment faire Dire Maul North dans WoW Forever : les clés et les portes, le Tribute Run avec le Gordok Ogre Suit et le piège pour Slip'kik, le buff King of the Gordok et chaque boss."
 short: "Guide"
-updated: 2026-12-08
+updated: 2026-12-22
 lang: fr
 manual: true
 sources:
@@ -76,6 +76,5 @@ Ils se battent ensemble. En nettoyage complet, tuez d’abord Cho'Rush et interr
 
 ## Ce qu’on ne sait pas encore
 
-- **Les récompenses** des cinq quêtes dans les données de Forever.
-- **Le butin** : aucun des 30 objets de Classic n’est encore dans les données de Forever, et le contenu du coffre Gordok Tribute n’est pas connu.
+- **Le butin** : tous les objets de Classic ne sont pas encore dans les données de Forever ; la liste du butin montre ce qui manque, et le contenu du coffre Gordok Tribute n’est pas connu.
 - **Les changements pour Forever** : pas encore connus. Cette page sera mise à jour dès que les joueurs les trouveront.

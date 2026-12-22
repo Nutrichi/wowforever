@@ -38,6 +38,18 @@ Le set est fait pour les Protection Warriors et les Protection Paladins. Un joue
 
 L'infobulle ne parle pas d'ogre. La transformation arrive à 20 cumuls, soit 20 Endurance en plus.
 
+Un run complet de Krol'dok Stronghold :
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 80 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Les cinq pièces
 
 | Pièce | Niveau d'objet | Où |

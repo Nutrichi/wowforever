@@ -30,6 +30,18 @@ Un token n'est pas encore une pièce. Vous l'apportez à Loren Ravenlock près d
 
 Les tokens de gants sont <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> et <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a>, ceux de jambières <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> et <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a>. Chaque token est [partagé par trois classes](/fr/news/each-tier-token-is-shared-by-three-classes/) : Harbinger pour les Warriors, Shamans et Warlocks, Sentinel pour les Paladins, Rogues et Priests, Warden pour les Hunters, Mages et Druids.
 
+Les premiers boss des Barrow Deeps avant les nerfs, vus par un soigneur :
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 201 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ce que cela change pour les raids
 
 La quête du casque vous renvoie à Upper Blackrock Spire, le donjon de l'[accès à Onyxia](/fr/guides/raids/onyxias-lair/). Les jambières demandent un passage Tribute dans Dire Maul North. Aucune des six quêtes n'utilise Blackmaw Hold, le nouveau donjon proche de Hyjal Summit.

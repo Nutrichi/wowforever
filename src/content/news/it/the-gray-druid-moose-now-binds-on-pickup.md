@@ -28,6 +28,18 @@ Il <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><im
 
 Blizzard ha fatto la modifica senza nota di correzione. L'oggetto stesso ora dice Binds when picked up. Chi ha venduto un alce prima della modifica tiene l'oro, e chi ne ha comprato uno tiene la cavalcatura.
 
+L'uccisione di The Wild King e il drop del moose, dal raid di Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 20 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ora lo cavalca solo il vincitore
 
 L'alce vale per tutto l'account e richiede il livello 60 e Journeyman Riding. Ora può impararlo solo il giocatore che lo vince nell'incursione. Darlo a qualcun altro della gilda non è più possibile, quindi decidono le regole del bottino dell'incursione.

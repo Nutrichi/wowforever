@@ -1,6 +1,6 @@
 ---
 title: "Mining in WoW Forever: Lehrer, Skillen und neue Erze"
-metaTitle: "WoW Forever Mining: Lehrer, Skillen von 1 bis 300, Vorkommen, Barren"
+metaTitle: "WoW Forever Mining-Guide: Skillen 1-300, Lehrer, Vorkommen, Barren"
 description: "Mining in WoW Forever: jeder Lehrer, Skillen durch Verhütten bis 185 und durch Abbauen bis 300, jedes Vorkommen mit Skill, die Verhüttungstabelle, die neuen Barren und das neue Erz und die drei Lagerobjekte."
 short: "Mining"
 updated: 2026-11-19

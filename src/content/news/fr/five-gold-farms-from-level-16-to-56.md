@@ -27,6 +27,18 @@ Le prix des matériaux varie selon le royaume, donc l’Auction House décide qu
 
 Le farm le plus facile des cinq. Les araignées meurent vite, et leur poison est le seul désagrément. Spider Palp se vend plus de 3 silver à un marchand ; le reste part à l’Auction House. Elles lâchent aussi des objets verts BoE, du Moss Agate, du Shadowgem, des parchemins de Mage et quelques patrons.
 
+Nutri farme Zul'Farrak en Balance Druid pour 60 à 70 pièces d'or par heure :
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 29 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gnolls dans les Wetlands
 
 | | |

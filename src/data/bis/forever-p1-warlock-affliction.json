@@ -39,7 +39,7 @@
     },
     {
      "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -69,7 +69,7 @@
     },
     {
      "name": "Drape of the Black March",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Fel Cape",
@@ -347,7 +347,7 @@
     },
     {
      "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -356,7 +356,7 @@
    "items": [
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Demonheart Spaulders",
@@ -364,7 +364,7 @@
     },
     {
      "name": "Dreamless Sky Epaulets",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "source": "Nythus the Dreambound (Hyjal Summit)"
     }
    ]
   },
@@ -377,7 +377,7 @@
     },
     {
      "name": "Drape of the Black March",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Fel Cape",
@@ -424,7 +424,7 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Demonheart Gloves",
@@ -509,7 +509,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Watcher's Signet of Brilliance",

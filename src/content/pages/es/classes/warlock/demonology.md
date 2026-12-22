@@ -3,7 +3,7 @@ title: "Guía del Demonology Warlock en WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demonios"
 description: "El Demonology Warlock en WoW Forever: la build de nivel 60 con Demonic Brand, Demonic Knowledge y Soul Link, la rotación, la amenaza, los demonios, Life Tap, los stats y las razas."
 short: "Demonology Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: es
 manual: true
 faq:
@@ -129,6 +129,17 @@ Improved Voidwalker refuerza el escudo de Sacrifice, una buena elección para Pv
 **Dos enemigos.** Pon Bane of Agony, Immolate y Corruption en el primero y lánzale <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a>. Manda a tu demonio al segundo, ponle tus DoTs y márcalo con Searing Pain. Vuelve a aplicar Fear al primero cuando regrese. Cuando muera el segundo, manda a tu demonio al primero y márcalo. Con un objetivo de foco y una tecla modificadora lanzas sobre el enemigo con Fear sin cambiar de objetivo.
 
 **Mazmorras.** En los jefes, lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> en un grupo con muchos lanzadores de hechizos, o <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> en un grupo sobre todo cuerpo a cuerpo. Sáltate las maldiciones en los enemigos normales. Manda a tu demonio tras el tanque, pon tus DoTs y no los pongas en enemigos que mueren en unos 12 segundos. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> o Drain Life al objetivo del tanque. En grupo, Shadow Bolt merece la pena, porque tu sanador paga parte de tus Life Taps.
+
+### Rotación de banda a nivel 60
+
+1. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> justo al empezar el combate y manda a tu Succubus.
+2. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> para la Demonic Brand, y otra vez antes de que termine.
+3. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> si tu banda te asigna esa maldición.
+4. Lanza Bane of Doom si el objetivo vive más de 60 segundos; si no, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+5. Mantén <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> en el objetivo. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> es opcional.
+6. Rellena con Shadow Bolt, y lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> por debajo del 50 % de maná.
+
+Soul Fire no compensa aquí. Si juegas con Fuego y el Imp, Searing Pain es tu relleno.
 
 ## Demonic Brand y amenaza
 

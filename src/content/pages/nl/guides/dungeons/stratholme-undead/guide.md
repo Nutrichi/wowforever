@@ -3,7 +3,7 @@ title: "Stratholme Undead"
 metaTitle: "Gids voor Stratholme Undead in WoW Forever: route, ziggurats en bazen"
 description: "Zo speel je de undead kant van Stratholme in WoW Forever: de Key to the City, de drie ziggurats, Slaughter Square en elke baas tot Baron Rivendare."
 short: "Gids"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -72,6 +72,6 @@ Ga samen naar binnen: de deur gaat dicht. De tank neemt hem mee naar achteren re
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de acht quests in de data van Forever.
-- **De loot**: 35 van de 53 items uit Classic staan nog niet in de data van Forever, en de drop van Deathcharger's Reins is niet bekend.
+- **De beloningen** van <a href="https://www.wowhead.com/forever/quest=6163">Ramstein</a>.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt, en de drop van Deathcharger's Reins is niet bekend.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. Achter een poort op Slaughter Square was in Classic een gesloten portaal naar Naxxramas te zien; wat Forever daarmee doet, is niet bekend.

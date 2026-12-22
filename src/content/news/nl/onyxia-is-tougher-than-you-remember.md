@@ -23,6 +23,18 @@ Onyxia in World of Warcraft: Forever is niet hetzelfde gevecht als in 2004. Seni
 
 "It may not be exactly as you remember it, but it will be similar," vatte Ryder samen.
 
+Het hele gevecht met 39 spelers, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 14 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Neem 40 spelers mee
 
 In Classic versloegen guilds Onyxia al snel met veel minder dan 40 spelers. In Forever is het gevecht afgesteld op een volle raid, en je wilt er alle 40. De ontwikkelaars zeiden er voorzichtig bij dat kleinere groepen het later misschien halen, als personages sterker worden.

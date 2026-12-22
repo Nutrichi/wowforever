@@ -1,6 +1,6 @@
 ---
 title: "Herbalism in WoW Forever: istruttori, salire e nuove erbe"
-metaTitle: "WoW Forever Herbalism: istruttori, da 1 a 300 e nuove erbe"
+metaTitle: "Guida a Herbalism in WoW Forever: 1-300, istruttori e nuove erbe"
 description: "Herbalism in WoW Forever: ogni istruttore, il percorso da 1 a 300, il racial tauren più forte, l’equipaggiamento che alza l’abilità, i semi, i materiali Scarce, le nuove erbe e gli oggetti da campo."
 short: "Herbalism"
 updated: 2026-12-18

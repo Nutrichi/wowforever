@@ -23,6 +23,18 @@ Allongez-vous dedans : chaque minute donne 1 pour cent d’expérience bonus, ju
 
 Trois pour cent, c’est modeste en soi. Cumulé aux 5 pour cent de la cuisine et au reste d’un jeu de buffs complet, cela commence à compter sur une longue soirée.
 
+Votre premier camp en 5 étapes :
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Où cela commence
 
 L’Alliance part de Westfall, à l’Alexston Farmstead en /way 37 50, dans l’épave d’une charrette. La Horde part de The Barrens, sur la route au sud de Camp Taurajo en /way 46 74, dans une tour brûlée. Les deux cliquent sur les Burned-Out Remains dans les décombres.

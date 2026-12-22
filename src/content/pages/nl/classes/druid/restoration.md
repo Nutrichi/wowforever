@@ -124,6 +124,18 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 **Idols.** Mystic Mushroom, een bind on pickup Enchanting-craft op skill 130, geeft 5% Spirit, goed voor mana en Bloom. Idol of Synthesis van Pix Xizzix verkort de cooldown van Swiftmend per HoT van jou op het doelwit, handig op een tank die je bedekt houdt. Zodra de raids opengaan, haalt Idol of Swiftness 3 seconden van de cooldown van Swiftmend; daarvoor heb je Malleable Essence of Nature uit de raids nodig.
 
+Het hele gevecht met 39 spelers, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 14 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Enchants en consumables
 
 De beste enchant per slot. Zet ze op gear die je een tijd houdt; tijdens het levelen volstaan de goedkopere versies van dezelfde enchant.

@@ -27,6 +27,18 @@ Er landt nog geen vluchtroute in Dalaran.
 
 ![Het vliegende schip aan zijn aanlegplaats in Dalaran, met blauwe en witte zeilen, een schermafdruk uit de beta van World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-dalaran-flying-ship.jpg)
 
+Een volledige run door de City of Dalaran, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 44 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Trainers en diensten
 
 | Wat | NPC | Waar |

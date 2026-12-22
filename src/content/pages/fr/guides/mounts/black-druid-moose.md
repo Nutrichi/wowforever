@@ -25,6 +25,18 @@ Black Druid Moose est une monture nouvelle dans World of Warcraft: Forever.
 | Source | Pas encore connue |
 | Nouvelle dans Forever | oui |
 
+La mort de The Wild King et le butin du moose, dans le raid de Nutri :
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Comment l'obtenir
 
 Les fichiers du jeu WoW Forever contiennent cette monture, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront.

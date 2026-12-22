@@ -15,6 +15,8 @@ faq:
     a: "Sie verbinden das Beste aus beidem: Ein Dungeondurchlauf mit seinen Quests gibt viel mehr Erfahrung als der Durchlauf allein. Sammle sie vor dem Durchlauf."
   - q: "Und Ruhe-Erfahrung?"
     a: "Ruhe-Erfahrung verdoppelt die Erfahrung aus Kills, in der offenen Welt und in Dungeons. Sie hilft bei beiden Arten zu leveln."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Questen ist in jeder Version von WoW Classic das Rückgrat des Levelns, und Dungeons sind die beste Ergänzung, wenn sie passen. Wie viel ein Dungeon bringt, hängt von der Erweiterung ab, von deiner Rolle und davon, ob du eine Gruppe bereit hast. Hier die Kurzfassung pro Erweiterung.
 

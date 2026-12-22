@@ -30,6 +30,18 @@ Un token aún no es una pieza. Lo llevas a Loren Ravenlock cerca de la cumbre de
 
 Los tokens de guantes son <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a>, los de piernas <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a>. Cada token lo [comparten tres clases](/es/news/each-tier-token-is-shared-by-three-classes/): Harbinger para Warriors, Shamans y Warlocks, Sentinel para Paladins, Rogues y Priests, Warden para Hunters, Mages y Druids.
 
+Los primeros jefes de las Barrow Deeps antes de los nerfs, vistos por un sanador:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 201 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Qué significa para las bandas
 
 La misión del yelmo te devuelve a Upper Blackrock Spire, la mazmorra de la [sintonización de Onyxia](/es/guides/raids/onyxias-lair/). Las piernas piden una partida Tribute en Dire Maul North. Ninguna de las seis misiones usa Blackmaw Hold, la nueva mazmorra junto a Hyjal Summit.

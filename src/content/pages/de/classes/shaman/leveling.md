@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/shaman/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Der Shaman in WoW Forever ist in jeder Gruppe willkommen: starke Totembuffs, ein sofortiger Ghost Wolf mit Improved Ghost Wolf und drei Spezialisierungen, die alle funktionieren. Du kannst ein Zauberschwert im Nahkampf sein, ein Zauberer, der Blitze und Feuer schleudert, oder ein Heiler. Dieser Guide behandelt die Rotation am Anfang, die Talent-Builds, wichtige Stufen, die Totemquests, die Waffen aus Call of Air, Zonen, Ausrüstung, Totems und Mana.
 

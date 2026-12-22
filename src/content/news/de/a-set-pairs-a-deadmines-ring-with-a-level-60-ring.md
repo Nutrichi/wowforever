@@ -23,6 +23,18 @@ Die andere Hälfte ist die Band of the Better Half, auf Item Level 70. Sie verla
 
 Beide Ringe binden beim Aufheben und sind unique-equipped, ein Charakter trägt also je einen davon.
 
+Ein kompletter Run durch die Deadmines, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 54 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was das Set macht
 
 Wer beide trägt, bekommt zwei Boni, so wie das Spiel sie zeigt:

@@ -38,6 +38,18 @@ Il set è pensato per Protection Warriors e Protection Paladins. Un giocatore ha
 
 La descrizione non parla di un ogre. La trasformazione arriva a 20 accumuli, quindi 20 Tempra in più.
 
+Una run completa di Krol'dok Stronghold:
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 80 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## I cinque pezzi
 
 | Pezzo | Livello oggetto | Dove |

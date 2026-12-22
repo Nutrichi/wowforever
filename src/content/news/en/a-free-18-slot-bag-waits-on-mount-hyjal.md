@@ -24,6 +24,18 @@ From level 56, a short quest chain in World of Warcraft: Forever gives you an 18
 
 All three need level 56. Expect to fight the yetis in the hills while you look for the mail.
 
+The full way to Mount Hyjal, from Everlook to the first flight path at Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 12 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## The rewards
 
 The last quest gives both items, you do not have to choose:

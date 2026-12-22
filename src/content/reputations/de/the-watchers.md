@@ -19,6 +19,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, die Fraktion"
     url: "https://www.wowhead.com/forever/faction=2819"
+video: "YNR1UOrJOUI"
+videoTitle: "Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)"
 ---
 The Watchers sind die Kerkermeister und Marshals der Nachtelfen, die die Barrow Deeps bewachen, den Raid für 10 Spieler unter dem Mount Hyjal. Ihr Ruf bringt zwei Dinge: Er öffnet die Tür zu den letzten drei Bossen des Raids, und er kauft Ringe. Der Raid selbst steht in unserem [Guide zu Barrow Deeps](/de/guides/raids/barrow-deeps/).
 

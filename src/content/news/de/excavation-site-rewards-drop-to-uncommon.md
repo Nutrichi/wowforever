@@ -33,6 +33,18 @@ Die Excavation Site öffnete [eine Woche früher](/de/news/excavation-site-opens
 
 Hornbeam Heft und Ironwood Destroyer verlieren Waffenschaden und bekommen Zaubermacht statt der meisten alten Werte.
 
+Ein kompletter Run durch die Excavation Site, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 25 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Zwei Amulette und zwei Umhänge
 
 Amulet of Vengeance und Amulet of Forgiveness, beide mit Itemlevel 43, sinken ebenfalls von selten auf ungewöhnlich. Vengeance fällt von 8 Strength und 10 Stamina auf 6 und 7. Forgiveness tauscht 8 Intellect und 10 Spirit gegen 7 Spirit, bis zu 13 Heilung und bis zu 4 Zauberschaden. Welche Quest sie gibt, steht nicht in den Daten des Builds.

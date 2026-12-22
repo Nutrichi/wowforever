@@ -19,6 +19,18 @@ Il Cooldown Manager di retail si può ora provare nella beta di WoW Forever. È 
 
 Forever ha le stesse restrizioni sugli addon di Midnight e usa lo stesso client di retail. Per questo il gestore è potuto passare. Prende le informazioni chiave dalla barra dei buff e dalla barra delle azioni e le mette dove vuole il giocatore, secondo le [note di sviluppo](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696) del 24 settembre.
 
+Come Nutri imposta l'interfaccia e gli addon di WoW Forever:
+
+<figure class="wf-embed" data-wf-video="PYwPrHi3YXY">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Get Launch Ready: Setup, UI &amp; Addons for WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 13 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Come attivarlo
 
 Il gestore è disattivato di default. Blizzard mette l'opzione in Options, sotto Gameplay Enhancement; sulla beta si trova in Options, Advanced Options. Una volta attivo, Edit Mode sposta gli incantesimi seguiti sullo schermo, e /cdm apre l'elenco di ciò che viene mostrato.

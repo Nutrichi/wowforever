@@ -25,4 +25,4 @@ Xbox nennt noch kein Datum, keine Besetzung und keine Geschichte. In welcher Zei
 
 Es ist nicht das erste Mal, dass Warcraft den Computerbildschirm verlässt. 2016 kam der Film Warcraft von Duncan Jones ins Kino. Das war ein Film, das hier wird eine Serie, mit einem anderen Studio und anderen Machern.
 
-Xbox sagt, dass Warcraft Spielern seit mehr als dreißig Jahren eine Welt zum Erkunden und eine Community gibt, und will mit der Serie neue Fans erreichen. Mehr zu World of Warcraft: Forever selbst steht in unseren [News](/de/news/).
+Xbox sagt, dass Warcraft Spielern seit mehr als dreißig Jahren eine Welt zum Erkunden und eine Community gibt, und will mit der Serie neue Fans erreichen. Mehr zu World of Warcraft: Forever selbst steht in unseren [News](/de/).

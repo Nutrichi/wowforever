@@ -127,6 +127,18 @@ For the solo build: a quick Rejuvenation and Swiftmend heals you up, then you go
 
 Save enough Energy to put a bleed back as soon as it ends, but do not refresh it before then. On monsters that die quickly, skip the bleeds and just Shred or Claw. With Clearcasting, always Shred. Ferocious Bite only finishes a target that dies within 3 seconds while you have more than 3 Combo Points.
 
+A full run through Zul'Farrak as a Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 76 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Bear rotation
 
 1. Keep Thorns on yourself.

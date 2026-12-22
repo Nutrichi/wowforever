@@ -3,7 +3,7 @@ title: "Dire Maul East"
 metaTitle: "Dire Maul East guide for WoW Forever: route, Pusillin and bosses"
 description: "How to run Dire Maul East in WoW Forever: the three ways in, the chase after Pusillin for the Crescent Key, Old Ironbark and every boss up to Alzzin the Wildshaper."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -54,6 +54,6 @@ Clear the Warpwood Crushers on the ramp first, or they join the fight. Alzzin ch
 
 ## What is not known yet
 
-- **The rewards** of the five quests in the Forever data.
-- **The loot**: none of the 24 Classic items is in the Forever data yet.
-- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. In Classic, Isalien was summoned here for the Tier 0.5 quests; whether those quests exist in Forever is not known.
+- **The rewards** of <a href="https://www.wowhead.com/forever/quest=5526">Shards of the Felvine</a>.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
+- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> is summoned in the room of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> for [Dungeon Set 2](/guides/dungeon-set-2/).

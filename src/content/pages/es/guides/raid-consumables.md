@@ -22,6 +22,8 @@ sources:
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 ---
 Los consumibles se acumulan de otra forma en WoW Forever que en Classic. Los elixires ya no se dividen en de batalla y de guardián: se acumulan mientras las estadísticas sean distintas. Esta guía muestra qué puedes combinar en una banda sin malgastar nada.
 

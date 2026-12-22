@@ -3,7 +3,7 @@ title: "Lower Blackrock Spire"
 metaTitle: "Guida a Lower Blackrock Spire per WoW Forever: percorso, Urok e boss"
 description: "Come fare Lower Blackrock Spire in WoW Forever: la salita in Blackrock Mountain, il percorso dei nove boss, l’evento di Urok Doomhowl, i rari e il Seal of Ascension."
 short: "Guida"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: it
 manual: true
 sources:
@@ -68,6 +68,5 @@ Tankalo contro il muro alle sue spalle per Cleave e Sweeping Slam. Al 50% chiama
 
 ## Cosa non si sa ancora
 
-- **Le ricompense** delle dodici missioni nei dati di Forever.
-- **Il bottino**: 35 dei 37 oggetti di Classic non sono ancora nei dati di Forever.
-- **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno. In Classic Mor Grayhoof veniva evocato nella sala di Voone per le missioni del Tier 0.5; non si sa se quelle missioni esistano in Forever.
+- **Il bottino**: non tutti gli oggetti di Classic sono già nei dati di Forever; la lista del bottino mostra quelli che mancano.
+- **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16080">Mor Grayhoof</a> si evoca nella sala di <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9237">War Master Voone</a> per il [Dungeon Set 2](/it/guides/dungeon-set-2/).

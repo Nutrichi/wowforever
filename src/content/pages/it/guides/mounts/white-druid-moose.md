@@ -25,6 +25,18 @@ White Druid Moose è una cavalcatura nuova in World of Warcraft: Forever.
 | Fonte | Non ancora noto |
 | Nuova in Forever | sì |
 
+L'uccisione di The Wild King e il drop del moose, dal raid di Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 20 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Come ottenerla
 
 I file di gioco di WoW Forever contengono questa cavalcatura, ma non si sa ancora da dove venga. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.

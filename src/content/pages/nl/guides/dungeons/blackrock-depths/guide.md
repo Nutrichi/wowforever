@@ -3,7 +3,7 @@ title: "Blackrock Depths"
 metaTitle: "De gids van Blackrock Depths voor WoW Forever: route en bazen"
 description: "Zo speel je Blackrock Depths in WoW Forever: de weg erin via Blackrock Mountain, de sleutels, de Ring of Law, de Grim Guzzler, The Seven en elke baas tot Emperor Dagran Thaurissan."
 short: "Gids"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -104,6 +104,5 @@ Princess Moira Bronzebeard healt hem. Dood haar, of houd haar bezig en onderbree
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de tweeëntwintig quests in de data van Forever.
-- **De loot**: 74 van de 103 items uit Classic staan nog niet in de data van Forever.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden.

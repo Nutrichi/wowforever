@@ -3,7 +3,7 @@ title: "Stratholme Undead"
 metaTitle: "Guide zu Stratholme Undead für WoW Forever: Route, Zikkurats und Bosse"
 description: "So spielst du die untote Seite von Stratholme in WoW Forever: der Key to the City, die drei Zikkurats, der Slaughter Square und jeder Boss bis Baron Rivendare."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -72,6 +72,6 @@ Geht zusammen hinein: Die Tür schließt sich. Der Tank nimmt ihn nach hinten re
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der acht Quests in den Daten von Forever.
-- **Die Beute**: 35 der 53 Gegenstände aus Classic stehen noch nicht in den Daten von Forever, und ob Deathcharger's Reins fällt, ist nicht bekannt.
+- **Die Belohnungen** von <a href="https://www.wowhead.com/forever/quest=6163">Ramstein</a>.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt, und ob Deathcharger's Reins fällt, ist nicht bekannt.
 - **Änderungen für Forever**: noch nicht bekannt. Hinter einem Tor am Slaughter Square war in Classic ein geschlossenes Portal nach Naxxramas zu sehen; was Forever damit macht, ist nicht bekannt.

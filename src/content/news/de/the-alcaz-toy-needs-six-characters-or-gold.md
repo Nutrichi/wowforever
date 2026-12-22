@@ -35,6 +35,18 @@ State Secrets gibst du an drei Orten ab:
 
 Du kannst die Document Box auch für 25 Gold an einen Händler verkaufen.
 
+Ein kompletter Run durch Alcaz Prison, mit einem Kapitel pro Boss:
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 34 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Sechs für das Spielzeug
 
 Sechs Fractured Insignia ergeben zusammen das Spielzeug, und die Insignie verlangt Stufe 40. Ohne Wiederholung bleiben drei Wege: die Reihe mit fünf weiteren Charakteren spielen, sie von Freunden bekommen oder sie kaufen. Im Auktionshaus kosten sie gerade 15 bis 20 Gold pro Stück, also kommt das Spielzeug schnell auf 75 Gold oder mehr.

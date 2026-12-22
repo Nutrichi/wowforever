@@ -22,6 +22,18 @@ The Cooldown Manager reads your buffs and action bars and shows the spells you p
 
 It is not a full replacement. Custom triggers, advanced combat tracking and help with a rotation are not possible under the new rules.
 
+The five addons Nutri does use in WoW Forever:
+
+<figure class="wf-embed" data-wf-video="UK0mZIoy9X0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The only 5 addons I use in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 7 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## More in the game itself
 
 The same Advanced Options hold a **Damage Meter**, with a dropdown for what it shows and extra windows behind the gear icon. A **Swing Timer** shows when the next auto attack lands.

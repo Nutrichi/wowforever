@@ -22,3 +22,15 @@ De Alliance-guilds Numen en Progress leidden een groot deel van de nacht. Beide 
 Onyxia's Lair, die sinds Classic nauwelijks veranderde, is al door veel guilds uitgespeeld. De Barrow Deeps is nog niet uitgespeeld: de laatste drie bazen zitten achter een deur die reputatie bij The Watchers vraagt, dus niemand bereikt ze in de eerste week. Hoe [trash dat versnelt](/nl/news/barrow-deeps-trash-gives-reputation-to-friendly/), staat in onze andere post.
 
 De opbouw van de raid, de eerste bazen en de buit tot nu toe staan in onze [gids van Hyjal Summit](/nl/guides/raids/hyjal-summit/).
+
+Acht bazen van Hyjal Summit op een avond, gezien door een Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 265 minuten.</span>
+    </span>
+  </button>
+</figure>

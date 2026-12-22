@@ -27,3 +27,15 @@ Il tooltip la descrive come "a fallen leaf from Nordrassil, somehow thriving as 
 Le tre classi sono le stesse di <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a>, il bastone da cura leggendario di Forever. La sua catena inizia con il <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> di Nythus the Dreambound. Quel bastone ora ha livello oggetto 65 e un effetto Usa per comunicare con i druid addormentati delle Stormrage Barrow Dens, il luogo di Moonglade dove si svolge il rituale della catena. Se le foglie facciano parte della stessa catena, Blizzard non lo ha detto.
 
 Tutto sul bastone è nel [nostro articolo su Taldramir](/it/news/taldramir-is-a-legendary-staff-for-healers/), il bottino di ogni boss nella [nostra guida di Hyjal Summit](/it/guides/raids/hyjal-summit/).
+
+Otto boss di Hyjal Summit in una sera, visti da un Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 265 minuti.</span>
+    </span>
+  </button>
+</figure>

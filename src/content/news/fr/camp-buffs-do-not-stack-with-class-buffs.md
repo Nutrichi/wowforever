@@ -23,6 +23,18 @@ Chaque objet de camp demande un feu à proximité, et tous partagent un temps de
 
 Une quête au début du jeu présente le système. Dès le niveau de métier 20, les premiers objets de camp viennent de quêtes dans les zones de départ ou d'un maître. Les objets qui demandent 140 ou plus tombent en donjon et en raid.
 
+Votre premier camp en 5 étapes :
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ce que donne chaque métier
 
 | Métier | Objet | Buff | Pas avec |

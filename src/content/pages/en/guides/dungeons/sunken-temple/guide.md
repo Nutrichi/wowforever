@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
-metaTitle: "Sunken Temple guide for WoW Forever: route, trolls and bosses"
-description: "How to run the Sunken Temple in WoW Forever: the way in through the Swamp of Sorrows, Atal'alarion and the shrines, the six troll guardians, the dragons, Eranikus and the Avatar of Hakkar."
+metaTitle: "Sunken Temple guide for WoW Forever: map, boss loot and quests"
+description: "The Sunken Temple in WoW Forever: a map with the bosses, a video, the loot per boss, all quests step by step and the route past the troll guardians to Eranikus."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -71,6 +71,5 @@ In Classic every class had a quest here, for example Destroy Morphaz for Mages, 
 
 ## What is not known yet
 
-- **The rewards** of the nine quests in the Forever data.
-- **The loot**: 18 of the 25 Classic items are not in the Forever data yet.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them.

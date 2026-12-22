@@ -15,6 +15,8 @@ faq:
     a: "Ze zijn het beste van beide: een dungeonrun met zijn quests geeft veel meer ervaring dan de run alleen. Verzamel ze voor de run."
   - q: "En rested experience?"
     a: "Rested experience verdubbelt de ervaring van kills, in de open wereld en in dungeons. Het helpt bij beide manieren van levelen."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Questen is in elke versie van WoW Classic de ruggengraat van het levelen, en dungeons zijn de beste aanvulling wanneer ze passen. Hoeveel een dungeon toevoegt, hangt af van de uitbreiding, van je rol en van of je een groep klaar hebt. Hieronder de korte versie per uitbreiding.
 

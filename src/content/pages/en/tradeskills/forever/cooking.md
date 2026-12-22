@@ -1,6 +1,6 @@
 ---
 title: "Cooking in WoW Forever: experience food, campfires and recipes"
-metaTitle: "WoW Forever Cooking guide: XP bonus, changed recipes and campfires"
+metaTitle: "WoW Forever Cooking guide: leveling 1-300, recipes and XP food"
 description: "Cooking in WoW Forever: 5% bonus experience from food, every trainer, the Expert book and Artisan quest, leveling from 1 to 300, all new recipes with their source, the campfires and the Legacy perks."
 short: "Cooking"
 updated: 2026-12-18
@@ -19,6 +19,8 @@ sources:
     url: "https://www.warcrafttavern.com/forever/guides/cooking-leveling/"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/professions/cooking/overview-leveling"
+video: "0Su2_6eVSpU"
+videoTitle: "WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)"
 ---
 Cooking is a secondary profession, so it never costs you one of your two main slots. In WoW Forever it matters from level 1: most dishes add bonus experience, and every camp starts with a campfire from Cooking.
 

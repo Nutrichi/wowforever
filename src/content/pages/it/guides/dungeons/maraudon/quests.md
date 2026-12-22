@@ -3,7 +3,7 @@ title: "Maraudon"
 metaTitle: "Le missioni di Maraudon in WoW Forever: inizio, passaggi e catene"
 description: "Le tredici missioni di Maraudon in WoW Forever: le missioni di ogni fazione in Desolace, lo Scepter of Celebras, i cinque Khan e la Seed of Life per Remulos."
 short: "Missioni"
-updated: 2026-12-19
+updated: 2026-12-22
 lang: it
 manual: true
 sources:
@@ -21,4 +21,4 @@ Due missioni sono nuove in Forever: <a href="https://www.wowhead.com/forever/que
 
 Legends of Maraudon porta a The Scepter of Celebras, che ti dà lo scettro che porta direttamente a Earth Song Falls. Dopo Princess Theradras, Zaetar's Spirit dà la Seed of Life, da portare a Keeper Remulos a Moonglade.
 
-I livelli vengono dai dati di Forever. Alcuni sono diversi da Classic: Twisted Evils ora chiede 25 Theradric Crystal Carvings. Le ricompense non sono ancora in quei dati, quindi le schede qui sotto lo dicono; questa pagina le aggiungerà appena saranno note.
+I livelli vengono dai dati di Forever. Alcuni sono diversi da Classic: Twisted Evils ora chiede 25 Theradric Crystal Carvings.

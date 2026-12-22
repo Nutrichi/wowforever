@@ -19,6 +19,18 @@ Il trash di Barrow Deeps dà reputazione con The Watchers in World of Warcraft: 
 
 Gli ultimi tre boss dell'incursione sono dietro una porta che chiede la Brooch of the Wardens, e la si forgia solo con abbastanza reputazione con The Watchers. Quanta, non si sa ancora. Gli sviluppatori hanno detto che la porta resta chiusa [più di una settimana](/it/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/), ma che i giocatori possono accelerare. Il trash è il primo modo trovato: ripulirlo prima dei boss porta prima a Friendly. Da Friendly in poi il trash non dà più nulla. La <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a> dell'incursione dà 1.500.
 
+I primi boss delle Barrow Deeps prima dei nerf, visti da un healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 201 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Un anello a Friendly
 
 A Friendly, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, davanti all'ingresso di Winterspring (`/way 52.8 40.4`), offre la missione <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>. Scambia 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> con un anello a scelta, di livello oggetto 63.

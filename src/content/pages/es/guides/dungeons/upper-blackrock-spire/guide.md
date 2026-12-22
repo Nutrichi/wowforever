@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Guía de Upper Blackrock Spire para WoW Forever: Seal, ruta y jefes"
 description: "Cómo hacer Upper Blackrock Spire en WoW Forever: la subida por Blackrock Mountain, el Seal of Ascension, Emberseer, la Rookery, Rend Blackhand y Gyth, The Beast y General Drakkisath."
 short: "Guía"
-updated: 2026-12-11
+updated: 2026-12-22
 lang: es
 manual: true
 sources:
@@ -60,9 +60,20 @@ Limpia primero la sala; puede haber Blackhand Assassins escondidos. Flamebreak g
 
 El combate más duro de la mazmorra. Cada tanque coge un Chromatic Elite Guard; mata primero a los guardias y luego a Drakkisath. Gíralo lejos del grupo por su aliento y Cleave. Conflagration deja fuera al tanque un momento, así que el segundo tanque provoca. En Classic, un Hunter o un Mage solía pasearlo por la Furnace mientras morían los guardias. Desde el hotfix del 10 de diciembre, los guardias vuelven cuando el combate se reinicia, así que matarlos, reiniciar a Drakkisath y combatirlo solo ya no funciona. Rend Blackhand, Pyroguard Emberseer y Lord Valthalak cuentan como élite desde el mismo hotfix.
 
+Lord Valthalak, el último jefe de la cadena de misiones del Tier 0.5, en 3 minutos:
+
+<figure class="wf-embed" data-wf-video="O7LIcTVI2wk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 3 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Lo que aún no se sabe
 
-- **Las recompensas** de las doce misiones en los datos de Forever.
-- **El botín**: 37 de los 40 objetos de Classic aún no están en los datos de Forever.
-- **El tamaño del grupo**: 10 jugadores, como en Classic.
-- **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. En Classic, Lord Valthalak se invocaba en la Furnace para las misiones del Tier 0.5; no se sabe si esas misiones existen en Forever.
+- **Las recompensas** de <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
+- **El botín**: aún no están todos los objetos de Classic en los datos de Forever; la lista de botín muestra los que faltan.
+- **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> se invoca en la sala de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> para el [Dungeon Set 2](/es/guides/dungeon-set-2/).

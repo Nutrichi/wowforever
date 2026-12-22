@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Dire Maul North guide for WoW Forever: Tribute Run, route and bosses"
 description: "How to run Dire Maul North in WoW Forever: the keys and doors, the Tribute Run with the Gordok Ogre Suit and the trap for Slip'kik, the King of the Gordok buff and every boss."
 short: "Guide"
-updated: 2026-12-08
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -75,6 +75,5 @@ They fight together. In a full clear, kill Cho'Rush first and interrupt his Heal
 
 ## What is not known yet
 
-- **The rewards** of the five quests in the Forever data.
-- **The loot**: none of the 30 Classic items is in the Forever data yet, and the content of the Gordok Tribute chest is not known.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing, and the content of the Gordok Tribute chest is not known.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them.

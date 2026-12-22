@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/mage/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 De Mage levelt in WoW Forever snel en alleen, met eindeloos eten en drinken en veel controle. Frost is veruit de snelste spec, dankzij de nieuwe <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1312002"><img class="wf-wh__icon" src="/wh/spell_frost_frostblast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ice Lance</a> en Fingers of Frost. Deze gids behandelt de specs, de rotatie, de belangrijke levels, classquests en de nieuwe scrolls.
 

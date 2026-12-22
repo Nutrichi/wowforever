@@ -22,6 +22,18 @@ Use the [Night Watchman's Torch](https://www.wowhead.com/forever/item=280612/nig
 
 The torch is unique and binds when picked up, so you carry only one. Whoever deletes it can go back to Duskwood for a new one.
 
+How to get the Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 13 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Where the guard lies
 
 The Night Watch Guard has no fixed spot. Players have found him in the south and west of Duskwood, most often at Raven Hill, at /way Duskwood 18.1 55.2. Other sightings are at the crossroads south of the Twilight Grove, on the road south to Stranglethorn Vale and northeast of the Twilight Grove.

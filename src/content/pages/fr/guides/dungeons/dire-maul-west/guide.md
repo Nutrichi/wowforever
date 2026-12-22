@@ -3,7 +3,7 @@ title: "Dire Maul West"
 metaTitle: "Guide de Dire Maul West pour WoW Forever : pylônes, parcours et boss"
 description: "Comment faire Dire Maul West dans WoW Forever : la Crescent Key, les cinq pylônes autour de la Prison of Immol'thar, chaque boss jusqu’à Prince Tortheldrin et le chemin vers l’Athenaeum."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: fr
 manual: true
 sources:
@@ -67,6 +67,6 @@ Placez-le dans un coin. Arcane Blast repousse et remet la menace à zéro, donc 
 
 ## Ce qu’on ne sait pas encore
 
-- **Les récompenses** des quatre quêtes dans les données de Forever.
+- **Les récompenses** de <a href="https://www.wowhead.com/forever/quest=7877">The Treasure of the Shen'dralar</a>.
 - **Le butin** : aucun des 33 objets de Classic n’est encore dans les données de Forever.
 - **Les changements pour Forever** : pas encore connus. Cette page sera mise à jour dès que les joueurs les trouveront. Dans Classic, Lord Hel'nurath était invoqué dans la prison pour la dernière étape de la monture épique du Warlock ; on ne sait pas si cette quête existe dans Forever.

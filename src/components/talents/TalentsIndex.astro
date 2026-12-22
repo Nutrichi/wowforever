@@ -22,7 +22,7 @@ import { breadcrumbJsonLd } from '../../lib/structured-data';
 import { levT } from '../../i18n/leveling';
 import { levelingBuilds } from '../../lib/leveling';
 import { raidT } from '../../i18n/raid';
-import { appStoreUrl } from '../../config/site';
+import { appStoreUrl, levelingAppUrl } from '../../config/site';
 import { pickT } from '../../i18n/class-picker';
 import { classes as classColors } from '../../config/bis';
 import '../../styles/talents.css';
@@ -64,6 +64,8 @@ const tools = [
   },
   { name: raid('switch'), text: t('raidCardText'), icon: '/icons/ability_warrior_battleshout.jpg', href: `${localizePath('raid', locale)}/` },
   { name: t('legacyCard'), text: t('legacyCardText'), icon: '/icons/spell_arcane_mindmastery.jpg', href: `${base}/legacy/` },
+  // Onze eigen levelapp (Nutri, 22 december 2026: "would fit on the Tools page").
+  { name: 'WoW Forever Leveling Guide', text: t('levelingAppCard'), icon: '/assets/leveling-app.png', href: levelingAppUrl, store: true },
 ];
 ---
 
@@ -80,12 +82,13 @@ const tools = [
     <ul class="wf-tools">
       {tools.map((tool) => (
         <li class="wf-tool">
-          <a class="wf-tool__main" href={tool.href}>
+          <a class="wf-tool__main" href={tool.href} target={tool.store ? '_blank' : undefined} rel={tool.store ? 'noopener' : undefined}>
             <img class="wf-tool__icon" src={tool.icon} alt="" width="40" height="40" />
             <span class="wf-tool__text">
               <span class="wf-tool__name">{tool.name}</span>
               <span class="wf-tool__desc">{tool.text}</span>
             </span>
+            {tool.store && <span class="wf-tool__store">App Store <span aria-hidden="true">→</span></span>}
           </a>
           {tool.classes && (
             <ul class="wf-tool__classes">
@@ -153,6 +156,8 @@ const tools = [
   .wf-tool__name { font-family: var(--wf-display); font-size: 17px; font-weight: 700; line-height: 1.2; color: var(--wf-ink); }
   .wf-tool__main:hover .wf-tool__name { color: var(--wf-accent); }
   .wf-tool__desc { font-size: 13.5px; line-height: 1.4; color: var(--wf-muted); }
+
+  .wf-tool__store { flex: none; margin-left: auto; font-weight: 600; color: var(--wf-accent); }
 
   .wf-tool__classes {
     flex: 0 1 auto;

@@ -27,6 +27,18 @@ Riverglades fills the gap between the mid thirties and the early forties. Player
 
 Zephras Isle is the starting zone of the Skyborne, the first new race. It serves levels 1 to 12 and explains where the Skyborne come from: elves who escaped Dire Maul with the help of the air elementals of Al'Akir. After level 12 players move on to the zones of their own faction.
 
+The way into the Riverglades, step by step:
+
+<figure class="wf-embed" data-wf-video="JYy08rjb3K4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to the Riverglades in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 6 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Three ports for getting around
 
 Southshore finally gets a use for its dock and becomes a stop between Menethil Harbor and Auberdine. Steamwheedle Port gets a boat that carries players across the continent to Riverglades. Stormwind Harbor is the one players already know, added in Wrath of the Lich King.

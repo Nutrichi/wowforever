@@ -14,6 +14,8 @@ rewards: "Reins of the Winterspring Frostsaber, una cavalcatura epica, a Exalted
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/classic/faction=589/wintersaber-trainers"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 I Wintersaber Trainers sono due elfi della notte su Frostsaber Rock, a Winterspring, che allevano le frostsaber bianche del nord. La reputazione è solo per l'Alleanza e parte da Neutral. Ha una sola ricompensa, le Reins of the Winterspring Frostsaber, e una sola strada: le stesse poche missioni, moltissime volte.
 

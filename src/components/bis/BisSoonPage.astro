@@ -6,7 +6,7 @@
  */
 import type { Locale } from '../../i18n/ui';
 import { localizePath, useTranslations } from '../../i18n/utils';
-import { bisTabEras, classes, classLabel, specLabel } from '../../config/bis';
+import { bisTabEras, classes, classLabel, specLabel, showsTaldramir } from '../../config/bis';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTabs from '../EraTabs.astro';
 import BisAddonLink from './BisAddonLink.astro';
@@ -57,6 +57,7 @@ const hasPreraid = getBisLists().some((l) => l.era === 'forever' && l.phase === 
     <p class="wf-bsoonpage__tag">{t('comingSoon')}</p>
     <p class="wf-bsoonpage__text">{text}</p>
     <BisAddonLink locale={locale} />
+    {showsTaldramir('forever', cls, spec) && <BisAddonLink locale={locale} addon="taldramir" />}
     <p class="wf-bsoonpage__links">
       {phase !== 'preraid' && hasPreraid && <a class="wf-gchip" href={bisPath(locale, 'forever', 'preraid', cls + '-' + spec)}>{s.preraidList}</a>}
       <a class="wf-gchip" href={localizePath('classes/' + cls, locale) + '/'}>{s.classPage}</a>

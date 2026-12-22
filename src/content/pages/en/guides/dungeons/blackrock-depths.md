@@ -1,9 +1,9 @@
 ---
 title: "Blackrock Depths"
 metaTitle: "Blackrock Depths in WoW Forever: loot, bosses and drops"
-description: "The loot of Blackrock Depths in WoW Forever: the 29 items of the Classic journal that are in the Forever data, and the drops of all nineteen encounters that are not there yet."
+description: "The loot of Blackrock Depths in WoW Forever: every item in the Forever data for all nineteen encounters, and the Classic drops that are not there yet."
 short: "Blackrock Depths"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: en
 faq:
   - q: "What level is Blackrock Depths in WoW Forever?"

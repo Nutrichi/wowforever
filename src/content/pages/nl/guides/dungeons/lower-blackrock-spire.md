@@ -1,9 +1,9 @@
 ---
 title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire in WoW Forever: loot, bazen en drops"
-description: "De loot van Lower Blackrock Spire in WoW Forever: de drops uit Classic van alle negen bazen van Highlord Omokk tot Overlord Wyrmthalak, en de twee items in de data van Forever."
+description: "De loot van Lower Blackrock Spire in WoW Forever: de drops uit Classic van alle negen bazen van Highlord Omokk tot Overlord Wyrmthalak, en welke daarvan in de data van Forever staan."
 short: "Lower Blackrock Spire"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:

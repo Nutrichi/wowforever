@@ -15,6 +15,8 @@ faq:
     a: "Elles réunissent le meilleur des deux : un passage en donjon avec ses quêtes rapporte bien plus d'expérience que le passage seul. Récupérez-les avant d'y aller."
   - q: "Et l'expérience de repos ?"
     a: "L'expérience de repos double l'expérience des monstres tués, en monde ouvert comme en donjon. Elle aide dans les deux façons de monter."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Les quêtes sont la colonne vertébrale du leveling dans chaque version de WoW Classic, et les donjons en sont le meilleur complément quand ils s'y prêtent. Ce qu'un donjon apporte dépend de l'extension, de votre rôle et de la présence d'un groupe prêt. Voici la version courte par extension.
 

@@ -74,8 +74,10 @@ export const hubCategories: HubCategory[] = [
       { key: 'raids/hyjal-summit', image: '2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg', levels: '60', isNew: true },
       // Taldramir, de legendary staf voor healers, elke stap (Nutri, 21 december 2026).
       { key: 'raids/taldramir', image: '2026-12-03-wow-forever-taldramir-staff.jpg', levels: '60', isNew: true },
+      // Quel'Shalla, de geheime quest uit de Barrow Deeps (Nutri, 22 december 2026).
+      { key: 'raids/quelshalla', image: '2026-10-21-wow-forever-raids-barrow-deeps-webs.jpg', levels: '60', isNew: true },
       // Dungeon Set 2 (Nutri, 28 november 2026: "5 is super important. It needs to be in depth and very good.").
-      { key: 'dungeon-set-2', image: '2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.jpg', levels: '58-60', isNew: true },
+      { key: 'dungeon-set-2', image: '2026-10-10-wow-forever-library-scourge-undead-menace.jpg', levels: '58-60', isNew: true },
       // Volgorde en levels uit het dungeonoverzicht van Wowhead (Nutri, 13 november 2026).
       { key: 'dungeons/hall-of-thanes', image: '2026-09-28-wow-forever-hall-of-thanes-entrance.jpg', levels: '13-18', isNew: true },
       { key: 'dungeons/ragefire-chasm', image: '2026-10-03-wow-forever-ragefire-chasm-taragaman.jpg', levels: '13-18' },
@@ -97,7 +99,7 @@ export const hubCategories: HubCategory[] = [
       { key: 'dungeons/kroldok-stronghold', image: '2026-10-20-wow-forever-kroldok-stronghold-gate.jpg', levels: '40-45', isNew: true },
       { key: 'dungeons/razorfen-downs', image: '2026-10-03-wow-forever-razorfen-downs-entrance.jpg', levels: '40-50' },
       { key: 'dungeons/uldaman', levels: '42-52' },
-      { key: 'dungeons/zul-farrak', levels: '44-54' },
+      { key: 'dungeons/zul-farrak', image: '2026-10-27-wow-forever-zul-farrak-map.jpg', levels: '44-54' },
       { key: 'dungeons/maraudon', levels: '45-57' },
       { key: 'dungeons/alcaz-prison', image: '2026-10-20-wow-forever-alcaz-prison-naga.jpg', levels: '48-53', isNew: true },
       { key: 'dungeons/sunken-temple', levels: '50-60', isNew: true },
@@ -108,9 +110,9 @@ export const hubCategories: HubCategory[] = [
       { key: 'dungeons/upper-blackrock-spire', levels: '58-60', isNew: true },
       { key: 'dungeons/dire-maul-east', levels: '58-60', isNew: true },
       { key: 'dungeons/dire-maul-west', levels: '58-60', isNew: true },
-      { key: 'dungeons/dire-maul-north', levels: '58-60', isNew: true },
-      { key: 'dungeons/scholomance', levels: '58-60', isNew: true },
-      { key: 'dungeons/stratholme-living', levels: '58-60', isNew: true },
+      { key: 'dungeons/dire-maul-north', image: '2026-11-28-wow-forever-dire-maul-gordok-ogre.jpg', levels: '58-60', isNew: true },
+      { key: 'dungeons/scholomance', image: '2026-10-10-wow-forever-library-necromancy-101.jpg', levels: '58-60', isNew: true },
+      { key: 'dungeons/stratholme-living', image: '2026-10-04-wow-forever-group-fights-in-stratholme.jpg', levels: '58-60', isNew: true },
       { key: 'dungeons/stratholme-undead', levels: '58-60', isNew: true },
     ],
   },
@@ -178,7 +180,7 @@ export const hubCategories: HubCategory[] = [
       // Raidconsumables: wat stapelt, elixirgroepen, cooldowns (6 december 2026).
       // Item suffixes: de 49 willekeurige suffixes, nieuw, veranderd, gelijk en weg (Nutri, 8 december 2026).
       { key: 'item-suffixes', image: '2026-10-03-wow-forever-scarlet-monastery-armory.jpg', isNew: true },
-      { key: 'raid-consumables', image: '2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg', isNew: true },
+      { key: 'raid-consumables', image: '2026-09-29-wow-forever-cooking-at-a-campfire.jpg', isNew: true },
       { key: 'biomes', image: '2026-09-17-wow-forever-dustwallow-marsh.jpg', isNew: true },
       { key: 'library-books', image: '2026-10-06-wow-forever-library-reading-table.jpg' },
       { key: 'night-watchmans-torch', image: '2026-10-09-wow-forever-night-watchmans-torch.jpg' },
@@ -204,41 +206,55 @@ export type HubDungeon = {
   isNew?: boolean;
 };
 
-/** Alle dungeons van Forever, in de volgorde van het dungeonoverzicht. */
-export const hubDungeons: HubDungeon[] = [
-  { name: 'Ragefire Chasm', min: 13, max: 18, key: 'dungeons/ragefire-chasm' },
-  { name: 'The Hall of Thanes', min: 13, max: 18, key: 'dungeons/hall-of-thanes', isNew: true },
-  { name: 'Ruins of Lordaeron', min: 15, max: 20, key: 'dungeons/ruins-of-lordaeron', isNew: true },
-  { name: 'Wailing Caverns', min: 15, max: 24, key: 'dungeons/wailing-caverns' },
-  { name: 'The Deadmines', min: 17, max: 26, key: 'dungeons/the-deadmines' },
-  { name: 'Shadowfang Keep', min: 20, max: 30, key: 'dungeons/shadowfang-keep' },
-  { name: 'Blackfathom Deeps', min: 24, max: 32, key: 'dungeons/blackfathom-deeps' },
-  { name: 'Excavation Site: Wetlands', min: 24, max: 29, key: 'dungeons/excavation-site-wetlands', isNew: true },
-  { name: 'The Stockade', min: 24, max: 32, key: 'dungeons/the-stockade' },
-  { name: 'City of Dalaran', min: 28, max: 33, key: 'dungeons/city-of-dalaran', isNew: true },
-  { name: 'Razorfen Kraul', min: 29, max: 38, key: 'dungeons/razorfen-kraul' },
-  { name: 'Gnomeregan', min: 29, max: 38, key: 'dungeons/gnomeregan' },
-  { name: 'The Drowned City', min: 35, max: 40, key: 'dungeons/the-drowned-city', isNew: true },
-  { name: 'Scarlet Monastery: Graveyard', min: 30, max: 38, key: 'dungeons/scarlet-monastery-graveyard' },
-  { name: 'Scarlet Monastery: Library', min: 33, max: 41, key: 'dungeons/scarlet-monastery-library' },
-  { name: 'Scarlet Monastery: Armory', min: 36, max: 44, key: 'dungeons/scarlet-monastery-armory' },
-  { name: 'Scarlet Monastery: Cathedral', min: 38, max: 46, key: 'dungeons/scarlet-monastery-cathedral' },
-  { name: 'Razorfen Downs', min: 37, max: 46, key: 'dungeons/razorfen-downs' },
-  { name: "Krol'dok Stronghold", min: 40, max: 45, key: 'dungeons/kroldok-stronghold', isNew: true },
-  { name: 'Uldaman', min: 41, max: 51, key: 'dungeons/uldaman' },
-  { name: "Zul'Farrak", min: 40, max: 50, key: 'dungeons/zul-farrak' },
-  { name: 'Maraudon', min: 41, max: 50, key: 'dungeons/maraudon' },
-  { name: 'Alcaz Prison', min: 48, max: 53, key: 'dungeons/alcaz-prison', isNew: true },
-  { name: 'Sunken Temple', min: 46, max: 54, key: 'dungeons/sunken-temple' },
-  { name: 'Blackrock Depths', min: 50, max: 60, key: 'dungeons/blackrock-depths' },
-  { name: 'Dire Maul: East', min: 54, max: 60, key: 'dungeons/dire-maul-east' },
-  { name: 'Dire Maul: West', min: 56, max: 60, key: 'dungeons/dire-maul-west' },
-  { name: 'Dire Maul: North', min: 56, max: 60, key: 'dungeons/dire-maul-north' },
-  { name: 'Blackmaw Hold', min: 55, max: 60, key: 'dungeons/blackmaw-hold', isNew: true },
-  { name: "Shaper's Terrace", min: 58, max: 60, key: 'dungeons/shapers-terrace', isNew: true },
-  { name: 'Lower Blackrock Spire', min: 54, max: 60, key: 'dungeons/lower-blackrock-spire' },
-  { name: 'Scholomance', min: 58, max: 60, key: 'dungeons/scholomance' },
-  { name: 'Stratholme: Living', min: 58, max: 60, key: 'dungeons/stratholme-living' },
-  { name: 'Stratholme: Undead', min: 58, max: 60, key: 'dungeons/stratholme-undead' },
-  { name: 'Upper Blackrock Spire', min: 54, max: 60, key: 'dungeons/upper-blackrock-spire' },
+/*
+ * Alle dungeons van Forever, voor de levelband in de app. De levels komen van de kaarten
+ * hierboven (22 december 2026): ze stonden er apart bij, en liepen bij achttien dungeons achter.
+ */
+const levelsOf = (key: string) => {
+  const levels = hubCategories.flatMap((category) => category.cards).find((card) => card.key === key)?.levels;
+  const [min, max] = (levels ?? '').split('-').map(Number);
+  if (!min || !max) throw new Error(`Geen levels op de kaart van ${key}`);
+  return { min, max };
+};
+
+const dungeonNames: { name: string; key: string; isNew?: boolean }[] = [
+  { name: 'Ragefire Chasm', key: 'dungeons/ragefire-chasm' },
+  { name: 'The Hall of Thanes', key: 'dungeons/hall-of-thanes', isNew: true },
+  { name: 'Ruins of Lordaeron', key: 'dungeons/ruins-of-lordaeron', isNew: true },
+  { name: 'Wailing Caverns', key: 'dungeons/wailing-caverns' },
+  { name: 'The Deadmines', key: 'dungeons/the-deadmines' },
+  { name: 'Shadowfang Keep', key: 'dungeons/shadowfang-keep' },
+  { name: 'Blackfathom Deeps', key: 'dungeons/blackfathom-deeps' },
+  { name: 'Excavation Site: Wetlands', key: 'dungeons/excavation-site-wetlands', isNew: true },
+  { name: 'The Stockade', key: 'dungeons/the-stockade' },
+  { name: 'City of Dalaran', key: 'dungeons/city-of-dalaran', isNew: true },
+  { name: 'Razorfen Kraul', key: 'dungeons/razorfen-kraul' },
+  { name: 'Gnomeregan', key: 'dungeons/gnomeregan' },
+  { name: 'The Drowned City', key: 'dungeons/the-drowned-city', isNew: true },
+  { name: 'Scarlet Monastery: Graveyard', key: 'dungeons/scarlet-monastery-graveyard' },
+  { name: 'Scarlet Monastery: Library', key: 'dungeons/scarlet-monastery-library' },
+  { name: 'Scarlet Monastery: Armory', key: 'dungeons/scarlet-monastery-armory' },
+  { name: 'Scarlet Monastery: Cathedral', key: 'dungeons/scarlet-monastery-cathedral' },
+  { name: 'Razorfen Downs', key: 'dungeons/razorfen-downs' },
+  { name: "Krol'dok Stronghold", key: 'dungeons/kroldok-stronghold', isNew: true },
+  { name: 'Uldaman', key: 'dungeons/uldaman' },
+  { name: "Zul'Farrak", key: 'dungeons/zul-farrak' },
+  { name: 'Maraudon', key: 'dungeons/maraudon' },
+  { name: 'Alcaz Prison', key: 'dungeons/alcaz-prison', isNew: true },
+  { name: 'Sunken Temple', key: 'dungeons/sunken-temple' },
+  { name: 'Blackrock Depths', key: 'dungeons/blackrock-depths' },
+  { name: 'Dire Maul: East', key: 'dungeons/dire-maul-east' },
+  { name: 'Dire Maul: West', key: 'dungeons/dire-maul-west' },
+  { name: 'Dire Maul: North', key: 'dungeons/dire-maul-north' },
+  { name: 'Blackmaw Hold', key: 'dungeons/blackmaw-hold', isNew: true },
+  { name: "Shaper's Terrace", key: 'dungeons/shapers-terrace', isNew: true },
+  { name: 'Lower Blackrock Spire', key: 'dungeons/lower-blackrock-spire' },
+  { name: 'Scholomance', key: 'dungeons/scholomance' },
+  { name: 'Stratholme: Living', key: 'dungeons/stratholme-living' },
+  { name: 'Stratholme: Undead', key: 'dungeons/stratholme-undead' },
+  { name: 'Upper Blackrock Spire', key: 'dungeons/upper-blackrock-spire' },
 ];
+
+export const hubDungeons: HubDungeon[] = dungeonNames
+  .map((dungeon) => ({ ...dungeon, ...levelsOf(dungeon.key) }))
+  .sort((a, b) => a.min - b.min || a.max - b.max);

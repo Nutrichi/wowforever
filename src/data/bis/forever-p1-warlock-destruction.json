@@ -39,7 +39,7 @@
     },
     {
      "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -343,7 +343,7 @@
     },
     {
      "name": "Orb of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Orb of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -356,7 +356,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     }
    ]
   },
@@ -416,7 +416,7 @@
    "items": [
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Grips of Tortured Worlds",
@@ -441,7 +441,7 @@
     },
     {
      "name": "Defiance Waistcord",
-     "source": "Raid drop, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     }
    ]
   },
@@ -475,7 +475,7 @@
     },
     {
      "name": "Footpads of Final Judgment",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     }
    ]
   },
@@ -484,7 +484,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",

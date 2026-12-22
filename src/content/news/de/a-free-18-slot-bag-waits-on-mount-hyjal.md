@@ -25,6 +25,18 @@ Ab Level 56 bekommst du in World of Warcraft: Forever mit einer kurzen Questreih
 
 Alle drei brauchen Level 56. Rechne mit Kämpfen gegen die Yetis in den Hügeln, während du die Post suchst.
 
+Der ganze Weg nach Mount Hyjal, von Everlook bis zum ersten Flugpunkt in Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 12 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Die Belohnungen
 
 Die letzte Quest gibt beide Gegenstände, du musst nicht wählen:

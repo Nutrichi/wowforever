@@ -22,6 +22,8 @@ sources:
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 ---
 In WoW Forever i consumabili si cumulano in modo diverso rispetto a Classic. Gli elisir non sono più divisi in battaglia e guardiano: si cumulano finché le caratteristiche sono diverse. Questa guida mostra cosa puoi combinare in incursione, senza sprecare un fiasco, un elisir o un pasto.
 

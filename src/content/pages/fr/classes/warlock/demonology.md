@@ -3,7 +3,7 @@ title: "Guide du Demonology Warlock dans WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock : builds, Demonic Brand, démons"
 description: "Le Demonology Warlock dans WoW Forever : le build niveau 60 avec Demonic Brand, Demonic Knowledge et Soul Link, la rotation, la menace, les démons, Life Tap, les stats et les races."
 short: "Demonology Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -129,6 +129,17 @@ Improved Voidwalker renforce le bouclier de Sacrifice, un bon choix en PvP. Impr
 **Deux ennemis.** Mettez Bane of Agony, Immolate et Corruption sur le premier et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> sur lui. Envoyez votre démon sur le second, posez vos DoTs et marquez-le avec Searing Pain. Fearez à nouveau le premier quand il revient. Une fois le second mort, envoyez votre démon sur le premier et marquez-le. Avec une cible de focalisation et une touche de modification, vous lancez vos sorts sur l’ennemi fearé sans changer de cible.
 
 **Donjons.** Sur les boss, lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> dans un groupe avec beaucoup de lanceurs de sorts, ou <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> dans un groupe surtout mêlée. Pas de curses sur les trash. Envoyez votre démon après le tank, posez vos DoTs, et ne les posez pas sur les ennemis qui meurent en moins de 12 secondes environ. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> ou Drain Life sur la cible du tank. En groupe, Shadow Bolt vaut le coup, car votre soigneur paie une partie de vos Life Taps.
+
+### Rotation de raid au niveau 60
+
+1. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> au moment du pull et envoyez votre Succube.
+2. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> pour la Demonic Brand, et de nouveau avant sa fin.
+3. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> si votre raid vous confie cette malédiction.
+4. Lancez Bane of Doom si la cible vit plus de 60 secondes, sinon <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+5. Gardez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> sur la cible. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> est facultatif.
+6. Remplissez avec Shadow Bolt, et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sous 50 % de mana.
+
+Soul Fire ne vaut pas son temps d’incantation ici. Si vous jouez Feu avec l’Imp, Searing Pain est votre sort de remplissage.
 
 ## Demonic Brand et menace
 

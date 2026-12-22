@@ -33,6 +33,18 @@ Blizzard detalló los cambios en las notas de desarrollo de los foros. La build 
 
 Cómo llegar a la mazmorra, por las alcantarillas con la Alianza y con una llave con la Horda, está en la [guía de la City of Dalaran](/es/guides/dungeons/city-of-dalaran/). Sus últimos jefes están por encima del nivel 30.
 
+Una run completa de la City of Dalaran, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 44 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Combate y Rage
 
 Los jugadores pueden volver a cambiar varias armas dentro de un mismo global cooldown, por ejemplo con una macro para pasar de un arma a dos manos a espada y escudo. Se corrigen varios errores en la Rage que se gana al recibir daño. La Rage dependía de la salud del jugador y no de la del atacante, así que más Stamina daba menos Rage. Las absorciones, los golpes críticos y los golpes aplastantes ahora cuentan bien.

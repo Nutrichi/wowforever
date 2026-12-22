@@ -3,7 +3,7 @@ title: "Demonology Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "The Demonology Warlock in WoW Forever: the level 60 build with Demonic Brand, Demonic Knowledge and Soul Link, the rotation, threat, demons, Life Tap, stats and races."
 short: "Demonology Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: en
 faq:
   - q: "Can the Succubus tank in WoW Forever?"
@@ -128,6 +128,17 @@ Improved Voidwalker makes the shield of Sacrifice stronger, a good pick for PvP.
 **Two enemies.** Put Bane of Agony, Immolate and Corruption on the first and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> it. Send your demon at the second, cast your DoTs on it and brand it with Searing Pain. Fear the first again when it comes back. When the second dies, send your demon to the first and brand it. With a focus target and a modifier key you can cast on the feared enemy without switching targets.
 
 **Dungeons.** On bosses, cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> in a group with many casters, or <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> for a group with mostly melee. Skip curses on trash. Send your demon in after the tank, cast your DoTs, and skip them on enemies that die within about 12 seconds. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> or Drain Life on the tank's target. In a group, Shadow Bolt is worth it, because your healer pays for part of your Life Taps.
+
+### Raid rotation at level 60
+
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> as the pull starts and send your Succubus in.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> for the Demonic Brand, and again before it runs out.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> if your raid gives you that curse.
+4. Cast Bane of Doom if the target lives longer than 60 seconds, otherwise <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+5. Keep <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> on the target. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> is optional.
+6. Fill with Shadow Bolt, and cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> below 50% mana.
+
+Soul Fire is not worth the cast here. If you play Fire with the Imp, Searing Pain is your filler.
 
 ## Demonic Brand and threat
 

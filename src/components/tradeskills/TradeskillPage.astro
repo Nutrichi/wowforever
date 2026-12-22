@@ -43,11 +43,11 @@ const items = data.items;
 const recipes = data.recipes;
 const newCount = recipes.filter((r) => r.status === 'new').length;
 
-const title = kind === 'recipes' ? t('recipesTitle', { skill: name }) : kind === 'leveling' ? t('levelingTitle', { skill: name }) : name;
-const metaTitle = kind === 'recipes' ? t('recipesMeta', { skill: name }) : kind === 'leveling' ? t('levelingMeta', { skill: name }) : t('overviewMeta', { skill: name });
+const title = kind === 'recipes' ? t('recipesTitle', { skill: name }) : kind === 'leveling' ? t('levelingTitle', { skill: name }) : t('overviewTitle', { skill: name });
+const metaTitle = kind === 'recipes' ? t('recipesMeta', { skill: name }) : kind === 'leveling' ? t('levelingMeta', { skill: name }) : t(hasRoute(skill) ? 'overviewMeta' : 'gatherMeta', { skill: name });
 const description = kind === 'recipes'
   ? t('recipesDesc', { skill: name, n: recipes.length, new: newCount })
-  : kind === 'leveling' ? t('levelingDesc', { skill: name }) : t('overviewDesc', { skill: name, n: recipes.length });
+  : kind === 'leveling' ? t('levelingDesc', { skill: name }) : t(hasRoute(skill) ? 'overviewDesc' : 'gatherDesc', { skill: name, n: recipes.length });
 
 const crumbs = [
   { name: ui('crumb.home'), path: localizePath('', locale) },
@@ -131,19 +131,22 @@ const sourceLinks = [
     {kind === 'overview' && (
       <div class="wf-gprose">
         {tsIntro[skill] && <p>{tsIntro[skill][locale]}</p>}
-        {foreverPerks[skill] && (
-          <>
-            <h2>{t('inForever')}</h2>
-            <p>{foreverPerks[skill][locale]}</p>
-          </>
-        )}
         {recipes.length > 0 && (
           <>
             <h2>{t('atGlance')}</h2>
             <ul>
-              <li>{t('glanceRecipes', { n: recipes.length, new: newCount })}</li>
+              {hasRoute(skill) && <li><a href={tsPath(locale, skill, 'leveling')}><strong>{t('glanceRoute')}</strong></a>: {t('glanceSteps', { n: data.route.length })}</li>}
+              {hasRecipes(skill)
+                ? <li><a href={tsPath(locale, skill, 'recipes')}><strong>{t('glanceAll', { n: recipes.length })}</strong></a>, {t('glanceNew', { new: newCount })}</li>
+                : <li>{t('glanceRecipes', { n: recipes.length, new: newCount })}</li>}
               {data.ranks.map((rank) => <li><strong>{rank.rank}</strong>: {t('rankRow', { max: rank.max })}</li>)}
             </ul>
+          </>
+        )}
+        {foreverPerks[skill] && (
+          <>
+            <h2>{t('inForever')}</h2>
+            <p>{foreverPerks[skill][locale]}</p>
           </>
         )}
         {camp.length > 0 && (

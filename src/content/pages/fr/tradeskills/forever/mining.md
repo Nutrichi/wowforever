@@ -1,6 +1,6 @@
 ---
 title: "Mining dans WoW Forever : maîtres, progression et nouveaux minerais"
-metaTitle: "WoW Forever Mining : maîtres, de 1 à 300, filons et nouvelles barres"
+metaTitle: "Guide Mining de WoW Forever : 1-300, maîtres, filons et barres"
 description: "Mining dans WoW Forever : chaque maître, la progression par la fonte jusqu’à 185 et par le minage jusqu’à 300, chaque filon et sa compétence, la table de fonte, les nouvelles barres et le nouveau minerai, et les trois objets de camp."
 short: "Mining"
 updated: 2026-11-19

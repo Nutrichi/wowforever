@@ -19,3 +19,15 @@ The packs install like any other addon, through the CurseForge app. They load in
 The Classic pack follows the leveling zones of the original game. The TBC pack covers Outland, and the WotLK pack the routes through Northrend.
 
 The complete RestedXP guides are sold separately and contain more routes. The free packs work without that paid version.
+
+How to import a RestedXP guide in WoW Forever, with every option explained:
+
+<figure class="wf-embed" data-wf-video="Zo8LDKebNxM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The FASTEST way to level in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 11 minutes.</span>
+    </span>
+  </button>
+</figure>

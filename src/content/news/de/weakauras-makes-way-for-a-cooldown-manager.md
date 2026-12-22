@@ -23,6 +23,18 @@ Der Cooldown Manager liest deine Buffs und Aktionsleisten und zeigt die gewählt
 
 Ein vollständiger Ersatz ist er nicht. Eigene Auslöser, erweitertes Kampf-Tracking und Hilfe bei einer Rotation sind unter den neuen Regeln nicht möglich.
 
+Die fünf Addons, die Nutri in WoW Forever nutzt:
+
+<figure class="wf-embed" data-wf-video="UK0mZIoy9X0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The only 5 addons I use in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 7 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Mehr im Spiel selbst
 
 Dieselben Advanced Options enthalten einen **Damage Meter**, mit einem Auswahlmenü für die Anzeige und weiteren Fenstern hinter dem Zahnrad. Ein **Swing Timer** zeigt, wann der nächste automatische Angriff landet.

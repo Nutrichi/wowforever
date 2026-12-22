@@ -1,6 +1,6 @@
 ---
 title: "Cooking en WoW Forever: comida con experiencia, hogueras y recetas"
-metaTitle: "Guía de Cooking de WoW Forever: bonus de XP, recetas y hogueras"
+metaTitle: "Guía de Cooking en WoW Forever: 1-300, recetas y comida con XP"
 description: "Cooking en WoW Forever: un 5 % más de experiencia con la comida, cada instructor, el libro Expert y la misión Artisan, cómo subir de 1 a 300, todas las recetas nuevas con su origen, las hogueras y los talentos de Legacy."
 short: "Cooking"
 updated: 2026-12-18
@@ -20,6 +20,8 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/professions/cooking/overview-leveling"
 manual: true
+video: "0Su2_6eVSpU"
+videoTitle: "WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)"
 ---
 Cooking es una profesión secundaria, así que nunca te cuesta una de tus dos plazas principales. En WoW Forever cuenta desde el nivel 1: la mayoría de los platos dan experiencia extra, y cada campamento empieza con una hoguera de Cooking.
 

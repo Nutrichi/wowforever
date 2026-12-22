@@ -33,6 +33,18 @@ Dans les deux raids, chaque ennemi qui n'est pas un boss a 15% de vie en moins e
 | **Anara Chillwind** | -10% de vie, Lunar Mark sur 3 joueurs au lieu de 6, Starfall -30%, les Expulsions portent à 10 mètres au lieu de 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | -30% de mêlée, plus -25 à -50% sur leurs grosses attaques |
 
+La mort de The Wild King et le butin du moose, dans le raid de Nutri :
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## The Barrow Deeps
 
 | Boss | Principaux changements |

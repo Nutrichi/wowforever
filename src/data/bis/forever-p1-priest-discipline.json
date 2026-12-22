@@ -1,0 +1,302 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "priest",
+ "spec": "discipline",
+ "role": "Healer",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-20",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Headdress of Enduring Faith",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Virtuous Crown",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Mooncloth Circlet",
+     "source": "Crafted with Tailoring"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Animated Chain Necklace",
+     "source": "Ramstein the Gorger (Stratholme)"
+    },
+    {
+     "name": "Jeweled Amulet of Cainwyn",
+     "source": "World drop"
+    },
+    {
+     "name": "Orb of the Darkmoon",
+     "source": "Darkmoon Faire (1200 tickets)"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Pauldrons of Conviction",
+     "source": "Corrupted Pauldrons of the Sentinel from Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Virtuous Mantle",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Mantle of the Scarlet Crusade",
+     "source": "Cannon Master Willey (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Shroud of Vitality",
+     "source": "Elder Minderel (Hyjal Summit)"
+    },
+    {
+     "name": "Hide of the Wild",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Drape of Recovery",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Robes of Conviction",
+     "source": "Corrupted Chestguard of the Sentinel from The Wild King (Hyjal Summit)"
+    },
+    {
+     "name": "Truefaith Vestments",
+     "source": "Crafted with Tailoring"
+    },
+    {
+     "name": "Robes of the Exalted",
+     "source": "Baron Rivendare (Stratholme)"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Shackles of Lost Sisters",
+     "source": "Kathris (Hyjal Summit)"
+    },
+    {
+     "name": "Virtuous Bracers",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Wyrmthalak's Shackles",
+     "source": "Reward from the quest Warlord's Command or Maxwell's Mission"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Handguards of Conviction",
+     "source": "Corrupted Gloves of the Sentinel from Ravus and Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Virtuous Mitts",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Hands of the Exalted Herald",
+     "source": "Princess Moira Bronzebeard (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Belt of Restorative Gales",
+     "source": "Sylvestris Dusksong (Hyjal Summit)"
+    },
+    {
+     "name": "Penitent's Cinch",
+     "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
+     "name": "Virtuous Belt",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Leggings of Conviction",
+     "source": "Corrupted Leggings of the Sentinel from Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Virtuous Skirt",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Senior Designer's Pantaloons",
+     "source": "Fineous Darkvire (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Boots of Conviction",
+     "source": "Corrupted Boots of the Sentinel from Tracker Stillwind (Hyjal Summit)"
+    },
+    {
+     "name": "Virtuous Sandals",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Ogreseer Tower Boots",
+     "source": "Spirestone Lord Magus (Lower Blackrock Spire)"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Warden's Signet of Resolve",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Blessed Band of Light",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Fordring's Seal",
+     "source": "Reward from the quest In Dreams"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Votive Ring",
+     "source": "Bandalar, Summit Guardian (Hyjal Summit)"
+    },
+    {
+     "name": "Blessed Band of Light",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
+    },
+    {
+     "name": "Fordring's Seal",
+     "source": "Reward from the quest In Dreams"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Holy Bologna: What the Light Won't Tell You"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Holy Bologna: What the Light Won't Tell You"
+    },
+    {
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash in Blackrock Depths"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Matron's Call",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Gift of the Elven Magi",
+     "source": "Balnazzar (Stratholme)"
+    },
+    {
+     "name": "Lorespinner",
+     "source": "Reward from the quest Lethtendris's Web"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Penelope's Rose",
+     "source": "Reward from the quest Kirtonos the Herald"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
+    },
+    {
+     "name": "Thaurissan's Royal Scepter",
+     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Wand",
+   "items": [
+    {
+     "name": "Torch of Light",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Wand of Eternal Light",
+     "source": "Secret Safe (Blackrock Depths)"
+    },
+    {
+     "name": "Oblivion's Touch",
+     "source": "Death Knight Darkreaver (Scholomance)"
+    }
+   ]
+  }
+ ]
+}

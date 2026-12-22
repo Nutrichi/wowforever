@@ -25,6 +25,18 @@ Son infobulle vous envoie vers l'Ambermill Leyline Focus. C'est un cristal bleu 
 
 ![L'hôtel de ville d'Ambermill avec Archmage Ataeric derrière un bureau et un cristal bleu à côté de lui, une capture d'écran de la bêta de World of Warcraft: Forever](../../../assets/posts/2026-10-09-wow-forever-ambermill-leyline-focus.jpg)
 
+Un run complet de la City of Dalaran, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 44 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Invoquer Lyn the Ignored
 
 Emportez le livre dans la [City of Dalaran](/fr/guides/dungeons/city-of-dalaran/). Traversez l'Underbelly et dépassez <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247126">Atrexis the Grave Knight</a>. Avant la rampe à droite qui mène à l'Arcane Anomaly, continuez tout droit et nettoyez la petite salle derrière.

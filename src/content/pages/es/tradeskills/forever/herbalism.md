@@ -1,6 +1,6 @@
 ---
 title: "Herbalism en WoW Forever: instructores, subir y hierbas nuevas"
-metaTitle: "WoW Forever Herbalism: instructores, de 1 a 300 y hierbas nuevas"
+metaTitle: "Guía de Herbalism en WoW Forever: 1-300, instructores, hierbas"
 description: "Herbalism en WoW Forever: cada instructor, la ruta de 1 a 300, el racial tauren más fuerte, equipo que sube tu habilidad, semillas, materiales Scarce, las hierbas nuevas y los objetos de campamento."
 short: "Herbalism"
 updated: 2026-12-18

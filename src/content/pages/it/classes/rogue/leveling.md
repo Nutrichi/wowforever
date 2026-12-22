@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Il Rogue non è mai stato la classe più facile da livellare, ma WoW Forever aiuta. I Poisons possono fare critici, i danni su un bersaglio sono più alti e ogni spec ha una sua identità. Scegli tra Assassination, Combat e due stili di Subtlety. Questa guida tratta le quattro build, la rotazione, i livelli chiave, le missioni dei veleni, le armi e le professioni.
 

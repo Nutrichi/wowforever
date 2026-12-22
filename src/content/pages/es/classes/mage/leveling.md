@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/mage/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 El Mage sube rápido y en solitario en WoW Forever, con comida y agua infinitas y mucho control. Frost es con diferencia la especialización más rápida, gracias al nuevo <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1312002"><img class="wf-wh__icon" src="/wh/spell_frost_frostblast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ice Lance</a> y a Fingers of Frost. Esta guía cubre las especializaciones, la rotación, los niveles clave y los pergaminos.
 

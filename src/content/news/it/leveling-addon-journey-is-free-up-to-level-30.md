@@ -36,6 +36,18 @@ Un pannello mostra il passo successivo e una freccia indica la strada. Journey r
 
 Journey funziona senza TomTom e gira insieme a Questie ed ElvUI. Le missioni difficili si possono saltare, e il percorso si adatta quando una missione non è più disponibile. I passi indicano la ricompensa della missione per la tua classe.
 
+Journey in 9 minuti, recensito da Nutri:
+
+<figure class="wf-embed" data-wf-video="rqPdJwVbzcI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Journey: Review of the Leveling Addon for WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 9 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Chi crea i percorsi
 
 I percorsi per Forever sono di Alenya, speedrunner di Classic che scrive guide da 1 a 60 da otto anni, con un team di speedrunner da record ed esperti delle classi.

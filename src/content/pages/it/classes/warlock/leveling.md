@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warlock/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Il Warlock è una delle classi più autosufficienti di WoW Forever. I tuoi danni continuano a colpire mentre ti muovi, il tuo demone tanka o combatte con te, e trasformi la tua stessa vita in mana. Scegli tra Affliction, Demonology e Destruction. Questa guida copre le build, la rotazione, i livelli chiave, le missioni di classe, le bacchette e le professioni.
 

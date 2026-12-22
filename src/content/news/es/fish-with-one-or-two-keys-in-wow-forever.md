@@ -27,6 +27,18 @@ Ahora pulsa tu tecla de pesca y, cuando el corcho se mueva, pulsa tu tecla de in
 
 Equipar la caña y poner el cebo lo sigues haciendo tú.
 
+Fishing del 1 al 75 en Zephras Isle:
+
+<figure class="wf-embed" data-wf-video="0Su2_6eVSpU">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 53 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Una tecla, con un addon
 
 Para pescar de verdad con una sola tecla necesitas un addon. [OneCast](https://www.curseforge.com/wow/addons/onecast) es uno de ellos. En su configuración:

@@ -163,6 +163,18 @@ Ein Wrath, der verfehlt oder widerstanden wird, gibt keine Aufladungen, und ein 
 
 **Wenn dein Mana knapp wird**, wirkst du nur noch Wrath: In Forever hält das deinen Schaden oben. Lass zuerst Moonfire weg, den teuersten Zauber auf ein Ziel. Ein High Order Skyborne nutzt <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259705"><img class="wf-wh__icon" src="/wh/ability_mage_incantersabsorbtion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Read Leyline</a>, und zwischen <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> und <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> hältst du Wrath am Laufen. Nutz <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=29166"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Innervate</a> bei etwa 10% Mana, oder gib es einem Heiler, der oft mehr davon hat. Nutz <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259799"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elune's Light</a> zusammen mit einem Zaubermacht-Trank.
 
+Nutri farmt Zul'Farrak als Balance Druid für 60 bis 70 Gold pro Stunde:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 29 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cooldowns und Nutzen
 
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2782"><img class="wf-wh__icon" src="/wh/spell_holy_removecurse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Remove Curse</a>** ab Level 24 und **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2893"><img class="wf-wh__icon" src="/wh/spell_nature_nullifypoison_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Abolish Poison</a>** ab Level 26 entfernen Flüche, Banes und Gifte von deiner Gruppe.

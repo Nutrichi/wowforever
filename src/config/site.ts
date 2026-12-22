@@ -93,6 +93,12 @@ export const social = {
   discord: 'https://discord.com/invite/YYGrKGNWr2',
 };
 
+/** De auteur van elke post en gids, zichtbaar en in de JSON-LD (Nutri, 22 december 2026). Altijd de alias. */
+export const author = {
+  name: 'Nutri',
+  url: 'https://www.youtube.com/@nutri_r1',
+};
+
 /**
  * De partnerlink van RestedXP. Een inkomstenvereiste: hij staat op elke
  * pagina, in de tweede balk en in de voettekst (§1).
@@ -107,6 +113,12 @@ export const restedxpUrl = 'https://shop.restedxp.com/ref/nutri/';
  * wordt hij genoemd met een link, dan is het deze.
  */
 export const zygorUrl = 'https://zygorguides.com/ref/Nutri/';
+
+/**
+ * Onze eigen levelapp in de App Store (Nutri, 22 december 2026), op de Tools-pagina en onderaan /guides/leveling/. Met de
+ * campagne `site`, zodat App Store Connect toont wat de site oplevert.
+ */
+export const levelingAppUrl = 'https://apps.apple.com/app/apple-store/id6836104265?pt=129291132&ct=site&mt=8';
 
 /**
  * De partnerlink van Journey (Nutri, 19 oktober 2026): de creatorcode nutri zit

@@ -35,6 +35,18 @@ A panel shows the next step and an arrow points the way. Journey detects the fac
 
 Journey works without TomTom and runs alongside Questie and ElvUI. Hard quests can be skipped, and the route adjusts when a quest is no longer available. Quest rewards for your class are named in the steps.
 
+Journey in 9 minutes, reviewed by Nutri:
+
+<figure class="wf-embed" data-wf-video="rqPdJwVbzcI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Journey: Review of the Leveling Addon for WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Who makes the routes
 
 The Forever routes are by Alenya, a Classic speedrunner who has written 1 to 60 guides for eight years, with a team of record-holding speedrunners and class experts.

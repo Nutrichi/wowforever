@@ -20,6 +20,18 @@ The [Zul'Farrak guide](/guides/dungeons/zul-farrak/) has the seven bosses on Bli
 
 The bosses are level 45 to 48 in the Forever data, and the loot there is item level 50. Four items of the old loot list are not in that data yet, among them Ripsaw of Chief Ukorz Sandscalp. The [eight quests](/guides/dungeons/zul-farrak/quests/) start in Gadgetzan, Steamwheedle Port, Dustwallow Marsh, Thousand Needles, Durotar and the Blasted Lands.
 
+A full run through Zul'Farrak as a Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 76 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Maraudon
 
 The [Maraudon guide](/guides/dungeons/maraudon/) covers the three ways in from the Valley of Spears, the Scepter of Celebras that takes you straight to Earth Song Falls, and all eight bosses up to Princess Theradras.

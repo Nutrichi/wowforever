@@ -1,6 +1,6 @@
 ---
 title: "Herbalism in WoW Forever: trainers, leveling and new herbs"
-metaTitle: "WoW Forever Herbalism: trainers, leveling 1 to 300 and new herbs"
+metaTitle: "WoW Forever Herbalism guide: leveling 1-300, trainers and new herbs"
 description: "Herbalism in WoW Forever: every trainer, the leveling route from 1 to 300, the stronger Tauren racial, gear that raises your skill, seeds, Scarce materials, the new herbs and the camp objects."
 short: "Herbalism"
 updated: 2026-12-18

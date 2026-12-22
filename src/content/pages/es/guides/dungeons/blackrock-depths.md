@@ -1,9 +1,9 @@
 ---
 title: "Blackrock Depths"
 metaTitle: "Blackrock Depths en WoW Forever: botín, jefes y drops"
-description: "El botín de Blackrock Depths en WoW Forever: los 29 objetos del diario de Classic que están en los datos de Forever, y los drops de los diecinueve combates que aún no están."
+description: "El botín de Blackrock Depths en WoW Forever: cada objeto de los datos de Forever de los diecinueve combates, y los drops de Classic que aún no están."
 short: "Blackrock Depths"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: es
 manual: true
 faq:

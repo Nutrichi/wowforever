@@ -16,6 +16,8 @@ manual: true
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/blackrock-spire/"
+video: "O7LIcTVI2wk"
+videoTitle: "Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever"
 ---
 Blackrock Spire is het bolwerk van de Dark Horde in Blackrock Mountain. Het is één grote instance met twee vleugels die als aparte dungeons tellen: Lower Blackrock Spire voor 5 spelers, en daarboven Upper Blackrock Spire, waarvoor je een sleutel nodig hebt.
 

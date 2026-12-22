@@ -19,6 +19,18 @@ Blizzard hizo más fáciles las primeras bandas de World of Warcraft: Forever el
 
 Muchos de los primeros jefes hacían demasiado daño o tenían demasiada salud, y pedían demasiada sanación, explica Blizzard. Un grupo al que le va bien en Upper Blackrock Spire, Stratholme, Scholomance o Shaper's Terrace debe avanzar de verdad en su primera visita a una banda grande. Los últimos jefes de cada banda siguen siendo una meta. Aggrend de Blizzard ya había dicho en X que las bandas eran «a bit harder than we expected».
 
+Los primeros jefes de las Barrow Deeps antes de los nerfs, vistos por un sanador:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 201 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Barrow Deeps
 
 | Quién | Cambio |

@@ -15,6 +15,8 @@ faq:
     a: "Son lo mejor de ambos mundos: una visita a una mazmorra con sus misiones da mucha más experiencia que la visita sola. Reúnelas antes de entrar."
   - q: "¿Y la experiencia de descanso?"
     a: "La experiencia de descanso duplica la experiencia de los enemigos, en el mundo abierto y en mazmorras. Ayuda en las dos formas de subir."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Las misiones son la columna vertebral de la subida en todas las versiones de WoW Classic, y las mazmorras son el mejor complemento cuando encajan. Lo que aporta una mazmorra depende de la expansión, de tu rol y de si tienes un grupo listo. Aquí va la versión corta por expansión.
 

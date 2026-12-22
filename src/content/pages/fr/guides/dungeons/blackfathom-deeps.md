@@ -3,7 +3,7 @@ title: "Blackfathom Deeps"
 metaTitle: "Blackfathom Deeps dans WoW Forever : butin, boss et objets"
 description: "Tout le butin de Blackfathom Deeps dans WoW Forever : les objets des sept boss de Ghamoo-ra à Aku'mai, le nouveau butin de Lorgus Jett, les objets bleus des monstres et les récompenses des quêtes."
 short: "Blackfathom Deeps"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Où se trouve l’entrée de Blackfathom Deeps ?"
     a: "Au nord-ouest d’Ashenvale, dans des ruines englouties des Night Elves sur la Zoram Strand, en /way 14.5 14.6. Nagez à travers le bassin du fond et suivez une grotte étroite pleine de nagas élites jusqu’au portail."
   - q: "Blackfathom Deeps a-t-il des quêtes pour les deux factions ?"
-    a: "Oui. La Horde a six quêtes et l’Alliance cinq. Blackfathom Villainy existe en une version pour chaque faction et commence dans le donjon."
+    a: "Oui. La Horde et l’Alliance en ont six chacune, plus une pour les deux. Blackfathom Villainy existe en une version pour chaque faction et commence dans le donjon."
   - q: "Le butin de Blackfathom Deeps a-t-il changé dans WoW Forever ?"
     a: "Oui. Presque chaque objet de boss est désormais bleu, et beaucoup d’objets de lanceurs de sorts échangent l’Intellect contre des dégâts et soins des sorts. Strike of the Hydra a reçu un effet bien plus fort."
 sources:

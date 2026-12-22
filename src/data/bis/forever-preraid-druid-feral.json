@@ -14,7 +14,7 @@
    "items": [
     {
      "name": "Feralheart Cap",
-     "source": "End of Tier 0.5 Questchain"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Outlaw's Collar",
@@ -56,7 +56,7 @@
     },
     {
      "name": "Dark Warder's Pauldrons",
-     "source": "Blackrock Depths: Warder Stilgiss"
+     "source": "Warder Stilgiss (Blackrock Depths)"
     }
    ]
   },
@@ -69,7 +69,7 @@
     },
     {
      "name": "Blackveil Cape",
-     "source": "Blackrock Depths: High Interrogator Gerstahn"
+     "source": "High Interrogator Gerstahn (Blackrock Depths)"
     },
     {
      "name": "Howler's Furs",
@@ -90,7 +90,7 @@
     },
     {
      "name": "Feralheart Tunic",
-     "source": "End of Tier 0.5 Questchain"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -184,11 +184,11 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -205,7 +205,7 @@
     },
     {
      "name": "Protector's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
+     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -252,7 +252,7 @@
    "items": [
     {
      "name": "The Unstoppable Force",
-     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Legionite Glaive",
@@ -288,7 +288,7 @@
    "items": [
     {
      "name": "Feralheart Cap",
-     "source": "End of Tier 0.5 Questchain"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Outlaw's Collar",
@@ -330,7 +330,7 @@
     },
     {
      "name": "Dark Warder's Pauldrons",
-     "source": "Blackrock Depths: Warder Stilgiss"
+     "source": "Warder Stilgiss (Blackrock Depths)"
     }
    ]
   },
@@ -343,7 +343,7 @@
     },
     {
      "name": "Blackveil Cape",
-     "source": "Blackrock Depths: High Interrogator Gerstahn"
+     "source": "High Interrogator Gerstahn (Blackrock Depths)"
     },
     {
      "name": "Howler's Furs",
@@ -364,7 +364,7 @@
     },
     {
      "name": "Feralheart Tunic",
-     "source": "End of Tier 0.5 Questchain"
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -458,11 +458,11 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
+     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -479,7 +479,7 @@
     },
     {
      "name": "Legionnaire's Band",
-     "source": "Illiyana Moonblaze (Ashenvale), Silverwing Sentinels (Honored), / Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
+     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Honored)"
     },
     {
      "name": "Magma Forged Band",
@@ -526,7 +526,7 @@
    "items": [
     {
      "name": "The Unstoppable Force",
-     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Legionite Glaive",

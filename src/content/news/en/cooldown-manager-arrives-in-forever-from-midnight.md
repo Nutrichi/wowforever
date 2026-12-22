@@ -18,6 +18,18 @@ The Cooldown Manager from retail can now be tested in the WoW Forever beta. It c
 
 Forever has the same addon restrictions as Midnight and runs on the same client as retail. That is why the manager could be carried over. It takes the key information from the buff bar and the action bar and puts it where the player wants it, according to the [development notes](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696) of 24 September.
 
+How Nutri sets up the interface and addons of WoW Forever:
+
+<figure class="wf-embed" data-wf-video="PYwPrHi3YXY">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Get Launch Ready: Setup, UI &amp; Addons for WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 13 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Switching it on
 
 The manager is off by default. Blizzard puts the switch in Options under Gameplay Enhancement; on the beta it shows up under Options, Advanced Options. Once it is on, Edit Mode moves the tracked spells around the screen, and /cdm opens the list of what is shown.

@@ -22,6 +22,8 @@ sources:
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 ---
 Les consommables se cumulent autrement dans WoW Forever que dans Classic. Les élixirs ne sont plus séparés en élixirs de bataille et de gardien : ils se cumulent tant que les caractéristiques diffèrent. Voici ce que vous pouvez combiner en raid sans rien gaspiller.
 

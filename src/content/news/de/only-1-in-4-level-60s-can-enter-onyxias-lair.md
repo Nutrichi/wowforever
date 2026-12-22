@@ -23,6 +23,18 @@ Beide Questreihen enden bei <a class="wf-wh wf-plain" href="https://www.wowhead.
 
 Von den Spielern, die jeden Schritt außer dem letzten erledigt haben, hat 46 % Drakkisath schon besiegt und die Quest einfach nie abgegeben. Gehörst du dazu, gib sie vor dem Raidabend ab.
 
+Der ganze Kampf mit 39 Spielern, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 14 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wo Spieler aussteigen
 
 Spieler der Allianz kommen weit und bleiben am Ende hängen. Der Anteil der Allianz-Charaktere auf Level 60, der jeden Schritt abgeschlossen hat:

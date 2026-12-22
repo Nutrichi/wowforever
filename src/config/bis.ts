@@ -260,6 +260,10 @@ export function roleKey(role: string): RoleKey {
   return 'ranged';
 }
 
+/** De healers die Taldramir kunnen dragen: elke healerspec, behalve de Paladin (kan geen staf dragen). */
+const taldramirSpecs = ['druid-restoration', 'priest-discipline', 'priest-holy', 'shaman-restoration'];
+export const showsTaldramir = (era: string, cls: string, spec: string) => era === 'forever' && taldramirSpecs.includes(`${cls}-${spec}`);
+
 export function roleGroup(role: string): RoleGroup {
   const key = roleKey(role);
   return key === 'melee' || key === 'ranged' ? 'dps' : key;

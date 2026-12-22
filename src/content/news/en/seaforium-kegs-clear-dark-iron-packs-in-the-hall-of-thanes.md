@@ -20,6 +20,18 @@ Face the High Seat from the Great Forge. Inside King Magni's hall, a cobwebbed p
 
 ![The passage on the left inside the High Seat, the way down to Old Ironforge, a screenshot from the beta of World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-hall-of-thanes-passage-to-old-ironforge.jpg)
 
+The way in, the quests and a full run of the Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 25 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What the route teaches
 
 - **Shoot the kegs.** Kegs of Seaforium Blasting Powder stand next to several Dark Iron packs. A ranged player shoots them and the pack takes the blast. Before the pack of four after the cave, shoot both kegs at the same time.

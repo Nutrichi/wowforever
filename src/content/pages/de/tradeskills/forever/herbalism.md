@@ -1,6 +1,6 @@
 ---
 title: "Herbalism in WoW Forever: Lehrer, Skillen und neue Kräuter"
-metaTitle: "WoW Forever Herbalism: Lehrer, Skillen von 1 bis 300, neue Kräuter"
+metaTitle: "WoW Forever Herbalism-Guide: Skillen 1-300, Lehrer, neue Kräuter"
 description: "Herbalism in WoW Forever: jeder Lehrer, die Route von 1 bis 300, das stärkere Tauren-Volksmerkmal, Ausrüstung, die deinen Skill erhöht, Samen, Scarce-Materialien, die neuen Kräuter und die Lagerobjekte."
 short: "Herbalism"
 updated: 2026-12-18

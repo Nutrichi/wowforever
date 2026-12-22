@@ -50,3 +50,15 @@ Spelers toonden de fakkel in Cat Form en Travel Form. Hij werkt voor Skyborne Dr
 </div>
 
 Waar de wachter ligt en wanneer hij verschijnt, staat in de [gids over de Night Watchman's Torch](/nl/guides/night-watchmans-torch/).
+
+Zo krijg je de Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 13 minuten.</span>
+    </span>
+  </button>
+</figure>

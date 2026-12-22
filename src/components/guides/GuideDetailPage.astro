@@ -21,7 +21,8 @@ import EraTabs from '../EraTabs.astro';
 import { getGuides, guideCounts, guideHrefs, guidePath, type Guide } from '../../lib/guides';
 import { guideT } from '../../i18n/guides';
 import { roleLabel } from '../../i18n/bis';
-import { breadcrumbJsonLd, publisherJsonLd } from '../../lib/structured-data';
+import Byline from '../Byline.astro';
+import { authorJsonLd, breadcrumbJsonLd, publisherJsonLd } from '../../lib/structured-data';
 import { isoDate, longDate } from '../../lib/date';
 import '../../styles/guides.css';
 
@@ -74,7 +75,7 @@ const jsonLd = {
       dateModified: isoDate(guide.updated),
       inLanguage: localeTags[guide.lang],
       mainEntityOfPage: canonical,
-      author: publisherJsonLd(Astro.site),
+      author: authorJsonLd(),
       publisher: publisherJsonLd(Astro.site),
     },
   ],
@@ -102,6 +103,8 @@ const jsonLd = {
       <div>
         <h1 class="wf-gdetail__title">{heading}</h1>
         <p class="wf-gdetail__meta">
+          <Byline locale={locale} />
+          <span aria-hidden="true"> · </span>
           <span>{era.name}</span>
           <span aria-hidden="true"> · </span>
           <span>{range}</span>

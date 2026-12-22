@@ -3,7 +3,7 @@ title: "Blackrock Depths"
 metaTitle: "Blackrock Depths guide for WoW Forever: keys, route and bosses"
 description: "How to run Blackrock Depths in WoW Forever: the way in through Blackrock Mountain, the keys, the Ring of Law, the Grim Guzzler, The Seven and every boss up to Emperor Dagran Thaurissan."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -103,6 +103,5 @@ Princess Moira Bronzebeard heals him. Kill her, or keep her busy and interrupt h
 
 ## What is not known yet
 
-- **The rewards** of the twenty-two quests in the Forever data.
-- **The loot**: 74 of the 103 Classic items are not in the Forever data yet.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them.

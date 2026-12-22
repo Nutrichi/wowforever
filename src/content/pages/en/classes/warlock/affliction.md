@@ -3,7 +3,7 @@ title: "Affliction Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Affliction Warlock: build, rotation and Life Tap"
 description: "The Affliction Warlock in WoW Forever: what changes, the drain tank build for level 60, the rotation, Life Tap and Drain Life, demons, stats, races and professions."
 short: "Affliction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: en
 faq:
   - q: "What is a drain tank?"
@@ -116,6 +116,15 @@ The Wrack PvP build goes deeper into Affliction for Wrack (31/7/13). [Open it in
 **Two enemies.** Put Bane of Agony and Corruption on the first, plus Siphon Life if you have it, and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> it. Send your demon at the second, put your DoTs on it and drain it. Fear the first again when it comes back. With a focus target and a modifier key you can cast on the feared enemy without switching targets.
 
 **Dungeons.** Curse, then Bane of Agony and Corruption, and Drain Life on the tank's target. Skip DoTs on enemies that die within about 12 seconds. From level 50, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> raises the magic damage your group deals. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> suits a group with mostly melee.
+
+### Raid rotation at level 60
+
+1. Before the pull, use <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> on your Imp for 15% more Shadow damage.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> as the pull starts, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> with Amplify Curse, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Let each run out before you cast it again.
+4. Channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> as your filler.
+5. When Nightfall gives you Shadow Trance, use it on Shadow Bolt: with Improved Shadow Bolt the target takes 20% more Shadow damage for 12 seconds.
+6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> below 40% mana.
 
 ## Health and mana
 

@@ -20,6 +20,8 @@ sources:
     url: "https://getjourney.gg/?code=nutri"
   - name: "Zygor"
     url: "https://zygorguides.com/ref/Nutri/"
+video: "rqPdJwVbzcI"
+videoTitle: "Journey: Review of the Leveling Addon for WoW Forever"
 ---
 Journey y Zygor te guían del 1 al 60 en World of Warcraft: Forever, con una flecha hacia el siguiente objetivo. Están hechos de otra manera. Journey es una ruta nueva escrita por speedrunners que compras una vez. Zygor es uno de los addons de guías más antiguos, con guías para mucho más que subir de nivel, con suscripción.
 

@@ -19,6 +19,18 @@ Bonne nouvelle pour ceux qui chevauchent la nuit avec une torche dans World of W
 
 Cette semaine, des joueurs ont remarqué que la torche ne marchait plus sur une monture. Sur les forums et sur Reddit, ils ont demandé pourquoi. Un développeur de Blizzard a répondu que ce n'était pas voulu : une correction de bug avait bloqué la torche par erreur. Un hotfix annule cela, et vous éclairez de nouveau votre chemin sur votre monture et en Druid en Cat Form ou Travel Form.
 
+Comment obtenir la Night Watchman's Torch :
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 13 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Comment obtenir la torche
 
 La torche vient de Duskwood. Cherchez un garde de la Night Watch tombé au combat : il donne une quête que vous rendez tout de suite, et la torche est votre récompense. En forme animale, les Druids la portent dans la gueule, un détail que les joueurs avaient demandé pendant la bêta.

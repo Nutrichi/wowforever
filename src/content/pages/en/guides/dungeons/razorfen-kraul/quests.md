@@ -1,9 +1,9 @@
 ---
 title: "Razorfen Kraul"
 metaTitle: "Razorfen Kraul quests in WoW Forever: start, steps and rewards"
-description: "All eight quests of Razorfen Kraul in WoW Forever: Blueleaf Tubers and the escort of Willix, the quests for each faction, the Warrior class quests and the rewards."
+description: "All nine quests of Razorfen Kraul in WoW Forever: Blueleaf Tubers and the escort of Willix, the quests for each faction, the Warrior class quests and the rewards."
 short: "Quests"
-updated: 2026-10-19
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Wowhead, the dungeon quests"

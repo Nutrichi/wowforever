@@ -27,6 +27,18 @@ Lo que valen los materiales cambia según el reino, así que la Auction House de
 
 El farmeo más fácil de los cinco. Las arañas mueren rápido, y su veneno es la única molestia. Spider Palp se vende a un vendedor por más de 3 silver; el resto va a la Auction House. También sueltan objetos verdes BoE, Moss Agate, Shadowgem, pergaminos de Mage y algunos patrones.
 
+Nutri farmea Zul'Farrak como Balance Druid por 60 a 70 de oro por hora:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 29 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gnolls en los Wetlands
 
 | | |

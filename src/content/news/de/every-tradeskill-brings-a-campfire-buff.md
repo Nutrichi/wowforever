@@ -23,6 +23,18 @@ Eine Quest früh im Spiel, The Great Outdoors, schaltet die Perks frei. Danach e
 
 Das ist der ganze soziale Kniff des Systems: ein Lager, das ein Fremder stehen lässt, wirkt auch für dich.
 
+Dein erstes Lager in 5 Schritten:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 9 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was jeder Tradeskill gibt
 
 | Tradeskill | Der Buff | Tier 1 | Tier 2 | Tier 3 |

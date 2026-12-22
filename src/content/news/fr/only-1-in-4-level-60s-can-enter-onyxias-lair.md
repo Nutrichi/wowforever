@@ -23,6 +23,18 @@ Les deux chaînes finissent chez <a class="wf-wh wf-plain" href="https://www.wow
 
 Parmi les joueurs qui ont fait toutes les étapes sauf la dernière, 46 % ont déjà tué Drakkisath et n'ont simplement jamais rendu la quête. Si c'est votre cas, rendez-la avant la soirée de raid.
 
+Tout le combat à 39 joueurs, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 14 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Où les joueurs s'arrêtent
 
 Les joueurs de l'Alliance vont loin et calent à la fin. La part des personnages de niveau 60 de l'Alliance qui ont terminé chaque étape :

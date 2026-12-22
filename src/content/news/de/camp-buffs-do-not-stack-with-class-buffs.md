@@ -23,6 +23,18 @@ Jedes Lagerobjekt braucht ein Lagerfeuer in der Nähe, und alle teilen sich eine
 
 Eine Quest früh im Spiel stellt das System vor. Ab Skill 20 kommen die ersten Lagerobjekte aus Quests in den Startgebieten oder vom Lehrer. Objekte, die Skill 140 oder mehr verlangen, droppen in Dungeons und Raids.
 
+Dein erstes Lager in 5 Schritten:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 9 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was jeder Beruf gibt
 
 | Beruf | Objekt | Buff | Nicht mit |

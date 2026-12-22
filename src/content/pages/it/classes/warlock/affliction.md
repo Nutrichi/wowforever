@@ -3,7 +3,7 @@ title: "Guida all'Affliction Warlock in WoW Forever"
 metaTitle: "WoW Forever: Affliction Warlock, build, rotazione e Life Tap"
 description: "L'Affliction Warlock in WoW Forever: cosa cambia, la build drain tank per il livello 60, la rotazione, Life Tap e Drain Life, i demoni, le statistiche, le razze e le professioni."
 short: "Affliction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: it
 manual: true
 faq:
@@ -117,6 +117,15 @@ La build PvP Wrack va più a fondo in Affliction per Wrack (31/7/13). [Aprila ne
 **Due nemici.** Metti Bane of Agony e Corruption sul primo, più Siphon Life se ce l'hai, e lanciagli <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a>. Manda il demone sul secondo, mettigli i tuoi DoT e drenalo. Spaventa di nuovo il primo quando torna. Con un bersaglio focus e un tasto modificatore lanci sul nemico spaventato senza cambiare bersaglio.
 
 **Dungeon.** Maledizione, poi Bane of Agony e Corruption, e Drain Life sul bersaglio del tank. Salta i DoT sui nemici che muoiono entro una dozzina di secondi. Dal livello 50, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> aumenta i danni magici del tuo gruppo. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> si adatta a un gruppo con soprattutto corpo a corpo.
+
+### Rotazione da incursione al livello 60
+
+1. Prima del pull usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> sul tuo Imp per il 15% di danni da Ombra in più.
+2. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> proprio all’inizio del pull, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+3. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> con Amplify Curse, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Lascia finire ciascuno prima di rilanciarlo.
+4. Canalizza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> come riempitivo.
+5. Quando Nightfall ti dà Shadow Trance, usalo su Shadow Bolt: con Improved Shadow Bolt il bersaglio subisce il 20% di danni da Ombra in più per 12 secondi.
+6. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sotto il 40% di mana.
 
 ## Vita e mana
 

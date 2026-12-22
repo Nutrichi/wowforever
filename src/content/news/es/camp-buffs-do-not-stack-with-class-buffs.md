@@ -23,6 +23,18 @@ Cada objeto de campamento necesita una hoguera cerca, y todos comparten un tiemp
 
 Una misión al principio del juego presenta el sistema. Desde la habilidad 20, los primeros objetos de campamento salen de misiones en las zonas de inicio o de un instructor. Los objetos que piden 140 o más caen en mazmorras y bandas.
 
+Tu primer campamento en 5 pasos:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 9 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Lo que da cada profesión
 
 | Profesión | Objeto | Buff | No se acumula con |

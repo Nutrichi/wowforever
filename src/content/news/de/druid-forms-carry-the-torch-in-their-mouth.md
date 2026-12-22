@@ -50,3 +50,15 @@ Spieler zeigten die Fackel in Cat Form und Travel Form. Sie funktioniert für Sk
 </div>
 
 Wo die Wache liegt und wann sie erscheint, steht im [Guide zur Night Watchman's Torch](/de/guides/night-watchmans-torch/).
+
+So bekommst du die Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 13 Minuten.</span>
+    </span>
+  </button>
+</figure>

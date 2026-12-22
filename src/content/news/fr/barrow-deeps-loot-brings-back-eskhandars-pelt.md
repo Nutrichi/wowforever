@@ -28,6 +28,18 @@ Le premier butin des Barrow Deeps dans World of Warcraft: Forever est connu. Chi
 
 Rien n'est encore connu pour Ravus and Darlissa, Del'lynar Songwood et Sonya Darkhallow.
 
+Les premiers boss des Barrow Deeps avant les nerfs, vus par un soigneur :
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 201 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## À regarder de près
 
 - **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>.** Des bottes en plaques avec jusqu'à 66 de soins au niveau 75 : un butin très rare, comme certains objets de Hyjal Summit.

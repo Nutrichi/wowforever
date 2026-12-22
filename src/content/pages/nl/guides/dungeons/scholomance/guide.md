@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Gids voor Scholomance in WoW Forever: route, sleutels en bazen"
 description: "Zo speel je Scholomance in WoW Forever: de Skeleton Key, de Viewing Room Key, de zes kamers van de Barov Family Vault en elke baas tot Darkmaster Gandling."
 short: "Gids"
-updated: 2026-11-28
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -74,6 +74,6 @@ Hij verschijnt als de zes dood zijn, en valt meteen aan. Hij teleporteert speler
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de tien quests in de data van Forever.
-- **De loot**: 52 van de 71 items uit Classic staan nog niet in de data van Forever.
+- **De beloningen** van <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a> en <a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden.

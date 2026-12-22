@@ -1,9 +1,9 @@
 ---
 title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire dans WoW Forever : butin, boss et drops"
-description: "Le butin de Lower Blackrock Spire dans WoW Forever : les drops de Classic des neuf boss, d’Highlord Omokk à Overlord Wyrmthalak, et les deux objets des données de Forever."
+description: "Le butin de Lower Blackrock Spire dans WoW Forever : les drops de Classic des neuf boss, d’Highlord Omokk à Overlord Wyrmthalak, et ceux qui sont dans les données de Forever."
 short: "Lower Blackrock Spire"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:

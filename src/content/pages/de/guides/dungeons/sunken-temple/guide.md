@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
-metaTitle: "Guide zum Sunken Temple für WoW Forever: Route, Trolle und Bosse"
-description: "So spielst du den Sunken Temple in WoW Forever: der Weg durch die Swamp of Sorrows, Atal'alarion und die Schreine, die sechs Trollwächter, die Drachen, Eranikus und der Avatar of Hakkar."
+metaTitle: "Sunken-Temple-Guide für WoW Forever: Karte, Beute pro Boss, Quests"
+description: "Der Sunken Temple in WoW Forever: eine Karte mit den Bossen, ein Video, die Beute pro Boss, alle Quests Schritt für Schritt und die Route zu Eranikus."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -72,6 +72,5 @@ In Classic hatte hier jede Klasse eine Quest, etwa Destroy Morphaz für Mages, B
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der neun Quests in den Daten von Forever.
-- **Die Beute**: 18 der 25 Gegenstände aus Classic stehen noch nicht in den Daten von Forever.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
 - **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden.

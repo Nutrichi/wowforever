@@ -23,6 +23,18 @@ Rockslicer es nivel de objeto 23, pide nivel 18 y se liga al recogerla. Hace de 
 
 Las 30 cargas no salen en la descripción que ven los demás jugadores.
 
+Una run completa de las Deadmines, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 54 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Por qué lo importante es el Iron
 
 Un minero necesita 125 de habilidad para tocar un Iron Deposit. Esta hacha se salta ese requisito por completo. Quien haya elegido Engineering y Blacksmithing, dos tradeskills que devoran mineral y no recogen ninguno, puede farmear unas cuantas copias y sacar su propio Iron pronto, en vez de comprarlo en la casa de subastas o esperar a alguien de la hermandad.

@@ -1,0 +1,150 @@
+---
+/*
+ * De vaste linkerkolom van alles onder /guides/ (Nutri, 22 december 2026: "always put the
+ * navigation on the left bar"): het menu met de zes onderwerpen, de video en de inhoudsopgave.
+ *
+ * - Op een overzicht (dungeons, raids...) klapt het eigen onderwerp open met zijn groepen, zoals
+ *   de levelbanden; de kolom blijft staan bij het scrollen en licht de groep op die je leest.
+ * - Op een gids staan onder de eigen groep ook de andere gidsen van die groep; de inhoudsopgave
+ *   blijft staan bij het scrollen.
+ * - Op een telefoon is het menu een knop bovenaan; op de hub is het daar weg, want daar zijn de
+ *   kaarten zelf het menu.
+ */
+import type { Locale } from '../../i18n/ui';
+import { topicModel, topicOf, topicPageKey } from '../../lib/guide-topics';
+import GuideAside from '../GuideAside.astro';
+import GuidesHubSide from './GuidesHubSide.astro';
+
+interface Props {
+  locale: Locale;
+  pageKey: string;
+  video: { id: string; title: string } | null;
+  toc?: { slug: string; text: string }[];
+  /** Extra secties van een overzicht, onder de groepen. */
+  extra?: { slug: string; text: string }[];
+}
+
+const { locale, pageKey, video, toc = [], extra = [] } = Astro.props;
+const { t, topics } = await topicModel(locale);
+const isHub = pageKey === 'guides';
+const overview = topics.find((topic) => topicPageKey(topic.key) === pageKey);
+const hit = isHub || overview ? undefined : topicOf(pageKey);
+const activeKey = overview?.key ?? hit?.topic;
+const active = topics.find((topic) => topic.key === activeKey);
+/** De kaart van deze gids; een deelpagina (een pet, een tab van een dungeon) hoort bij de langste sleutel die past. */
+const own = pageKey === 'forever' ? '/forever' : pageKey.replace(/^guides\//, '');
+const current = active?.groups.flatMap((group) => group.cards)
+  .filter((card) => own === card.key || own.startsWith(`${card.key}/`))
+  .sort((a, b) => b.key.length - a.key.length)[0];
+const kind = isHub ? 'is-hub' : overview ? 'is-overview' : 'is-guide';
+---
+
+<div class:list={['wf-gshell', kind]}>
+  <div class="wf-gshell__side">
+    <nav class="wf-gmenu" aria-label={t.menu} data-pagefind-ignore data-wf-toc={overview ? '' : undefined}>
+      <details data-guidemenu>
+        <summary>{active?.title ?? t.menu}</summary>
+        <ul class="wf-gmenu__topics">
+          {topics.map((topic) => (
+            <li>
+              <a class="wf-gmenu__topic" href={topic.href} aria-current={overview?.key === topic.key ? 'page' : undefined} data-open={topic.key === activeKey ? '' : undefined}>{topic.title}</a>
+              {topic.key === activeKey && (
+                <ul class="wf-gmenu__groups">
+                  {topic.groups.map((group) => (
+                    <li>
+                      <a class="wf-gmenu__group" href={overview ? `#${group.key}` : `${topic.href}#${group.key}`} data-toc-link={overview ? group.key : undefined}>{group.title}</a>
+                      {hit?.group === group.key && group.cards.length > 1 && (
+                        <ul class="wf-gmenu__guides">
+                          {group.cards.map((card) => (
+                            <li><a href={card.href} aria-current={card.key === current?.key ? 'page' : undefined}>{card.name}</a></li>
+                          ))}
+                        </ul>
+                      )}
+                    </li>
+                  ))}
+                  {overview && extra.map((item) => (
+                    <li><a class="wf-gmenu__group" href={`#${item.slug}`} data-toc-link={item.slug}>{item.text}</a></li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </details>
+    </nav>
+    {(video || toc.length > 0) && <GuideAside locale={locale} video={video} toc={toc} />}
+    {isHub && <div class="wf-gshell__lines"><GuidesHubSide locale={locale} /></div>}
+  </div>
+  <div class="wf-gshell__main"><slot /></div>
+</div>
+
+<style>
+  .wf-gshell { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 0 32px; margin-top: 20px; }
+  .wf-gshell__side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .wf-gshell__main { min-width: 0; }
+  /* De eerste sectie begint op de hoogte van het menu. */
+  .wf-gshell__main > :global(:first-child) { margin-top: 0; }
+
+  .is-overview .wf-gshell__side { position: sticky; top: 132px; align-self: start; }
+  .wf-gshell :global(.wf-gaside) { position: static; }
+  .is-guide :global(.wf-gaside) { flex: 1; }
+  .is-guide :global(.wf-gaside .wf-toc) { position: sticky; top: 132px; }
+
+  .wf-gmenu summary { display: none; }
+  .wf-gmenu ul { margin: 0; padding: 0; list-style: none; }
+  .wf-gmenu a { display: flex; align-items: center; border-radius: var(--wf-r-field); text-decoration: none; line-height: 1.3; }
+  .wf-gmenu a:hover { background: var(--wf-raised); color: var(--wf-accent); }
+  .wf-gmenu__topic { min-height: 38px; padding: 0 12px; font-size: 16px; font-weight: 600; color: var(--wf-ink); }
+  .wf-gmenu__topic[data-open] { color: var(--wf-accent-bright); }
+  .wf-gmenu__topic[aria-current] { background: var(--wf-accent-wash); }
+  .wf-gmenu .wf-gmenu__groups { margin: 2px 0 8px 12px; padding-left: 8px; border-left: 1px solid var(--wf-border); }
+  .wf-gmenu__group { min-height: 32px; padding: 3px 10px; box-sizing: border-box; font-size: 15px; color: var(--wf-body); }
+  .wf-gmenu__group.is-active { background: var(--wf-slot-b); color: var(--wf-accent); }
+  .wf-gmenu .wf-gmenu__guides { margin: 0 0 6px 10px; }
+  .wf-gmenu__guides a { min-height: 28px; padding: 3px 10px; box-sizing: border-box; font-size: 14.5px; color: var(--wf-muted); }
+  .wf-gmenu__guides a[aria-current] { background: var(--wf-accent-wash); color: var(--wf-accent-bright); font-weight: 600; }
+
+  /* Op een breed scherm staat het menu altijd open; de details-knop is er alleen op een telefoon. */
+  @media (min-width: 961px) {
+    .wf-gmenu details::details-content { content-visibility: visible; display: block; block-size: auto; }
+  }
+
+  @media (max-width: 960px) {
+    .wf-gshell { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .wf-gshell .wf-gshell__side { display: contents; }
+    .wf-gmenu { order: 1; }
+    .is-hub .wf-gmenu { display: none; }
+    .wf-gshell :global(.wf-gaside) { grid-row: auto; }
+    .is-guide :global(.wf-gaside) { order: 2; }
+    .wf-gshell__main { order: 3; }
+    .is-overview :global(.wf-gaside), .wf-gshell__lines { order: 4; }
+    .is-guide :global(.wf-gaside .wf-toc) { position: static; }
+    .wf-gmenu details { border: 1px solid var(--wf-accent-deep); border-radius: var(--wf-r-field); }
+    .wf-gmenu summary {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 46px; padding: 0 14px;
+      font-size: 17px; font-weight: 600; color: var(--wf-accent-bright);
+      cursor: pointer; list-style: none;
+    }
+    .wf-gmenu summary::-webkit-details-marker { display: none; }
+    .wf-gmenu summary::after { content: ''; width: 8px; height: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); }
+    .wf-gmenu__topics { padding: 4px; border-top: 1px solid var(--wf-border); }
+    .wf-gmenu__topic { min-height: 44px; }
+    .wf-gmenu__group, .wf-gmenu__guides a { min-height: 40px; }
+  }
+</style>
+
+<script>
+  // Zonder ::details-content (oudere browsers) staat het menu op een breed scherm open via het attribuut.
+  const menu = document.querySelector<HTMLDetailsElement>('[data-guidemenu]');
+  if (menu) {
+    const wide = matchMedia('(min-width: 961px)');
+    const sync = () => { menu.open = wide.matches; };
+    sync();
+    wide.addEventListener('change', sync);
+    // Op een telefoon gaat het menu dicht na een sprong op dezelfde pagina.
+    menu.addEventListener('click', (event) => {
+      if (!wide.matches && (event.target as Element).closest('a[href^="#"]')) menu.open = false;
+    });
+  }
+</script>

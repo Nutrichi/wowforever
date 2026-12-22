@@ -1,7 +1,7 @@
 ---
 title: "Gnomeregan"
-metaTitle: "Guide de Gnomeregan pour WoW Forever : parcours, trash et boss"
-description: "Comment faire Gnomeregan dans WoW Forever : la porte avant et la porte arrière au Train Depot, l’accès de la Horde, le parcours sur quatre niveaux et les cinq boss."
+metaTitle: "Guide de Gnomeregan, WoW Forever : carte, butin par boss, quêtes"
+description: "Gnomeregan dans WoW Forever : une carte avec chaque boss, le butin par boss, toutes les quêtes pas à pas et le parcours du Train Depot à Mekgineer Thermaplugg."
 short: "Guide"
 updated: 2026-11-07
 lang: fr

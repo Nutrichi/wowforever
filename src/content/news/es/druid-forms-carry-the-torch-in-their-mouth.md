@@ -50,3 +50,15 @@ Los jugadores mostraron la antorcha en Cat Form y en Travel Form. Funciona para 
 </div>
 
 Dónde está el guardia y cuándo aparece, está en la [guía de la Night Watchman's Torch](/es/guides/night-watchmans-torch/).
+
+Cómo conseguir la Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 13 minutos.</span>
+    </span>
+  </button>
+</figure>

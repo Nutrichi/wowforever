@@ -22,6 +22,18 @@ Every camp object needs a campfire nearby, and all of them share a cooldown of 1
 
 A quest early in the game introduces the system. From skill 20, the first camp objects come from quests in the starting zones or from a trainer. Objects that need skill 140 or more drop in dungeons and raids.
 
+Your first camp in 5 steps:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What each profession gives
 
 | Profession | Object | Buff | Does not stack with |

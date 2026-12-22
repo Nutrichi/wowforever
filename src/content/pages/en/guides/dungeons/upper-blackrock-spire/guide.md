@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Upper Blackrock Spire guide for WoW Forever: Seal, route and bosses"
 description: "How to run Upper Blackrock Spire in WoW Forever: the way up Blackrock Mountain, the Seal of Ascension, Emberseer, the Rookery, Rend Blackhand and Gyth, The Beast and General Drakkisath."
 short: "Guide"
-updated: 2026-12-11
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -59,9 +59,20 @@ Clear the room first; Blackhand Assassins may hide there. Flamebreak hits everyo
 
 The hardest fight of the dungeon. Each tank takes one Chromatic Elite Guard; kill the guards first, then Drakkisath. Turn him away from the group because of his breath and Cleave. Conflagration takes the tank out for a moment, so the second tank taunts. In Classic, many groups had a Hunter or Mage lead him around The Furnace while the guards died. Since the hotfix of 10 December the guards come back when the fight resets, so killing them, resetting Drakkisath and fighting him alone no longer works. Rend Blackhand, Pyroguard Emberseer and Lord Valthalak count as elite since the same hotfix.
 
+Lord Valthalak, the last boss of the Tier 0.5 quest chain, in 3 minutes:
+
+<figure class="wf-embed" data-wf-video="O7LIcTVI2wk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What is not known yet
 
-- **The rewards** of the twelve quests in the Forever data.
-- **The loot**: 37 of the 40 Classic items are not in the Forever data yet.
-- **The group size**: 10 players, as in Classic.
-- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. In Classic, Lord Valthalak was summoned in The Furnace for the Tier 0.5 quests; whether those quests exist in Forever is not known.
+- **The rewards** of <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
+- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> is summoned in the room of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> for [Dungeon Set 2](/guides/dungeon-set-2/).

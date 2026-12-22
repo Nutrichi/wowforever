@@ -1,9 +1,9 @@
 ---
 title: "Blackrock Depths"
 metaTitle: "Blackrock Depths in WoW Forever: loot, bazen en drops"
-description: "De loot van Blackrock Depths in WoW Forever: de 29 items uit het journal van Classic die in de data van Forever staan, en de drops van alle negentien gevechten die er nog niet in staan."
+description: "De loot van Blackrock Depths in WoW Forever: elk item in de data van Forever voor alle negentien gevechten, en de drops uit Classic die er nog niet in staan."
 short: "Blackrock Depths"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:

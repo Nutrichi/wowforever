@@ -16,6 +16,8 @@ sources:
     url: "https://www.wowhead.com/classic/guide/timbermaw-hold-reputation-wow-classic"
   - name: "Icy Veins"
     url: "https://www.icy-veins.com/wow-classic/timbermaw-hold-reputation-farming-guide"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 Timbermaw Hold è la fazione dei furbolg Timbermaw, una tribù che non è stata corrotta come gli altri furbolg di Kalimdor. Il loro tunnel collega Felwood a Winterspring e Moonglade. Ogni personaggio parte da Hostile, quindi i furbolg dentro e intorno al tunnel attaccano a vista. La reputazione è aperta sia all'Alleanza sia all'Orda.
 

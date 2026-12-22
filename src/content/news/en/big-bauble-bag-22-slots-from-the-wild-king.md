@@ -24,3 +24,15 @@ The quest <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Mu
 Did you finish the quest before the fix? Then your bag is waiting at Rix Xizzix, the Lost and Found vendor in Booty Bay.
 
 The Wild King is the hardest boss of the raid and already lost part of his strength in a [round of nerfs](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/), and Blizzard is planning more. The fight, the loot and the route through the raid are in our [Hyjal Summit guide](/guides/raids/hyjal-summit/).
+
+The kill of The Wild King and the drop of the moose, from the raid of Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>

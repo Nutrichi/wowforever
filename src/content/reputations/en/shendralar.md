@@ -2,7 +2,7 @@
 title: "Shen'dralar reputation guide"
 description: "Shen'dralar in WoW Forever, based on Classic Era: reputation from class books, Quel'Serrar, librams and the Enchanted Thorium volumes in Dire Maul, and what the faction offers."
 lang: en
-updated: 2026-09-15
+updated: 2026-12-22
 faction: "Shen'dralar"
 zone: "Dire Maul, Feralas"
 side: both
@@ -69,7 +69,7 @@ First do Elven Legends: Scholar Runethorn in Feathermoon Stronghold gives it to 
 |---|---|---|---|
 | Libram of Focus | Pristine Black Diamond, 4 Large Brilliant Shard, 2 Skin of Shadow | Arcanum of Focus | +8 spell damage and healing |
 | Libram of Protection | Pristine Black Diamond, 2 Large Brilliant Shard, Frayed Abomination Stitching | Arcanum of Protection | 1% dodge |
-| Libram of Rapidity | Pristine Black Diamond, 2 Large Brilliant Shard, 2 Blood of Heroes | Arcanum of Rapidity | 1% melee and ranged haste |
+| Libram of Rapidity | Pristine Black Diamond, 2 Large Brilliant Shard, 2 Blood of Heroes | Arcanum of Rapidity | 1% haste for melee, ranged and spells |
 
 ### Enchanted Thorium Platemail
 

@@ -854,3 +854,8 @@
 .wf-build a.wf-build__link,
 .wf-build a.wf-build__link:hover,
 .wf-build a.wf-build__link * { text-decoration: none; border-bottom: 0; background-image: none; }
+
+/* Naast het menu links (GuideShell, 22 december 2026) blijven het drie tooltips per rij. */
+@media (min-width: 1200px) {
+  .wf-gshell__main .wf-dng__body .wf-items { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}

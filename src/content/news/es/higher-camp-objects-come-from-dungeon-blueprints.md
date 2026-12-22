@@ -21,6 +21,18 @@ Cada profesión fabrica tres objetos para un campamento. El nivel 1 se aprende c
 
 Un nivel superior da el mismo buff que el nivel 1 y añade un taller o un servicio: un <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1263041"><img class="wf-wh__icon" src="/wh/inv_blacksmith_anvil.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Anvil</a> para Blacksmithing, un <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1263034"><img class="wf-wh__icon" src="/wh/inv_robotpet.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Repair Bot</a> que también repara, un <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1262980"><img class="wf-wh__icon" src="/wh/inv_misc_herb_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greenhouse</a> que hace crecer hierbas a partir de semillas.
 
+Tu primer campamento en 5 pasos:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 9 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Dónde caen los blueprints
 
 | Blueprint | Dónde |

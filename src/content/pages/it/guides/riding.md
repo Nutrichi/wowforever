@@ -20,6 +20,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/unlocking-riding-skill-mounts"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/riding/"
+video: "CcxhDB-j9Ow"
+videoTitle: "World First Gray Druid Moose Mount? Rarest mount in WoW Forever"
 ---
 In WoW Forever cavalchi dal livello 40. Ogni razza ha il suo istruttore di equitazione e il suo mercante di cavalcature vicino alla capitale, e la prima cavalcatura è gratis. Questa guida mostra quanto costa cavalcare, come funziona la cavalcatura gratis e dove si trova ogni istruttore.
 

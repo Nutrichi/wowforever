@@ -26,6 +26,18 @@ What the materials sell for differs per realm, so the Auction House decides whic
 
 The easiest farm of the five. The spiders die fast, and their poison is the only nuisance. Spider Palp sells to a vendor for more than 3 silver; the rest goes to the Auction House. They also drop green BoE items, Moss Agate, Shadowgem, Mage scrolls and a few patterns.
 
+Nutri farms Zul'Farrak as a Balance Druid for 60 to 70 gold an hour:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 29 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gnolls in the Wetlands
 
 | | |

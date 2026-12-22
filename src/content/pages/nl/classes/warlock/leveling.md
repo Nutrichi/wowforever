@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/warlock/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 De Warlock is een van de meest zelfstandige classes in WoW Forever. Je schade blijft tikken terwijl je beweegt, je demon tankt of vecht mee, en je zet je eigen health om in mana. Je kiest tussen Affliction, Demonology en Destruction. Deze gids behandelt de builds, de rotatie, de belangrijke levels, de classquests, wands en beroepen.
 

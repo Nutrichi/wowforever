@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
-metaTitle: "De gids van de Sunken Temple voor WoW Forever: route, trollen en bazen"
-description: "Zo speel je de Sunken Temple in WoW Forever: de weg erin door de Swamp of Sorrows, Atal'alarion en de heiligdommen, de zes trollenwachters, de draken, Eranikus en de Avatar of Hakkar."
+metaTitle: "Sunken Temple-gids voor WoW Forever: kaart, buit per baas, quests"
+description: "De Sunken Temple in WoW Forever: een kaart met de bazen, een video, de buit per baas, alle quests stap voor stap en de route langs de trollenwachters naar Eranikus."
 short: "Gids"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -72,6 +72,5 @@ In Classic had elke class hier een quest, bijvoorbeeld Destroy Morphaz voor Mage
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de negen quests in de data van Forever.
-- **De loot**: 18 van de 25 items uit Classic staan nog niet in de data van Forever.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden.

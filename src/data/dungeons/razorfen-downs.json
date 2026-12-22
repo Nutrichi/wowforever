@@ -86,6 +86,202 @@
   10573
  ],
  "quests": [],
+ "questList": [
+  {
+   "id": 6626,
+   "name": "A Host of Evil",
+   "minLevel": 28,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "Myriam Moonsinger",
+     "kind": "npc",
+     "zone": "The Barrens",
+     "at": {
+      "x": 49,
+      "y": 94.8
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 3523,
+   "name": "Scourge of the Downs",
+   "minLevel": 32,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "Belnistrasz",
+     "kind": "npc",
+     "zone": "Razorfen Downs",
+     "place": "Murder Pens"
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 3525,
+   "name": "Extinguishing the Idol",
+   "minLevel": 32,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "Belnistrasz",
+     "kind": "npc",
+     "zone": "Razorfen Downs",
+     "place": "Murder Pens"
+    }
+   ],
+   "chain": [
+    {
+     "name": "Scourge of the Downs",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 3636,
+   "name": "Bring the Light",
+   "minLevel": 39,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Archbishop Benedictus",
+     "kind": "npc",
+     "zone": "Stormwind",
+     "place": "Cathedral of Light",
+     "at": {
+      "x": 39,
+      "y": 27
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 3341,
+   "name": "Bring the End",
+   "minLevel": 37,
+   "faction": "horde",
+   "classes": null,
+   "from": [
+    {
+     "name": "Andrew Brownell",
+     "kind": "npc",
+     "zone": "Undercity",
+     "place": "Magic Quarter",
+     "at": {
+      "x": 74,
+      "y": 33
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 6521,
+   "name": "An Unholy Alliance",
+   "minLevel": 28,
+   "faction": "horde",
+   "classes": null,
+   "from": [
+    {
+     "name": "Varimathras",
+     "kind": "npc",
+     "zone": "Undercity",
+     "place": "Royal Quarter",
+     "at": {
+      "x": 56,
+      "y": 92
+     }
+    }
+   ],
+   "chain": [
+    {
+     "name": "An Unholy Alliance",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 96773,
+   "name": "The Coldbringer's Eye",
+   "minLevel": 34,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Archmage Lan'dalock",
+     "kind": "npc",
+     "zone": "Alterac Mountains",
+     "place": "Dalaran",
+     "at": {
+      "x": 15.4,
+      "y": 73.8
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 97196,
+   "name": "The Coldbringer's Eye",
+   "minLevel": 34,
+   "faction": "horde",
+   "classes": null,
+   "from": [
+    {
+     "name": "Sutara Plainstalker",
+     "kind": "npc",
+     "zone": "Mulgore",
+     "at": {
+      "x": 34.4,
+      "y": 22.8
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 93604,
+   "name": "Agamaggan's Blood",
+   "minLevel": 35,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "Kog'thug the Brave",
+     "kind": "npc",
+     "zone": "Desolace",
+     "place": "Bristleback Retreat"
+    }
+   ],
+   "chain": [
+    {
+     "name": "Word of the Woods",
+     "id": null,
+     "optional": false
+    },
+    {
+     "name": "Rot and Regret",
+     "id": null,
+     "optional": false
+    },
+    {
+     "name": "Passing the Blame",
+     "id": null,
+     "optional": false
+    }
+   ]
+  }
+ ],
  "cards": {
   "10567": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_weapon_bow_01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=10567\">Quillshooter</a><span class=\"wf-item__line wf-item__meta\">Item Level 38</span><span class=\"wf-item__line\">Binds when equipped</span><span class=\"wf-item__row\"><span>Ranged</span><span>Bow</span></span><span class=\"wf-item__row\"><span>39 - 74 Damage</span><span>Speed 2.80</span></span><span class=\"wf-item__line\">(20.18 damage per second)</span><span class=\"wf-item__line\">Durability 75 / 75</span><span class=\"wf-item__line\">Requires Level 33</span><span class=\"wf-item__line wf-item__use\">Chance on hit: Strike your ranged target with a Quill Shot for 27 to 39 Nature damage.</span></div></div>",
   "10570": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_axe_04.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=10570\">Manslayer</a><span class=\"wf-item__line wf-item__meta\">Item Level 39</span><span class=\"wf-item__line\">Binds when equipped</span><span class=\"wf-item__row\"><span>Two-Hand</span><span>Axe</span></span><span class=\"wf-item__row\"><span>88 - 133 Damage</span><span>Speed 3.20</span></span><span class=\"wf-item__line\">(34.53 damage per second)</span><span class=\"wf-item__line\">+8 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 34</span><span class=\"wf-item__line wf-item__use\">Equip: +30 Attack Power.</span><span class=\"wf-item__line wf-item__use\">Equip: +27 Attack Power against Humanoids.</span></div></div>",

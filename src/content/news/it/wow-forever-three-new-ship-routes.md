@@ -23,3 +23,15 @@ La rotta da Menethil è in tre tappe: la nave fa scalo a Southshore e termina ad
 La terza rotta apre il sud dei due continenti. Steamwheedle Port è il molo delle Riverglades, che collega anche a Gadgetzan.
 
 Blizzard vuole mantenere quel gusto dell'esplorazione per cui Classic è conosciuto e allo stesso tempo rendere più facile giocare con gli amici. Ora che il gioco è live, ogni nave e ogni zeppelin di Classic è ancora in servizio, con le stesse fermate. Ogni rotta, con i maestri di volo, è nella [guida alle rotte di volo](/it/guides/flight-paths/).
+
+La strada per le Riverglades, passo dopo passo:
+
+<figure class="wf-embed" data-wf-video="JYy08rjb3K4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to the Riverglades in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 6 minuti.</span>
+    </span>
+  </button>
+</figure>

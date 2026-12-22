@@ -22,6 +22,18 @@ Lie in it and every minute gives 1 percent bonus experience, stacking up to 3 pe
 
 Three percent is modest on its own. Stacked with the 5 percent from cooking and the rest of a full buff set, it starts to matter on a long evening.
 
+Your first camp in 5 steps:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Where it starts
 
 The Alliance begins in Westfall, at the Alexston Farmstead at /way 37 50, in the wreckage of a cart. The Horde begins in The Barrens, on the road south of Camp Taurajo at /way 46 74, in a burnt tower. Both click the Burned-Out Remains in the rubble.

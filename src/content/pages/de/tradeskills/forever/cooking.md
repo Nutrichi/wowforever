@@ -1,6 +1,6 @@
 ---
 title: "Cooking in WoW Forever: Essen mit Erfahrung, Lagerfeuer und Rezepte"
-metaTitle: "WoW Forever Cooking-Guide: EP-Bonus, neue Rezepte und Lagerfeuer"
+metaTitle: "WoW Forever Cooking-Guide: Skillen 1-300, Rezepte und EP-Essen"
 description: "Cooking in WoW Forever: 5 % mehr Erfahrung aus Essen, jeder Lehrer, das Expert-Buch und die Artisan-Quest, Skillen von 1 bis 300, alle neuen Rezepte mit Quelle, die Lagerfeuer und die Legacy-Perks."
 short: "Cooking"
 updated: 2026-12-18
@@ -20,6 +20,8 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/professions/cooking/overview-leveling"
 manual: true
+video: "0Su2_6eVSpU"
+videoTitle: "WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)"
 ---
 Cooking ist ein Nebenberuf und kostet dich also nie einen deiner zwei Hauptplätze. In WoW Forever zählt er ab Stufe 1: Die meisten Gerichte geben zusätzliche Erfahrung, und jedes Lager beginnt mit einem Lagerfeuer aus Cooking.
 

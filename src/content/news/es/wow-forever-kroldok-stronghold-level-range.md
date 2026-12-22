@@ -28,3 +28,15 @@ Krol'dok Stronghold es una mazmorra para los niveles 40 a 45 en World of Warcraf
 | Shaper's Terrace | 58 a 60 |
 
 La lista cubre las mazmorras que están en el lanzamiento. Si después llegan más, Blizzard no lo dice.
+
+Una run completa de Krol'dok Stronghold:
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 80 minutos.</span>
+    </span>
+  </button>
+</figure>

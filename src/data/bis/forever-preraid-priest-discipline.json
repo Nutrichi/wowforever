@@ -18,7 +18,7 @@
     },
     {
      "name": "Mooncloth Circlet",
-     "source": "Crafted"
+     "source": "Crafted with Tailoring"
     },
     {
      "name": "Bad Hat",
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "Animated Chain Necklace",
-     "source": "Ramstein the Gorger (Stratholme in Undead)"
+     "source": "Ramstein the Gorger (Stratholme)"
     },
     {
      "name": "Jeweled Amulet of Cainwyn",
@@ -39,7 +39,7 @@
     },
     {
      "name": "Orb of the Darkmoon",
-     "source": "1200 Darkmoon Faire Tickets"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -52,7 +52,7 @@
     },
     {
      "name": "Mantle of the Scarlet Crusade",
-     "source": "Cannon Master Willey (Stratholme Live)"
+     "source": "Cannon Master Willey (Stratholme)"
     },
     {
      "name": "Mantle of Lost Hope",
@@ -171,7 +171,7 @@
     },
     {
      "name": "Ogreseer Tower Boots",
-     "source": "Spirestone Lord Magus (Lower Blackrock Spire, Rare)"
+     "source": "Spirestone Lord Magus (Lower Blackrock Spire)"
     },
     {
      "name": "Mooncloth Boots",
@@ -228,7 +228,7 @@
    "items": [
     {
      "name": "Gift of the Elven Magi",
-     "source": "Balnazzar (Stratholme in Live)"
+     "source": "Balnazzar (Stratholme)"
     },
     {
      "name": "Lorespinner",
@@ -236,7 +236,7 @@
     },
     {
      "name": "Masterwork Crimson Hammer",
-     "source": "Crimson Hammersmith (Stratholme in Live)"
+     "source": "Crimson Hammersmith (Stratholme)"
     }
    ]
   },
@@ -249,7 +249,7 @@
     },
     {
      "name": "Lei of the Lifegiver",
-     "source": "Alterac Valley Reputation"
+     "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
     },
     {
      "name": "Thaurissan's Royal Scepter",
@@ -270,7 +270,7 @@
     },
     {
      "name": "Redemption",
-     "source": "Cannon Master Willey (Stratholme Live)"
+     "source": "Cannon Master Willey (Stratholme)"
     }
    ]
   },

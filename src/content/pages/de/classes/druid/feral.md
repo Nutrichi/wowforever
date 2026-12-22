@@ -128,6 +128,18 @@ Für den Solobuild: ein schnelles Rejuvenation und Swiftmend heilen dich hoch, d
 
 Spar genug Energie, um eine Blutung sofort neu zu setzen, wenn sie ausläuft, aber erneuere sie nicht früher. Bei Monstern, die schnell sterben, lass die Blutungen weg und bleib bei Shred oder Claw. Mit Clearcasting immer Shred. Ferocious Bite nur, um ein Ziel zu erledigen, das innerhalb von 3 Sekunden stirbt, wenn du mehr als 3 Combopunkte hast.
 
+Ein kompletter Run durch Zul'Farrak als Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 76 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Rotation als Bär
 
 1. Halte Thorns auf dir.

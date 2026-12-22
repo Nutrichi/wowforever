@@ -19,6 +19,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, la facción"
     url: "https://www.wowhead.com/forever/faction=2819"
+video: "YNR1UOrJOUI"
+videoTitle: "Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)"
 ---
 The Watchers son los carceleros y marshals elfos de la noche que vigilan Barrow Deeps, la banda para 10 jugadores bajo Mount Hyjal. Su reputación sirve para dos cosas: abre la puerta de los tres últimos jefes de la banda y compra anillos. La banda está en nuestra [guía de Barrow Deeps](/es/guides/raids/barrow-deeps/).
 

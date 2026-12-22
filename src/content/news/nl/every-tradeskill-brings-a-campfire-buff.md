@@ -23,6 +23,18 @@ Een quest vroeg in het spel, The Great Outdoors, zet de perks open. Daarna versc
 
 Dat is de hele sociale truc van het systeem: een kamp dat een vreemde laat staan, werkt ook voor jou.
 
+Je eerste kamp in 5 stappen:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 9 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat elke tradeskill geeft
 
 | Tradeskill | De buff | Tier 1 | Tier 2 | Tier 3 |

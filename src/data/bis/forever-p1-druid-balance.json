@@ -201,7 +201,7 @@
    "items": [
     {
      "name": "Band of the Bound Wyrm",
-     "source": "Dreambound Cache"
+     "source": "Nythus the Dreambound (Hyjal Summit)"
     },
     {
      "name": "Signet of Darkhallow",
@@ -322,7 +322,7 @@
    "items": [
     {
      "name": "Starsong Circlet",
-     "source": "Lady Starsong in Hyjal Summit"
+     "source": "Council of Thorns (Hyjal Summit)"
     },
     {
      "name": "Crown of the Hollow Queen",
@@ -356,7 +356,7 @@
    "items": [
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Auroral Epaulets",
@@ -424,11 +424,11 @@
    "items": [
     {
      "name": "Songwood Grasps",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Grips of Influence",
@@ -449,7 +449,7 @@
     },
     {
      "name": "Cincture of Possession",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
     }
    ]
   },
@@ -462,7 +462,7 @@
     },
     {
      "name": "Legwraps of Gathering Flame",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Cabochon-Stitched Leggings",
@@ -479,7 +479,7 @@
     },
     {
      "name": "Footpads of Secret Trysts",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
     },
     {
      "name": "Grovekeeper Stompers",
@@ -492,7 +492,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -509,11 +509,11 @@
    "items": [
     {
      "name": "Band of the Bound Wyrm",
-     "source": "Dreambound Cache"
+     "source": "Nythus the Dreambound (Hyjal Summit)"
     },
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -534,7 +534,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -551,7 +551,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -564,7 +564,7 @@
     },
     {
      "name": "Astralthorn Dagger",
-     "source": "Lady Starsong in Hyjal Summit"
+     "source": "Council of Thorns (Hyjal Summit)"
     },
     {
      "name": "Bandalar's Grasp",
@@ -615,7 +615,7 @@
     },
     {
      "name": "Idol of the Wild Court",
-     "source": "Lady Starsong in Hyjal Summit"
+     "source": "Council of Thorns (Hyjal Summit)"
     },
     {
      "name": "Idol of the Moon",

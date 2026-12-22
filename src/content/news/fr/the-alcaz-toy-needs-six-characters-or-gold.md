@@ -35,6 +35,18 @@ State Secrets se rend à trois endroits :
 
 Vous pouvez aussi vendre la Document Box à un marchand pour 25 pièces d'or.
 
+Un run complet d'Alcaz Prison, avec un chapitre par boss :
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 34 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Six pour le jouet
 
 Six Fractured Insignia se combinent en jouet, et l'insigne demande le niveau 40. Sans répétition possible, il reste trois moyens : refaire la chaîne sur cinq autres personnages, les recevoir d'amis ou les acheter. À l'hôtel des ventes, elles coûtent en ce moment 15 à 20 pièces d'or l'unité, donc le jouet dépasse vite les 75 pièces d'or.

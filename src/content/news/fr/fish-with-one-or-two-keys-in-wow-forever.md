@@ -27,6 +27,18 @@ Appuyez maintenant sur votre touche de pêche, et quand le bouchon bouge, appuye
 
 Vous devez encore équiper votre canne et mettre un appât vous-même.
 
+Fishing de 1 à 75 sur Zephras Isle :
+
+<figure class="wf-embed" data-wf-video="0Su2_6eVSpU">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 53 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Une touche, avec un addon
 
 Pour pêcher vraiment avec une seule touche, il faut un addon. [OneCast](https://www.curseforge.com/wow/addons/onecast) en est un. Dans ses réglages :

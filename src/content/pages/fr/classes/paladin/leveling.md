@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/paladin/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Le Paladin monte lentement mais sûrement. Vous vous soignez vous-même, vous avez une protection contre presque chaque erreur, et dans Forever vous faites plus que l'attaque automatique : Judgement et Holy Strike partent dès qu'ils sont prêts. Vous choisissez entre Retribution, Protection et un build Holy qui inflige des dégâts avec Holy Shock. Ce guide couvre les builds, la rotation, les niveaux clés, les quêtes de classe et les seals, auras et blessings.
 

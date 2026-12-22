@@ -28,3 +28,15 @@ Krol'dok Stronghold est un donjon pour les niveaux 40 à 45 dans World of Warcra
 | Shaper's Terrace | 58 à 60 |
 
 La liste couvre les donjons présents au lancement. Si d'autres suivent ensuite, Blizzard ne le dit pas.
+
+Un run complet de Krol'dok Stronghold :
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 80 minutes.</span>
+    </span>
+  </button>
+</figure>

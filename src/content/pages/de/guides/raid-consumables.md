@@ -22,6 +22,8 @@ sources:
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 ---
 Verbrauchsgüter stapeln in WoW Forever anders als in Classic. Elixiere sind nicht mehr in Kampf- und Wächterelixiere geteilt: Sie stapeln, solange die Werte verschieden sind. Dieser Guide zeigt, was du für einen Raid kombinieren kannst, damit du nie eine Flask, ein Elixier oder eine Mahlzeit verschwendest.
 

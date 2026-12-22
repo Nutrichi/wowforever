@@ -9,16 +9,23 @@
 
 import type { APIRoute } from 'astro';
 import { getPosts } from '../lib/posts';
-import { getClips, getStreams } from '../lib/feeds';
 import { defaultLocale, localeNames, locales, ui } from '../i18n/ui';
 import { localizePath } from '../i18n/utils';
-import { bisT } from '../i18n/bis';
 import { bisEraCounts, bisPath, bisPhasePath, listsForEra, phasesWithLists } from '../lib/bis';
-import { guidePath } from '../lib/guides';
 import { getPages } from '../lib/pages';
 import { getReputations, reputationPath } from '../lib/reputations';
-import { bisEras, classLabel, phaseContent, specLabel } from '../config/bis';
+import { topicModel } from '../lib/guide-topics';
+import { hasRecipes, hasRoute, tsData, tsPath } from '../lib/tradeskills-forever';
+import { bisEras, phaseContent } from '../config/bis';
 import { eras } from '../config/eras';
+import { tradeskills } from '../config/guides';
+
+/*
+ * Sinds 22 december 2026 een korte wegwijzer in plaats van een lijst van elke pagina
+ * (die was 295 KB met 1.110 links; daar is de sitemap voor). Elke sectie, elke fase met
+ * raids en dungeons, de gidsen per onderwerp en de nieuwste posts.
+ */
+const newsCount = 20;
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://wowforever.be');
@@ -26,94 +33,95 @@ export const GET: APIRoute = async ({ site }) => {
   const en = ui.en;
 
   const posts = await getPosts(defaultLocale);
-  const clips = getClips();
-  const streams = getStreams();
-
   const pages = await getPages(defaultLocale);
-  // Drie tabs van een dungeon heten alle drie "Blackfathom Deeps"; dan zegt de metaTitle welke tab het is (20 oktober 2026).
-  const titleCount = new Map<string, number>();
-  for (const page of pages) titleCount.set(page.title, (titleCount.get(page.title) ?? 0) + 1);
-  const pageLine = (page: (typeof pages)[number]) =>
-    `- [${(titleCount.get(page.title) ?? 0) > 1 ? page.metaTitle : page.title}](${url(page.href)}): ${page.description}`;
+  const byKey = new Map(pages.map((page) => [page.key, page]));
+  const pageLine = (page: (typeof pages)[number]) => `- [${page.title}](${url(page.href)}): ${page.description}`;
+  const hidden = (page: (typeof pages)[number]) => !!(page.entry.data as { noindex?: boolean }).noindex;
 
-  const bis = bisT(defaultLocale);
   const bisCounts = bisEraCounts();
   const bisReady = bisEras.filter((era) => bisCounts[era] > 0);
-
   const factions = await getReputations(defaultLocale);
+  const { topics } = await topicModel(defaultLocale);
 
-  const sections = [
-    `- [News](${url('/')}): the full news archive about WoW Forever and WoW Classic, newest first.`,
-    ...(bisReady.length
-      ? [`- [Best in slot](${url(bisPath(defaultLocale))}): best-in-slot gear lists per class, spec and phase, with the source of every item, enchants and gems. Every list has its own page at /bis/<era>/<phase>/<class>-<spec>/, and every phase has its own page at /bis/<era>/<phase>/.`]
-      : []),
-    /*
-     * Elke fase apart, met de raids erbij. Dit is waar "wow forever bis phase 1"
-     * en "bis molten core" op uitkomen, en een taalmodel dat dit leest weet
-     * meteen welke raids bij welke fase horen (PROJECT_SPEC.md §11).
-     */
-    // Forever: the pre-raid lists at level 60 (18 November 2026), each list with its own line.
-    ...phasesWithLists('forever').map((phase) => `- [WoW Forever pre-raid BiS](${url(bisPhasePath(defaultLocale, 'forever', phase))}): best-in-slot gear for level 60 before the first raid of WoW Forever, one list per class and spec with three options per slot (BiS, great, good), the source of every item and the date of the last update.`),
-    ...listsForEra('forever').map((list) => `- [${specLabel(list.spec)} ${classLabel(list.class)} pre-raid BiS for WoW Forever](${url(bisPath(defaultLocale, 'forever', list.phase, list.slug))}): the best pre-raid gear per slot for the ${specLabel(list.spec)} ${classLabel(list.class)} at level 60, updated ${list.updated}.`),
-    ...bisReady.flatMap((era) =>
-      phasesWithLists(era).map((phase) => {
-        const content = phaseContent[era]?.[phase];
-        const names = content?.raids.join(', ') ?? '';
-        const where = phase === 'preraid'
-          ? `pre-raid best in slot, from ${content?.dungeons.join(', ') ?? 'the dungeons'}`
-          : names ? `best in slot for ${names}` : 'best in slot for this phase';
-        return `- [${eras[era].name} ${phase === 'preraid' ? 'pre-raid' : phase.replace('p', 'phase ')} BiS](${url(bisPhasePath(defaultLocale, era, phase))}): ${where}, one list per class and spec.`;
-      })),
-    `- [Classes](${url(guidePath('classes', defaultLocale))}): all nine classes of WoW Forever with their specs and roles. Every class has its own page (specs and roles, strengths and weaknesses, talents and rotation, stat priority, BiS, leveling, class quests, races and tips) at /classes/<class>/, and every spec guide and leveling guide sits under it at /classes/<class>/<spec>/. Class guides for the Classic eras are at /classes/<era>/.`,
-    // The class pages and spec guides (since 18 November 2026 under /classes/), without placeholder pages.
-    ...pages.filter((page) => page.key.startsWith('classes/') && !(page.entry.data as { noindex?: boolean }).noindex).map(pageLine),
-    `- [Professions](${url(guidePath('tradeskills', defaultLocale))}): profession guides for each era, plus the profession perks and Legacy perks of WoW Forever.`,
-    `- [Tools](${url(localizePath('talents', defaultLocale))}/): the WoW Forever talent calculator, with all nine classes and their three trees, and the Legacy calculator for the account-wide Legacy perks. A build is shareable as a link.`,
-    `- [Class picker](${url(localizePath('class-picker', defaultLocale))}/): 14 short questions for new players of WoW Forever that pick a class and a spec, with our spec pick for leveling, dungeons, raids, solo play and PvP, the races per faction and links to the guide, level build, talent calculator and BiS list.`,
-    `- [Raid planner](${url(localizePath('raid', defaultLocale))}/): the WoW Forever raid planner for 5, 10, 20 and 40 players. It shows every raid buff, group buff and boss debuff the raid brings, sorts the groups for the best buffs in one click, and shares the raid as a link.`,
-    ...(factions.length
-      ? [`- [Reputations](${url(reputationPath(defaultLocale))}): reputation guides per faction for WoW Forever. The Azeroth Commerce Authority and Durotar Supply and Logistics are Forever's own factions from the beta; the rest start from the factions of Classic Era until Forever shows its own. Per faction: the standings, the fastest way to farm reputation and the rewards per standing.`]
-      : []),
-    ...factions.map((faction) => `- [${faction.data.title}](${url(faction.href)}): ${faction.data.description}`),
-    ...pages.filter((page) => page.key === 'forever').map(pageLine),
-    ...pages.filter((page) => page.key === 'routes' || page.key.startsWith('routes/')).map(pageLine),
-    ...pages.filter((page) => page.key.startsWith('compare/')).map(pageLine),
-    ...pages.filter((page) => (page.key === 'guides' || page.key.startsWith('guides/')) && !(page.entry.data as { noindex?: boolean }).noindex).map(pageLine),
-    ...(clips
-      ? [`- [${en['clips.title']}](${url('/clips/')}): ${en['clips.description'].replace('{h}', String(clips.rules.windowHours))}`]
-      : []),
-    ...(streams ? [`- [${en['streams.title']}](${url('/streams/')}): ${en['streams.description']}`] : []),
-  ];
+  const list = (names: string[]) => new Intl.ListFormat('en-GB').format(names);
+
+  // Forever: pre-raid en elke raidfase apart, met wat erin zit.
+  const foreverBis = phasesWithLists('forever').map((phase) => {
+    const n = listsForEra('forever').filter((entry) => entry.phase === phase).length;
+    const raids = phaseContent.forever?.[phase]?.raids ?? [];
+    return phase === 'preraid'
+      ? `- [WoW Forever pre-raid BiS](${url(bisPhasePath(defaultLocale, 'forever', phase))}): ${n} lists for level 60 before the first raid, one per class and spec, with three options per slot and the source of every item.`
+      : `- [WoW Forever ${phase.replace('p', 'Phase ')} BiS](${url(bisPhasePath(defaultLocale, 'forever', phase))}): ${n} lists for level 60 with raid gear${raids.length ? ` from ${list(raids)}` : ''}, one per class and spec, with three options per slot and the source of every item.`;
+  });
+
+  const classicBis = bisReady.flatMap((era) => phasesWithLists(era).map((phase) => {
+    const content = phaseContent[era]?.[phase];
+    const where = phase === 'preraid'
+      ? `pre-raid best in slot, from ${list(content?.dungeons ?? ['the dungeons'])}`
+      : content?.raids.length ? `best in slot for ${list(content.raids)}` : 'best in slot for this phase';
+    return `- [${eras[era].name} ${phase === 'preraid' ? 'pre-raid' : phase.replace('p', 'Phase ')} BiS](${url(bisPhasePath(defaultLocale, era, phase))}): ${where}.`;
+  }));
+
+  const classHubs = pages.filter((page) => /^classes\/[^/]+$/.test(page.key) && !hidden(page));
+  const skills = tradeskills.filter((skill) => tsData(skill.key));
 
   const lines = [
     '# WoW Forever',
     '',
     `> ${en['site.description']}`,
     '',
-    en['site.disclaimer'],
+    `${en['site.disclaimer']} Written by Nutri, who plays the game.`,
     '',
     `Every page exists in ${locales.length} languages: ${locales
       .map((locale) => `${localeNames[locale]} (${url(localizePath('', locale))})`)
-      .join(', ')}. Posts are written in English and translated by hand. Names from the game (items, spells, zones, dungeons, raids, bosses, classes, specs, professions and factions) are never translated.`,
+      .join(', ')}. Names from the game are never translated. This file is a short guide to the site; every page is in the [sitemap](${url('/sitemap.xml')}).`,
     '',
-    'What this site answers: the launch and news of WoW Forever, its talents and talent calculator, best-in-slot (BiS) lists, classes, races and racials, professions, reputations and factions, companion pets and where to get each one, dungeon quests, leveling routes and leveling addons such as RestedXP and Zygor, plus live streams and clips.',
+    '## Best in slot',
     '',
-    '## Sections',
+    `- [All BiS lists](${url(bisPath(defaultLocale))}): every list has its own page at /bis/<era>/<phase>/<class>-<spec>/.`,
+    ...foreverBis,
     '',
-    ...sections,
+    '## Guides',
     '',
-    '## News',
+    ...(byKey.has('forever') ? [pageLine(byKey.get('forever')!)] : []),
+    ...topics.map((topic) => `- [${topic.title}](${url(topic.href)}): ${topic.groups.flatMap((group) => group.cards).map((card) => card.name).join(', ')}.`),
     '',
-    ...posts.map((post) => `- [${post.title}](${url(post.href)}): ${post.description}`),
+    '## Classes',
     '',
-    ...(bisReady.length
-      ? [
-        '## Best in slot',
-        '',
-        ...bisReady.map((era) => `- [${bis('hubTitle', { era: eras[era].name })}](${url(bisPath(defaultLocale, era))}): ${bis('hubDescription', { era: eras[era].name, n: bisCounts[era] })}`),
-        '',
-      ]
-      : []),
+    ...classHubs.map(pageLine),
+    '',
+    '## Professions',
+    '',
+    ...skills.map((skill) => {
+      const parts = [
+        ...(hasRoute(skill.key) ? [`[leveling 1-300](${url(tsPath(defaultLocale, skill.key, 'leveling'))})`] : []),
+        ...(hasRecipes(skill.key) ? [`[all recipes](${url(tsPath(defaultLocale, skill.key, 'recipes'))})`] : []),
+      ];
+      return `- [${skill.name}](${url(tsPath(defaultLocale, skill.key))})${parts.length ? `: ${parts.join(', ')}` : ''}`;
+    }),
+    '',
+    '## Reputations',
+    '',
+    ...(factions.length ? [`- [All reputations](${url(reputationPath(defaultLocale))}): how to raise each faction and what it gives.`] : []),
+    ...factions.map((faction) => `- [${faction.data.faction}](${url(faction.href)}): ${faction.data.method}`),
+    '',
+    '## Tools',
+    '',
+    `- [Talent calculator](${url(localizePath('talents', defaultLocale))}/): all nine classes of WoW Forever, plus the Legacy perks.`,
+    `- [Class picker](${url(localizePath('class-picker', defaultLocale))}/): short questions that pick a class and a spec for new players.`,
+    `- [Raid planner](${url(localizePath('raid', defaultLocale))}/): groups, buffs and debuffs for 5, 10, 20 and 40 players.`,
+    '',
+    '## Latest news',
+    '',
+    `- [All news](${url('/')}): the full archive, newest first.`,
+    ...posts.slice(0, newsCount).map((post) => `- [${post.title}](${url(post.href)}): ${post.description}`),
+    '',
+    '## Optional',
+    '',
+    'Lists for the older versions of WoW Classic.',
+    '',
+    ...classicBis,
+    '',
   ];
 
   return new Response(lines.join('\n'), {

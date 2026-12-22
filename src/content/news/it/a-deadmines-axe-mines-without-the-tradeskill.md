@@ -23,6 +23,18 @@ Rockslicer è di livello oggetto 23, richiede il livello 18 e si lega quando la 
 
 Le 30 cariche non compaiono nella descrizione che vedono gli altri giocatori.
 
+Una run completa delle Deadmines, vista da un healer:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 54 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Perché conta l’Iron
 
 Un minatore ha bisogno di 125 di abilità per toccare un Iron Deposit. Quest’ascia salta del tutto quel requisito. Chi ha preso Engineering e Blacksmithing, due tradeskill che divorano minerale senza raccoglierne, può farmarne qualche copia e tirarsi fuori il proprio Iron presto, invece di comprarlo alla casa d’aste o aspettare un compagno di gilda.

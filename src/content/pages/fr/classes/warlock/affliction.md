@@ -3,7 +3,7 @@ title: "Guide de l'Affliction Warlock dans WoW Forever"
 metaTitle: "WoW Forever : Affliction Warlock, build, rotation et Life Tap"
 description: "L'Affliction Warlock dans WoW Forever : ce qui change, le build drain tank pour le niveau 60, la rotation, Life Tap et Drain Life, les démons, les stats, les races et les métiers."
 short: "Affliction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -117,6 +117,15 @@ Le build PvP Wrack va plus loin en Affliction pour Wrack (31/7/13). [L’ouvrir 
 **Deux ennemis.** Posez Bane of Agony et Corruption sur le premier, plus Siphon Life si vous l'avez, et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> sur lui. Envoyez votre démon sur le second, posez vos DoTs et drainez-le. Apeurez le premier à nouveau quand il revient. Avec une cible de focalisation et une touche de modification, vous lancez vos sorts sur l'ennemi apeuré sans changer de cible.
 
 **Donjons.** Malédiction, puis Bane of Agony et Corruption, et Drain Life sur la cible du tank. Évitez les DoTs sur les ennemis qui meurent en une douzaine de secondes. À partir du niveau 50, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> augmente les dégâts magiques de votre groupe. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> convient à un groupe surtout composé de mêlées.
+
+### Rotation de raid au niveau 60
+
+1. Avant le pull, utilisez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> sur votre Imp pour 15 % de dégâts d’Ombre en plus.
+2. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> au moment du pull, puis <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+3. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, puis <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> avec Amplify Curse, puis <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Laissez chacun se terminer avant de le relancer.
+4. Canalisez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> comme sort de remplissage.
+5. Quand Nightfall vous donne Shadow Trance, utilisez-le sur Shadow Bolt : avec Improved Shadow Bolt, la cible subit 20 % de dégâts d’Ombre en plus pendant 12 secondes.
+6. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sous 40 % de mana.
 
 ## Vie et mana
 

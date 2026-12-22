@@ -1,9 +1,9 @@
 ---
 title: "Blackrock Depths"
 metaTitle: "Blackrock Depths dans WoW Forever : butin, boss et drops"
-description: "Le butin de Blackrock Depths dans WoW Forever : les 29 objets du journal de Classic présents dans les données de Forever, et les drops des dix-neuf combats qui n’y sont pas encore."
+description: "Le butin de Blackrock Depths dans WoW Forever : chaque objet des données de Forever pour les dix-neuf combats, et les drops de Classic qui n’y sont pas encore."
 short: "Blackrock Depths"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:

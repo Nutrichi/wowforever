@@ -19,6 +19,18 @@ El Cooldown Manager de retail ya se puede probar en la beta de WoW Forever. Lleg
 
 Forever tiene las mismas restricciones de addons que Midnight y usa el mismo cliente que retail. Por eso el gestor pudo pasar. Toma la información clave de la barra de beneficios y de la barra de acción y la coloca donde el jugador quiera, según las [notas de desarrollo](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696) del 24 de septiembre.
 
+Cómo configura Nutri la interfaz y los addons de WoW Forever:
+
+<figure class="wf-embed" data-wf-video="PYwPrHi3YXY">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Get Launch Ready: Setup, UI &amp; Addons for WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 13 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo activarlo
 
 El gestor viene desactivado. Blizzard sitúa la opción en Options, dentro de Gameplay Enhancement; en la beta aparece en Options, Advanced Options. Una vez activo, Edit Mode mueve los hechizos seguidos por la pantalla, y /cdm abre la lista de lo que se muestra.

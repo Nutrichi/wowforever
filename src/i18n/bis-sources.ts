@@ -146,6 +146,11 @@ const rules: Rule[] = [
   { pattern: /\bmultiple bosses\b/g, nl: 'verschillende bazen', fr: 'plusieurs boss', es: 'varios jefes', it: 'vari boss', de: 'mehrere Bosse' },
   { pattern: /\bBadge of Justice vendor\b/gi, nl: 'Verkoper van Badge of Justice', fr: 'Vendeur de Badge of Justice', es: 'Vendedor de Badge of Justice', it: 'Venditore di Badge of Justice', de: 'H\u00e4ndler f\u00fcr Badge of Justice' },
   { pattern: /\bArena vendor\b/gi, nl: 'Arenaverkoper', fr: 'Vendeur d\u2019ar\u00e8ne', es: 'Vendedor de arena', it: 'Venditore dell\u2019arena', de: 'Arenah\u00e4ndler' },
+  // Lijsten van Forever: de Reals-verkoper in Booty Bay en raidbuit zonder bevestigde baas (22 december 2026).
+  { pattern: /\bReals vendor in\b/g, nl: 'Reals-verkoper in', fr: 'Vendeur de Reals à', es: 'Vendedor de Reals en', it: 'Venditore di Reals a', de: 'Reals-Händler in' },
+  { pattern: /\bRaid drop\b/g, nl: 'Raiddrop', fr: 'Butin de raid', es: 'Botín de raid', it: 'Bottino di raid', de: 'Raid-Drop' },
+  { pattern: /, boss not confirmed yet\b/g, nl: ', baas nog niet bevestigd', fr: ', boss pas encore confirmé', es: ', jefe aún sin confirmar', it: ', boss non ancora confermato', de: ', Boss noch nicht bestätigt' },
+  { pattern: /\bTrash in\b/g, nl: 'Trash in', fr: 'Trash à', es: 'Trash en', it: 'Trash a', de: 'Trash in' },
   { pattern: /\bPvP vendor\b/gi, nl: 'PvP-verkoper', fr: 'Vendeur PvP', es: 'Vendedor PvP', it: 'Venditore PvP', de: 'PvP-H\u00e4ndler' },
   { pattern: /\bBadge [Vv]endor\.?/g, nl: 'Verkoper van badges', fr: 'Vendeur de badges', es: 'Vendedor de insignias', it: 'Venditore di insegne', de: 'Abzeichenhändler' },
   { pattern: /\bEmblem Vendors?\b/g, nl: 'verkopers van emblemen', fr: 'vendeurs d’emblèmes', es: 'vendedores de emblemas', it: 'venditori di emblemi', de: 'Emblemhändler' },

@@ -36,6 +36,18 @@ Ein Fenster zeigt den nächsten Schritt, und ein Pfeil zeigt den Weg. Journey er
 
 Journey funktioniert ohne TomTom und läuft neben Questie und ElvUI. Schwere Quests lassen sich überspringen, und die Route passt sich an, wenn eine Quest nicht mehr verfügbar ist. Die Schritte nennen die Questbelohnung für eure Klasse.
 
+Journey in 9 Minuten, vorgestellt von Nutri:
+
+<figure class="wf-embed" data-wf-video="rqPdJwVbzcI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Journey: Review of the Leveling Addon for WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 9 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wer die Routen macht
 
 Die Routen für Forever stammen von Alenya, einem Speedrunner aus Classic, der seit acht Jahren Guides von 1 bis 60 schreibt, mit einem Team aus Rekord-Speedrunnern und Klassenexperten.

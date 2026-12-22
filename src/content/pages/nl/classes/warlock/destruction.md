@@ -3,7 +3,7 @@ title: "Destruction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "De Destruction Warlock in WoW Forever: de build voor level 60 met Bane, Aftermath, Shadowburn en Conflagrate, de rotatie, Hellfire in dungeons, mana, threat, stats en races."
 short: "Destruction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -134,6 +134,18 @@ Shadow Bolt is niet erg zuinig met mana. Solo kan de drinktijd na een pull Drain
 **Twee vijanden.** Zet Immolate, Bane of Agony en Corruption op de tweede vijand en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> hem. Met Bane of Havoc gebruik je die in plaats van Bane of Agony. Stuur je demon naar de eerste, dood hem met Shadow Bolt, Conflagrate en Shadowburn, en fear de tweede opnieuw als hij terugkomt.
 
 **Dungeons.** Geef de tank ongeveer 5 seconden voor je areaschade. Op trash zet je Immolate op 2 vijanden of meer en sla je Bane of Agony, Corruption en curses over. Op 3 of meer vijanden bij elkaar loop je erin en kanaliseer je <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1949"><img class="wf-wh__icon" src="/wh/spell_fire_incinerate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hellfire</a>. Met Bane of Havoc en 4 of meer vijanden zet je die eerst op de vijand die je groep als laatste doodt. Op bosses cast je <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> in een groep met veel casters of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> voor vooral melee, dan je DoTs en Shadow Bolt.
+
+### Raidrotatie op level 60
+
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> op het moment van de pull en stuur je Succubus erop af. Een macro met /petattack op Searing Pain houdt haar op je doelwit.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> als je raid jou die curse geeft.
+3. Cast Bane of Doom als het doelwit langer dan 60 seconden leeft, anders <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+4. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> op cooldown voor 20% extra Fire-schade. Dat kost een Soul Shard, en Shadow and Flame geeft hem terug.
+5. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit.
+6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> op cooldown voor 20% extra Shadow-schade. Shadow and Flame houdt Immolate op het doelwit.
+7. Vul op met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> onder 50% mana.
+
+Bij meerdere vijanden houd je Bane of Havoc op een vijand met veel health.
 
 ## Immolate, Conflagrate en Shadowburn
 

@@ -22,3 +22,15 @@ Las hermandades de la Alianza Numen y Progress lideraron gran parte de la noche.
 Onyxia's Lair, casi sin cambios desde Classic, ya ha caído ante muchas hermandades. Barrow Deeps aún no se ha completado: sus tres últimos jefes están tras una puerta que pide reputación con The Watchers, así que nadie los alcanza la primera semana. Cómo [el trash lo acelera](/es/news/barrow-deeps-trash-gives-reputation-to-friendly/) está en nuestro otro artículo.
 
 La estructura de la banda, los primeros jefes y el botín encontrado hasta ahora están en nuestra [guía de Hyjal Summit](/es/guides/raids/hyjal-summit/).
+
+Ocho jefes de Hyjal Summit en una noche, vistos por un Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 265 minutos.</span>
+    </span>
+  </button>
+</figure>

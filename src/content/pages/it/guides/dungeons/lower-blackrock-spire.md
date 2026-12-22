@@ -1,9 +1,9 @@
 ---
 title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire in WoW Forever: bottino, boss e drop"
-description: "Il bottino di Lower Blackrock Spire in WoW Forever: i drop di Classic dei nove boss, da Highlord Omokk a Overlord Wyrmthalak, e i due oggetti nei dati di Forever."
+description: "Il bottino di Lower Blackrock Spire in WoW Forever: i drop di Classic dei nove boss, da Highlord Omokk a Overlord Wyrmthalak, e quali sono nei dati di Forever."
 short: "Lower Blackrock Spire"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: it
 manual: true
 faq:

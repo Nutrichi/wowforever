@@ -23,6 +23,18 @@ Beide reeksen eindigen bij <a class="wf-wh wf-plain" href="https://www.wowhead.c
 
 Van de spelers die elke stap behalve de laatste deden, heeft 46% Drakkisath al verslagen en de quest gewoon nooit ingeleverd. Ben jij dat, lever hem dan in voor de raidavond.
 
+Het hele gevecht met 39 spelers, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 14 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Waar spelers afhaken
 
 Alliance-spelers komen ver en stranden aan het einde. Het aandeel van de Alliance-personages op level 60 dat elke stap afrondde:

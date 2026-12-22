@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
 metaTitle: "Sunken Temple en WoW Forever: botín, jefes y drops"
-description: "El botín del Sunken Temple en WoW Forever: los drops de Jammal'an the Prophet, los Wardens of the Dream, la Shade of Eranikus y el Avatar of Hakkar, siete de ellos en los datos de Forever."
+description: "El botín del Sunken Temple en WoW Forever: los drops de Jammal'an the Prophet, los Wardens of the Dream, la Shade of Eranikus y el Avatar of Hakkar, la mayoría en los datos de Forever."
 short: "Sunken Temple"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: es
 manual: true
 faq:

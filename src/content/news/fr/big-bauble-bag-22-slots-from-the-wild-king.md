@@ -25,3 +25,15 @@ La quête <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Mu
 Vous aviez terminé la quête avant le correctif ? Votre sac vous attend chez Rix Xizzix, le vendeur des objets trouvés à Booty Bay.
 
 Le Wild King est le boss le plus dur du raid et a déjà perdu une partie de sa force lors d'une [vague de nerfs](/fr/news/raids-lose-25-percent-melee-damage-in-a-hotfix/), et Blizzard en prévoit d'autres. Le combat, le butin et le parcours du raid sont dans notre [guide de Hyjal Summit](/fr/guides/raids/hyjal-summit/).
+
+La mort de The Wild King et le butin du moose, dans le raid de Nutri :
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 20 minutes.</span>
+    </span>
+  </button>
+</figure>

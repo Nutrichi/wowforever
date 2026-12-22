@@ -28,6 +28,18 @@ Ya se conoce el primer botín de Barrow Deeps en World of Warcraft: Forever. Chi
 
 De Ravus and Darlissa, Del'lynar Songwood y Sonya Darkhallow aún no se sabe nada.
 
+Los primeros jefes de las Barrow Deeps antes de los nerfs, vistos por un sanador:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 201 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Vale la pena mirar
 
 - **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>.** Botas de placas con hasta 66 de sanación con nivel 75: un botín muy raro, como algunos objetos de Hyjal Summit.

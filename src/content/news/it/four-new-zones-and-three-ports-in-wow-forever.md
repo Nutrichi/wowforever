@@ -27,6 +27,18 @@ Riverglades riempie il vuoto tra la metà dei trenta e l'inizio dei quaranta. I 
 
 Zephras Isle è la zona iniziale degli Skyborne, la prima nuova razza. Copre i livelli da 1 a 12 e spiega da dove vengono gli Skyborne: elfi fuggiti da Dire Maul con l'aiuto degli elementali dell'aria di Al'Akir. Dal livello 12 i giocatori passano alle zone della propria fazione.
 
+La strada per le Riverglades, passo dopo passo:
+
+<figure class="wf-embed" data-wf-video="JYy08rjb3K4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to the Riverglades in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 6 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Tre porti per spostarsi
 
 Southshore trova finalmente un uso per il suo molo e diventa una fermata tra Menethil Harbor e Auberdine. Steamwheedle Port riceve una nave che porta i giocatori attraverso il continente fino a Riverglades. Stormwind Harbor è quello che i giocatori conoscono già, aggiunto in Wrath of the Lich King.

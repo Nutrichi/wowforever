@@ -22,6 +22,8 @@ sources:
     url: "https://www.wowhead.com/forever/news/party-with-other-players-to-use-their-sleeping-bags-for-experience-buff-in-wow-383807"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/cozy-sleeping-bag-locations-rewards"
+video: "kYvgaUnDl7A"
+videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
 Die [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) ist ein Gegenstand, mit dem du dich überall hinlegen und beim Rasten Bonuserfahrung mitnehmen kannst. Sie tauchte in Season of Discovery auf und ist in WoW Forever zurück, am Ende einer Questreihe, die durch das halbe Azeroth führt. Spieler fanden sie auf der Beta; Blizzard hat sie nicht angekündigt.
 

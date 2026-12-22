@@ -1,6 +1,6 @@
 ---
 title: "Mining in WoW Forever: istruttori, salire e nuovi minerali"
-metaTitle: "WoW Forever Mining: istruttori, da 1 a 300, vene e nuove barre"
+metaTitle: "Guida a Mining in WoW Forever: 1-300, istruttori, vene e barre"
 description: "Mining in WoW Forever: ogni istruttore, come salire fondendo fino a 185 e minando fino a 300, ogni vena con la sua abilità, la tabella di fusione, le nuove barre e il nuovo minerale, e i tre oggetti da campo."
 short: "Mining"
 updated: 2026-11-19

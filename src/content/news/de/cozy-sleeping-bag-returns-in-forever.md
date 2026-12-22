@@ -23,6 +23,18 @@ Leg dich hinein, und jede Minute gibt 1 Prozent Bonuserfahrung, bis zu 3 Prozent
 
 Drei Prozent sind für sich genommen wenig. Zusammen mit den 5 Prozent aus dem Kochen und dem Rest eines vollen Buffsatzes fällt es an einem langen Abend ins Gewicht.
 
+Dein erstes Lager in 5 Schritten:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 9 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wo es losgeht
 
 Die Allianz startet in Westfall, an der Alexston Farmstead bei /way 37 50, im Wrack eines Karrens. Die Horde startet in The Barrens, auf der Straße südlich von Camp Taurajo bei /way 46 74, in einem verbrannten Turm. Beide klicken die Burned-Out Remains im Schutt an.

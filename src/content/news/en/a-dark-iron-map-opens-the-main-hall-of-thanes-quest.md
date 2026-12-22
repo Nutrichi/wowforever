@@ -23,6 +23,18 @@ Earthseer Farsen stands at /way 64.8 58.5 in Dun Morogh and gives Nip 'Em in the
 
 That quest asks for the head of Durgen Dirgehammer, the final boss. It goes to King Magni Bronzebeard in Ironforge.
 
+The way in, the quests and a full run of the Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 25 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Four quests at the dungeon
 
 - **Important Heirlooms**, from Thom Filch by the bridge into the dungeon: collect 8 Dwarven Heirlooms. The vaults in the last room hold enough for a full group.

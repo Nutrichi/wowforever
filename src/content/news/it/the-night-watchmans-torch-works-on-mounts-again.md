@@ -19,6 +19,18 @@ Buone notizie per chi cavalca di notte con una torcia in World of Warcraft: Fore
 
 Questa settimana i giocatori hanno notato che la torcia non funzionava più in sella. Sui forum e su Reddit hanno chiesto perché. Uno sviluppatore di Blizzard ha risposto che non era voluto: una correzione di bug aveva bloccato la torcia per errore. Un hotfix lo annulla, quindi illumini di nuovo la strada in sella e come Druid in Cat Form o Travel Form.
 
+Come ottenere la Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 13 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Come ottenere la torcia
 
 La torcia viene da Duskwood. Cerca una guardia caduta della Night Watch: ti dà una missione che consegni subito, e la torcia è la ricompensa. In forma animale i Druid la portano in bocca, un dettaglio che i giocatori avevano chiesto durante la beta.

@@ -20,6 +20,18 @@ Every profession crafts three objects for a campsite. Tier 1 is learned at skill
 
 A higher tier gives the same buff as tier 1 and adds a workstation or a service: an <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1263041"><img class="wf-wh__icon" src="/wh/inv_blacksmith_anvil.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Anvil</a> for Blacksmithing, a <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1263034"><img class="wf-wh__icon" src="/wh/inv_robotpet.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Repair Bot</a> that also repairs, a <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1262980"><img class="wf-wh__icon" src="/wh/inv_misc_herb_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greenhouse</a> that grows herbs from seeds.
 
+Your first camp in 5 steps:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Where the blueprints drop
 
 | Blueprint | Where |

@@ -33,6 +33,18 @@ In entrambe le incursioni ogni nemico che non è un boss ha il 15% di salute in 
 | **Anara Chillwind** | -10% di salute, Lunar Mark su 3 giocatori invece di 6, Starfall -30%, le Expulsions arrivano a 10 metri invece di 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | -30% di mischia, più da -25 a -50% sui loro grandi attacchi |
 
+L'uccisione di The Wild King e il drop del moose, dal raid di Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 20 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## The Barrow Deeps
 
 | Boss | Modifiche principali |

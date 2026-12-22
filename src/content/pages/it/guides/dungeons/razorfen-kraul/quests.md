@@ -1,9 +1,9 @@
 ---
 title: "Razorfen Kraul"
 metaTitle: "Missioni di Razorfen Kraul in WoW Forever: passaggi e premi"
-description: "Le otto missioni di Razorfen Kraul in WoW Forever: Blueleaf Tubers e la scorta di Willix, le missioni di ogni fazione, le missioni di classe dei Warrior e le ricompense."
+description: "Le nove missioni di Razorfen Kraul in WoW Forever: Blueleaf Tubers e la scorta di Willix, le missioni di ogni fazione, le missioni di classe dei Warrior e le ricompense."
 short: "Missioni"
-updated: 2026-10-19
+updated: 2026-12-22
 lang: it
 manual: true
 sources:

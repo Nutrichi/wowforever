@@ -20,6 +20,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/unlocking-riding-skill-mounts"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/riding/"
+video: "CcxhDB-j9Ow"
+videoTitle: "World First Gray Druid Moose Mount? Rarest mount in WoW Forever"
 ---
 Dans WoW Forever, vous montez à partir du niveau 40. Chaque race a son maître d’équitation et son marchand de montures près de sa capitale, et votre première monture est gratuite. Ce guide montre ce que coûte l’équitation, comment marche la monture gratuite et où se trouve chaque maître.
 

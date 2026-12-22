@@ -23,6 +23,18 @@ Sdraiati dentro e ogni minuto dà l’1 per cento di esperienza bonus, fino al 3
 
 Il 3 per cento da solo è modesto. Sommato al 5 per cento della cucina e al resto di una serie completa di buff, in una serata lunga si sente.
 
+Il tuo primo accampamento in 5 passi:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 9 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Dove comincia
 
 L’Alleanza parte da Westfall, alla Alexston Farmstead a /way 37 50, nel relitto di un carro. L’Orda parte da The Barrens, sulla strada a sud di Camp Taurajo a /way 46 74, in una torre bruciata. Entrambe cliccano sui Burned-Out Remains tra le macerie.

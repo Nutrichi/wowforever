@@ -1,0 +1,302 @@
+{
+ "expansion": "forever",
+ "phase": "p1",
+ "class": "paladin",
+ "spec": "protection",
+ "role": "Tank",
+ "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
+ "updated": "2026-12-19",
+ "enchants": [],
+ "gems": [],
+ "slots": [
+  {
+   "slot": "Head",
+   "items": [
+    {
+     "name": "Justice Greathelm",
+     "source": "Onyxia (Onyxia's Lair)"
+    },
+    {
+     "name": "Helm of the Empty Vessel",
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
+    },
+    {
+     "name": "Helm of the Unbreakable",
+     "source": "Elder Minderel in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Neck",
+   "items": [
+    {
+     "name": "Gorget of Remorse",
+     "source": "Nythus the Dreambound (Hyjal Summit)"
+    },
+    {
+     "name": "Locket of Forbidden Love",
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
+    },
+    {
+     "name": "Horn of Ve'han",
+     "source": "Reward from the quest Work Well Done"
+    }
+   ]
+  },
+  {
+   "slot": "Shoulders",
+   "items": [
+    {
+     "name": "Thundercrest Pauldrons",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Justice Pauldrons",
+     "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Pauldrons of Zin-Azshari",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Back",
+   "items": [
+    {
+     "name": "Cloak of the Verdant Conclave",
+     "source": "Council of Thorns in Hyjal Summit"
+    },
+    {
+     "name": "Astral Veil",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    },
+    {
+     "name": "Sapphiron Drape",
+     "source": "Onyxia (Onyxia's Lair)"
+    }
+   ]
+  },
+  {
+   "slot": "Chest",
+   "items": [
+    {
+     "name": "Justice Chestguard",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Justice Breastplate",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Convergence Plate",
+     "source": "Anara Chillwind in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Wrists",
+   "items": [
+    {
+     "name": "Dream Prison Shackles",
+     "source": "Nythus the Dreambound in Hyjal Summit"
+    },
+    {
+     "name": "Bracers of Borrowed Power",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Soulforge Wristguards",
+     "source": "Tier 0.5 quest chain"
+    }
+   ]
+  },
+  {
+   "slot": "Hands",
+   "items": [
+    {
+     "name": "Suffocating Gauntlets",
+     "source": "Old Gloomlurker in Hyjal Summit"
+    },
+    {
+     "name": "Huntmaster's Gauntlets",
+     "source": "Sylvestris Dusksong in Hyjal Summit"
+    },
+    {
+     "name": "Justice Handguards",
+     "source": "Ravus and Darlissa in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Waist",
+   "items": [
+    {
+     "name": "Rootbound Girdle",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "Fallen World Girdle",
+     "source": "Umbrinoth in The Barrow Deeps"
+    },
+    {
+     "name": "Warder's Waistguard",
+     "source": "Crafted with Blacksmithing"
+    }
+   ]
+  },
+  {
+   "slot": "Legs",
+   "items": [
+    {
+     "name": "Justice Legguards",
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Sentinel's Lamellar Legguards",
+     "source": "Silverwing Sentinels (Exalted)"
+    },
+    {
+     "name": "Legguards of the Last Stand",
+     "source": "Time-Lost Battalion in Hyjal Summit"
+    }
+   ]
+  },
+  {
+   "slot": "Feet",
+   "items": [
+    {
+     "name": "Justice Sabatons",
+     "source": "Tracker Stillwind in Hyjal Summit"
+    },
+    {
+     "name": "Dreadbound Sabatons",
+     "source": "The Barrow Deeps, boss not confirmed yet"
+    },
+    {
+     "name": "Premier Knight-Champion's Chevalier Boots",
+     "source": "PvP Rank 9"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 1",
+   "items": [
+    {
+     "name": "Warden's Signet of Vigilance",
+     "source": "The Watchers (Exalted)"
+    },
+    {
+     "name": "Signet of Darkhallow",
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Ring of Violet Diamonds",
+     "source": "Amethrax in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Ring 2",
+   "items": [
+    {
+     "name": "Gloomrunner's Ring",
+     "source": "Old Gloomlurker (Hyjal Summit)"
+    },
+    {
+     "name": "Signet of Darkhallow",
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
+    },
+    {
+     "name": "Ring of Violet Diamonds",
+     "source": "Amethrax in The Barrow Deeps"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 1",
+   "items": [
+    {
+     "name": "Weakness Analyzer",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    },
+    {
+     "name": "The Lion Horn of Stormwind",
+     "source": "World drop"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Trinket 2",
+   "items": [
+    {
+     "name": "Seed of Eternity",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+    },
+    {
+     "name": "The Lion Horn of Stormwind",
+     "source": "World drop"
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
+    }
+   ]
+  },
+  {
+   "slot": "Main-Hand",
+   "items": [
+    {
+     "name": "Amalgamation Splitter",
+     "source": "The Wild King in Hyjal Summit"
+    },
+    {
+     "name": "Sageblade",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Hand of Edward the Odd",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Off-Hand",
+   "items": [
+    {
+     "name": "Bulwark of Lost Seasons",
+     "source": "Ancient of Decay in Hyjal Summit"
+    },
+    {
+     "name": "The Immovable Object",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+    },
+    {
+     "name": "Blackskull Shield",
+     "source": "World drop"
+    }
+   ]
+  },
+  {
+   "slot": "Libram",
+   "items": [
+    {
+     "name": "Libram of Fervor",
+     "source": "World drop"
+    },
+    {
+     "name": "Tenets of the Silver Hand",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Libram of Law",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
+    }
+   ]
+  }
+ ]
+}

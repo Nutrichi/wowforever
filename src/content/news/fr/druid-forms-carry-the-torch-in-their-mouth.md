@@ -50,3 +50,15 @@ Les joueurs ont montré la torche en Cat Form et en Travel Form. Elle fonctionne
 </div>
 
 L’emplacement du garde et l’heure à laquelle il apparaît sont dans le [guide de la Night Watchman's Torch](/fr/guides/night-watchmans-torch/).
+
+Comment obtenir la Night Watchman's Torch :
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 13 minutes.</span>
+    </span>
+  </button>
+</figure>

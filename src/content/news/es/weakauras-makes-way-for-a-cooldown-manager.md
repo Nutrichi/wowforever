@@ -23,6 +23,18 @@ El Cooldown Manager lee tus mejoras y barras de acción y muestra los hechizos q
 
 No es un sustituto completo. Los activadores personalizados, el seguimiento avanzado del combate y la ayuda con la rotación no son posibles con las nuevas reglas.
 
+Los cinco addons que Nutri usa en WoW Forever:
+
+<figure class="wf-embed" data-wf-video="UK0mZIoy9X0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The only 5 addons I use in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 7 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Más en el propio juego
 
 Las mismas Advanced Options tienen un **Damage Meter**, con un desplegable para lo que muestra y ventanas extra tras el engranaje. Un **Swing Timer** muestra cuándo llega el próximo ataque automático.

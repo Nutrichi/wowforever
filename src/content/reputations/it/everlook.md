@@ -14,6 +14,8 @@ rewards: "Nessuna ricompensa per livello; da Friendly le guardie ti aiutano, e i
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/classic/guide/neutral-faction-reputation-overview-wow-classic"
+video: "oBYBrhAdIfI"
+videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
 Everlook è un avamposto commerciale dei goblin dello Steamwheedle Cartel, all'incrocio delle principali rotte commerciali di Winterspring. Appartiene al cartello insieme a [Booty Bay](/it/reputations/booty-bay/), [Gadgetzan](/it/reputations/gadgetzan/) e [Ratchet](/it/reputations/ratchet/). La reputazione è aperta sia all'Alleanza sia all'Orda. Ogni personaggio parte da Neutral.
 

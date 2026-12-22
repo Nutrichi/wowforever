@@ -22,6 +22,8 @@ sources:
     url: "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040"
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide"
+video: "IZuGLEq_FNc"
+videoTitle: "Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)"
 ---
 Consumables stapelen in WoW Forever anders dan in Classic. Elixirs zijn niet meer opgesplitst in battle en guardian: ze stapelen zolang de stats verschillen. Deze gids toont wat je voor een raid kunt combineren, zodat je nooit een flask, elixir of maaltijd verspilt.
 

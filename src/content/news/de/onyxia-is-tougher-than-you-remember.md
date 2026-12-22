@@ -23,6 +23,18 @@ Onyxia ist in World of Warcraft: Forever nicht derselbe Kampf wie 2004. Das sagt
 
 "It may not be exactly as you remember it, but it will be similar", fasste Ryder zusammen.
 
+Der ganze Kampf mit 39 Spielern, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 14 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Bring 40 Spieler mit
 
 In Classic besiegten Gilden Onyxia bald mit deutlich weniger als 40 Spielern. In Forever ist der Kampf auf einen vollen Raid abgestimmt, und du willst alle 40 dabei haben. Die Entwickler fügten vorsichtig hinzu, dass kleinere Gruppen es später vielleicht schaffen, wenn die Charaktere stärker werden.

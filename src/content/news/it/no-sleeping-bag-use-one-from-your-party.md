@@ -19,6 +19,18 @@ Il Cozy Sleeping Bag richiede una catena di missioni da una a due ore in diverse
 
 Resta un minuto nel sacco e ottieni Well-Rested, l'1% di esperienza in più. Dopo tre minuti è il 3%, il massimo. Il buff dura due ore e resta quando muori. Funziona solo se sei nello stesso gruppo del proprietario del sacco. Vedi qualcuno che riposa in un sacco nel mondo aperto? Chiedi un invito e sdraiati accanto.
 
+Il tuo primo accampamento in 5 passi:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 9 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Il tuo sacco
 
 Ne vuoi uno tuo? La catena inizia al livello 14, a Westfall per l'Alleanza e in The Barrens per l'Orda. Ogni passo è nella nostra [guida al Cozy Sleeping Bag](/it/guides/cozy-sleeping-bag/). Come il buff si somma all'esperienza riposata, al cibo e ai campi è nella [guida all'esperienza](/it/guides/experience/).

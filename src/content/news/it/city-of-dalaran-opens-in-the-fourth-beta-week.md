@@ -33,6 +33,18 @@ Blizzard ha elencato le modifiche nelle note di sviluppo sui forum. La build por
 
 Come raggiungere il dungeon, con l'Alleanza dalle fogne e con l'Orda con una chiave, è nella [guida alla City of Dalaran](/it/guides/dungeons/city-of-dalaran/). Gli ultimi boss sono sopra il livello 30.
 
+Una run completa della City of Dalaran, vista da un healer:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 44 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Combattimento e Rage
 
 I giocatori possono di nuovo cambiare più armi nello stesso global cooldown, per esempio con una macro da un'arma a due mani a spada e scudo. Sono corretti diversi bug della Rage ottenuta subendo danni. La Rage dipendeva dalla salute del giocatore invece che da quella dell'attaccante, quindi più Stamina dava meno Rage. Assorbimenti, colpi critici e colpi schiaccianti ora contano correttamente.

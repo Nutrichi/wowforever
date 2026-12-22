@@ -3,7 +3,7 @@ title: "Dire Maul West"
 metaTitle: "Guía de Dire Maul West para WoW Forever: pilones, ruta y jefes"
 description: "Cómo hacer Dire Maul West en WoW Forever: la Crescent Key, los cinco pilones alrededor de la Prison of Immol'thar, cada jefe hasta Prince Tortheldrin y el camino al Athenaeum."
 short: "Guía"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: es
 manual: true
 sources:
@@ -67,6 +67,6 @@ Ponlo en una esquina. Arcane Blast empuja y reinicia la amenaza, así que el tan
 
 ## Lo que aún no se sabe
 
-- **Las recompensas** de las cuatro misiones en los datos de Forever.
+- **Las recompensas** de <a href="https://www.wowhead.com/forever/quest=7877">The Treasure of the Shen'dralar</a>.
 - **El botín**: ninguno de los 33 objetos de Classic está aún en los datos de Forever.
 - **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. En Classic, Lord Hel'nurath se invocaba en la prisión para el último paso de la montura épica del Warlock; no se sabe si esa misión existe en Forever.

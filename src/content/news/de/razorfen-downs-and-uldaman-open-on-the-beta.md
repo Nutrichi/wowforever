@@ -23,6 +23,18 @@ Die Excavation Site in den Wetlands ist laut den Notes für Level 26 bis 31. Jos
 
 Monster und Objekte in Hillsbrad Foothills, Ashenvale, den Wetlands, Duskwood und Thousand Needles erscheinen schneller wieder. Mulgore bekommt die Quest "Kyle's Gone Missing!", und Eskortquests lassen sich wieder mit 25 oder mehr Quests im Log starten.
 
+Wo du das Blut für die Quest Agamaggan's Blood in Razorfen Downs findest:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 3 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## PvP
 
 Die Honor-Kosten für PvP-Ausrüstung und Aufwertungsmarken steigen bei den meisten Gegenständen um etwa 50 %. Das Honor-Limit steigt von 15.000 auf 25.000, um Platz für die neuen Preise zu schaffen.

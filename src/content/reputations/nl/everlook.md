@@ -14,6 +14,8 @@ rewards: "Geen beloningen per standing; vanaf Friendly helpen de wachters je, en
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/classic/guide/neutral-faction-reputation-overview-wow-classic"
+video: "oBYBrhAdIfI"
+videoTitle: "How to get to Mount Hyjal in WoW Forever"
 ---
 Everlook is een handelspost van de goblins van het Steamwheedle Cartel, op het kruispunt van de belangrijkste handelsroutes van Winterspring. De post hoort bij het kartel, samen met [Booty Bay](/nl/reputations/booty-bay/), [Gadgetzan](/nl/reputations/gadgetzan/) en [Ratchet](/nl/reputations/ratchet/). De reputatie staat open voor Alliance en Horde. Elk personage begint op Neutral.
 

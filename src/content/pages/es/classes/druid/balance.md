@@ -163,6 +163,18 @@ Un Wrath que falla o es resistido no da cargas, y un Starfire sin cargas es tu l
 
 **Cuando te queda poco maná**, lanza solo Wrath: en Forever eso mantiene tu daño. Quita primero Moonfire, el hechizo más caro en un solo objetivo. Un High Order Skyborne usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259705"><img class="wf-wh__icon" src="/wh/ability_mage_incantersabsorbtion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Read Leyline</a>, y entre <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> y <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> sigues con Wrath. Usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=29166"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Innervate</a> hacia el 10% de maná, o dáselo a un sanador, que a menudo le saca más. Usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259799"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elune's Light</a> junto con una poción de poder con hechizos.
 
+Nutri farmea Zul'Farrak como Balance Druid por 60 a 70 de oro por hora:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 29 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cooldowns y utilidad
 
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2782"><img class="wf-wh__icon" src="/wh/spell_holy_removecurse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Remove Curse</a>** desde el nivel 24 y **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2893"><img class="wf-wh__icon" src="/wh/spell_nature_nullifypoison_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Abolish Poison</a>** desde el nivel 26 quitan maldiciones, Banes y venenos a tu grupo.

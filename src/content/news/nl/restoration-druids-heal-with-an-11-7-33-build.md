@@ -21,6 +21,18 @@ Omen of Clarity is nu basis en kan procken op spells, ongeveer twee keer per min
 
 HoTs van meerdere Druids stapelen op één doelwit, al verhindert een bug dat in sommige gevallen nog. Swiftmend gebruikt dan altijd de HoT met de meeste healing power, ongeacht welke Druid hem castte. Regrowth healt veel meer dan vroeger, en Feral Swiftness en Entangling Roots werken nu ook binnen.
 
+Acht bazen van Hyjal Summit op een avond, gezien door een Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 265 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## De build
 
 Gift of the Earthmother is het mijlpaaltalent op 11 punten. Het verlaagt de global cooldown van Rejuvenation, Wild Growth en Swiftmend met 0,5 seconde, zodat een Druid een raid veel sneller onder HoTs zet. Improved Regrowth is een van de talenten met de meeste waarde per punt. Tranquil Spirit en Improved Tranquility verliezen terrein.

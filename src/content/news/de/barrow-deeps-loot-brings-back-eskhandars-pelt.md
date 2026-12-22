@@ -28,6 +28,18 @@ Die erste Beute der Barrow Deeps in World of Warcraft: Forever ist bekannt. Chil
 
 Von Ravus and Darlissa, Del'lynar Songwood und Sonya Darkhallow ist noch nichts bekannt.
 
+Die ersten Bosse der Barrow Deeps vor den Nerfs, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 201 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Einen Blick wert
 
 - **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>.** Plattenstiefel mit bis zu 66 Heilung auf Itemlevel 75: ein sehr seltener Drop, wie manche Items in Hyjal Summit.

@@ -3,7 +3,7 @@ title: "Blackfathom Deeps"
 metaTitle: "Blackfathom Deeps in WoW Forever: loot, bazen en drops"
 description: "Elke drop in Blackfathom Deeps in WoW Forever: de loot van alle zeven de bazen van Ghamoo-ra tot Aku'mai, de nieuwe loot van Lorgus Jett, de blauwe drops van de monsters en de beloningen van de quests."
 short: "Blackfathom Deeps"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Waar is de ingang van Blackfathom Deeps?"
     a: "In het noordwesten van Ashenvale, in verzonken ruïnes van de Night Elves aan de Zoram Strand, op /way 14.5 14.6. Zwem door de poel onderaan en volg een smalle grot vol elite naga naar het portaal."
   - q: "Heeft Blackfathom Deeps quests voor beide facties?"
-    a: "Ja. De Horde heeft zes quests en de Alliance vijf. Blackfathom Villainy bestaat in een versie voor elke factie en begint in de dungeon."
+    a: "Ja. De Horde en de Alliance hebben er elk zes, plus één voor beide. Blackfathom Villainy bestaat in een versie voor elke factie en begint in de dungeon."
   - q: "Is de loot van Blackfathom Deeps veranderd in WoW Forever?"
     a: "Ja. Bijna elke drop van een baas is nu blauw, en veel items voor casters ruilen Intellect in voor spell damage en healing. Strike of the Hydra kreeg een veel sterker effect."
 sources:

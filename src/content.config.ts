@@ -168,6 +168,9 @@ const reputations = defineCollection({
     method: z.string(),
     /** Eén zin voor de rij: wat er te halen is. */
     rewards: z.string(),
+    /** An own video in the sidebar (YouTube id and title); without it Nutri's newest video (22 December 2026). */
+    video: z.string().regex(/^[\w-]{11}$/).optional(),
+    videoTitle: z.string().optional(),
     sources: sourcesField,
   }),
 });

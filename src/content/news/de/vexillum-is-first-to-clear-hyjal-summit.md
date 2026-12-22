@@ -22,3 +22,15 @@ Die Allianz-Gilden Numen und Progress lagen einen großen Teil der Nacht vorn. B
 Onyxia's Lair, seit Classic kaum verändert, ist schon an viele Gilden gefallen. Die Barrow Deeps sind noch nicht durchgespielt: Ihre letzten drei Bosse sitzen hinter einer Tür, die Ruf bei The Watchers verlangt, also erreicht sie in der ersten Woche niemand. Wie [Trash das beschleunigt](/de/news/barrow-deeps-trash-gives-reputation-to-friendly/), steht in unserem anderen Beitrag.
 
 Der Aufbau des Raids, die ersten Bosse und die bisher gefundene Beute stehen in unserem [Guide zu Hyjal Summit](/de/guides/raids/hyjal-summit/).
+
+Acht Bosse von Hyjal Summit an einem Abend, aus der Sicht eines Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 265 Minuten.</span>
+    </span>
+  </button>
+</figure>

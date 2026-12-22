@@ -32,6 +32,18 @@ The Excavation Site opened [a week earlier](/news/excavation-site-opens-city-of-
 
 Hornbeam Heft and Ironwood Destroyer lose weapon damage and get spell power instead of most of their old stats.
 
+A full run through the Excavation Site, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 25 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Two amulets and two cloaks
 
 Amulet of Vengeance and Amulet of Forgiveness, both of item level 43, also go from rare to uncommon. Vengeance drops from 8 Strength and 10 Stamina to 6 and 7. Forgiveness loses 8 Intellect and 10 Spirit for 7 Spirit, up to 13 healing and up to 4 spell damage. Which quest gives them, is not in the data of the build.

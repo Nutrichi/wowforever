@@ -36,6 +36,18 @@ Un panneau affiche l’étape suivante et une flèche indique le chemin. Journey
 
 Journey fonctionne sans TomTom et tourne à côté de Questie et d’ElvUI. Les quêtes difficiles peuvent être passées, et le parcours s’adapte quand une quête n’est plus disponible. Les étapes nomment la récompense de quête pour votre classe.
 
+Journey en 9 minutes, testé par Nutri :
+
+<figure class="wf-embed" data-wf-video="rqPdJwVbzcI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Journey: Review of the Leveling Addon for WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Qui fait les parcours
 
 Les parcours pour Forever sont signés Alenya, speedrunner de Classic qui écrit des guides de 1 à 60 depuis huit ans, avec une équipe de speedrunners détenteurs de records et d’experts des classes.

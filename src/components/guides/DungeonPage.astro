@@ -15,7 +15,7 @@ import type { Locale } from '../../i18n/ui';
 import { dungeonT } from '../../i18n/dungeon';
 import { pagePath } from '../../lib/pages';
 import { Image } from 'astro:assets';
-import { dungeonData, dungeonTabKey, dungeonText, way, type DungeonPlace, type DungeonQuest, type DungeonTab } from '../../lib/dungeons';
+import { dungeonData, dungeonTabKey, dungeonText, questRows, way, type DungeonPlace, type DungeonQuest, type DungeonTab } from '../../lib/dungeons';
 import DungeonMap from './DungeonMap.astro';
 
 // Schermafdrukken bij een quest staan in de tekstdata als bestandsnaam uit assets/posts.
@@ -34,11 +34,12 @@ const d = dungeonData(slug);
 const text = dungeonText(slug, locale);
 if (!d || !text) throw new Error(`Geen dungeondata voor ${slug}`);
 
+const questCount = questRows(d).length;
 const nf = new Intl.NumberFormat(locale);
 const itemCount = new Set([...d.bosses.flatMap((b) => b.items), ...d.loose]).size;
 const tabs: { key: DungeonTab; label: string; count?: number }[] = [
   { key: 'loot', label: t('tabLoot'), count: itemCount },
-  { key: 'quests', label: t('tabQuests'), count: d.quests.length },
+  { key: 'quests', label: t('tabQuests'), count: questCount },
   { key: 'guide', label: t('tabGuide') },
 ];
 const tabHref = (key: DungeonTab) => pagePath(dungeonTabKey(slug, key), locale);
@@ -72,7 +73,7 @@ function placeLine(p: DungeonPlace): string {
     <div><dt>{t('group')}</dt><dd>{t('groupSize', { n: text.group ?? 5 })}</dd></div>
     <div><dt>{t('bosses')}</dt><dd>{d.bosses.length}</dd></div>
     <div><dt>{t('items')}</dt><dd>{itemCount}</dd></div>
-    <div><dt>{t('quests')}</dt><dd>{d.quests.length}</dd></div>
+    <div><dt>{t('quests')}</dt><dd>{questCount}</dd></div>
   </dl>
   <p class="wf-dng__entrance"><strong>{t('entrance')}.</strong> {text.entrance}</p>
 
@@ -132,7 +133,7 @@ function placeLine(p: DungeonPlace): string {
 {tab === 'quests' && (
   <div class="wf-gprose wf-dng__body">
     <slot />
-    {d.quests.length === 0 ? <p>{t('noQuests')}</p> : (
+    {questCount === 0 ? <p>{t('noQuests')}</p> : d.quests.length > 0 && (
       <>
         <p>{t('questsIntro', { n: d.quests.length })}</p>
         <table>
@@ -217,6 +218,17 @@ function placeLine(p: DungeonPlace): string {
 
 {tab === 'guide' && (
   <div class="wf-gprose wf-dng__body">
+    {/* Buit per baas meteen bovenaan de gids (22 december 2026): wie hier landt, ziet dat er meer is dan de route. */}
+    {lootTabs.length > 0 && (
+      <nav class="wf-dloot__tabs" aria-label={t('lootPerBoss')} data-pagefind-ignore>
+        <span class="wf-dloot__lead">{t('lootPerBoss')}</span>
+        {lootTabs.map((x) => (
+          <a class="wf-dloot__tab" href={`${tabHref('loot')}#${x.id}`}>
+            {x.n !== undefined && <span class="wf-dloot__num">{x.n}</span>}{x.label}<span class="wf-dloot__count">{x.count}</span>
+          </a>
+        ))}
+      </nav>
+    )}
     <DungeonMap locale={locale} slug={slug} data={d} />
     <slot />
   </div>
@@ -298,6 +310,7 @@ function placeLine(p: DungeonPlace): string {
   }
   .wf-gprose .wf-dloot__tab:hover { border-color: var(--wf-accent-deep); color: var(--wf-ink); }
   .wf-gprose .wf-dloot__tab[aria-current='true'] { background: var(--wf-accent-wash); border-color: var(--wf-accent-deep); color: var(--wf-accent-bright); }
+  .wf-dloot__lead { align-self: center; flex: none; margin-right: 4px; font-size: 14px; font-weight: 600; color: var(--wf-ink); }
   .wf-dloot__num { font-family: var(--wf-display); font-weight: 700; color: var(--wf-accent); }
   .wf-dloot__count { font-size: 12px; color: var(--wf-label); }
   .wf-dloot__tab[aria-current='true'] .wf-dloot__count { color: var(--wf-accent); }

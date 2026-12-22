@@ -33,6 +33,18 @@ Blizzard zette de wijzigingen in de ontwikkelnotities op de forums. De build bre
 
 Hoe je de dungeon bereikt, als Alliance door de riolen en als Horde met een sleutel, staat in de [gids over de City of Dalaran](/nl/guides/dungeons/city-of-dalaran/). De laatste bazen liggen boven level 30.
 
+Een volledige run door de City of Dalaran, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 44 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gevechten en Rage
 
 Spelers kunnen weer meerdere wapens wisselen binnen één global cooldown, bijvoorbeeld met een macro van een tweehandig wapen naar een zwaard en schild. Enkele bugs in de Rage die je krijgt door schade zijn opgelost. Rage hing af van de gezondheid van de speler in plaats van die van de aanvaller, dus meer Stamina gaf minder Rage. Absorbs, critical strikes en crushing blows tellen nu correct mee.

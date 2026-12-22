@@ -163,6 +163,18 @@ Een Wrath die mist of geresist wordt, geeft geen charges, en een Starfire zonder
 
 **Als je mana opraakt**, cast je alleen nog Wrath: in Forever houdt dat je schade op peil. Laat eerst Moonfire vallen, de duurste spell op één doel. Een High Order Skyborne gebruikt <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259705"><img class="wf-wh__icon" src="/wh/ability_mage_incantersabsorbtion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Read Leyline</a>, en tussen <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> door hou je Wrath gaande. Gebruik <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=29166"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Innervate</a> rond 10% mana, of geef hem aan een healer, die er vaak meer aan heeft. Gebruik <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259799"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elune's Light</a> samen met een spell power-potion.
 
+Nutri farmt Zul'Farrak als Balance Druid voor 60 tot 70 gold per uur:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 29 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cooldowns en utility
 
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2782"><img class="wf-wh__icon" src="/wh/spell_holy_removecurse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Remove Curse</a>** vanaf level 24 en **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2893"><img class="wf-wh__icon" src="/wh/spell_nature_nullifypoison_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Abolish Poison</a>** vanaf level 26 halen curses, Banes en poisons van je groep.

@@ -24,7 +24,8 @@ import { pageT } from '../../i18n/pages';
 import { guideT } from '../../i18n/guides';
 import GuidesHub from '../guides/GuidesHub.astro';
 import ForeverTimeline from './ForeverTimeline.astro';
-import DungeonBand from '../guides/DungeonBand.astro';
+import DungeonOverview from '../guides/DungeonOverview.astro';
+import TopicPage from '../guides/TopicPage.astro';
 import PartnerBlock from '../PartnerBlock.astro';
 import CompareLink from '../CompareLink.astro';
 // Advertenties geparkeerd (Nutri, 20 oktober 2026); zie config/ads.ts.
@@ -32,13 +33,18 @@ import CompareLink from '../CompareLink.astro';
 import DungeonPage from '../guides/DungeonPage.astro';
 import TradeskillNav from '../tradeskills/TradeskillNav.astro';
 import { tsData } from '../../lib/tradeskills-forever';
-import { hubCategories } from '../../config/guides-hub';
-import { breadcrumbJsonLd, publisherJsonLd } from '../../lib/structured-data';
+import { isTopicOverview, topicModel, topicOf, topicPageKey } from '../../lib/guide-topics';
+import { topics as topicConfig } from '../../config/guide-topics';
+import { topicTexts } from '../../i18n/guide-topics';
+import { authorJsonLd, breadcrumbJsonLd, publisherJsonLd } from '../../lib/structured-data';
 import { isoDate, longDate } from '../../lib/date';
 import { pageImage } from '../../lib/page-image';
 import { guidesRssPath } from '../../lib/rss';
 import '../../styles/guides.css';
 import { latestVideo } from '../../lib/youtube';
+import GuideAside from '../GuideAside.astro';
+import GuideShell from '../guides/GuideShell.astro';
+import Byline from '../Byline.astro';
 
 interface Props {
   locale: Locale;
@@ -57,9 +63,10 @@ const data = page.entry.data as { toc?: boolean; video?: string; videoTitle?: st
 // The sidebar with video and Contents on every page with three or more sections (Nutri, 18 November 2026: "Do this for all pages").
 const h2s = headings.filter((h) => h.depth === 2);
 const split = data.toc || h2s.length >= 3;
-const toc = split ? h2s : [];
+// Het dungeonoverzicht heeft zijn secties in het menu links (GuideShell), dus daar alleen de video.
+const toc = split && pageKey !== 'guides/dungeons' ? h2s : [];
 // A page with a table of contents and no guide video of its own shows Nutri's newest video (no stream, no Short; Nutri, 18 November 2026).
-const asideVideo = split ? (data.video ? { id: data.video, title: data.videoTitle ?? page.title } : latestVideo ? { id: latestVideo.id, title: latestVideo.title } : null) : null;
+const asideVideo = split || isTopicOverview(pageKey) ? (data.video ? { id: data.video, title: data.videoTitle ?? page.title } : latestVideo ? { id: latestVideo.id, title: latestVideo.title } : null) : null;
 const t = pageT(locale);
 const g = guideT(locale);
 const ui = useTranslations(locale);
@@ -95,27 +102,20 @@ const groupMembers = groupKey
   ? all.filter((other) => other.key === groupKey || (other.key.startsWith(`${groupKey}/`) && depth(other.key) === depth(groupKey) + 1))
   : [];
 /*
- * Bij de gidsen (19 oktober 2026, Nutri: "This is messy"): geen rij met alle
- * gidsen op alfabet meer, maar alleen de gidsen uit dezelfde categorie van de
- * hub (config/guides-hub.ts). De hub zelf heeft zijn tabs en geen chips.
+ * De gidsen hebben sinds 22 december 2026 geen chips meer: het menu links (GuideShell.astro)
+ * toont de zes onderwerpen en de gidsen uit dezelfde groep (config/guide-topics.ts). Alleen de
+ * levelserie van de Skyborne Druid houdt zijn chips, want dat zijn delen van een gids.
  */
-const top = parts[1];
-const category = folder === 'guides' && top
-  ? hubCategories.find((cat) => cat.cards.some((card) => card.key === top || card.key.startsWith(`${top}/`)))
-  : undefined;
-const categoryMembers = category
-  ? category.cards
-    .filter((card) => !card.key.startsWith('/'))
-    .map((card) => all.find((other) => other.key === `guides/${card.parts?.[0] ?? card.key}`))
-    .filter((other): other is (typeof all)[number] => !!other)
-  : [];
+const topicHit = folder === 'guides' || pageKey === 'forever' ? topicOf(pageKey) : undefined;
+const isTopicPage = pageKey === 'guides/dungeons' || isTopicOverview(pageKey);
+const shell = folder === 'guides' || pageKey === 'forever';
 // Een Forever-tradeskill toont de twaalf tradeskills en zijn tabs (TradeskillNav), geen chips.
 const tsSkill = pageKey.startsWith('tradeskills/forever/') ? pageKey.split('/')[2] : '';
-const members = !hasChips || pageKey === 'guides' || (tsSkill && tsData(tsSkill)) ? []
-  : groupKey && groupMembers.length <= maxGroupChips
-    ? groupMembers
-    : folder === 'guides'
-      ? categoryMembers
+const members = !hasChips || pageKey === 'guides' || isTopicPage || (tsSkill && tsData(tsSkill)) ? []
+  : shell && groupKey !== 'guides/leveling'
+    ? []
+    : groupKey && groupMembers.length <= maxGroupChips
+      ? groupMembers.filter((other) => !isTopicOverview(other.key))
       : all.filter((other) => (other.key === folder || other.key.startsWith(`${folder}/`)) && depth(other.key) <= 2);
 
 const crumbs = [{ name: ui('crumb.home'), path: localizePath('', locale) }];
@@ -133,6 +133,11 @@ if (folder === 'tradeskills') {
 if (folder === 'classes') {
   crumbs.push({ name: ui('nav.classes'), path: pagePath('classes', locale) });
 }
+// Het onderwerp tussen Gidsen en een gids van het eerste niveau (22 december 2026): Gidsen / Reizen en wereld / Flight Paths.
+if (topicHit && !isTopicPage) {
+  const parent = all.find((other) => other.key === topicPageKey(topicHit.topic));
+  if (parent && !pageKey.startsWith(`${parent.key}/`)) crumbs.push({ name: parent.short, path: parent.href });
+}
 // Tussenliggende pagina's, zoals Dungeons tussen Gidsen en een dungeon.
 for (let i = 2; i < parts.length; i++) {
   const parent = all.find((other) => other.key === parts.slice(0, i).join('/'));
@@ -144,6 +149,18 @@ const hideSources = folder === 'guides' || folder === 'tradeskills' || folder ==
 const canonical = new URL(page.href, Astro.site ?? 'https://wowforever.be').href;
 const shareImage = pageImage(page);
 const imageUrl = shareImage ? new URL(shareImage.src, Astro.site ?? 'https://wowforever.be').href : undefined;
+/* De hub en de onderwerpen geven hun gidsen ook als ItemList: de zes onderwerpen, of de gidsen van het onderwerp. */
+const listed = pageKey !== 'guides' && !isTopicPage ? [] : (await topicModel(locale)).topics.flatMap((topic) =>
+  pageKey === 'guides'
+    ? [{ name: topic.title, href: topic.href }]
+    : topicPageKey(topic.key) === pageKey ? topic.groups.flatMap((group) => group.cards) : []);
+const topicKey = topicConfig.find((topic) => topicPageKey(topic.key) === pageKey)?.key;
+// Alles onder /guides/ staat naast het menu; de andere pagina's hebben geen linkerkolom.
+const Shell = shell ? GuideShell : Fragment;
+const shellProps = shell ? {
+  locale, pageKey, video: asideVideo, toc: isTopicPage ? [] : toc,
+  extra: pageKey === 'guides/dungeons' ? [{ slug: 'quests', text: topicTexts[locale].everyQuest }, ...h2s] : [],
+} : {};
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -156,10 +173,23 @@ const jsonLd = {
       dateModified: isoDate(page.updated),
       inLanguage: localeTags[page.lang],
       mainEntityOfPage: canonical,
-      author: publisherJsonLd(Astro.site),
+      author: authorJsonLd(),
       publisher: publisherJsonLd(Astro.site),
       ...(imageUrl ? { image: [imageUrl] } : {}),
     },
+    ...(listed.length
+      ? [{
+        '@type': 'ItemList',
+        name: page.title,
+        numberOfItems: listed.length,
+        itemListElement: listed.map((item, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: item.name,
+          url: new URL(item.href, Astro.site ?? 'https://wowforever.be').href,
+        })),
+      }]
+      : []),
     ...(page.faq.length
       ? [{
         '@type': 'FAQPage',
@@ -195,15 +225,23 @@ const jsonLd = {
       <span class="wf-gdetail__diamond" style="--wf-diamond: #e0b77a;" aria-hidden="true"></span>
       <div>
         <h1 class="wf-gdetail__title">{page.title}</h1>
-        {/* Geen datum onder de titel in de gidsen (19 oktober 2026, Nutri: "Useless"). De datum blijft in de JSON-LD. */}
-        {folder !== 'guides' && (
+        {/* Geen datum onder de titel in de gidsen (19 oktober 2026, Nutri: "Useless"). De datum blijft in de JSON-LD.
+            Op de hub en de onderwerpen ook geen "By Nutri" (Nutri, 22 december 2026). */}
+        {pageKey !== 'guides' && !isTopicPage && (
           <p class="wf-gdetail__meta">
-            <time datetime={isoDate(page.updated)}>{t('updated', { date: longDate(page.updated, locale) })}</time>
+            <Byline locale={locale} />
+            {folder !== 'guides' && (
+              <>
+                <span aria-hidden="true"> · </span>
+                <time datetime={isoDate(page.updated)}>{t('updated', { date: longDate(page.updated, locale) })}</time>
+              </>
+            )}
           </p>
         )}
       </div>
     </header>
 
+    <Shell {...shellProps}>
     {members.length > 1 && (
       <nav class="wf-gchips" aria-label={t('otherPages')} data-pagefind-ignore>
         {members.map((other) => (
@@ -217,37 +255,24 @@ const jsonLd = {
     {/* De tijdlijn van Forever, van de beta tot de zomer van 2027 (19 oktober 2026). */}
     {pageKey === 'forever' && <ForeverTimeline locale={locale} />}
 
-    {/* De levelband van alle dungeons, sinds 19 oktober 2026 hier en niet meer op de hub. */}
-    {pageKey === 'guides/dungeons' && <DungeonBand locale={locale} />}
+    {/* Alle dungeons met beeld per levelband, en elke quest uit de data (22 december 2026). */}
+    {pageKey === 'guides/dungeons' && <DungeonOverview locale={locale} />}
 
     {dungeon
       ? <DungeonPage locale={locale} slug={dungeon.slug} tab={dungeon.tab}><Content /></DungeonPage>
-      : pageKey !== 'guides' && (split ? (
+      : isTopicOverview(pageKey) && topicKey ? (
+        <TopicPage locale={locale} topic={topicKey}>
+          {topicKey === 'leveling' && (
+            <div slot="after">
+              <PartnerBlock locale={locale} partner="restedxp" />
+              <PartnerBlock locale={locale} partner="journey" next />
+              <PartnerBlock locale={locale} partner="levelingapp" next />
+            </div>
+          )}
+        </TopicPage>
+      ) : pageKey !== 'guides' && (split && !shell ? (
         <div class="wf-gsplit">
-          {/* The sidebar shows the video; the same video in the text would show twice, so it hides there. */}
-          {asideVideo && <style set:html={`.wf-gsplit .wf-gprose figure[data-wf-video="${asideVideo.id}"] { display: none; }`} />}
-          <aside class="wf-gaside" data-pagefind-ignore>
-            {asideVideo && (
-              <figure class="wf-embed" data-wf-video={asideVideo.id}>
-                <button type="button" class="wf-embed__play">
-                  <span class="wf-embed__icon" aria-hidden="true"></span>
-                  <span class="wf-embed__text">
-                    <span class="wf-embed__title">{asideVideo.title}</span>
-                    <span class="wf-embed__meta">{t('playVideo')}</span>
-                  </span>
-                </button>
-              </figure>
-            )}
-            {toc.length > 0 && (
-              <nav class="wf-toc" aria-label={t('tocTitle')} data-wf-toc>
-                <p class="wf-toc__title">{t('tocTitle')}</p>
-                <ol class="wf-toc__list">
-                  {toc.map((h, i) => <li><a href={`#${h.slug}`} data-toc-link={h.slug}>{i + 1}. {h.text}</a></li>)}
-                </ol>
-                <a class="wf-toc__top" href="#">{t('backToTop')}</a>
-              </nav>
-            )}
-          </aside>
+          <GuideAside locale={locale} video={asideVideo} toc={toc} />
           <div class="wf-gprose">
             <Content />
           </div>
@@ -262,7 +287,7 @@ const jsonLd = {
         Terugzetten: data-wf-ads={folder === 'guides' ? '' : undefined} op wf-gprose hierboven, en
     {folder === 'guides' && !dungeon && pageKey !== 'guides' && <AdPlacer locale={locale} mode="guide" />} */}
 
-    {/* De hub /guides/ toont onder de inleiding kaarten per categorie (10 oktober 2026). */}
+    {/* De hub /guides/: zoeken en zes onderwerpen (22 december 2026). */}
     {pageKey === 'guides' && <GuidesHub locale={locale} />}
 
     {page.faq.length > 0 && (
@@ -315,6 +340,7 @@ const jsonLd = {
         ))}
       </p>
     )}
+    </Shell>
   </article>
 </BaseLayout>
 
@@ -342,33 +368,4 @@ const jsonLd = {
   import '../../scripts/post-video';
   // Beelden in de tekst groot bekijken, net als in een post (18 oktober 2026).
   import '../../scripts/guide-lightbox';
-</script>
-
-<script>
-  // Highlight the section you are reading in the table of contents (Mobalytics style, 18 November 2026).
-  const toc = document.querySelector('[data-wf-toc]');
-  if (toc) {
-    const links = [...toc.querySelectorAll<HTMLAnchorElement>('[data-toc-link]')];
-    const heads = links
-      .map((link) => document.getElementById(link.dataset.tocLink ?? ''))
-      .filter((h): h is HTMLElement => !!h);
-    const list = toc.querySelector<HTMLElement>('.wf-toc__list');
-    let current = '';
-    const update = () => {
-      let id = heads[0]?.id ?? '';
-      for (const h of heads) if (h.getBoundingClientRect().top < Math.max(180, innerHeight * 0.35)) id = h.id;
-      if (id === current) return;
-      current = id;
-      for (const link of links) {
-        const on = link.dataset.tocLink === id;
-        link.classList.toggle('is-active', on);
-        if (on && list) {
-          const top = link.offsetTop - list.offsetTop - list.clientHeight / 2 + link.offsetHeight / 2;
-          list.scrollTo({ top, behavior: 'smooth' });
-        }
-      }
-    };
-    addEventListener('scroll', update, { passive: true });
-    update();
-  }
 </script>

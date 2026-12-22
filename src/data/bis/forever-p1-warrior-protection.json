@@ -18,11 +18,11 @@
     },
     {
      "name": "Thaloruun, Crown of the Wild King",
-     "source": "The Wild King in Mount Hyjal"
+     "source": "The Wild King in Hyjal Summit"
     },
     {
      "name": "Helm of the Unbreakable",
-     "source": "Elder Minderel in Mount Hyjal"
+     "source": "Elder Minderel in Hyjal Summit"
     }
    ]
   },
@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "Gorget of Remorse",
-     "source": "Nythus the Dreambound in Mount Hyjal"
+     "source": "Nythus the Dreambound in Hyjal Summit"
     },
     {
      "name": "Locket of Forbidden Love",
@@ -52,11 +52,11 @@
     },
     {
      "name": "Thundercrest Pauldrons",
-     "source": "Sylvestris Dusksong in Mount Hyjal"
+     "source": "Sylvestris Dusksong in Hyjal Summit"
     },
     {
      "name": "Premier Marshal's Plate Shoulderguards",
-     "source": "Rank 13 PVP"
+     "source": "PvP Rank 13"
     }
    ]
   },
@@ -65,15 +65,15 @@
    "items": [
     {
      "name": "Cloak of the Unerring",
-     "source": "Tracker Stillwind in Mount Hyjal"
+     "source": "Tracker Stillwind in Hyjal Summit"
     },
     {
      "name": "Cloak of the Verdant Conclave",
-     "source": "Council of Thorns in Mount Hyjal"
+     "source": "Council of Thorns in Hyjal Summit"
     },
     {
      "name": "Regent's Veil",
-     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+     "source": "Onyxia (Onyxia's Lair)"
     }
    ]
   },
@@ -90,7 +90,7 @@
     },
     {
      "name": "Premier Warlord's Mortarplate Armor",
-     "source": "Rank 13 PVP"
+     "source": "PvP Rank 13"
     }
    ]
   },
@@ -99,15 +99,15 @@
    "items": [
     {
      "name": "Bracers of Royal Authority",
-     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+     "source": "Onyxia (Onyxia's Lair)"
     },
     {
      "name": "Bearclaw Bracers",
-     "source": "Elder Minderel in Mount Hyjal"
+     "source": "Elder Minderel in Hyjal Summit"
     },
     {
      "name": "Marshal's Plate Bracers",
-     "source": "Rank 8 PVP"
+     "source": "PvP Rank 8"
     }
    ]
   },
@@ -120,11 +120,11 @@
     },
     {
      "name": "Talons of the Iron Raven",
-     "source": "The Barrows Deep"
+     "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
      "name": "Premier Champion's Mortarplate Gauntlets",
-     "source": "Rank 10 PVP"
+     "source": "PvP Rank 10"
     }
    ]
   },
@@ -133,7 +133,7 @@
    "items": [
     {
      "name": "Shattering Star Girdle",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Winterhide Cinch",
@@ -141,7 +141,7 @@
     },
     {
      "name": "Premier Knight-Captain's Plate Girdle",
-     "source": "Rank 8 PVP"
+     "source": "PvP Rank 8"
     }
    ]
   },
@@ -256,7 +256,7 @@
     },
     {
      "name": "Deathbringer",
-     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+     "source": "Onyxia (Onyxia's Lair)"
     },
     {
      "name": "Amalgamation Splitter",
@@ -269,15 +269,15 @@
    "items": [
     {
      "name": "Bulwark of Lost Seasons",
-     "source": "Ancient of Decay in Mount Hyjal"
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Premier Grand Marshal's Aegis",
-     "source": "Rank 14 PVP"
+     "source": "PvP Rank 14"
     },
     {
      "name": "The Immovable Object",
-     "source": "Stormpike Guard (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     }
    ]
   },
@@ -294,7 +294,7 @@
     },
     {
      "name": "Dragonslayer's Javelin",
-     "source": "Onyxia in Onyxia's Lair Head of Onyxia"
+     "source": "Onyxia (Onyxia's Lair)"
     }
    ]
   }

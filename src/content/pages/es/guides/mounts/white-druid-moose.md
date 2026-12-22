@@ -25,6 +25,18 @@ White Druid Moose es una montura nueva en World of Warcraft: Forever.
 | Fuente | Aún no se sabe |
 | Nueva en Forever | sí |
 
+La muerte de The Wild King y la caída del moose, en la raid de Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 20 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cómo conseguirla
 
 Los archivos del juego WoW Forever contienen esta montura, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren.

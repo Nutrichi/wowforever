@@ -3,7 +3,7 @@ title: "Stratholme Undead"
 metaTitle: "Stratholme Undead guide for WoW Forever: route, ziggurats and bosses"
 description: "How to run the Undead side of Stratholme in WoW Forever: the Key to the City, the three ziggurats, Slaughter Square and every boss up to Baron Rivendare."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern"
@@ -71,6 +71,6 @@ Go in together: the door closes. The tank takes him to the back right, with his 
 
 ## What is not known yet
 
-- **The rewards** of the eight quests in the Forever data.
-- **The loot**: 35 of the 53 Classic items are not in the Forever data yet, and the drop of Deathcharger's Reins is not known.
+- **The rewards** of <a href="https://www.wowhead.com/forever/quest=6163">Ramstein</a>.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing, and the drop of Deathcharger's Reins is not known.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them. Behind a gate in Slaughter Square a closed portal to Naxxramas could be seen in Classic; what Forever does with it, is not known.

@@ -3,7 +3,7 @@ title: "Dire Maul East"
 metaTitle: "De gids van Dire Maul East voor WoW Forever: route, Pusillin en bazen"
 description: "Zo speel je Dire Maul East in WoW Forever: de drie ingangen, de achtervolging van Pusillin voor de Crescent Key, Old Ironbark en elke baas tot Alzzin the Wildshaper."
 short: "Gids"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -55,6 +55,6 @@ Ruim eerst de Warpwood Crushers op de helling op, anders doen ze mee. Alzzin wis
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de vijf quests in de data van Forever.
-- **De loot**: geen van de 24 items uit Classic staat al in de data van Forever.
-- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. In Classic werd Isalien hier opgeroepen voor de quests van Tier 0.5; of die quests in Forever bestaan, is niet bekend.
+- **De beloningen** van <a href="https://www.wowhead.com/forever/quest=5526">Shards of the Felvine</a>.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
+- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> wordt in de zaal van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/).

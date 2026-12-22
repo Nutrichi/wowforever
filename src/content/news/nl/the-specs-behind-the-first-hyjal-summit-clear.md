@@ -43,6 +43,18 @@ Vexillum wisselde tussen bazen een paar spelers, maar de meeste gevechten gebrui
 - **Geen Discipline Priest.** Prayer of Mending is sterk genoeg om twee Holy Priests mee te nemen.
 - **Twee hybrides.** De Feral Druid tankte als er een tweede tank nodig was en deed de rest van de tijd schade in Cat Form. De Fire Mage castte Scorch in plaats van Fireball om langer met zijn mana te doen.
 
+Acht bazen van Hyjal Summit op een avond, gezien door een Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 265 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wissels voor één baas
 
 - Voor de **Council of Thorns** maakte de Holy Paladin plaats voor een Restoration Shaman, kwam er een extra Balance Druid met Overgrowth bij, en ging een Warlock Demonology om Lady Starsong te tanken.

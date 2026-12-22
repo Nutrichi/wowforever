@@ -26,3 +26,15 @@ Los dos botines son azules, y la [guía de The Deadmines](/es/guides/dungeons/th
 El <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=285281"><img class="wf-wh__icon" src="/wh/inv_hammer_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanite Blacksmith Hammer</a> es un arma arrojadiza para Blacksmiths, que pide Blacksmithing 270. Tiene probabilidad de aturdir al objetivo durante 1 segundo al golpear. Según su tooltip, también sirve como <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=5956"><img class="wf-wh__icon" src="/wh/inv_hammer_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blacksmith Hammer</a>, así que el martillo viejo ya no ocupa un hueco en la bolsa. Cómo se aprende la receta, aún no se sabe.
 
 Estos objetos son mejoras que no siempre añaden poder. Es la progresión horizontal que busca Forever.
+
+Una run completa de las Deadmines, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 54 minutos.</span>
+    </span>
+  </button>
+</figure>

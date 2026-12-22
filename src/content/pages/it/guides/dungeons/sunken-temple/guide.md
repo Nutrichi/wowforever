@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
-metaTitle: "Guida al Sunken Temple per WoW Forever: percorso, troll e boss"
-description: "Come fare il Sunken Temple in WoW Forever: l’ingresso dallo Swamp of Sorrows, Atal'alarion e i santuari, i sei guardiani troll, i draghi, Eranikus e l’Avatar of Hakkar."
+metaTitle: "Guida al Sunken Temple, WoW Forever: mappa, bottino per boss, missioni"
+description: "Il Sunken Temple in WoW Forever: una mappa con i boss, un video, il bottino per boss, tutte le missioni passo passo e il percorso fino a Eranikus."
 short: "Guida"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: it
 manual: true
 sources:
@@ -72,6 +72,5 @@ In Classic ogni classe aveva una missione qui, per esempio Destroy Morphaz per i
 
 ## Cosa non si sa ancora
 
-- **Le ricompense** delle nove missioni nei dati di Forever.
-- **Il bottino**: 18 dei 25 oggetti di Classic non sono ancora nei dati di Forever.
+- **Il bottino**: non tutti gli oggetti di Classic sono già nei dati di Forever; la lista del bottino mostra quelli che mancano.
 - **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno.

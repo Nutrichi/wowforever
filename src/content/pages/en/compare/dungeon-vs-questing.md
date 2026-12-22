@@ -14,6 +14,8 @@ faq:
     a: "They are the best of both: a dungeon run with its quests gives much more experience than the run alone. Collect them before the run."
   - q: "What about rested experience?"
     a: "Rested experience doubles the experience from kills, in the open world and in dungeons. It helps both ways of leveling."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Questing is the backbone of leveling in every version of WoW Classic, and dungeons are the best addition when they fit. How much a dungeon adds depends on the expansion, on your role and on whether you have a group ready. The short version per expansion is below.
 

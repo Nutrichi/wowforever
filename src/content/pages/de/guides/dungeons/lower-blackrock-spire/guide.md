@@ -3,7 +3,7 @@ title: "Lower Blackrock Spire"
 metaTitle: "Guide zu Lower Blackrock Spire für WoW Forever: Route, Urok und Bosse"
 description: "So spielst du Lower Blackrock Spire in WoW Forever: der Weg nach oben in Blackrock Mountain, die Route an neun Bossen vorbei, das Event von Urok Doomhowl, die Rares und das Seal of Ascension."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -68,6 +68,5 @@ Tanke ihn wegen Cleave und Sweeping Slam an der Wand hinter ihm. Bei 50% ruft er
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der zwölf Quests in den Daten von Forever.
-- **Die Beute**: 35 der 37 Gegenstände aus Classic stehen noch nicht in den Daten von Forever.
-- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. In Classic wurde Mor Grayhoof in Voones Raum für die Quests von Tier 0.5 beschworen; ob es diese Quests in Forever gibt, ist nicht bekannt.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
+- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16080">Mor Grayhoof</a> wird im Raum von <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9237">War Master Voone</a> für [Dungeon Set 2](/de/guides/dungeon-set-2/) beschworen.

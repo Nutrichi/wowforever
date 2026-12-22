@@ -24,7 +24,8 @@ import BaseLayout from './BaseLayout.astro';
 import CategoryBadge from '../components/CategoryBadge.astro';
 import PostImage from '../components/PostImage.astro';
 import LikeButton from '../components/LikeButton.astro';
-import { publisherJsonLd } from '../lib/structured-data';
+import { authorJsonLd, publisherJsonLd } from '../lib/structured-data';
+import Byline from '../components/Byline.astro';
 import { podcastSeries } from '../lib/podcast';
 import { guideT } from '../i18n/guides';
 import PartnerBlock from '../components/PartnerBlock.astro';
@@ -83,7 +84,7 @@ const jsonLd = {
   dateModified: isoDateTime(post.updated),
   inLanguage: post.lang,
   mainEntityOfPage: canonical,
-  author: publisherJsonLd(Astro.site),
+  author: authorJsonLd(),
   publisher: publisherJsonLd(Astro.site),
   ...(imageUrl ? { image: [imageUrl] } : {}),
   ...(post.source ? { citation: post.source } : {}),
@@ -129,6 +130,8 @@ const jsonLd = {
       <h1 class="wf-post__title">{post.title}</h1>
 
       <p class="wf-post__meta" data-pagefind-ignore>
+        <Byline locale={locale} />
+        <span aria-hidden="true"> · </span>
         <time datetime={isoDate(post.date)}>{longDate(post.date, locale)}</time>
         <span aria-hidden="true"> · </span>
         <span>{readingLabel}</span>

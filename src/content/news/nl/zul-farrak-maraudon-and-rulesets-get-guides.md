@@ -21,6 +21,18 @@ De [gids van Zul'Farrak](/nl/guides/dungeons/zul-farrak/) heeft de zeven bazen o
 
 De bazen zijn level 45 tot 48 in de data van Forever, en de loot is daar item level 50. Vier items van de oude lijst staan nog niet in die data, waaronder Ripsaw van Chief Ukorz Sandscalp. De [acht quests](/nl/guides/dungeons/zul-farrak/quests/) beginnen in Gadgetzan, Steamwheedle Port, Dustwallow Marsh, Thousand Needles, Durotar en de Blasted Lands.
 
+Een volledige run door Zul'Farrak als Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 76 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Maraudon
 
 De [gids van Maraudon](/nl/guides/dungeons/maraudon/) behandelt de drie wegen naar binnen vanuit de Valley of Spears, de Scepter of Celebras die je rechtstreeks naar Earth Song Falls brengt, en alle acht de bazen tot Princess Theradras.

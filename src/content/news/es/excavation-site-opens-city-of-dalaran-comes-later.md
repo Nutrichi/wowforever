@@ -34,3 +34,15 @@ La Excavation Site llega con la build que sube [el nivel máximo a 30](/es/news/
 La Excavation Site es una de las nuevas mazmorras de Forever y se sitúa en nivel entre las Ruins of Lordaeron y la City of Dalaran, como muestra [el resumen de mazmorras](/es/guides/dungeons/). Dónde está la entrada en los Wetlands, cuántos jefes tiene y qué misiones llevan a ella, Blizzard aún no lo ha dicho.
 
 La City of Dalaran es una mazmorra para los niveles 28 a 33. [Sus dos entradas](/es/news/dalaran-opens-on-the-beta-for-the-alliance-only/) ya se encuentran en Dalaran, pero la mazmorra en sí no abre esta semana. Cuándo abrirá, Blizzard no lo dice.
+
+Una run completa de la Excavation Site, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 25 minutos.</span>
+    </span>
+  </button>
+</figure>

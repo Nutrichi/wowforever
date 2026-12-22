@@ -19,6 +19,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
   - name: "Wowhead, de factie"
     url: "https://www.wowhead.com/forever/faction=2819"
+video: "YNR1UOrJOUI"
+videoTitle: "Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)"
 ---
 The Watchers zijn de cipiers en marshals van de night elves die de Barrow Deeps bewaken, de raid voor 10 spelers onder Mount Hyjal. Hun reputatie doet twee dingen: ze opent de deur naar de laatste drie bazen van de raid, en ze koopt ringen. De raid zelf staat in onze [gids van Barrow Deeps](/nl/guides/raids/barrow-deeps/).
 

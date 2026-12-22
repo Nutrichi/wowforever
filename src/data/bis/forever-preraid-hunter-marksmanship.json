@@ -95,7 +95,7 @@
    "items": [
     {
      "name": "Beastmaster's Bindings",
-     "source": "Quest"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Satyrhide Armbands",
@@ -167,7 +167,7 @@
     },
     {
      "name": "Beastmaster's Treads",
-     "source": "Quest Vendor"
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Bloodmail Boots",
@@ -180,7 +180,7 @@
    "items": [
     {
      "name": "Don Julio's Band",
-     "source": "Stormpike Guard (Alliance) (Exalted), Frostwolf Clan (Horde) (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Tarnished Elven Ring",
@@ -222,7 +222,7 @@
     },
     {
      "name": "Behemoth Bones",
-     "source": "Blackmaw Behemoth"
+     "source": "Blackmaw Behemoth (Blackmaw Hold)"
     }
    ]
   },
@@ -239,7 +239,7 @@
     },
     {
      "name": "Behemoth Bones",
-     "source": "Blackmaw Behemoth"
+     "source": "Blackmaw Behemoth (Blackmaw Hold)"
     }
    ]
   },

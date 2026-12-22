@@ -1,6 +1,6 @@
 ---
 title: "Mining en WoW Forever: instructores, subir y minerales nuevos"
-metaTitle: "WoW Forever Mining: instructores, de 1 a 300, filones y barras nuevas"
+metaTitle: "Guía de Mining en WoW Forever: 1-300, instructores, filones y barras"
 description: "Mining en WoW Forever: cada instructor, subir fundiendo hasta 185 y minando hasta 300, cada filón con su habilidad, la tabla de fundición, las barras y el mineral nuevos, y los tres objetos de campamento."
 short: "Mining"
 updated: 2026-11-19

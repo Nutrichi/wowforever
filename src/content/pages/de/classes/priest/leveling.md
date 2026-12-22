@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Der Priest levelt in WoW Forever gemütlich: heil dich, schild dich und lass Schaden über Zeit und einen Zauberstab die Arbeit machen. Du wählst zwischen Discipline, Holy und Shadow. Dieser Guide erklärt die drei Builds, die Rotation, wichtige Level, Volkszauber, Zauberstäbe und Berufe.
 

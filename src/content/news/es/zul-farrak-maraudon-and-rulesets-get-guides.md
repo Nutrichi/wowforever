@@ -21,6 +21,18 @@ La [guía de Zul'Farrak](/es/guides/dungeons/zul-farrak/) tiene los siete jefes 
 
 Los jefes son de nivel 45 a 48 en los datos de Forever, y el botín allí es de nivel de objeto 50. Cuatro objetos de la lista antigua aún no están en esos datos, entre ellos Ripsaw de Chief Ukorz Sandscalp. Las [ocho misiones](/es/guides/dungeons/zul-farrak/quests/) empiezan en Gadgetzan, Steamwheedle Port, Dustwallow Marsh, Thousand Needles, Durotar y las Blasted Lands.
 
+Una run completa de Zul'Farrak como Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 76 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Maraudon
 
 La [guía de Maraudon](/es/guides/dungeons/maraudon/) cubre las tres entradas desde el Valley of Spears, el Scepter of Celebras que lleva directamente a Earth Song Falls y los ocho jefes hasta Princess Theradras.

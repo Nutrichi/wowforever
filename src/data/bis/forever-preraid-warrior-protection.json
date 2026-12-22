@@ -31,7 +31,7 @@
    "items": [
     {
      "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     },
     {
      "name": "Beads of Ogre Might",
@@ -222,7 +222,7 @@
     },
     {
      "name": "Darkmoon Card: Maelstrom",
-     "source": "Elementals Deck"
+     "source": "Reward from the quest Darkmoon Elementals Deck"
     }
    ]
   },
@@ -239,7 +239,7 @@
     },
     {
      "name": "Darkmoon Card: Maelstrom",
-     "source": "Elementals Deck"
+     "source": "Reward from the quest Darkmoon Elementals Deck"
     }
    ]
   },
@@ -265,7 +265,7 @@
    "items": [
     {
      "name": "The Immovable Object",
-     "source": "Stormpike Guard (Exalted)"
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Intricately Runed Shield",

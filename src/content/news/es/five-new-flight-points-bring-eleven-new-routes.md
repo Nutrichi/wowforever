@@ -45,6 +45,18 @@ Mount Hyjal es el final de la subida de nivel, con un campamento donde la Horde 
 
 ![Las rutas de vuelo de Kalimdor en WoW Forever, con los nuevos puntos Tainted Foothills y Summit of Eternity en Mount Hyjal](../../../assets/posts/2026-10-07-wow-forever-flight-paths-kalimdor.jpg)
 
+Todo el camino a Mount Hyjal, desde Everlook hasta el primer punto de vuelo en Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 12 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Alliance
 
 La Alliance gana tres puntos de vuelo y cinco rutas. En los Eastern Kingdoms, Farholde Keep conecta con Lakeshire, Thelsamar y Morgan's Vigil. En Kalimdor, Everlook lleva a Tainted Foothills y de allí a Summit of Eternity.

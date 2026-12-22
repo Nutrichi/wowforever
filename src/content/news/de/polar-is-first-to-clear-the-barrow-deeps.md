@@ -27,3 +27,15 @@ POLAR war auch die erste Gilde, die Sonya Darkhallow selbst besiegte, den Boss, 
 Die letzten vier Bosse liegen hinter einer verschlossenen Tür. Um sie zu öffnen, braucht ein Schlachtzug Honored bei The Watchers, und das dauerte für die Top-Gilden bis zum wöchentlichen Reset am 15. Dezember. Seit den [Nerfs vom 16. Dezember](/de/news/the-wild-king-loses-60-percent-health/) haben Ravus und Darlissa 40% weniger Gesundheit und Sonya Darkhallow 20% weniger, aber Umbrinoth blieb, wie er war.
 
 Die Tür, der Ruf und jeder Boss stehen in unserem [Barrow-Deeps-Guide](/de/guides/raids/barrow-deeps/).
+
+Die ersten Bosse der Barrow Deeps vor den Nerfs, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 201 Minuten.</span>
+    </span>
+  </button>
+</figure>

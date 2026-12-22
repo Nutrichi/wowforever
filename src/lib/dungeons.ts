@@ -43,12 +43,17 @@ export type DungeonQuest = {
   rewardsUnknown?: boolean;
 };
 
+/** Wat het overzicht van een quest toont. */
+export type DungeonQuestRow = Pick<DungeonQuest, 'id' | 'name' | 'minLevel' | 'faction' | 'classes' | 'from' | 'chain'>;
+
 export type DungeonData = {
   slug: string;
   levels: string;
   bosses: { name: string; slug: string; level: string; npc: number | null; items: number[] }[];
   loose: number[];
   quests: DungeonQuest[];
+  /** Alleen bij een dungeon waarvan de quests als tabel in de Markdown staan (Razorfen Downs, Uldaman). */
+  questList?: DungeonQuestRow[];
   cards: Record<string, string>;
 };
 
@@ -79,3 +84,6 @@ export function dungeonTabKey(slug: string, tab: DungeonTab): string {
 export function way(at: { x: number; y: number }): string {
   return `/way ${at.x.toFixed(1)} ${at.y.toFixed(1)}`;
 }
+
+/** Elke quest van een dungeon, ook als hij niet in `quests` staat. */
+export const questRows = (data: DungeonData): DungeonQuestRow[] => data.questList ?? data.quests;

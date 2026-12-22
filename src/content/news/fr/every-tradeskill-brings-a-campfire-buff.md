@@ -23,6 +23,18 @@ Une quête du début de partie, The Great Outdoors, déverrouille les perks. Ens
 
 C’est toute l’astuce sociale du système : un camp laissé par un inconnu marche aussi pour vous.
 
+Votre premier camp en 5 étapes :
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ce que donne chaque tradeskill
 
 | Tradeskill | Le buff | Tier 1 | Tier 2 | Tier 3 |

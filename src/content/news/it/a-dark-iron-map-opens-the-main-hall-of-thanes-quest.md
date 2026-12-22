@@ -23,6 +23,18 @@ Earthseer Farsen si trova a /way 64.8 58.5 a Dun Morogh e dà Nip 'Em in the Bud
 
 Quella missione chiede la testa di Durgen Dirgehammer, il boss finale. Va consegnata a King Magni Bronzebeard a Ironforge.
 
+L'ingresso, le missioni e una run completa della Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 25 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Quattro missioni al dungeon
 
 - **Important Heirlooms**, da Thom Filch vicino al ponte verso il dungeon: raccogliere 8 Dwarven Heirlooms. Le cripte dell'ultima sala ne hanno abbastanza per un gruppo completo.

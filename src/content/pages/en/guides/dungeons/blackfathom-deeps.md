@@ -3,7 +3,7 @@ title: "Blackfathom Deeps"
 metaTitle: "Blackfathom Deeps in WoW Forever: loot, bosses and drops"
 description: "Every drop in Blackfathom Deeps in WoW Forever: the loot of all seven bosses from Ghamoo-ra to Aku'mai, the new loot of Lorgus Jett, the blue drops of the monsters and the quest rewards."
 short: "Blackfathom Deeps"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: en
 faq:
   - q: "What level is Blackfathom Deeps in WoW Forever?"
@@ -11,7 +11,7 @@ faq:
   - q: "Where is the entrance to Blackfathom Deeps?"
     a: "In the northwest of Ashenvale, in sunken Night Elf ruins on the Zoram Strand, at /way 14.5 14.6. Swim through the pool at the bottom and follow a narrow cave full of elite naga to the portal."
   - q: "Does Blackfathom Deeps have quests for both factions?"
-    a: "Yes. The Horde has six quests and the Alliance five. Blackfathom Villainy exists in a version for each faction and starts inside the dungeon."
+    a: "Yes. The Horde and the Alliance have six each, plus one for both. Blackfathom Villainy exists in a version for each faction and starts inside the dungeon."
   - q: "Has the loot of Blackfathom Deeps changed in WoW Forever?"
     a: "Yes. Almost every boss drop is blue now, and many caster items trade Intellect for spell damage and healing. Strike of the Hydra got a much stronger effect."
 sources:

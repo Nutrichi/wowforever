@@ -28,3 +28,15 @@ Krol'dok Stronghold is een dungeon voor level 40 tot 45 in World of Warcraft: Fo
 | Shaper's Terrace | 58 tot 60 |
 
 De lijst gaat over de dungeons die er bij de lancering zijn. Of er na de lancering nog volgen, zegt Blizzard niet.
+
+Een volledige run door Krol'dok Stronghold:
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 80 minuten.</span>
+    </span>
+  </button>
+</figure>

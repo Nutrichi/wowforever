@@ -27,3 +27,15 @@ POLAR was ook de eerste die Sonya Darkhallow zelf versloeg, de baas waarvan iede
 De laatste vier bazen zitten achter een gesloten deur. Om die te openen heeft een raid Honored bij The Watchers nodig, en daar deden de topguilds tot de wekelijkse reset van 15 december over. Sinds de [nerfs van 16 december](/nl/news/the-wild-king-loses-60-percent-health/) hebben Ravus en Darlissa 40% minder health en Sonya Darkhallow 20% minder, maar Umbrinoth bleef zoals hij was.
 
 De deur, de reputatie en elke baas staan in onze [Barrow Deeps-gids](/nl/guides/raids/barrow-deeps/).
+
+De eerste bazen van de Barrow Deeps voor de nerfs, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 201 minuten.</span>
+    </span>
+  </button>
+</figure>

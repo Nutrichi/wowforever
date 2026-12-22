@@ -23,6 +23,18 @@ De Excavation Site in de Wetlands is volgens de notes voor level 26 tot 31. Josh
 
 Monsters en objecten in Hillsbrad Foothills, Ashenvale, de Wetlands, Duskwood en Thousand Needles respawnen sneller. Mulgore krijgt de quest "Kyle's Gone Missing!", en escortquests zijn weer te starten met 25 of meer quests in het log.
 
+Waar je het bloed vindt voor de quest Agamaggan's Blood in Razorfen Downs:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 3 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## PvP
 
 De Honor-kost van PvP-gear en upgradetokens stijgt voor de meeste items met ongeveer 50%. De Honor-cap gaat van 15.000 naar 25.000 om plaats te maken voor de nieuwe prijzen.

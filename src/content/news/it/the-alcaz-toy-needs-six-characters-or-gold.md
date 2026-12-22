@@ -35,6 +35,18 @@ State Secrets si consegna in tre posti:
 
 Puoi anche vendere la Document Box a un mercante per 25 oro.
 
+Una run completa di Alcaz Prison, con un capitolo per boss:
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 34 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Sei per il giocattolo
 
 Sei Fractured Insignia si combinano nel giocattolo, e l'insegna richiede il livello 40. Senza ripetizioni hai tre strade: rifare la catena con altri cinque personaggi, riceverle dagli amici o comprarle. Alla casa d'aste ora costano 15-20 oro l'una, quindi il giocattolo supera facilmente i 75 oro.

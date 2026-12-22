@@ -3,7 +3,7 @@ title: "Stratholme Living"
 metaTitle: "Guide zu Stratholme Living für WoW Forever: Route, Schlüssel und Bosse"
 description: "So spielst du die lebende Seite von Stratholme in WoW Forever: das Haupttor, The Scarlet Key, die sechs Briefkästen und jeder Boss bis Grand Crusader Dathrohan und Balnazzar."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -88,6 +88,5 @@ Der Kampf beginnt leicht. Dann verwandelt sich Dathrohan in den Dämon Balnazzar
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der sechs Quests in den Daten von Forever.
-- **Die Beute**: 33 der 46 Gegenstände aus Classic stehen noch nicht in den Daten von Forever.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
 - **Änderungen für Forever**: noch nicht bekannt. Jarien und Sothos werden im Raum von Balnazzar für [Dungeon Set 2](/de/guides/dungeon-set-2/) beschworen. Seit den Hotfixes vom 1. Dezember geht ihre Beute an die ganze Gruppe.

@@ -3,7 +3,7 @@ title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire guide for WoW Forever: route, Urok and bosses"
 description: "How to run Lower Blackrock Spire in WoW Forever: the way up Blackrock Mountain, the route past nine bosses, the Urok Doomhowl event, the rares and the Seal of Ascension."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -67,6 +67,5 @@ Tank him against the wall behind him because of Cleave and Sweeping Slam. At 50%
 
 ## What is not known yet
 
-- **The rewards** of the twelve quests in the Forever data.
-- **The loot**: 35 of the 37 Classic items are not in the Forever data yet.
-- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. In Classic, Mor Grayhoof was summoned in Voone's room for the Tier 0.5 quests; whether those quests exist in Forever is not known.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
+- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16080">Mor Grayhoof</a> is summoned in the room of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9237">War Master Voone</a> for [Dungeon Set 2](/guides/dungeon-set-2/).

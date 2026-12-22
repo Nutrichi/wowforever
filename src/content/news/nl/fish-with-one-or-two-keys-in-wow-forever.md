@@ -27,6 +27,18 @@ Druk nu op je Fishing-toets, en als de dobber beweegt, druk je op je interact-to
 
 Je hengel uitrusten en een lure aanbrengen doe je nog zelf.
 
+Fishing van 1 tot 75 op Zephras Isle:
+
+<figure class="wf-embed" data-wf-video="0Su2_6eVSpU">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Fishing Guide 1-75: Zephras Isle (Alliance)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 53 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Eén toets, met een addon
 
 Voor echt vissen met één toets heb je een addon nodig. [OneCast](https://www.curseforge.com/wow/addons/onecast) is er een van. In de instellingen:

@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Guide zu Scholomance für WoW Forever: Route, Schlüssel und Bosse"
 description: "So spielst du Scholomance in WoW Forever: der Skeleton Key, der Viewing Room Key, die sechs Räume der Barov Family Vault und jeder Boss bis Darkmaster Gandling."
 short: "Guide"
-updated: 2026-11-28
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -74,6 +74,6 @@ Er erscheint, wenn die sechs tot sind, und greift sofort an. Er teleportiert Spi
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der zehn Quests in den Daten von Forever.
-- **Die Beute**: 52 der 71 Gegenstände aus Classic stehen noch nicht in den Daten von Forever.
+- **Die Belohnungen** von <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a> und <a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
 - **Änderungen für Forever**: noch nicht bekannt.

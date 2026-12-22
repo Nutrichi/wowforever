@@ -20,3 +20,15 @@ De pakketten installeren zoals elke andere addon, via de app van CurseForge. Ze 
 Het Classic-pakket volgt de levelzones van het originele spel. Het TBC-pakket dekt Outland, het WotLK-pakket de routes door Northrend.
 
 De volledige gidsen van RestedXP worden apart verkocht en bevatten meer routes. De gratis pakketten werken zonder die betaalde versie.
+
+Zo importeer je een gids van RestedXP in WoW Forever, met uitleg bij elke optie:
+
+<figure class="wf-embed" data-wf-video="Zo8LDKebNxM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">The FASTEST way to level in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 11 minuten.</span>
+    </span>
+  </button>
+</figure>

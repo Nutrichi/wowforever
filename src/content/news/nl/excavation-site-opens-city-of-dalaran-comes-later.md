@@ -34,3 +34,15 @@ De Excavation Site komt met de build die [de levelcap naar 30](/nl/news/the-beta
 De Excavation Site is een van de nieuwe dungeons van Forever en zit qua level tussen de Ruins of Lordaeron en de City of Dalaran, zoals het [overzicht van de dungeons](/nl/guides/dungeons/) toont. Waar in de Wetlands de ingang ligt, hoeveel bazen er zijn en welke quests ernaartoe leiden, heeft Blizzard nog niet gezegd.
 
 De City of Dalaran is een dungeon voor levels 28 tot 33. [De twee ingangen](/nl/news/dalaran-opens-on-the-beta-for-the-alliance-only/) zijn al te vinden in Dalaran, maar de dungeon zelf opent deze week niet. Wanneer wel, zegt Blizzard niet.
+
+Een volledige run door de Excavation Site, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="gpRuRT-Ec_o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Excavation Site: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 25 minuten.</span>
+    </span>
+  </button>
+</figure>

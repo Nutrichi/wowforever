@@ -25,6 +25,18 @@ Nettoyez Alcaz Prison, mais laissez en vie le premier boss, The Questioner. À l
 
 La piste mène ensuite à Moonbrook, dans le Westfall. Les joueurs de l'Alliance continuent vers Stormwind, ceux de la Horde vers Booty Bay. Vous y recevez une <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=279450"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fractured Insignia</a>, qui demande le niveau 40. Six d'entre elles forment l'Alcaz Operative Insignia.
 
+Un run complet d'Alcaz Prison, avec un chapitre par boss :
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 34 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ce que fait le jouet
 
 L'Alcaz Operative Insignia est un jouet lié quand ramassé. Il vous déguise en agent Defias d'Alcaz Island pendant 10 minutes, avec un temps de recharge de 30 minutes.

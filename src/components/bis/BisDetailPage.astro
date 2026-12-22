@@ -24,7 +24,7 @@
 import type { Locale } from '../../i18n/ui';
 import { localizePath, useTranslations } from '../../i18n/utils';
 import { eras } from '../../config/eras';
-import { bisTabEras, classes, classLabel, phaseRaids, roleKey, slotParts, specLabel } from '../../config/bis';
+import { bisTabEras, classes, classLabel, phaseRaids, roleKey, showsTaldramir, slotParts, specLabel } from '../../config/bis';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTabs from '../EraTabs.astro';
 import BisAddonLink from './BisAddonLink.astro';
@@ -56,7 +56,7 @@ const updated = list.updated ? new Date(`${list.updated}T00:00:00Z`) : undefined
 
 const title = t('metaTitle', { name, era: era.name, phase });
 const description = list.era === 'forever'
-  ? t('betaDetailDesc', { name })
+  ? t(list.phase === 'preraid' ? 'betaDetailDesc' : 'phaseDetailDesc', { name, phase })
   : t('detailDescription', { name, era: era.name, phase });
 
 /*
@@ -148,6 +148,50 @@ const extraView = (kind: 'enchant' | 'gem', raw: string, source?: string) => {
   };
 };
 
+/*
+ * Het korte antwoord boven een lijst van Forever (AEO, 22 december 2026): drie items op
+ * plaats 1 en waar de meeste vandaan komen, uit de lijst zelf. Verschilt de lijst van de
+ * Alliance van die van de Horde, dan telt alleen wat voor allebei klopt.
+ */
+const places = ['Hyjal Summit', 'The Barrow Deeps', "Onyxia's Lair", 'Blackrock Spire', 'Blackrock Depths', 'Stratholme', 'Scholomance', 'Dire Maul'];
+const placeCounts = (slots: typeof list.slots) => places
+  .map((place) => ({ place, n: slots.filter((slot) => {
+    const source = slot.items[0]?.source ?? '';
+    return source.includes(place) && !/^reward|quest/i.test(source);
+  }).length }))
+  .filter((row) => row.n >= 3)
+  .sort((a, b) => b.n - a.n)
+  .slice(0, 2);
+const answer = (() => {
+  if (list.era !== 'forever') return undefined;
+  const first = (key: string) => {
+    const slot = list.slots.find((s) => s.slot === key);
+    const item = slot?.items[0];
+    if (!slot || !item) return undefined;
+    if (list.horde && list.horde.find((s) => s.slot === key)?.items[0]?.name !== item.name) return undefined;
+    const view = itemView(item);
+    if (view.none || view.names.length !== 1) return undefined;
+    // "Onyxia (Onyxia's Lair)" wordt "Onyxia, Onyxia's Lair": geen haakjes in haakjes.
+    const source = view.source.replace(/\s*\(([^()]*)\)$/, ', $1');
+    return { name: translateName(view.names[0], locale), where: [slotLabel(slotParts(slot.slot), locale), source].filter(Boolean).join(', ') };
+  };
+  const has = (key: string) => list.slots.some((s) => s.slot === key);
+  const weapons = ['Two-Hand', 'Main-Hand', 'Ranged'].filter(has);
+  const picks = [weapons.length === 1 ? weapons[0] : '', 'Head', 'Chest', 'Trinket 1', 'Legs']
+    .map((key) => (key ? first(key) : undefined))
+    .filter((pick): pick is { name: string; where: string } => !!pick)
+    .slice(0, 3);
+  if (picks.length < 2) return undefined;
+  const items = new Intl.ListFormat(locale === 'en' ? 'en-GB' : locale, { type: 'conjunction' }).format(picks.map((pick) => `${pick.name} (${pick.where})`));
+  const [one, two] = placeCounts(list.slots);
+  const same = !list.horde || JSON.stringify(placeCounts(list.horde)) === JSON.stringify(placeCounts(list.slots));
+  const total = list.slots.length;
+  const from = !one || !same ? '' : two
+    ? t('answerPlaces', { total, n: one.n, place: one.place, m: two.n, place2: two.place })
+    : t('answerPlace', { total, n: one.n, place: one.place });
+  return [t('answer', { name, phase, items }), from].filter(Boolean).join(' ');
+})();
+
 /** Enchants zonder naam ("N/A") laten we weg. */
 const enchants = list.enchants.filter((enchant) => !/^(n\/a|none|-)?$/i.test(enchant.name.trim()));
 
@@ -194,6 +238,7 @@ const jsonLd = {
     {
       '@type': 'ItemList',
       name: t('detailTitle', { name }),
+      ...(answer ? { description: answer } : {}),
       url: canonical,
       ...(updated ? { dateModified: isoDate(updated) } : {}),
       numberOfItems: list.slots.length,
@@ -240,7 +285,10 @@ const jsonLd = {
       </div>
     </header>
 
+    {answer && <p class="wf-bisd__answer">{answer}</p>}
+
     {list.era === 'forever' && <BisAddonLink locale={locale} />}
+    {showsTaldramir(list.era, list.class, list.spec) && <BisAddonLink locale={locale} addon="taldramir" />}
 
     {phases.length > 1 && (
       <nav class="wf-bisd__chips" aria-label={t('samePhases')} data-pagefind-ignore>
@@ -588,6 +636,8 @@ const jsonLd = {
     font-size: 13.5px;
     color: var(--wf-muted);
   }
+
+  .wf-bisd__answer { margin: 16px 0 0; font-size: 15.5px; line-height: 1.6; color: var(--wf-ink); }
 
   .wf-bisd__chips {
     display: flex;

@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "De gids van Dire Maul North voor WoW Forever: route en bazen"
 description: "Zo speel je Dire Maul North in WoW Forever: de sleutels en deuren, de Tribute Run met het Gordok Ogre Suit en de val voor Slip'kik, de buff King of the Gordok en elke baas."
 short: "Gids"
-updated: 2026-12-08
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -76,6 +76,5 @@ Ze vechten samen. In een volledige clear dood je eerst Cho'Rush en onderbreek je
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de vijf quests in de data van Forever.
-- **De loot**: geen van de 30 items uit Classic staat al in de data van Forever, en de inhoud van de kist Gordok Tribute is niet bekend.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt, en de inhoud van de kist Gordok Tribute is niet bekend.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden.

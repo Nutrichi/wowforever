@@ -24,4 +24,4 @@ Xbox gives no date, no cast and no story yet. Which era of Azeroth the series co
 
 It is not the first time Warcraft leaves the screen of a computer. In 2016 the Warcraft film by Duncan Jones came out in cinemas. That was a film, this is a series, with another studio and other makers.
 
-Xbox says that Warcraft has given players a world to explore and a community for more than thirty years, and wants to reach new fans with the series. More about World of Warcraft: Forever itself is in our [news](/news/).
+Xbox says that Warcraft has given players a world to explore and a community for more than thirty years, and wants to reach new fans with the series. More about World of Warcraft: Forever itself is in our [news](/).

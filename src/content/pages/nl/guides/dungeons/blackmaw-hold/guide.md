@@ -1,7 +1,7 @@
 ---
 title: "Blackmaw Hold"
-metaTitle: "Gids voor Blackmaw Hold in WoW Forever: ingang, trash, bazen"
-description: "Hoe je Blackmaw Hold in Azshara in WoW Forever bereikt, op welke trash je moet letten en hoe je de zeven bazen en vier rares verslaat, tot Varrox Bleakhoof."
+metaTitle: "Blackmaw Hold-gids voor WoW Forever: buit per baas, tactiek, quests"
+description: "Blackmaw Hold in WoW Forever: de buit per baas, alle quests stap voor stap, hoe je de zeven bazen en vier rares verslaat, de gevaarlijke trash en de weg erin."
 short: "Gids"
 updated: 2026-12-16
 lang: nl

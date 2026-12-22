@@ -26,6 +26,18 @@ Mount Hyjal es una de las nuevas zonas de World of Warcraft: Forever, con mision
 
 La misión es repetible, así que siempre puedes conseguir más pociones.
 
+Todo el camino a Mount Hyjal, desde Everlook hasta el primer punto de vuelo en Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 12 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Qué hace la poción
 
 La poción reduce durante 10 minutos el alcance de aggro de las criaturas de Winterspring. Tiempo de sobra para cruzar Darkwhisper Gorge hasta Hyjal. Algunas cosas que conviene saber:

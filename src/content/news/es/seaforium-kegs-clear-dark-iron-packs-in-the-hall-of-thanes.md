@@ -21,6 +21,18 @@ Desde la Great Forge, ponte de cara a la High Seat. Dentro de la sala de King Ma
 
 ![El pasaje de la izquierda dentro de la High Seat, el camino hacia Old Ironforge, una captura de la beta de World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-hall-of-thanes-passage-to-old-ironforge.jpg)
 
+La entrada, las misiones y una run completa del Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 25 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Lo que enseña la ruta
 
 - **Dispara a los barriles.** Junto a varios grupos Dark Iron hay barriles de Seaforium Blasting Powder. Un jugador a distancia les dispara y el grupo recibe la explosión. Antes del grupo de cuatro tras la cueva, dispara a los dos barriles a la vez.

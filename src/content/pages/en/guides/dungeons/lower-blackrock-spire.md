@@ -1,9 +1,9 @@
 ---
 title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire in WoW Forever: loot, bosses and drops"
-description: "The loot of Lower Blackrock Spire in WoW Forever: the Classic drops of all nine bosses from Highlord Omokk to Overlord Wyrmthalak, and the two items in the Forever data."
+description: "The loot of Lower Blackrock Spire in WoW Forever: the Classic drops of all nine bosses from Highlord Omokk to Overlord Wyrmthalak, and which of them are in the Forever data."
 short: "Lower Blackrock Spire"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: en
 faq:
   - q: "What level is Lower Blackrock Spire in WoW Forever?"

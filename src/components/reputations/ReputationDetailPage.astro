@@ -19,9 +19,12 @@ import { reputationPath, type Reputation } from '../../lib/reputations';
 import { repT } from '../../i18n/reputations';
 import { guideT } from '../../i18n/guides';
 import { pageT } from '../../i18n/pages';
-import { breadcrumbJsonLd, publisherJsonLd } from '../../lib/structured-data';
+import { authorJsonLd, breadcrumbJsonLd, publisherJsonLd } from '../../lib/structured-data';
 import { isoDate, longDate } from '../../lib/date';
 import { bodyImage } from '../../lib/page-image';
+import { latestVideo } from '../../lib/youtube';
+import GuideAside from '../GuideAside.astro';
+import Byline from '../Byline.astro';
 import '../../styles/guides.css';
 
 interface Props {
@@ -30,15 +33,38 @@ interface Props {
 }
 
 const { locale, reputation } = Astro.props;
-const { Content } = await render(reputation.entry);
+const { Content, headings } = await render(reputation.entry);
 const t = repT(locale);
 const g = guideT(locale);
 const ui = useTranslations(locale);
 const data = reputation.data;
+
+// The same sidebar as the guides (Nutri, 22 December 2026): an own video, otherwise Nutri's newest one.
+const h2s = headings.filter((h) => h.depth === 2);
+const toc = h2s.length >= 3 ? h2s : [];
+const video = data.video
+  ? { id: data.video, title: data.videoTitle ?? data.title }
+  : latestVideo ? { id: latestVideo.id, title: latestVideo.title } : null;
 const forever = eras.forever;
 
 const heading = t('guideTitle', { faction: data.faction });
 const metaTitle = t('metaTitle', { faction: data.faction });
+
+/*
+ * De korte antwoorden bovenaan (AEO, 22 december 2026): "how to get exalted with ..." is de
+ * vraag die mensen het vaakst stellen. De antwoorden zijn `method` en `rewards` uit de
+ * frontmatter; het totaal is de som van de standings, en staat er alleen als de tekst
+ * van de gids hetzelfde getal noemt (Brotherhood of the Horse niet).
+ */
+const standingStart = { hated: -42000, hostile: -6000, unfriendly: -3000, neutral: 0, friendly: 3000, honored: 9000, revered: 21000, exalted: 42000 } as Record<string, number>;
+const total = standingStart[data.cap] - standingStart[data.start];
+const totalKnown = total > 0 && (reputation.entry.body ?? '').replace(/(\d)[.,\s\u00a0\u202f](?=\d{3})/g, '$1').includes(String(total));
+const names = { faction: data.faction, start: standingNames[data.start], cap: standingNames[data.cap] };
+const answers = [
+  { q: t('qHow', names), a: data.method },
+  ...(totalKnown ? [{ q: t('qTotal', names), a: t('aTotal', { ...names, n: new Intl.NumberFormat(localeTags[locale]).format(total) }) }] : []),
+  { q: t('qRewards', names), a: data.rewards },
+];
 
 const crumbs = [
   { name: ui('crumb.home'), path: localizePath('', locale) },
@@ -62,9 +88,17 @@ const jsonLd = {
       dateModified: isoDate(data.updated),
       inLanguage: localeTags[reputation.lang],
       mainEntityOfPage: canonical,
-      author: publisherJsonLd(Astro.site),
+      author: authorJsonLd(),
       publisher: publisherJsonLd(Astro.site),
       image: [imageUrl],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: answers.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
     },
   ],
 };
@@ -89,6 +123,8 @@ const jsonLd = {
       <div>
         <h1 class="wf-gdetail__title">{heading}</h1>
         <p class="wf-gdetail__meta">
+          <Byline locale={locale} />
+          <span aria-hidden="true"> · </span>
           <span>{forever.name}</span>
           <span aria-hidden="true"> · </span>
           <span>{data.zone}</span>
@@ -102,9 +138,27 @@ const jsonLd = {
 
     {/* The note about game data and Classic Era is gone: the game is live (Nutri, 19 November 2026). */}
 
-    <div class="wf-gprose">
-      <Content />
-    </div>
+    <section class="wf-short" aria-label={t('short')}>
+      {answers.map((item) => (
+        <div class="wf-short__row">
+          <h2 class="wf-short__q">{item.q}</h2>
+          <p>{item.a}</p>
+        </div>
+      ))}
+    </section>
+
+    {video || toc.length > 0 ? (
+      <div class="wf-gsplit">
+        <GuideAside locale={locale} video={video} toc={toc} />
+        <div class="wf-gprose">
+          <Content />
+        </div>
+      </div>
+    ) : (
+      <div class="wf-gprose">
+        <Content />
+      </div>
+    )}
 
     {/* Geen bronregel meer (19 oktober 2026, Nutri); de bronnen blijven in de data staan. */}
     {false && data.sources.length > 0 && (
@@ -124,3 +178,13 @@ const jsonLd = {
     )}
   </article>
 </BaseLayout>
+
+<style>
+  /* Compact: vraag links, antwoord rechts; op een telefoon onder elkaar. */
+  .wf-short { margin-top: 18px; border: 1px solid var(--wf-border); border-radius: var(--wf-r-card); overflow: hidden; }
+  .wf-short__row { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 4px 20px; padding: 10px 16px; background: var(--wf-raised); }
+  .wf-short__row + .wf-short__row { border-top: 1px solid var(--wf-border); }
+  .wf-short__q { margin: 0; font-family: inherit; font-size: 14.5px; font-weight: 600; line-height: 1.5; color: var(--wf-ink); }
+  .wf-short__row p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--wf-ink); }
+  @media (max-width: 700px) { .wf-short__row { grid-template-columns: minmax(0, 1fr); padding: 10px 14px; } }
+</style>

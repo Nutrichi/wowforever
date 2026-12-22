@@ -27,6 +27,18 @@ Quanto valgono i materiali cambia da reame a reame, quindi è l’Auction House 
 
 La farm più facile delle cinque. I ragni muoiono in fretta, e il loro veleno è l’unico fastidio. Spider Palp si vende a un mercante per più di 3 silver; il resto va all’Auction House. Lasciano anche oggetti verdi BoE, Moss Agate, Shadowgem, pergamene da Mage e qualche schema.
 
+Nutri farma Zul'Farrak come Balance Druid per 60-70 ori all'ora:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 29 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gnoll nelle Wetlands
 
 | | |

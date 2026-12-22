@@ -38,6 +38,18 @@ Das Set ist für Protection Warriors und Protection Paladins gemacht. Ein Spiele
 
 Der Tooltip sagt nichts über einen Oger. Die Verwandlung kommt bei 20 Stapeln, also 20 Ausdauer mehr.
 
+Ein kompletter Run durch Krol'dok Stronghold:
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 80 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Die fünf Teile
 
 | Teil | Itemlevel | Wo |

@@ -1,9 +1,9 @@
 ---
 title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire in WoW Forever: Beute, Bosse und Drops"
-description: "Die Beute von Lower Blackrock Spire in WoW Forever: die Drops aus Classic aller neun Bosse von Highlord Omokk bis Overlord Wyrmthalak, und die zwei Gegenstände in den Daten von Forever."
+description: "Die Beute von Lower Blackrock Spire in WoW Forever: die Drops aus Classic aller neun Bosse von Highlord Omokk bis Overlord Wyrmthalak, und welche davon in den Daten von Forever stehen."
 short: "Lower Blackrock Spire"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: de
 manual: true
 faq:

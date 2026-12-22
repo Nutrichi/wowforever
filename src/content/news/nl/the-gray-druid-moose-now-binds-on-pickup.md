@@ -28,6 +28,18 @@ De <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><im
 
 Blizzard deed de wijziging zonder notitie bij de hotfixes. Op het item zelf staat nu Binds when picked up. Wie een eland verkocht voor de wijziging, houdt het goud, en wie er een kocht, houdt de mount.
 
+De kill van The Wild King en de drop van de moose, uit de raid van Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 20 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Alleen de winnaar rijdt hem nog
 
 De eland geldt voor je hele account en vraagt level 60 en Journeyman Riding. Alleen de speler die hem wint in de raid, kan hem nu leren. Hem aan iemand anders in de guild geven kan niet meer, dus de lootregels van de raid beslissen wie hem krijgt.

@@ -25,3 +25,15 @@ De quest <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Mus
 Had je de quest al af voor de fix? Dan ligt je tas klaar bij Rix Xizzix, de Lost and Found-verkoper in Booty Bay.
 
 De Wild King is de zwaarste baas van de raid en verloor al een deel van zijn kracht in een [ronde nerfs](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/), en Blizzard plant er nog meer. Het gevecht, de loot en de route door de raid staan in onze [Hyjal Summit-gids](/nl/guides/raids/hyjal-summit/).
+
+De kill van The Wild King en de drop van de moose, uit de raid van Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 20 minuten.</span>
+    </span>
+  </button>
+</figure>

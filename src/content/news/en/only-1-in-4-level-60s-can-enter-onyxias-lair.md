@@ -22,6 +22,18 @@ Both chains end at <a class="wf-wh wf-plain" href="https://www.wowhead.com/forev
 
 Of the players who did every step except the last one, 46% already killed Drakkisath and simply never turned in the quest. If that is you, hand it in before raid night.
 
+The whole fight with 39 players, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 14 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Where players stop
 
 Alliance players get far and stall at the end. The share of Alliance level 60s that finished each step:

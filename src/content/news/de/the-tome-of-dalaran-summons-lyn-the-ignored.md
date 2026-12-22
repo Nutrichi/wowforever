@@ -25,6 +25,18 @@ Sein Tooltip schickt euch zum Ambermill Leyline Focus. Das ist ein blauer Krista
 
 ![Das Rathaus von Ambermill mit Archmage Ataeric hinter einem Pult und einem blauen Kristall neben ihm, ein Screenshot aus der Beta von World of Warcraft: Forever](../../../assets/posts/2026-10-09-wow-forever-ambermill-leyline-focus.jpg)
 
+Ein kompletter Run durch die City of Dalaran, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 44 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Lyn the Ignored beschwören
 
 Nehmt das Buch mit in die [City of Dalaran](/de/guides/dungeons/city-of-dalaran/). Geht durch die Underbelly und an <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247126">Atrexis the Grave Knight</a> vorbei. Vor der Rampe rechts, die zur Arcane Anomaly führt, geht geradeaus weiter und räumt den kleinen Raum dahinter frei.

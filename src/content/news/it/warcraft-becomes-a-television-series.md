@@ -25,4 +25,4 @@ Xbox non dà ancora una data, un cast o una trama. Non si sa nemmeno in quale ep
 
 Non è la prima volta che Warcraft esce dallo schermo del computer. Nel 2016 è uscito al cinema il film Warcraft di Duncan Jones. Quello era un film, questa sarà una serie, con un altro studio e altri autori.
 
-Xbox dice che Warcraft offre ai giocatori un mondo da esplorare e una comunità da più di trent'anni, e vuole raggiungere nuovi fan con la serie. Altro su World of Warcraft: Forever nelle nostre [notizie](/it/news/).
+Xbox dice che Warcraft offre ai giocatori un mondo da esplorare e una comunità da più di trent'anni, e vuole raggiungere nuovi fan con la serie. Altro su World of Warcraft: Forever nelle nostre [notizie](/it/).

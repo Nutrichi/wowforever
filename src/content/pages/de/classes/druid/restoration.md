@@ -124,6 +124,18 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 
 **Götzen.** Mystic Mushroom, ein beim Aufheben gebundenes Enchanting-Rezept auf Fertigkeit 130, gibt 5 % Willenskraft, gut für Mana und Bloom. Idol of Synthesis von Pix Xizzix verkürzt die Abklingzeit von Swiftmend für jeden deiner HoTs auf dem Ziel, praktisch auf einem Tank, den du abdeckst. Sobald die Raids öffnen, nimmt Idol of Swiftness 3 Sekunden von der Abklingzeit von Swiftmend; dafür brauchst du Malleable Essence of Nature aus den Raids.
 
+Der ganze Kampf mit 39 Spielern, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 14 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Verzauberungen und Verbrauchsgüter
 
 Die beste Verzauberung pro Platz. Verzaubere Ausrüstung, die du eine Weile behältst; beim Leveln reichen die günstigeren Versionen derselben Verzauberung.

@@ -19,6 +19,18 @@ Trash in de Barrow Deeps geeft reputatie bij The Watchers in World of Warcraft: 
 
 De laatste drie bazen van de raid zitten achter een deur die de Brooch of the Wardens vraagt, en die smeed je alleen met genoeg reputatie bij The Watchers. Hoeveel, is nog niet bekend. De ontwikkelaars zeiden dat de deur [meer dan een week](/nl/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/) dicht blijft, maar dat spelers het kunnen versnellen. Trash is de eerste manier die gevonden is: ruim je die op voor de bazen, dan ben je sneller Friendly. Vanaf Friendly geeft trash niets meer. Het <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=275985"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_azureowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Unsullied Owl Statuette</a> uit de raid geeft 1.500.
 
+De eerste bazen van de Barrow Deeps voor de nerfs, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 201 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Een ring op Friendly
 
 Op Friendly geeft <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a> bij de ingang in Winterspring (`/way 52.8 40.4`) de quest <a href="https://www.wowhead.com/forever/quest=97235">A Ring of Gems</a>. Die ruilt 8 <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12655"><img class="wf-wh__icon" src="/wh/inv_ingot_eternium.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchanted Thorium Bar</a> voor één ring naar keuze, met item level 63.

@@ -27,6 +27,18 @@ Todavía no llega ninguna ruta de vuelo a Dalaran.
 
 ![El barco volador en su muelle de Dalaran, con velas azules y blancas, una captura de la beta de World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-dalaran-flying-ship.jpg)
 
+Una run completa de la City of Dalaran, vista por un sanador:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 44 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Instructores y servicios
 
 | Qué | PNJ | Dónde |

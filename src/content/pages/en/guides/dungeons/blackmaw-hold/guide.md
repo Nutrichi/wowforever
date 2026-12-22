@@ -1,7 +1,7 @@
 ---
 title: "Blackmaw Hold"
-metaTitle: "Blackmaw Hold guide for WoW Forever: entrance, trash, bosses"
-description: "How to reach Blackmaw Hold in Azshara in WoW Forever, the trash packs to watch out for and how to beat its seven bosses and four rares, down to Varrox Bleakhoof."
+metaTitle: "Blackmaw Hold guide for WoW Forever: boss loot, tactics, quests"
+description: "Blackmaw Hold in WoW Forever: the loot per boss, all quests step by step, how to beat its seven bosses and four rares, the dangerous trash and the way in."
 short: "Guide"
 updated: 2026-12-16
 lang: en

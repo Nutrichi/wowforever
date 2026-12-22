@@ -32,6 +32,18 @@ Blizzard listed the changes in the development notes on the forums. The build al
 
 How to reach the dungeon, as Alliance through the sewers and as Horde with a key, is in the [guide to the City of Dalaran](/guides/dungeons/city-of-dalaran/). Its last bosses are above level 30.
 
+A full run through the City of Dalaran, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 44 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Combat and Rage
 
 Players can again swap several weapons within one global cooldown, for example with a macro from a two-handed weapon to a sword and shield. Several bugs in the Rage gained from taking damage are fixed. Rage was based on the health of the player instead of the attacker, so more Stamina meant less Rage. Absorbs, critical strikes and crushing blows are now counted correctly.

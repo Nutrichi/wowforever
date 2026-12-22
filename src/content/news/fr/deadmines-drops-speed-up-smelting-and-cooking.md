@@ -26,3 +26,15 @@ Les deux butins sont bleus, et le [guide des Deadmines](/fr/guides/dungeons/the-
 L'<a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=285281"><img class="wf-wh__icon" src="/wh/inv_hammer_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanite Blacksmith Hammer</a> est une arme de jet pour les Blacksmiths, qui demande Blacksmithing 270. Il a une chance d'étourdir la cible pendant 1 seconde à chaque coup. Selon son infobulle, il sert aussi de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=5956"><img class="wf-wh__icon" src="/wh/inv_hammer_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blacksmith Hammer</a>, donc l'ancien marteau n'occupe plus de place dans le sac. On ne sait pas encore comment s'apprend la recette.
 
 Ces objets sont des améliorations qui n'ajoutent pas toujours de la puissance. C'est la progression horizontale que vise Forever.
+
+Un run complet des Deadmines, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 54 minutes.</span>
+    </span>
+  </button>
+</figure>

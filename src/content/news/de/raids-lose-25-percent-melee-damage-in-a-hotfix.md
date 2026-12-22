@@ -19,6 +19,18 @@ Blizzard hat die ersten Schlachtzüge von World of Warcraft: Forever am 10. Deze
 
 Viele der ersten Bosse machten zu viel Schaden oder hatten zu viel Gesundheit, und sie verlangten zu viel Heilung, sagt Blizzard. Eine Gruppe, die in Upper Blackrock Spire, Stratholme, Scholomance oder Shaper's Terrace gut zurechtkommt, soll beim ersten Besuch eines großen Schlachtzugs echte Fortschritte machen. Die letzten Bosse jedes Schlachtzugs bleiben ein Ziel, auf das man hinarbeitet. Aggrend von Blizzard hatte auf X schon gesagt, die Schlachtzüge seien „a bit harder than we expected“.
 
+Die ersten Bosse der Barrow Deeps vor den Nerfs, aus der Sicht eines Heilers:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 201 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Barrow Deeps
 
 | Wer | Änderung |

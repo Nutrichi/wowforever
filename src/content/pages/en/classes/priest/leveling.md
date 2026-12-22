@@ -23,6 +23,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/priest/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 The Priest in WoW Forever levels calmly: heal yourself, shield yourself and let damage over time and a wand do the work. You choose between Discipline, Holy and Shadow. This guide covers the three builds, the rotation, the key levels, racial spells, wands and professions.
 

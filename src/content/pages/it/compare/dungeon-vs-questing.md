@@ -15,6 +15,8 @@ faq:
     a: "Sono il meglio dei due mondi: un giro nel dungeon con le sue missioni dà molta più esperienza del giro da solo. Raccoglile prima di entrare."
   - q: "E l'esperienza di riposo?"
     a: "L'esperienza di riposo raddoppia l'esperienza delle uccisioni, nel mondo aperto e nei dungeon. Aiuta in entrambi i modi di livellare."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Le missioni sono la spina dorsale del livellamento in ogni versione di WoW Classic, e i dungeon sono il complemento migliore quando si adattano. Quanto aggiunge un dungeon dipende dall'espansione, dal tuo ruolo e dall'avere o meno un gruppo pronto. Ecco la versione breve per espansione.
 

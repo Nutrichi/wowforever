@@ -23,6 +23,18 @@ Elk kampobject heeft een kampvuur in de buurt nodig, en ze delen allemaal een co
 
 Een quest vroeg in het spel stelt het systeem voor. Vanaf skill 20 komen de eerste kampobjecten uit quests in de startzones of van een trainer. Objecten die skill 140 of meer vragen, vallen in dungeons en raids.
 
+Je eerste kamp in 5 stappen:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 9 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat elk beroep geeft
 
 | Beroep | Object | Buff | Stapelt niet met |

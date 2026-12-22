@@ -3,7 +3,7 @@ title: "Guide du Destruction Warlock dans WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock : builds, Conflagrate, Hellfire"
 description: "Le Destruction Warlock dans WoW Forever : le build niveau 60 avec Bane, Aftermath, Shadowburn et Conflagrate, la rotation, Hellfire en donjon, le mana, la menace, les stats et les races."
 short: "Destruction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: fr
 manual: true
 faq:
@@ -134,6 +134,18 @@ Shadow Bolt n’est pas très économe en mana. En solo, le temps de boire aprè
 **Deux ennemis.** Mettez Immolate, Bane of Agony et Corruption sur le second ennemi et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> sur lui. Avec Bane of Havoc, utilisez-le à la place de Bane of Agony. Envoyez votre démon sur le premier, tuez-le avec Shadow Bolt, Conflagrate et Shadowburn, et fearez à nouveau le second quand il revient.
 
 **Donjons.** Laissez au tank environ 5 secondes avant vos dégâts de zone. Sur les trash, posez Immolate sur 2 ennemis ou plus et laissez Bane of Agony, Corruption et les curses. Sur 3 ennemis groupés ou plus, foncez et canalisez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1949"><img class="wf-wh__icon" src="/wh/spell_fire_incinerate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hellfire</a>. Avec Bane of Havoc et 4 ennemis ou plus, posez-le d’abord sur l’ennemi que votre groupe tue en dernier. Sur les boss, lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> dans un groupe avec beaucoup de lanceurs de sorts ou <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> pour un groupe surtout mêlée, puis vos DoTs et Shadow Bolt.
+
+### Rotation de raid au niveau 60
+
+1. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> au moment du pull et envoyez votre Succube. Une macro avec /petattack sur Searing Pain la garde sur votre cible.
+2. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> si votre raid vous confie cette malédiction.
+3. Lancez Bane of Doom si la cible vit plus de 60 secondes, sinon <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+4. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> dès que possible pour ses 20 % de dégâts de Feu en plus. Il prend un Soul Shard, que Shadow and Flame vous rend.
+5. Gardez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> sur la cible.
+6. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> dès que possible pour ses 20 % de dégâts d’Ombre en plus. Shadow and Flame garde Immolate sur la cible.
+7. Remplissez avec <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sous 50 % de mana.
+
+Avec plusieurs ennemis, gardez Bane of Havoc sur l’un de ceux qui ont beaucoup de vie.
 
 ## Immolate, Conflagrate et Shadowburn
 

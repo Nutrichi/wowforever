@@ -33,6 +33,18 @@ En las dos bandas, cada enemigo que no es jefe tiene un 15% menos de salud y hac
 | **Anara Chillwind** | 10% menos de salud, Lunar Mark en 3 jugadores en vez de 6, Starfall 30% menos, las Expulsions alcanzan 10 metros en vez de 20 |
 | **Bandalar, Old Gloomlurker, Gharalis** | 30% menos cuerpo a cuerpo, más 25 a 50% menos en sus grandes habilidades |
 
+La muerte de The Wild King y la caída del moose, en la raid de Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 20 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## The Barrow Deeps
 
 | Jefe | Cambios principales |

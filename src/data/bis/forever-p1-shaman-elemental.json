@@ -352,7 +352,7 @@
     },
     {
      "name": "Deepburn Mantle",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Auroral Epaulets",
@@ -403,7 +403,7 @@
     },
     {
      "name": "Bracers of Elsewhere",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Bracers of the Unmade King",
@@ -416,15 +416,15 @@
    "items": [
     {
      "name": "Legionmaster's Handgrips",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
      "name": "Songwood Grasps",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
      "name": "Gloves of Distant Self",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -475,7 +475,7 @@
     },
     {
      "name": "Footpads of Secret Trysts",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Ravus and Darlissa (The Barrow Deeps)"
     }
    ]
   },
@@ -484,7 +484,7 @@
    "items": [
     {
      "name": "Signet of Darkhallow",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Warden's Signet of Brilliance",
@@ -526,7 +526,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -543,7 +543,7 @@
     },
     {
      "name": "Inverted Stopwatch",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -594,7 +594,7 @@
     },
     {
      "name": "Parallax",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     }
    ]
   },

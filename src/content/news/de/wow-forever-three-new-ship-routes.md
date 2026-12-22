@@ -23,3 +23,15 @@ Die Route ab Menethil verläuft in drei Etappen: Das Schiff legt in Southshore a
 Die dritte Route öffnet den Süden beider Kontinente. Steamwheedle Port ist der Hafen in The Riverglades, der auch nach Gadgetzan führt.
 
 Blizzard will das Gefühl des Entdeckens bewahren, für das Classic bekannt ist, und gleichzeitig das Spielen mit Freunden erleichtern. Seit dem Start fahren und fliegen alle Schiffe und Zeppeline aus Classic weiter, mit denselben Halten. Jede Route steht mit den Flugmeistern im [Guide zu den Flugrouten](/de/guides/flight-paths/).
+
+Der Weg in die Riverglades, Schritt für Schritt:
+
+<figure class="wf-embed" data-wf-video="JYy08rjb3K4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to the Riverglades in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 6 Minuten.</span>
+    </span>
+  </button>
+</figure>

@@ -26,6 +26,18 @@ La chaîne de quêtes du Dungeon Set 2, plus connue sous le nom de Tier 0.5, fon
 
 Les Druids ont le plus de choix, avec quatre versions de Feralheart : Balance, Feral, Feral tank et Restoration. Hunter, Mage, Rogue et Warlock gardent un seul set chacun.
 
+Lord Valthalak, le dernier boss de la suite de quêtes du Tier 0.5, en 3 minutes :
+
+<figure class="wf-embed" data-wf-video="O7LIcTVI2wk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Quatre parties
 
 On commence au niveau 58 auprès de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16013">Deliana</a> à Ironforge ou de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16012">Mokvar</a> à Orgrimmar. Pas besoin du Dungeon Set 1 complet : chaque partie ne prend que les pièces qu'elle améliore.

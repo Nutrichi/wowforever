@@ -34,6 +34,18 @@ There are three places to hand in State Secrets:
 
 You can also sell the Document Box to a vendor for 25 gold instead.
 
+A full run through Alcaz Prison, with a chapter per boss:
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 34 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Six for the toy
 
 Six Fractured Insignia combine into the toy, and the insignia needs level 40. With no repeat, you have three ways to get the rest: run the chain on five more characters, get them from friends, or buy them. On the auction house they cost 15 to 20 gold each right now, so the toy easily runs to 75 gold or more.

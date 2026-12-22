@@ -9,6 +9,7 @@
 
 import { localeTags, type Locale } from '../i18n/ui';
 import { localizePath } from '../i18n/utils';
+import { author, social } from '../config/site';
 
 const fallbackSite = new URL('https://wowforever.be');
 
@@ -46,7 +47,20 @@ export function breadcrumbJsonLd(items: Array<{ name: string; path: string }>, s
   };
 }
 
-/** De site als uitgever en auteur. Nooit een persoon (§2.1). */
+/**
+ * De auteur van elke post en gids: Nutri (Nutri, 22 december 2026: "Change all authors from
+ * WoW Forever to Nutri"). Altijd de alias, nooit de echte naam (§2.1). De uitgever blijft de site.
+ */
+export function authorJsonLd() {
+  return {
+    '@type': 'Person',
+    name: author.name,
+    url: author.url,
+    sameAs: [author.url, social.twitch],
+  };
+}
+
+/** De site als uitgever. */
 export function publisherJsonLd(site: URL | undefined) {
   return {
     '@type': 'Organization',

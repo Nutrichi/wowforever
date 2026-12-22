@@ -21,6 +21,18 @@ Dalla Great Forge, mettiti di fronte alla High Seat. Nella sala di King Magni, a
 
 ![Il passaggio a sinistra dentro la High Seat, la strada verso Old Ironforge, un’immagine dalla beta di World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-hall-of-thanes-passage-to-old-ironforge.jpg)
 
+L'ingresso, le missioni e una run completa della Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 25 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cosa insegna il percorso
 
 - **Spara ai barili.** Accanto a diversi gruppi Dark Iron ci sono barili di Seaforium Blasting Powder. Un giocatore a distanza ci spara e il gruppo subisce l’esplosione. Prima del gruppo di quattro dopo la grotta, spara a entrambi i barili insieme.

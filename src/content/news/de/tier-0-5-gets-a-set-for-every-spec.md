@@ -26,6 +26,18 @@ Die Questreihe für Dungeon Set 2, besser bekannt als Tier 0.5, läuft in World 
 
 Druids haben die größte Auswahl, mit vier Versionen von Feralheart: Balance, Feral, Feral-Tank und Restoration. Hunter, Mage, Rogue und Warlock behalten je ein Set.
 
+Lord Valthalak, der letzte Boss der Questreihe für Tier 0.5, in 3 Minuten:
+
+<figure class="wf-embed" data-wf-video="O7LIcTVI2wk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 3 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Vier Teile
 
 Du startest auf Level 58 bei <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16013">Deliana</a> in Ironforge oder <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16012">Mokvar</a> in Orgrimmar. Das volle Dungeon Set 1 brauchst du nicht: Jeder Teil nimmt nur die Teile, die er aufwertet.

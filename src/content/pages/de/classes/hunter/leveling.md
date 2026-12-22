@@ -22,6 +22,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 Der Hunter ist eine der stärksten Klassen zum Leveln. Du machst Schaden aus der Ferne, kontrollierst Monster mit Fallen und Verlangsamungen, und dein Begleiter fängt die Schläge ab. Die ersten 10 Level sind langsam, bis du einen Begleiter zähmst und deinen ersten Talentpunkt bekommst. In WoW Forever geben neue Begleiterfähigkeiten und neue Talente der Klasse mehr Tiefe. Dieser Guide behandelt Builds, Rotation, wichtige Level, Ausrüstung, Begleiter, Fallen und Aufspüren.
 

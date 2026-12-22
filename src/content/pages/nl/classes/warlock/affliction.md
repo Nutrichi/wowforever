@@ -3,7 +3,7 @@ title: "Affliction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Affliction Warlock: build, rotatie en Life Tap"
 description: "De Affliction Warlock in WoW Forever: wat er verandert, de drain tank-build voor level 60, de rotatie, Life Tap en Drain Life, demons, stats, races en beroepen."
 short: "Affliction Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: nl
 manual: true
 faq:
@@ -117,6 +117,15 @@ De Wrack-PvP-build gaat dieper in Affliction voor Wrack (31/7/13). [Open hem in 
 **Twee vijanden.** Zet Bane of Agony en Corruption op de eerste, plus Siphon Life als je het hebt, en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a> hem. Stuur je demon op de tweede, zet je DoTs erop en drain hem. Fear de eerste opnieuw als hij terugkomt. Met een focus target en een modifier-toets cast je op de gefearde vijand zonder van doelwit te wisselen.
 
 **Dungeons.** Curse, dan Bane of Agony en Corruption, en Drain Life op het doelwit van de tank. Sla DoTs over op vijanden die binnen zo'n 12 seconden sterven. Vanaf level 50 verhoogt <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> de magische schade van je groep. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> past bij een groep met vooral melee.
+
+### Raidrotatie op level 60
+
+1. Gebruik voor de pull <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> op je Imp, voor 15% meer Shadow-schade.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> op het moment van de pull, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> met Amplify Curse, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Laat elk ervan aflopen voor je opnieuw cast.
+4. Channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> als filler.
+5. Geeft Nightfall je Shadow Trance, gebruik die dan op Shadow Bolt: met Improved Shadow Bolt krijgt het doelwit 12 seconden lang 20% meer Shadow-schade.
+6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> onder 40% mana.
 
 ## Health en mana
 

@@ -38,6 +38,18 @@ El set está hecho para Protection Warriors y Protection Paladins. Un jugador co
 
 La descripción no dice nada de un ogro. El cambio llega con 20 acumulaciones, o sea 20 de Aguante extra.
 
+Una run completa de Krol'dok Stronghold:
+
+<figure class="wf-embed" data-wf-video="2SFYnv05Byk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Krol'dok Stronghold: Full run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 80 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Las cinco piezas
 
 | Pieza | Nivel de objeto | Dónde |

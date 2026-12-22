@@ -18,6 +18,18 @@ Good news for everyone who rides through the night with a torch in World of Warc
 
 Players noticed this week that the torch stopped working while mounted. Threads on the forums and on Reddit asked why. A Blizzard developer answered that it was not intended: a bug fix had blocked the torch by accident. A hotfix now undoes that, so you can light your way on your mount and as a Druid in Cat Form or Travel Form again.
 
+How to get the Night Watchman's Torch:
+
+<figure class="wf-embed" data-wf-video="haorJBTayC8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to Get the Night Watchman's Torch in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 13 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## How to get the torch
 
 The torch comes from Duskwood. Look for a slain Night Watch guard: he gives a quest that you hand in right away, and the torch is your reward. Druids carry it in their mouth in animal form, a small detail that players asked for during the beta.

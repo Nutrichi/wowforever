@@ -1,0 +1,59 @@
+---
+/* Een gids als kaart met beeld: de dungeons en de raids (22 december 2026). */
+import { Image } from 'astro:assets';
+import type { TopicCard } from '../../lib/guide-topics';
+
+interface Props {
+  card: TopicCard;
+  meta?: string;
+  badge?: string;
+  /** Met de regel uitleg eronder (de raids). */
+  text?: boolean;
+}
+
+const { card, meta, badge, text = false } = Astro.props;
+---
+
+<a class="wf-gcard" href={card.href}>
+  <span class="wf-gcard__media">
+    {card.image
+      ? <Image src={card.image.src} alt="" widths={[240, 400, 560]} sizes={text ? '(max-width: 640px) 100vw, 380px' : '(max-width: 640px) 50vw, 230px'} loading="lazy" decoding="async" class:list={[card.image.isMap && 'is-map']} />
+      : <span class="wf-gcard__stripes" aria-hidden="true"></span>}
+  </span>
+  <span class="wf-gcard__body">
+    <span class="wf-gcard__name">{card.name}</span>
+    {(meta || badge) && (
+      <span class="wf-gcard__meta">
+        <span>{meta}</span>
+        {badge && <span class="wf-gcard__new">{badge}</span>}
+      </span>
+    )}
+    {text && card.text && <span class="wf-gcard__text">{card.text}</span>}
+  </span>
+</a>
+
+<style>
+  .wf-gcard {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--wf-raised);
+    border: 1px solid var(--wf-border);
+    border-radius: var(--wf-r-card-sm);
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .wf-gcard:hover { border-color: var(--wf-accent-deep); box-shadow: var(--wf-glow-card); }
+  .wf-gcard__media { position: relative; display: block; aspect-ratio: 2 / 1; overflow: hidden; background: var(--wf-slot-a); }
+  .wf-gcard__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .wf-gcard__media img.is-map { object-position: 50% 45%; }
+  .wf-gcard__stripes { position: absolute; inset: 0; background: repeating-linear-gradient(45deg, var(--wf-slot-a) 0 10px, var(--wf-slot-b) 10px 20px); }
+  .wf-gcard__body { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px 12px; }
+  .wf-gcard__name { font-family: var(--wf-display); font-size: 16px; font-weight: 700; line-height: 1.25; color: var(--wf-ink); }
+  .wf-gcard:hover .wf-gcard__name { color: var(--wf-accent); }
+  .wf-gcard__meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 14px; color: var(--wf-muted); }
+  .wf-gcard__new { flex: none; padding: 1px 7px; border-radius: var(--wf-r-badge); background: var(--wf-accent-wash); color: var(--wf-accent); font-size: 12px; font-weight: 600; }
+  .wf-gcard__text { font-size: 14.5px; line-height: 1.45; color: var(--wf-muted); }
+</style>

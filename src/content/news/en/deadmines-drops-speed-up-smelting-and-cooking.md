@@ -25,3 +25,15 @@ Both drops are blue, and the [guide to The Deadmines](/guides/dungeons/the-deadm
 The <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=285281"><img class="wf-wh__icon" src="/wh/inv_hammer_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanite Blacksmith Hammer</a> is a thrown weapon for Blacksmiths, with Blacksmithing 270 required. It has a chance on hit to stun the target for 1 second. According to its tooltip it also serves as a <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=5956"><img class="wf-wh__icon" src="/wh/inv_hammer_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blacksmith Hammer</a>, so the old hammer no longer takes up a bag slot. How the recipe is learned, is not known yet.
 
 Such items are upgrades that do not always add power. That is the horizontal progression Forever aims for.
+
+A full run through the Deadmines, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 54 minutes.</span>
+    </span>
+  </button>
+</figure>

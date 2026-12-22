@@ -15,6 +15,8 @@ faq:
     a: "RestedXP hat eigene Hardcore-Routen, die riskante Pulls und gefährliche Gebiete meiden. Zygor lässt sich auch auf Hardcore-Realms nutzen, aber seine Routen sind nicht auf diesen Modus ausgelegt."
   - q: "Brauche ich Questie neben einem der beiden?"
     a: "Nein. Beide zeigen die Ziele selbst an. Manche Spieler nutzen Questie trotzdem für die Kartenmarkierungen von Quests außerhalb der Route."
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 RestedXP und Zygor sind kostenpflichtige Addons, die im Spiel Schritt für Schritt eine Levelroute zeigen. Beide richten einen Pfeil auf das nächste Ziel und folgen deinem Questlog. Sie unterscheiden sich im Schwerpunkt: RestedXP ist um schnelle Levelrouten herum gebaut, Zygor ist ein breiterer Assistent, der auch bei Dingen neben dem Leveln hilft.
 

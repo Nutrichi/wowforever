@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Scholomance guide for WoW Forever: route, keys and bosses"
 description: "How to run Scholomance in WoW Forever: the Skeleton Key, the Viewing Room Key, the six rooms of the Barov Family Vault and every boss up to Darkmaster Gandling."
 short: "Guide"
-updated: 2026-11-28
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Warcraft Tavern"
@@ -73,6 +73,6 @@ He appears when the six are dead, and attacks right away. He teleports players i
 
 ## What is not known yet
 
-- **The rewards** of the ten quests in the Forever data.
-- **The loot**: 52 of the 71 Classic items are not in the Forever data yet.
+- **The rewards** of <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a> and <a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>.
+- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them.

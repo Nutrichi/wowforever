@@ -26,6 +26,18 @@ Mount Hyjal is een van de nieuwe zones van World of Warcraft: Forever, met quest
 
 De quest is herhaalbaar, dus je kan altijd nieuwe drankjes maken.
 
+De hele weg naar Mount Hyjal, van Everlook tot het eerste vliegpunt in Tainted Foothills:
+
+<figure class="wf-embed" data-wf-video="oBYBrhAdIfI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">How to get to Mount Hyjal in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 12 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat het drankje doet
 
 Het drankje verkleint 10 minuten lang het aggrobereik van wezens in Winterspring. Genoeg tijd om door Darkwhisper Gorge naar Hyjal te wandelen. Een paar dingen om te weten:

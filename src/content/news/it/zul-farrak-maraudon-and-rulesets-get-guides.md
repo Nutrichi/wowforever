@@ -21,6 +21,18 @@ La [guida a Zul'Farrak](/it/guides/dungeons/zul-farrak/) ha i sette boss sulla m
 
 I boss sono di livello da 45 a 48 nei dati di Forever, e lì il bottino è di livello oggetto 50. Quattro oggetti della vecchia lista non ci sono ancora, tra cui Ripsaw di Chief Ukorz Sandscalp. Le [otto missioni](/it/guides/dungeons/zul-farrak/quests/) iniziano a Gadgetzan, Steamwheedle Port, Dustwallow Marsh, Thousand Needles, Durotar e nelle Blasted Lands.
 
+Una run completa di Zul'Farrak come Feral Druid:
+
+<figure class="wf-embed" data-wf-video="v9-TQCES4YQ">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Zul'Farrak: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 76 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Maraudon
 
 La [guida a Maraudon](/it/guides/dungeons/maraudon/) copre i tre ingressi dalla Valley of Spears, lo Scepter of Celebras che porta direttamente a Earth Song Falls e gli otto boss fino a Princess Theradras.

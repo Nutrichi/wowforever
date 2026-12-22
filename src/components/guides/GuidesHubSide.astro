@@ -1,0 +1,93 @@
+---
+/*
+ * Onder het menu van de hub /guides/ (22 december 2026): meest gelezen, net bijgewerkt, wat er nu
+ * loopt en de gidsen die elders staan. Op een telefoon staat dit onder de zes onderwerpen.
+ */
+import type { Locale } from '../../i18n/ui';
+import { localeTags } from '../../i18n/ui';
+import { localizePath } from '../../i18n/utils';
+import { mostRead, onNow } from '../../config/guide-topics';
+import { hubModel } from '../../lib/guides-hub';
+import { hubT } from '../../i18n/guides-hub';
+import { fill } from '../../i18n/guide-topics';
+import { topicModel } from '../../lib/guide-topics';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { t, cardOf } = await topicModel(locale);
+const hub = hubT(locale);
+const { recent } = await hubModel(locale);
+
+const dateOf = (iso: string) =>
+  new Intl.DateTimeFormat(locale === 'en' ? 'en-GB' : localeTags[locale], { day: 'numeric', month: 'long', timeZone: 'Europe/Brussels' }).format(new Date(iso));
+const now = Date.now();
+const events = onNow
+  .filter((event) => new Date(event.until).getTime() > now)
+  .map((event) => ({ ...event, card: cardOf(event.key), open: new Date(event.from).getTime() <= now }));
+
+const elsewhere = [
+  { name: t.classGuides, href: `${localizePath('classes', locale)}/` },
+  { name: hub('cardReputations'), href: `${localizePath('reputations', locale)}/` },
+  { name: hub('cardTradeskills'), href: `${localizePath('tradeskills', locale)}/` },
+];
+---
+
+<div class="wf-glines" data-pagefind-ignore data-wf-glines>
+  <div class="wf-gline">
+    <h2>{t.mostRead}</h2>
+    <ul>{mostRead.map((key) => { const card = cardOf(key); return <li><a href={card.href}>{card.name}</a></li>; })}</ul>
+  </div>
+  <div class="wf-gline">
+    <h2>{t.updated}</h2>
+    <ul>{recent.map(({ card }) => { const item = cardOf(card.key); return <li><a href={item.href}>{item.name}</a></li>; })}</ul>
+  </div>
+  {events.length > 0 && (
+    <div class="wf-gline" data-gnow hidden={!events.some((event) => event.open)}>
+      <h2>{t.onNow}</h2>
+      <ul>
+        {events.map((event) => (
+          <li data-from={event.from} data-until={event.until} hidden={!event.open}>
+            <a href={event.card.href}>{fill(t.until, { name: event.card.name, date: dateOf(event.until) })}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  <div class="wf-gline">
+    <h2>{t.elsewhere}</h2>
+    <ul>{elsewhere.map((link) => <li><a href={link.href}>{link.name}</a></li>)}</ul>
+  </div>
+</div>
+
+<style>
+  .wf-glines { display: flex; flex-direction: column; gap: 14px; padding: 14px 12px 0; border-top: 1px solid var(--wf-border); }
+  .wf-gline[hidden], .wf-gline li[hidden] { display: none; }
+  .wf-gline h2 { font-family: var(--wf-display); font-size: 15px; font-weight: 700; color: var(--wf-accent); }
+  .wf-gline ul { margin: 2px 0 0; padding: 0; list-style: none; font-size: 14.5px; line-height: 1.35; }
+  .wf-gline a { display: block; padding: 4px 0; color: var(--wf-body); text-decoration: none; }
+  .wf-gline a:hover { color: var(--wf-accent); }
+
+  @media (max-width: 960px) {
+    .wf-gline h2 { font-size: 17px; }
+    .wf-gline ul { font-size: 16px; }
+    .wf-gline li { border-bottom: 1px solid var(--wf-border); }
+    .wf-gline a { padding: 10px 0; }
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-wf-glines]');
+  if (root) {
+    // Wat nu loopt, volgens de klok van de lezer: de pagina kan dagen geleden gebouwd zijn.
+    const line = root.querySelector<HTMLElement>('[data-gnow]');
+    if (line) {
+      const items = [...line.querySelectorAll<HTMLElement>('[data-until]')];
+      const time = Date.now();
+      for (const item of items) item.hidden = !(Date.parse(item.dataset.from!) <= time && time < Date.parse(item.dataset.until!));
+      line.hidden = items.every((item) => item.hidden);
+    }
+  }
+</script>

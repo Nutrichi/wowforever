@@ -90,7 +90,7 @@
     },
     {
      "name": "Dynastic Breastplate",
-     "source": "Ancient of Decay in Mount Hyjal"
+     "source": "Ancient of Decay in Hyjal Summit"
     }
    ]
   },
@@ -116,7 +116,7 @@
     },
     {
      "name": "Grips of Fading Life",
-     "source": "Ancient of Decay in Mount Hyjal"
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Gloves of Stolen Divinity",
@@ -129,7 +129,7 @@
    "items": [
     {
      "name": "Moonsplitter Cord",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Marshal's Plate Girdle",
@@ -137,7 +137,7 @@
     },
     {
      "name": "Shattering Star Girdle",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     }
    ]
   },
@@ -197,7 +197,7 @@
    "items": [
     {
      "name": "Ring of Last Light",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Don Julio's Band",
@@ -323,7 +323,7 @@
     },
     {
      "name": "Dynastic Breastplate",
-     "source": "Ancient of Decay in Mount Hyjal"
+     "source": "Ancient of Decay in Hyjal Summit"
     }
    ]
   },
@@ -349,7 +349,7 @@
     },
     {
      "name": "Grips of Fading Life",
-     "source": "Ancient of Decay in Mount Hyjal"
+     "source": "Ancient of Decay in Hyjal Summit"
     },
     {
      "name": "Gloves of Stolen Divinity",
@@ -362,7 +362,7 @@
    "items": [
     {
      "name": "Moonsplitter Cord",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Marshal's Plate Girdle",
@@ -370,7 +370,7 @@
     },
     {
      "name": "Shattering Star Girdle",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     }
    ]
   },
@@ -413,7 +413,7 @@
    "items": [
     {
      "name": "Band of Fallen Ambition",
-     "source": "The Barrow Deeps"
+     "source": "The Wild King (Hyjal Summit)"
     },
     {
      "name": "Don Julio's Band",
@@ -421,7 +421,7 @@
     },
     {
      "name": "Loop of Lingering Echoes",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
     }
    ]
   },
@@ -430,7 +430,7 @@
    "items": [
     {
      "name": "Ring of Last Light",
-     "source": "Anara Chillwind in Mount Hyjal"
+     "source": "Anara Chillwind in Hyjal Summit"
     },
     {
      "name": "Don Julio's Band",
@@ -438,7 +438,7 @@
     },
     {
      "name": "Loop of Lingering Echoes",
-     "source": "Gharalis the Abyssal in Hyjal Summit"
+     "source": "Gharalis the Abyssal (Hyjal Summit)"
     }
    ]
   },
@@ -469,7 +469,7 @@
     },
     {
      "name": "Drazhuul, Harvester of Empires",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     }
    ]
   }

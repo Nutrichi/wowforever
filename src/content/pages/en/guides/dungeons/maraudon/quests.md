@@ -3,7 +3,7 @@ title: "Maraudon"
 metaTitle: "Maraudon quests in WoW Forever: start, steps and chains"
 description: "All thirteen quests of Maraudon in WoW Forever: the quests per faction in Desolace, the Scepter of Celebras, the five Khans and the Seed of Life for Remulos."
 short: "Quests"
-updated: 2026-12-19
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Blizzard, hotfixes 18 December"
@@ -20,4 +20,4 @@ Two quests are new in Forever: <a href="https://www.wowhead.com/forever/quest=96
 
 Legends of Maraudon leads to The Scepter of Celebras, which gives you the scepter that takes you straight to Earth Song Falls. After Princess Theradras, Zaetar's Spirit gives the Seed of Life, which goes to Keeper Remulos in Moonglade.
 
-The levels come from the Forever data. Some differ from Classic: Twisted Evils asks for 25 Theradric Crystal Carvings now. The rewards are not in that data yet, so the cards below say so; this page fills them in as soon as they are known.
+The levels come from the Forever data. Some differ from Classic: Twisted Evils asks for 25 Theradric Crystal Carvings now.

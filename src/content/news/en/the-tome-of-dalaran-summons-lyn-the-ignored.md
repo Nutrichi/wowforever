@@ -24,6 +24,18 @@ Its tooltip sends you to the Ambermill Leyline Focus. That is a blue crystal in 
 
 ![The town hall of Ambermill with Archmage Ataeric behind a desk and a blue crystal next to him, a screenshot from the beta of World of Warcraft: Forever](../../../assets/posts/2026-10-09-wow-forever-ambermill-leyline-focus.jpg)
 
+A full run through the City of Dalaran, seen from a healer:
+
+<figure class="wf-embed" data-wf-video="8VdhbtoDcs8">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever City of Dalaran: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 44 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Summoning Lyn the Ignored
 
 Take the tome into the [City of Dalaran](/guides/dungeons/city-of-dalaran/). Go through the Underbelly and past <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=247126">Atrexis the Grave Knight</a>. Before the ramp on the right that leads to the Arcane Anomaly, go straight ahead and clear the small room behind it.

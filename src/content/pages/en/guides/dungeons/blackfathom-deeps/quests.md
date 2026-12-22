@@ -1,9 +1,9 @@
 ---
 title: "Blackfathom Deeps"
 metaTitle: "Blackfathom Deeps quests in WoW Forever: start, steps and rewards"
-description: "All eleven quests of Blackfathom Deeps in WoW Forever: the Horde quests from Zoram'gar Outpost, the Alliance quests from Darnassus, Darkshore and Ironforge, and the rewards."
+description: "All 13 quests of Blackfathom Deeps in WoW Forever: the Horde quests from Zoram'gar Outpost, the Alliance quests from Darnassus, Darkshore and Ironforge, and the rewards."
 short: "Quests"
-updated: 2026-10-19
+updated: 2026-12-22
 lang: en
 sources:
   - name: "Wowhead, the dungeon quests"

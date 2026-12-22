@@ -22,6 +22,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 De Hunter is een van de sterkste classes om te levelen. Je doet schade van afstand, je houdt monsters onder controle met traps en slows, en je pet vangt de klappen op. De eerste 10 levels gaan traag, tot je een pet temt en je eerste talentpunt krijgt. In WoW Forever geven nieuwe petabilities en nieuwe talenten de class meer diepgang. Deze gids behandelt de builds, de rotatie, de belangrijke levels, gear, pets, traps en tracking.
 

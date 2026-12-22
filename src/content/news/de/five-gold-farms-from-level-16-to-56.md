@@ -27,6 +27,18 @@ Was die Materialien einbringen, hängt vom Realm ab, also entscheidet das Auctio
 
 Die einfachste der fünf Farmen. Die Spinnen sterben schnell, nur ihr Gift nervt. Spider Palp bringt beim Händler mehr als 3 Silver; der Rest geht ins Auction House. Sie lassen auch grüne BoE-Items, Moss Agate, Shadowgem, Mage-Schriftrollen und einige Muster fallen.
 
+Nutri farmt Zul'Farrak als Balance Druid für 60 bis 70 Gold pro Stunde:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 29 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gnolle in den Wetlands
 
 | | |

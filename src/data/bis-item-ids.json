@@ -31242,7 +31242,7 @@
     },
     "Royal Seal of Eldre'Thalas": {
       "kind": "item",
-      "id": 18471,
+      "id": 18469,
       "icon": "inv_jewelry_talisman_10",
       "quality": 3
     },
@@ -37550,6 +37550,360 @@
       "kind": "item",
       "id": 272431,
       "icon": "ability_shaman_manatidetotem",
+      "quality": 3
+    },
+    "Justice Spaulders": {
+      "kind": "item",
+      "id": 280929,
+      "icon": "inv_shoulder_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Pauldrons of Shattered Summits": {
+      "kind": "item",
+      "id": 278915,
+      "icon": "inv_shoulder_27",
+      "quality": 4
+    },
+    "Justice Breastplate": {
+      "kind": "item",
+      "id": 280928,
+      "icon": "inv_chest_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Convergence Plate": {
+      "kind": "item",
+      "id": 278500,
+      "icon": "inv_chest_plate10",
+      "quality": 4
+    },
+    "Bracers of Borrowed Power": {
+      "kind": "item",
+      "id": 280211,
+      "icon": "inv_bracer_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Bracers of Natural Order": {
+      "kind": "item",
+      "id": 278458,
+      "icon": "inv_bracer_16",
+      "quality": 4
+    },
+    "Justice Gauntlets": {
+      "kind": "item",
+      "id": 280925,
+      "icon": "inv_glove_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Girdle of the Drowned": {
+      "kind": "item",
+      "id": 278424,
+      "icon": "inv_belt_27",
+      "quality": 4
+    },
+    "Warbelt of the Wildlord": {
+      "kind": "item",
+      "id": 279497,
+      "icon": "inv_belt_24",
+      "quality": 4
+    },
+    "Justice Leggings": {
+      "kind": "item",
+      "id": 280927,
+      "icon": "inv_pant_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Justice Greaves": {
+      "kind": "item",
+      "id": 280926,
+      "icon": "inv_boot_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Direclaw Greaves": {
+      "kind": "item",
+      "id": 278459,
+      "icon": "inv_boots_plate_06",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Demolisher": {
+      "kind": "item",
+      "id": 272858,
+      "icon": "inv_hammer_23",
+      "quality": 4
+    },
+    "Premier High Warlord's Destroyer": {
+      "kind": "item",
+      "id": 272682,
+      "icon": "inv_mace_09",
+      "quality": 4
+    },
+    "Secare'alas, Edge of Shattering Skies": {
+      "kind": "item",
+      "id": 278461,
+      "icon": "inv_weapon_shortblade_39",
+      "quality": 4
+    },
+    "Premier Grand Marshal's Dirk": {
+      "kind": "item",
+      "id": 272843,
+      "icon": "inv_weapon_shortblade_26",
+      "quality": 4
+    },
+    "Premier Champion's Shadowhide Mitts": {
+      "kind": "item",
+      "id": 272525,
+      "icon": "inv_gauntlets_25",
+      "quality": 4
+    },
+    "Twin Fang Mantle": {
+      "kind": "item",
+      "id": 278660,
+      "icon": "inv_shoulder_07",
+      "quality": 4
+    },
+    "Grovekeeper Mantle": {
+      "kind": "item",
+      "id": 280993,
+      "icon": "inv_shoulder_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Leathers": {
+      "kind": "item",
+      "id": 280994,
+      "icon": "inv_robe_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Mitts": {
+      "kind": "item",
+      "id": 280997,
+      "icon": "inv_glove_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Kilt": {
+      "kind": "item",
+      "id": 280995,
+      "icon": "inv_pant_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Grovekeeper Sandals": {
+      "kind": "item",
+      "id": 280996,
+      "icon": "inv_boot_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Sorlandris, Branch of a Thousand Shapes": {
+      "kind": "item",
+      "id": 278477,
+      "icon": "inv_staff_2h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Wildstalker's Breastplate": {
+      "kind": "item",
+      "id": 280896,
+      "icon": "inv_chest_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Darklash Girdle": {
+      "kind": "item",
+      "id": 278951,
+      "icon": "inv_belt_16",
+      "quality": 4
+    },
+    "Strataspike": {
+      "kind": "item",
+      "id": 278614,
+      "icon": "inv_polearm_2h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Justice Chestguard": {
+      "kind": "item",
+      "id": 280941,
+      "icon": "inv_chest_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Dream Prison Shackles": {
+      "kind": "item",
+      "id": 278507,
+      "icon": "inv_bracer_15",
+      "quality": 4
+    },
+    "Suffocating Gauntlets": {
+      "kind": "item",
+      "id": 278418,
+      "icon": "inv_gauntlets_29",
+      "quality": 4
+    },
+    "Huntmaster's Gauntlets": {
+      "kind": "item",
+      "id": 278277,
+      "icon": "inv_gauntlets_28",
+      "quality": 4
+    },
+    "Justice Handguards": {
+      "kind": "item",
+      "id": 280938,
+      "icon": "inv_glove_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Rootbound Girdle": {
+      "kind": "item",
+      "id": 278240,
+      "icon": "inv_belt_35",
+      "quality": 4
+    },
+    "Fallen World Girdle": {
+      "kind": "item",
+      "id": 278926,
+      "icon": "inv_belt_01",
+      "quality": 4
+    },
+    "Legguards of the Last Stand": {
+      "kind": "item",
+      "id": 278267,
+      "icon": "inv_pants_plate_15",
+      "quality": 4
+    },
+    "Justice Legguards": {
+      "kind": "item",
+      "id": 280940,
+      "icon": "inv_pant_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Dreadbound Sabatons": {
+      "kind": "item",
+      "id": 278974,
+      "icon": "inv_boots_plate_01",
+      "quality": 4
+    },
+    "Justice Sabatons": {
+      "kind": "item",
+      "id": 280939,
+      "icon": "inv_boot_plate_raidpaladinhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier Knight-Champion's Chevalier Boots": {
+      "kind": "item",
+      "id": 272781,
+      "icon": "inv_boots_plate_09",
+      "quality": 4
+    },
+    "Boots of Conviction": {
+      "kind": "item",
+      "id": 280914,
+      "icon": "inv_boot_cloth_raidpriesthyjalc60_d_01",
+      "quality": 4
+    },
+    "Spiritcaller Crown": {
+      "kind": "item",
+      "id": 280957,
+      "icon": "inv_helm_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Spiritcaller Spaulders": {
+      "kind": "item",
+      "id": 280956,
+      "icon": "inv_shoulder_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Spaulders of The Five Thunders": {
+      "kind": "item",
+      "id": 227019,
+      "icon": "inv_shoulder_29",
+      "quality": 3
+    },
+    "Pauldrons of the Hollow God": {
+      "kind": "item",
+      "id": 278431,
+      "icon": "inv_shoulder_14",
+      "quality": 4
+    },
+    "Spiritcaller Armor": {
+      "kind": "item",
+      "id": 280955,
+      "icon": "inv_chest_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Chain of the Dark Elder": {
+      "kind": "item",
+      "id": 278314,
+      "icon": "inv_chest_chain_07",
+      "quality": 4
+    },
+    "Spiritcaller Grips": {
+      "kind": "item",
+      "id": 280952,
+      "icon": "inv_glove_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Spiritcaller Leggings": {
+      "kind": "item",
+      "id": 280954,
+      "icon": "inv_pant_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Spiritcaller Treads": {
+      "kind": "item",
+      "id": 280953,
+      "icon": "inv_boot_mail_raidshamanhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier Field Marshal's Chevalier Faceguard": {
+      "kind": "item",
+      "id": 272783,
+      "icon": "inv_helmet_05",
+      "quality": 4
+    },
+    "Premier Marshal's Chevalier Pauldrons": {
+      "kind": "item",
+      "id": 272785,
+      "icon": "inv_shoulder_20",
+      "quality": 4
+    },
+    "Premier Marshal's Chevalier Legplates": {
+      "kind": "item",
+      "id": 272784,
+      "icon": "inv_pants_04",
+      "quality": 4
+    },
+    "Depleted Thorium Sabatons": {
+      "kind": "item",
+      "id": 279263,
+      "icon": "inv_boots_plate_02",
+      "quality": 4
+    },
+    "Soulforge Sabatons": {
+      "kind": "item",
+      "id": 226991,
+      "icon": "inv_boots_plate_03",
+      "quality": 4
+    },
+    "The Lion Horn of Stormwind": {
+      "kind": "item",
+      "id": 14557,
+      "icon": "inv_misc_horn_03",
+      "quality": 4
+    },
+    "Blackskull Shield": {
+      "kind": "item",
+      "id": 1169,
+      "icon": "spell_shadow_grimward",
+      "quality": 4
+    },
+    "Abysswalker Greathammer": {
+      "kind": "item",
+      "id": 280206,
+      "icon": "inv_mace_2h_raidbarrowc60_d_01",
+      "quality": 4
+    },
+    "Totem of the Maelstrom": {
+      "kind": "item",
+      "id": 272432,
+      "icon": "spell_shaman_stormtotem",
+      "quality": 3
+    },
+    "Iron-Wrought Cuffs": {
+      "kind": "item",
+      "id": 287023,
+      "icon": "inv_bracer_16",
       "quality": 3
     }
   }

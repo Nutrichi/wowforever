@@ -19,6 +19,18 @@ De Cooldown Manager uit retail is nu te testen in de WoW Forever-beta. Hij kwam 
 
 Forever heeft dezelfde beperkingen voor addons als Midnight en draait op dezelfde client als retail. Daarom kon de manager mee. Hij haalt de belangrijkste informatie uit de buffbalk en de actiebalk en zet die waar de speler wil, volgens de [ontwikkelingsnotities](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696) van 24 september.
 
+Zo stelt Nutri de interface en de addons van WoW Forever in:
+
+<figure class="wf-embed" data-wf-video="PYwPrHi3YXY">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Get Launch Ready: Setup, UI &amp; Addons for WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 13 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Aanzetten
 
 De manager staat standaard uit. Blizzard zet de schakelaar in Options onder Gameplay Enhancement; op de beta staat hij onder Options, Advanced Options. Staat hij aan, dan verplaatst Edit Mode de gevolgde spells over het scherm, en /cdm opent de lijst van wat getoond wordt.

@@ -23,6 +23,18 @@ L'Excavation Site nei Wetlands è per i livelli 26-31, secondo le note. Prima de
 
 Mostri e oggetti di Hillsbrad Foothills, Ashenvale, Wetlands, Duskwood e Thousand Needles ricompaiono più in fretta. Mulgore riceve la missione "Kyle's Gone Missing!", e le missioni di scorta si possono di nuovo avviare con 25 o più missioni nel registro.
 
+Dove trovare il sangue per la missione Agamaggan's Blood a Razorfen Downs:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 3 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## PvP
 
 Il costo in Honor dell'equipaggiamento PvP e dei gettoni di potenziamento sale di circa il 50% per la maggior parte degli oggetti. Il tetto di Honor passa da 15.000 a 25.000 per fare spazio ai nuovi prezzi.

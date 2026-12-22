@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
 metaTitle: "Sunken Temple in WoW Forever: loot, bosses and drops"
-description: "The loot of the Sunken Temple in WoW Forever: the drops of Jammal'an the Prophet, the Wardens of the Dream, the Shade of Eranikus and the Avatar of Hakkar, seven of them in the Forever data."
+description: "The loot of the Sunken Temple in WoW Forever: the drops of Jammal'an the Prophet, the Wardens of the Dream, the Shade of Eranikus and the Avatar of Hakkar, most of them in the Forever data."
 short: "Sunken Temple"
-updated: 2026-11-13
+updated: 2026-12-22
 lang: en
 faq:
   - q: "What level is the Sunken Temple in WoW Forever?"

@@ -23,6 +23,18 @@ Las dos cadenas terminan con <a class="wf-wh wf-plain" href="https://www.wowhead
 
 De los jugadores que hicieron todos los pasos menos el último, el 46 % ya mató a Drakkisath y simplemente nunca entregó la misión. Si es tu caso, entrégala antes de la noche de banda.
 
+Todo el combate con 39 jugadores, visto por un sanador:
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 14 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Dónde se quedan los jugadores
 
 Los jugadores de la Alianza llegan lejos y se atascan al final. La parte de los personajes de nivel 60 de la Alianza que terminó cada paso:

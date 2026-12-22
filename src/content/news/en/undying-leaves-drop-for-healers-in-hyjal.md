@@ -26,3 +26,15 @@ The tooltip calls it "a fallen leaf from Nordrassil, somehow thriving as though 
 The three classes are the same as those of <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266153"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Taldramir, the Whispering Wood</a>, the legendary healing staff of Forever. Its chain starts with the <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> from Nythus the Dreambound. That staff now has item level 65 and a Use effect to commune with the slumbering druids in the Stormrage Barrow Dens, the place in Moonglade where the ritual of the chain takes place. Whether the leaves belong to the same chain, Blizzard has not said.
 
 Everything about the staff is in [our post about Taldramir](/news/taldramir-is-a-legendary-staff-for-healers/), the loot per boss in [our Hyjal Summit guide](/guides/raids/hyjal-summit/).
+
+Eight bosses of Hyjal Summit in one evening, seen from a Restoration Druid:
+
+<figure class="wf-embed" data-wf-video="x2FlmZqyHJM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hyjal Summit 8/13 as Resto Druid in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 265 minutes.</span>
+    </span>
+  </button>
+</figure>

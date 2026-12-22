@@ -23,6 +23,18 @@ Una missione di inizio partita, The Great Outdoors, sblocca i perk. Dopo, sulla 
 
 È tutto il trucco sociale del sistema: un campo lasciato da uno sconosciuto funziona anche per te.
 
+Il tuo primo accampamento in 5 passi:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 9 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cosa dà ogni tradeskill
 
 | Tradeskill | Il buff | Tier 1 | Tier 2 | Tier 3 |

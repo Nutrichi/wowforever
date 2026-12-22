@@ -1,0 +1,92 @@
+---
+/*
+ * De gidsen van een onderwerp onder /guides/ (22 december 2026), per groep. Raids als kaarten met
+ * beeld, de andere onderwerpen als tabel. Het menu en de video staan in GuideShell.astro. De
+ * dungeons hebben hun eigen pagina (DungeonOverview.astro). Geen inleiding boven de gidsen
+ * (Nutri: "remove these big boxes on top").
+ */
+import type { Locale } from '../../i18n/ui';
+import type { TopicKey } from '../../config/guide-topics';
+import { fill } from '../../i18n/guide-topics';
+import { topicModel } from '../../lib/guide-topics';
+import GuideCard from './GuideCard.astro';
+
+interface Props {
+  locale: Locale;
+  topic: TopicKey;
+}
+
+const { locale, topic: key } = Astro.props;
+const { t, topics } = await topicModel(locale);
+const topic = topics.find((other) => other.key === key)!;
+---
+
+<div class="wf-topic">
+    {topic.groups.map((group) => {
+      const withLevels = group.cards.some((card) => card.levels);
+      return (
+        <section class="wf-topic__group" id={group.key} aria-labelledby={`wf-g-${group.key}`}>
+          <h2 id={`wf-g-${group.key}`}>{group.title}</h2>
+          {topic.view === 'pictures' ? (
+            <div class:list={['wf-topic__cards', { 'is-four': group.cards.length === 4 }]}>
+              {group.cards.map((card) => <GuideCard card={card} meta={card.levels ? fill(t.level, { n: card.levels }) : undefined} text />)}
+            </div>
+          ) : (
+            <table class:list={[!withLevels && 'no-levels']}>
+              <thead>
+                <tr>
+                  <th scope="col">{t.colGuide}</th>
+                  {withLevels && <th scope="col">{t.colLevel}</th>}
+                  <th scope="col">{t.colAbout}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {group.cards.map((card) => (
+                  <tr>
+                    <td><a href={card.href}>{card.name}</a></td>
+                    {withLevels && <td>{card.levels}</td>}
+                    <td>{card.text}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </section>
+      );
+    })}
+    <slot name="after" />
+</div>
+
+<style>
+  .wf-topic__group { margin-top: 22px; scroll-margin-top: 140px; }
+  .wf-topic__group:first-child { margin-top: 0; }
+  .wf-topic__group h2 { margin-bottom: 6px; padding: 0 12px; font-family: var(--wf-display); font-size: 18px; font-weight: 700; color: var(--wf-accent); }
+  .wf-topic__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .wf-topic__cards.is-four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+
+  table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 15.5px; }
+  th { padding: 7px 12px; border-bottom: 1px solid var(--wf-border); font-size: 14px; font-weight: 600; text-align: left; color: var(--wf-muted); }
+  th:first-child { width: 34%; }
+  table:not(.no-levels) th:nth-child(2) { width: 90px; }
+  td { padding: 9px 12px; border-bottom: 1px solid var(--wf-border); vertical-align: top; line-height: 1.45; color: var(--wf-muted); }
+  td a { font-size: 16px; font-weight: 600; color: var(--wf-ink); text-decoration: none; }
+  td a:hover { color: var(--wf-accent); }
+  tbody tr:hover { background: var(--wf-raised-soft); }
+
+  @media (max-width: 900px) {
+    .wf-topic__group h2 { padding: 0; }
+    .wf-topic__cards, .wf-topic__cards.is-four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  }
+
+  /* Telefoon: elke gids een rij, naam en level boven de uitleg. */
+  @media (max-width: 640px) {
+    .wf-topic__cards, .wf-topic__cards.is-four { grid-template-columns: minmax(0, 1fr); }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table, tbody { display: block; }
+    tr { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 11px 0; border-bottom: 1px solid var(--wf-border); }
+    td { padding: 0; border: 0; font-size: 14.5px; }
+    td:first-child { flex: 1; }
+    td:last-child { flex-basis: 100%; }
+    td a::after { content: ''; position: absolute; inset: 0; }
+  }
+</style>

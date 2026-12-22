@@ -25,6 +25,18 @@ Black Druid Moose ist ein Reittier, das neu in World of Warcraft: Forever ist.
 | Quelle | Noch nicht bekannt |
 | Neu in Forever | ja |
 
+Der Kill von The Wild King und der Drop des Moose, aus dem Raid von Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 20 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## So bekommst du es
 
 Die Spieldateien von WoW Forever enthalten dieses Reittier, aber woher es stammt, ist noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler es finden.

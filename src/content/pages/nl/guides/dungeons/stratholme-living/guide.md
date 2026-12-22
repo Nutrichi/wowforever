@@ -3,7 +3,7 @@ title: "Stratholme Living"
 metaTitle: "Gids voor Stratholme Living in WoW Forever: route, sleutels en bazen"
 description: "Zo speel je de levende kant van Stratholme in WoW Forever: de hoofdpoort, The Scarlet Key, de zes postbussen en elke baas tot Grand Crusader Dathrohan en Balnazzar."
 short: "Gids"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: nl
 manual: true
 sources:
@@ -88,6 +88,5 @@ Het gevecht begint makkelijk. Dan verandert Dathrohan in de demon Balnazzar. Tan
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van de zes quests in de data van Forever.
-- **De loot**: 33 van de 46 items uit Classic staan nog niet in de data van Forever.
+- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. Jarien en Sothos worden in de zaal van Balnazzar opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/). Sinds de hotfixes van 1 december gaat hun buit naar de hele groep.

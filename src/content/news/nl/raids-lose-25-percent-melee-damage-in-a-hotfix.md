@@ -19,6 +19,18 @@ Blizzard heeft de eerste raids van World of Warcraft: Forever op 10 december mak
 
 Veel van de eerste bazen deden te veel schade of hadden te veel health, en ze vroegen te veel healing, zegt Blizzard. Een groep die het goed doet in Upper Blackrock Spire, Stratholme, Scholomance of Shaper's Terrace, moet bij haar eerste bezoek aan een grote raid echt vooruitgang boeken. De laatste bazen van elke raid blijven een doel om naartoe te werken. Aggrend van Blizzard zei op X al dat de raids "a bit harder than we expected" waren.
 
+De eerste bazen van de Barrow Deeps voor de nerfs, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 201 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Barrow Deeps
 
 | Wie | Wijziging |

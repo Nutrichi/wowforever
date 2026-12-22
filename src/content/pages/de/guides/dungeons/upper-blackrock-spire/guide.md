@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Guide zu Upper Blackrock Spire für WoW Forever: Seal, Route und Bosse"
 description: "So spielst du Upper Blackrock Spire in WoW Forever: der Weg nach oben in Blackrock Mountain, das Seal of Ascension, Emberseer, die Rookery, Rend Blackhand und Gyth, The Beast und General Drakkisath."
 short: "Guide"
-updated: 2026-12-11
+updated: 2026-12-22
 lang: de
 manual: true
 sources:
@@ -60,9 +60,20 @@ Räume zuerst den Raum ab; dort können Blackhand Assassins versteckt sein. Flam
 
 Der härteste Kampf des Dungeons. Jeder Tank nimmt eine Chromatic Elite Guard; töte zuerst die Wachen, dann Drakkisath. Dreh ihn wegen seines Atems und Cleave von der Gruppe weg. Conflagration schaltet den Tank kurz aus, also spottet der zweite Tank. In Classic führte oft ein Hunter oder Mage ihn durch die Furnace, während die Wachen starben. Seit dem Hotfix vom 10. Dezember kehren die Wachen zurück, wenn der Kampf zurückgesetzt wird; sie töten, Drakkisath zurücksetzen und ihn allein bekämpfen geht also nicht mehr. Rend Blackhand, Pyroguard Emberseer und Lord Valthalak zählen seit demselben Hotfix als Elite.
 
+Lord Valthalak, der letzte Boss der Questreihe für Tier 0.5, in 3 Minuten:
+
+<figure class="wf-embed" data-wf-video="O7LIcTVI2wk">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Lord Valthalak T0.5 boss in 3 Minutes in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 3 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** der zwölf Quests in den Daten von Forever.
-- **Die Beute**: 37 der 40 Gegenstände aus Classic stehen noch nicht in den Daten von Forever.
-- **Die Gruppengröße**: 10 Spieler, wie in Classic.
-- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. In Classic wurde Lord Valthalak in der Furnace für die Quests von Tier 0.5 beschworen; ob es diese Quests in Forever gibt, ist nicht bekannt.
+- **Die Belohnungen** von <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
+- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
+- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> wird im Raum von <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> für [Dungeon Set 2](/de/guides/dungeon-set-2/) beschworen.

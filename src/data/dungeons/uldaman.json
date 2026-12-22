@@ -96,6 +96,302 @@
   9391
  ],
  "quests": [],
+ "questList": [
+  {
+   "id": 2342,
+   "name": "Reclaimed Treasures",
+   "minLevel": 33,
+   "faction": "horde",
+   "classes": null,
+   "from": [
+    {
+     "name": "Patrick Garrett",
+     "kind": "npc",
+     "zone": "Undercity",
+     "at": {
+      "x": 62,
+      "y": 48
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 2202,
+   "name": "Uldaman Reagent Run",
+   "minLevel": 36,
+   "faction": "horde",
+   "classes": null,
+   "from": [
+    {
+     "name": "Jarkal Mossmeld",
+     "kind": "npc",
+     "zone": "Badlands",
+     "place": "Kargath",
+     "at": {
+      "x": 3,
+      "y": 46
+     }
+    }
+   ],
+   "chain": [
+    {
+     "name": "Badlands Reagent Run",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 2283,
+   "name": "Necklace Recovery",
+   "minLevel": 37,
+   "faction": "horde",
+   "classes": null,
+   "from": [
+    {
+     "name": "Shattered Necklace",
+     "kind": "item",
+     "zone": "Badlands"
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 1360,
+   "name": "Reclaimed Treasures",
+   "minLevel": 33,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Krom Stoutarm",
+     "kind": "npc",
+     "zone": "Ironforge",
+     "place": "Hall of Explorers",
+     "at": {
+      "x": 74,
+      "y": 9
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 2398,
+   "name": "The Lost Dwarves",
+   "minLevel": 35,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Prospector Stormpike",
+     "kind": "npc",
+     "zone": "Ironforge",
+     "place": "Hall of Explorers",
+     "at": {
+      "x": 75,
+      "y": 12
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 2240,
+   "name": "The Hidden Chamber",
+   "minLevel": 35,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Baelog's Journal",
+     "kind": "object",
+     "zone": "Uldaman"
+    }
+   ],
+   "chain": [
+    {
+     "name": "The Lost Dwarves",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Uldaman Reagent Run",
+   "minLevel": 38,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Ghak Healtouch",
+     "kind": "npc",
+     "zone": "Loch Modan",
+     "place": "Thelsamar",
+     "at": {
+      "x": 37,
+      "y": 49
+     }
+    }
+   ],
+   "chain": [
+    {
+     "name": "Badlands Reagent Run",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 704,
+   "name": "Agmond's Fate",
+   "minLevel": 33,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Prospector Ironband",
+     "kind": "npc",
+     "zone": "Loch Modan",
+     "place": "Ironband's Excavation Site",
+     "at": {
+      "x": 65,
+      "y": 65
+     }
+    }
+   ],
+   "chain": [
+    {
+     "name": "Ironband Wants You!",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 1139,
+   "name": "The Lost Tablets of Will",
+   "minLevel": 30,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Advisor Belgrum",
+     "kind": "npc",
+     "zone": "Ironforge",
+     "place": "Hall of Explorers",
+     "at": {
+      "x": 77,
+      "y": 9
+     }
+    }
+   ],
+   "chain": [
+    {
+     "name": "A Sign of Hope",
+     "id": null,
+     "optional": false
+    }
+   ]
+  },
+  {
+   "id": 2198,
+   "name": "The Shattered Necklace",
+   "minLevel": 37,
+   "faction": "alliance",
+   "classes": null,
+   "from": [
+    {
+     "name": "Shattered Necklace",
+     "kind": "item",
+     "zone": "Badlands"
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 2418,
+   "name": "Power Stones",
+   "minLevel": 30,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "Rigglefuzz",
+     "kind": "npc",
+     "zone": "Badlands",
+     "at": {
+      "x": 42,
+      "y": 52
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 709,
+   "name": "Solution to Doom",
+   "minLevel": 30,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "Theldurin the Lost",
+     "kind": "npc",
+     "zone": "Badlands",
+     "at": {
+      "x": 51,
+      "y": 76
+     }
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 2278,
+   "name": "The Platinum Discs",
+   "minLevel": 40,
+   "faction": null,
+   "classes": null,
+   "from": [
+    {
+     "name": "The Discs of Norgannon",
+     "kind": "object",
+     "zone": "Uldaman"
+    }
+   ],
+   "chain": []
+  },
+  {
+   "id": 1956,
+   "name": "Power in Uldaman",
+   "minLevel": 35,
+   "faction": null,
+   "classes": [
+    "Mage"
+   ],
+   "from": [
+    {
+     "name": "Tabetha",
+     "kind": "npc",
+     "zone": "Dustwallow Marsh",
+     "at": {
+      "x": 46,
+      "y": 57
+     }
+    }
+   ],
+   "chain": [
+    {
+     "name": "Return to the Marsh",
+     "id": null,
+     "optional": false
+    }
+   ]
+  }
+ ],
  "cards": {
   "9381": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_staff_17.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=9381\">Earthen Rod</a><span class=\"wf-item__line wf-item__meta\">Item Level 38</span><span class=\"wf-item__line\">Binds when equipped</span><span class=\"wf-item__row\"><span>Ranged</span><span>Wand</span></span><span class=\"wf-item__row\"><span>42 - 79 Nature Damage</span><span>Speed 1.70</span></span><span class=\"wf-item__line\">(35.59 damage per second)</span><span class=\"wf-item__line\">+5 Nature Resistance</span><span class=\"wf-item__line\">Durability 65 / 65</span><span class=\"wf-item__line\">Requires Level 33</span><span class=\"wf-item__line wf-item__use\">Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects.</span></div></div>",
   "9383": "<div class=\"wf-item\"><img class=\"wf-item__icon\" src=\"/wh/inv_axe_14.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\"><div class=\"wf-item__tip\"><a class=\"wf-item__name wf-q3\" href=\"https://www.wowhead.com/forever/item=9383\">Obsidian Cleaver</a><span class=\"wf-item__line wf-item__meta\">Item Level 40</span><span class=\"wf-item__line\">Binds when equipped</span><span class=\"wf-item__row\"><span>Two-Hand</span><span>Axe</span></span><span class=\"wf-item__row\"><span>94 - 141 Damage</span><span>Speed 3.30</span></span><span class=\"wf-item__line\">(35.61 damage per second)</span><span class=\"wf-item__line\">+6 Strength</span><span class=\"wf-item__line\">+5 Agility</span><span class=\"wf-item__line\">+19 Stamina</span><span class=\"wf-item__line\">Durability 100 / 100</span><span class=\"wf-item__line\">Requires Level 35</span></div></div>",

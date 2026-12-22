@@ -25,3 +25,15 @@ Die Quest <a href="https://www.wowhead.com/forever/quest=99602">The Wild King Mu
 Hast du die Quest schon vor dem Fix abgeschlossen? Dann wartet deine Tasche bei Rix Xizzix, dem Fundbüro-Händler in Booty Bay.
 
 Der Wild King ist der schwerste Boss des Schlachtzugs und hat in einer [Runde Nerfs](/de/news/raids-lose-25-percent-melee-damage-in-a-hotfix/) schon einen Teil seiner Stärke verloren, und Blizzard plant weitere. Der Kampf, die Beute und der Weg durch den Schlachtzug stehen in unserem [Hyjal-Summit-Guide](/de/guides/raids/hyjal-summit/).
+
+Der Kill von The Wild King und der Drop des Moose, aus dem Raid von Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 20 Minuten.</span>
+    </span>
+  </button>
+</figure>

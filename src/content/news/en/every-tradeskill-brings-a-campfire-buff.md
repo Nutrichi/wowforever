@@ -22,6 +22,18 @@ A quest early in the game, The Great Outdoors, unlocks the perks. After that, a 
 
 That is the whole social trick of the system: a camp left standing by a stranger works for you too.
 
+Your first camp in 5 steps:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 9 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## What each tradeskill gives
 
 | Tradeskill | The buff | Tier 1 | Tier 2 | Tier 3 |

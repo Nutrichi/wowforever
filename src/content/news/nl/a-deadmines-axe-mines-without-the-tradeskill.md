@@ -23,6 +23,18 @@ Rockslicer is item level 23, vraagt level 18 en bindt bij oppakken. Hij doet 52 
 
 De 30 ladingen staan niet in de tooltip die andere spelers zien.
 
+Een volledige run door de Deadmines, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 54 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Waarom het om Iron draait
 
 Een miner heeft skill 125 nodig om aan een Iron Deposit te komen. Deze bijl slaat die eis helemaal over. Wie Engineering en Blacksmithing koos, twee tradeskills die erts opeten en er zelf geen delven, kan een paar exemplaren farmen en vroeg zijn eigen Iron halen, in plaats van het op het auction house te kopen of op een gildelid te wachten.

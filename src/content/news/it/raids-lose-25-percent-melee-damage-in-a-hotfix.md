@@ -19,6 +19,18 @@ Blizzard ha reso più facili le prime incursioni di World of Warcraft: Forever i
 
 Molti dei primi boss facevano troppi danni o avevano troppa salute, e chiedevano troppe cure, spiega Blizzard. Un gruppo che va bene in Upper Blackrock Spire, Stratholme, Scholomance o Shaper's Terrace deve fare veri progressi alla prima visita di una grande incursione. Gli ultimi boss di ogni incursione restano un obiettivo da raggiungere. Aggrend di Blizzard aveva già detto su X che le incursioni erano "a bit harder than we expected".
 
+I primi boss delle Barrow Deeps prima dei nerf, visti da un healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 201 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Barrow Deeps
 
 | Chi | Modifica |

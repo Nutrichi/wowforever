@@ -13,6 +13,18 @@ dungeon:
   slug: "razorfen-downs"
   tab: "quests"
 ---
+Dove trovare il sangue per la missione Agamaggan's Blood a Razorfen Downs:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 3 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 Razorfen Downs ha nove missioni nei dati di Forever. Sei seguono Classic; The Coldbringer's Eye è nuova, da Dalaran per l'Alleanza e da Mulgore per l'Orda, come Agamaggan's Blood dalla Desolace:
 
 | Missione | Dove inizia | Livello | Ricompensa |

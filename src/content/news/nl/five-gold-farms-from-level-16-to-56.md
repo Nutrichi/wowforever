@@ -27,6 +27,18 @@ Wat de materialen opbrengen, verschilt per realm, dus het Auction House beslist 
 
 De makkelijkste farm van de vijf. De spinnen gaan snel neer, en hun gif is het enige ongemak. Spider Palp verkoop je voor meer dan 3 silver aan een vendor; de rest gaat naar het Auction House. Ze laten ook groene BoE-items, Moss Agate, Shadowgem, Mage-scrolls en een paar patterns vallen.
 
+Nutri farmt Zul'Farrak als Balance Druid voor 60 tot 70 gold per uur:
+
+<figure class="wf-embed" data-wf-video="qyiK84vnzew">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Boomie Zul'Farrak 60-70 gold per hour in WoW Forever</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 29 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Gnolls in de Wetlands
 
 | | |

@@ -30,6 +30,18 @@ Een token is nog geen stuk. Je brengt hem naar Loren Ravenlock bij de top van Mo
 
 De handschoentokens zijn <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a>, de broektokens <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a>. Elke token is [van drie classes samen](/nl/news/each-tier-token-is-shared-by-three-classes/): Harbinger voor Warriors, Shamans en Warlocks, Sentinel voor Paladins, Rogues en Priests, Warden voor Hunters, Mages en Druids.
 
+De eerste bazen van de Barrow Deeps voor de nerfs, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 201 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat het betekent voor raiders
 
 De helmquest stuurt je terug naar Upper Blackrock Spire, de dungeon van de [attunement voor Onyxia](/nl/guides/raids/onyxias-lair/). De broek vraagt een Tribute-run in Dire Maul North. Geen van de zes quests gebruikt Blackmaw Hold, de nieuwe dungeon vlak bij Hyjal Summit.

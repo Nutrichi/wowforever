@@ -22,6 +22,18 @@ The Excavation Site in the Wetlands is for levels 26 to 31, according to the not
 
 Monsters and objects in Hillsbrad Foothills, Ashenvale, the Wetlands, Duskwood and Thousand Needles respawn faster. Mulgore gets the quest "Kyle's Gone Missing!", and escort quests can be started again with 25 or more quests in the log.
 
+Where to find the blood for the quest Agamaggan's Blood in Razorfen Downs:
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Play the video. Nutri on YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## PvP
 
 Honor costs for PvP gear and upgrade tokens go up by about 50% for most items. The Honor cap rises from 15,000 to 25,000 to make room for the new prices.

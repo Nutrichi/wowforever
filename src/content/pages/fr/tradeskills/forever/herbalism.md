@@ -1,6 +1,6 @@
 ---
 title: "Herbalism dans WoW Forever : maîtres, progression et nouvelles herbes"
-metaTitle: "WoW Forever Herbalism : maîtres, de 1 à 300 et nouvelles herbes"
+metaTitle: "Guide Herbalism de WoW Forever : 1-300, maîtres, nouvelles herbes"
 description: "Herbalism dans WoW Forever : chaque maître, le parcours de 1 à 300, le racial tauren renforcé, l’équipement qui augmente la compétence, les graines, les matériaux Scarce, les nouvelles herbes et les objets de camp."
 short: "Herbalism"
 updated: 2026-12-18

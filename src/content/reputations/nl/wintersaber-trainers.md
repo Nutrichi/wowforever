@@ -14,6 +14,8 @@ rewards: "Reins of the Winterspring Frostsaber, een epische mount, op Exalted."
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/classic/faction=589/wintersaber-trainers"
+video: "72cAfaKlzjI"
+videoTitle: "How to get from Moonglade to Winterspring (WoW Forever)"
 ---
 De Wintersaber Trainers zijn twee night elves op Frostsaber Rock in Winterspring die de witte frostsabers van het noorden opvoeden. De reputatie is alleen voor de Alliance en begint op Neutral. Ze heeft één beloning, de Reins of the Winterspring Frostsaber, en één weg ernaartoe: dezelfde paar quests, heel vaak.
 

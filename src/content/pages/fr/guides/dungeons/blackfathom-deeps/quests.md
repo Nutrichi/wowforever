@@ -1,9 +1,9 @@
 ---
 title: "Blackfathom Deeps"
 metaTitle: "Quêtes de Blackfathom Deeps dans WoW Forever : étapes, récompenses"
-description: "Les onze quêtes de Blackfathom Deeps dans WoW Forever : celles de la Horde à Zoram'gar Outpost, celles de l’Alliance à Darnassus, Darkshore et Ironforge, et les récompenses."
+description: "Les 13 quêtes de Blackfathom Deeps dans WoW Forever : celles de la Horde à Zoram'gar Outpost, celles de l’Alliance à Darnassus, Darkshore et Ironforge, et les récompenses."
 short: "Quêtes"
-updated: 2026-10-19
+updated: 2026-12-22
 lang: fr
 manual: true
 sources:

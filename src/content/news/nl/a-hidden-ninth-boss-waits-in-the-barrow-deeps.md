@@ -30,3 +30,15 @@ Umbrinoth is een lang gevecht voor Classic. In de eerste log bracht Ice Bear hem
 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9179"><img class="wf-wh__icon" src="/wh/spell_shadow_teleport.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stun</a> | Enraged Felguards |
 
 Er is nog geen video van het gevecht. De deur, de reputatie en de vijf open bazen staan in onze [gids voor Barrow Deeps](/nl/guides/raids/barrow-deeps/).
+
+De eerste bazen van de Barrow Deeps voor de nerfs, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="YNR1UOrJOUI">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Barrow Deeps 5/8 PRE-NERF: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 201 minuten.</span>
+    </span>
+  </button>
+</figure>

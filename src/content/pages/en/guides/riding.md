@@ -19,6 +19,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/unlocking-riding-skill-mounts"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/riding/"
+video: "CcxhDB-j9Ow"
+videoTitle: "World First Gray Druid Moose Mount? Rarest mount in WoW Forever"
 ---
 In WoW Forever you ride from level 40. Every race has its own riding trainer and mount vendor near its capital, and your first mount is free. This guide covers what riding costs, how the free mount works and where every trainer stands.
 

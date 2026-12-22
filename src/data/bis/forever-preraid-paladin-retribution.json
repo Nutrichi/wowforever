@@ -5,7 +5,7 @@
  "spec": "retribution",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -39,7 +39,7 @@
     },
     {
      "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -313,7 +313,7 @@
     },
     {
      "name": "Amulet of the Darkmoon",
-     "source": "Reward from the quest 1200 Tickets - Amulet of the Darkmoon"
+     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },

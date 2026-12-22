@@ -35,6 +35,18 @@ State Secrets lever je op drie plekken in:
 
 Je kunt de Document Box ook voor 25 goud aan een verkoper kwijt.
 
+Een volledige run door Alcaz Prison, met een hoofdstuk per baas:
+
+<figure class="wf-embed" data-wf-video="wX0IjArMyhM">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Alcaz Prison: Full Run as Feral Druid DPS</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 34 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Zes voor de toy
 
 Zes Fractured Insignia vormen samen de toy, en de insignia vraagt level 40. Omdat herhalen niet kan, heb je drie manieren voor de rest: de reeks op vijf andere personages spelen, ze van vrienden krijgen of ze kopen. In het veilinghuis kosten ze nu 15 tot 20 goud per stuk, dus de toy loopt al snel op tot 75 goud of meer.

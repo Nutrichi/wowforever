@@ -22,6 +22,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/classes/hunter/leveling/"
+video: "Zo8LDKebNxM"
+videoTitle: "The FASTEST way to level in WoW Forever"
 ---
 L’Hunter è una delle classi più forti per livellare. Fai danni da lontano, controlli i mostri con trappole e rallentamenti, e il tuo famiglio incassa i colpi. I primi 10 livelli sono lenti, finché non addomestichi un famiglio e ricevi il primo punto talento. In WoW Forever, nuove abilità dei famigli e nuovi talenti danno più profondità alla classe. Questa guida copre le build, la rotazione, i livelli chiave, l’equipaggiamento, i famigli, le trappole e il tracciamento.
 

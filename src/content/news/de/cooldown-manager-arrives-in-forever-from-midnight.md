@@ -19,6 +19,18 @@ Der Cooldown Manager aus Retail lässt sich jetzt in der WoW-Forever-Beta testen
 
 Forever hat dieselben Addon-Beschränkungen wie Midnight und läuft auf demselben Client wie Retail. Deshalb konnte der Manager übernommen werden. Er holt die wichtigsten Informationen aus der Buffleiste und der Aktionsleiste und setzt sie dorthin, wo der Spieler sie haben will, laut den [Entwicklungsnotizen](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696) vom 24. September.
 
+So richtet Nutri das Interface und die Addons von WoW Forever ein:
+
+<figure class="wf-embed" data-wf-video="PYwPrHi3YXY">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Get Launch Ready: Setup, UI &amp; Addons for WoW Forever</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 13 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Einschalten
 
 Der Manager ist standardmäßig aus. Blizzard legt den Schalter in Options unter Gameplay Enhancement; auf der Beta steht er unter Options, Advanced Options. Ist er an, verschiebt Edit Mode die verfolgten Zauber über den Bildschirm, und /cdm öffnet die Liste dessen, was angezeigt wird.

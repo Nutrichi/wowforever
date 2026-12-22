@@ -15,6 +15,7 @@ import { render } from 'astro:content';
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { getPages, type SitePage } from './pages';
 import { API_SCHEMA, forApp } from './api-feed';
+import { isTopicOverview } from './guide-topics';
 import type { Locale } from '../i18n/ui';
 import { social } from '../config/site';
 import classGuides from '../config/class-guides.json';
@@ -29,7 +30,9 @@ export const GUIDES_SCHEMA = 1;
 export async function getGuides(locale: Locale): Promise<SitePage[]> {
   // Since 18 November 2026 the class guides live under classes/<class>/; the app keeps getting them.
   // Placeholder pages ("Coming soon", noindex) stay out of the app.
+  // The topic overviews of the site (/guides/leveling/ and four more) are lists of links; the app has its own list.
   return (await getPages(locale)).filter((page) => !(page.entry.data as { noindex?: boolean }).noindex
+    && !isTopicOverview(page.key)
     && (page.key.startsWith('guides/') || /^classes\/[\w-]+\/[\w-]+$/.test(page.key)));
 }
 

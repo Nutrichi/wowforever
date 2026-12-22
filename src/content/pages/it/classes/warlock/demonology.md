@@ -3,7 +3,7 @@ title: "Guida al Demonology Warlock in WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: build, Demonic Brand, demoni"
 description: "Il Demonology Warlock in WoW Forever: la build di livello 60 con Demonic Brand, Demonic Knowledge e Soul Link, la rotazione, la minaccia, i demoni, Life Tap, statistiche e razze."
 short: "Demonology Warlock"
-updated: 2026-12-18
+updated: 2026-12-22
 lang: it
 manual: true
 faq:
@@ -129,6 +129,17 @@ Improved Voidwalker rafforza lo scudo di Sacrifice, una buona scelta in PvP. Imp
 **Due nemici.** Metti Bane of Agony, Immolate e Corruption sul primo e lanciagli <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5782"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fear</a>. Manda il demone sul secondo, mettigli i DoT e marchialo con Searing Pain. Rimetti Fear sul primo quando torna. Quando il secondo muore, manda il demone sul primo e marchialo. Con un bersaglio focus e un tasto modificatore lanci sul nemico in Fear senza cambiare bersaglio.
 
 **Dungeon.** Sui boss lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> in un gruppo con molti incantatori, o <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=704"><img class="wf-wh__icon" src="/wh/spell_shadow_unholystrength.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of Recklessness</a> in un gruppo soprattutto da mischia. Salta le maledizioni sui nemici comuni. Manda il demone dopo il tank, metti i DoT, e saltali sui nemici che muoiono entro circa 12 secondi. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> o Drain Life sul bersaglio del tank. In gruppo Shadow Bolt conviene, perché il guaritore paga parte dei tuoi Life Tap.
+
+### Rotazione da incursione al livello 60
+
+1. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> proprio all’inizio del pull e manda la tua Succubus.
+2. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> per la Demonic Brand, e di nuovo prima che finisca.
+3. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> se l’incursione ti assegna quella maledizione.
+4. Lancia Bane of Doom se il bersaglio vive più di 60 secondi, altrimenti <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+5. Tieni <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> sul bersaglio. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> è facoltativo.
+6. Riempi con Shadow Bolt, e lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sotto il 50% di mana.
+
+Soul Fire qui non vale il lancio. Se giochi Fuoco con l’Imp, il tuo riempitivo è Searing Pain.
 
 ## Demonic Brand e minaccia
 

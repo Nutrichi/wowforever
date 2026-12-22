@@ -28,6 +28,18 @@ El <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><im
 
 Blizzard hizo el cambio sin nota de corrección. El propio objeto dice ahora Binds when picked up. Quien vendió un alce antes del cambio se queda el oro, y quien lo compró se queda la montura.
 
+La muerte de The Wild King y la caída del moose, en la raid de Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 20 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Solo el ganador lo monta ya
 
 El alce es para toda la cuenta y pide nivel 60 y Journeyman Riding. Ahora solo puede aprenderlo el jugador que lo gana en la banda. Ya no se puede dar a otra persona de la hermandad, así que las reglas de botín de la banda deciden quién se lo lleva.

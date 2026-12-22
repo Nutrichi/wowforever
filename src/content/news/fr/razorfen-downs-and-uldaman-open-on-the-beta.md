@@ -23,6 +23,18 @@ L’Excavation Site dans les Wetlands est prévue pour les niveaux 26 à 31, sel
 
 Les monstres et objets de Hillsbrad Foothills, Ashenvale, des Wetlands, de Duskwood et de Thousand Needles réapparaissent plus vite. Mulgore reçoit la quête « Kyle's Gone Missing! », et les quêtes d’escorte se lancent de nouveau avec 25 quêtes ou plus dans le journal.
 
+Où trouver le sang pour la quête Agamaggan's Blood à Razorfen Downs :
+
+<figure class="wf-embed" data-wf-video="yvnEyzh5TCs">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Where to find Agamaggan's Blood in WoW Forever</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 3 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## PvP
 
 Le coût en Honor de l’équipement PvP et des jetons d’amélioration augmente d’environ 50 % pour la plupart des objets. Le plafond d’Honor passe de 15 000 à 25 000 pour faire place aux nouveaux prix.

@@ -23,6 +23,18 @@ L'autre moitié est le Band of the Better Half, en item level 70. Il demande le 
 
 Les deux anneaux se lient au ramassage et sont unique-equipped, donc un personnage en porte un de chaque.
 
+Un run complet des Deadmines, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 54 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Ce que fait l'ensemble
 
 Porter les deux donne deux bonus, tels que le jeu les affiche :

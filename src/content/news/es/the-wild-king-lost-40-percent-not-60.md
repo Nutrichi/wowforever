@@ -19,6 +19,18 @@ Los [nerfs de banda del 16 de diciembre](/es/news/the-wild-king-loses-60-percent
 
 Las notas prometían un 60% menos de salud para el último jefe de Hyjal Summit. En los registros el Wild King pasó de 3,98 millones a 2,39 millones de salud: un 40% menos. Los demás cambios del combate sí están: un 30% menos cuerpo a cuerpo, Dreamfall un 60% más débil, Dire Laceration entre un 35 y un 40% más débil, y Silken Tombs y Wild Spirits más frágiles. El combate sigue siendo mucho más fácil que la semana pasada, solo más largo de lo que hacían esperar las notas.
 
+La muerte de The Wild King y la caída del moose, en la raid de Nutri:
+
+<figure class="wf-embed" data-wf-video="5WMAf1nK60o">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">I won the RAREST mount in WoW Forever</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 20 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Nythus: se revierte el cambio de las Brambles
 
 En Nythus the Dreambound, Crushing Brambles tenía que hacer un 10% menos de daño. En cambio, el daño subió un 35%: un tick cada 1,5 segundos hacía 1.624 de daño de Naturaleza, frente a 1.203 antes. En las correcciones del 17 de diciembre Blizzard quitó el cambio del todo, porque no funcionaba como debía. Desde entonces las Brambles golpean igual que antes del 16 de diciembre, y Blizzard confirmó que el 60% del Wild King era una errata. Más en [nuestro artículo](/es/news/nythus-brambles-change-is-rolled-back/).

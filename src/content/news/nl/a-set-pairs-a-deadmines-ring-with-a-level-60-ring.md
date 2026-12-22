@@ -23,6 +23,18 @@ De andere helft is de Band of the Better Half, op item level 70. Die vraagt leve
 
 Allebei binden de ringen bij het oprapen en zijn ze unique-equipped, dus een personage draagt er van elk één.
 
+Een volledige run door de Deadmines, gezien door een healer:
+
+<figure class="wf-embed" data-wf-video="mggIlEib3-4">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Deadmines: Full Run as a Healer</span>
+      <span class="wf-embed__meta">Speel de video af. Nutri op YouTube, 54 minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Wat de set doet
 
 Wie ze allebei draagt, krijgt twee bonussen, zoals het spel ze toont:

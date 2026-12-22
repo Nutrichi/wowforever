@@ -23,6 +23,18 @@ Ogni oggetto da campo richiede un falò vicino, e tutti condividono un tempo di 
 
 Una missione all'inizio del gioco presenta il sistema. Da skill 20, i primi oggetti da campo arrivano da missioni nelle zone iniziali o da un istruttore. Gli oggetti che richiedono 140 o più cadono in dungeon e raid.
 
+Il tuo primo accampamento in 5 passi:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Avvia il video. Nutri su YouTube, 9 minuti.</span>
+    </span>
+  </button>
+</figure>
+
 ## Cosa dà ogni professione
 
 | Professione | Oggetto | Buff | Non con |

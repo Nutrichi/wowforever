@@ -1,0 +1,15 @@
+---
+/* "By Nutri" under the title of a post, guide or reputation, with a link to the YouTube channel (Nutri, 22 December 2026). */
+import type { Locale } from '../i18n/ui';
+import { useTranslations } from '../i18n/utils';
+import { author } from '../config/site';
+
+interface Props { locale: Locale }
+const [before, after] = useTranslations(Astro.props.locale)('post.by').split('{name}');
+---
+<span class="wf-byline">{before}<a href={author.url} rel="author noopener" target="_blank">{author.name}</a>{after}</span>
+
+<style>
+  .wf-byline a { color: var(--wf-accent); text-decoration: none; }
+  .wf-byline a:hover { text-decoration: underline; }
+</style>

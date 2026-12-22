@@ -23,6 +23,18 @@ Una misión temprana, The Great Outdoors, desbloquea las mejoras. Después apare
 
 Ahí está todo el truco social del sistema: un campamento que deja un desconocido también funciona para ti.
 
+Tu primer campamento en 5 pasos:
+
+<figure class="wf-embed" data-wf-video="kYvgaUnDl7A">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">WoW Forever Camping Guide: Your First Camp in 5 Steps</span>
+      <span class="wf-embed__meta">Reproduce el vídeo. Nutri en YouTube, 9 minutos.</span>
+    </span>
+  </button>
+</figure>
+
 ## Qué da cada tradeskill
 
 | Tradeskill | El efecto | Tier 1 | Tier 2 | Tier 3 |

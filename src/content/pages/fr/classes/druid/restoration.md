@@ -124,6 +124,18 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 **Idoles.** Mystic Mushroom, une création d'Enchanting liée quand ramassée à la compétence 130, donne 5 % d'Esprit, bien pour le mana et Bloom. Idol of Synthesis de Pix Xizzix réduit le temps de recharge de Swiftmend pour chacun de vos HoTs sur la cible, pratique sur un tank que vous couvrez. Quand les raids ouvriront, Idol of Swiftness retirera 3 secondes au temps de recharge de Swiftmend ; il faut pour cela de la Malleable Essence of Nature des raids.
 
+Tout le combat à 39 joueurs, vu par un soigneur :
+
+<figure class="wf-embed" data-wf-video="IZuGLEq_FNc">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Onyxia Pre-Nerf 39 Players: Resto Druid Healing (WoW Forever)</span>
+      <span class="wf-embed__meta">Lancer la vidéo. Nutri sur YouTube, 14 minutes.</span>
+    </span>
+  </button>
+</figure>
+
 ## Enchantements et consommables
 
 Le meilleur enchantement par emplacement. Mettez-les sur l’équipement que vous gardez un moment ; pendant le leveling, les versions moins chères du même enchantement suffisent.

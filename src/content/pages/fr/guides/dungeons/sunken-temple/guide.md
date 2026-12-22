@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
-metaTitle: "Guide du Sunken Temple pour WoW Forever : parcours, trolls et boss"
-description: "Comment faire le Sunken Temple dans WoW Forever : l’accès par le Swamp of Sorrows, Atal'alarion et les autels, les six gardiens trolls, les dragons, Eranikus et l’Avatar of Hakkar."
+metaTitle: "Guide du Sunken Temple, WoW Forever : carte, butin par boss, quêtes"
+description: "Le Sunken Temple dans WoW Forever : une carte avec les boss, une vidéo, le butin par boss, toutes les quêtes pas à pas et le parcours jusqu’à Eranikus."
 short: "Guide"
-updated: 2026-10-28
+updated: 2026-12-22
 lang: fr
 manual: true
 sources:
@@ -72,6 +72,5 @@ Dans Classic, chaque classe avait une quête ici, par exemple Destroy Morphaz po
 
 ## Ce qu’on ne sait pas encore
 
-- **Les récompenses** des neuf quêtes dans les données de Forever.
-- **Le butin** : 18 des 25 objets de Classic ne sont pas encore dans les données de Forever.
+- **Le butin** : tous les objets de Classic ne sont pas encore dans les données de Forever ; la liste du butin montre ce qui manque.
 - **Les changements pour Forever** : pas encore connus. Cette page sera mise à jour dès que les joueurs les trouveront.

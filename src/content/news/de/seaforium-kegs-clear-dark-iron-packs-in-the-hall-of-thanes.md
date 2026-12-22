@@ -21,6 +21,18 @@ Schau von der Great Forge aus zum High Seat. In der Halle von King Magni öffnet
 
 ![Der Gang links im High Seat, der Weg hinunter nach Old Ironforge, ein Screenshot aus der Beta von World of Warcraft: Forever](../../../assets/posts/2026-09-29-wow-forever-hall-of-thanes-passage-to-old-ironforge.jpg)
 
+Der Weg hinein, die Quests und ein kompletter Run der Hall of Thanes:
+
+<figure class="wf-embed" data-wf-video="7-VluBUsXA0">
+  <button type="button" class="wf-embed__play">
+    <span class="wf-embed__icon" aria-hidden="true"></span>
+    <span class="wf-embed__text">
+      <span class="wf-embed__title">Hall of Thanes: Quests, Bosses and Full Run (WoW Forever)</span>
+      <span class="wf-embed__meta">Video abspielen. Nutri auf YouTube, 25 Minuten.</span>
+    </span>
+  </button>
+</figure>
+
 ## Was der Weg lehrt
 
 - **Schieß auf die Fässer.** Neben mehreren Dark-Iron-Gruppen stehen Fässer mit Seaforium Blasting Powder. Ein Fernkämpfer schießt sie an, und die Gruppe bekommt die Explosion ab. Vor der Vierergruppe nach der Höhle beide Fässer gleichzeitig anschießen.
