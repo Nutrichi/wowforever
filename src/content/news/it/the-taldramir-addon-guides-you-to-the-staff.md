@@ -1,6 +1,6 @@
 ---
 title: "L'addon Taldramir ti guida fino al bastone"
-metaTitle: "Addon Taldramir per WoW Forever: il bastone leggendario passo dopo passo"
+metaTitle: "Addon Taldramir per WoW Forever: il bastone passo dopo passo"
 description: "Taldramir è un addon gratuito di Nutri per il bastone leggendario dei guaritori di WoW Forever. Una piccola finestra segue la catena e spunta da sola missioni e oggetti."
 date: 2026-12-22T13:30:00+01:00
 category: forever

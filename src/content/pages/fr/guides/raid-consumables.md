@@ -3,7 +3,7 @@ title: "Consommables de raid dans WoW Forever"
 metaTitle: "WoW Forever, consommables de raid : flasques, élixirs, cumul"
 description: "Quels consommables de raid se cumulent dans WoW Forever : flasques, groupes d'élixirs, nourriture, alcool, huiles, buffs des Blasted Lands et recharges partagées des potions, runes et explosifs."
 short: "Consommables de raid"
-updated: 2026-12-13
+updated: 2026-12-23
 lang: fr
 manual: true
 faq:
@@ -108,7 +108,7 @@ Un buff Well Fed, plus Dragonbreath Chili, plus un buff d'alcool : c'est la limi
 
 Pendant la montée en niveau, chaque buff Well Fed donne aussi 5 % d'expérience en plus sur les monstres tués, donc toute nourriture vaut la peine.
 
-**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** est un buff à part et se cumule avec toute nourriture. Son effet de feu évolue avec la puissance des sorts dans Forever, ce qui le rend fort pour les tanks, les Retribution Paladins et les Enhancement Shamans. Les élixirs de dégâts de feu le renforcent aussi.
+**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** est un buff à part et se cumule avec toute nourriture. Son effet de feu fait des dégâts fixes : ni la puissance des sorts ni les élixirs de dégâts de feu ne le renforcent.
 
 **Alcool :** un à la fois, en plus de la nourriture, des élixirs et des buffs de raid de même caractéristique. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> pour l'Endurance, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a> pour l'Esprit.
 
@@ -120,7 +120,7 @@ Pendant la montée en niveau, chaque buff Well Fed donne aussi 5 % d'expérience
 - **Windfury Totem** se cumule désormais avec les huiles et les pierres, le groupe d'un Shaman les garde donc.
 - **La Spellstone du Warlock** est une imprégnation à part dans Forever, comme un poison de Rogue, et se cumule donc avec <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> ou <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>.
 - **Les huiles** ne vont que sur une arme en main droite ou à deux mains, jamais en main gauche.
-- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> et <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** évoluent avec la puissance des sorts, ce qui les rend fortes pour les Retribution et Protection Paladins et les Enhancement Shamans.
+- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> et <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** font des dégâts fixes quand elles se déclenchent. La puissance des sorts ne les renforce pas.
 - **Feral Druids :** les pierres à aiguiser comme <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> et les pierres de lest augmentent désormais les dégâts en forme farouche.
 
 ## Buffs des Blasted Lands

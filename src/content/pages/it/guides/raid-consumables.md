@@ -3,7 +3,7 @@ title: "Consumabili da incursione in WoW Forever"
 metaTitle: "WoW Forever, consumabili da incursione: fiaschi, elisir e cumulo"
 description: "Quali consumabili da incursione si cumulano in WoW Forever: fiaschi, gruppi di elisir, cibo, alcol, oli, potenziamenti delle Blasted Lands e il recupero condiviso di pozioni, rune ed esplosivi."
 short: "Consumabili da incursione"
-updated: 2026-12-13
+updated: 2026-12-23
 lang: it
 manual: true
 faq:
@@ -108,7 +108,7 @@ Un potenziamento Well Fed, più Dragonbreath Chili, più un potenziamento da alc
 
 Mentre sali di livello, ogni potenziamento Well Fed dà anche il 5% di esperienza in più dalle uccisioni, quindi qualsiasi cibo conviene.
 
-**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** è un potenziamento a sé e si cumula con qualsiasi cibo. Il suo effetto di fuoco cresce con il potere magico in Forever, il che lo rende forte per tank, Retribution Paladin ed Enhancement Shaman. Anche gli elisir di danno da fuoco lo potenziano.
+**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** è un potenziamento a sé e si cumula con qualsiasi cibo. Il suo effetto di fuoco fa danni fissi: né il potere magico né gli elisir di danno da fuoco lo potenziano.
 
 **Alcol:** uno alla volta, in aggiunta a cibo, elisir e potenziamenti d'incursione con la stessa caratteristica. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> per la Tempra, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a> per lo Spirito.
 
@@ -120,7 +120,7 @@ Mentre sali di livello, ogni potenziamento Well Fed dà anche il 5% di esperienz
 - **Windfury Totem** ora si cumula con oli e pietre, quindi il gruppo di uno Shaman li mantiene.
 - **La Spellstone del Warlock** in Forever è un'infusione a sé, come un veleno del Rogue, e quindi si cumula con <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> o <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>.
 - **Gli oli** vanno solo su un'arma a una mano principale o a due mani, mai sulla mano secondaria.
-- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> e <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** crescono con il potere magico, il che li rende forti per Retribution e Protection Paladin ed Enhancement Shaman.
+- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> e <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** fanno danni fissi quando scattano. Il potere magico non li potenzia.
 - **Feral Druid:** le pietre per affilare come <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> e le pietre per appesantire ora aumentano il danno in forma ferina.
 
 ## Potenziamenti delle Blasted Lands

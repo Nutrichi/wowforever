@@ -3,7 +3,7 @@ title: "Consumibles de banda en WoW Forever"
 metaTitle: "WoW Forever, consumibles de banda: frascos, elixires y acumulación"
 description: "Qué consumibles de banda se acumulan en WoW Forever: frascos, grupos de elixires, comida, alcohol, aceites, bufos de Blasted Lands y la reutilización compartida de pociones, runas y explosivos."
 short: "Consumibles de banda"
-updated: 2026-12-13
+updated: 2026-12-23
 lang: es
 manual: true
 faq:
@@ -108,7 +108,7 @@ Un bufo Well Fed, más Dragonbreath Chili, más un bufo de alcohol: ese es el l�
 
 Mientras subes de nivel, cada bufo Well Fed da además un 5 % más de experiencia por muertes, así que entonces cualquier comida vale la pena.
 
-**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** es un bufo propio y se acumula con cualquier comida. Su efecto de fuego escala con el poder con hechizos en Forever, lo que lo hace fuerte para tanques, Retribution Paladins y Enhancement Shamans. Los elixires de daño de fuego también lo potencian.
+**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** es un bufo propio y se acumula con cualquier comida. Su efecto de fuego hace un daño fijo: ni el poder con hechizos ni los elixires de daño de fuego lo potencian.
 
 **Alcohol:** uno a la vez, además de comida, elixires y bufos de banda de la misma estadística. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> para Aguante, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a> para Espíritu.
 
@@ -120,7 +120,7 @@ Mientras subes de nivel, cada bufo Well Fed da además un 5 % más de experienci
 - **Windfury Totem** ahora se acumula con aceites y piedras, así que el grupo de un Shaman los conserva.
 - **La Spellstone del Warlock** es una imbuición propia en Forever, como un veneno de Rogue, y por eso se acumula con <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> o <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>.
 - **Los aceites** solo van en un arma de mano principal o de dos manos, nunca en la mano izquierda.
-- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> y <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** escalan con el poder con hechizos, lo que los hace fuertes para Retribution y Protection Paladins y Enhancement Shamans.
+- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> y <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** hacen un daño fijo cuando saltan. El poder con hechizos no los potencia.
 - **Feral Druids:** las piedras de afilar como <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> y las piedras de peso ahora aumentan el daño en forma feral.
 
 ## Bufos de Blasted Lands

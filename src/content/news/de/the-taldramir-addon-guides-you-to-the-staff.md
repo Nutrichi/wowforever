@@ -1,6 +1,6 @@
 ---
 title: "Das Addon Taldramir führt dich zum Stab"
-metaTitle: "Taldramir-Addon für WoW Forever: der legendäre Stab Schritt für Schritt"
+metaTitle: "Taldramir-Addon für WoW Forever: Schritt für Schritt zum Stab"
 description: "Taldramir ist ein kostenloses Addon von Nutri für den legendären Heilerstab von WoW Forever. Ein kleines Fenster folgt der Questreihe und hakt Quests und Items selbst ab."
 date: 2026-12-22T13:30:00+01:00
 category: forever

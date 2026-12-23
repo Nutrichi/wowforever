@@ -3,7 +3,7 @@ title: "Le PvP de WoW Forever expliqué : Rank Points, Honor et chaque rang"
 metaTitle: "PvP WoW Forever : Rank Points (RP), Honor et les 14 rangs"
 description: "Comment marche le PvP dans WoW Forever : Rank Points (RP) et plafond hebdo, Honor, Marks of Honor, les 14 rangs et leurs récompenses, champs de bataille et Darkspear Islands."
 short: "PvP"
-updated: 2026-12-15
+updated: 2026-12-23
 lang: fr
 manual: true
 faq:
@@ -58,6 +58,10 @@ Au niveau 60, <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/np
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Terminer 3 batailles de Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Tuer 25 joueurs de la faction adverse dans Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Terminer 3 batailles d'Arathi Basin | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96916">Field of Honor: Week 5</a> | Tuer 25 joueurs de la faction adverse dans Arathi Basin | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96917">Field of Honor: Week 6</a> | Terminer 3 batailles de Darkspear Islands | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96918">Field of Honor: Week 7</a> | Tuer 25 joueurs de la faction adverse dans Darkspear Islands | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96919">Field of Honor: Week 8</a> | Tuer 25 joueurs dans le Battle Ring de Gurubashi Arena | 300 | 1000 |
 
 ## Honor
 

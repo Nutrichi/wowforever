@@ -3,7 +3,7 @@ title: "Raid consumables in WoW Forever"
 metaTitle: "WoW Forever raid consumables: flasks, elixirs, food and stacking"
 description: "Which raid consumables stack in WoW Forever: flasks, elixir groups, food, alcohol, oils, Blasted Lands buffs and the shared cooldowns of potions, runes and explosives."
 short: "Raid consumables"
-updated: 2026-12-13
+updated: 2026-12-23
 lang: en
 faq:
   - q: "Can you use two elixirs at once in WoW Forever?"
@@ -107,7 +107,7 @@ One Well Fed buff, plus Dragonbreath Chili, plus one alcohol buff: that is the l
 
 While you level, every Well Fed buff also gives 5% more experience from kills, so any food is worth eating then.
 
-**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** is a buff of its own and stacks with any food. Its fire proc scales with spell power in Forever, which makes it strong for tanks, Retribution Paladins and Enhancement Shamans. Fire damage elixirs raise it too.
+**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** is a buff of its own and stacks with any food. Its fire proc does fixed damage: spell power and fire damage elixirs do not raise it.
 
 **Alcohol:** one at a time, on top of food, elixirs and raid buffs with the same stat. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> for Stamina, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a> for Spirit.
 
@@ -119,7 +119,7 @@ While you level, every Well Fed buff also gives 5% more experience from kills, s
 - **Windfury Totem** now stacks with oils and stones, so a Shaman's group keeps them.
 - **The Warlock Spellstone** is its own imbue in Forever, like a Rogue poison, so it stacks with <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> or <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>.
 - **Oils** only go on a main-hand or two-handed weapon, never on an off-hand.
-- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** scale with spell power, which makes them strong for Retribution and Protection Paladins and Enhancement Shamans.
+- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** do fixed damage when they go off. Spell power does not raise it.
 - **Feral Druids:** sharpening stones such as <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> and weightstones now raise feral attack damage.
 
 ## Blasted Lands buffs

@@ -3,7 +3,7 @@ title: "Raid-Verbrauchsgüter in WoW Forever"
 metaTitle: "WoW Forever Raid-Verbrauchsgüter: Flasks, Elixiere, Essen, Stapeln"
 description: "Welche Raid-Verbrauchsgüter in WoW Forever stapeln: Flasks, Elixiergruppen, Essen, Alkohol, Öle, Blasted-Lands-Buffs und die geteilten Abklingzeiten von Tränken, Runen und Sprengstoff."
 short: "Raid-Verbrauchsgüter"
-updated: 2026-12-13
+updated: 2026-12-23
 lang: de
 manual: true
 faq:
@@ -108,7 +108,7 @@ Ein Well-Fed-Buff, dazu Dragonbreath Chili, dazu ein Alkoholbuff: mehr geht nich
 
 Beim Leveln gibt jeder Well-Fed-Buff außerdem 5 % mehr Erfahrung durch Kills, dann lohnt sich also jedes Essen.
 
-**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** ist ein eigener Buff und stapelt mit jedem Essen. Der Feuerproc skaliert in Forever mit Zaubermacht, das macht ihn stark für Tanks, Retribution Paladins und Enhancement Shamans. Elixiere für Feuerschaden verstärken ihn ebenfalls.
+**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** ist ein eigener Buff und stapelt mit jedem Essen. Der Feuerproc macht festen Schaden: Zaubermacht und Elixiere für Feuerschaden verstärken ihn nicht.
 
 **Alkohol:** einer gleichzeitig, zusätzlich zu Essen, Elixieren und Raidbuffs mit demselben Wert. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> für Ausdauer, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a> für Willenskraft.
 
@@ -120,7 +120,7 @@ Beim Leveln gibt jeder Well-Fed-Buff außerdem 5 % mehr Erfahrung durch Kills, d
 - **Windfury Totem** stapelt jetzt mit Ölen und Steinen, die Gruppe eines Shamans behält sie also.
 - **Der Spellstone des Warlocks** ist in Forever ein eigener Imbue, wie ein Schurkengift, und stapelt daher mit <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> oder <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>.
 - **Öle** kommen nur auf eine Waffenhand- oder Zweihandwaffe, nie auf die Nebenhand.
-- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> und <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** skalieren mit Zaubermacht und sind deshalb stark für Retribution und Protection Paladins und Enhancement Shamans.
+- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> und <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** machen festen Schaden, wenn sie auslösen. Zaubermacht verstärkt sie nicht.
 - **Feral Druids:** Wetzsteine wie <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> und Gewichtssteine erhöhen jetzt den Feral-Angriffsschaden.
 
 ## Blasted-Lands-Buffs

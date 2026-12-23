@@ -3,7 +3,7 @@ title: "PvP in WoW Forever erklärt: Rank Points, Honor und jeder Rang"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor und alle 14 Ränge"
 description: "So funktioniert PvP in WoW Forever: Rank Points (RP) und Wochenlimit, Honor, Marks of Honor, alle 14 Ränge mit Belohnungen, Schlachtfelder, Stufenbereiche und Darkspear Islands."
 short: "PvP"
-updated: 2026-12-15
+updated: 2026-12-23
 lang: de
 manual: true
 faq:
@@ -58,6 +58,10 @@ Auf Level 60 gibt <a class="wf-wh wf-plain" href="https://www.wowhead.com/foreve
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Schließe 3 Warsong-Gulch-Schlachten ab | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Töte 25 Spieler der anderen Fraktion in Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Schließe 3 Arathi-Basin-Schlachten ab | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96916">Field of Honor: Week 5</a> | Töte 25 Spieler der anderen Fraktion in Arathi Basin | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96917">Field of Honor: Week 6</a> | Schließe 3 Darkspear-Islands-Schlachten ab | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96918">Field of Honor: Week 7</a> | Töte 25 Spieler der anderen Fraktion auf den Darkspear Islands | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96919">Field of Honor: Week 8</a> | Töte 25 Spieler im Battle Ring der Gurubashi Arena | 300 | 1000 |
 
 ## Honor
 

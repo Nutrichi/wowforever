@@ -3,7 +3,7 @@ title: "Raidconsumables in WoW Forever"
 metaTitle: "WoW Forever raidconsumables: flasks, elixirs, eten en stapelen"
 description: "Welke raidconsumables stapelen in WoW Forever: flasks, elixirgroepen, eten, alcohol, oils, Blasted Lands-buffs en de gedeelde cooldowns van potions, runes en explosieven."
 short: "Raidconsumables"
-updated: 2026-12-13
+updated: 2026-12-23
 lang: nl
 manual: true
 faq:
@@ -108,7 +108,7 @@ Eén Well Fed-buff, plus Dragonbreath Chili, plus één alcoholbuff: verder gaat
 
 Tijdens het levelen geeft elke Well Fed-buff ook 5% meer ervaring van kills, dus dan loont elk eten.
 
-**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** is een eigen buff en stapelt met elk eten. De vuurproc schaalt in Forever met spell power, en dat maakt hem sterk voor tanks, Retribution Paladins en Enhancement Shamans. Elixirs voor vuurschade versterken hem ook.
+**<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a>** is een eigen buff en stapelt met elk eten. De vuurproc doet vaste schade: spell power en elixirs voor vuurschade versterken hem niet.
 
 **Alcohol:** één tegelijk, bovenop eten, elixirs en raidbuffs met dezelfde stat. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a> voor Stamina, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18284"><img class="wf-wh__icon" src="/wh/inv_drink_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Kreeg's Stout Beatdown</a> voor Spirit.
 
@@ -120,7 +120,7 @@ Tijdens het levelen geeft elke Well Fed-buff ook 5% meer ervaring van kills, dus
 - **Windfury Totem** stapelt nu met oils en stenen, dus de groep van een Shaman houdt ze.
 - **De Spellstone van de Warlock** is in Forever een eigen imbue, zoals een Rogue-gif, dus hij stapelt met <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> of <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>.
 - **Oils** gaan alleen op een main-hand of tweehandig wapen, nooit op een off-hand.
-- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** schalen met spell power, en dat maakt ze sterk voor Retribution en Protection Paladins en Enhancement Shamans.
+- **<a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3829"><img class="wf-wh__icon" src="/wh/inv_potion_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Frost Oil</a>** doen vaste schade als ze afgaan. Spell power versterkt ze niet.
 - **Feral Druids:** slijpstenen zoals <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> en weightstones verhogen nu de feral aanvalsschade.
 
 ## Blasted Lands-buffs

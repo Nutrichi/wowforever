@@ -3,7 +3,7 @@ title: "PvP in WoW Forever uitgelegd: Rank Points, Honor en elke rank"
 metaTitle: "WoW Forever PvP: Rank Points (RP), Honor en alle 14 ranks"
 description: "Zo werkt PvP in WoW Forever: Rank Points (RP) en de weeklimiet, Honor, Marks of Honor, alle 14 ranks met hun beloningen, battlegrounds, brackets en Darkspear Islands."
 short: "PvP"
-updated: 2026-12-15
+updated: 2026-12-23
 lang: nl
 manual: true
 faq:
@@ -58,6 +58,10 @@ Op level 60 geeft <a class="wf-wh wf-plain" href="https://www.wowhead.com/foreve
 | <a href="https://www.wowhead.com/forever/quest=96913">Field of Honor: Week 2</a> | Speel 3 Warsong Gulch-gevechten uit | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96914">Field of Honor: Week 3</a> | Dood 25 spelers van de andere faction in Warsong Gulch | 300 | 500 |
 | <a href="https://www.wowhead.com/forever/quest=96915">Field of Honor: Week 4</a> | Speel 3 Arathi Basin-gevechten uit | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96916">Field of Honor: Week 5</a> | Dood 25 spelers van de andere faction in Arathi Basin | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96917">Field of Honor: Week 6</a> | Speel 3 Darkspear Islands-gevechten uit | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96918">Field of Honor: Week 7</a> | Dood 25 spelers van de andere faction in Darkspear Islands | 300 | 750 |
+| <a href="https://www.wowhead.com/forever/quest=96919">Field of Honor: Week 8</a> | Dood 25 spelers in de Battle Ring van Gurubashi Arena | 300 | 1000 |
 
 ## Honor
 
