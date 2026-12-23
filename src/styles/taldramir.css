@@ -34,19 +34,10 @@
 }
 .wf-tal__pick button + button, .wf-tal__tabs button + button { border-left: 1px solid var(--wf-border); }
 .wf-tal__pick button[aria-pressed='true'], .wf-tal__tabs button[aria-pressed='true'] { background: var(--wf-accent-wash); color: var(--wf-accent); }
-.wf-tal__select select {
-  min-height: 38px;
-  padding: 0 10px;
-  border: 1px solid var(--wf-border);
-  border-radius: var(--wf-r-field-lg);
-  background: var(--wf-bg);
-  font: 600 14px/1 var(--wf-display);
-  color: var(--wf-ink);
-}
 .wf-tal__status { margin-left: auto !important; font-size: 13px; color: var(--wf-muted); }
 .wf-tal__status button { border: 0; background: none; font: inherit; font-weight: 600; color: var(--wf-accent); cursor: pointer; }
 
-.wf-tal__totals { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 40px; }
+.wf-tal__totals { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 40px; }
 .wf-tal__total { display: flex; flex-direction: column; gap: 2px; }
 .wf-tal__label { font-size: 13px; color: var(--wf-muted); }
 .wf-tal__total strong { font: 600 20px/1.2 var(--wf-display); font-variant-numeric: tabular-nums; color: var(--wf-ink); }
@@ -60,7 +51,7 @@
 .wf-tal__layout { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 22px; align-items: start; }
 
 /* --- Stappen --- */
-.wf-tal__part { border: 1px solid var(--wf-border); border-radius: var(--wf-r-card-sm); background: var(--wf-raised); }
+.wf-tal__part { scroll-margin-top: 130px; border: 1px solid var(--wf-border); border-radius: var(--wf-r-card-sm); background: var(--wf-raised); }
 .wf-tal__part + .wf-tal__part { margin-top: 8px; }
 .wf-tal__part summary { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 14px; cursor: pointer; list-style: none; }
 .wf-tal__part summary::-webkit-details-marker { display: none; }
@@ -119,7 +110,9 @@
   .wf-tal__layout .wf-glabel { display: none; }
   .wf-tal[data-view='materials'] .wf-tal__steps, .wf-tal[data-view='steps'] .wf-tal__mats { display: none; }
   .wf-tal__pick button { min-height: 44px; }
-  .wf-tal__select select { min-height: 46px; font-size: 16px; }
+  .wf-tal__pick--wide { display: flex; flex: 1 1 100%; order: 1; }
+  .wf-tal__pick--wide button { flex: 1 1 auto; padding: 0 5px; font-size: 13.5px; white-space: nowrap; }
+  .wf-tal__status { order: 2; }
   .wf-tal__status { margin-left: 0 !important; flex-basis: 100%; }
   .wf-tal__totals { gap: 10px 28px; }
   .wf-tal__total--main { flex-basis: 100%; }

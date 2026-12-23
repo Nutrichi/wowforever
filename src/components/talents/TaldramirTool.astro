@@ -89,12 +89,9 @@ const payload = {
           <button type="button" data-region="eu" aria-pressed="true">EU</button>
           <button type="button" data-region="us" aria-pressed="false">US</button>
         </div>
-        <label class="wf-tal__select">
-          <span class="wf-sr">{t('ruleset')}</span>
-          <select data-ruleset>
-            {rulesets.map((r) => <option value={r.id}>{r.name}</option>)}
-          </select>
-        </label>
+        <div class="wf-tal__pick wf-tal__pick--wide" role="group" aria-label={t('ruleset')}>
+          {rulesets.map((r, i) => <button type="button" data-ruleset={r.id} aria-pressed={i === 0 ? 'true' : 'false'}>{r.name}</button>)}
+        </div>
         <div class="wf-tal__pick" role="group" aria-label={t('faction')}>
           <button type="button" data-faction-pick="alliance" aria-pressed="true">Alliance</button>
           <button type="button" data-faction-pick="horde" aria-pressed="false">Horde</button>

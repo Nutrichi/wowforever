@@ -82,7 +82,7 @@ function start(el: HTMLElement, data: {
   function render() {
     for (const b of all('[data-region]')) b.setAttribute('aria-pressed', String(b.dataset.region === region));
     for (const b of all('[data-faction-pick]')) b.setAttribute('aria-pressed', String(b.dataset.factionPick === faction));
-    one<HTMLSelectElement>('[data-ruleset]').value = ruleset;
+    for (const b of all('[data-ruleset]')) b.setAttribute('aria-pressed', String(b.dataset.ruleset === ruleset));
     for (const x of all('[data-for]')) x.hidden = x.dataset.for !== faction;
 
     for (const box of all<HTMLInputElement>('[data-step]')) box.checked = Boolean(state.steps[box.dataset.step!]);
@@ -170,11 +170,51 @@ function start(el: HTMLElement, data: {
     render();
   }
 
-  function setHave(id: string, value: number) {
-    const n = Math.max(0, Math.min(needOf.get(id)!, Math.floor(value) || 0));
-    if (n) state.have[id] = n; else delete state.have[id];
+  /** De twee lijsten met inklapbare delen: de stappen en de vaten. */
+  const lists = [all<HTMLDetailsElement>('[data-part]'), all<HTMLDetailsElement>('[data-vessel]')];
+  const isDone = (part: HTMLElement) => part.classList.contains('is-done');
+
+  /** In elke lijst staat alleen het eerste deel open dat nog niet af is. */
+  function openFirst() {
+    for (const list of lists) {
+      const next = list.find((p) => !isDone(p));
+      for (const p of list) p.open = p === next;
+    }
+  }
+
+  /**
+   * Bewaren en tekenen. Is een deel of een vat net af, dan gaat het dicht en het volgende open; is het niet meer
+   * af, dan gaat het weer open (Nutri, 23 december 2026). `from` is het veld of de knop waarop geklikt is: Safari
+   * geeft een aangeklikt vakje geen focus, dus document.activeElement zegt daar niets.
+   */
+  function update(from: HTMLElement) {
+    const before = lists.map((list) => list.map(isDone));
     save();
     render();
+    lists.forEach((list, l) => list.forEach((part, n) => {
+      if (isDone(part) === before[l][n]) return;
+      if (isDone(part)) window.setTimeout(() => finish(list, n, from), 350); // het laatste vinkje is nog even te zien
+      else part.open = true;
+    }));
+  }
+
+  function finish(list: HTMLDetailsElement[], n: number, from: HTMLElement) {
+    const part = list[n];
+    if (!isDone(part)) return; // intussen weer uitgevinkt
+    part.open = false;
+    const next = [...list.slice(n + 1), ...list.slice(0, n)].find((p) => !isDone(p));
+    if (!next) return;
+    next.open = true;
+    // Alleen als het aangeklikte vakje mee dichtging, verhuist de focus; anders blijft de pagina staan.
+    if (!part.contains(from) || from.closest('summary')) return;
+    next.querySelector('summary')!.focus({ preventScroll: true });
+    if (next.getBoundingClientRect().top < 130) next.scrollIntoView({ block: 'start' });
+  }
+
+  function setHave(id: string, value: number, from: HTMLElement) {
+    const n = Math.max(0, Math.min(needOf.get(id)!, Math.floor(value) || 0));
+    if (n) state.have[id] = n; else delete state.have[id];
+    update(from);
   }
 
   el.addEventListener('click', (event) => {
@@ -182,10 +222,11 @@ function start(el: HTMLElement, data: {
     if (!button) return;
     const d = button.dataset;
     if (d.region) { region = d.region; write('wf-region', region); render(); }
+    else if (d.ruleset) { ruleset = d.ruleset; write('wf-ruleset', ruleset); render(); }
     else if (d.factionPick) { faction = d.factionPick; write('wf-faction', faction); render(); }
     else if (d.add) {
       const id = one<HTMLInputElement>('[data-have]', button.parentElement!).dataset.have!;
-      setHave(id, haveOf(id) + Number(d.add));
+      setHave(id, haveOf(id) + Number(d.add), button);
     } else if (d.viewPick) {
       el.dataset.view = d.viewPick;
       for (const b of all('[data-view-pick]')) b.setAttribute('aria-pressed', String(b === button));
@@ -193,18 +234,16 @@ function start(el: HTMLElement, data: {
   });
 
   el.addEventListener('change', (event) => {
-    const target = event.target as HTMLInputElement | HTMLSelectElement;
+    const target = event.target as HTMLInputElement;
     const d = target.dataset;
-    if ('ruleset' in d) { ruleset = target.value; write('wf-ruleset', ruleset); render(); }
-    else if (d.step) {
-      if ((target as HTMLInputElement).checked) state.steps[d.step] = 1; else delete state.steps[d.step];
-      save();
-      render();
-    } else if (d.all) setHave(d.all, (target as HTMLInputElement).checked ? needOf.get(d.all)! : 0);
+    if (d.step) {
+      if (target.checked) state.steps[d.step] = 1; else delete state.steps[d.step];
+      update(target);
+    } else if (d.all) setHave(d.all, target.checked ? needOf.get(d.all)! : 0, target);
   });
 
   for (const input of inputs) {
-    input.addEventListener('input', () => setHave(input.dataset.have!, Number(input.value)));
+    input.addEventListener('input', () => setHave(input.dataset.have!, Number(input.value), input));
     input.addEventListener('focus', () => input.select());
     input.addEventListener('blur', render); // zet een te hoog of leeg getal recht
   }
@@ -224,6 +263,7 @@ function start(el: HTMLElement, data: {
     state.have = {};
     save();
     render();
+    openFirst();
   });
 
   // Een tweede tabblad: neem de stand over, anders overschrijft het ene het andere.
@@ -234,12 +274,8 @@ function start(el: HTMLElement, data: {
     if (!document.hidden && Date.now() - loadedAt > REFRESH) void fetchPrices();
   });
 
-  // Van de stappen en van de vaten staat het eerste open dat nog niet af is.
   render();
-  for (const list of [all<HTMLDetailsElement>('[data-part]'), all<HTMLDetailsElement>('[data-vessel]')]) {
-    const next = list.find((p) => !p.classList.contains('is-done'));
-    for (const p of list) p.open = p === next;
-  }
+  openFirst();
   void fetchPrices();
 }
 
