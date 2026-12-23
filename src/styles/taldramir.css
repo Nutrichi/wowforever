@@ -1,0 +1,142 @@
+/* De Taldramir-tool (/taldramir/). Alleen kleuren uit tokens.css. */
+
+.wf-tal { gap: 18px; }
+.wf-tal a { color: inherit; text-decoration: none; }
+.wf-tal a:hover { color: var(--wf-accent); }
+.wf-tal [hidden] { display: none !important; }
+.wf-tal p { margin: 0; }
+.wf-tal ul { margin: 0; padding: 0; list-style: none; }
+.wf-tal input[type='checkbox'] { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--wf-accent-deep); cursor: pointer; }
+.wf-tal :focus-visible { outline: 2px solid var(--wf-arcane); outline-offset: 2px; }
+
+.wf-tal .wf-tal__guide { font-size: 14px; font-weight: 600; color: var(--wf-accent); }
+
+/* --- Keuzes en totalen --- */
+.wf-tal__top {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--wf-raised);
+  border: 1px solid var(--wf-border);
+  border-radius: var(--wf-r-card);
+}
+.wf-tal__picks { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.wf-tal__pick, .wf-tal__tabs { display: inline-flex; border: 1px solid var(--wf-border); border-radius: var(--wf-r-field-lg); overflow: hidden; }
+.wf-tal__pick button, .wf-tal__tabs button {
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  background: none;
+  font: 600 14px/1 var(--wf-display);
+  color: var(--wf-muted);
+  cursor: pointer;
+}
+.wf-tal__pick button + button, .wf-tal__tabs button + button { border-left: 1px solid var(--wf-border); }
+.wf-tal__pick button[aria-pressed='true'], .wf-tal__tabs button[aria-pressed='true'] { background: var(--wf-accent-wash); color: var(--wf-accent); }
+.wf-tal__select select {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--wf-border);
+  border-radius: var(--wf-r-field-lg);
+  background: var(--wf-bg);
+  font: 600 14px/1 var(--wf-display);
+  color: var(--wf-ink);
+}
+.wf-tal__status { margin-left: auto !important; font-size: 13px; color: var(--wf-muted); }
+.wf-tal__status button { border: 0; background: none; font: inherit; font-weight: 600; color: var(--wf-accent); cursor: pointer; }
+
+.wf-tal__totals { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 40px; }
+.wf-tal__total { display: flex; flex-direction: column; gap: 2px; }
+.wf-tal__label { font-size: 13px; color: var(--wf-muted); }
+.wf-tal__total strong { font: 600 20px/1.2 var(--wf-display); font-variant-numeric: tabular-nums; color: var(--wf-ink); }
+.wf-tal__total--main strong { font-size: 36px; line-height: 1.05; color: var(--wf-accent); }
+.wf-tal__bar { height: 4px; border-radius: 4px; background: var(--wf-border); overflow: hidden; }
+.wf-tal__bar span { display: block; width: 0; height: 100%; background: var(--wf-accent); transition: width .25s ease; }
+.wf-tal__missing { font-size: 13px; color: var(--wf-muted); }
+
+/* --- Indeling --- */
+.wf-tal__tabs { display: none; }
+.wf-tal__layout { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 22px; align-items: start; }
+
+/* --- Stappen --- */
+.wf-tal__part { border: 1px solid var(--wf-border); border-radius: var(--wf-r-card-sm); background: var(--wf-raised); }
+.wf-tal__part + .wf-tal__part { margin-top: 8px; }
+.wf-tal__part summary { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 14px; cursor: pointer; list-style: none; }
+.wf-tal__part summary::-webkit-details-marker { display: none; }
+.wf-tal__num { font: 600 15px/1 var(--wf-display); color: var(--wf-accent); }
+.wf-tal__partname { flex: 1; min-width: 0; font: 600 16px/1.25 var(--wf-display); color: var(--wf-ink); }
+.wf-tal__count { font-size: 13px; font-variant-numeric: tabular-nums; color: var(--wf-muted); }
+.wf-tal__part.is-done .wf-tal__count { color: var(--wf-live-ink); }
+.wf-tal__step { display: flex; align-items: flex-start; gap: 10px; padding: 9px 14px; border-top: 1px solid var(--wf-border); }
+.wf-tal__step > div { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 8px; font-size: 14.5px; font-weight: 600; line-height: 1.35; color: var(--wf-ink); }
+.wf-tal__step label { cursor: pointer; }
+.wf-tal__text, .wf-tal__where { flex-basis: 100%; font-size: 13px; font-weight: 400; line-height: 1.45; color: var(--wf-muted); }
+.wf-tal__where { color: var(--wf-ink-soft); }
+.wf-tal__unknown { font-size: 12px; font-weight: 400; color: var(--wf-accent); }
+.wf-tal__step:has(> input:checked) > div { opacity: .55; }
+
+/* --- Materialen --- */
+.wf-tal__crafters { display: flex; flex-direction: column; gap: 8px; }
+.wf-tal__crafter { border: 1px solid var(--wf-border); border-radius: var(--wf-r-card-sm); background: var(--wf-raised); overflow: hidden; }
+.wf-tal__crafter > summary { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 7px 14px; cursor: pointer; list-style: none; }
+.wf-tal__crafter > summary::-webkit-details-marker { display: none; }
+.wf-tal__crafter > summary:hover h3, .wf-tal__part summary:hover .wf-tal__partname { color: var(--wf-accent); }
+.wf-tal__crafter img { flex: none; border-radius: 4px; }
+.wf-tal__crafter h3 { flex: 1; min-width: 0; margin: 0; font: 600 16px/1.2 var(--wf-display); color: var(--wf-ink); }
+.wf-tal__crafter h3 span { display: block; font: 400 13px/1.3 var(--wf-text); color: var(--wf-muted); }
+.wf-tal__sum { font: 600 17px/1 var(--wf-display); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--wf-accent); }
+.wf-tal__done { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; font-size: 13px; color: var(--wf-muted); cursor: pointer; }
+.wf-tal__mat { display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 4px 14px; border-top: 1px solid var(--wf-border); }
+.wf-tal__name { flex: 1; min-width: 0; font-size: 14px; line-height: 1.25; overflow-wrap: anywhere; }
+.wf-tal__name small { margin-left: 8px; font-size: 12.5px; color: var(--wf-muted); }
+.wf-tal .wf-tal__q2 { color: var(--wf-q2); }
+.wf-tal .wf-tal__q3 { color: var(--wf-q3); }
+.wf-tal .wf-tal__q4 { color: var(--wf-q4); }
+.wf-tal__cost { flex: none; width: 68px; font-size: 13.5px; font-variant-numeric: tabular-nums; text-align: right; color: var(--wf-ink); }
+.wf-tal__cost--none, .wf-tal__cost.is-short { font-size: 12px; color: var(--wf-muted); }
+.wf-tal__mat.is-done .wf-tal__name, .wf-tal__mat.is-done .wf-tal__cost, .wf-tal__crafter.is-done > ul, .wf-tal__crafter.is-done h3 { opacity: .5; }
+.wf-tal__extra { padding: 8px 12px; border-top: 1px solid var(--wf-border); font-size: 12.5px; line-height: 1.45; color: var(--wf-muted); }
+
+/* --- De teller: min, aantal, plus --- */
+.wf-tal__have { flex: none; display: inline-flex; align-items: center; border: 1px solid var(--wf-border); border-radius: var(--wf-r-field); font-size: 13px; font-variant-numeric: tabular-nums; }
+.wf-tal__have button { width: 26px; height: 28px; padding: 0; border: 0; background: none; font-size: 16px; line-height: 1; color: var(--wf-muted); cursor: pointer; }
+.wf-tal__have button:hover { color: var(--wf-accent); }
+.wf-tal__have input { width: 22px; height: 28px; padding: 0; border: 0; background: none; font: inherit; font-weight: 600; text-align: right; color: var(--wf-ink); appearance: textfield; -moz-appearance: textfield; }
+.wf-tal__have input::-webkit-inner-spin-button, .wf-tal__have input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.wf-tal__of { min-width: 30px; padding-left: 4px; color: var(--wf-muted); white-space: nowrap; }
+
+.wf-tal__foot { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--wf-muted); }
+
+@media (max-width: 1100px) {
+  .wf-tal__layout { grid-template-columns: 300px minmax(0, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .wf-tal__tabs { display: flex; }
+  .wf-tal__tabs button { flex: 1; min-height: 44px; }
+  .wf-tal__layout { grid-template-columns: minmax(0, 1fr); }
+  .wf-tal__layout .wf-glabel { display: none; }
+  .wf-tal[data-view='materials'] .wf-tal__steps, .wf-tal[data-view='steps'] .wf-tal__mats { display: none; }
+  .wf-tal__pick button { min-height: 44px; }
+  .wf-tal__select select { min-height: 46px; font-size: 16px; }
+  .wf-tal__status { margin-left: 0 !important; flex-basis: 100%; }
+  .wf-tal__totals { gap: 10px 28px; }
+  .wf-tal__total--main { flex-basis: 100%; }
+}
+
+@media (max-width: 600px) {
+  .wf-tal__top { padding: 14px; }
+  /* Naam boven, teller en prijs eronder: zo past alles vanaf 320 px met ruime knoppen. */
+  .wf-tal__name small { display: block; margin-left: 0; }
+  .wf-tal__crafter > summary { gap: 10px; padding: 8px 12px; }
+  .wf-tal__mat { flex-wrap: wrap; padding: 8px 12px; }
+  .wf-tal__mat .wf-tal__name { flex-basis: calc(100% - 70px); }
+  .wf-tal__mat .wf-tal__have { margin-left: 26px; }
+  .wf-tal__mat .wf-tal__cost { width: auto; margin-left: auto; font-size: 14.5px; }
+  .wf-tal__have button { width: 44px; height: 40px; }
+  .wf-tal__have input { height: 40px; font-size: 16px; width: 26px; }
+  .wf-tal input[type='checkbox'] { width: 22px; height: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) { .wf-tal__bar span { transition: none; } }

@@ -3,7 +3,7 @@ title: "Taldramir dans WoW Forever : le bâton légendaire étape par étape"
 metaTitle: "WoW Forever Taldramir : le bâton légendaire des soigneurs, chaque étape"
 description: "Comment obtenir Taldramir, the Whispering Wood dans WoW Forever : la Twisted Bough de Hyjal Summit, les quêtes à Moonglade, 25 Undying Leaves, six vessels fabriqués et ce qui reste inconnu."
 short: "Taldramir"
-updated: 2026-12-22
+updated: 2026-12-23
 lang: fr
 manual: true
 faq:
@@ -93,6 +93,8 @@ C'est la liste de la Horde. Il n'est pas confirmé que l'Alliance ait besoin d'e
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266147"><img class="wf-wh__icon" src="/wh/inv_engineering_90_scope_blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moongazer's Lens</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266141"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_70_songcrystal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Radiant Power Crystal</a> | The Shaper's Terrace | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249235">Kaylaena Springwhisper</a>, Mount Hyjal (/way 60.2 61.4) |
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266149"><img class="wf-wh__icon" src="/wh/inv_misc_drum_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Drums of Glory</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266142"><img class="wf-wh__icon" src="/wh/inv_misc_leatherfelhide.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoldering Hide of the Beast</a> | Upper Blackrock Spire | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=259909">Or'kug</a>, Burning Steppes (/way 29.8 43.4) |
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266150"><img class="wf-wh__icon" src="/wh/inv_fabric_celestial_cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Stars</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266143"><img class="wf-wh__icon" src="/wh/inv_tailoring_common_cloth_violet_common-cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hexxed Cloth</a> | Sunken Temple | N'importe quel puits de lune |
+
+Le [suivi de Taldramir](/fr/taldramir/) montre le prix de ces matériaux à votre hôtel des ventes et garde le compte de ce que vous avez.
 
 | Vessel | Matériaux |
 |---|---|

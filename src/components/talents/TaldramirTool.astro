@@ -1,0 +1,246 @@
+---
+/*
+ * /taldramir/: de staf stap voor stap, en wat de materialen nog kosten (Nutri, 23 december 2026: "a bit like the
+ * addon that people can check off", "clean UI, not too much clutter").
+ *
+ * Bovenaan regio, ruleset en factie, daaronder het goud dat nog nodig is. Links de stappen, rechts de materialen
+ * per crafter, elk vat inklapbaar met zijn prijs in de kop; op een telefoon twee tabs. Alles staat in de HTML, het script (scripts/taldramir.ts) zet er de stand
+ * uit localStorage en de prijzen op. De prijzen komen uit state/site-prices.json van de pijplijn van de
+ * Auction House-app. Een vat dat af is, telt niet meer mee in het goud.
+ */
+import type { Locale } from '../../i18n/ui';
+import { localizePath, useTranslations } from '../../i18n/utils';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { taldramirT, type TaldramirKey } from '../../i18n/taldramir';
+import { leavesCount, need, parts, pricesUrl, reagentCount, rulesets, vessels, type Material, type Place } from '../../data/taldramir';
+import CalcSwitch from './CalcSwitch.astro';
+import { breadcrumbJsonLd } from '../../lib/structured-data';
+import '../../styles/guides.css';
+import '../../styles/talents.css';
+import '../../styles/taldramir.css';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = taldramirT(locale);
+const ui = useTranslations(locale);
+const base = localizePath('taldramir', locale);
+const wh = (kind: 'item' | 'quest', id: number) => `https://www.wowhead.com/forever/${kind}=${id}`;
+const text = (key: string) => t(`s_${key}` as TaldramirKey);
+const placeText = (p: Place) => [p.npc, p.zone, p.way].filter(Boolean).join(', ');
+const partName = (part: (typeof parts)[number]) => part.name ?? t(part.key === 'vessels' ? 'vesselsPart' : 'finalePart');
+
+/** Waarvoor het aantal dient: "8 vessel + 20 quest", of alleen "Prove Your Work" als er maar een doel is. */
+const purpose = (m: Material) => {
+  const uses = ([[m.vessel, t('forVessel')], [m.prove, 'Prove Your Work'], [m.quest, t('forQuest')]] as const).filter(([n]) => n);
+  return uses.length === 1 ? uses[0][1] : uses.map(([n, name]) => `${n} ${name}`).join(' + ');
+};
+
+const crumbs = [
+  { name: ui('crumb.home'), path: localizePath('', locale) },
+  { name: ui('nav.talents'), path: `${localizePath('talents', locale)}/` },
+  { name: t('switch'), path: `${base}/` },
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    breadcrumbJsonLd(crumbs, Astro.site),
+    {
+      '@type': 'WebApplication',
+      name: t('title'),
+      description: t('description'),
+      applicationCategory: 'GameApplication',
+      operatingSystem: 'Web',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+      url: new URL(`${base}/`, Astro.site).href,
+    },
+  ],
+};
+
+const payload = {
+  url: pricesUrl,
+  locale,
+  houses: Object.fromEntries(rulesets.map((r) => [r.id, { alliance: r.alliance, horde: r.horde }])),
+  text: {
+    updated: t('updated'), loading: t('loading'), failed: t('failed'), noHouse: t('noHouse'),
+    notListed: t('notListed'), onlyListed: t('onlyListed'), missing: t('missing'), reset: t('reset'), resetSure: t('resetSure'),
+  },
+};
+---
+
+<BaseLayout locale={locale} title={t('metaTitle')} description={t('description')}>
+  <script type="application/ld+json" slot="head" is:inline set:html={JSON.stringify(jsonLd)} />
+
+  <div class="wf-talents wf-tal" data-tal data-view="materials">
+    <CalcSwitch locale={locale} base={localizePath('talents', locale)} current="taldramir" />
+
+    <header class="wf-ghead">
+      <div class="wf-ghead__main">
+        <h1 class="wf-ghead__title">{t('title')}</h1>
+      </div>
+      <a class="wf-tal__guide" href={`${localizePath('guides/raids/taldramir', locale)}/`}>{t('guide')} <span aria-hidden="true">→</span></a>
+    </header>
+
+    <section class="wf-tal__top">
+      <div class="wf-tal__picks">
+        <div class="wf-tal__pick" role="group" aria-label={t('region')}>
+          <button type="button" data-region="eu" aria-pressed="true">EU</button>
+          <button type="button" data-region="us" aria-pressed="false">US</button>
+        </div>
+        <label class="wf-tal__select">
+          <span class="wf-sr">{t('ruleset')}</span>
+          <select data-ruleset>
+            {rulesets.map((r) => <option value={r.id}>{r.name}</option>)}
+          </select>
+        </label>
+        <div class="wf-tal__pick" role="group" aria-label={t('faction')}>
+          <button type="button" data-faction-pick="alliance" aria-pressed="true">Alliance</button>
+          <button type="button" data-faction-pick="horde" aria-pressed="false">Horde</button>
+        </div>
+        <p class="wf-tal__status" aria-live="polite">
+          <span data-status>{t('loading')}</span>
+          <button type="button" data-retry hidden>{t('retry')}</button>
+        </p>
+      </div>
+
+      <div class="wf-tal__totals">
+        <p class="wf-tal__total wf-tal__total--main"><span class="wf-tal__label">{t('goldLeft')}</span><strong data-left aria-live="polite">...</strong></p>
+        <p class="wf-tal__total"><span class="wf-tal__label">{t('collected')}</span><strong data-collected>...</strong></p>
+        <p class="wf-tal__total"><span class="wf-tal__label">{t('stepsDone')}</span><strong data-steps>0</strong></p>
+      </div>
+      <div class="wf-tal__bar" aria-hidden="true"><span data-bar></span></div>
+      <p class="wf-tal__missing" data-missing hidden></p>
+    </section>
+
+    <div class="wf-tal__tabs" role="group">
+      <button type="button" data-view-pick="materials" aria-pressed="true">{t('materials')}</button>
+      <button type="button" data-view-pick="steps" aria-pressed="false">{t('steps')}</button>
+    </div>
+
+    <div class="wf-tal__layout">
+      <section class="wf-tal__steps" aria-labelledby="wf-tal-steps">
+        <h2 class="wf-glabel" id="wf-tal-steps">{t('steps')}</h2>
+        {parts.map((part, i) => (
+          <details class="wf-tal__part" data-part open={i === 0}>
+            <summary>
+              <span class="wf-tal__num">{i + 1}</span>
+              <span class="wf-tal__partname">{partName(part)}</span>
+              <span class="wf-tal__count" data-part-count></span>
+            </summary>
+            <ul>
+              {part.key === 'vessels' && (
+                <>
+                  {vessels.map((v) => (
+                    <li class="wf-tal__step">
+                      <input type="checkbox" id={`s-${v.key}`} data-step={v.key} />
+                      <div>
+                        <label for={`s-${v.key}`}>{v.name}</label>
+                        <span class="wf-tal__where">{v.profession}</span>
+                      </div>
+                    </li>
+                  ))}
+                  <li class="wf-tal__step">
+                    <input type="checkbox" id="s-leaves" data-all="leaves" aria-label={t('all', { name: 'Undying Leaf' })} />
+                    <div>
+                      <a href={wh('item', 266436)}>Undying Leaf</a>
+                      <span class="wf-tal__text">{t('s_leaves')}</span>
+                    </div>
+                    <span class="wf-tal__have" data-counter>
+                      <button type="button" data-add="-1" aria-label={t('minus')}>−</button>
+                      <input type="number" inputmode="numeric" min="0" max={leavesCount} value="0" data-have="leaves" data-need={leavesCount} aria-label={t('have', { name: 'Undying Leaf' })} />
+                      <span class="wf-tal__of">/ {leavesCount}</span>
+                      <button type="button" data-add="1" aria-label={t('plus')}>+</button>
+                    </span>
+                  </li>
+                </>
+              )}
+              {part.steps.map((step) => (
+                <li class="wf-tal__step">
+                  <input type="checkbox" id={`s-${step.key}`} data-step={step.key} aria-label={step.name} />
+                  <div>
+                    {step.item || step.quest
+                      ? <a href={step.item ? wh('item', step.item) : wh('quest', step.quest!)}>{step.name}</a>
+                      : <label for={`s-${step.key}`}>{step.name}</label>}
+                    {step.unknown && <span class="wf-tal__unknown">{t('unknown')}</span>}
+                    <span class="wf-tal__text">{text(step.key)}</span>
+                    {step.place && <span class="wf-tal__where">{placeText(step.place)}</span>}
+                    {step.places && (
+                      <>
+                        <span class="wf-tal__where" data-for="alliance">{placeText(step.places.alliance)}</span>
+                        <span class="wf-tal__where" data-for="horde" hidden>{placeText(step.places.horde)}</span>
+                      </>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </section>
+
+      <section class="wf-tal__mats" aria-labelledby="wf-tal-mats">
+        <h2 class="wf-glabel" id="wf-tal-mats">{t('materials')}</h2>
+        <div class="wf-tal__crafters">
+          {vessels.map((v) => (
+            <details class="wf-tal__crafter" data-vessel={v.key} open={v === vessels[0]}>
+              <summary>
+                <img src={`/wh/${v.icon}.jpg`} alt="" width="32" height="32" />
+                <h3>{v.name}<span>{v.profession}</span></h3>
+                <strong class="wf-tal__sum" data-sum>...</strong>
+                <label class="wf-tal__done"><input type="checkbox" data-step={v.key} aria-label={`${v.name}: ${t('done')}`} />{t('done')}</label>
+              </summary>
+              <ul>
+                {v.materials.map((m) => (
+                  <li class="wf-tal__mat" data-item={m.id}>
+                    <input type="checkbox" data-all={m.id} aria-label={t('all', { name: m.name })} />
+                    <img src={`/wh/${m.icon}.jpg`} alt="" width="24" height="24" loading="lazy" />
+                    <span class="wf-tal__name">
+                      <a class={`wf-tal__q${m.q}`} href={wh('item', m.id)}>{m.name}</a>
+                      {(m.prove || m.quest) && <small>{purpose(m)}</small>}
+                    </span>
+                    <span class="wf-tal__have" data-counter>
+                      <button type="button" data-add="-1" aria-label={t('minus')}>−</button>
+                      <input type="number" inputmode="numeric" min="0" max={need(m)} value="0" data-have={m.id} data-need={need(m)} aria-label={t('have', { name: m.name })} />
+                      <span class="wf-tal__of">/ {need(m)}</span>
+                      <button type="button" data-add="1" aria-label={t('plus')}>+</button>
+                    </span>
+                    <span class="wf-tal__cost" data-cost>...</span>
+                  </li>
+                ))}
+                <li class="wf-tal__mat">
+                  <input type="checkbox" data-all={v.reagent.id} aria-label={t('all', { name: v.reagent.name })} />
+                  <img src={`/wh/${v.reagent.icon}.jpg`} alt="" width="24" height="24" loading="lazy" />
+                  <span class="wf-tal__name">
+                    <a class="wf-tal__q4" href={wh('item', v.reagent.id)}>{v.reagent.name}</a>
+                    <small>{v.reagent.dungeon}</small>
+                  </span>
+                  <span class="wf-tal__have" data-counter>
+                    <button type="button" data-add="-1" aria-label={t('minus')}>−</button>
+                    <input type="number" inputmode="numeric" min="0" max={reagentCount} value="0" data-have={v.reagent.id} data-need={reagentCount} aria-label={t('have', { name: v.reagent.name })} />
+                    <span class="wf-tal__of">/ {reagentCount}</span>
+                    <button type="button" data-add="1" aria-label={t('plus')}>+</button>
+                  </span>
+                  <span class="wf-tal__cost wf-tal__cost--none">Dungeon</span>
+                </li>
+              </ul>
+              {v.extra && <p class="wf-tal__extra">{t('alsoNeeded')} {v.extra}</p>}
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+
+    <footer class="wf-tal__foot">
+      <p data-for="alliance">{t('noteAlliance')}</p>
+      <p>{t('note')}</p>
+      <button type="button" class="wf-btn" data-reset>{t('reset')}</button>
+    </footer>
+  </div>
+
+  <script type="application/json" id="wf-tal-data" is:inline set:html={JSON.stringify(payload)} />
+  <script>
+    import '../../scripts/taldramir';
+  </script>
+</BaseLayout>

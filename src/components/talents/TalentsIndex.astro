@@ -24,6 +24,7 @@ import { levelingBuilds } from '../../lib/leveling';
 import { raidT } from '../../i18n/raid';
 import { appStoreUrl, levelingAppUrl } from '../../config/site';
 import { pickT } from '../../i18n/class-picker';
+import { taldramirT } from '../../i18n/taldramir';
 import { classes as classColors } from '../../config/bis';
 import '../../styles/talents.css';
 
@@ -64,6 +65,8 @@ const tools = [
   },
   { name: raid('switch'), text: t('raidCardText'), icon: '/icons/ability_warrior_battleshout.jpg', href: `${localizePath('raid', locale)}/` },
   { name: t('legacyCard'), text: t('legacyCardText'), icon: '/icons/spell_arcane_mindmastery.jpg', href: `${base}/legacy/` },
+  // De legendarische staf (Nutri, 23 december 2026).
+  { name: taldramirT(locale)('title'), text: taldramirT(locale)('cardText'), icon: '/wh/7957679.jpg', href: `${localizePath('taldramir', locale)}/` },
   // Onze eigen levelapp (Nutri, 22 december 2026: "would fit on the Tools page").
   { name: 'WoW Forever Leveling Guide', text: t('levelingAppCard'), icon: '/assets/leveling-app.png', href: levelingAppUrl, store: true },
 ];

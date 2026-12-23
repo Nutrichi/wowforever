@@ -110,6 +110,7 @@ export const GET: APIRoute = async ({ site }) => {
     `- [Talent calculator](${url(localizePath('talents', defaultLocale))}/): all nine classes of WoW Forever, plus the Legacy perks.`,
     `- [Class picker](${url(localizePath('class-picker', defaultLocale))}/): short questions that pick a class and a spec for new players.`,
     `- [Raid planner](${url(localizePath('raid', defaultLocale))}/): groups, buffs and debuffs for 5, 10, 20 and 40 players.`,
+    `- [Taldramir tracker](${url(localizePath('taldramir', defaultLocale))}/): every step to the legendary staff and the live auction house cost of its materials.`,
     '',
     '## Latest news',
     '',
