@@ -5,7 +5,7 @@
  "spec": "demonology",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-01",
+ "updated": "2026-12-24",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -43,12 +43,12 @@
      "source": "Crafted, pattern from Timbermaw Hold (Revered)"
     },
     {
-     "name": "Argent Shoulders",
-     "source": "Crafted, pattern from Argent Dawn (Revered)"
+     "name": "Burial Shawl",
+     "source": "Several bosses in Scholomance"
     },
     {
-     "name": "Master's Mantle",
-     "source": "World drop"
+     "name": "Argent Shoulders",
+     "source": "Crafted, pattern from Argent Dawn (Revered)"
     }
    ]
   },
@@ -82,12 +82,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Tearfall Bracers",
-     "source": "The Unforgiven in Stratholme"
+     "name": "Sublime Wristguards",
+     "source": "Guard Mol'dar or Guard Slip'kik in Dire Maul"
     },
     {
-     "name": "High Councillor's Bracers",
-     "source": "World drop"
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
     }
    ]
   },
@@ -103,7 +103,7 @@
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Felcloth Gloves",
+     "name": "Inferno Gloves",
      "source": "Crafted with Tailoring"
     }
    ]
@@ -133,12 +133,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Skyshroud Leggings",
-     "source": "Highlord Omokk in Blackrock Spire"
-    },
-    {
      "name": "Leggings of Torment",
      "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Skyshroud Leggings",
+     "source": "Highlord Omokk in Blackrock Spire"
     }
    ]
   },
@@ -146,16 +146,16 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Master's Boots",
-     "source": "World drop"
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
     },
     {
      "name": "Omnicast Boots",
      "source": "Golem Lord Argelmach in Blackrock Depths"
     },
     {
-     "name": "Kayser's Boots of Precision",
-     "source": "War Master Voone in Blackrock Spire"
+     "name": "Master's Boots",
+     "source": "World drop"
     }
    ]
   },
@@ -163,12 +163,8 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Rune Band of Wizardry",
-     "source": "Lord Valthalak in Blackrock Spire"
-    },
-    {
-     "name": "Warden's Signet of Brilliance",
-     "source": "The Watchers (Exalted)"
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Songstone of Ironforge",
@@ -180,12 +176,8 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
-     "name": "Warden's Signet of Brilliance",
-     "source": "The Watchers (Exalted)"
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
     },
     {
      "name": "Songstone of Ironforge",
@@ -201,8 +193,8 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Harnessing Shadows"
     },
     {
      "name": "Briarwood Reed",
@@ -214,12 +206,12 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Royal Seal of Eldre'Thalas",
-     "source": "Reward from the quest Harnessing Shadows"
-    },
-    {
      "name": "Eye of the Beast",
      "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Harnessing Shadows"
     },
     {
      "name": "Briarwood Reed",
@@ -235,12 +227,12 @@
      "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Premier Grand Marshal's Mageblade",
-     "source": "PvP vendor Rank 14"
+     "name": "Blade of the New Moon",
+     "source": "Immol'thar in Dire Maul"
     },
     {
-     "name": "Sageclaw",
-     "source": "The Defilers or The League of Arathor (Exalted)"
+     "name": "Witchblade",
+     "source": "Darkmaster Gandling in Scholomance"
     }
    ]
   },
@@ -248,16 +240,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Book of the Dead",
+     "source": "Balnazzar in Stratholme"
+    },
+    {
      "name": "Therazane's Touch",
      "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley, Exalted"
     },
     {
      "name": "Tome of Fiery Arcana",
      "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley"
-    },
-    {
-     "name": "Tome of Shadow Force",
-     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
     }
    ]
   },
@@ -265,16 +257,16 @@
    "slot": "Two-Hand",
    "items": [
     {
-     "name": "Ironbark Staff",
-     "source": "The Defilers or The League of Arathor (Exalted)"
-    },
-    {
      "name": "Premier Grand Marshal's Stave",
      "source": "PvP vendor Rank 14"
     },
     {
-     "name": "Headmaster's Charge",
-     "source": "Darkmaster Gandling in Scholomance"
+     "name": "Staff of Sorrow",
+     "source": "Mopes in Blackmaw Hold"
+    },
+    {
+     "name": "Ironbark Staff",
+     "source": "The Defilers or The League of Arathor (Exalted)"
     }
    ]
   },
@@ -331,12 +323,12 @@
      "source": "Crafted, pattern from Timbermaw Hold (Revered)"
     },
     {
-     "name": "Argent Shoulders",
-     "source": "Crafted, pattern from Argent Dawn (Revered)"
+     "name": "Burial Shawl",
+     "source": "Several bosses in Scholomance"
     },
     {
-     "name": "Master's Mantle",
-     "source": "World drop"
+     "name": "Argent Shoulders",
+     "source": "Crafted, pattern from Argent Dawn (Revered)"
     }
    ]
   },
@@ -370,12 +362,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Tearfall Bracers",
-     "source": "The Unforgiven in Stratholme"
+     "name": "Sublime Wristguards",
+     "source": "Guard Mol'dar or Guard Slip'kik in Dire Maul"
     },
     {
-     "name": "High Councillor's Bracers",
-     "source": "World drop"
+     "name": "Tearfall Bracers",
+     "source": "The Unforgiven in Stratholme"
     }
    ]
   },
@@ -391,7 +383,7 @@
      "source": "Crafted with Tailoring"
     },
     {
-     "name": "Felcloth Gloves",
+     "name": "Inferno Gloves",
      "source": "Crafted with Tailoring"
     }
    ]
@@ -421,12 +413,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Skyshroud Leggings",
-     "source": "Highlord Omokk in Blackrock Spire"
-    },
-    {
      "name": "Leggings of Torment",
      "source": "Lord Valthalak in Blackrock Spire"
+    },
+    {
+     "name": "Skyshroud Leggings",
+     "source": "Highlord Omokk in Blackrock Spire"
     }
    ]
   },
@@ -434,16 +426,16 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Master's Boots",
-     "source": "World drop"
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
     },
     {
      "name": "Omnicast Boots",
      "source": "Golem Lord Argelmach in Blackrock Depths"
     },
     {
-     "name": "Kayser's Boots of Precision",
-     "source": "War Master Voone in Blackrock Spire"
+     "name": "Master's Boots",
+     "source": "World drop"
     }
    ]
   },
@@ -451,12 +443,8 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Rune Band of Wizardry",
-     "source": "Lord Valthalak in Blackrock Spire"
-    },
-    {
-     "name": "Warden's Signet of Brilliance",
-     "source": "The Watchers (Exalted)"
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Eye of Orgrimmar",
@@ -468,12 +456,8 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Channeler's Ring",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
-     "name": "Warden's Signet of Brilliance",
-     "source": "The Watchers (Exalted)"
+     "name": "Rune Band of Wizardry",
+     "source": "Lord Valthalak in Blackrock Spire"
     },
     {
      "name": "Eye of Orgrimmar",
@@ -489,8 +473,8 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Harnessing Shadows"
     },
     {
      "name": "Briarwood Reed",
@@ -502,12 +486,12 @@
    "slot": "Trinket 2",
    "items": [
     {
-     "name": "Royal Seal of Eldre'Thalas",
-     "source": "Reward from the quest Harnessing Shadows"
-    },
-    {
      "name": "Eye of the Beast",
      "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
+    },
+    {
+     "name": "Royal Seal of Eldre'Thalas",
+     "source": "Reward from the quest Harnessing Shadows"
     },
     {
      "name": "Briarwood Reed",
@@ -523,12 +507,12 @@
      "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Premier High Warlord's Spellblade",
-     "source": "PvP vendor Rank 14"
+     "name": "Blade of the New Moon",
+     "source": "Immol'thar in Dire Maul"
     },
     {
-     "name": "Mindfang",
-     "source": "The Defilers or The League of Arathor (Exalted)"
+     "name": "Witchblade",
+     "source": "Darkmaster Gandling in Scholomance"
     }
    ]
   },
@@ -536,16 +520,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Book of the Dead",
+     "source": "Balnazzar in Stratholme"
+    },
+    {
      "name": "Therazane's Touch",
      "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley, Exalted"
     },
     {
      "name": "Tome of Fiery Arcana",
      "source": "Grunnda Wolfheart or Gaelden Hammersmith in Alterac Valley"
-    },
-    {
-     "name": "Tome of Shadow Force",
-     "source": "Frostwolf Clan or Stormpike Guard (Exalted)"
     }
    ]
   },
@@ -553,16 +537,16 @@
    "slot": "Two-Hand",
    "items": [
     {
-     "name": "Ironbark Staff",
-     "source": "The Defilers or The League of Arathor (Exalted)"
-    },
-    {
      "name": "Premier High Warlord's War Staff",
      "source": "PvP vendor Rank 14"
     },
     {
-     "name": "Headmaster's Charge",
-     "source": "Darkmaster Gandling in Scholomance"
+     "name": "Staff of Sorrow",
+     "source": "Mopes in Blackmaw Hold"
+    },
+    {
+     "name": "Ironbark Staff",
+     "source": "The Defilers or The League of Arathor (Exalted)"
     }
    ]
   },

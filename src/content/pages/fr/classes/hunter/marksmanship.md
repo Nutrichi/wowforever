@@ -3,7 +3,7 @@ title: "Marksmanship Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Marksmanship Hunter : build niveau 60 et rotation"
 description: "Le Marksmanship Hunter dans WoW Forever : le build 7/39/5 pour le niveau 60 avec Sniper Shot, la rotation, le mana avec Rapid Recuperation, les stats et les races."
 short: "Marksmanship Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: fr
 manual: true
 faq:
@@ -143,6 +143,8 @@ Marksmanship consomme beaucoup de mana : Sniper Shot et Aimed Shot sont chers et
 ## Avec ou sans familier
 
 Lone Wolf donne 15 % de dégâts en plus sans familier, mais pour l'instant un familier en inflige davantage : le build de raid le garde et prend Focused Fire. En monde ouvert, un familier retient aussi les monstres loin de vous. Lone Wolf reste dans le build PvP. Utilisez **Stay** et **Move To** pour le tenir hors des dégâts de zone.
+
+**Bonus contre un type de créature.** La puissance d’attaque contre les morts-vivants, les bêtes ou un autre type, comme sur <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, compte aussi pour votre familier et pour le Hawk de Summon Hawk.
 
 ## Stats et équipement
 

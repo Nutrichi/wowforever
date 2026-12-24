@@ -3,7 +3,7 @@ title: "Guía del Demonology Warlock en WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demonios"
 description: "El Demonology Warlock en WoW Forever: la build de nivel 60 con Demonic Brand, Demonic Knowledge y Soul Link, la rotación, la amenaza, los demonios, Life Tap, los stats y las razas."
 short: "Demonology Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: es
 manual: true
 faq:
@@ -64,7 +64,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 
 ### Build de banda, 2/31/18
 
-2 puntos en Affliction, 31 en Demonology y 18 en Destruction. [Abre la build de banda en la calculadora de talentos](/es/talents/warlock/?t=011-0305003201221201351-0050325003).
+2 puntos en Affliction, 31 en Demonology y 18 en Destruction. [Abre la build de banda en la calculadora de talentos](/es/talents/warlock/?t=011-0305003201220301351-0050055003).
 
 | Talento | Puntos |
 |---|---|
@@ -77,19 +77,17 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Demonic Sacrifice** | 1/1 |
 | **Master Summoner** | 2/2 |
 | **Decimation** | 2/2 |
-| **Fel Domination** | 1/1 |
-| **Demonic Brand** | 2/3 |
+| **Demonic Brand** | 3/3 |
 | **Soul Link** | 1/1 |
 | **Demonic Knowledge** | 3/3 |
 | **Master Demonologist** | 5/5 |
 | **Demonic Pact** | 1/1 |
 | **Bane** | 5/5 |
-| **Cataclysm** | 3/3 |
-| **Aftermath** | 2/5 |
+| **Aftermath** | 5/5 |
 | **Ruin** | 5/5 |
 | **Agonizing Flames** | 3/3 |
 
-La build de Shadow es la misma idea con Shadow Bolt en lugar de hechizos de fuego (2/31/18). [Ábrela en la calculadora de talentos](/es/talents/warlock/?t=011-0015003121221301351-0550005003).
+La build de Shadow es la misma idea con Shadow Bolt en lugar de hechizos de fuego (2/31/18). [Ábrela en la calculadora de talentos](/es/talents/warlock/?t=011-0005003231220301351-0550005003).
 
 ### Build para subir de nivel, 41/10/0
 
@@ -113,7 +111,7 @@ La build de PvP tri-spec reparte sus puntos entre los tres árboles (16/24/11). 
 | **Demonic Knowledge** | Poder con hechizos para ti y tu demonio igual a tu nivel con 3/3 |
 | **Soul Link** | El 30 % del daño que recibes va a tu demonio, y los dos hacéis un 3 % más de daño |
 | **Master Summoner** | Invocaciones más rápidas, y el camino a Fel Domination para un demonio nuevo casi al instante |
-| **Demonic Sacrifice** | Solo un requisito para Soul Link. No lo uses |
+| **Demonic Sacrifice** | Al subir de nivel, solo un requisito para Soul Link. En banda sacrificas a un demonio, y Demonic Pact mantiene el bonus mientras el otro lucha |
 
 Improved Voidwalker refuerza el escudo de Sacrifice, una buena elección para PvP. Improved Sayaad solo sube el daño base de Lash of Pain, así que la ganancia real es pequeña.
 
@@ -132,14 +130,25 @@ Improved Voidwalker refuerza el escudo de Sacrifice, una buena elección para Pv
 
 ### Rotación de banda a nivel 60
 
-1. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> justo al empezar el combate y manda a tu Succubus.
-2. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> para la Demonic Brand, y otra vez antes de que termine.
-3. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> si tu banda te asigna esa maldición.
-4. Lanza Bane of Doom si el objetivo vive más de 60 segundos; si no, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
-5. Mantén <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> en el objetivo. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> es opcional.
-6. Rellena con Shadow Bolt, y lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> por debajo del 50 % de maná.
+**Build Fire:** sacrifica a tu Succubus con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> y luego quédate con el Imp. Demonic Pact mantiene el bonus.
 
-Soul Fire no compensa aquí. Si juegas con Fuego y el Imp, Searing Pain es tu relleno.
+1. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> para que impacte cuando el tanque llegue al jefe, y manda a tu Imp.
+2. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> para la Demonic Brand.
+3. Lanza Bane of Doom si el objetivo vive más de 60 segundos; si no, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+4. Lanza la maldición que te asigne tu banda, como <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+5. Mantén <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> y <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> en el objetivo.
+6. Rellena con Searing Pain. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> justo antes de que acabe un DoT, o cuando a tu Imp casi no le quede maná.
+7. Con Decimation activo, lanza Soul Fire.
+
+**Build Shadow:** sacrifica a tu Imp y luego quédate con la Succubus.
+
+1. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> justo al empezar el combate y manda a tu Succubus.
+2. Lanza tu Bane y luego tu maldición, como en la build Fire.
+3. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> para la Demonic Brand, y otra vez en cuanto desaparezca.
+4. Mantén <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> en el objetivo. Olvida Immolate y Soul Fire, un Shadow Bolt rinde más.
+5. Rellena con Shadow Bolt, y lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> justo antes de que acabe un DoT.
+
+La build Shadow va por delante en combates de alrededor de un minuto, y la build Fire en combates más largos y contra varios enemigos.
 
 ## Demonic Brand y amenaza
 
@@ -155,6 +164,8 @@ Searing Pain no tiene tiempo de vuelo, y el rango 2 llega a nivel 26. No lo lanc
 - **Imp** (<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=688"><img class="wf-wh__icon" src="/wh/spell_shadow_summonimp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Summon Imp</a>): poco daño, pero <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6307"><img class="wf-wh__icon" src="/wh/spell_shadow_bloodboil.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blood Pact</a> da Aguante al grupo.
 
 Pon Attack y Follow en teclas que pulses sin pensar, para mandar o retirar a tu demonio antes de que se meta en otro grupo. El nuevo comando Move te deja colocar a tu demonio donde quieras.
+
+Tu demonio también comparte tus bonus contra un tipo de criatura: el poder de ataque como el de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (no-muertos) y el daño con hechizos de <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> contra no-muertos.
 
 ## Vida y maná
 
@@ -179,7 +190,7 @@ Para una banda a nivel 60, el mejor encantamiento por hueco y los consumibles qu
 
 | Hueco | Mejor opción |
 |---|---|
-| **Cabeza, piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Cabeza, piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Cuello** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
 | **Capa** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20015"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Superior Defense</a> |
 | **Pecho** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |

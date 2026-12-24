@@ -5,7 +5,7 @@
  "spec": "marksmanship",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -240,23 +240,6 @@
     {
      "name": "Behemoth Bones",
      "source": "Blackmaw Behemoth (Blackmaw Hold)"
-    }
-   ]
-  },
-  {
-   "slot": "Main-Hand",
-   "items": [
-    {
-     "name": "Shadowblade",
-     "source": "World drop"
-    },
-    {
-     "name": "Tooth of the Matriarch",
-     "source": "Direhorn Matriarch"
-    },
-    {
-     "name": "King Mosh's Tooth",
-     "source": "King Mosh (Un'Goro Crater)"
     }
    ]
   },

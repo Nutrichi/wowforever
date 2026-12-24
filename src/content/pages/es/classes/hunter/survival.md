@@ -3,7 +3,7 @@ title: "Survival Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Survival Hunter: build de nivel 60 y melee weaving"
 description: "El Survival Hunter en WoW Forever: las builds cuerpo a cuerpo y de weaving de nivel 60 con Lone Wolf y Strider Kick, la rotación, el maná con Resourcefulness y las razas."
 short: "Survival Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: es
 manual: true
 faq:
@@ -167,6 +167,8 @@ Survival gasta mucho maná, porque su rotación tiene muchas habilidades. Resour
 ## Con o sin mascota
 
 La build de weaving coge Lone Wolf y se juega sin mascota. En mazmorras y bandas es el mayor daño. En el mundo abierto, una mascota que te quita monstruos de encima suele valer más: cambia Lone Wolf por un punto en Efficiency o Improved Stings y conserva la mascota. Usa **Stay** y **Move To** para alejarla del daño de área. Más sobre mascotas en la [guía del Beast Mastery Hunter](/es/classes/hunter/beast-mastery/).
+
+**Bonus contra un tipo de criatura.** El poder de ataque contra no-muertos, bestias u otro tipo, como el de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, también cuenta para tu mascota y para el Hawk de Summon Hawk.
 
 ## Encantamientos y consumibles
 

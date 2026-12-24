@@ -3,7 +3,7 @@ title: "Affliction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Affliction Warlock: build, rotatie en Life Tap"
 description: "De Affliction Warlock in WoW Forever: wat er verandert, de drain tank-build voor level 60, de rotatie, Life Tap en Drain Life, demons, stats, races en beroepen."
 short: "Affliction Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -36,7 +36,7 @@ De Affliction Warlock zet in WoW Forever schade over tijd op de vijand en draine
 | | |
 |---|---|
 | Rol | Schade, de meest zelfstandige Warlock-spec solo |
-| Build op level 60 | 33/0/18 |
+| Build op level 60 | 35/11/5 |
 | Belangrijke talents | Improved Corruption, Suppression, Improved Drains, Soul Siphon |
 | Sterk in | Zelfvoorziening, schade in beweging, nut voor de groep |
 | Zwak in | Trage start, stilstaande filler, health als bron |
@@ -90,6 +90,8 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 De SM Ruin-build laat Demonology vallen voor Ruin in Destruction, voor grotere kritieke Shadow Bolts (30/0/21). [Open hem in de talentcalculator](/nl/talents/warlock/?t=2550001013520105--0550305003).
 
+De Progression-build is de raidbuild zonder Nightfall en Improved Shadow Bolt (40/11/0). Hij doet iets minder schade, maar Fel Concentration beschermt Wrack tegen pushback en Curse of Exhaustion geeft je een slow. Neem hem terwijl je raid een boss leert. [Open hem in de talentcalculator](/nl/talents/warlock/?t=25520123135011351-0050203001).
+
 Voor dungeons verschuift een variant een paar punten: [open de dungeonbuild](/nl/talents/warlock/?t=2550001013520105--0550205103).
 
 ### Levelbuild, 41/10/0
@@ -121,11 +123,14 @@ De Wrack-PvP-build gaat dieper in Affliction voor Wrack (31/7/13). [Open hem in 
 ### Raidrotatie op level 60
 
 1. Gebruik voor de pull <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> op je Imp, voor 15% meer Shadow-schade.
-2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> op het moment van de pull, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
-3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> met Amplify Curse, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Laat elk ervan aflopen voor je opnieuw cast.
-4. Channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> als filler.
-5. Geeft Nightfall je Shadow Trance, gebruik die dan op Shadow Bolt: met Improved Shadow Bolt krijgt het doelwit 12 seconden lang 20% meer Shadow-schade.
-6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> onder 40% mana.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> zo dat hij net na de eerste klappen van de tank landt.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> met Amplify Curse, dan de curse die je raid jou geeft, meestal <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+4. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Laat elk ervan aflopen voor je opnieuw cast.
+5. Channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> als filler. Hij tikt elke seconde, dus vroeger stoppen voor een DoT kost weinig.
+6. Geeft Nightfall je Shadow Trance, gebruik die dan op Shadow Bolt: met Improved Shadow Bolt krijgt het doelwit 12 seconden lang 20% meer Shadow-schade.
+7. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> net na een volledige Wrack, zodra je onder 40% mana zit.
+
+Neem in elk gevecht Bane of Agony en niet Bane of Doom: Wrack versnelt Doom niet, en Doom telt niet mee voor Soul Siphon.
 
 ## Health en mana
 
@@ -145,9 +150,11 @@ Ververs DoTs niet te vroeg, want dan verlies je de tikken die nog over waren. Ba
 
 Met het nieuwe commando Move zet je je demon waar je wil. Leg Attack en Follow op toetsen die je zonder nadenken indrukt.
 
+Je demon deelt ook je bonussen tegen één soort wezens: attack power zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (Undead), en de spelldamage van <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> tegen Undead.
+
 ## Stats en gear
 
-Op level 60 is de volgorde: **Spell Power en Shadow-schade**, dan **Crit**, **Hit** (tot 12% uit gear met 5/5 Suppression), **Haste**, **spell penetration**, **Intellect** en **Spirit**. Je DoT-ticks kunnen in Forever critten en Pandemic laat die crits harder aankomen, dus 1% Crit is ongeveer 10 tot 11 Spell Power waard, 1% Hit ongeveer 6 en 1% Haste ongeveer 5. Boven de cap van 17% tegen raidbosses is Hit niets meer waard. Haste maakt je casts korter, maar niet je DoT-ticks of Wrack. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
+Op level 60 is de volgorde: **Spell Power en Shadow-schade**, dan **Crit**, **Hit** (tot 12% uit gear met 5/5 Suppression), **Haste**, **Intellect**, **spell penetration** en **Spirit**. Je DoT-ticks kunnen in Forever critten en Pandemic laat die crits harder aankomen, dus 1% Crit is ongeveer 10 tot 11 Spell Power waard, 1% Hit ongeveer 6 en 1% Haste ongeveer 5. Boven de cap van 17% tegen raidbosses is Hit niets meer waard. Haste maakt je casts korter, maar niet je DoT-ticks of Wrack. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
 
 - **Tailoring** heeft nieuwe soulbound Shadow-stukken zoals <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, die alleen de tailor zelf kan dragen.
 - **Wapens.** Met de Warlock-quest voor de Orb of Soran'ruk kies je tussen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> uit Razorfen Kraul is uitstekend als hij dropt.

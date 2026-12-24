@@ -3,7 +3,7 @@ title: "Guide de l’Arcane Mage dans WoW Forever"
 metaTitle: "WoW Forever : Arcane Mage, build, rotation, mana et stats"
 description: "L’Arcane Mage dans WoW Forever : Arcane Blast, Missile Barrage et Arcane Wrath, builds niveau 60 pour raids, leveling et PvP, la rotation, le mana et les phases de burn, la survie, les stats, l’équipement, les races et les métiers."
 short: "Arcane Mage"
-updated: 2026-12-07
+updated: 2026-12-24
 lang: fr
 manual: true
 faq:
@@ -128,6 +128,16 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 **Un groupe d’ennemis**
 - Enchaînez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Prenez le build donjon si vous le faites souvent.
+
+### Dégâts de base au niveau 60
+
+Le rang le plus haut des sorts que Blizzard a renforcés le 22 décembre, avant les dégâts des sorts et les talents.
+
+| Sort | Dégâts |
+|---|---|
+| **Arcane Wrath** | 537 |
+| **Arcane Blast** | 269 |
+| **Arcane Missiles** | 236 (par vague) |
 
 ## Cumuls d’Arcane Blast et procs
 

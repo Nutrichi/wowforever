@@ -3,7 +3,7 @@ title: "Guida al Fire Mage in WoW Forever"
 metaTitle: "WoW Forever Fire Mage: build Heating Up, rotazione e stats"
 description: "Il Fire Mage in WoW Forever: Heating Up e il nuovo Fire Power, build di livello 60 per raid, leveling e PvP, la rotazione Pyroblast, mana, stats e razze."
 short: "Fire Mage"
-updated: 2026-12-07
+updated: 2026-12-24
 lang: it
 manual: true
 faq:
@@ -129,6 +129,17 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 3. Ripeti Arcane Explosion.
 
 Ai livelli alti la rotazione è così: Improved Scorch a 5 accumuli, Fire Blast, Fireball, Pyroblast, Fireball, Fire Blast, Pyroblast, e così via.
+
+### Danni base al livello 60
+
+Il rango più alto degli incantesimi che Blizzard ha potenziato il 22 dicembre, prima di danni magici e talenti.
+
+| Incantesimo | Danni |
+|---|---|
+| **Pyroblast** | 647 (primo colpo) |
+| **Fireball** | 546 (primo colpo) |
+| **Fire Blast** | 477 |
+| **Scorch** | 199 |
 
 ## Heating Up e Fire Power
 

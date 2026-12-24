@@ -3,7 +3,7 @@ title: "Survival Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Survival Hunter : build niveau 60 et melee weaving"
 description: "Le Survival Hunter dans WoW Forever : les builds mêlée et weaving niveau 60 avec Lone Wolf et Strider Kick, la rotation, le mana avec Resourcefulness et les races."
 short: "Survival Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: fr
 manual: true
 faq:
@@ -167,6 +167,8 @@ Le Survival consomme beaucoup de mana, car sa rotation compte beaucoup de techni
 ## Avec ou sans familier
 
 Le build weaving prend Lone Wolf et se joue sans familier. En donjon et en raid, c'est le plus de dégâts. En monde ouvert, un familier qui retient les monstres vaut souvent plus : échangez Lone Wolf contre un point dans Efficiency ou Improved Stings et gardez votre familier. Utilisez **Stay** et **Move To** pour le tenir hors des dégâts de zone. Plus d'infos sur les familiers dans le [guide du Beast Mastery Hunter](/fr/classes/hunter/beast-mastery/).
+
+**Bonus contre un type de créature.** La puissance d’attaque contre les morts-vivants, les bêtes ou un autre type, comme sur <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, compte aussi pour votre familier et pour le Hawk de Summon Hawk.
 
 ## Enchantements et consommables
 

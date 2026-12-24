@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Survival Hunter: Build für Level 60 und Melee Weaving"
 description: "Der Survival Hunter in WoW Forever: der Nahkampf- und der Weaving-Build für Level 60 mit Lone Wolf und Strider Kick, die Rotation, Mana mit Resourcefulness, Werte und Völker."
 short: "Survival Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: de
 manual: true
 faq:
@@ -167,6 +167,8 @@ Survival verbraucht viel Mana, weil die Rotation viele Fähigkeiten hat. Resourc
 ## Mit oder ohne Begleiter
 
 Der Weaving-Build nimmt Lone Wolf und spielt ohne Begleiter. In Dungeons und Raids ist das der meiste Schaden. In der offenen Welt ist ein Begleiter, der dir Monster vom Leib hält, oft mehr wert: Tausch Lone Wolf gegen einen Punkt in Efficiency oder Improved Stings und behalte deinen Begleiter. Nutze **Stay** und **Move To**, um ihn aus Flächenschaden zu halten. Mehr über Begleiter steht im [Guide für den Beast Mastery Hunter](/de/classes/hunter/beast-mastery/).
+
+**Boni gegen eine Art von Kreatur.** Angriffskraft gegen Untote, Wildtiere oder eine andere Art, wie auf <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, zählt auch für deinen Begleiter und für den Hawk von Summon Hawk.
 
 ## Verzauberungen und Verbrauchsgüter
 

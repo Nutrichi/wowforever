@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Beast Mastery Hunter: Build für Level 60 und Rotation"
 description: "Der Beast Mastery Hunter in WoW Forever: der Build 31/20/0 für Level 60, Summon Hawk und Bestial Wrath, die Rotation gegen ein Ziel und mehrere, Begleiter, Mana, Werte und Völker."
 short: "Beast Mastery Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: de
 manual: true
 faq:
@@ -143,6 +143,8 @@ Dein Begleiter ist ein großer Teil deines Schadens, also halte ihn am Leben und
 **Gesundheit des Begleiters.** Seit dem 10. November hat dein Begleiter 115 % seiner normalen Gesundheit; ein Bug gab ihm 150 %. Der Hawk von Summon Hawk macht etwa 80 % mehr Nahkampfschaden, [mehr in unserem Beitrag](/de/news/hunter-pets-lose-health-and-warlock-pets-gain-it/).
 
 **Mana.** Bestial Discipline hält die Hälfte deiner Manaregeneration beim Wirken aufrecht. Leerlaufen hindert dich nicht daran, einen Kampf zu beenden, weil dein Begleiter weiterkämpft, kostet aber Schaden. Seit dem 10. November kosten Arcane Shot und Summon Hawk auf jedem Rang feste 11 % deines Grundmanas, [mehr in unserem Beitrag](/de/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
+
+**Boni gegen eine Art von Kreatur.** Angriffskraft gegen Untote, Wildtiere oder eine andere Art, wie auf <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, zählt auch für deinen Begleiter und für den Hawk von Summon Hawk.
 
 ## Werte und Ausrüstung
 

@@ -3,7 +3,7 @@ title: "Marksmanship Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Marksmanship Hunter: build de nivel 60 y rotación"
 description: "El Marksmanship Hunter en WoW Forever: la build 7/39/5 para el nivel 60 con Sniper Shot, la rotación, el maná con Rapid Recuperation, los stats y las razas."
 short: "Marksmanship Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: es
 manual: true
 faq:
@@ -143,6 +143,8 @@ Marksmanship gasta mucho maná: Sniper Shot y Aimed Shot son caros y los dos est
 ## Con o sin mascota
 
 Lone Wolf da un 15% más de daño sin mascota, pero por ahora una mascota hace más, así que la build de banda la conserva y coge Focused Fire. En el mundo abierto una mascota además aparta a los monstruos de ti. Lone Wolf sigue en la build de PvP. Usa **Stay** y **Move To** para mantenerla fuera del daño en área.
+
+**Bonus contra un tipo de criatura.** El poder de ataque contra no-muertos, bestias u otro tipo, como el de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, también cuenta para tu mascota y para el Hawk de Summon Hawk.
 
 ## Stats y equipo
 

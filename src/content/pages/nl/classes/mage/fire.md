@@ -3,7 +3,7 @@ title: "Fire Mage in WoW Forever: de gids"
 metaTitle: "WoW Forever Fire Mage: Heating Up-build, rotatie en stats"
 description: "De Fire Mage in WoW Forever: Heating Up en de nieuwe Fire Power, builds voor level 60 voor raids, levelen en PvP, de Pyroblast-rotatie, mana, stats en races."
 short: "Fire Mage"
-updated: 2026-12-07
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -129,6 +129,17 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 3. Spam Arcane Explosion.
 
 Op hogere levels ziet de rotatie er zo uit: Improved Scorch op 5 stacks, Fire Blast, Fireball, Pyroblast, Fireball, Fire Blast, Pyroblast, enzovoort.
+
+### Basisschade op level 60
+
+De hoogste rank van de spells die Blizzard op 22 december sterker maakte, voor spelldamage en talenten.
+
+| Spell | Schade |
+|---|---|
+| **Pyroblast** | 647 (eerste klap) |
+| **Fireball** | 546 (eerste klap) |
+| **Fire Blast** | 477 |
+| **Scorch** | 199 |
 
 ## Heating Up en Fire Power
 

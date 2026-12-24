@@ -3,7 +3,7 @@ title: "Survival Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Survival Hunter: level 60 build and melee weaving"
 description: "The Survival Hunter in WoW Forever: the melee and weaving builds for level 60 with Lone Wolf and Strider Kick, the rotation, mana with Resourcefulness, stats and races."
 short: "Survival Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: en
 faq:
   - q: "Is Survival Hunter good in WoW Forever?"
@@ -166,6 +166,8 @@ Survival uses a lot of mana, because the rotation has many abilities. Resourcefu
 ## With or without a pet
 
 The weaving build takes Lone Wolf and plays without a pet. In dungeons and raids that is the most damage. In the open world, a pet that holds monsters off you is often worth more: swap Lone Wolf for a point in Efficiency or Improved Stings and keep your pet. Use **Stay** and **Move To** to keep it out of area damage. More about pets is in the [Beast Mastery Hunter guide](/classes/hunter/beast-mastery/).
+
+**Bonuses against one type of creature.** Attack power against Undead, Beasts or another type, such as on <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, also counts for your pet and for the Hawk of Summon Hawk.
 
 ## Enchants and consumables
 

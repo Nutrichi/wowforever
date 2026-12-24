@@ -5,7 +5,7 @@
  "spec": "beast-mastery",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -19,10 +19,6 @@
     {
      "name": "Black Dragonscale Helm",
      "source": "Crafted with Leatherworking"
-    },
-    {
-     "name": "Thaloruun, Crown of the Wild King",
-     "source": "The Wild King (Hyjal Summit)"
     }
    ]
   },
@@ -49,14 +45,6 @@
     {
      "name": "Wildstalker's Spaulders",
      "source": "Reward from the quest The Weight of the World"
-    },
-    {
-     "name": "Darkspear Epaulets",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
-    },
-    {
-     "name": "Theramore Epaulets",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
     }
    ]
   },
@@ -121,10 +109,6 @@
     {
      "name": "Longwatch Handguards",
      "source": "Bandalar, Summit Guardian (Hyjal Summit)"
-    },
-    {
-     "name": "Gloves of Stolen Divinity",
-     "source": "The Wild King (Hyjal Summit)"
     }
    ]
   },
@@ -138,10 +122,6 @@
     {
      "name": "Darklash Girdle",
      "source": "Umbrinoth (The Barrow Deeps)"
-    },
-    {
-     "name": "Marksman's Girdle",
-     "source": "Urok Doomhowl (Blackrock Spire)"
     }
    ]
   },
@@ -155,10 +135,6 @@
     {
      "name": "Outrider's Chain Leggings",
      "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted)"
-    },
-    {
-     "name": "Dusksong Dungarees",
-     "source": "Sylvestris Dusksong (Hyjal Summit)"
     }
    ]
   },
@@ -209,16 +185,16 @@
    "slot": "Trinket 1",
    "items": [
     {
+     "name": "Arcanite Dragonling",
+     "source": "Crafted with Engineering"
+    },
+    {
      "name": "Heart of Wyrmthalak",
      "source": "Overlord Wyrmthalak (Blackrock Spire)"
     },
     {
      "name": "Inverted Stopwatch",
      "source": "Del'lynar Songwood (The Barrow Deeps)"
-    },
-    {
-     "name": "Arcanite Dragonling",
-     "source": "Crafted with Engineering"
     }
    ]
   },
@@ -230,12 +206,12 @@
      "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     },
     {
-     "name": "Inverted Stopwatch",
-     "source": "Del'lynar Songwood (The Barrow Deeps)"
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Blackrock Spire)"
     },
     {
-     "name": "Arcanite Dragonling",
-     "source": "Crafted with Engineering"
+     "name": "Inverted Stopwatch",
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -260,16 +236,16 @@
    "slot": "Ranged",
    "items": [
     {
+     "name": "Premier High Warlord's Recurve",
+     "source": "PvP vendor"
+    },
+    {
      "name": "Featherstorm Longbow",
      "source": "Sylvestris Dusksong (Hyjal Summit)"
     },
     {
      "name": "Buriza-Do Kyanon",
      "source": "Sonya Darkhallow (The Barrow Deeps)"
-    },
-    {
-     "name": "Premier High Warlord's Recurve",
-     "source": "PvP vendor"
     }
    ]
   }

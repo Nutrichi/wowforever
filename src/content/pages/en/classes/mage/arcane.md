@@ -3,7 +3,7 @@ title: "Arcane Mage guide for WoW Forever"
 metaTitle: "WoW Forever Arcane Mage: build, rotation, mana and stats"
 description: "The Arcane Mage in WoW Forever: Arcane Blast, Missile Barrage and Arcane Wrath, level 60 builds for raids, leveling and PvP, the rotation, mana and burn phases, survival, stats, gear, races and professions."
 short: "Arcane Mage"
-updated: 2026-12-07
+updated: 2026-12-24
 lang: en
 faq:
   - q: "Is Arcane Mage good in WoW Forever?"
@@ -127,6 +127,16 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 
 **A pack of enemies**
 - Spam <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Take the dungeon build if you do this a lot.
+
+### Base damage at level 60
+
+The highest rank of the spells that Blizzard buffed on 22 December, before spell damage and talents.
+
+| Spell | Damage |
+|---|---|
+| **Arcane Wrath** | 537 |
+| **Arcane Blast** | 269 |
+| **Arcane Missiles** | 236 (per wave) |
 
 ## Arcane Blast stacks and procs
 

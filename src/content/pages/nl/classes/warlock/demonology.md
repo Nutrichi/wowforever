@@ -3,7 +3,7 @@ title: "Demonology Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "De Demonology Warlock in WoW Forever: de build voor level 60 met Demonic Brand, Demonic Knowledge en Soul Link, de rotatie, threat, demons, Life Tap, stats en races."
 short: "Demonology Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -64,7 +64,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 ### Raidbuild, 2/31/18
 
-2 punten in Affliction, 31 in Demonology en 18 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=011-0305003201221201351-0050325003).
+2 punten in Affliction, 31 in Demonology en 18 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=011-0305003201220301351-0050055003).
 
 | Talent | Punten |
 |---|---|
@@ -77,19 +77,17 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Demonic Sacrifice** | 1/1 |
 | **Master Summoner** | 2/2 |
 | **Decimation** | 2/2 |
-| **Fel Domination** | 1/1 |
-| **Demonic Brand** | 2/3 |
+| **Demonic Brand** | 3/3 |
 | **Soul Link** | 1/1 |
 | **Demonic Knowledge** | 3/3 |
 | **Master Demonologist** | 5/5 |
 | **Demonic Pact** | 1/1 |
 | **Bane** | 5/5 |
-| **Cataclysm** | 3/3 |
-| **Aftermath** | 2/5 |
+| **Aftermath** | 5/5 |
 | **Ruin** | 5/5 |
 | **Agonizing Flames** | 3/3 |
 
-De Shadow-build is hetzelfde idee voor Shadow Bolt in plaats van vuurspells (2/31/18). [Open hem in de talentcalculator](/nl/talents/warlock/?t=011-0015003121221301351-0550005003).
+De Shadow-build is hetzelfde idee voor Shadow Bolt in plaats van vuurspells (2/31/18). [Open hem in de talentcalculator](/nl/talents/warlock/?t=011-0005003231220301351-0550005003).
 
 ### Levelbuild, 41/10/0
 
@@ -113,7 +111,7 @@ De tri-spec-PvP-build verdeelt zijn punten over alle drie de bomen (16/24/11). [
 | **Demonic Knowledge** | Spell Power voor jou en je demon gelijk aan je level op 3/3 |
 | **Soul Link** | 30% van de schade die jij krijgt gaat naar je demon, en jullie doen allebei 3% meer schade |
 | **Master Summoner** | Sneller summonen, en de weg naar Fel Domination voor een bijna meteen nieuwe demon |
-| **Demonic Sacrifice** | Alleen een vereiste voor Soul Link. Gebruik het niet |
+| **Demonic Sacrifice** | Tijdens het levelen alleen nodig voor Soul Link. In een raid offer je één demon op, en Demonic Pact bewaart de bonus terwijl de andere vecht |
 
 Improved Voidwalker maakt het schild van Sacrifice sterker, een goede keuze voor PvP. Improved Sayaad verhoogt alleen de basisschade van Lash of Pain, dus de echte winst is klein.
 
@@ -132,14 +130,25 @@ Improved Voidwalker maakt het schild van Sacrifice sterker, een goede keuze voor
 
 ### Raidrotatie op level 60
 
-1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> op het moment van de pull en stuur je Succubus erop af.
-2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> voor de Demonic Brand, en opnieuw voor die afloopt.
-3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> als je raid jou die curse geeft.
-4. Cast Bane of Doom als het doelwit langer dan 60 seconden leeft, anders <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
-5. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> mag, maar hoeft niet.
-6. Vul op met Shadow Bolt, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> onder 50% mana.
+**Fire-build:** offer je Succubus op met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> en houd daarna de Imp erbij. Demonic Pact bewaart de bonus.
 
-Soul Fire is hier de casttijd niet waard. Speel je Fire met de Imp, dan is Searing Pain je filler.
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> zo dat hij landt als de tank bij de boss is, en stuur je Imp erop af.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> voor de Demonic Brand.
+3. Cast Bane of Doom als het doelwit langer dan 60 seconden leeft, anders <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
+4. Cast de curse die je raid jou geeft, zoals <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+5. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit.
+6. Vul op met Searing Pain. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> net voor een DoT afloopt, of als je Imp bijna geen mana meer heeft.
+7. Is Decimation actief, cast dan Soul Fire.
+
+**Shadow-build:** offer je Imp op en houd daarna de Succubus erbij.
+
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> op het moment van de pull en stuur je Succubus erop af.
+2. Cast je Bane en dan je curse, zoals in de Fire-build.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5676"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Searing Pain</a> voor de Demonic Brand, en opnieuw zodra die weg is.
+4. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit. Sla Immolate en Soul Fire over, een Shadow Bolt levert meer op.
+5. Vul op met Shadow Bolt, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> net voor een DoT afloopt.
+
+De Shadow-build ligt voor in gevechten van ongeveer een minuut, de Fire-build in langere gevechten en tegen meerdere vijanden.
 
 ## Demonic Brand en threat
 
@@ -155,6 +164,8 @@ Searing Pain heeft geen vliegtijd, en rank 2 komt op level 26. Cast hem niet voo
 - **Imp** (<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=688"><img class="wf-wh__icon" src="/wh/spell_shadow_summonimp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Summon Imp</a>): weinig schade, maar <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6307"><img class="wf-wh__icon" src="/wh/spell_shadow_bloodboil.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blood Pact</a> geeft de groep Stamina.
 
 Leg Attack en Follow op toetsen die je zonder nadenken indrukt, zodat je je demon erop afstuurt of terugroept voor hij een andere groep in loopt. Met het nieuwe Move-commando zet je je demon waar je wilt.
+
+Je demon deelt ook je bonussen tegen één soort wezens: attack power zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (Undead), en de spelldamage van <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> tegen Undead.
 
 ## Health en mana
 
@@ -179,7 +190,7 @@ Voor een raid op level 60, de beste enchant per slot en de consumables die telle
 
 | Slot | Beste |
 |---|---|
-| **Hoofd, benen** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Hoofd, benen** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Nek** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
 | **Mantel** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20015"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Superior Defense</a> |
 | **Borst** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |

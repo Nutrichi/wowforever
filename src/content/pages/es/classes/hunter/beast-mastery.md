@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Beast Mastery Hunter: build de nivel 60 y rotación"
 description: "El Beast Mastery Hunter en WoW Forever: la build 31/20/0 para el nivel 60, Summon Hawk y Bestial Wrath, la rotación a un objetivo y en área, las mascotas, el maná, los stats y las razas."
 short: "Beast Mastery Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: es
 manual: true
 faq:
@@ -143,6 +143,8 @@ Tu mascota es buena parte de tu daño, así que mantenla viva y en el objetivo. 
 **Salud de la mascota.** Desde el 10 de noviembre tu mascota tiene el 115% de su salud normal; un error le daba el 150%. El Hawk de Summon Hawk hace alrededor de un 80% más de daño cuerpo a cuerpo, [más en nuestra noticia](/es/news/hunter-pets-lose-health-and-warlock-pets-gain-it/).
 
 **Maná.** Bestial Discipline mantiene la mitad de tu regeneración de maná mientras lanzas. Quedarte seco no te impide terminar un combate, porque tu mascota sigue luchando, pero sí te cuesta daño. Desde el 10 de noviembre, Arcane Shot y Summon Hawk cuestan un 11 % fijo de tu maná base en todos los rangos, [más en nuestra noticia](/es/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
+
+**Bonus contra un tipo de criatura.** El poder de ataque contra no-muertos, bestias u otro tipo, como el de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, también cuenta para tu mascota y para el Hawk de Summon Hawk.
 
 ## Stats y equipo
 

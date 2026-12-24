@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Beast Mastery Hunter: build voor level 60 en rotatie"
 description: "De Beast Mastery Hunter in WoW Forever: de build 31/20/0 voor level 60, Summon Hawk en Bestial Wrath, de rotatie op één doelwit en op groepen, pets, mana, stats en races."
 short: "Beast Mastery Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -143,6 +143,8 @@ Je pet is een groot deel van je schade, dus hou hem in leven en op het doelwit. 
 **Health van je pet.** Sinds 10 november heeft je pet 115% van zijn normale health; een bug gaf hem 150%. De Hawk van Summon Hawk doet ongeveer 80% meer meleeschade, [meer in onze post](/nl/news/hunter-pets-lose-health-and-warlock-pets-gain-it/).
 
 **Mana.** Bestial Discipline laat de helft van je manaregeneratie doorlopen terwijl je cast. Droogvallen houdt je niet tegen om een gevecht af te maken, want je pet vecht door, maar het kost je wel schade. Sinds 10 november kosten Arcane Shot en Summon Hawk een vaste 11% van je basismana op elke rank, [meer in onze post](/nl/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
+
+**Bonussen tegen één soort wezens.** Attack power tegen Undead, Beasts of een andere soort, zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, telt ook voor je pet en voor de Hawk van Summon Hawk.
 
 ## Stats en gear
 

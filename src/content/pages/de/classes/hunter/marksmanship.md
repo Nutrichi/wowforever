@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Marksmanship Hunter: Build für Level 60 und Rotation"
 description: "Der Marksmanship Hunter in WoW Forever: der Build 7/39/5 für Level 60 mit Sniper Shot, die Rotation, Mana mit Rapid Recuperation, Werte und Völker."
 short: "Marksmanship Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: de
 manual: true
 faq:
@@ -143,6 +143,8 @@ Marksmanship verbraucht viel Mana: Sniper Shot und Aimed Shot sind teuer und bei
 ## Mit oder ohne Begleiter
 
 Lone Wolf gibt ohne Begleiter 15 % mehr Schaden, aber im Moment macht ein Begleiter mehr, deshalb behält der Raid-Build ihn und nimmt Focused Fire. In der offenen Welt hält ein Begleiter dir außerdem Monster fern. Lone Wolf bleibt im PvP-Build. Nutze **Stay** und **Move To**, um ihn aus Flächenschaden herauszuhalten.
+
+**Boni gegen eine Art von Kreatur.** Angriffskraft gegen Untote, Wildtiere oder eine andere Art, wie auf <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, zählt auch für deinen Begleiter und für den Hawk von Summon Hawk.
 
 ## Werte und Ausrüstung
 

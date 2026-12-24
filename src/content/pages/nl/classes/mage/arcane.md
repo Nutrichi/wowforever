@@ -3,7 +3,7 @@ title: "Arcane Mage in WoW Forever: de gids"
 metaTitle: "WoW Forever Arcane Mage: build, rotatie, mana en stats"
 description: "De Arcane Mage in WoW Forever: Arcane Blast, Missile Barrage en Arcane Wrath, builds voor level 60 voor raids, levelen en PvP, de rotatie, mana en burnfases, overleven, stats, gear, races en beroepen."
 short: "Arcane Mage"
-updated: 2026-12-07
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -128,6 +128,16 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 **Een groep vijanden**
 - Spam <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Neem de build voor dungeons als je dat vaak doet.
+
+### Basisschade op level 60
+
+De hoogste rank van de spells die Blizzard op 22 december sterker maakte, voor spelldamage en talenten.
+
+| Spell | Schade |
+|---|---|
+| **Arcane Wrath** | 537 |
+| **Arcane Blast** | 269 |
+| **Arcane Missiles** | 236 (per golf) |
 
 ## Stacks van Arcane Blast en procs
 

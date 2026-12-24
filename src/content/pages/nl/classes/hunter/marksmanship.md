@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Marksmanship Hunter: build voor level 60 en rotatie"
 description: "De Marksmanship Hunter in WoW Forever: de build 7/39/5 voor level 60 met Sniper Shot, de rotatie, mana met Rapid Recuperation, stats en races."
 short: "Marksmanship Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -143,6 +143,8 @@ Marksmanship verbruikt veel mana: Sniper Shot en Aimed Shot zijn duur en zitten 
 ## Met of zonder pet
 
 Lone Wolf geeft zonder pet 15% meer schade, maar voorlopig doet een pet meer, dus de raidbuild houdt hem en neemt Focused Fire. In de open wereld houdt een pet ook monsters van je weg. Lone Wolf blijft in de PvP-build. Gebruik **Stay** en **Move To** om hem uit schade rondom te houden.
+
+**Bonussen tegen één soort wezens.** Attack power tegen Undead, Beasts of een andere soort, zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, telt ook voor je pet en voor de Hawk van Summon Hawk.
 
 ## Stats en gear
 

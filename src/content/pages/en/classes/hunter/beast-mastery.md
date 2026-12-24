@@ -3,7 +3,7 @@ title: "Beast Mastery Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Beast Mastery Hunter: level 60 build and rotation"
 description: "The Beast Mastery Hunter in WoW Forever: the 31/20/0 build for level 60, Summon Hawk and Bestial Wrath, the single target and AoE rotation, pets, mana, stats and races."
 short: "Beast Mastery Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: en
 faq:
   - q: "Is Beast Mastery Hunter good in WoW Forever?"
@@ -142,6 +142,8 @@ Your pet is a large share of your damage, so keep it alive and on the target. Us
 **Pet health.** Since 10 November your pet has 115% of its normal health; a bug had given it 150%. The Hawk of Summon Hawk deals about 80% more melee damage, [more in our post](/news/hunter-pets-lose-health-and-warlock-pets-gain-it/).
 
 **Mana.** Bestial Discipline keeps half of your mana regeneration going while you cast. Running dry does not stop you from finishing a fight, because your pet keeps fighting, but it does cost you damage. Since 10 November, Arcane Shot and Summon Hawk cost a flat 11% of your base mana at every rank, [more in our post](/news/wrack-makes-affliction-dots-tick-twice-as-fast/).
+
+**Bonuses against one type of creature.** Attack power against Undead, Beasts or another type, such as on <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, also counts for your pet and for the Hawk of Summon Hawk.
 
 ## Stats and gear
 

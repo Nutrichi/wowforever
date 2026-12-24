@@ -3,7 +3,7 @@ title: "Survival Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Survival Hunter: build voor level 60 en melee weaving"
 description: "De Survival Hunter in WoW Forever: de melee- en weavingbuild voor level 60 met Lone Wolf en Strider Kick, de rotatie, mana met Resourcefulness, stats en races."
 short: "Survival Hunter"
-updated: 2026-12-18
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -167,6 +167,8 @@ Survival gebruikt veel mana, want de rotatie heeft veel abilities. Resourcefulne
 ## Met of zonder pet
 
 De weavingbuild neemt Lone Wolf en speelt zonder pet. In dungeons en raids is dat de meeste schade. In de open wereld is een pet die monsters van je weghoudt vaak meer waard: ruil Lone Wolf voor een punt in Efficiency of Improved Stings en hou je pet. Gebruik **Stay** en **Move To** om hem uit area-schade te houden. Meer over pets staat in de [gids voor de Beast Mastery Hunter](/nl/classes/hunter/beast-mastery/).
+
+**Bonussen tegen één soort wezens.** Attack power tegen Undead, Beasts of een andere soort, zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, telt ook voor je pet en voor de Hawk van Summon Hawk.
 
 ## Enchants en consumables
 

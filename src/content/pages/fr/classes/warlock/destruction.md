@@ -3,7 +3,7 @@ title: "Guide du Destruction Warlock dans WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock : builds, Conflagrate, Hellfire"
 description: "Le Destruction Warlock dans WoW Forever : le build niveau 60 avec Bane, Aftermath, Shadowburn et Conflagrate, la rotation, Hellfire en donjon, le mana, la menace, les stats et les races."
 short: "Destruction Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: fr
 manual: true
 faq:
@@ -34,7 +34,7 @@ Le Destruction Warlock dans WoW Forever met le feu à tout. Vous répandez Immol
 | | |
 |---|---|
 | Rôle | Burst à distance et dégâts de zone, au mieux en donjon |
-| Build au niveau 60 | 18/0/33 |
+| Build au niveau 60 | 14/4/33 |
 | Talents clés | Bane, Aftermath, Shadowburn, Conflagrate, Agonizing Flames, Suppression |
 | Force | Burst avec Conflagrate et Shadowburn, Hellfire contre les packs |
 | Faiblesse | Le mana, la menace, l’immobilité |
@@ -64,18 +64,18 @@ Le Destruction Warlock dans WoW Forever met le feu à tout. Vous répandez Immol
 
 Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
 
-#### Build de raid, 18/0/33
+#### Build de raid, 14/4/33
 
-18 points en Affliction, aucun en Demonology et 33 en Destruction. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warlock/?t=25500000132--0050355103101351).
+14 points en Affliction, 4 en Demonology et 33 en Destruction, avec la Succube à vos côtés. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warlock/?t=2530000013-0004-0050355103101351).
 
 | Talent | Points |
 |---|---|
 | **Improved Life Tap** | 2/2 |
 | **Suppression** | 5/5 |
-| **Improved Corruption** | 5/5 |
+| **Improved Corruption** | 3/5 |
 | **Amplify Curse** | 1/1 |
 | **Pandemic** | 3/3 |
-| **Malevolence** | 2/5 |
+| **Unholy Power** | 4/5 |
 | **Bane** | 5/5 |
 | **Cataclysm** | 3/3 |
 | **Aftermath** | 5/5 |
@@ -89,6 +89,8 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Incinerate** | 1/1 |
 
 Avec un Imp au lieu d’un Sayaad, le build Imp déplace quelques points vers Demonology (14/6/31). [L’ouvrir dans le calculateur de talents](/fr/talents/warlock/?t=2530000013-03020001-0050335103101351).
+
+Sans points en Demonology, vous obtenez Corruption instantané et 3 points en Malevolence (18/0/33), à peu près aussi fort. [L’ouvrir dans le calculateur de talents](/fr/talents/warlock/?t=25500000033--0050355103101351).
 
 Le build Demonic Sacrifice sacrifie votre démon pour son bonus et se bat sans familier (7/11/33). [L’ouvrir dans le calculateur de talents](/fr/talents/warlock/?t=205-0050203001-0050355103101351).
 
@@ -137,13 +139,15 @@ Shadow Bolt n’est pas très économe en mana. En solo, le temps de boire aprè
 
 ### Rotation de raid au niveau 60
 
-1. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> au moment du pull et envoyez votre Succube. Une macro avec /petattack sur Searing Pain la garde sur votre cible.
-2. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> si votre raid vous confie cette malédiction.
-3. Lancez Bane of Doom si la cible vit plus de 60 secondes, sinon <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
-4. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> dès que possible pour ses 20 % de dégâts de Feu en plus. Il prend un Soul Shard, que Shadow and Flame vous rend.
-5. Gardez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> sur la cible.
-6. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> dès que possible pour ses 20 % de dégâts d’Ombre en plus. Shadow and Flame garde Immolate sur la cible.
-7. Remplissez avec <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sous 50 % de mana.
+1. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> pour qu’il touche quand le tank arrive au boss, et envoyez votre Succube. Une macro avec /petattack sur Searing Pain la garde sur votre cible. Ayez au moins 2 Soul Shards.
+2. Lancez Bane of Doom si la cible vit plus de 60 secondes, sinon <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> avec Amplify Curse.
+3. Lancez la malédiction que votre raid vous confie, comme <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+4. Gardez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> sur la cible.
+5. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> dès que possible pour ses 20 % de dégâts d’Ombre en plus. Shadow and Flame garde Immolate sur la cible.
+6. Lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> dès que possible pour ses 20 % de dégâts de Feu en plus. Il prend un Soul Shard, que Shadow and Flame vous rend.
+7. Remplissez avec <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, et lancez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> juste avant la fin d’un DoT ou en vous déplaçant.
+
+Après le pull, Soul Fire fait moins de dégâts que les Incinerates lancés dans le même temps.
 
 Avec plusieurs ennemis, gardez Bane of Havoc sur l’un de ceux qui ont beaucoup de vie.
 
@@ -170,6 +174,8 @@ Destruction génère beaucoup de menace immédiate. Ne posez Immolate que sur le
 
 La nouvelle commande Move vous laisse placer votre démon où vous voulez. Placez Attack et Follow sur des touches que vous pressez sans réfléchir.
 
+Votre démon partage aussi vos bonus contre un type de créature : la puissance d’attaque comme sur <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (morts-vivants), et les dégâts des sorts de <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> contre les morts-vivants.
+
 ## Vie et mana
 
 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> évolue désormais avec l’Esprit. Le rang 3 convertit 140 points de vie plus votre Esprit en mana, plus 10 % par point dans Improved Life Tap. Un Hellfire complet coûte plus de 3 Life Taps, et Cataclysm réduit de 10 % le coût de vos sorts de Destruction. Trois règles vous gardent en action :
@@ -194,7 +200,7 @@ Pour un raid au niveau 60, le meilleur enchantement par emplacement et les conso
 
 | Emplacement | Meilleur choix |
 |---|---|
-| **Tête, jambes** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Tête, jambes** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Cou** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
 | **Cape** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20015"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Superior Defense</a> |
 | **Torse** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
@@ -223,7 +229,7 @@ Pour un raid au niveau 60, le meilleur enchantement par emplacement et les conso
 
 ### Stats et équipement
 
-Au niveau 60, l’ordre est : **puissance des sorts et dégâts de Feu**, puis **critique**, **toucher** (jusqu’à 12 % sur l’équipement avec 5/5 en Suppression), **hâte**, **pénétration des sorts**, **Intelligence** et **Esprit**. Les dégâts de Feu valent environ deux tiers de la puissance des sorts pour vous, les dégâts d’Ombre environ un tiers. Le critique et le toucher sont presque à égalité, à environ 9 de puissance des sorts par 1 % ; au-delà du plafond de toucher, remplacez le toucher par de la puissance des sorts ou du critique. L’Intelligence et l’Esprit n’aident que votre mana ; l’Esprit renforce aussi Life Tap désormais.
+Au niveau 60, l’ordre est : **puissance des sorts et dégâts de Feu**, puis **toucher** (jusqu’à 12 % sur l’équipement avec 5/5 en Suppression), **critique**, **hâte**, **pénétration des sorts**, **Intelligence** et **Esprit**. Les dégâts de Feu valent environ deux tiers de la puissance des sorts pour vous, les dégâts d’Ombre environ un tiers. Au-delà du plafond, le toucher ne sert plus à rien : remplacez-le par de la puissance des sorts ou du critique. L’Intelligence et l’Esprit n’aident que votre mana ; l’Esprit renforce aussi Life Tap désormais.
 
 - **Tailoring** a de nouvelles pièces de Flamme liées à l’âme qui renforcent Immolate, Conflagrate et Hellfire, et des pièces d’Ombre comme <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Seul le tailleur qui les fabrique peut les porter.
 - **Armes.** Votre arme est un bâton de stats, sa puissance des sorts compte plus que ses dégâts. La quête Warlock de l’Orb of Soran’ruk vous laisse choisir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

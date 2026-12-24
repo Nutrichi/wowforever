@@ -3,7 +3,7 @@ title: "Fire Mage guide for WoW Forever"
 metaTitle: "WoW Forever Fire Mage: Heating Up build, rotation and stats"
 description: "The Fire Mage in WoW Forever: Heating Up and the new Fire Power, level 60 builds for raids, leveling and PvP, the Pyroblast rotation, mana, stats and races."
 short: "Fire Mage"
-updated: 2026-12-07
+updated: 2026-12-24
 lang: en
 faq:
   - q: "Is Fire Mage good in WoW Forever?"
@@ -128,6 +128,17 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 3. Spam Arcane Explosion.
 
 At higher levels the rotation looks like this: Improved Scorch at 5 stacks, Fire Blast, Fireball, Pyroblast, Fireball, Fire Blast, Pyroblast, and so on.
+
+### Base damage at level 60
+
+The highest rank of the spells that Blizzard buffed on 22 December, before spell damage and talents.
+
+| Spell | Damage |
+|---|---|
+| **Pyroblast** | 647 (first hit) |
+| **Fireball** | 546 (first hit) |
+| **Fire Blast** | 477 |
+| **Scorch** | 199 |
 
 ## Heating Up and Fire Power
 

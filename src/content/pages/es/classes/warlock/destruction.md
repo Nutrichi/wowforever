@@ -3,7 +3,7 @@ title: "Guía del Destruction Warlock en WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "El Destruction Warlock en WoW Forever: la build de nivel 60 con Bane, Aftermath, Shadowburn y Conflagrate, la rotación, Hellfire en mazmorras, el maná, la amenaza, los stats y las razas."
 short: "Destruction Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: es
 manual: true
 faq:
@@ -34,7 +34,7 @@ El Destruction Warlock en WoW Forever le prende fuego a todo. Repartes Immolate,
 | | |
 |---|---|
 | Rol | Ráfaga a distancia y daño en área, lo mejor en mazmorras |
-| Build a nivel 60 | 18/0/33 |
+| Build a nivel 60 | 14/4/33 |
 | Talentos clave | Bane, Aftermath, Shadowburn, Conflagrate, Agonizing Flames, Suppression |
 | Fuerte en | Ráfaga con Conflagrate y Shadowburn, Hellfire contra grupos |
 | Débil en | Maná, amenaza, quedarte quieto |
@@ -64,18 +64,18 @@ El Destruction Warlock en WoW Forever le prende fuego a todo. Repartes Immolate,
 
 Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas y mazmorras, una para subir de nivel y una para PvP. Cada build se abre en nuestra calculadora de talentos.
 
-#### Build de banda, 18/0/33
+#### Build de banda, 14/4/33
 
-18 puntos en Affliction, ninguno en Demonology y 33 en Destruction. [Abre la build de banda en la calculadora de talentos](/es/talents/warlock/?t=25500000132--0050355103101351).
+14 puntos en Affliction, 4 en Demonology y 33 en Destruction, con la Succubus a tu lado. [Abre la build de banda en la calculadora de talentos](/es/talents/warlock/?t=2530000013-0004-0050355103101351).
 
 | Talento | Puntos |
 |---|---|
 | **Improved Life Tap** | 2/2 |
 | **Suppression** | 5/5 |
-| **Improved Corruption** | 5/5 |
+| **Improved Corruption** | 3/5 |
 | **Amplify Curse** | 1/1 |
 | **Pandemic** | 3/3 |
-| **Malevolence** | 2/5 |
+| **Unholy Power** | 4/5 |
 | **Bane** | 5/5 |
 | **Cataclysm** | 3/3 |
 | **Aftermath** | 5/5 |
@@ -89,6 +89,8 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Incinerate** | 1/1 |
 
 Con un Imp en lugar de un Sayaad, la build de Imp mueve unos puntos a Demonology (14/6/31). [Ábrela en la calculadora de talentos](/es/talents/warlock/?t=2530000013-03020001-0050335103101351).
+
+Sin puntos en Demonology tienes Corruption instantáneo y 3 puntos en Malevolence (18/0/33), más o menos igual de fuerte. [Ábrela en la calculadora de talentos](/es/talents/warlock/?t=25500000033--0050355103101351).
 
 La build de Demonic Sacrifice sacrifica a tu demonio por su beneficio y lucha sin mascota (7/11/33). [Ábrela en la calculadora de talentos](/es/talents/warlock/?t=205-0050203001-0050355103101351).
 
@@ -137,13 +139,15 @@ Shadow Bolt no es muy eficiente con el maná. En solitario, el tiempo de beber t
 
 ### Rotación de banda a nivel 60
 
-1. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> justo al empezar el combate y manda a tu Succubus. Una macro con /petattack en Searing Pain la mantiene en tu objetivo.
-2. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> si tu banda te asigna esa maldición.
-3. Lanza Bane of Doom si el objetivo vive más de 60 segundos; si no, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
-4. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> en cuanto esté disponible por su 20 % más de daño de Fuego. Gasta un Soul Shard, y Shadow and Flame te lo devuelve.
-5. Mantén <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> y <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> en el objetivo.
-6. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> en cuanto esté disponible por su 20 % más de daño de Sombras. Shadow and Flame deja Immolate en el objetivo.
-7. Rellena con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, y lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> por debajo del 50 % de maná.
+1. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> para que impacte cuando el tanque llegue al jefe, y manda a tu Succubus. Una macro con /petattack en Searing Pain la mantiene en tu objetivo. Lleva al menos 2 Soul Shards.
+2. Lanza Bane of Doom si el objetivo vive más de 60 segundos; si no, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> con Amplify Curse.
+3. Lanza la maldición que te asigne tu banda, como <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+4. Mantén <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> y <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> en el objetivo.
+5. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> en cuanto esté disponible por su 20 % más de daño de Sombras. Shadow and Flame deja Immolate en el objetivo.
+6. Lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> en cuanto esté disponible por su 20 % más de daño de Fuego. Gasta un Soul Shard, y Shadow and Flame te lo devuelve.
+7. Rellena con <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, y lanza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> justo antes de que acabe un DoT o mientras te mueves.
+
+Tras el inicio, Soul Fire hace menos daño que los Incinerates que lanzas en ese tiempo.
 
 Con varios enemigos, mantén Bane of Havoc en uno con mucha salud.
 
@@ -170,6 +174,8 @@ Destruction genera mucha amenaza inmediata. Pon Immolate solo en enemigos que el
 
 El nuevo comando Move te deja colocar a tu demonio donde quieras. Pon Attack y Follow en teclas que pulses sin pensar.
 
+Tu demonio también comparte tus bonus contra un tipo de criatura: el poder de ataque como el de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (no-muertos) y el daño con hechizos de <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> contra no-muertos.
+
 ## Vida y maná
 
 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> ahora escala con el Espíritu. El rango 3 convierte 140 de salud más tu Espíritu en maná, más un 10 % por punto en Improved Life Tap. Un Hellfire completo cuesta más de 3 Life Taps, y Cataclysm reduce un 10 % el coste de tus hechizos de Destruction. Tres reglas te mantienen lanzando:
@@ -194,7 +200,7 @@ Para una banda a nivel 60, el mejor encantamiento por hueco y los consumibles qu
 
 | Hueco | Mejor opción |
 |---|---|
-| **Cabeza, piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Cabeza, piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Cuello** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
 | **Capa** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20015"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Superior Defense</a> |
 | **Pecho** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
@@ -223,7 +229,7 @@ Para una banda a nivel 60, el mejor encantamiento por hueco y los consumibles qu
 
 ### Stats y equipo
 
-A nivel 60, el orden es: **poder con hechizos y daño de Fuego**, luego **crítico**, **índice de golpe** (hasta un 12 % del equipo con 5/5 en Suppression), **celeridad**, **penetración de hechizos**, **Intelecto** y **Espíritu**. Para ti, el daño de Fuego vale unas dos terceras partes del poder con hechizos, y el de Sombras alrededor de un tercio. El crítico y el golpe están casi empatados, a unos 9 de poder con hechizos por cada 1 %; pasado el tope de golpe, cambia el golpe por poder con hechizos o crítico. El Intelecto y el Espíritu solo ayudan a tu maná; el Espíritu ahora también hace más fuerte Life Tap.
+A nivel 60, el orden es: **poder con hechizos y daño de Fuego**, luego **índice de golpe** (hasta un 12 % del equipo con 5/5 en Suppression), **crítico**, **celeridad**, **penetración de hechizos**, **Intelecto** y **Espíritu**. Para ti, el daño de Fuego vale unas dos terceras partes del poder con hechizos, y el de Sombras alrededor de un tercio. Pasado el tope, el golpe ya no aporta nada: cámbialo por poder con hechizos o crítico. El Intelecto y el Espíritu solo ayudan a tu maná; el Espíritu ahora también hace más fuerte Life Tap.
 
 - **Tailoring** tiene nuevas piezas de Llama ligadas que refuerzan Immolate, Conflagrate y Hellfire, y piezas de Sombras como <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Solo el sastre que las fabrica puede llevarlas.
 - **Armas.** Tu arma es un palo de stats, su poder con hechizos cuenta más que su daño. La misión de Warlock del Orb of Soran'ruk te deja elegir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> y <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

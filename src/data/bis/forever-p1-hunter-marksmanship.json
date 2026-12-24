@@ -5,7 +5,7 @@
  "spec": "marksmanship",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -52,11 +52,11 @@
     },
     {
      "name": "Darkspear Epaulets",
-     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted), 17g"
+     "source": "Creeg Bothunk (The Barrens), Darkspear Raiders (Exalted)"
     },
     {
      "name": "Theramore Epaulets",
-     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted), 19g"
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
     }
    ]
   },
@@ -146,7 +146,7 @@
     },
     {
      "name": "Outrider's Chain Leggings",
-     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted), 25g"
+     "source": "Kelm Hargunth (The Barrens), Warsong Outriders (Exalted)"
     }
    ]
   },
@@ -261,7 +261,7 @@
     },
     {
      "name": "Premier High Warlord's Recurve",
-     "source": "Sergeant Thunderhorn"
+     "source": "PvP vendor"
     }
    ]
   }

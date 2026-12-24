@@ -3,7 +3,7 @@ title: "Destruction Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "De Destruction Warlock in WoW Forever: de build voor level 60 met Bane, Aftermath, Shadowburn en Conflagrate, de rotatie, Hellfire in dungeons, mana, threat, stats en races."
 short: "Destruction Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -34,7 +34,7 @@ De Destruction Warlock in WoW Forever steekt alles in brand en blaast het op. Je
 | | |
 |---|---|
 | Rol | Ranged burst en areaschade, het sterkst in dungeons |
-| Build op level 60 | 18/0/33 |
+| Build op level 60 | 14/4/33 |
 | Belangrijkste talenten | Bane, Aftermath, Shadowburn, Conflagrate, Agonizing Flames, Suppression |
 | Sterk in | Burst met Conflagrate en Shadowburn, Hellfire tegen packs |
 | Zwak in | Mana, threat, stilstaan |
@@ -64,18 +64,18 @@ De Destruction Warlock in WoW Forever steekt alles in brand en blaast het op. Je
 
 Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
-#### Raidbuild, 18/0/33
+#### Raidbuild, 14/4/33
 
-18 punten in Affliction, geen in Demonology en 33 in Destruction. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=25500000132--0050355103101351).
+14 punten in Affliction, 4 in Demonology en 33 in Destruction, met de Succubus erbij. [Open de raidbuild in de talentcalculator](/nl/talents/warlock/?t=2530000013-0004-0050355103101351).
 
 | Talent | Punten |
 |---|---|
 | **Improved Life Tap** | 2/2 |
 | **Suppression** | 5/5 |
-| **Improved Corruption** | 5/5 |
+| **Improved Corruption** | 3/5 |
 | **Amplify Curse** | 1/1 |
 | **Pandemic** | 3/3 |
-| **Malevolence** | 2/5 |
+| **Unholy Power** | 4/5 |
 | **Bane** | 5/5 |
 | **Cataclysm** | 3/3 |
 | **Aftermath** | 5/5 |
@@ -89,6 +89,8 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Incinerate** | 1/1 |
 
 Met een Imp in plaats van een Sayaad verschuift de Imp-build een paar punten naar Demonology (14/6/31). [Open hem in de talentcalculator](/nl/talents/warlock/?t=2530000013-03020001-0050335103101351).
+
+Zonder punten in Demonology krijg je instant Corruption en 3 punten in Malevolence (18/0/33), ongeveer even sterk. [Open hem in de talentcalculator](/nl/talents/warlock/?t=25500000033--0050355103101351).
 
 De Demonic Sacrifice-build offert je demon voor zijn buff en vecht zonder pet (7/11/33). [Open hem in de talentcalculator](/nl/talents/warlock/?t=205-0050203001-0050355103101351).
 
@@ -137,13 +139,15 @@ Shadow Bolt is niet erg zuinig met mana. Solo kan de drinktijd na een pull Drain
 
 ### Raidrotatie op level 60
 
-1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> op het moment van de pull en stuur je Succubus erop af. Een macro met /petattack op Searing Pain houdt haar op je doelwit.
-2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a> als je raid jou die curse geeft.
-3. Cast Bane of Doom als het doelwit langer dan 60 seconden leeft, anders <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a>.
-4. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> op cooldown voor 20% extra Fire-schade. Dat kost een Soul Shard, en Shadow and Flame geeft hem terug.
-5. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit.
-6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> op cooldown voor 20% extra Shadow-schade. Shadow and Flame houdt Immolate op het doelwit.
-7. Vul op met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> onder 50% mana.
+1. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=6353"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soul Fire</a> zo dat hij landt als de tank bij de boss is, en stuur je Succubus erop af. Een macro met /petattack op Searing Pain houdt haar op je doelwit. Neem minstens 2 Soul Shards mee.
+2. Cast Bane of Doom als het doelwit langer dan 60 seconden leeft, anders <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> met Amplify Curse.
+3. Cast de curse die je raid jou geeft, zoals <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440892"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+4. Houd <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=348"><img class="wf-wh__icon" src="/wh/spell_fire_immolation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Immolate</a> en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a> op het doelwit.
+5. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17962"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Conflagrate</a> op cooldown voor 20% extra Shadow-schade. Shadow and Flame houdt Immolate op het doelwit.
+6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17877"><img class="wf-wh__icon" src="/wh/spell_shadow_scourgebuild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowburn</a> op cooldown voor 20% extra Fire-schade. Dat kost een Soul Shard, en Shadow and Flame geeft hem terug.
+7. Vul op met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=412758"><img class="wf-wh__icon" src="/wh/spell_fire_burnout.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Incinerate</a>, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> net voor een DoT afloopt of terwijl je beweegt.
+
+Na de pull doet Soul Fire minder dan de Incinerates die je in die tijd cast.
 
 Bij meerdere vijanden houd je Bane of Havoc op een vijand met veel health.
 
@@ -170,6 +174,8 @@ Destruction maakt veel directe threat. Zet Immolate alleen op vijanden die de ta
 
 Met het nieuwe Move-commando zet je je demon waar je wilt. Leg Attack en Follow op toetsen die je zonder nadenken indrukt.
 
+Je demon deelt ook je bonussen tegen één soort wezens: attack power zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (Undead), en de spelldamage van <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> tegen Undead.
+
 ## Health en mana
 
 <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> schaalt nu mee met Spirit. Rank 3 zet 140 health plus je Spirit om in mana, plus 10% per punt in Improved Life Tap. Een volle Hellfire kost meer dan 3 Life Taps, en Cataclysm haalt 10% van de kost van je Destruction-spells. Drie regels houden je aan het casten:
@@ -194,7 +200,7 @@ Voor een raid op level 60, de beste enchant per slot en de consumables die telle
 
 | Slot | Beste |
 |---|---|
-| **Hoofd, benen** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Hoofd, benen** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Nek** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
 | **Mantel** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20015"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Cloak - Superior Defense</a> |
 | **Borst** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
@@ -223,7 +229,7 @@ Voor een raid op level 60, de beste enchant per slot en de consumables die telle
 
 ### Stats en gear
 
-Op level 60 is de volgorde: **Spell Power en Fire-schade**, dan **Crit**, **Hit** (tot 12% uit gear met 5/5 Suppression), **Haste**, **spell penetration**, **Intellect** en **Spirit**. Fire-schade is voor jou ongeveer twee derde van Spell Power waard, Shadow-schade ongeveer een derde. Crit en Hit liggen bijna gelijk, op ongeveer 9 Spell Power per 1%; voorbij de hitcap ruil je Hit in voor Spell Power of Crit. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
+Op level 60 is de volgorde: **Spell Power en Fire-schade**, dan **Hit** (tot 12% uit gear met 5/5 Suppression), **Crit**, **Haste**, **spell penetration**, **Intellect** en **Spirit**. Fire-schade is voor jou ongeveer twee derde van Spell Power waard, Shadow-schade ongeveer een derde. Voorbij de hitcap doet Hit niets meer: ruil het in voor Spell Power of Crit. Intellect en Spirit helpen alleen je mana; Spirit maakt nu ook Life Tap sterker.
 
 - **Tailoring** heeft nieuwe soulbound Flame-stukken die Immolate, Conflagrate en Hellfire versterken, en Shadow-stukken zoals <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Alleen de tailor zelf kan ze dragen.
 - **Wapens.** Je wapen is een stat stick, de Spell Power telt meer dan de schade. De Warlock-quest voor de Orb of Soran'ruk laat je kiezen tussen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.

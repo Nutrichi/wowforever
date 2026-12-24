@@ -3,7 +3,7 @@ title: "Affliction Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Affliction Warlock: build, rotation and Life Tap"
 description: "The Affliction Warlock in WoW Forever: what changes, the drain tank build for level 60, the rotation, Life Tap and Drain Life, demons, stats, races and professions."
 short: "Affliction Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: en
 faq:
   - q: "What is a drain tank?"
@@ -35,7 +35,7 @@ The Affliction Warlock in WoW Forever puts damage over time on the enemy and dra
 | | |
 |---|---|
 | Role | Damage, the most self-sufficient Warlock spec solo |
-| Build at level 60 | 33/0/18 |
+| Build at level 60 | 35/11/5 |
 | Key talents | Improved Corruption, Suppression, Improved Drains, Soul Siphon |
 | Strength | Self-sustain, damage on the move, group utility |
 | Weakness | Slow start, stationary filler, health as a resource |
@@ -89,6 +89,8 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 
 The SM Ruin build drops Demonology for Ruin in Destruction, for bigger critical Shadow Bolts (30/0/21). [Open it in the talent calculator](/talents/warlock/?t=2550001013520105--0550305003).
 
+The Progression build is the raid build without Nightfall and Improved Shadow Bolt (40/11/0). It deals a little less damage, but Fel Concentration protects Wrack against pushback and Curse of Exhaustion gives you a slow. Take it while your raid is learning a boss. [Open it in the talent calculator](/talents/warlock/?t=25520123135011351-0050203001).
+
 For dungeons, a variant moves a few points: [open the dungeon build](/talents/warlock/?t=2550001013520105--0550205103).
 
 ### Leveling build, 41/10/0
@@ -120,11 +122,14 @@ The Wrack PvP build goes deeper into Affliction for Wrack (31/7/13). [Open it in
 ### Raid rotation at level 60
 
 1. Before the pull, use <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> on your Imp for 15% more Shadow damage.
-2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> as the pull starts, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
-3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> with Amplify Curse, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Let each run out before you cast it again.
-4. Channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> as your filler.
-5. When Nightfall gives you Shadow Trance, use it on Shadow Bolt: with Improved Shadow Bolt the target takes 20% more Shadow damage for 12 seconds.
-6. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> below 40% mana.
+2. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> so it lands right after the first hits of the tank.
+3. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> with Amplify Curse, then the curse your raid gives you, usually <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+4. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, then <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Let each run out before you cast it again.
+5. Channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> as your filler. It ticks every second, so stopping early for a DoT costs little.
+6. When Nightfall gives you Shadow Trance, use it on Shadow Bolt: with Improved Shadow Bolt the target takes 20% more Shadow damage for 12 seconds.
+7. Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> right after a full Wrack, once you are below 40% mana.
+
+Take Bane of Agony on every fight, not Bane of Doom: Wrack does not speed up Doom, and Doom does not count for Soul Siphon.
 
 ## Health and mana
 
@@ -144,9 +149,11 @@ Do not refresh DoTs early, because you lose the ticks they had left. Bane of Ago
 
 The new Move command lets you place your demon anywhere. Bind Attack and Follow to keys you can press without thinking.
 
+Your demon also shares your bonuses against one type of creature: attack power such as on <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (Undead), and the spell damage of <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> against Undead.
+
 ## Stats and gear
 
-At level 60 the order is: **Spell Power and Shadow damage**, then **critical strike chance**, **hit** (up to 12% from gear with 5/5 Suppression), **haste**, **spell penetration**, **Intellect** and **Spirit**. Your DoT ticks can crit in Forever and Pandemic makes those crits hit harder, so 1% crit is worth about 10 to 11 Spell Power, 1% hit about 6 and 1% haste about 5. Hit is worth nothing past the cap of 17% against raid bosses. Haste shortens your casts, but not your DoT ticks or Wrack. Intellect and Spirit only help your mana; Spirit now also makes Life Tap stronger.
+At level 60 the order is: **Spell Power and Shadow damage**, then **critical strike chance**, **hit** (up to 12% from gear with 5/5 Suppression), **haste**, **Intellect**, **spell penetration** and **Spirit**. Your DoT ticks can crit in Forever and Pandemic makes those crits hit harder, so 1% crit is worth about 10 to 11 Spell Power, 1% hit about 6 and 1% haste about 5. Hit is worth nothing past the cap of 17% against raid bosses. Haste shortens your casts, but not your DoT ticks or Wrack. Intellect and Spirit only help your mana; Spirit now also makes Life Tap stronger.
 
 - **Tailoring** has new soulbound Shadow pieces such as <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, which only the tailor can wear.
 - **Weapons.** The Warlock quest for the Orb of Soran'ruk lets you choose between <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> from Razorfen Kraul is excellent if it drops.

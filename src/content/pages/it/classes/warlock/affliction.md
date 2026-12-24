@@ -3,7 +3,7 @@ title: "Guida all'Affliction Warlock in WoW Forever"
 metaTitle: "WoW Forever: Affliction Warlock, build, rotazione e Life Tap"
 description: "L'Affliction Warlock in WoW Forever: cosa cambia, la build drain tank per il livello 60, la rotazione, Life Tap e Drain Life, i demoni, le statistiche, le razze e le professioni."
 short: "Affliction Warlock"
-updated: 2026-12-22
+updated: 2026-12-24
 lang: it
 manual: true
 faq:
@@ -36,7 +36,7 @@ L'Affliction Warlock di WoW Forever infligge danni nel tempo e drena la vita del
 | | |
 |---|---|
 | Ruolo | Danni, la spec di Warlock più autosufficiente in solo |
-| Build al livello 60 | 33/0/18 |
+| Build al livello 60 | 35/11/5 |
 | Talenti chiave | Improved Corruption, Suppression, Improved Drains, Soul Siphon |
 | Punti di forza | Autosufficienza, danni in movimento, utilità per il gruppo |
 | Punti deboli | Partenza lenta, riempitivo da fermo, la vita come risorsa |
@@ -90,6 +90,8 @@ Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon,
 
 La build SM Ruin lascia Demonology per Ruin in Destruction, per Shadow Bolt critici più grandi (30/0/21). [Aprila nel calcolatore di talenti](/it/talents/warlock/?t=2550001013520105--0550305003).
 
+La build Progression è la build da raid senza Nightfall e Improved Shadow Bolt (40/11/0). Fa un po’ meno danni, ma Fel Concentration protegge Wrack dai ritardi causati dai colpi e Curse of Exhaustion ti dà un rallentamento. Usala mentre il tuo raid impara un boss. [Aprila nel calcolatore di talenti](/it/talents/warlock/?t=25520123135011351-0050203001).
+
 Per i dungeon una variante sposta alcuni punti: [apri la build da dungeon](/it/talents/warlock/?t=2550001013520105--0550205103).
 
 ### Build per livellare, 41/10/0
@@ -121,11 +123,14 @@ La build PvP Wrack va più a fondo in Affliction per Wrack (31/7/13). [Aprila ne
 ### Rotazione da incursione al livello 60
 
 1. Prima del pull usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18788"><img class="wf-wh__icon" src="/wh/spell_shadow_psychicscream.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Sacrifice</a> sul tuo Imp per il 15% di danni da Ombra in più.
-2. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> proprio all’inizio del pull, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
-3. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> con Amplify Curse, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Lascia finire ciascuno prima di rilanciarlo.
-4. Canalizza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> come riempitivo.
-5. Quando Nightfall ti dà Shadow Trance, usalo su Shadow Bolt: con Improved Shadow Bolt il bersaglio subisce il 20% di danni da Ombra in più per 12 secondi.
-6. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> sotto il 40% di mana.
+2. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=686"><img class="wf-wh__icon" src="/wh/spell_shadow_shadowbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Bolt</a> in modo che colpisca subito dopo i primi colpi del tank.
+3. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=980"><img class="wf-wh__icon" src="/wh/spell_shadow_curseofsargeras.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bane of Agony</a> con Amplify Curse, poi la maledizione che ti assegna il raid, di solito <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1311680"><img class="wf-wh__icon" src="/wh/warlock_curse_shadow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Curse of the Elements</a>.
+4. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=172"><img class="wf-wh__icon" src="/wh/spell_shadow_abominationexplosion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corruption</a>, poi <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18265"><img class="wf-wh__icon" src="/wh/spell_shadow_requiem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Siphon Life</a>. Lascia finire ciascuno prima di rilanciarlo.
+5. Canalizza <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> come riempitivo. Colpisce ogni secondo, quindi fermarlo prima per un DoT costa poco.
+6. Quando Nightfall ti dà Shadow Trance, usalo su Shadow Bolt: con Improved Shadow Bolt il bersaglio subisce il 20% di danni da Ombra in più per 12 secondi.
+7. Lancia <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> subito dopo un Wrack completo, quando sei sotto il 40% di mana.
+
+Usa Bane of Agony in ogni scontro, non Bane of Doom: Wrack non accelera Doom, e Doom non conta per Soul Siphon.
 
 ## Vita e mana
 
@@ -145,9 +150,11 @@ Non rinnovare i DoT troppo presto, perché perdi i tick che restavano. Bane of A
 
 Il nuovo comando Move mette il demone dove vuoi. Assegna Attack e Follow a tasti che premi senza pensarci.
 
+Il demone condivide anche i tuoi bonus contro un tipo di creatura: la potenza d’attacco come su <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a> (non morti) e i danni magici di <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=23123"><img class="wf-wh__icon" src="/wh/inv_potion_26.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blessed Wizard Oil</a> contro i non morti.
+
 ## Statistiche ed equipaggiamento
 
-Al livello 60 l’ordine è: **potere magico e danni da Ombra**, poi **critico**, **colpire** (fino al 12% dall’equipaggiamento con 5/5 in Suppression), **celerità**, **penetrazione magica**, **Intelletto** e **Spirito**. I tick dei tuoi DoT possono essere critici in Forever e Pandemic rende quei critici più forti, quindi l’1% di critico vale circa 10-11 di potere magico, l’1% di colpire circa 6 e l’1% di celerità circa 5. Oltre il limite del 17% contro i boss dei raid il colpire non vale più niente. La celerità accorcia i tuoi lanci, ma non i tick dei DoT né Wrack. Intelletto e Spirito aiutano solo il mana; lo Spirito ora rende anche più forte Life Tap.
+Al livello 60 l’ordine è: **potere magico e danni da Ombra**, poi **critico**, **colpire** (fino al 12% dall’equipaggiamento con 5/5 in Suppression), **celerità**, **Intelletto**, **penetrazione magica** e **Spirito**. I tick dei tuoi DoT possono essere critici in Forever e Pandemic rende quei critici più forti, quindi l’1% di critico vale circa 10-11 di potere magico, l’1% di colpire circa 6 e l’1% di celerità circa 5. Oltre il limite del 17% contro i boss dei raid il colpire non vale più niente. La celerità accorcia i tuoi lanci, ma non i tick dei DoT né Wrack. Intelletto e Spirito aiutano solo il mana; lo Spirito ora rende anche più forte Life Tap.
 
 - **Tailoring** ha nuovi pezzi d'Ombra vincolati come <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a> e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253919"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gloves</a>, che può indossare solo il sarto.
 - **Armi.** La missione da Warlock dell'Orb of Soran'ruk ti fa scegliere tra <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> da Razorfen Kraul è eccellente se cade.

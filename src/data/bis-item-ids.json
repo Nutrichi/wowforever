@@ -33216,7 +33216,7 @@
     },
     "Deathmist Wraps": {
       "kind": "item",
-      "id": 22077,
+      "id": 226911,
       "icon": "inv_gauntlets_32",
       "quality": 4
     },
@@ -37905,6 +37905,36 @@
       "id": 287023,
       "icon": "inv_bracer_16",
       "quality": 3
+    },
+    "Drape of the Black Thorn": {
+      "kind": "item",
+      "id": 278215,
+      "icon": "inv_misc_cape_01",
+      "quality": 4
+    },
+    "Wildstalker's Legguards": {
+      "kind": "item",
+      "id": 280895,
+      "icon": "inv_pant_mail_raidhunterhyjalc60_d_01",
+      "quality": 4
+    },
+    "Premier High Warlord's Right Claw": {
+      "kind": "item",
+      "id": 272597,
+      "icon": "inv_misc_monsterclaw_03",
+      "quality": 4
+    },
+    "Premier High Warlord's Cleaver": {
+      "kind": "item",
+      "id": 272592,
+      "icon": "inv_axe_02",
+      "quality": 4
+    },
+    "Premier High Warlord's Street Sweeper": {
+      "kind": "item",
+      "id": 272599,
+      "icon": "inv_weapon_rifle_06",
+      "quality": 4
     }
   }
 }
