@@ -39,3 +39,5 @@ Huit boss de Hyjal Summit en une soirée, vus par un Restoration Druid :
     </span>
   </button>
 </figure>
+
+Notre [suivi de Taldramir](/fr/taldramir/) reprend chaque étape à cocher et montre le prix des matériaux à votre hôtel des ventes.

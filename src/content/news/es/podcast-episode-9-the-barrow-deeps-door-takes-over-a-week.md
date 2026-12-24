@@ -49,5 +49,5 @@ Primero los desarrolladores dijeron que ningún jefe del primer nivel pide una c
 
 ## También en este episodio
 
-- [Taldramir es un bastón legendario para sanadores](/es/news/taldramir-is-a-legendary-staff-for-healers/), y toda la hermandad ayuda a forjarlo.
+- [Taldramir es un bastón legendario para sanadores](/es/news/taldramir-is-a-legendary-staff-for-healers/), y toda la hermandad ayuda a forjarlo. Nuestra [lista de Taldramir](/es/taldramir/) tiene cada paso para marcar y muestra lo que cuestan los materiales en tu casa de subastas.
 - Al final, un breve tráiler muestra [una banda pirata para 10 jugadores](/es/news/a-pirate-raid-for-10-players-appears-in-the-podcast/) que llegará más adelante.

@@ -26,3 +26,5 @@ Taldramir halen is veel werk, en niet alleen voor de speler die hem uiteindelijk
 Stats, classes en de eerste stap van de quest zijn nog onbekend. Blizzard heeft de meeste endgame-items verborgen in de speldata, dus spelers ontdekken de raidbuit en het legendarische wapen vanaf 9 december gaandeweg.
 
 Tot dan helpt onze [checklist voor de raids](/nl/news/a-checklist-for-the-raids-of-9-december/) je om klaar te zijn.
+
+Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.

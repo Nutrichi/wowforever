@@ -24,7 +24,7 @@ Phase 1 of World of Warcraft: Forever has started. The first three raids opened 
 
 The guild Vexillum [cleared Hyjal Summit first](/news/vexillum-is-first-to-clear-hyjal-summit/), in the night after it opened, and the first guilds killed Onyxia that same night. In the Barrow Deeps everyone stops at 5 of 8: the door to the last three bosses needs reputation with [The Watchers](/reputations/the-watchers/). The raids were harder than Blizzard planned, so on 10 December every enemy in the Barrow Deeps and Hyjal Summit got [25% less melee damage](/news/raids-lose-25-percent-melee-damage-in-a-hotfix/), and many bosses lost health.
 
-Hyjal Summit also holds the first legendary of Forever: [Taldramir, the Whispering Wood](/news/taldramir-heals-with-a-wisp-and-176-healing/), a staff for healers.
+Hyjal Summit also holds the first legendary of Forever: [Taldramir, the Whispering Wood](/news/taldramir-heals-with-a-wisp-and-176-healing/), a staff for healers. Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.
 
 ## Nutri at Onyxia
 

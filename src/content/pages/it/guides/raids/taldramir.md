@@ -1,9 +1,9 @@
 ---
 title: "Taldramir in WoW Forever: il bastone leggendario passo per passo"
-metaTitle: "WoW Forever Taldramir: il bastone leggendario dei guaritori, ogni passo"
+metaTitle: "WoW Forever Taldramir: il bastone leggendario, passo per passo"
 description: "Come ottenere Taldramir, the Whispering Wood in WoW Forever: la Twisted Bough da Hyjal Summit, le missioni a Moonglade, 25 Undying Leaves, sei vessel creati e ciò che non si sa ancora."
 short: "Taldramir"
-updated: 2026-12-23
+updated: 2026-12-24
 lang: it
 manual: true
 faq:
@@ -34,6 +34,8 @@ videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 | Inizia con | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> da Nythus the Dreambound |
 | Serve | 25 Undying Leaves, sei vessel creati, uno scontro in solitaria, The Wild King |
 | Non ancora noto | Il rituale, Archimonde's Fall e l'ultima missione |
+
+<a class="wf-toolcard" href="/it/taldramir/"><strong class="wf-toolcard__title">Segui il tuo bastone</strong><span class="wf-toolcard__text">Spunta ogni passaggio, indica i materiali che hai e guarda quanto oro ti serve ancora, con i prezzi della tua casa d’aste.</span><span class="wf-toolcard__button">Apri la lista di Taldramir</span></a>
 
 ## Il bastone in tre fasi
 

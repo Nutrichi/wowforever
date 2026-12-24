@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: der legendäre Stab Schritt für Schritt"
 metaTitle: "WoW Forever Taldramir: der legendäre Heilerstab, jeder Schritt"
 description: "So bekommst du Taldramir, the Whispering Wood in WoW Forever: die Twisted Bough aus Hyjal Summit, die Quests in Moonglade, 25 Undying Leaves, sechs hergestellte Vessels und was noch unbekannt ist."
 short: "Taldramir"
-updated: 2026-12-23
+updated: 2026-12-24
 lang: de
 manual: true
 faq:
@@ -34,6 +34,8 @@ videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 | Beginnt mit | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> von Nythus the Dreambound |
 | Nötig | 25 Undying Leaves, sechs hergestellte Vessels, ein Solokampf, The Wild King |
 | Noch unbekannt | Das Ritual, Archimonde's Fall und die letzte Quest |
+
+<a class="wf-toolcard" href="/de/taldramir/"><strong class="wf-toolcard__title">Behalte deinen Stab im Blick</strong><span class="wf-toolcard__text">Hake jeden Schritt ab, trag deine Materialien ein und sieh, wie viel Gold du noch brauchst, mit den Preisen deines eigenen Auktionshauses.</span><span class="wf-toolcard__button">Taldramir-Checkliste öffnen</span></a>
 
 ## Der Stab in drei Stufen
 

@@ -38,3 +38,5 @@ Eight bosses of Hyjal Summit in one evening, seen from a Restoration Druid:
     </span>
   </button>
 </figure>
+
+Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.

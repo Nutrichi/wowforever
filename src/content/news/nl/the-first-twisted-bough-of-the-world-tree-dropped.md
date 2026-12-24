@@ -45,3 +45,5 @@ Een speler deelde op Reddit een lijst met materialen voor de legendary. Die is n
 | **Bolt of Runecloth** | 32 |
 
 Blizzard zei in de podcast van 3 december dat Taldramir geen soloproject is: de hele raid helpt hem bouwen. De stappen die uit de spelbestanden bekend zijn, staan in onze [gids over Hyjal Summit](/nl/guides/raids/hyjal-summit/#taldramir-the-whispering-wood), de volledige stats in [ons bericht over Taldramir](/nl/news/taldramir-heals-with-a-wisp-and-176-healing/).
+
+Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.

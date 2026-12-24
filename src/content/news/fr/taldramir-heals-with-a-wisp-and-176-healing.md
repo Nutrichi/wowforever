@@ -32,3 +32,5 @@ Tes sorts de soin ont une chance de poser un feu follet sur la cible. Il soigne 
 ## Comment l'obtenir
 
 Taldramir est lié à [Hyjal Summit](/fr/guides/raids/hyjal-summit/), et Blizzard veut que la guilde ou le groupe de raid le construise ensemble. On ne sait pas encore où commence la quête. Les joueurs pensent que quelqu'un a déclenché la révélation en trouvant le premier objet ou la première quête. Ce qui était connu avant est dans [notre article précédent](/fr/news/taldramir-is-a-legendary-staff-for-healers/).
+
+Notre [suivi de Taldramir](/fr/taldramir/) reprend chaque étape à cocher et montre le prix des matériaux à votre hôtel des ventes.

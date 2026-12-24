@@ -39,3 +39,5 @@ Acht bazen van Hyjal Summit op een avond, gezien door een Restoration Druid:
     </span>
   </button>
 </figure>
+
+Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.

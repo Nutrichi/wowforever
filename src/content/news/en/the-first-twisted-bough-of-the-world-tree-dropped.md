@@ -44,3 +44,5 @@ A player on Reddit shared a list of materials for the legendary. It is not confi
 | **Bolt of Runecloth** | 32 |
 
 Blizzard said on the podcast of 3 December that Taldramir is not meant as a solo project: the whole raid helps to build it. The steps known from the game files are in our [Hyjal Summit guide](/guides/raids/hyjal-summit/#taldramir-the-whispering-wood), the full stats in [our post about Taldramir](/news/taldramir-heals-with-a-wisp-and-176-healing/).
+
+Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.

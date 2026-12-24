@@ -49,5 +49,5 @@ Zuerst sagten die Entwickler, kein Boss der ersten Stufe brauche eine bestimmte 
 
 ## Außerdem in dieser Folge
 
-- [Taldramir ist ein legendärer Stab für Heiler](/de/news/taldramir-is-a-legendary-staff-for-healers/), und die ganze Gilde hilft beim Schmieden.
+- [Taldramir ist ein legendärer Stab für Heiler](/de/news/taldramir-is-a-legendary-staff-for-healers/), und die ganze Gilde hilft beim Schmieden. Unsere [Taldramir-Checkliste](/de/taldramir/) enthält jeden Schritt zum Abhaken und zeigt, was die Materialien in deinem Auktionshaus kosten.
 - Am Ende zeigt ein kurzer Trailer [einen Piraten-Raid für 10 Spieler](/de/news/a-pirate-raid-for-10-players-appears-in-the-podcast/), der später kommt.

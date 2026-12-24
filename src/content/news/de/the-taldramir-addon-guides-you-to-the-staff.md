@@ -34,3 +34,5 @@ Das Addon enthält alle sieben Teile der Reihe, aber die letzten sind im Spiel n
 Lade [Taldramir auf CurseForge](https://www.curseforge.com/wow/addons/taldramir) herunter oder suche in der CurseForge-App nach Taldramir. Im Spiel zeigt oder versteckt `/tal` das Fenster, ein Rechtsklick auf den Knopf an der Minimap öffnet die Einstellungen.
 
 Du liest lieber? Dieselben Schritte mit allen Materialien stehen in unserem [Guide zu Taldramir](/de/guides/raids/taldramir/). Der Stab beginnt mit einem Drop von Nythus the Dreambound, unser [Guide zu Hyjal Summit](/de/guides/raids/hyjal-summit/) ist also ein guter Anfang.
+
+Unsere [Taldramir-Checkliste](/de/taldramir/) enthält jeden Schritt zum Abhaken und zeigt, was die Materialien in deinem Auktionshaus kosten.

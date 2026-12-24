@@ -33,3 +33,5 @@ The addon has all seven parts of the chain, but the last ones are not confirmed 
 Download [Taldramir on CurseForge](https://www.curseforge.com/wow/addons/taldramir) or search for Taldramir in the CurseForge app. In the game, `/tal` shows or hides the window, and a right click on the minimap button opens the settings.
 
 Do you prefer to read? The same steps, with every material, are in our [Taldramir guide](/guides/raids/taldramir/). The staff starts with a drop from Nythus the Dreambound, so our [Hyjal Summit guide](/guides/raids/hyjal-summit/) is a good first stop.
+
+Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.

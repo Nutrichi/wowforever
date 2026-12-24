@@ -26,3 +26,5 @@ Ottenere Taldramir richiede molto lavoro, e non solo al giocatore che alla fine 
 Statistiche, classi e il primo passo della missione sono ancora ignoti. Blizzard ha nascosto quasi tutti gli oggetti di fine gioco nei file, quindi i giocatori scopriranno il bottino dei raid e la leggendaria strada facendo, dal 9 dicembre.
 
 Fino ad allora, la nostra [lista per i raid](/it/news/a-checklist-for-the-raids-of-9-december/) ti aiuta a prepararti.
+
+La nostra [lista di Taldramir](/it/taldramir/) ha ogni passaggio da spuntare e mostra quanto costano i materiali alla tua casa d’aste.

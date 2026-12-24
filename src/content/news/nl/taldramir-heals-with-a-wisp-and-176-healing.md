@@ -32,3 +32,5 @@ Je healspells hebben een kans om een wisp op het doelwit te zetten. Die healt 72
 ## Hoe je hem krijgt
 
 Taldramir hoort bij [Hyjal Summit](/nl/guides/raids/hyjal-summit/), en Blizzard wil dat de guild of de raidgroep hem samen bouwt. Waar de quest begint, is nog niet bekend. Spelers denken dat iemand de onthulling in gang zette door het eerste item of de eerste quest te vinden. Wat eerder bekend was, staat in [onze vorige post](/nl/news/taldramir-is-a-legendary-staff-for-healers/).
+
+Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.

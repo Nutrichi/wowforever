@@ -34,3 +34,5 @@ L'addon contient les sept parties de la chaîne, mais les dernières ne sont pas
 Téléchargez [Taldramir sur CurseForge](https://www.curseforge.com/wow/addons/taldramir) ou cherchez Taldramir dans l'application CurseForge. En jeu, `/tal` affiche ou masque la fenêtre, et un clic droit sur le bouton de la minicarte ouvre les réglages.
 
 Vous préférez lire ? Les mêmes étapes, avec tous les composants, sont dans notre [guide de Taldramir](/fr/guides/raids/taldramir/). Le bâton commence par un butin de Nythus the Dreambound : notre [guide de Hyjal Summit](/fr/guides/raids/hyjal-summit/) est donc un bon point de départ.
+
+Notre [suivi de Taldramir](/fr/taldramir/) reprend chaque étape à cocher et montre le prix des matériaux à votre hôtel des ventes.

@@ -49,5 +49,5 @@ All'inizio gli sviluppatori hanno detto che nessun boss del primo tier richiede 
 
 ## Anche in questo episodio
 
-- [Taldramir è un bastone leggendario per i guaritori](/it/news/taldramir-is-a-legendary-staff-for-healers/), e tutta la gilda aiuta a forgiarlo.
+- [Taldramir è un bastone leggendario per i guaritori](/it/news/taldramir-is-a-legendary-staff-for-healers/), e tutta la gilda aiuta a forgiarlo. La nostra [lista di Taldramir](/it/taldramir/) ha ogni passaggio da spuntare e mostra quanto costano i materiali alla tua casa d’aste.
 - Alla fine un breve trailer mostra [un raid pirata per 10 giocatori](/it/news/a-pirate-raid-for-10-players-appears-in-the-podcast/) che arriverà più avanti.

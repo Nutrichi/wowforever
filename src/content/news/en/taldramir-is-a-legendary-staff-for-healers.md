@@ -25,3 +25,5 @@ Getting Taldramir is a lot of work, and not only for the player who ends up wiel
 Stats, classes and the first step of the quest are still unknown. Blizzard has hidden most endgame items in the game files, so players will find the raid loot and the legendary as they go, from 9 December on.
 
 Until then, our [checklist for the raids](/news/a-checklist-for-the-raids-of-9-december/) helps you get ready.
+
+Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.

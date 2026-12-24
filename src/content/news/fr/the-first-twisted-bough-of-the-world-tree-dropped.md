@@ -45,3 +45,5 @@ Un joueur a partagé sur Reddit une liste de composants pour le légendaire. Ell
 | **Bolt of Runecloth** | 32 |
 
 Blizzard a dit dans le podcast du 3 décembre que Taldramir n'est pas un projet solo : tout le raid aide à le fabriquer. Les étapes connues par les fichiers du jeu sont dans notre [guide de Hyjal Summit](/fr/guides/raids/hyjal-summit/#taldramir-the-whispering-wood), les caractéristiques complètes dans [notre article sur Taldramir](/fr/news/taldramir-heals-with-a-wisp-and-176-healing/).
+
+Notre [suivi de Taldramir](/fr/taldramir/) reprend chaque étape à cocher et montre le prix des matériaux à votre hôtel des ventes.

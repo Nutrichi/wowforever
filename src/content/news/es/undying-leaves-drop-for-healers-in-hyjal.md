@@ -39,3 +39,5 @@ Ocho jefes de Hyjal Summit en una noche, vistos por un Restoration Druid:
     </span>
   </button>
 </figure>
+
+Nuestra [lista de Taldramir](/es/taldramir/) tiene cada paso para marcar y muestra lo que cuestan los materiales en tu casa de subastas.

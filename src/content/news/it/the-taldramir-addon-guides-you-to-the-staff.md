@@ -34,3 +34,5 @@ L'addon contiene tutte e sette le parti della catena, ma le ultime non sono anco
 Scarica [Taldramir su CurseForge](https://www.curseforge.com/wow/addons/taldramir) o cerca Taldramir nell'app di CurseForge. Nel gioco, `/tal` mostra o nasconde la finestra, e un clic destro sul pulsante della minimappa apre le impostazioni.
 
 Preferisci leggere? Gli stessi passi, con tutti i materiali, sono nella nostra [guida a Taldramir](/it/guides/raids/taldramir/). Il bastone inizia con un drop di Nythus the Dreambound, quindi la nostra [guida a Hyjal Summit](/it/guides/raids/hyjal-summit/) è un buon punto di partenza.
+
+La nostra [lista di Taldramir](/it/taldramir/) ha ogni passaggio da spuntare e mostra quanto costano i materiali alla tua casa d’aste.

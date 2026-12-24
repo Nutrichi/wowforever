@@ -26,3 +26,5 @@ Conseguir Taldramir cuesta mucho trabajo, y no solo al jugador que acaba lleván
 Las estadísticas, las clases y el primer paso de la misión siguen sin conocerse. Blizzard ha ocultado la mayoría de los objetos de final de juego en los archivos, así que los jugadores descubrirán el botín de banda y la legendaria sobre la marcha, a partir del 9 de diciembre.
 
 Hasta entonces, nuestra [lista para las bandas](/es/news/a-checklist-for-the-raids-of-9-december/) te ayuda a prepararte.
+
+Nuestra [lista de Taldramir](/es/taldramir/) tiene cada paso para marcar y muestra lo que cuestan los materiales en tu casa de subastas.

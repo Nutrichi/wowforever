@@ -859,3 +859,21 @@
 @media (min-width: 1200px) {
   .wf-gshell__main .wf-dng__body .wf-items { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 }
+
+/* A tool of our own in the spotlight inside a guide, one link as a whole (Taldramir guide, 24 December 2026) */
+:is(.wf-gprose, .wf-prose, .wf-tal) a.wf-toolcard.wf-toolcard {
+  display: grid; grid-template-columns: 1fr auto; gap: .15rem 1.25rem; align-items: center;
+  margin: 1.1rem 0; padding: .9rem 1.1rem; border: 1px solid var(--wf-gold); border-radius: 8px;
+  background: rgba(224, 183, 122, .1); color: inherit; text-decoration: none;
+}
+:is(.wf-gprose, .wf-prose, .wf-tal) a.wf-toolcard.wf-toolcard:hover, :is(.wf-gprose, .wf-prose, .wf-tal) a.wf-toolcard.wf-toolcard:focus-visible { background: rgba(224, 183, 122, .18); }
+.wf-toolcard__title { font-size: 1.1rem; }
+.wf-toolcard__text { grid-column: 1; }
+.wf-toolcard__button {
+  grid-column: 2; grid-row: 1 / span 2; padding: .55rem 1rem; border-radius: 6px;
+  background: var(--wf-gold); color: #14100a; font-weight: 700; text-align: center;
+}
+@media (max-width: 640px) {
+  :is(.wf-gprose, .wf-prose, .wf-tal) a.wf-toolcard.wf-toolcard { grid-template-columns: 1fr; }
+  .wf-toolcard__button { grid-column: 1; grid-row: auto; margin-top: .6rem; }
+}

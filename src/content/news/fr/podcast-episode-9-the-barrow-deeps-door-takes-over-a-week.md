@@ -49,5 +49,5 @@ Les développeurs ont d'abord dit qu'aucun boss du premier palier ne demande une
 
 ## Aussi dans cet épisode
 
-- [Taldramir est un bâton légendaire pour les soigneurs](/fr/news/taldramir-is-a-legendary-staff-for-healers/), et toute la guilde aide à le forger.
+- [Taldramir est un bâton légendaire pour les soigneurs](/fr/news/taldramir-is-a-legendary-staff-for-healers/), et toute la guilde aide à le forger. Notre [suivi de Taldramir](/fr/taldramir/) reprend chaque étape à cocher et montre le prix des matériaux à votre hôtel des ventes.
 - À la fin, une courte bande-annonce montre [un raid pirate pour 10 joueurs](/fr/news/a-pirate-raid-for-10-players-appears-in-the-podcast/) qui arrivera plus tard.

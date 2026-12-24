@@ -39,3 +39,5 @@ Acht Bosse von Hyjal Summit an einem Abend, aus der Sicht eines Restoration Drui
     </span>
   </button>
 </figure>
+
+Unsere [Taldramir-Checkliste](/de/taldramir/) enthält jeden Schritt zum Abhaken und zeigt, was die Materialien in deinem Auktionshaus kosten.

@@ -26,3 +26,5 @@ Taldramir zu bekommen ist viel Arbeit, und nicht nur für den Spieler, der ihn a
 Werte, Klassen und der erste Schritt der Quest sind noch unbekannt. Blizzard hat die meisten Endgame-Gegenstände in den Spieldateien versteckt, also entdecken Spieler die Raidbeute und die legendäre Waffe ab dem 9. Dezember nach und nach.
 
 Bis dahin hilft dir unsere [Checkliste für die Raids](/de/news/a-checklist-for-the-raids-of-9-december/) bei der Vorbereitung.
+
+Unsere [Taldramir-Checkliste](/de/taldramir/) enthält jeden Schritt zum Abhaken und zeigt, was die Materialien in deinem Auktionshaus kosten.

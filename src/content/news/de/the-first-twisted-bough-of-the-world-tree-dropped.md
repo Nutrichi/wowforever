@@ -45,3 +45,5 @@ Ein Spieler teilte auf Reddit eine Liste der Materialien für den legendären St
 | **Bolt of Runecloth** | 32 |
 
 Blizzard sagte im Podcast vom 3. Dezember, dass Taldramir kein Soloprojekt ist: Der ganze Raid hilft beim Bau. Die Schritte aus den Spieldateien stehen in unserem [Guide zu Hyjal Summit](/de/guides/raids/hyjal-summit/#taldramir-the-whispering-wood), die vollen Werte in [unserem Beitrag über Taldramir](/de/news/taldramir-heals-with-a-wisp-and-176-healing/).
+
+Unsere [Taldramir-Checkliste](/de/taldramir/) enthält jeden Schritt zum Abhaken und zeigt, was die Materialien in deinem Auktionshaus kosten.

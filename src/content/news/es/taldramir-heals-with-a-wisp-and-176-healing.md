@@ -32,3 +32,5 @@ Tus hechizos de sanación tienen una probabilidad de poner un fuego fatuo en el 
 ## Cómo se consigue
 
 Taldramir pertenece a [Hyjal Summit](/es/guides/raids/hyjal-summit/), y Blizzard quiere que la hermandad o el grupo de banda lo construya en conjunto. Aún no se sabe dónde empieza la misión. Los jugadores creen que alguien activó la revelación al encontrar el primer objeto o la primera misión. Lo que se sabía antes está en [nuestro artículo anterior](/es/news/taldramir-is-a-legendary-staff-for-healers/).
+
+Nuestra [lista de Taldramir](/es/taldramir/) tiene cada paso para marcar y muestra lo que cuestan los materiales en tu casa de subastas.

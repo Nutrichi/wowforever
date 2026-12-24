@@ -34,3 +34,5 @@ De addon heeft alle zeven delen van de keten, maar de laatste zijn in het spel n
 Download [Taldramir op CurseForge](https://www.curseforge.com/wow/addons/taldramir) of zoek Taldramir in de CurseForge-app. In het spel toont of verbergt `/tal` het venster, en een rechtsklik op de knop bij de minimap opent de instellingen.
 
 Lees je liever? Dezelfde stappen, met elk materiaal, staan in onze [gids over Taldramir](/nl/guides/raids/taldramir/). De staf begint met een drop van Nythus the Dreambound, dus onze [gids over Hyjal Summit](/nl/guides/raids/hyjal-summit/) is een goed begin.
+
+Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.

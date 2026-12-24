@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: the legendary staff step by step"
 metaTitle: "WoW Forever Taldramir: the legendary healer staff, every step"
 description: "How to get Taldramir, the Whispering Wood in WoW Forever: the Twisted Bough from Hyjal Summit, the quests in Moonglade, 25 Undying Leaves, six crafted vessels and what is still unknown."
 short: "Taldramir"
-updated: 2026-12-23
+updated: 2026-12-24
 lang: en
 faq:
   - q: "How do you start the Taldramir questline?"
@@ -33,6 +33,8 @@ videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 | Starts with | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> from Nythus the Dreambound |
 | Needs | 25 Undying Leaves, six crafted vessels, a solo fight, The Wild King |
 | Not known yet | The ritual, Archimonde's Fall and the last quest |
+
+<a class="wf-toolcard" href="/taldramir/"><strong class="wf-toolcard__title">Track your staff</strong><span class="wf-toolcard__text">Tick off every step, fill in the materials you have and see how much gold you still need, with the prices of your own auction house.</span><span class="wf-toolcard__button">Open the Taldramir tracker</span></a>
 
 ## The staff in three stages
 

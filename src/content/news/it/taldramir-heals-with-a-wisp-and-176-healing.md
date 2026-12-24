@@ -32,3 +32,5 @@ Le tue magie di cura hanno una probabilità di mettere un fuoco fatuo sul bersag
 ## Come si ottiene
 
 Taldramir appartiene a [Hyjal Summit](/it/guides/raids/hyjal-summit/), e Blizzard vuole che la gilda o il gruppo d'incursione lo costruisca insieme. Dove inizia la missione non si sa ancora. I giocatori pensano che qualcuno abbia avviato la rivelazione trovando il primo oggetto o la prima missione. Quello che si sapeva prima è nel [nostro articolo precedente](/it/news/taldramir-is-a-legendary-staff-for-healers/).
+
+La nostra [lista di Taldramir](/it/taldramir/) ha ogni passaggio da spuntare e mostra quanto costano i materiali alla tua casa d’aste.

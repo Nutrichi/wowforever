@@ -39,3 +39,5 @@ Otto boss di Hyjal Summit in una sera, visti da un Restoration Druid:
     </span>
   </button>
 </figure>
+
+La nostra [lista di Taldramir](/it/taldramir/) ha ogni passaggio da spuntare e mostra quanto costano i materiali alla tua casa d’aste.

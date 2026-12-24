@@ -49,5 +49,5 @@ Eerst zeiden de ontwikkelaars dat geen baas in de eerste tier een bepaalde class
 
 ## Ook in deze aflevering
 
-- [Taldramir is een legendarische staf voor healers](/nl/news/taldramir-is-a-legendary-staff-for-healers/), en de hele guild helpt hem maken.
+- [Taldramir is een legendarische staf voor healers](/nl/news/taldramir-is-a-legendary-staff-for-healers/), en de hele guild helpt hem maken. Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.
 - Op het einde toont een korte trailer [een piratenraid voor 10 spelers](/nl/news/a-pirate-raid-for-10-players-appears-in-the-podcast/) die later komt.

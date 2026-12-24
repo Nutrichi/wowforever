@@ -25,7 +25,7 @@ Fase 1 van World of Warcraft: Forever is begonnen. De eerste drie raids gingen o
 
 De guild Vexillum [speelde Hyjal Summit als eerste uit](/nl/news/vexillum-is-first-to-clear-hyjal-summit/), in de nacht na de opening, en de eerste guilds versloegen Onyxia diezelfde nacht. In de Barrow Deeps stopt iedereen op 5 van 8: de deur naar de laatste drie bazen vraagt reputatie bij [The Watchers](/nl/reputations/the-watchers/). De raids waren zwaarder dan Blizzard plande, dus op 10 december kreeg elke vijand in de Barrow Deeps en Hyjal Summit [25% minder meleeschade](/nl/news/raids-lose-25-percent-melee-damage-in-a-hotfix/), en veel bazen verloren health.
 
-Hyjal Summit bevat ook de eerste legendary van Forever: [Taldramir, the Whispering Wood](/nl/news/taldramir-heals-with-a-wisp-and-176-healing/), een staf voor healers.
+Hyjal Summit bevat ook de eerste legendary van Forever: [Taldramir, the Whispering Wood](/nl/news/taldramir-heals-with-a-wisp-and-176-healing/), een staf voor healers. Onze [Taldramir-checklist](/nl/taldramir/) heeft elke stap om af te vinken en toont wat de materialen kosten op je veilinghuis.
 
 ## Nutri bij Onyxia
 

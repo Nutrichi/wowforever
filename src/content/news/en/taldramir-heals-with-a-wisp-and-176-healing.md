@@ -31,3 +31,5 @@ Your healing spells have a chance to put a wisp on the target. It heals 720 heal
 ## How you get it
 
 Taldramir belongs to [Hyjal Summit](/guides/raids/hyjal-summit/), and Blizzard wants the guild or the raid group to build it together. Where the quest starts, is not known yet. Players think someone triggered the reveal by finding the first item or quest. What was known before, is in [our earlier post](/news/taldramir-is-a-legendary-staff-for-healers/).
+
+Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.

@@ -26,3 +26,5 @@ Obtenir Taldramir demande beaucoup de travail, et pas seulement pour le joueur q
 Les caractéristiques, les classes et la première étape de la quête restent inconnues. Blizzard a caché la plupart des objets de fin de jeu dans les fichiers du jeu, donc les joueurs découvriront le butin des raids et la légendaire au fil du temps, à partir du 9 décembre.
 
 D'ici là, notre [liste pour les raids](/fr/news/a-checklist-for-the-raids-of-9-december/) t'aide à te préparer.
+
+Notre [suivi de Taldramir](/fr/taldramir/) reprend chaque étape à cocher et montre le prix des matériaux à votre hôtel des ventes.

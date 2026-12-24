@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: de legendary staf stap voor stap"
 metaTitle: "WoW Forever Taldramir: de legendary staf voor healers, elke stap"
 description: "Zo krijg je Taldramir, the Whispering Wood in WoW Forever: de Twisted Bough uit Hyjal Summit, de quests in Moonglade, 25 Undying Leaves, zes gecrafte vessels en wat nog niet bekend is."
 short: "Taldramir"
-updated: 2026-12-23
+updated: 2026-12-24
 lang: nl
 manual: true
 faq:
@@ -34,6 +34,8 @@ videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 | Begint met | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266151"><img class="wf-wh__icon" src="/wh/7957679.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Bough of the World Tree</a> van Nythus the Dreambound |
 | Nodig | 25 Undying Leaves, zes gecrafte vessels, een solofight, The Wild King |
 | Nog niet bekend | Het ritueel, Archimonde's Fall en de laatste quest |
+
+<a class="wf-toolcard" href="/nl/taldramir/"><strong class="wf-toolcard__title">Volg je staf</strong><span class="wf-toolcard__text">Vink elke stap af, vul in welke materialen je hebt en zie hoeveel goud je nog nodig hebt, met de prijzen van je eigen veilinghuis.</span><span class="wf-toolcard__button">Open de Taldramir-checklist</span></a>
 
 ## De staf in drie stadia
 

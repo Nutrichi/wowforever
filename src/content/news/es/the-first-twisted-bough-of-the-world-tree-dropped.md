@@ -45,3 +45,5 @@ Un jugador compartió en Reddit una lista de materiales para el legendario. No e
 | **Bolt of Runecloth** | 32 |
 
 Blizzard dijo en el pódcast del 3 de diciembre que Taldramir no es un proyecto en solitario: toda la banda ayuda a crearlo. Los pasos conocidos por los archivos del juego están en nuestra [guía de Hyjal Summit](/es/guides/raids/hyjal-summit/#taldramir-the-whispering-wood), y las estadísticas completas en [nuestra noticia sobre Taldramir](/es/news/taldramir-heals-with-a-wisp-and-176-healing/).
+
+Nuestra [lista de Taldramir](/es/taldramir/) tiene cada paso para marcar y muestra lo que cuestan los materiales en tu casa de subastas.

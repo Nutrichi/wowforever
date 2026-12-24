@@ -32,3 +32,5 @@ Deine Heilzauber haben eine Chance, ein Irrlicht auf das Ziel zu setzen. Es heil
 ## So bekommst du ihn
 
 Taldramir gehört zu [Hyjal Summit](/de/guides/raids/hyjal-summit/), und Blizzard will, dass die Gilde oder die Raidgruppe ihn gemeinsam baut. Wo die Quest beginnt, ist noch nicht bekannt. Spieler glauben, dass jemand die Enthüllung ausgelöst hat, indem er den ersten Gegenstand oder die erste Quest fand. Was vorher bekannt war, steht in [unserem früheren Beitrag](/de/news/taldramir-is-a-legendary-staff-for-healers/).
+
+Unsere [Taldramir-Checkliste](/de/taldramir/) enthält jeden Schritt zum Abhaken und zeigt, was die Materialien in deinem Auktionshaus kosten.

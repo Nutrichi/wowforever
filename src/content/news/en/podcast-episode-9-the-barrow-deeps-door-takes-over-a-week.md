@@ -48,5 +48,5 @@ At first the developers said no boss in the first tier needs a certain class, th
 
 ## Also in this episode
 
-- [Taldramir is a legendary staff for healers](/news/taldramir-is-a-legendary-staff-for-healers/), and the whole guild helps to make it.
+- [Taldramir is a legendary staff for healers](/news/taldramir-is-a-legendary-staff-for-healers/), and the whole guild helps to make it. Our [Taldramir tracker](/taldramir/) has every step as a checklist and shows what the materials cost on your auction house.
 - At the end, a short trailer shows [a pirate raid for 10 players](/news/a-pirate-raid-for-10-players-appears-in-the-podcast/) that comes later.
