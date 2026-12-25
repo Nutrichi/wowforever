@@ -13,7 +13,7 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
-> **Actualización del 10 de diciembre, tarde:** los tokens de pecho caen de The Wild King en Hyjal Summit, y cada token se entrega a Loren Ravenlock con dos botines de mazmorra. Más en [nuestra nueva noticia](/es/news/tier-tokens-turn-in-at-loren-ravenlock/).
+> **Actualización del 25 de diciembre:** cada token Tier 1 con su jefe, su misión y los objetos que pide está en [nuestra guía de los tokens Tier 1](/es/guides/raids/tier-1/).
 
 El set Tier 1 de World of Warcraft: Forever cae como tokens, y cada token lo comparten tres clases. Así lo mostró la primera noche de banda. El yelmo viene de Onyxia, las hombreras y las botas de Hyjal Summit, todos con nivel de objeto 65.
 

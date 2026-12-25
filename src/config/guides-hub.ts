@@ -72,6 +72,8 @@ export const hubCategories: HubCategory[] = [
       { key: 'raids/onyxias-lair', image: '2026-10-21-wow-forever-raids-onyxias-lair.jpg', levels: '60', isNew: true },
       { key: 'raids/barrow-deeps', image: '2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.jpg', levels: '60', isNew: true },
       { key: 'raids/hyjal-summit', image: '2026-10-21-wow-forever-raids-hyjal-summit-tower.jpg', levels: '60', isNew: true },
+      // Tier 1-tokens: baas, quest en items per token (Nutri, 25 december 2026).
+      { key: 'raids/tier-1', image: '2026-12-03-wow-forever-raids-go-live.jpg', levels: '60', isNew: true },
       // Taldramir, de legendary staf voor healers, elke stap (Nutri, 21 december 2026).
       { key: 'raids/taldramir', image: '2026-12-03-wow-forever-taldramir-staff.jpg', levels: '60', isNew: true },
       // Quel'Shalla, de geheime quest uit de Barrow Deeps (Nutri, 22 december 2026).

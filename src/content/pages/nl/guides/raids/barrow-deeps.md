@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de negen bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
@@ -234,7 +234,7 @@ De bazen achter de deur lieten ook <a class="wf-wh wf-q4" href="https://www.wowh
 
 Elke baas heeft ook één heel zeldzame drop van item level 75, zoals de plaatlaarzen voor healers <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; ze staan allemaal in [onze lijst van de zeldzame raiddrops](/nl/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> verdubbelen hun bonus in besneeuwde gebieden, en <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> is terug met zijn oude set. Meer in [onze post over de buit](/nl/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 
-Samen maken de scherven de Brooch of the Wardens voor de deur. De <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> start <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>: breng hem naar <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring. De [Tier 1-set](/nl/news/your-tier-1-set-is-spread-over-all-three-raids/) is verdeeld over alle drie de raids, en elke token is [van drie classes samen](/nl/news/each-tier-token-is-shared-by-three-classes/).
+Samen maken de scherven de Brooch of the Wardens voor de deur. De <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> start <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>: breng hem naar <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring. De [Tier 1-set](/nl/news/your-tier-1-set-is-spread-over-all-three-raids/) is verdeeld over alle drie de raids, en elke token is [van drie classes samen](/nl/news/each-tier-token-is-shared-by-three-classes/). Je [levert ze in bij Loren Ravenlock](/nl/guides/raids/tier-1/) op Mount Hyjal.
 
 ## Voorbereiding
 

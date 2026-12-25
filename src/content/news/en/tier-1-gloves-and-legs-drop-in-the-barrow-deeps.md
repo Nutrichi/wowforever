@@ -45,4 +45,4 @@ The first bosses of the Barrow Deeps before the nerfs, seen from a healer:
 
 The helm quest sends you back to Upper Blackrock Spire, the dungeon of the [attunement for Onyxia](/guides/raids/onyxias-lair/). The legs need a Tribute run in Dire Maul North. None of the six quests uses Blackmaw Hold, the new dungeon close to Hyjal Summit.
 
-Ravus and Darlissa and Sonya Darkhallow stand behind the door that needs [reputation with The Watchers](/reputations/the-watchers/), so a new raid waits more than a week for gloves and legs. What each quest asks inside the dungeon, is only known for the helm and the shoulders; those two are in [our earlier post](/news/tier-tokens-turn-in-at-loren-ravenlock/). All drops of the raid are in our [Barrow Deeps guide](/guides/raids/barrow-deeps/).
+Ravus and Darlissa and Sonya Darkhallow stand behind the door that needs [reputation with The Watchers](/reputations/the-watchers/), so a new raid waits more than a week for gloves and legs. What each quest asks inside the dungeon is in [our guide to the Tier 1 tokens](/guides/raids/tier-1/). All drops of the raid are in our [Barrow Deeps guide](/guides/raids/barrow-deeps/).

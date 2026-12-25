@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Guida al Sunken Temple, WoW Forever: mappa, bottino per boss, missioni"
 description: "Il Sunken Temple in WoW Forever: una mappa con i boss, un video, il bottino per boss, tutte le missioni passo passo e il percorso fino a Eranikus."
 short: "Guida"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: it
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "sunken-temple"
   tab: "guide"
 ---
-Questa guida segue il dungeon com’era in Classic, con i livelli dei boss presi dai dati di Forever. Blizzard non ha detto se il dungeon cambia per Forever.
+Questa guida segue il dungeon com’era in Classic, con i livelli dei boss presi dai dati di Forever. Novità di Forever: l’ultima missione di classe dà tutte e tre le ricompense invece di una.
 
 <figure class="wf-embed" data-wf-video="BnZLxHrbM6g">
   <button type="button" class="wf-embed__play">
@@ -68,9 +68,16 @@ Uccidi i quattro Hakkari Bloodkeepers appena arrivano e usa il loro Hakkari Bloo
 
 ## Missioni di classe
 
-In Classic ogni classe aveva una missione qui, per esempio Destroy Morphaz per i Mage, Blood of Morphaz per i Priest e The Green Drake per gli Hunter. Non si sa se queste missioni esistano in Forever.
+Ogni classe ha qui una catena di missioni dal livello 50, che parte dal tuo istruttore di classe. In Forever l’ultima missione dà **tutte e tre le ricompense**. Per ora la catena dei Paladins è solo per l’Alleanza e quella degli Shamans solo per l’Orda.
+
+| Classe | Cosa fai nel tempio |
+|---|---|
+| Druid | Uccidi <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8580">Atal'alarion</a> |
+| Hunter, Mage, Priest, Rogue | Uccidi <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=5719">Morphaz</a> |
+| Paladin, Shaman, Warlock, Warrior | Raccogli due di ogni Voodoo Feather dai guardiani troll |
+
+Ogni passo e ricompensa per classe è nella [pagina delle missioni](/it/guides/dungeons/sunken-temple/quests/).
 
 ## Cosa non si sa ancora
 
-- **Il bottino**: non tutti gli oggetti di Classic sono già nei dati di Forever; la lista del bottino mostra quelli che mancano.
-- **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno.
+- **Il bottino**: la lista del bottino segue i dati di Forever, e non ci sono tutti gli oggetti di Classic.

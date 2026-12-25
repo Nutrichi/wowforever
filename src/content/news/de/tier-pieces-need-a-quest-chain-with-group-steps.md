@@ -13,7 +13,7 @@ tags: ["forever", "raids"]
 featured: false
 draft: false
 ---
-> **Update vom 10. Dezember:** die Reihe beginnt bei Loren Ravenlock auf Mount Hyjal, und jeder Token verlangt zwei Drops aus Upper Blackrock Spire oder Stratholme. Mehr in [unserem neuen Beitrag](/de/news/tier-tokens-turn-in-at-loren-ravenlock/).
+> **Update vom 25. Dezember:** Jeder Tier-1-Token mit Boss, Quest und den nötigen Gegenständen steht in [unserem Guide zu den Tier-1-Token](/de/guides/raids/tier-1/).
 
 Raidbosse in World of Warcraft: Forever lassen Tier Tokens fallen, nicht die Tier Pieces selbst. Ein Token startet eine Questreihe, die mit einem Teil deines Klassensets endet. Für manche Schritte brauchst du eine Gruppe, sagt Blizzard im Video zur Launch-Übersicht.
 

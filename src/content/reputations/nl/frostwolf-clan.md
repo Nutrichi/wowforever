@@ -3,13 +3,13 @@ title: "Reputatiegids voor Frostwolf Clan"
 description: "Frostwolf Clan in WoW Forever, op basis van Classic Era: reputatie uit Alterac Valley voor de Horde, inleveringen, Marks of Honor, de quests voor de Frostwolf Insignia en elke beloning per standing."
 lang: nl
 manual: true
-updated: 2026-11-26
+updated: 2026-12-25
 faction: "Frostwolf Clan"
 zone: "Alterac Mountains en Alterac Valley"
 side: horde
 start: neutral
 cap: exalted
-method: "Speel Alterac Valley: dood bosses en kapiteins, vernietig bunkers, lever resources en Marks of Honor in, en doe de quests voor de Frostwolf Insignia."
+method: "Speel Alterac Valley: vernietig bunkers, verover en houd graveyards en mijnen, dood Lieutenants, lever resources en Marks of Honor in, en doe de quests voor de Frostwolf Insignia."
 rewards: "Mantels, halskettingen en riemen, wapens, off-hands, munitietassen, een strijdvaandel, een tabard en de Horn of the Frostwolf Howler."
 sources:
   - name: "Wowhead"
@@ -39,7 +39,7 @@ In **The Uplands** in het oosten van de Alterac Mountains. De basis heeft een in
 
 Reputatie voor kills wordt gedeeld met de hele raid en komt meteen binnen.
 
-| Bron | Reputatie |
+| Bron | Reputatie (Classic Era) |
 |---|---|
 | Vanndar Stormpike, de generaal van de Alliance, doden | 389 |
 | [Captain Balinda Stonehearth](https://www.wowhead.com/forever/npc=11949) doden | 125 |
@@ -51,7 +51,7 @@ Reputatie voor kills wordt gedeeld met de hele raid en komt meteen binnen.
 
 ### Aan het einde van het gevecht
 
-| Resultaat | Reputatie |
+| Resultaat | Reputatie (Classic Era) |
 |---|---|
 | Vanndar Stormpike gedood | 36 |
 | Captain Galvangar nog in leven | 125 |
@@ -107,10 +107,11 @@ Sommige bronnen van reputatie stoppen op Exalted, dus de laatste punten voor ran
 ## De snelste weg naar Exalted
 
 1. Doe eerst de eenmalige quests: samen geven ze 500 reputatie.
-2. Help Vanndar Stormpike en Captain Balinda Stonehearth doden, en houd Captain Galvangar in leven; dat zijn de grootste bedragen per gevecht.
-3. Lever Marks of Honor per drie in, en spaar marks van alle drie de battlegrounds voor For Great Honor.
-4. Doe elke quest voor de Frostwolf Insignia zodra je standing hem opent.
-5. Van Neutral naar Exalted is 42.000 reputatie.
+2. Ga eerst voor de doelen: vernietig bunkers, verover graveyards en mijnen, en dood Lieutenants. Houd Captain Galvangar in leven.
+3. Ga niet meteen naar de General, want die geeft sinds 25 november veel minder. Duurt een match langer dan 20 minuten, dan geeft wat je op het einde bezit veel extra reputatie.
+4. Lever Marks of Honor per drie in, en spaar marks van alle drie de battlegrounds voor For Great Honor.
+5. Doe elke quest voor de Frostwolf Insignia zodra je standing hem opent.
+6. Van Neutral naar Exalted is 42.000 reputatie.
 
 ## Beloningen per standing
 

@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Guide du Sunken Temple, WoW Forever : carte, butin par boss, quêtes"
 description: "Le Sunken Temple dans WoW Forever : une carte avec les boss, une vidéo, le butin par boss, toutes les quêtes pas à pas et le parcours jusqu’à Eranikus."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: fr
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "sunken-temple"
   tab: "guide"
 ---
-Ce guide suit le donjon tel qu’il était dans Classic, avec les niveaux des boss tirés des données de Forever. Blizzard n’a pas dit si le donjon change pour Forever.
+Ce guide suit le donjon tel qu’il était dans Classic, avec les niveaux des boss tirés des données de Forever. Nouveau dans Forever : la dernière quête de classe donne les trois récompenses au lieu d’une seule.
 
 <figure class="wf-embed" data-wf-video="BnZLxHrbM6g">
   <button type="button" class="wf-embed__play">
@@ -68,9 +68,16 @@ Tuez les quatre Hakkari Bloodkeepers dès qu’ils arrivent et utilisez leur Hak
 
 ## Quêtes de classe
 
-Dans Classic, chaque classe avait une quête ici, par exemple Destroy Morphaz pour les Mages, Blood of Morphaz pour les Priests et The Green Drake pour les Hunters. On ne sait pas si ces quêtes existent dans Forever.
+Chaque classe a ici une chaîne de quêtes à partir du niveau 50, qui commence chez votre maître de classe. Dans Forever, la dernière quête donne **les trois récompenses**. Pour l’instant, la chaîne des Paladins est réservée à l’Alliance et celle des Shamans à la Horde.
+
+| Classe | À faire dans le temple |
+|---|---|
+| Druid | Tuer <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8580">Atal'alarion</a> |
+| Hunter, Mage, Priest, Rogue | Tuer <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=5719">Morphaz</a> |
+| Paladin, Shaman, Warlock, Warrior | Ramasser deux de chaque Voodoo Feather sur les gardiens trolls |
+
+Chaque étape et récompense par classe est sur la [page des quêtes](/fr/guides/dungeons/sunken-temple/quests/).
 
 ## Ce qu’on ne sait pas encore
 
-- **Le butin** : tous les objets de Classic ne sont pas encore dans les données de Forever ; la liste du butin montre ce qui manque.
-- **Les changements pour Forever** : pas encore connus. Cette page sera mise à jour dès que les joueurs les trouveront.
+- **Le butin** : la liste du butin suit les données de Forever, et tous les objets de Classic n’y sont pas.

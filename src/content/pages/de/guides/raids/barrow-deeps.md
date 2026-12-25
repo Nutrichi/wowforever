@@ -3,7 +3,7 @@ title: "Guide zu den Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: Eingänge, Bosse, The Watchers, Tür"
 description: "Der Raid Barrow Deeps in WoW Forever: die drei Eingänge, die neun Bosse, die verschlossene Tür und die Brooch of the Wardens, Ruf bei The Watchers und ihre Ringe."
 short: "Barrow Deeps"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -234,7 +234,7 @@ Die Bosse hinter der Tür ließen auch <a class="wf-wh wf-q4" href="https://www.
 
 Jeder Boss hat außerdem einen sehr seltenen Drop mit Itemlevel 75, etwa die Platten-Heilerstiefel <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; alle stehen in [unserer Liste der seltenen Raiddrops](/de/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> und <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> verdoppeln ihren Bonus in verschneiten Gebieten, und <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> kehrt mit seinem alten Set zurück. Mehr in [unserem Beitrag zur Beute](/de/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 
-Zusammen ergeben die Splitter die Brooch of the Wardens für die Tür. Der <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> startet <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>: Bring ihn zu <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring. Das [Tier-1-Set](/de/news/your-tier-1-set-is-spread-over-all-three-raids/) ist auf alle drei Raids verteilt, und jeder Token [gehört drei Klassen](/de/news/each-tier-token-is-shared-by-three-classes/).
+Zusammen ergeben die Splitter die Brooch of the Wardens für die Tür. Der <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> startet <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>: Bring ihn zu <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> in Winterspring. Das [Tier-1-Set](/de/news/your-tier-1-set-is-spread-over-all-three-raids/) ist auf alle drei Raids verteilt, und jeder Token [gehört drei Klassen](/de/news/each-tier-token-is-shared-by-three-classes/). Du [gibst sie bei Loren Ravenlock ab](/de/guides/raids/tier-1/) auf Mount Hyjal.
 
 ## Vorbereitung
 

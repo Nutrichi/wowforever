@@ -13,7 +13,7 @@ tags: ["forever", "raids"]
 featured: false
 draft: false
 ---
-> **Update 10 december:** de reeks start bij Loren Ravenlock op Mount Hyjal, en elke token vraagt twee drops uit Upper Blackrock Spire of Stratholme. Meer in [onze nieuwe post](/nl/news/tier-tokens-turn-in-at-loren-ravenlock/).
+> **Update 25 december:** elke Tier 1-token met zijn baas, zijn quest en de items die je nodig hebt, staat in [onze gids over de Tier 1-tokens](/nl/guides/raids/tier-1/).
 
 Raidbosses in World of Warcraft: Forever laten Tier Tokens vallen, niet de Tier Pieces zelf. Een token start een questreeks die eindigt met een stuk van je classset. Voor een deel van die reeks heb je een groep nodig, zegt Blizzard in de video met het launchoverzicht.
 

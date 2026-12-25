@@ -3,13 +3,13 @@ title: "Rufguide für Stormpike Guard"
 description: "Stormpike Guard in WoW Forever, auf Basis von Classic Era: Ruf aus Alterac Valley für die Allianz, Abgaben, Marks of Honor, die Quests der Stormpike Insignia und jede Belohnung pro Rufstufe."
 lang: de
 manual: true
-updated: 2026-11-26
+updated: 2026-12-25
 faction: "Stormpike Guard"
 zone: "Alterac Mountains und Alterac Valley"
 side: alliance
 start: neutral
 cap: exalted
-method: "Spiele Alterac Valley: töte Bosse und Hauptmänner, zerstöre Türme, gib Ressourcen und Marks of Honor ab und erledige die Quests der Stormpike Insignia."
+method: "Spiele Alterac Valley: zerstöre Türme, erobere und halte Friedhöfe und Minen, töte Lieutenants, gib Ressourcen und Marks of Honor ab und erledige die Quests der Stormpike Insignia."
 rewards: "Umhänge, Halsketten und Gürtel, Waffen, Nebenhandgegenstände, Munitionsbeutel, eine Standarte, ein Wappenrock und der Stormpike Battle Charger."
 sources:
   - name: "Wowhead"
@@ -39,7 +39,7 @@ In **The Headlands** im Süden der Alterac Mountains. Das Lager hat einen Eingan
 
 Ruf für Tötungen wird mit dem ganzen Schlachtzug geteilt und kommt sofort.
 
-| Quelle | Ruf |
+| Quelle | Ruf (Classic Era) |
 |---|---|
 | Drek'Thar töten, den General der Horde | 389 |
 | [Captain Galvangar](https://www.wowhead.com/forever/npc=11947) töten | 125 |
@@ -51,7 +51,7 @@ Ruf für Tötungen wird mit dem ganzen Schlachtzug geteilt und kommt sofort.
 
 ### Am Ende der Schlacht
 
-| Ergebnis | Ruf |
+| Ergebnis | Ruf (Classic Era) |
 |---|---|
 | Drek'Thar getötet | 36 |
 | Captain Balinda Stonehearth noch am Leben | 125 |
@@ -107,10 +107,11 @@ Manche Rufquellen enden auf Exalted, daher kosten die letzten Punkte für Rang 6
 ## Der schnellste Weg nach Exalted
 
 1. Erledige zuerst die einmaligen Quests: zusammen geben sie 500 Ruf.
-2. Hilf, Drek'Thar und Captain Galvangar zu töten, und halte Captain Balinda Stonehearth am Leben; das sind die größten Beträge pro Schlacht.
-3. Gib Marks of Honor in Dreiergruppen ab und spare Marks aus allen drei Schlachtfeldern für Concerted Efforts.
-4. Erledige jede Quest der Stormpike Insignia, sobald deine Rufstufe sie öffnet.
-5. Von Neutral bis Exalted sind es 42.000 Ruf.
+2. Kümmere dich zuerst um die Ziele: zerstöre Türme, erobere Friedhöfe und Minen und töte Lieutenants. Halte Captain Balinda Stonehearth am Leben.
+3. Stürme nicht gleich zum General, denn er gibt seit dem 25. November viel weniger. Dauert ein Match länger als 20 Minuten, gibt alles, was du am Ende hältst, viel zusätzlichen Ruf.
+4. Gib Marks of Honor in Dreiergruppen ab und spare Marks aus allen drei Schlachtfeldern für Concerted Efforts.
+5. Erledige jede Quest der Stormpike Insignia, sobald deine Rufstufe sie öffnet.
+6. Von Neutral bis Exalted sind es 42.000 Ruf.
 
 ## Belohnungen pro Rufstufe
 

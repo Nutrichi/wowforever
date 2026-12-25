@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Sunken Temple-gids voor WoW Forever: kaart, buit per baas, quests"
 description: "De Sunken Temple in WoW Forever: een kaart met de bazen, een video, de buit per baas, alle quests stap voor stap en de route langs de trollenwachters naar Eranikus."
 short: "Gids"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: nl
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "sunken-temple"
   tab: "guide"
 ---
-Deze gids volgt de dungeon zoals hij in Classic was, met de levels van de bazen uit de data van Forever. Of de dungeon verandert voor Forever, heeft Blizzard niet gezegd.
+Deze gids volgt de dungeon zoals hij in Classic was, met de levels van de bazen uit de data van Forever. Nieuw in Forever: de laatste classquest geeft alle drie de beloningen in plaats van een.
 
 <figure class="wf-embed" data-wf-video="BnZLxHrbM6g">
   <button type="button" class="wf-embed__play">
@@ -68,9 +68,16 @@ Dood de vier Hakkari Bloodkeepers zodra ze komen en gebruik hun Hakkari Blood op
 
 ## Classquests
 
-In Classic had elke class hier een quest, bijvoorbeeld Destroy Morphaz voor Mages, Blood of Morphaz voor Priests en The Green Drake voor Hunters. Of die quests in Forever bestaan, is niet bekend.
+Elke class heeft hier een questreeks vanaf level 50, en die begint bij je classtrainer. In Forever geeft de laatste quest **alle drie de beloningen**. Voorlopig is de reeks van de Paladin alleen voor de Alliance en die van de Shaman alleen voor de Horde.
+
+| Class | Wat je in de tempel doet |
+|---|---|
+| Druid | Dood <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8580">Atal'alarion</a> |
+| Hunter, Mage, Priest, Rogue | Dood <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=5719">Morphaz</a> |
+| Paladin, Shaman, Warlock, Warrior | Loot twee van elke Voodoo Feather bij de trollenwachters |
+
+Elke stap en beloning per class staat op de [questpagina](/nl/guides/dungeons/sunken-temple/quests/).
 
 ## Wat nog niet bekend is
 
-- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
-- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden.
+- **De loot**: de lootlijst volgt de data van Forever, en niet elk item uit Classic staat daarin.

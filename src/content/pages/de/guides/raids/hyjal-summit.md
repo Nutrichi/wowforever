@@ -3,7 +3,7 @@ title: "Guide zu Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: Zugang, 13 Bosse, Pfade, Taldramir"
 description: "Hyjal Summit in WoW Forever: wo der Raid für 20 liegt, der Flugpunkt, die 13 Bosse und drei Pfade, die Natural-Fläschchen und der legendäre Stab Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -254,7 +254,7 @@ Seit dem 14. Dezember sind die meisten Raid-Drops stärker. Items der ersten Bos
 
 Der <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278258"><img class="wf-wh__icon" src="/wh/inv_helmet_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greathelm of the Colossus</a> von Vaelorian macht deinen Charakter außerdem 10% größer, was nicht im Tooltip steht ([unser Beitrag](/de/news/the-greathelm-of-the-colossus-makes-you-bigger/)).
 
-Jeder Boss hat außerdem einen sehr seltenen Drop mit Itemlevel 75, etwa 3% pro Kill; alle stehen in [unserer Liste der seltenen Raiddrops](/de/news/every-raid-boss-has-a-rare-item-level-75-drop/). Die Corrupted-Token sind das [Tier-1-Set](/de/news/your-tier-1-set-is-spread-over-all-three-raids/): Jeder Token [gehört drei Klassen](/de/news/each-tier-token-is-shared-by-three-classes/), der Helm kommt von Onyxia, Handschuhe und Beine aus den [Barrow Deeps](/de/guides/raids/barrow-deeps/). Ein Token ist noch kein Teil: Du [gibst ihn bei Loren Ravenlock ab](/de/news/tier-tokens-turn-in-at-loren-ravenlock/) auf Mount Hyjal, und jedes Teil verlangt einen eigenen Dungeon der Stufe 60; alle sechs stehen in [unserem Beitrag zu den Tokenquests](/de/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+Jeder Boss hat außerdem einen sehr seltenen Drop mit Itemlevel 75, etwa 3% pro Kill; alle stehen in [unserer Liste der seltenen Raiddrops](/de/news/every-raid-boss-has-a-rare-item-level-75-drop/). Die Corrupted-Token sind das [Tier-1-Set](/de/news/your-tier-1-set-is-spread-over-all-three-raids/): Jeder Token [gehört drei Klassen](/de/news/each-tier-token-is-shared-by-three-classes/), der Helm kommt von Onyxia, Handschuhe und Beine aus den [Barrow Deeps](/de/guides/raids/barrow-deeps/). Ein Token ist noch kein Teil: Du [gibst ihn bei Loren Ravenlock ab](/de/guides/raids/tier-1/) auf Mount Hyjal, und jedes Teil verlangt einen eigenen Dungeon der Stufe 60.
 
 ## Vorbereitung
 

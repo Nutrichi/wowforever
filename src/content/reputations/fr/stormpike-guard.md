@@ -3,13 +3,13 @@ title: "Guide de réputation Stormpike Guard"
 description: "Stormpike Guard dans WoW Forever, sur la base de Classic Era : la réputation d'Alterac Valley pour l'Alliance, les remises, les Marks of Honor, les quêtes de la Stormpike Insignia et chaque récompense par niveau."
 lang: fr
 manual: true
-updated: 2026-11-26
+updated: 2026-12-25
 faction: "Stormpike Guard"
 zone: "Alterac Mountains et Alterac Valley"
 side: alliance
 start: neutral
 cap: exalted
-method: "Jouez Alterac Valley : tuez les boss et les capitaines, détruisez les tours, rendez des ressources et des Marks of Honor, et faites les quêtes de la Stormpike Insignia."
+method: "Jouez Alterac Valley : détruisez les tours, prenez et gardez les cimetières et les mines, tuez les Lieutenants, rendez des ressources et des Marks of Honor, et faites les quêtes de la Stormpike Insignia."
 rewards: "Des capes, des colliers et des ceintures, des armes, des objets en main gauche, des sacs de munitions, un étendard, un tabard et le Stormpike Battle Charger."
 sources:
   - name: "Wowhead"
@@ -39,7 +39,7 @@ La Stormpike Guard est une expédition de nains du clan Stormpike, originaires d
 
 La réputation des victimes est partagée par tout le raid et arrive tout de suite.
 
-| Source | Réputation |
+| Source | Réputation (Classic Era) |
 |---|---|
 | Tuer Drek'Thar, le général de la Horde | 389 |
 | Tuer [Captain Galvangar](https://www.wowhead.com/forever/npc=11947) | 125 |
@@ -51,7 +51,7 @@ La réputation des victimes est partagée par tout le raid et arrive tout de sui
 
 ### À la fin de la bataille
 
-| Résultat | Réputation |
+| Résultat | Réputation (Classic Era) |
 |---|---|
 | Drek'Thar tué | 36 |
 | Captain Balinda Stonehearth encore en vie | 125 |
@@ -107,10 +107,11 @@ Certaines sources de réputation s'arrêtent à Exalted, si bien que les dernier
 ## Le chemin le plus rapide vers Exalted
 
 1. Faites d'abord les quêtes uniques : ensemble, elles rapportent 500 points.
-2. Aidez à tuer Drek'Thar et Captain Galvangar, et gardez Captain Balinda Stonehearth en vie ; ce sont les plus gros montants par bataille.
-3. Rendez les Marks of Honor par trois, et gardez des marks des trois champs de bataille pour Concerted Efforts.
-4. Faites chaque quête de la Stormpike Insignia dès que votre niveau l'ouvre.
-5. De Neutral à Exalted, il faut 42 000 points.
+2. Visez d'abord les objectifs : détruisez les tours, prenez les cimetières et les mines, et tuez les Lieutenants. Gardez Captain Balinda Stonehearth en vie.
+3. Ne foncez pas sur le General, qui rapporte beaucoup moins depuis le 25 novembre. Si une partie dure plus de 20 minutes, ce que vous tenez à la fin rapporte beaucoup de réputation en plus.
+4. Rendez les Marks of Honor par trois, et gardez des marks des trois champs de bataille pour Concerted Efforts.
+5. Faites chaque quête de la Stormpike Insignia dès que votre niveau l'ouvre.
+6. De Neutral à Exalted, il faut 42 000 points.
 
 ## Récompenses par niveau
 

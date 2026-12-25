@@ -3,10 +3,12 @@ title: "Haustiere in WoW Forever: jeder Begleiter und wie du ihn bekommst"
 metaTitle: "Haustiere in WoW Forever: jedes Haustier und wo du es bekommst"
 description: "Jedes Haustier in den Dateien von WoW Forever, neu oder aus Classic: welcher Händler es verkauft, welches Monster es fallen lässt, welche Quest es gibt, mit einem Guide pro Haustier."
 short: "Haustiere"
-updated: 2026-09-30
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
+  - q: "Wie ruft man in WoW Forever einen Begleiter herbei?"
+    a: "Klicke mit rechts auf den Gegenstand, um das Haustier zu lernen. Öffne dann mit Shift+P das Sammlungsfenster, geh zum Pet Journal, wähle das Haustier und klicke auf Summon."
   - q: "Wie viele Haustiere gibt es in WoW Forever?"
     a: "Die Spieldateien enthalten 98 Haustiere: 40 neue und 58 aus Classic."
   - q: "Sind Haustiere in WoW Forever accountweit?"
@@ -22,7 +24,7 @@ sources:
 ---
 World of Warcraft: Forever hat 98 Haustiere in seinen Dateien: 40 neue und 58 aus Classic. Dieser Guide listet alle mit ihrer Herkunft auf, und jedes Haustier hat eine eigene Seite mit dem Gegenstand, der Quelle und den Änderungen.
 
-In WoW Forever lernst du ein Haustier: Der Gegenstand bringt es dir bei, und es wird zu einem Zauber, belegt also keinen Platz mehr in den Taschen. Das Herbeirufen ist sofort, mit einer Abklingzeit von 1,5 Sekunden.
+In WoW Forever lernst du ein Haustier: Der Gegenstand bringt es dir bei, und es wird zu einem Zauber, belegt also keinen Platz mehr in den Taschen. Das Herbeirufen ist sofort, mit einer Abklingzeit von 1,5 Sekunden. Deine Haustiere findest du im Pet Journal, im Sammlungsfenster (Shift+P): Wähle ein Haustier und klicke auf Summon. `/summonpet` mit dem Namen des Haustiers geht auch.
 
 Die Liste stammt aus den Spieldateien und der Gegenstandsdatenbank von WoW Forever. Bei Haustieren mit dem Vermerk noch nicht bekannt steckt das Haustier in den Dateien, aber woher es kommt, ist noch nicht bekannt; diese Zeilen werden aktualisiert, sobald sich das ändert.
 

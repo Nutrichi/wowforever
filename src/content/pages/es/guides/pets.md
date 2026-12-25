@@ -3,10 +3,12 @@ title: "Mascotas en WoW Forever: cada compañero y cómo conseguirlo"
 metaTitle: "Mascotas de WoW Forever: cada mascota de compañía y dónde conseguirla"
 description: "Cada mascota de compañía de los archivos de WoW Forever, nueva o de Classic: qué vendedor la vende, qué monstruo la suelta, qué misión la da, con una guía por mascota."
 short: "Mascotas"
-updated: 2026-09-30
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
+  - q: "¿Cómo se invoca un compañero en WoW Forever?"
+    a: "Haz clic derecho en el objeto para aprender la mascota. Abre luego la ventana de colecciones con Shift+P, ve al Pet Journal, elige la mascota y haz clic en Summon."
   - q: "¿Cuántas mascotas hay en WoW Forever?"
     a: "Los archivos del juego contienen 98 mascotas de compañía: 40 nuevas y 58 de Classic."
   - q: "¿Son las mascotas de toda la cuenta en WoW Forever?"
@@ -22,7 +24,7 @@ sources:
 ---
 World of Warcraft: Forever tiene 98 mascotas de compañía en sus archivos: 40 nuevas y 58 de Classic. Esta guía las recoge todas con su origen, y cada mascota tiene su propia página con el objeto, el origen y lo que cambió.
 
-En WoW Forever una mascota se aprende: el objeto la enseña y se convierte en un hechizo, así que ya no ocupa sitio en las bolsas. Invocarla es instantáneo, con un tiempo de reutilización de 1,5 segundos.
+En WoW Forever una mascota se aprende: el objeto la enseña y se convierte en un hechizo, así que ya no ocupa sitio en las bolsas. Invocarla es instantáneo, con un tiempo de reutilización de 1,5 segundos. Tus mascotas están en el Pet Journal, en la ventana de colecciones (Shift+P): elige una y haz clic en Summon. También sirve `/summonpet` con el nombre de la mascota.
 
 La lista sale de los archivos del juego y de la base de objetos de WoW Forever. En las mascotas marcadas como aún desconocidas, los archivos contienen la mascota pero aún no se sabe de dónde sale; esas filas se actualizarán en cuanto cambie.
 

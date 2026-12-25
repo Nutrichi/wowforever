@@ -3,10 +3,12 @@ title: "Pets in WoW Forever: elke companion en hoe je hem krijgt"
 metaTitle: "Pets in WoW Forever: elke companion pet en waar je hem haalt"
 description: "Elke companion pet in de bestanden van WoW Forever, nieuw en uit Classic: welke verkoper hem verkoopt, welk monster hem laat vallen, welke quest hem geeft, met een gids per pet."
 short: "Pets"
-updated: 2026-09-30
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
+  - q: "Hoe roep je een companion op in WoW Forever?"
+    a: "Klik met rechts op het item om de pet te leren. Open dan het collectievenster met Shift+P, ga naar het Pet Journal, kies de pet en klik op Summon."
   - q: "Hoeveel pets zitten er in WoW Forever?"
     a: "In de spelbestanden zitten 98 companion pets: 40 nieuwe en 58 uit Classic."
   - q: "Gelden pets voor het hele account in WoW Forever?"
@@ -22,7 +24,7 @@ sources:
 ---
 World of Warcraft: Forever heeft 98 companion pets in zijn bestanden: 40 nieuwe en 58 uit Classic. Deze gids zet ze allemaal op een rij met waar ze vandaan komen, en elke pet heeft een eigen pagina met het item, de bron en wat er veranderde.
 
-In WoW Forever leer je een pet: het item leert hem je aan en de pet wordt een spell, dus hij neemt geen plaats meer in je tassen. Oproepen gaat meteen, met een cooldown van 1,5 seconden.
+In WoW Forever leer je een pet: het item leert hem je aan en de pet wordt een spell, dus hij neemt geen plaats meer in je tassen. Oproepen gaat meteen, met een cooldown van 1,5 seconden. Je vindt je pets in het Pet Journal, in het collectievenster (Shift+P): kies een pet en klik op Summon. `/summonpet` met de naam van de pet werkt ook.
 
 De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets die als nog niet bekend staan, zit de pet in de bestanden maar is nog niet bekend waar hij vandaan komt; die rijen worden bijgewerkt zodra dat verandert.
 

@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los nueve jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
@@ -234,7 +234,7 @@ Los jefes tras la puerta también soltaron <a class="wf-wh wf-q4" href="https://
 
 Cada jefe tiene además un botín muy raro de nivel 75, como las botas de placas de sanador <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279496"><img class="wf-wh__icon" src="/wh/inv_boots_plate_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Broodweaver's Sabatons</a>; todos están en [nuestra lista de botines raros de banda](/es/news/every-raid-boss-has-a-rare-item-level-75-drop/). <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278656"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_16.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowrunners</a> y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278611"><img class="wf-wh__icon" src="/wh/inv_pants_mail_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Legguards of Bitter Cold</a> duplican su bonificación en zonas nevadas, y <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=18204"><img class="wf-wh__icon" src="/wh/inv_misc_cape_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eskhandar's Pelt</a> vuelve con su antiguo conjunto. Más en [nuestra noticia sobre el botín](/es/news/barrow-deeps-loot-brings-back-eskhandars-pelt/).
 
-Juntos, los fragmentos forman el Brooch of the Wardens para la puerta. La <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> inicia <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>: llévala a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> en Winterspring. El [conjunto Tier 1](/es/news/your-tier-1-set-is-spread-over-all-three-raids/) está repartido entre las tres bandas, y cada token lo [comparten tres clases](/es/news/each-tier-token-is-shared-by-three-classes/).
+Juntos, los fragmentos forman el Brooch of the Wardens para la puerta. La <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=277154"><img class="wf-wh__icon" src="/wh/inv_misc_gem_saphirerough_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gemstone</a> inicia <a href="https://www.wowhead.com/forever/quest=96265">Secret of the Barrow Deeps</a>: llévala a <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=268606">Thera Duskwhisper</a> en Winterspring. El [conjunto Tier 1](/es/news/your-tier-1-set-is-spread-over-all-three-raids/) está repartido entre las tres bandas, y cada token lo [comparten tres clases](/es/news/each-tier-token-is-shared-by-three-classes/). Se [entregan a Loren Ravenlock](/es/guides/raids/tier-1/) en Mount Hyjal.
 
 ## Preparación
 

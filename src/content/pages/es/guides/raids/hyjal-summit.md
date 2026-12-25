@@ -3,7 +3,7 @@ title: "Guía de Hyjal Summit en WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: acceso, 13 jefes, caminos, Taldramir"
 description: "Hyjal Summit en WoW Forever: dónde está la banda para 20, el punto de vuelo, los 13 jefes y tres caminos, los frascos Natural y el bastón legendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
@@ -254,7 +254,7 @@ Desde el 14 de diciembre la mayoría del botín de banda es más fuerte. Los obj
 
 El <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278258"><img class="wf-wh__icon" src="/wh/inv_helmet_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greathelm of the Colossus</a> de Vaelorian también agranda a tu personaje un 10%, algo que el tooltip no dice ([nuestro artículo](/es/news/the-greathelm-of-the-colossus-makes-you-bigger/)).
 
-Cada jefe tiene además un botín muy raro de nivel 75, un 3% por muerte más o menos; todos están en [nuestra lista de botines raros de banda](/es/news/every-raid-boss-has-a-rare-item-level-75-drop/). Los tokens Corrupted son el [conjunto Tier 1](/es/news/your-tier-1-set-is-spread-over-all-three-raids/): cada uno lo [comparten tres clases](/es/news/each-tier-token-is-shared-by-three-classes/), el yelmo viene de Onyxia, los guantes y las piernas de las [Barrow Deeps](/es/guides/raids/barrow-deeps/). Un token aún no es una pieza: se [entrega a Loren Ravenlock](/es/news/tier-tokens-turn-in-at-loren-ravenlock/) en Mount Hyjal, y cada pieza pide su propia mazmorra de nivel 60; las seis están en [nuestra noticia sobre las misiones de los tokens](/es/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+Cada jefe tiene además un botín muy raro de nivel 75, un 3% por muerte más o menos; todos están en [nuestra lista de botines raros de banda](/es/news/every-raid-boss-has-a-rare-item-level-75-drop/). Los tokens Corrupted son el [conjunto Tier 1](/es/news/your-tier-1-set-is-spread-over-all-three-raids/): cada uno lo [comparten tres clases](/es/news/each-tier-token-is-shared-by-three-classes/), el yelmo viene de Onyxia, los guantes y las piernas de las [Barrow Deeps](/es/guides/raids/barrow-deeps/). Un token aún no es una pieza: se [entrega a Loren Ravenlock](/es/guides/raids/tier-1/) en Mount Hyjal, y cada pieza pide su propia mazmorra de nivel 60.
 
 ## Preparación
 

@@ -3,10 +3,12 @@ title: "Mascottes dans WoW Forever : chaque compagnon et comment l'obtenir"
 metaTitle: "Mascottes de WoW Forever : chaque compagnon et où l'obtenir"
 description: "Chaque mascotte de compagnie des fichiers de WoW Forever, nouvelle ou de Classic : quel marchand la vend, quel monstre la laisse tomber, quelle quête la donne, avec un guide par mascotte."
 short: "Mascottes"
-updated: 2026-09-30
+updated: 2026-12-25
 lang: fr
 manual: true
 faq:
+  - q: "Comment invoquer un compagnon dans WoW Forever ?"
+    a: "Faites un clic droit sur l'objet pour apprendre la mascotte. Ouvrez ensuite la fenêtre des collections avec Shift+P, allez dans le Pet Journal, choisissez la mascotte et cliquez sur Summon."
   - q: "Combien de mascottes compte WoW Forever ?"
     a: "Les fichiers du jeu contiennent 98 mascottes de compagnie : 40 nouvelles et 58 de Classic."
   - q: "Les mascottes valent-elles pour tout le compte dans WoW Forever ?"
@@ -22,7 +24,7 @@ sources:
 ---
 World of Warcraft: Forever compte 98 mascottes de compagnie dans ses fichiers : 40 nouvelles et 58 de Classic. Ce guide les recense toutes avec leur origine, et chaque mascotte a sa propre page avec l'objet, la source et ce qui a changé.
 
-Dans WoW Forever, une mascotte s'apprend : l'objet l'enseigne et elle devient un sort, donc elle ne prend plus de place dans les sacs. L'invocation est instantanée, avec un temps de recharge de 1,5 seconde.
+Dans WoW Forever, une mascotte s'apprend : l'objet l'enseigne et elle devient un sort, donc elle ne prend plus de place dans les sacs. L'invocation est instantanée, avec un temps de recharge de 1,5 seconde. Vos mascottes sont dans le Pet Journal, dans la fenêtre des collections (Shift+P) : choisissez-en une et cliquez sur Summon. `/summonpet` suivi du nom de la mascotte marche aussi.
 
 La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour les mascottes marquées comme pas encore connues, les fichiers contiennent la mascotte mais on ne sait pas encore d'où elle vient ; ces lignes seront mises à jour dès que cela change.
 

@@ -3,7 +3,7 @@ title: "Guide de Hyjal Summit dans WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit : accès, 13 boss, chemins, Taldramir"
 description: "Hyjal Summit dans WoW Forever : où se trouve le raid à 20, le point de vol, les 13 boss et les trois chemins, les flacons Natural et le bâton légendaire Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: fr
 manual: true
 faq:
@@ -254,7 +254,7 @@ Depuis le 14 décembre, la plupart des butins de raid sont plus forts. Les objet
 
 Le <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278258"><img class="wf-wh__icon" src="/wh/inv_helmet_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greathelm of the Colossus</a> de Vaelorian rend aussi ton personnage 10 % plus grand, ce que l'infobulle ne dit pas ([notre article](/fr/news/the-greathelm-of-the-colossus-makes-you-bigger/)).
 
-Chaque boss a aussi un butin très rare de niveau 75, environ 3 % par victoire ; ils sont tous dans [notre liste des butins rares de raid](/fr/news/every-raid-boss-has-a-rare-item-level-75-drop/). Les tokens Corrupted forment le [set Tier 1](/fr/news/your-tier-1-set-is-spread-over-all-three-raids/) : chacun est [partagé par trois classes](/fr/news/each-tier-token-is-shared-by-three-classes/), le casque vient d'Onyxia, les gants et les jambières des [Barrow Deeps](/fr/guides/raids/barrow-deeps/). Un token n'est pas encore une pièce : il se [rend à Loren Ravenlock](/fr/news/tier-tokens-turn-in-at-loren-ravenlock/) sur Mount Hyjal, et chaque pièce demande son propre donjon de niveau 60 ; les six sont dans [notre article sur les quêtes des tokens](/fr/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+Chaque boss a aussi un butin très rare de niveau 75, environ 3 % par victoire ; ils sont tous dans [notre liste des butins rares de raid](/fr/news/every-raid-boss-has-a-rare-item-level-75-drop/). Les tokens Corrupted forment le [set Tier 1](/fr/news/your-tier-1-set-is-spread-over-all-three-raids/) : chacun est [partagé par trois classes](/fr/news/each-tier-token-is-shared-by-three-classes/), le casque vient d'Onyxia, les gants et les jambières des [Barrow Deeps](/fr/guides/raids/barrow-deeps/). Un token n'est pas encore une pièce : il se [rend à Loren Ravenlock](/fr/guides/raids/tier-1/) sur Mount Hyjal, et chaque pièce demande son propre donjon de niveau 60.
 
 ## Préparation
 

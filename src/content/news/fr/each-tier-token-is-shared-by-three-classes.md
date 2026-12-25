@@ -13,7 +13,7 @@ tags: ["forever", "raid"]
 featured: false
 draft: false
 ---
-> **Mise à jour du 10 décembre, après-midi :** les tokens de torse tombent sur The Wild King dans Hyjal Summit, et chaque token se rend à Loren Ravenlock avec deux butins de donjon. Plus dans [notre nouvel article](/fr/news/tier-tokens-turn-in-at-loren-ravenlock/).
+> **Mise à jour du 25 décembre :** chaque token Tier 1 avec son boss, sa quête et les objets à apporter est dans [notre guide des tokens Tier 1](/fr/guides/raids/tier-1/).
 
 Le set Tier 1 de World of Warcraft: Forever tombe sous forme de tokens, et chaque token est partagé par trois classes. C'est ce qu'a montré le premier soir de raid. Le casque vient d'Onyxia, les épaules et les bottes de Hyjal Summit, tous de niveau d'objet 65.
 

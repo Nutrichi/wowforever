@@ -3,9 +3,11 @@ title: "Pets in WoW Forever: every companion and how to get it"
 metaTitle: "WoW Forever pets: every companion pet and where to get it"
 description: "Every companion pet in the files of WoW Forever, new and from Classic: which vendor sells it, which monster drops it, which quest gives it, with a guide per pet."
 short: "Pets"
-updated: 2026-09-30
+updated: 2026-12-25
 lang: en
 faq:
+  - q: "How do you summon a companion in WoW Forever?"
+    a: "Right-click the item to learn the pet. Then open the collections window with Shift+P, go to the Pet Journal, choose the pet and click Summon."
   - q: "How many pets are in WoW Forever?"
     a: "98 companion pets are in the game files: 40 new ones and 58 from Classic."
   - q: "Are pets account-wide in WoW Forever?"
@@ -21,7 +23,7 @@ sources:
 ---
 World of Warcraft: Forever has 98 companion pets in its files: 40 new ones and 58 from Classic. This guide lists all of them with where they come from, and every pet has a page of its own with the item, the source and what changed.
 
-In WoW Forever you learn a pet: the item teaches it and the pet becomes a spell, so it no longer takes a spot in your bags. Summoning is instant, with a cooldown of 1.5 seconds.
+In WoW Forever you learn a pet: the item teaches it and the pet becomes a spell, so it no longer takes a spot in your bags. Summoning is instant, with a cooldown of 1.5 seconds. You find your pets in the Pet Journal, in the collections window (Shift+P): choose a pet and click Summon. Typing `/summonpet` and the name of the pet works too.
 
 The list comes from the game files and the item database of WoW Forever. For pets marked as not known yet, the files hold the pet but where it comes from is not known yet; those rows get updated as soon as that changes.
 

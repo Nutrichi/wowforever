@@ -3,10 +3,12 @@ title: "Mascotte in WoW Forever: ogni compagno e come ottenerlo"
 metaTitle: "Mascotte di WoW Forever: ogni mascotte da compagnia e dove trovarla"
 description: "Ogni mascotte da compagnia nei file di WoW Forever, nuova o da Classic: quale mercante la vende, quale mostro la lascia cadere, quale missione la dà, con una guida per mascotte."
 short: "Mascotte"
-updated: 2026-09-30
+updated: 2026-12-25
 lang: it
 manual: true
 faq:
+  - q: "Come si evoca un compagno in WoW Forever?"
+    a: "Fai clic destro sull'oggetto per imparare la mascotte. Poi apri la finestra delle collezioni con Shift+P, vai al Pet Journal, scegli la mascotte e fai clic su Summon."
   - q: "Quante mascotte ci sono in WoW Forever?"
     a: "I file di gioco contengono 98 mascotte da compagnia: 40 nuove e 58 da Classic."
   - q: "Le mascotte valgono per tutto l'account in WoW Forever?"
@@ -22,7 +24,7 @@ sources:
 ---
 World of Warcraft: Forever ha 98 mascotte da compagnia nei suoi file: 40 nuove e 58 da Classic. Questa guida le elenca tutte con la loro provenienza, e ogni mascotte ha una pagina propria con l'oggetto, la fonte e cosa è cambiato.
 
-In WoW Forever una mascotte si impara: l'oggetto la insegna e diventa un incantesimo, quindi non occupa più spazio nelle borse. Evocarla è istantaneo, con un tempo di recupero di 1,5 secondi.
+In WoW Forever una mascotte si impara: l'oggetto la insegna e diventa un incantesimo, quindi non occupa più spazio nelle borse. Evocarla è istantaneo, con un tempo di recupero di 1,5 secondi. Le tue mascotte sono nel Pet Journal, nella finestra delle collezioni (Shift+P): scegline una e fai clic su Summon. Funziona anche `/summonpet` con il nome della mascotte.
 
 La lista viene dai file di gioco e dal database degli oggetti di WoW Forever. Per le mascotte segnate come non ancora note, i file contengono la mascotte ma non si sa ancora da dove venga; quelle righe verranno aggiornate appena cambierà.
 

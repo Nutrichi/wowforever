@@ -3,13 +3,13 @@ title: "Guía de reputación de Stormpike Guard"
 description: "Stormpike Guard en WoW Forever, a partir de Classic Era: la reputación de Alterac Valley para la Alianza, las entregas, las Marks of Honor, las misiones de la Stormpike Insignia y cada recompensa por nivel."
 lang: es
 manual: true
-updated: 2026-11-26
+updated: 2026-12-25
 faction: "Stormpike Guard"
 zone: "Alterac Mountains y Alterac Valley"
 side: alliance
 start: neutral
 cap: exalted
-method: "Juega Alterac Valley: mata jefes y capitanes, destruye torres, entrega recursos y Marks of Honor, y haz las misiones de la Stormpike Insignia."
+method: "Juega Alterac Valley: destruye torres, toma y conserva cementerios y minas, mata Lieutenants, entrega recursos y Marks of Honor, y haz las misiones de la Stormpike Insignia."
 rewards: "Capas, collares y cinturones, armas, objetos de mano izquierda, bolsas de munición, un estandarte, un tabardo y el Stormpike Battle Charger."
 sources:
   - name: "Wowhead"
@@ -39,7 +39,7 @@ En **The Headlands**, al sur de las Alterac Mountains. La base tiene una entrada
 
 La reputación por muertes se reparte entre toda la banda y llega al momento.
 
-| Fuente | Reputación |
+| Fuente | Reputación (Classic Era) |
 |---|---|
 | Matar a Drek'Thar, el general de la Horda | 389 |
 | Matar a [Captain Galvangar](https://www.wowhead.com/forever/npc=11947) | 125 |
@@ -51,7 +51,7 @@ La reputación por muertes se reparte entre toda la banda y llega al momento.
 
 ### Al final de la batalla
 
-| Resultado | Reputación |
+| Resultado | Reputación (Classic Era) |
 |---|---|
 | Drek'Thar muerto | 36 |
 | Captain Balinda Stonehearth sigue con vida | 125 |
@@ -107,10 +107,11 @@ Algunas fuentes de reputación se detienen en Exalted, así que los últimos pun
 ## El camino más rápido a Exalted
 
 1. Haz primero las misiones únicas: juntas dan 500 de reputación.
-2. Ayuda a matar a Drek'Thar y a Captain Galvangar, y mantén con vida a Captain Balinda Stonehearth; son las cantidades más grandes por batalla.
-3. Entrega las Marks of Honor de tres en tres, y guarda marks de los tres campos de batalla para Concerted Efforts.
-4. Haz cada misión de la Stormpike Insignia en cuanto tu nivel la abra.
-5. De Neutral a Exalted hay 42.000 de reputación.
+2. Ve primero a por los objetivos: destruye torres, toma cementerios y minas, y mata Lieutenants. Mantén con vida a Captain Balinda Stonehearth.
+3. No corras a por el General, que da mucho menos desde el 25 de noviembre. Si una partida dura más de 20 minutos, lo que controlas al final da mucha reputación extra.
+4. Entrega las Marks of Honor de tres en tres, y guarda marks de los tres campos de batalla para Concerted Efforts.
+5. Haz cada misión de la Stormpike Insignia en cuanto tu nivel la abra.
+6. De Neutral a Exalted hay 42.000 de reputación.
 
 ## Recompensas por nivel
 

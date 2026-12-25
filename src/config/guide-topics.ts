@@ -80,7 +80,7 @@ export const topics: Topic[] = [
     featured: ['raids/onyxias-lair', 'raids/barrow-deeps', 'raids/hyjal-summit', 'raids/taldramir'],
     groups: [
       { key: 'raids', cards: ['raids/onyxias-lair', 'raids/barrow-deeps', 'raids/hyjal-summit'] },
-      { key: 'ready', cards: ['dungeon-set-2', 'raids/taldramir', 'raids/quelshalla', 'raid-consumables'] },
+      { key: 'ready', cards: ['raids/tier-1', 'dungeon-set-2', 'raids/taldramir', 'raids/quelshalla', 'raid-consumables'] },
     ],
   },
   {

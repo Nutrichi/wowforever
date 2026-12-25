@@ -2,13 +2,13 @@
 title: "Stormpike Guard reputation guide"
 description: "Stormpike Guard in WoW Forever, based on Classic Era: reputation from Alterac Valley for the Alliance, turn-ins, Marks of Honor, the Stormpike Insignia quests and every reward per standing."
 lang: en
-updated: 2026-11-26
+updated: 2026-12-25
 faction: "Stormpike Guard"
 zone: "Alterac Mountains and Alterac Valley"
 side: alliance
 start: neutral
 cap: exalted
-method: "Play Alterac Valley: kill bosses and captains, destroy towers, turn in resources and Marks of Honor, and do the Stormpike Insignia quests."
+method: "Play Alterac Valley: destroy towers, take and hold graveyards and mines, kill Lieutenants, turn in resources and Marks of Honor, and do the Stormpike Insignia quests."
 rewards: "Cloaks, pendants and belts, weapons, off-hands, ammo bags, a battle standard, a tabard and the Stormpike Battle Charger."
 sources:
   - name: "Wowhead"
@@ -38,7 +38,7 @@ At **The Headlands** in the south of the Alterac Mountains. The base has an entr
 
 Reputation for kills is shared by the whole raid and comes in at once.
 
-| Source | Reputation |
+| Source | Reputation (Classic Era) |
 |---|---|
 | Killing Drek'Thar, the Horde general | 389 |
 | Killing [Captain Galvangar](https://www.wowhead.com/forever/npc=11947) | 125 |
@@ -50,7 +50,7 @@ Reputation for kills is shared by the whole raid and comes in at once.
 
 ### At the end of the battle
 
-| Result | Reputation |
+| Result | Reputation (Classic Era) |
 |---|---|
 | Drek'Thar killed | 36 |
 | Captain Balinda Stonehearth still alive | 125 |
@@ -106,10 +106,11 @@ Some sources of reputation stop at Exalted, so the last points for rank 6 take a
 ## The fastest way to Exalted
 
 1. Do the one-time quests first: together they give 500 reputation.
-2. Help kill Drek'Thar and Captain Galvangar, and keep Captain Balinda Stonehearth alive; those are the biggest amounts per battle.
-3. Turn in Marks of Honor in threes, and keep marks from all three battlegrounds for Concerted Efforts.
-4. Do each Stormpike Insignia quest as soon as your standing opens it.
-5. Neutral to Exalted is 42,000 reputation.
+2. Go for the objectives first: destroy towers, take graveyards and mines, and kill Lieutenants. Keep Captain Balinda Stonehearth alive.
+3. Do not rush to the General, who gives a lot less since 25 November. Once a match lasts more than 20 minutes, what you hold at the end gives a lot of extra reputation.
+4. Turn in Marks of Honor in threes, and keep marks from all three battlegrounds for Concerted Efforts.
+5. Do each Stormpike Insignia quest as soon as your standing opens it.
+6. Neutral to Exalted is 42,000 reputation.
 
 ## Rewards per standing
 

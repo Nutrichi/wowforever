@@ -12,7 +12,7 @@ tags: ["forever", "raids"]
 featured: false
 draft: false
 ---
-> **Update 10 December:** the chain starts at Loren Ravenlock on Mount Hyjal, and each token needs two drops from Upper Blackrock Spire or Stratholme. More in [our new post](/news/tier-tokens-turn-in-at-loren-ravenlock/).
+> **Update 25 December:** every Tier 1 token with its boss, its quest and the items you need is in [our guide to the Tier 1 tokens](/guides/raids/tier-1/).
 
 Raid bosses in World of Warcraft: Forever drop Tier Tokens, not the Tier Pieces themselves. A token starts a quest chain that ends with a piece of your class set. Some steps of that chain need a group, says Blizzard in the launch overview video.
 

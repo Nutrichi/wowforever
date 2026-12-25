@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Sunken-Temple-Guide für WoW Forever: Karte, Beute pro Boss, Quests"
 description: "Der Sunken Temple in WoW Forever: eine Karte mit den Bossen, ein Video, die Beute pro Boss, alle Quests Schritt für Schritt und die Route zu Eranikus."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: de
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "sunken-temple"
   tab: "guide"
 ---
-Dieser Guide folgt dem Dungeon, wie er in Classic war, mit den Leveln der Bosse aus den Daten von Forever. Ob sich der Dungeon für Forever ändert, hat Blizzard nicht gesagt.
+Dieser Guide folgt dem Dungeon, wie er in Classic war, mit den Leveln der Bosse aus den Daten von Forever. Neu in Forever: Die letzte Klassenquest gibt alle drei Belohnungen statt einer.
 
 <figure class="wf-embed" data-wf-video="BnZLxHrbM6g">
   <button type="button" class="wf-embed__play">
@@ -68,9 +68,16 @@ Töte die vier Hakkari Bloodkeepers, sobald sie kommen, und nutze ihr Hakkari Bl
 
 ## Klassenquests
 
-In Classic hatte hier jede Klasse eine Quest, etwa Destroy Morphaz für Mages, Blood of Morphaz für Priests und The Green Drake für Hunters. Ob es diese Quests in Forever gibt, ist nicht bekannt.
+Jede Klasse hat hier ab Stufe 50 eine Questreihe, und sie beginnt bei deinem Klassenlehrer. In Forever gibt die letzte Quest **alle drei Belohnungen**. Vorerst ist die Reihe der Paladins nur für die Allianz und die der Shamans nur für die Horde.
+
+| Klasse | Was du im Tempel tust |
+|---|---|
+| Druid | Töte <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8580">Atal'alarion</a> |
+| Hunter, Mage, Priest, Rogue | Töte <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=5719">Morphaz</a> |
+| Paladin, Shaman, Warlock, Warrior | Hol dir zwei von jeder Voodoo Feather bei den Trollwächtern |
+
+Jeder Schritt und jede Belohnung pro Klasse steht auf der [Questseite](/de/guides/dungeons/sunken-temple/quests/).
 
 ## Was noch nicht bekannt ist
 
-- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
-- **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden.
+- **Die Beute**: Die Beuteliste folgt den Daten von Forever, und nicht jeder Gegenstand aus Classic steht darin.

@@ -3,7 +3,7 @@ title: "Hyjal Summit guide for WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: location, 13 bosses, paths, Taldramir"
 description: "Hyjal Summit in WoW Forever: where the raid for 20 is, the flight path, the 13 bosses and three paths, the Natural flasks and the legendary staff Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: en
 faq:
   - q: "How many bosses does Hyjal Summit have?"
@@ -253,7 +253,7 @@ Since 14 December most raid drops are stronger. Items from the first bosses got 
 
 The <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278258"><img class="wf-wh__icon" src="/wh/inv_helmet_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greathelm of the Colossus</a> of Vaelorian also makes your character 10% larger, which the tooltip does not say ([our post](/news/the-greathelm-of-the-colossus-makes-you-bigger/)).
 
-Every boss also has one very rare drop of item level 75, about 3% per kill; all of them are in [our list of the rare raid drops](/news/every-raid-boss-has-a-rare-item-level-75-drop/). The Corrupted tokens are the [Tier 1 set](/news/your-tier-1-set-is-spread-over-all-three-raids/): each is [shared by three classes](/news/each-tier-token-is-shared-by-three-classes/), the helm comes from Onyxia, the gloves and legs from the [Barrow Deeps](/guides/raids/barrow-deeps/). A token is not a piece yet: you [turn it in at Loren Ravenlock](/news/tier-tokens-turn-in-at-loren-ravenlock/) on Mount Hyjal, and every piece needs its own level 60 dungeon; all six are in [our post about the token quests](/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+Every boss also has one very rare drop of item level 75, about 3% per kill; all of them are in [our list of the rare raid drops](/news/every-raid-boss-has-a-rare-item-level-75-drop/). The Corrupted tokens are the [Tier 1 set](/news/your-tier-1-set-is-spread-over-all-three-raids/): each is [shared by three classes](/news/each-tier-token-is-shared-by-three-classes/), the helm comes from Onyxia, the gloves and legs from the [Barrow Deeps](/guides/raids/barrow-deeps/). A token is not a piece yet: you [turn it in at Loren Ravenlock](/guides/raids/tier-1/) on Mount Hyjal, and every piece needs its own level 60 dungeon.
 
 ## Preparation
 

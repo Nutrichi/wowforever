@@ -3,7 +3,7 @@ title: "Gids voor Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: ligging, 13 bazen, paden, Taldramir"
 description: "Hyjal Summit in WoW Forever: waar de raid voor 20 ligt, het vliegpunt, de 13 bazen en drie paden, de Natural-flasks en de legendarische staf Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
@@ -254,7 +254,7 @@ Sinds 14 december zijn de meeste raiddrops sterker. Items van de eerste bazen kr
 
 De <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278258"><img class="wf-wh__icon" src="/wh/inv_helmet_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greathelm of the Colossus</a> van Vaelorian maakt je personage ook 10% groter, wat niet op de tooltip staat ([onze post](/nl/news/the-greathelm-of-the-colossus-makes-you-bigger/)).
 
-Elke baas heeft ook één heel zeldzame drop van item level 75, ongeveer 3% per kill; ze staan allemaal in [onze lijst van de zeldzame raiddrops](/nl/news/every-raid-boss-has-a-rare-item-level-75-drop/). De Corrupted-tokens zijn de [Tier 1-set](/nl/news/your-tier-1-set-is-spread-over-all-three-raids/): elke token is [van drie classes samen](/nl/news/each-tier-token-is-shared-by-three-classes/), de helm komt van Onyxia, de handschoenen en de broek uit de [Barrow Deeps](/nl/guides/raids/barrow-deeps/). Een token is nog geen stuk: je [levert hem in bij Loren Ravenlock](/nl/news/tier-tokens-turn-in-at-loren-ravenlock/) op Mount Hyjal, en elk stuk vraagt een eigen dungeon van level 60; alle zes staan in [onze post over de tokenquests](/nl/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+Elke baas heeft ook één heel zeldzame drop van item level 75, ongeveer 3% per kill; ze staan allemaal in [onze lijst van de zeldzame raiddrops](/nl/news/every-raid-boss-has-a-rare-item-level-75-drop/). De Corrupted-tokens zijn de [Tier 1-set](/nl/news/your-tier-1-set-is-spread-over-all-three-raids/): elke token is [van drie classes samen](/nl/news/each-tier-token-is-shared-by-three-classes/), de helm komt van Onyxia, de handschoenen en de broek uit de [Barrow Deeps](/nl/guides/raids/barrow-deeps/). Een token is nog geen stuk: je [levert hem in bij Loren Ravenlock](/nl/guides/raids/tier-1/) op Mount Hyjal, en elk stuk vraagt een eigen dungeon van level 60.
 
 ## Voorbereiding
 

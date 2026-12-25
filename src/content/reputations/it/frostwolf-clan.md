@@ -3,13 +3,13 @@ title: "Guida alla reputazione Frostwolf Clan"
 description: "Frostwolf Clan in WoW Forever, sulla base di Classic Era: la reputazione di Alterac Valley per l'Orda, le consegne, i Marks of Honor, le missioni della Frostwolf Insignia e ogni ricompensa per livello."
 lang: it
 manual: true
-updated: 2026-11-26
+updated: 2026-12-25
 faction: "Frostwolf Clan"
 zone: "Alterac Mountains e Alterac Valley"
 side: horde
 start: neutral
 cap: exalted
-method: "Gioca ad Alterac Valley: uccidi boss e capitani, distruggi bunker, consegna risorse e Marks of Honor, e fai le missioni della Frostwolf Insignia."
+method: "Gioca ad Alterac Valley: distruggi bunker, prendi e tieni cimiteri e miniere, uccidi Lieutenants, consegna risorse e Marks of Honor, e fai le missioni della Frostwolf Insignia."
 rewards: "Mantelli, collane e cinture, armi, oggetti per la mano secondaria, borse per munizioni, uno stendardo, un tabard e il Horn of the Frostwolf Howler."
 sources:
   - name: "Wowhead"
@@ -39,7 +39,7 @@ A **The Uplands**, nell'est delle Alterac Mountains. La base ha un ingresso per 
 
 La reputazione per le uccisioni è divisa tra tutto il raid e arriva subito.
 
-| Fonte | Reputazione |
+| Fonte | Reputazione (Classic Era) |
 |---|---|
 | Uccidere Vanndar Stormpike, il generale dell'Alleanza | 389 |
 | Uccidere [Captain Balinda Stonehearth](https://www.wowhead.com/forever/npc=11949) | 125 |
@@ -51,7 +51,7 @@ La reputazione per le uccisioni è divisa tra tutto il raid e arriva subito.
 
 ### Alla fine della battaglia
 
-| Risultato | Reputazione |
+| Risultato | Reputazione (Classic Era) |
 |---|---|
 | Vanndar Stormpike ucciso | 36 |
 | Captain Galvangar ancora vivo | 125 |
@@ -107,10 +107,11 @@ Alcune fonti di reputazione si fermano a Exalted, quindi gli ultimi punti per il
 ## La via più rapida verso Exalted
 
 1. Fai prima le missioni singole: insieme danno 500 punti.
-2. Aiuta a uccidere Vanndar Stormpike e Captain Balinda Stonehearth, e tieni in vita Captain Galvangar; sono gli importi più grandi per battaglia.
-3. Consegna i Marks of Honor a tre a tre, e conserva marks di tutti e tre i campi di battaglia per For Great Honor.
-4. Fai ogni missione della Frostwolf Insignia appena il tuo livello la apre.
-5. Da Neutral a Exalted servono 42.000 punti.
+2. Punta prima agli obiettivi: distruggi bunker, prendi cimiteri e miniere, e uccidi Lieutenants. Tieni in vita Captain Galvangar.
+3. Non correre dal General, che dal 25 novembre dà molto meno. Se una partita dura più di 20 minuti, quello che tieni alla fine dà molta reputazione in più.
+4. Consegna i Marks of Honor a tre a tre, e conserva marks di tutti e tre i campi di battaglia per For Great Honor.
+5. Fai ogni missione della Frostwolf Insignia appena il tuo livello la apre.
+6. Da Neutral a Exalted servono 42.000 punti.
 
 ## Ricompense per livello
 

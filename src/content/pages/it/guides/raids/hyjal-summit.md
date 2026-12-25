@@ -3,7 +3,7 @@ title: "Guida a Hyjal Summit in WoW Forever"
 metaTitle: "WoW Forever Hyjal Summit: accesso, 13 boss, percorsi, Taldramir"
 description: "Hyjal Summit in WoW Forever: dove si trova l’incursione da 20, il punto di volo, i 13 boss e i tre percorsi, le fiale Natural e il bastone leggendario Taldramir."
 short: "Hyjal Summit"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: it
 manual: true
 faq:
@@ -254,7 +254,7 @@ Dal 14 dicembre la maggior parte del bottino delle incursioni è più forte. Gli
 
 Il <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278258"><img class="wf-wh__icon" src="/wh/inv_helmet_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greathelm of the Colossus</a> di Vaelorian rende anche il tuo personaggio più grande del 10%, cosa che il tooltip non dice ([il nostro articolo](/it/news/the-greathelm-of-the-colossus-makes-you-bigger/)).
 
-Ogni boss ha anche un bottino rarissimo di livello 75, circa il 3% per uccisione; sono tutti nella [nostra lista dei bottini rari delle incursioni](/it/news/every-raid-boss-has-a-rare-item-level-75-drop/). I token Corrupted sono il [set Tier 1](/it/news/your-tier-1-set-is-spread-over-all-three-raids/): ognuno è [condiviso da tre classi](/it/news/each-tier-token-is-shared-by-three-classes/), l'elmo viene da Onyxia, i guanti e i gambali dalle [Barrow Deeps](/it/guides/raids/barrow-deeps/). Un token non è ancora un pezzo: si [consegna a Loren Ravenlock](/it/news/tier-tokens-turn-in-at-loren-ravenlock/) su Mount Hyjal, e ogni pezzo chiede un proprio dungeon di livello 60; tutti e sei sono nel [nostro articolo sulle missioni dei token](/it/news/tier-1-gloves-and-legs-drop-in-the-barrow-deeps/).
+Ogni boss ha anche un bottino rarissimo di livello 75, circa il 3% per uccisione; sono tutti nella [nostra lista dei bottini rari delle incursioni](/it/news/every-raid-boss-has-a-rare-item-level-75-drop/). I token Corrupted sono il [set Tier 1](/it/news/your-tier-1-set-is-spread-over-all-three-raids/): ognuno è [condiviso da tre classi](/it/news/each-tier-token-is-shared-by-three-classes/), l'elmo viene da Onyxia, i guanti e i gambali dalle [Barrow Deeps](/it/guides/raids/barrow-deeps/). Un token non è ancora un pezzo: si [consegna a Loren Ravenlock](/it/guides/raids/tier-1/) su Mount Hyjal, e ogni pezzo chiede un proprio dungeon di livello 60.
 
 ## Preparazione
 

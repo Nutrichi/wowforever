@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Sunken Temple guide for WoW Forever: map, boss loot and quests"
 description: "The Sunken Temple in WoW Forever: a map with the bosses, a video, the loot per boss, all quests step by step and the route past the troll guardians to Eranikus."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-25
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -12,7 +12,7 @@ dungeon:
   slug: "sunken-temple"
   tab: "guide"
 ---
-This guide follows the dungeon as it was in Classic, with the boss levels from the Forever data. Blizzard has not said whether the dungeon changes for Forever.
+This guide follows the dungeon as it was in Classic, with the boss levels from the Forever data. New in Forever: the last class quest gives all three rewards instead of one.
 
 <figure class="wf-embed" data-wf-video="BnZLxHrbM6g">
   <button type="button" class="wf-embed__play">
@@ -67,9 +67,16 @@ Kill the four Hakkari Bloodkeepers as they come and use their Hakkari Blood on t
 
 ## Class quests
 
-In Classic every class had a quest here, for example Destroy Morphaz for Mages, Blood of Morphaz for Priests and The Green Drake for Hunters. Whether these quests exist in Forever is not known.
+Every class has a quest chain here from level 50, and it starts at your class trainer. In Forever the last quest gives **all three rewards**. For now the Paladin chain is for the Alliance only and the Shaman chain for the Horde only.
+
+| Class | What you do in the temple |
+|---|---|
+| Druid | Kill <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8580">Atal'alarion</a> |
+| Hunter, Mage, Priest, Rogue | Kill <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=5719">Morphaz</a> |
+| Paladin, Shaman, Warlock, Warrior | Loot two of each Voodoo Feather from the troll guardians |
+
+Every step and reward per class is on the [quests page](/guides/dungeons/sunken-temple/quests/).
 
 ## What is not known yet
 
-- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
-- **Changes for Forever**: not known yet. This page gets updated as soon as players find them.
+- **The loot**: the loot list follows the Forever data, and not every Classic item is in there.
