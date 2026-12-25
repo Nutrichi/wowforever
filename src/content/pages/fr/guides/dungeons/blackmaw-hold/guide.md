@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Guide de Blackmaw Hold, WoW Forever : butin, tactiques, quêtes"
 description: "Blackmaw Hold dans WoW Forever : le butin par boss, toutes les quêtes pas à pas, comment battre ses sept boss et quatre rares, les monstres dangereux et l’accès."
 short: "Guide"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: fr
 manual: true
 sources:

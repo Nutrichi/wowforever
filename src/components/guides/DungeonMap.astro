@@ -9,6 +9,9 @@
  * Data: data/dungeons/maps/<slug>.json, per verdieping een beeld uit
  * assets/dungeon-maps/ en de bazen als { n, x, y } in procenten van het beeld. Het
  * nummer is de plaats van de baas in de buit (lib/dungeons.ts), dus gelijk aan de subtabs.
+ * Blackmaw Hold (25 december 2026) heeft geen perkamentkaart: samengesteld uit de minimapbeelden van
+ * Blizzard (tools/dungeons/blackmaw), met `minimap: true` (andere uitleg), een label per taal en
+ * `points` (letters: A ingang, B ingang van de hold, C de sprong, D het gat).
  * De posities komen van de kaarten van Wowhead (retail) en zijn met het oog nagekeken.
  */
 import { Image } from 'astro:assets';
@@ -16,8 +19,15 @@ import type { Locale } from '../../i18n/ui';
 import { dungeonT } from '../../i18n/dungeon';
 import type { DungeonData } from '../../lib/dungeons';
 
+type Label = string | ({ en: string } & Partial<Record<Locale, string>>);
 type MapData = {
-  floors: { image: string; label?: string; markers: { n: number; x: number; y: number }[] }[];
+  minimap?: boolean;
+  floors: {
+    image: string;
+    label?: Label;
+    markers: { n: number; x: number; y: number }[];
+    points?: { k: 'A' | 'B' | 'C' | 'D'; x: number; y: number }[];
+  }[];
 };
 
 interface Props {
@@ -34,6 +44,9 @@ const map = maps[`../../data/dungeons/maps/${slug}.json`];
 const image = (file: string) => images[`../../assets/dungeon-maps/${file}`]?.default;
 const floors = (map?.floors ?? []).filter((f) => image(f.image));
 const several = floors.length > 1;
+const label = (l?: Label) => (typeof l === 'string' ? l : l?.[locale] ?? l?.en);
+const pointName = { A: t('mapPointA'), B: t('mapPointB'), C: t('mapPointC'), D: t('mapPointD') };
+const points = [...new Set(floors.flatMap((f) => (f.points ?? []).map((p) => p.k)))].sort();
 ---
 
 {floors.length > 0 && (
@@ -41,11 +54,14 @@ const several = floors.length > 1;
     <div class="wf-dmap__floors">
       {floors.map((f) => (
         <div class="wf-dmap__floor">
-          {several && f.label && <p class="wf-dmap__label">{f.label}</p>}
+          {several && f.label && <p class="wf-dmap__label">{label(f.label)}</p>}
           <div class="wf-dmap__img">
             <Image src={image(f.image)!} alt={t('mapTitle')} widths={[500, 1000]} sizes={several ? '(max-width: 700px) 100vw, 460px' : '(max-width: 800px) 100vw, 760px'} loading="lazy" />
             {f.markers.map((m) => (
               <span class="wf-dmap__pin" style={`left:${m.x}%;top:${m.y}%`} title={data.bosses[m.n - 1]?.name}>{m.n}</span>
+            ))}
+            {(f.points ?? []).map((p) => (
+              <span class="wf-dmap__pin is-point" style={`left:${p.x}%;top:${p.y}%`} title={pointName[p.k]}>{p.k}</span>
             ))}
           </div>
         </div>
@@ -53,7 +69,8 @@ const several = floors.length > 1;
     </div>
     <figcaption class="wf-dmap__legend">
       {data.bosses.map((b, i) => <span><i class="wf-dmap__key" aria-hidden="true">{i + 1}</i>{b.name}</span>)}
-      <span class="wf-dmap__note">{t('mapBlizzard')}</span>
+      {points.map((k) => <span><i class="wf-dmap__key is-point" aria-hidden="true">{k}</i>{pointName[k]}</span>)}
+      <span class="wf-dmap__note">{t(map?.minimap ? 'mapMinimap' : 'mapBlizzard')}</span>
     </figcaption>
   </figure>
 )}
@@ -89,6 +106,8 @@ const several = floors.length > 1;
     box-shadow: 0 1px 3px rgba(0, 0, 0, .5);
   }
 
+  .wf-dmap__pin.is-point { border-radius: 5px; background: #1b1410; color: var(--wf-accent); border-color: var(--wf-accent); }
+
   .wf-dmap__legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 14px; color: var(--wf-ink); }
   .wf-dmap__legend span { display: inline-flex; align-items: center; gap: 6px; }
   .wf-dmap__key {
@@ -104,5 +123,6 @@ const several = floors.length > 1;
     color: var(--wf-bg);
     background: var(--wf-accent);
   }
+  .wf-dmap__key.is-point { border-radius: 4px; background: #1b1410; color: var(--wf-accent); box-shadow: inset 0 0 0 1px var(--wf-accent); }
   .wf-dmap__note { flex-basis: 100%; font-size: 12.5px; color: var(--wf-muted); }
 </style>

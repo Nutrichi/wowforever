@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Blackmaw Hold-gids voor WoW Forever: buit per baas, tactiek, quests"
 description: "Blackmaw Hold in WoW Forever: de buit per baas, alle quests stap voor stap, hoe je de zeven bazen en vier rares verslaat, de gevaarlijke trash en de weg erin."
 short: "Gids"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: nl
 manual: true
 sources:

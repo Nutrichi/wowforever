@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Blackmaw-Hold-Guide für WoW Forever: Beute, Taktiken und Quests"
 description: "Blackmaw Hold in WoW Forever: die Beute pro Boss, alle Quests Schritt für Schritt, Taktiken für sieben Bosse und vier Rares, gefährlicher Trash und der Weg hinein."
 short: "Guide"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: de
 manual: true
 sources:

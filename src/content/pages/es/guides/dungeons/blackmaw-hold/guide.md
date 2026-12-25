@@ -3,7 +3,7 @@ title: "Blackmaw Hold"
 metaTitle: "Guía de Blackmaw Hold en WoW Forever: botín, tácticas y misiones"
 description: "Blackmaw Hold en WoW Forever: el botín por jefe, todas las misiones paso a paso, cómo vencer a sus siete jefes y cuatro raros, el trash peligroso y la entrada."
 short: "Guía"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: es
 manual: true
 sources:
