@@ -24,7 +24,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
+    url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
 ---
 The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a pet or send it away: Lone Wolf gives you 15% more damage without one, but for now a pet gives more, and Sniper Shot is a new long-range shot at the bottom of the tree. You keep every Hunter tool for pulls, crowd control and Feign Death, but the focus is your own ranged damage. This guide covers the level 60 build, the rotation, mana, stats and races.
 
@@ -57,7 +57,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 
 ### Raid build, 7/39/5
 
-7 points in Beast Mastery, 39 in Marksmanship and 5 in Survival. [Open the raid build in the talent calculator](/talents/hunter/?t=502-00535525015020051-5).
+7 points in Beast Mastery, 39 in Marksmanship and 5 in Survival. [Open the raid build in the talent calculator](/talents/hunter/?t=502-0053552501520051-5).
 
 | Talent | Points |
 |---|---|
@@ -82,7 +82,7 @@ The leveling build takes the talents that help you kill alone first. [Open it in
 
 ### PvP build, 0/40/11
 
-The PvP build trades damage for control and survival. [Open the PvP build in the talent calculator](/talents/hunter/?t=-05530505115003151-500050001).
+The PvP build trades damage for control and survival. [Open the PvP build in the talent calculator](/talents/hunter/?t=-0553050511503151-500050001).
 
 ## What the key talents do
 

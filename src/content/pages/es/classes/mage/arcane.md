@@ -3,7 +3,7 @@ title: "Guía del Arcane Mage en WoW Forever"
 metaTitle: "WoW Forever: Arcane Mage, build, rotación, maná y stats"
 description: "El Arcane Mage en WoW Forever: Arcane Blast, Missile Barrage y Arcane Wrath, builds de nivel 60 para bandas, subir de nivel y PvP, la rotación, el maná y las fases de burn, la supervivencia, los stats, el equipo, las razas y las profesiones."
 short: "Arcane Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, builds de talentos"
     url: "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/arcane/"
+    url: "https://www.warcrafttavern.com/forever/guides/arcane-mage/"
 ---
 El Arcane Mage por fin tiene hechizos de daño propios en WoW Forever. Arcane Blast acumula poder con hechizos, Missile Barrage hace que Arcane Missiles sea gratis y rápido, y Arcane Wrath es un golpe pesado que crece con tu maná. La spec pega fuerte a un objetivo, pero gasta maná muy rápido y depende de los procs. Esta guía cubre las builds, la rotación, el maná, la supervivencia y el equipo.
 
@@ -128,6 +128,19 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 
 **Un grupo de enemigos**
 - Spamea <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Elige la build de mazmorra si lo haces a menudo.
+
+### En banda a nivel 60
+
+Lanza la primera línea que esté lista y vuelve a empezar desde arriba:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> con 3 acumulaciones de Heating Up.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a> en cuanto esté listo.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a> cuando salte Missile Barrage.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a>, hasta 4 acumulaciones.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1326079"><img class="wf-wh__icon" src="/wh/ability_mage_netherwindpresence.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Wrath</a> en cuanto esté listo.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=133"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> rango 1 cuando no haya nada más. Ahorra maná en combates de más de unos 3 minutos.
+
+Usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12042"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Power</a> cuando tengas unas cuantas acumulaciones de Arcane Blast. Usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12043"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Presence of Mind</a> con Pyroblast, o con Arcane Wrath si la quemadura de Pyroblast sigue en el jefe. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12051"><img class="wf-wh__icon" src="/wh/spell_nature_purge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Evocation</a> es tu último recurso de maná, después de la poción y la gema de maná.
 
 ### Daño base a nivel 60
 

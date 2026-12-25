@@ -21,7 +21,7 @@ faq:
     a: "Consegna il tuo primo libro della biblioteca. Per l'Alliance ce n'è uno nella Hall of Explorers di Ironforge, per l'Horde nella Valley of Spirits di Orgrimmar."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/scrolls/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-scrolls/"
 ---
 I Mage di World of Warcraft: Forever possono decifrare pergamene che cadono dai mostri, per benefici, effetti sulle armi e perfino danni. Questa guida copre Comprehend Scroll, l'abilità Comprehension, Study per le pergamene della biblioteca e tutte le 28 pergamene per livello.
 

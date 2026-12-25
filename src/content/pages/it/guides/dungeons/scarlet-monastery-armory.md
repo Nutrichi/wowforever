@@ -15,7 +15,7 @@ faq:
     a: "In parte. Ravager ora ti rallenta anche dell’80% finché dura il suo turbine. Herod's Shoulder non è ancora nei dati di Forever."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-armory-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-armory"
   tab: "loot"

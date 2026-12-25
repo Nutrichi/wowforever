@@ -3,7 +3,7 @@ title: "Fury Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: level 60 build, rotation and Rage"
 description: "The Fury Warrior in WoW Forever: the level 60 build with Cruelty, Unbridled Wrath and Death Wish, the rotation, Rage, stance dancing, stats, weapons and races."
 short: "Fury Warrior"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: en
 faq:
   - q: "Is Fury Warrior good in WoW Forever?"
@@ -24,7 +24,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
+    url: "https://www.warcrafttavern.com/forever/guides/fury-warrior/"
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
@@ -176,9 +176,9 @@ For raids:
 
 ### Stats and gear
 
-At level 60 the priority is: weapon skill up to 305, hit up to 9%, critical strike chance, Strength, Agility, Stamina. What each stat does:
+At level 60 the priority is: weapon skill up to 305, hit up to 8%, expertise, critical strike chance, Strength, Agility, Stamina. What each stat does:
 
-- **Hit chance.** A miss deals nothing and gives no Rage.
+- **Hit chance.** A miss deals nothing and gives no Rage. At 8% your abilities no longer miss a raid boss, and with 305 weapon skill 6% is enough. Your auto attacks keep missing with two weapons, so more hit still helps a little.
 - **Critical strike chance.** More damage and more Rage, one of the best stats you can get. Agility adds some critical strike chance too.
 - **Strength and attack power.** Your main stat: 1 Strength gives 2 attack power, so Strength is worth more per point.
 

@@ -24,7 +24,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
+    url: "https://www.warcrafttavern.com/forever/guides/beast-mastery-hunter/"
 ---
 The Beast Mastery Hunter in WoW Forever lets your pets do a large share of the work. Your pet holds the monster while you shoot, Summon Hawk adds two hawks to the fight, and Bestial Wrath makes your pet unstoppable for 18 seconds. That makes the spec excellent for solo play and easy to learn, with depth in how you handle your pet. This guide covers the level 60 build, the rotation, pets, mana, stats and races.
 

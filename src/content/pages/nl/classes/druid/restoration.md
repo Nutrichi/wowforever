@@ -3,12 +3,12 @@ title: "Restoration Druid: de healgids voor WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talenten, macro's en FAQ"
 description: "De Restoration Druid in WoW Forever: wat er verandert voor de healer, sterktes en zwaktes, de standaardbuild 13/0/38, Dual Specialization, nuttige macro's, unit frames en de meest gestelde vragen."
 short: "Restoration Druid"
-updated: 2026-12-21
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
   - q: "Wat is de beste talentbuild voor een Restoration Druid in WoW Forever?"
-    a: "De meeste Restoration Druids spelen 13 punten in Balance, 0 in Feral Combat en 38 in Restoration, met Improved Regrowth, Wild Growth en Improved Wrath. De punten in Balance dienen vooral voor Nature's Splendor."
+    a: "De meeste Restoration Druids spelen 13 punten in Balance, 0 in Feral Combat en 38 in Restoration, met Improved Regrowth, Wild Growth en Starlight Wrath. De punten in Balance dienen vooral voor Nature's Splendor."
   - q: "Verbruikt Swiftmend nog de HoT?"
     a: "Nee. In WoW Forever verbruikt Swiftmend de Rejuvenation of Regrowth niet meer. Hij heeft wel een Rejuvenation of Regrowth op het doelwit nodig, en het moet je eigen HoT zijn: die van een andere Druid telt niet. Wild Growth telt niet."
   - q: "Is Healing Touch nog de moeite?"
@@ -83,7 +83,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 | Talent | Punten |
 |---|---|
-| **Improved Wrath** | 5/5 |
+| **Starlight Wrath** | 5/5 |
 | **Genesis** | 5/5 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
@@ -100,11 +100,11 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Improved Regrowth** | 5/5 |
 | **Wild Growth** | 1/1 |
 
-Met 21 punten in Balance voor Improved Wrath, Moonglow en Insect Swarm laat deze raidbuild je meer schade doen in rustige momenten (21/0/30). [Open hem in de talentcalculator](/nl/talents/druid/?t=5530203110001--055300510311105).
+Met 21 punten in Balance voor Starlight Wrath, Moonglow en Insect Swarm laat deze raidbuild je meer schade doen in rustige momenten (21/0/30). [Open hem in de talentcalculator](/nl/talents/druid/?t=5530203110001--055300510311105).
 
 Voor dungeons laat een build met Feral Combat je wisselen naar cat of bear als het healen rustig is, of als de tank sneuvelt (0/32/19). [Open hem in de talentcalculator](/nl/talents/druid/?t=-55000032023012125001-05530011031).
 
-De 13 punten in Balance komen tot Nature's Splendor, met Improved Wrath voor een goedkope filler, Genesis voor je HoTs en Nature's Majesty voor critical strike chance. Wrath kost dan weinig en kan tussen je heals Omen of Clarity of Judgement of Wisdom activeren. In Restoration gaan de punten naar healing en mana in plaats van naar Cat Form. Geen filler nodig? Zet de 5 punten van Improved Wrath dan in Moonglow 3/3 en Tranquil Spirit 2/5 (11/0/40, [in de talentcalculator](/nl/talents/druid/?t=05302001--5553005123113051)). Laat Tranquility in raids voorlopig liggen: hij healt alleen je party, vraagt acht seconden channelen en healt minder dan je andere spells. Verschuif punten in plaats van ze erbij te zetten, en hou Wild Growth en Living Spirit, het talent ervoor.
+De 13 punten in Balance komen tot Nature's Splendor, met Starlight Wrath voor een goedkope filler, Genesis voor je HoTs en Nature's Majesty voor critical strike chance. Wrath kost dan weinig en kan tussen je heals Omen of Clarity of Judgement of Wisdom activeren. In Restoration gaan de punten naar healing en mana in plaats van naar Cat Form. Geen filler nodig? Zet de 5 punten van Starlight Wrath dan in Moonglow 3/3 en Tranquil Spirit 2/5 (11/0/40, [in de talentcalculator](/nl/talents/druid/?t=05302001--5553005123113051)). Laat Tranquility in raids voorlopig liggen: hij healt alleen je party, vraagt acht seconden channelen en healt minder dan je andere spells. Verschuif punten in plaats van ze erbij te zetten, en hou Wild Growth en Living Spirit, het talent ervoor.
 
 ### Levelbuild, 9/32/10
 

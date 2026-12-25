@@ -3,7 +3,7 @@ title: "Guide de l’Arcane Mage dans WoW Forever"
 metaTitle: "WoW Forever : Arcane Mage, build, rotation, mana et stats"
 description: "L’Arcane Mage dans WoW Forever : Arcane Blast, Missile Barrage et Arcane Wrath, builds niveau 60 pour raids, leveling et PvP, la rotation, le mana et les phases de burn, la survie, les stats, l’équipement, les races et les métiers."
 short: "Arcane Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: fr
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/arcane/"
+    url: "https://www.warcrafttavern.com/forever/guides/arcane-mage/"
 ---
 L’Arcane Mage a enfin ses propres sorts de dégâts dans WoW Forever. Arcane Blast cumule de la puissance des sorts, Missile Barrage rend Arcane Missiles gratuit et rapide, et Arcane Wrath est une grosse attaque qui grandit avec votre mana. La spé frappe fort sur une cible, mais elle brûle vite son mana et dépend des procs. Ce guide couvre les builds, la rotation, le mana, la survie et l’équipement.
 
@@ -128,6 +128,19 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 **Un groupe d’ennemis**
 - Enchaînez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Prenez le build donjon si vous le faites souvent.
+
+### En raid au niveau 60
+
+Lancez la première ligne qui est prête, puis reprenez du début :
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> à 3 cumuls de Heating Up.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a> dès qu’il est prêt.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a> quand Missile Barrage se déclenche.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a>, jusqu’à 4 cumuls.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1326079"><img class="wf-wh__icon" src="/wh/ability_mage_netherwindpresence.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Wrath</a> dès qu’il est prêt.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=133"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> rang 1 quand rien d’autre ne l’est. Il économise du mana dans les combats de plus de 3 minutes environ.
+
+Utilisez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12042"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Power</a> une fois quelques cumuls d’Arcane Blast en place. Utilisez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12043"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Presence of Mind</a> sur Pyroblast, ou sur Arcane Wrath si la brûlure de Pyroblast est encore sur le boss. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12051"><img class="wf-wh__icon" src="/wh/spell_nature_purge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Evocation</a> est votre dernier recours pour le mana, après la potion et la gemme de mana.
 
 ### Dégâts de base au niveau 60
 

@@ -3,11 +3,11 @@ title: "Restoration Druid: the healing guide for WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: build, talents, macros and FAQ"
 description: "The Restoration Druid in WoW Forever: what changes for the healer, strengths and weaknesses, the standard 13/0/38 build, Dual Specialization, useful macros, unit frames and the most asked questions."
 short: "Restoration Druid"
-updated: 2026-12-21
+updated: 2026-12-25
 lang: en
 faq:
   - q: "What is the best talent build for a Restoration Druid in WoW Forever?"
-    a: "Most Restoration Druids run 13 points in Balance, 0 in Feral Combat and 38 in Restoration, with Improved Regrowth, Wild Growth and Improved Wrath. The points in Balance mainly serve Nature's Splendor."
+    a: "Most Restoration Druids run 13 points in Balance, 0 in Feral Combat and 38 in Restoration, with Improved Regrowth, Wild Growth and Starlight Wrath. The points in Balance mainly serve Nature's Splendor."
   - q: "Does Swiftmend still consume the HoT?"
     a: "No. In WoW Forever Swiftmend no longer consumes the Rejuvenation or Regrowth it uses. It does need a Rejuvenation or Regrowth on the target, and it must be your own HoT: one from another Druid does not count. Wild Growth does not count."
   - q: "Is Healing Touch still worth casting?"
@@ -82,7 +82,7 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 
 | Talent | Points |
 |---|---|
-| **Improved Wrath** | 5/5 |
+| **Starlight Wrath** | 5/5 |
 | **Genesis** | 5/5 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
@@ -99,11 +99,11 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Improved Regrowth** | 5/5 |
 | **Wild Growth** | 1/1 |
 
-With 21 points in Balance for Improved Wrath, Moonglow and Insect Swarm, this raid build lets you deal more damage in quiet moments (21/0/30). [Open it in the talent calculator](/talents/druid/?t=5530203110001--055300510311105).
+With 21 points in Balance for Starlight Wrath, Moonglow and Insect Swarm, this raid build lets you deal more damage in quiet moments (21/0/30). [Open it in the talent calculator](/talents/druid/?t=5530203110001--055300510311105).
 
 For dungeons, a build with Feral Combat lets you switch to cat or bear when the healing is calm, or when the tank goes down (0/32/19). [Open it in the talent calculator](/talents/druid/?t=-55000032023012125001-05530011031).
 
-The 13 points in Balance reach Nature's Splendor, with Improved Wrath for a cheap filler, Genesis for your HoTs and Nature's Majesty for critical strike chance. Wrath then costs little and can trigger Omen of Clarity or Judgement of Wisdom between heals. In Restoration the points go to healing and mana instead of Cat Form. Don't need the filler? Put the 5 points of Improved Wrath into Moonglow 3/3 and Tranquil Spirit 2/5 instead (11/0/40, [in the talent calculator](/talents/druid/?t=05302001--5553005123113051)). In raids, skip Tranquility for now: it only heals your party, needs eight seconds of channeling and heals less than your other spells. Move points around instead of adding them, and keep Wild Growth and Living Spirit, the talent before it.
+The 13 points in Balance reach Nature's Splendor, with Starlight Wrath for a cheap filler, Genesis for your HoTs and Nature's Majesty for critical strike chance. Wrath then costs little and can trigger Omen of Clarity or Judgement of Wisdom between heals. In Restoration the points go to healing and mana instead of Cat Form. Don't need the filler? Put the 5 points of Starlight Wrath into Moonglow 3/3 and Tranquil Spirit 2/5 instead (11/0/40, [in the talent calculator](/talents/druid/?t=05302001--5553005123113051)). In raids, skip Tranquility for now: it only heals your party, needs eight seconds of channeling and heals less than your other spells. Move points around instead of adding them, and keep Wild Growth and Living Spirit, the talent before it.
 
 ### Leveling build, 9/32/10
 

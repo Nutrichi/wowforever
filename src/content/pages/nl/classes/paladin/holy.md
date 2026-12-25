@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
+    url: "https://www.warcrafttavern.com/forever/guides/holy-paladin/"
 ---
 De Holy Paladin in WoW Forever is de eenvoudigste healer van het spel. Je cast heals met een casttijd, heelt voor grote getallen en leeft van critical strikes, die je via Illumination mana teruggeven. Je hebt geen healing over time en geen schilden: je heelt wat gewond is. Deze gids behandelt de build voor level 60, Holy Shock en Light's Vigil, de healprioriteit, mana, seals, stats en races.
 

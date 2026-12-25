@@ -3,7 +3,7 @@ title: "Demonology Warlock in WoW Forever: de gids"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "De Demonology Warlock in WoW Forever: de build voor level 60 met Demonic Brand, Demonic Knowledge en Soul Link, de rotatie, threat, demons, Life Tap, stats en races."
 short: "Demonology Warlock"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Schalen demons mee met je gear in WoW Forever?"
     a: "Ja. Je demons schalen nu mee met je gear, en Demonic Knowledge geeft jou en je demon op 3/3 Spell Power gelijk aan je level."
   - q: "Moet ik Demonic Sacrifice gebruiken?"
-    a: "Nee. Het is een vereiste van 1 punt voor Soul Link. Offer je je demon op, dan verlies je je tank en het grootste deel van je schade."
+    a: "Tijdens het levelen niet: het is een vereiste van 1 punt voor Soul Link, en offer je je demon op, dan verlies je je tank en het grootste deel van je schade. In een raid op level 60 wel: je offert één demon op en Demonic Pact bewaart de bonus terwijl de andere vecht."
   - q: "Wanneer begin ik met Searing Pain?"
     a: "Pas als je Demonic Brand hebt, op level 25. Zonder dat maakt Searing Pain veel threat en trekt het de vijand weg van je demon."
   - q: "Welk ras is het beste voor een Demonology Warlock?"
@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warlock/demonology/"
+    url: "https://www.warcrafttavern.com/forever/guides/demonology-warlock/"
   - name: "Mobalytics, Demonology Warlock"
     url: "https://mobalytics.gg/wow-forever/classes/demonology-warlock-guide"
 ---
@@ -149,6 +149,12 @@ Improved Voidwalker maakt het schild van Sacrifice sterker, een goede keuze voor
 5. Vul op met Shadow Bolt, en cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> net voor een DoT afloopt.
 
 De Shadow-build ligt voor in gevechten van ongeveer een minuut, de Fire-build in langere gevechten en tegen meerdere vijanden.
+
+**Onder 35% health (Fire-build).** Elke Searing Pain die raakt, geeft je 10 seconden <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440870"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Decimation</a>. Soul Fire cast dan 40% sneller, kost geen Soul Shard en heeft 6 seconden cooldown. Cast hem telkens als hij klaar is, met Searing Pain ertussen. In de Shadow-build blijf je Shadow Bolt casten.
+
+**Twee doelwitten.** Zet Corruption op het tweede, plus Immolate in de Fire-build, en Bane of Agony als het nog een halve minuut of langer leeft. Hou de gewone rotatie op het eerste.
+
+**Drie of meer doelwitten.** Zet Bane of Agony op elk terwijl ze komen aanlopen, en channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11684"><img class="wf-wh__icon" src="/wh/spell_fire_incinerate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hellfire</a> zodra ze naast je staan. Kun je niet in de groep staan? Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11678"><img class="wf-wh__icon" src="/wh/spell_shadow_rainoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rain of Fire</a>. Hellfire doet jou ook pijn, dus let op je health.
 
 ## Demonic Brand en threat
 

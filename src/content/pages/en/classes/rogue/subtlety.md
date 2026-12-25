@@ -3,7 +3,7 @@ title: "Subtlety Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Subtlety Rogue: Ambush and bleed builds to 60"
 description: "The Subtlety Rogue in WoW Forever: an Ambush build and a bleed build, both with Death Mark, for level 60, with rotations, Energy, Shank, poisons and races."
 short: "Subtlety Rogue"
-updated: 2026-12-08
+updated: 2026-12-25
 lang: en
 faq:
   - q: "Is Subtlety Rogue good in PvE in WoW Forever?"
@@ -13,7 +13,7 @@ faq:
   - q: "What does Boot Knife do?"
     a: "It is new in the sixth row: at 5/5 every Shank adds 2 Combo Points, and the next finishing move costs 10 Energy less. Shank is a cheap off-hand strike that every Rogue learns at level 24."
   - q: "Ambush or bleed: which Subtlety build should I pick?"
-    a: "The Ambush build needs daggers and needs to stand behind the target, so it is best in dungeons and raids. The bleed build ignores armor and works anywhere, also when you fight a monster alone, but some monsters are immune to bleeds."
+    a: "For raids, the bleed build: it ignores armor and is the strongest of the two right now. It also works when you fight a monster alone, but some monsters are immune to bleeds. The Ambush build needs daggers and has to stand behind the target."
   - q: "Which race is best for a Subtlety Rogue?"
     a: "Human for the Alliance, for 1% critical strike chance, and Orc for the Horde, for 10% attack power from Blood Fury. Night Elf and Troll are the second choices."
   - q: "Why does Subtlety feel weak at low levels?"
@@ -24,7 +24,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/subtlety/"
+    url: "https://www.warcrafttavern.com/forever/guides/subtlety-rogue/"
 ---
 The Subtlety Rogue in WoW Forever has two real PvE builds. One deals huge critical Ambushes, and Ghostly Strike lets you use Ambush in combat. The other is built on bleeds, with Hemorrhage and a stronger Rupture. Both end in Death Mark, a finishing move that stores your damage and releases it later. Poisons now land critical strikes and scale with attack power. This guide covers the builds for level 60, the rotations, Energy, poisons, survival, stats and races.
 
@@ -57,21 +57,22 @@ Two builds, each with the 51 talent points of level 60: one for raids and dungeo
 
 ### Raid build, 12/8/31
 
-12 points in Assassination, 8 in Combat and 31 in Subtlety. [Open the raid build in the talent calculator](/talents/rogue/?t=00530301-320003-005233031321001151).
+12 points in Assassination, 8 in Combat and 31 in Subtlety. [Open the raid build in the talent calculator](/talents/rogue/?t=005320011-320003-035230031321001151).
 
 | Talent | Points |
 |---|---|
 | **Malice** | 5/5 |
 | **Ruthlessness** | 3/3 |
-| **Improved Slice and Dice** | 3/3 |
+| **Improved Expose Armor** | 2/2 |
 | **Blood Splatter** | 1/1 |
+| **Lethality** | 1/2 |
 | **Coup de Grace** | 3/3 |
 | **Efficient Strikes** | 2/2 |
 | **Precision** | 3/3 |
+| **Master of Deception** | 3/3 |
 | **Opportunity** | 5/5 |
 | **Dirty Deeds** | 2/2 |
 | **Camouflage** | 3/3 |
-| **Improved Ambush** | 3/3 |
 | **Initiative** | 3/3 |
 | **Premeditation** | 1/1 |
 | **Serrated Blades** | 3/3 |
@@ -82,7 +83,7 @@ Two builds, each with the 51 talent points of level 60: one for raids and dungeo
 | **Boot Knife** | 5/5 |
 | **Death Mark** | 1/1 |
 
-The bleed build trades the big Ambushes for Hemorrhage and a stronger Rupture: [open the bleed build](/talents/rogue/?t=015303-302003-332210231321001151).
+This is the bleed build, with Hemorrhage, Garrote and a stronger Rupture. The Ambush build deals big critical Ambushes instead, also 12/8/31: [open the Ambush build](/talents/rogue/?t=00530301-320003-005233031321001151).
 
 A third option uses Hemorrhage as builder with Seal Fate, Cold Blood and Relentless Strikes from Assassination, without Death Mark (28/2/21). [Open it in the talent calculator](/talents/rogue/?t=0053031121135102-02-0052030313210001).
 
@@ -118,6 +119,17 @@ The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Pre
 
 ## Rotation
 
+### Bleed build
+
+1. Before the pull, cast Premeditation.
+2. Open with <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=703"><img class="wf-wh__icon" src="/wh/ability_rogue_garrote.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Garrote</a> from Stealth. Without Stealth, use Ghostly Strike first and then Garrote.
+3. Use Hemorrhage as your generator and keep its debuff on the target.
+4. Cast Death Mark at 4 or 5 Combo Points whenever it is ready. It goes before Rupture.
+5. Keep Rupture up, also from 4 or 5 Combo Points.
+6. Use Shank on cooldown: it adds 2 Combo Points and makes your next finishing move cheaper.
+7. Renew Garrote with Ghostly Strike. If that misses, use Vanish.
+8. Skip Slice and Dice in this build. Use <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> while Death Mark runs, and Preparation to reset your cooldowns.
+
 ### Ambush build
 
 1. Go into Stealth and cast Premeditation.
@@ -129,16 +141,6 @@ The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Pre
 7. In long fights, cast Expose Armor at the next 5 Combo Points.
 8. Cast Death Mark at 5 Combo Points whenever it is ready, and spend the rest on Eviscerate.
 9. Vanish and Ambush for burst, and Preparation to reset your cooldowns or to escape.
-
-### Bleed build
-
-1. Go into Stealth and cast Premeditation.
-2. Open with Garrote.
-3. Use Hemorrhage as your generator and Ghostly Strike on cooldown.
-4. At 5 Combo Points, cast Slice and Dice, then Rupture at the next 5.
-5. Use Shank whenever it is ready: with Boot Knife it adds 2 Combo Points.
-6. Cast Death Mark at 5 Combo Points while Garrote and Rupture tick, the rest on Eviscerate, and Expose Armor on bosses if your group needs it.
-7. Vanish and Garrote for burst, and Preparation to reset your cooldowns or to escape.
 
 ### Several monsters
 
@@ -177,6 +179,20 @@ The best enchant per slot. Put them on gear you will keep for a while; while you
 | **Gloves** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20012"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Greater Agility</a> |
 | **Legs** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11647"><img class="wf-wh__icon" src="/wh/inv_misc_gem_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcanum of Voracity</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
 | **Boots** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1328948"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Speed</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20023"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Greater Agility</a> |
+
+For a raid at level 60:
+
+| Type | Best |
+|---|---|
+| **Flask** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274275"><img class="wf-wh__icon" src="/wh/inv_potionc_3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Precision</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274273"><img class="wf-wh__icon" src="/wh/inv_potionc_5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Accuracy</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274276"><img class="wf-wh__icon" src="/wh/inv_potionc_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Swiftness</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> |
+| **Elixirs and Juju** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12451"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250335"><img class="wf-wh__icon" src="/wh/inv_potion_45.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Fortitude</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a> |
+| **Potions** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250953"><img class="wf-wh__icon" src="/wh/inv_potion_33.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonfire Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250955"><img class="wf-wh__icon" src="/wh/inv_alchemy_80_potion02yellow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Potion of Beast Slaying</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9224"><img class="wf-wh__icon" src="/wh/inv_potion_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Potion of Demon Slaying</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=5634"><img class="wf-wh__icon" src="/wh/inv_potion_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Free Action Potion</a> |
+| **Energy** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> |
+| **Poisons** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8985"><img class="wf-wh__icon" src="/wh/ability_rogue_dualweild.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deadly Poison IV</a> (main hand), <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8928"><img class="wf-wh__icon" src="/wh/ability_poisons.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Instant Poison VI</a> (off hand) |
+| **Weapon buff** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12404"><img class="wf-wh__icon" src="/wh/inv_stone_sharpeningstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Sharpening Stone</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12643"><img class="wf-wh__icon" src="/wh/inv_stone_weightstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Weightstone</a> |
+| **Food** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250069"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flank au Poivre</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250072"><img class="wf-wh__icon" src="/wh/inv_misc_food_49.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Swiftstrike Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13932"><img class="wf-wh__icon" src="/wh/inv_misc_fish_19.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Poached Sunscale Salmon</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13934"><img class="wf-wh__icon" src="/wh/inv_misc_food_47.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mightfish Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
+| **Blasted Lands** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8412"><img class="wf-wh__icon" src="/wh/inv_misc_dust_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ground Scorpok Assay</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a> |
+| **Explosives** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18641"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Dynamite</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=260814"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">SAF-T Clever Dynamite</a> |
 
 ## Gear, races and professions
 

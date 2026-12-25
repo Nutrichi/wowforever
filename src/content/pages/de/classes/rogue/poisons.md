@@ -19,7 +19,7 @@ faq:
     a: "Mit Anti-Venom, mit einem Shaman oder Druid, der Gifte entfernt, oder mit den letzten Quests der Reihe. Der Debuff hält sieben Tage und behindert deinen Stealth."
 sources:
   - name: "Warcraft Tavern, Rogue Poisons"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/poisons/"
+    url: "https://www.warcrafttavern.com/forever/guides/poisons/"
 ---
 Poisons sind das Markenzeichen des Rogues, und WoW Forever behält sie wie in Classic: Du stellst sie selbst her und trägst sie auf deine Waffen auf. Forever macht sie aber deutlich stärker. Dieser Guide zeigt die Quests, die dir Poisons beibringen, jedes Gift und jeden Rang, die Reagenzien und was sich ändert.
 

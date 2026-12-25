@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/shaman/elemental/"
+    url: "https://www.warcrafttavern.com/forever/guides/elemental-shaman/"
 ---
 L'Elemental Shaman de WoW Forever combat à distance avec la foudre et le feu. La spé démarre lentement, mais une fois Call of Thunder et Lightning Overload dans votre build, les gros coups critiques et les Lightning Bolt en plus de Lightning Overload s'enchaînent vite. Vos totems vous ouvrent tous les groupes. Ce guide couvre le build niveau 60, les talents clés, la rotation, les totems, le mana, les stats et les races.
 

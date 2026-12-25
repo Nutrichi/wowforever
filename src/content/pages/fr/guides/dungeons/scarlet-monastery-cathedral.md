@@ -15,7 +15,7 @@ faq:
     a: "Oui. Les trois objets de Fairbanks sont bleus, Aegis of the Scarlet Commander inflige des dégâts Holy quand vous bloquez, et Hand of Righteousness est une masse de soigneur. Whitemane's Chapeau et le Triune Amulet ne sont pas encore dans les données de Forever."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-cathedral-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-cathedral"
   tab: "loot"

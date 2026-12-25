@@ -3,7 +3,7 @@ title: "Retribution Paladin in WoW Forever: der Guide"
 metaTitle: "WoW Forever Retribution Paladin: Build, Rotation und Siegel"
 description: "Der Retribution Paladin in WoW Forever: der Build für Level 60, die Rotation mit Seal of Command, Judgements, Segen, Werte und Völker."
 short: "Retribution Paladin"
-updated: 2026-12-06
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -23,7 +23,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/paladin/retribution/"
+    url: "https://www.warcrafttavern.com/forever/guides/retribution-paladin/"
 ---
 Der Retribution Paladin in WoW Forever ist der heilige Krieger mit der großen Zweihandwaffe. Du schlägst langsam, aber hart zu, wirkst zwischendurch ein paar Zauber, und fast alles skaliert jetzt mit Zaubermacht. Du drückst nicht in jeder globalen Abklingzeit eine Taste, aber Judgement, Holy Strike und Consecration halten dich beschäftigt. Dieser Guide behandelt den Build für Level 60, die Rotation, Siegel, Segen, Werte und Völker.
 
@@ -106,13 +106,18 @@ Champion of the Light und Unsealed Wrath stehen in Reihe 6 und 7.
 
 ## Rotation
 
-1. Wirk Seal of the Crusader vor dem Pull.
-2. Eröffne mit Judgement, für Judgement of the Crusader auf dem Ziel.
-3. Wirk Seal of Command und halte es aktiv.
-4. Wirk Judgement bei Abklingzeit.
-5. Wirk Holy Strike, sobald es bereit ist.
-6. Halte Consecration aktiv.
-7. Gegen Untote: Wirk Exorcism, sobald es bereit ist.
+1. Wirk Seal of the Crusader vor dem Pull und eröffne mit Judgement, auf jedem Ziel, das länger als ein paar Sekunden lebt.
+2. Wirk <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20375"><img class="wf-wh__icon" src="/wh/ability_warrior_innerrage.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Command</a> und halte es aktiv.
+3. Wirk Judgement bei Abklingzeit.
+4. Wirk <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=24239"><img class="wf-wh__icon" src="/wh/ability_thunderclap.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hammer of Wrath</a> auf ein Ziel unter 20 % Gesundheit.
+5. Wirk Holy Strike bei Abklingzeit. Es erneuert deine Judgements.
+6. Bei 3 Stapeln <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1310735"><img class="wf-wh__icon" src="/wh/spell_holy_blessedresillience.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twist of Light</a> wechselst du für einen Schlag zu <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20293"><img class="wf-wh__icon" src="/wh/ability_thunderbolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Righteousness</a> und dann zurück zu Seal of Command.
+7. Gegen Untote und Dämonen: Wirk Exorcism, sobald es bereit ist.
+8. Wirk Consecration nur, wenn du Mana übrig hast. Auf einem Ziel bringt es wenig.
+
+**Mehrere Ziele.** Dieselbe Reihenfolge, aber wirk Consecration direkt nach Judgement. Es trifft die ersten vier Gegner am härtesten.
+
+**Shockadin.** Halte Seal of Righteousness aktiv, oder Seal of Command mit einer langsamen Waffe. Dann in dieser Reihenfolge: Judgement, Consecration, Holy Strike, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20930"><img class="wf-wh__icon" src="/wh/spell_holy_searinglight.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holy Shock</a>, Hammer of Wrath unter 20 % Gesundheit und Exorcism. Nutze <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20216"><img class="wf-wh__icon" src="/wh/spell_holy_heal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Divine Favor</a> vor dem Pull und bei Abklingzeit.
 
 ## Siegel und Judgements
 
@@ -166,6 +171,19 @@ Die beste Verzauberung pro Platz. Verzaubere Ausrüstung, die du eine Weile beh�
 | **Hände** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1213622"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Holy Power</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=13948"><img class="wf-wh__icon" src="/wh/spell_holy_greaterheal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Minor Haste</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20013"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Greater Strength</a> |
 | **Beine** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11645"><img class="wf-wh__icon" src="/wh/inv_misc_gem_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcanum of Voracity</a> |
 | **Füße** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20023"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Greater Agility</a> |
+
+Für einen Raid auf Level 60:
+
+| Typ | Beste Wahl |
+|---|---|
+| **Fläschchen** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13512"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Supreme Power</a> |
+| **Elixiere und Juju** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21546"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Holy Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12451"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a> |
+| **Tränke** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13446"><img class="wf-wh__icon" src="/wh/inv_potion_54.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Healing Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3387"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Limited Invulnerability Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=5634"><img class="wf-wh__icon" src="/wh/inv_potion_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Free Action Potion</a> |
+| **Mana** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a> |
+| **Waffenbuff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> |
+| **Essen** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13933"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lobster Stew</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13935"><img class="wf-wh__icon" src="/wh/inv_misc_fish_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Baked Salmon</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
+| **Alkohol** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21151"><img class="wf-wh__icon" src="/wh/inv_drink_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rumsey Rum Black Label</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18269"><img class="wf-wh__icon" src="/wh/inv_drink_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Green Grog</a> |
+| **Blasted Lands** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8412"><img class="wf-wh__icon" src="/wh/inv_misc_dust_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ground Scorpok Assay</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8423"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cerebral Cortex Compound</a> |
 
 ## Völker und Berufe
 

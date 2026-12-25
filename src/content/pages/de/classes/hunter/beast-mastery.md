@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
+    url: "https://www.warcrafttavern.com/forever/guides/beast-mastery-hunter/"
 ---
 Mit dem Beast Mastery Hunter in WoW Forever erledigen deine Tiere einen großen Teil der Arbeit. Dein Begleiter hält das Monster fest, während du schießt, Summon Hawk bringt zwei Falken in den Kampf, und Bestial Wrath macht deinen Begleiter 18 Sekunden lang unaufhaltsam. Deshalb ist die Spezialisierung solo hervorragend und leicht zu lernen, mit Tiefe im Umgang mit dem Begleiter. Dieser Guide behandelt den Build für Level 60, die Rotation, Begleiter, Mana, Werte und Völker.
 

@@ -15,7 +15,7 @@ faq:
     a: "Sí. Loksey's Training Stick hace daño Physical extra y aturde a Canines y Hyenas, Loksey suelta un nuevo Houndmaster Boomerang y los objetos de lanzador de Doan ganaron mucho daño con hechizos."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-library-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-library"
   tab: "loot"

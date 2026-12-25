@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warlock/affliction/"
+    url: "https://www.warcrafttavern.com/forever/guides/affliction-warlock/"
 ---
 Der Affliction Warlock legt in WoW Forever Schaden über Zeit auf den Gegner und saugt dessen Gesundheit zurück. Vier Änderungen prägen den Spec: neue Drain-Talente, Banes getrennt von Curses, DoTs, die kritten können, und ein <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a>, das mit Willenskraft skaliert. Dieser Guide behandelt Build, Rotation und Dämonen.
 

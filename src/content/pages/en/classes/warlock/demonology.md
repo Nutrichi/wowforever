@@ -3,7 +3,7 @@ title: "Demonology Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: builds, Demonic Brand, demons"
 description: "The Demonology Warlock in WoW Forever: the level 60 build with Demonic Brand, Demonic Knowledge and Soul Link, the rotation, threat, demons, Life Tap, stats and races."
 short: "Demonology Warlock"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: en
 faq:
   - q: "Can the Succubus tank in WoW Forever?"
@@ -11,7 +11,7 @@ faq:
   - q: "Do demons scale with gear in WoW Forever?"
     a: "Yes. Your demons now scale with your gear, and Demonic Knowledge gives you and your demon Spell Power equal to your level at 3/3."
   - q: "Should I use Demonic Sacrifice?"
-    a: "No. It is a 1 point requirement for Soul Link. Sacrificing your demon removes your tank and most of your damage."
+    a: "While leveling, no: it is a 1 point requirement for Soul Link, and sacrificing your demon removes your tank and most of your damage. In a raid at level 60, yes: you sacrifice one demon and Demonic Pact keeps the bonus while the other one fights."
   - q: "When should I start casting Searing Pain?"
     a: "Only once you have Demonic Brand at level 25. Without it Searing Pain makes a lot of threat and pulls the enemy off your demon."
   - q: "Which race is best for a Demonology Warlock?"
@@ -24,7 +24,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warlock/demonology/"
+    url: "https://www.warcrafttavern.com/forever/guides/demonology-warlock/"
   - name: "Mobalytics, Demonology Warlock"
     url: "https://mobalytics.gg/wow-forever/classes/demonology-warlock-guide"
 ---
@@ -148,6 +148,12 @@ Improved Voidwalker makes the shield of Sacrifice stronger, a good pick for PvP.
 5. Fill with Shadow Bolt, and cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> just before a DoT runs out.
 
 The Shadow build is ahead in fights of about a minute, the Fire build in longer fights and against several enemies.
+
+**Below 35% health (Fire build).** Every Searing Pain that hits gives you <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440870"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Decimation</a> for 10 seconds. Soul Fire then casts 40% faster, costs no Soul Shard and has a 6 second cooldown. Cast it each time it is ready, with Searing Pain in between. In the Shadow build you keep casting Shadow Bolt.
+
+**Two targets.** Put Corruption on the second one, plus Immolate in the Fire build, and Bane of Agony if it lives for half a minute or more. Keep the normal rotation on the first.
+
+**Three or more targets.** Put Bane of Agony on each while they run in, and channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11684"><img class="wf-wh__icon" src="/wh/spell_fire_incinerate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hellfire</a> as soon as they stand next to you. Cannot stand in the pack? Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11678"><img class="wf-wh__icon" src="/wh/spell_shadow_rainoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rain of Fire</a>. Hellfire hurts you too, so watch your health.
 
 ## Demonic Brand and threat
 

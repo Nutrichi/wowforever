@@ -21,7 +21,7 @@ faq:
     a: "Gib dein erstes Bibliotheksbuch ab. Für die Alliance liegt eins in der Hall of Explorers in Ironforge, für die Horde im Valley of Spirits in Orgrimmar."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/scrolls/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-scrolls/"
 ---
 Mages in World of Warcraft: Forever können Schriftrollen entziffern, die Monster fallen lassen, für Buffs, Waffeneffekte und sogar Schaden. Dieser Guide behandelt Comprehend Scroll, die Fertigkeit Comprehension, Study für Schriftrollen aus einer Bibliothek und alle 28 Schriftrollen nach Stufe.
 

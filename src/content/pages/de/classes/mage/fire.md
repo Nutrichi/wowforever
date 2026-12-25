@@ -3,7 +3,7 @@ title: "Fire-Mage-Guide für WoW Forever"
 metaTitle: "WoW Forever Fire Mage: Heating-Up-Build, Rotation und Werte"
 description: "Der Fire Mage in WoW Forever: Heating Up und das neue Fire Power, Builds für Level 60 für Raids, Leveln und PvP, die Pyroblast-Rotation, Mana, Werte, Völker."
 short: "Fire Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/fire/"
+    url: "https://www.warcrafttavern.com/forever/guides/fire-mage/"
 ---
 Der Fire Mage in WoW Forever lebt von kritischen Treffern. Heating Up macht aus Crits einen schnellen Pyroblast, Ignite lässt das Ziel nach jedem Crit brennen, und das neue Fire Power belohnt jeden Feuereffekt auf deinem Ziel. Die Spezialisierung wächst stark mit der Ausrüstung, kommt beim Leveln aber langsam in Gang. Dieser Guide behandelt Builds, Rotation, Mana, Überleben und Ausrüstung.
 
@@ -129,6 +129,19 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 3. Spamme Arcane Explosion.
 
 Auf höheren Levels sieht die Rotation so aus: Improved Scorch auf 5 Stapeln, Fire Blast, Fireball, Pyroblast, Fireball, Fire Blast, Pyroblast und so weiter.
+
+### Im Raid auf Level 60
+
+Wirke <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> vorab, sodass er beim Pull einschlägt. Wirke danach die erste Zeile, die bereit ist, und beginne wieder oben:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10207"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Scorch</a>, bis Improved Scorch 5 Stapel hat, und erneut, bevor sie auslaufen.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a> einmal für den Zauberschaden, und erneut, wenn dieser Buff ausläuft.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> bei 3 Stapeln Heating Up.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a>, sobald er bereit ist.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a>, wenn Missile Barrage auslöst.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10151"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a>, solange Fire Blast noch mehr als 3 Sekunden braucht, sonst Scorch.
+
+Nutze <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11129"><img class="wf-wh__icon" src="/wh/spell_fire_sealoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Combustion</a> mit 5 Stapeln Scorch und etwas Heating Up, zusammen mit deinen Schmuckstücken oder Power Infusion.
 
 ### Grundschaden auf Level 60
 

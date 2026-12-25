@@ -3,7 +3,7 @@ title: "Demonology-Warlock-Guide für WoW Forever"
 metaTitle: "WoW Forever Demonology Warlock: Builds, Demonic Brand, Dämonen"
 description: "Der Demonology Warlock in WoW Forever: der Build für Level 60 mit Demonic Brand, Demonic Knowledge und Soul Link, die Rotation, Bedrohung, Dämonen, Life Tap, Werte und Völker."
 short: "Demonology Warlock"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Skalieren Dämonen in WoW Forever mit der Ausrüstung?"
     a: "Ja. Deine Dämonen skalieren jetzt mit deiner Ausrüstung, und Demonic Knowledge gibt dir und deinem Dämon bei 3/3 Zaubermacht in Höhe deines Levels."
   - q: "Sollte ich Demonic Sacrifice benutzen?"
-    a: "Nein. Es ist eine Voraussetzung von 1 Punkt für Soul Link. Opferst du deinen Dämon, verlierst du deinen Tank und den Großteil deines Schadens."
+    a: "Beim Leveln nicht: Es ist eine Voraussetzung von 1 Punkt für Soul Link, und opferst du deinen Dämon, verlierst du deinen Tank und den Großteil deines Schadens. Im Raid auf Level 60 schon: Du opferst einen Dämon, und Demonic Pact erhält den Bonus, während der andere kämpft."
   - q: "Wann fange ich mit Searing Pain an?"
     a: "Erst, wenn du Demonic Brand hast, auf Level 25. Ohne macht Searing Pain viel Bedrohung und zieht den Gegner von deinem Dämon weg."
   - q: "Welches Volk ist das beste für einen Demonology Warlock?"
@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warlock/demonology/"
+    url: "https://www.warcrafttavern.com/forever/guides/demonology-warlock/"
   - name: "Mobalytics, Demonology Warlock"
     url: "https://mobalytics.gg/wow-forever/classes/demonology-warlock-guide"
 ---
@@ -149,6 +149,12 @@ Improved Voidwalker macht den Schild von Sacrifice stärker, eine gute Wahl für
 5. Fülle mit Shadow Bolt auf und wirke <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> kurz bevor ein DoT ausläuft.
 
 Der Shadow-Build liegt in Kämpfen von etwa einer Minute vorn, der Fire-Build in längeren Kämpfen und gegen mehrere Gegner.
+
+**Unter 35 % Gesundheit (Feuer-Build).** Jeder treffende Searing Pain gibt dir 10 Sekunden lang <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=440870"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Decimation</a>. Soul Fire wirkt dann 40 % schneller, kostet keinen Seelensplitter und hat 6 Sekunden Abklingzeit. Wirke es, sooft es bereit ist, mit Searing Pain dazwischen. Im Schatten-Build wirkst du weiter Shadow Bolt.
+
+**Zwei Ziele.** Wirke Corruption auf das zweite, im Feuer-Build auch Immolate, und Bane of Agony, wenn es noch eine halbe Minute oder länger lebt. Auf dem ersten bleibt die normale Rotation.
+
+**Drei oder mehr Ziele.** Wirke Bane of Agony auf jedes, während sie anlaufen, und kanalisiere <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11684"><img class="wf-wh__icon" src="/wh/spell_fire_incinerate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hellfire</a>, sobald sie neben dir stehen. Du kannst nicht in der Gruppe stehen? Wirke <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11678"><img class="wf-wh__icon" src="/wh/spell_shadow_rainoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rain of Fire</a>. Hellfire verletzt auch dich, achte also auf deine Gesundheit.
 
 ## Demonic Brand und Bedrohung
 

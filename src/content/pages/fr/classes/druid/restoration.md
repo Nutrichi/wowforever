@@ -3,12 +3,12 @@ title: "Restoration Druid : le guide de soin pour WoW Forever"
 metaTitle: "Restoration Druid dans WoW Forever : build, talents, macros et FAQ"
 description: "Le Restoration Druid dans WoW Forever : ce qui change pour le soigneur, forces et faiblesses, le build standard 13/0/38, la Dual Specialization, des macros utiles, les cadres d'unité et les questions les plus fréquentes."
 short: "Restoration Druid"
-updated: 2026-12-21
+updated: 2026-12-25
 lang: fr
 manual: true
 faq:
   - q: "Quel est le meilleur build de talents pour un Restoration Druid dans WoW Forever ?"
-    a: "La plupart des Restoration Druids jouent 13 points en Balance, 0 en Feral Combat et 38 en Restoration, avec Improved Regrowth, Wild Growth et Improved Wrath. Les points en Balance servent surtout à Nature's Splendor."
+    a: "La plupart des Restoration Druids jouent 13 points en Balance, 0 en Feral Combat et 38 en Restoration, avec Improved Regrowth, Wild Growth et Starlight Wrath. Les points en Balance servent surtout à Nature's Splendor."
   - q: "Swiftmend consomme-t-il encore le HoT ?"
     a: "Non. Dans WoW Forever, Swiftmend ne consomme plus le Rejuvenation ou le Regrowth qu'il utilise. Il lui faut par contre un Rejuvenation ou un Regrowth sur la cible, et ce doit être votre propre HoT : celui d'un autre Druid ne compte pas. Wild Growth ne compte pas."
   - q: "Healing Touch vaut-il encore la peine ?"
@@ -83,7 +83,7 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 
 | Talent | Points |
 |---|---|
-| **Improved Wrath** | 5/5 |
+| **Starlight Wrath** | 5/5 |
 | **Genesis** | 5/5 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
@@ -100,11 +100,11 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Improved Regrowth** | 5/5 |
 | **Wild Growth** | 1/1 |
 
-Avec 21 points en Balance pour Improved Wrath, Moonglow et Insect Swarm, ce build de raid fait plus de dégâts dans les moments calmes (21/0/30). [L’ouvrir dans le calculateur de talents](/fr/talents/druid/?t=5530203110001--055300510311105).
+Avec 21 points en Balance pour Starlight Wrath, Moonglow et Insect Swarm, ce build de raid fait plus de dégâts dans les moments calmes (21/0/30). [L’ouvrir dans le calculateur de talents](/fr/talents/druid/?t=5530203110001--055300510311105).
 
 En donjon, un build avec Feral Combat vous permet de passer en félin ou en ours quand les soins sont calmes, ou si le tank tombe (0/32/19). [L’ouvrir dans le calculateur de talents](/fr/talents/druid/?t=-55000032023012125001-05530011031).
 
-Les 13 points en Balance atteignent Nature's Splendor, avec Improved Wrath pour un sort de remplissage bon marché, Genesis pour vos HoTs et Nature's Majesty pour les chances de coup critique. Wrath coûte alors peu et peut déclencher Omen of Clarity ou Judgement of Wisdom entre vos soins. En Restoration, les points vont aux soins et au mana plutôt qu'à Cat Form. Pas besoin de ce remplissage ? Mettez alors les 5 points d'Improved Wrath dans Moonglow 3/3 et Tranquil Spirit 2/5 (11/0/40, [dans le calculateur de talents](/fr/talents/druid/?t=05302001--5553005123113051)). En raid, laissez Tranquility de côté pour l'instant : il ne soigne que votre groupe, demande huit secondes de canalisation et soigne moins que vos autres sorts. Déplacez des points au lieu d'en ajouter, et gardez Wild Growth et Living Spirit, le talent qui le précède.
+Les 13 points en Balance atteignent Nature's Splendor, avec Starlight Wrath pour un sort de remplissage bon marché, Genesis pour vos HoTs et Nature's Majesty pour les chances de coup critique. Wrath coûte alors peu et peut déclencher Omen of Clarity ou Judgement of Wisdom entre vos soins. En Restoration, les points vont aux soins et au mana plutôt qu'à Cat Form. Pas besoin de ce remplissage ? Mettez alors les 5 points d'Starlight Wrath dans Moonglow 3/3 et Tranquil Spirit 2/5 (11/0/40, [dans le calculateur de talents](/fr/talents/druid/?t=05302001--5553005123113051)). En raid, laissez Tranquility de côté pour l'instant : il ne soigne que votre groupe, demande huit secondes de canalisation et soigne moins que vos autres sorts. Déplacez des points au lieu d'en ajouter, et gardez Wild Growth et Living Spirit, le talent qui le précède.
 
 ### Build de leveling, 9/32/10
 

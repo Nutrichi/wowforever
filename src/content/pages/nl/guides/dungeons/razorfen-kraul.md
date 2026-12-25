@@ -17,7 +17,7 @@ faq:
     a: "An Unholy Alliance. Charlga Razorflank laat een Small Scroll vallen die hem start, en de reeks gaat verder in Razorfen Downs."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/razorfen-kraul-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/razerfen-kraul-dungeon-overview-location-rewards"
 dungeon:
   slug: "razorfen-kraul"
   tab: "loot"

@@ -3,12 +3,12 @@ title: "Restoration Druid: der Heilguide für WoW Forever"
 metaTitle: "Restoration Druid in WoW Forever: Build, Talente, Makros und FAQ"
 description: "Der Restoration Druid in WoW Forever: was sich für den Heiler ändert, Stärken und Schwächen, der Standardbuild 13/0/38, Dual Specialization, nützliche Makros, Unit Frames und die häufigsten Fragen."
 short: "Restoration Druid"
-updated: 2026-12-21
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
   - q: "Was ist der beste Talentbuild für einen Restoration Druid in WoW Forever?"
-    a: "Die meisten Restoration Druids spielen 13 Punkte in Balance, 0 in Feral Combat und 38 in Restoration, mit Improved Regrowth, Wild Growth und Improved Wrath. Die Punkte in Balance dienen vor allem Nature's Splendor."
+    a: "Die meisten Restoration Druids spielen 13 Punkte in Balance, 0 in Feral Combat und 38 in Restoration, mit Improved Regrowth, Wild Growth und Starlight Wrath. Die Punkte in Balance dienen vor allem Nature's Splendor."
   - q: "Verbraucht Swiftmend noch den HoT?"
     a: "Nein. In WoW Forever verbraucht Swiftmend das Rejuvenation oder Regrowth nicht mehr. Es braucht aber ein Rejuvenation oder Regrowth auf dem Ziel, und es muss dein eigener HoT sein: der eines anderen Druiden zählt nicht. Wild Growth zählt nicht."
   - q: "Lohnt sich Healing Touch noch?"
@@ -83,7 +83,7 @@ Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 
 | Talent | Punkte |
 |---|---|
-| **Improved Wrath** | 5/5 |
+| **Starlight Wrath** | 5/5 |
 | **Genesis** | 5/5 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
@@ -100,11 +100,11 @@ Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 | **Improved Regrowth** | 5/5 |
 | **Wild Growth** | 1/1 |
 
-Mit 21 Punkten in Balance für Improved Wrath, Moonglow und Insect Swarm macht dieser Raid-Build in ruhigen Momenten mehr Schaden (21/0/30). [Im Talentrechner öffnen](/de/talents/druid/?t=5530203110001--055300510311105).
+Mit 21 Punkten in Balance für Starlight Wrath, Moonglow und Insect Swarm macht dieser Raid-Build in ruhigen Momenten mehr Schaden (21/0/30). [Im Talentrechner öffnen](/de/talents/druid/?t=5530203110001--055300510311105).
 
 Für Dungeons lässt dich ein Build mit Feral Combat zu Katze oder Bär wechseln, wenn das Heilen ruhig ist oder der Tank fällt (0/32/19). [Im Talentrechner öffnen](/de/talents/druid/?t=-55000032023012125001-05530011031).
 
-Die 13 Punkte in Balance reichen bis Nature's Splendor, mit Improved Wrath für einen günstigen Füllzauber, Genesis für deine HoTs und Nature's Majesty für kritische Trefferchance. Wrath kostet dann wenig und kann zwischen deinen Heilungen Omen of Clarity oder Judgement of Wisdom auslösen. In Restoration gehen die Punkte in Heilung und Mana statt in Cat Form. Brauchst du keinen Füllzauber? Dann setz die 5 Punkte aus Improved Wrath in Moonglow 3/3 und Tranquil Spirit 2/5 (11/0/40, [im Talentrechner](/de/talents/druid/?t=05302001--5553005123113051)). Lass Tranquility im Raid vorerst liegen: Es heilt nur deine Gruppe, braucht acht Sekunden Kanalisieren und heilt weniger als deine anderen Zauber. Verschieb Punkte, statt sie dazuzunehmen, und behalte Wild Growth und Living Spirit, das Talent davor.
+Die 13 Punkte in Balance reichen bis Nature's Splendor, mit Starlight Wrath für einen günstigen Füllzauber, Genesis für deine HoTs und Nature's Majesty für kritische Trefferchance. Wrath kostet dann wenig und kann zwischen deinen Heilungen Omen of Clarity oder Judgement of Wisdom auslösen. In Restoration gehen die Punkte in Heilung und Mana statt in Cat Form. Brauchst du keinen Füllzauber? Dann setz die 5 Punkte aus Starlight Wrath in Moonglow 3/3 und Tranquil Spirit 2/5 (11/0/40, [im Talentrechner](/de/talents/druid/?t=05302001--5553005123113051)). Lass Tranquility im Raid vorerst liegen: Es heilt nur deine Gruppe, braucht acht Sekunden Kanalisieren und heilt weniger als deine anderen Zauber. Verschieb Punkte, statt sie dazuzunehmen, und behalte Wild Growth und Living Spirit, das Talent davor.
 
 ### Leveling-Build, 9/32/10
 

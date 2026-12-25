@@ -3,7 +3,7 @@ title: "Fire Mage in WoW Forever: de gids"
 metaTitle: "WoW Forever Fire Mage: Heating Up-build, rotatie en stats"
 description: "De Fire Mage in WoW Forever: Heating Up en de nieuwe Fire Power, builds voor level 60 voor raids, levelen en PvP, de Pyroblast-rotatie, mana, stats en races."
 short: "Fire Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/fire/"
+    url: "https://www.warcrafttavern.com/forever/guides/fire-mage/"
 ---
 De Fire Mage in WoW Forever leeft van critical strikes. Heating Up maakt van crits een snelle Pyroblast, Ignite laat het doelwit na elke crit branden, en de nieuwe Fire Power beloont elk Fire-effect op je doelwit. De spec groeit sterk met gear, maar komt traag op gang tijdens het levelen. Deze gids behandelt de builds, de rotatie, mana, overleven en gear.
 
@@ -129,6 +129,19 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 3. Spam Arcane Explosion.
 
 Op hogere levels ziet de rotatie er zo uit: Improved Scorch op 5 stacks, Fire Blast, Fireball, Pyroblast, Fireball, Fire Blast, Pyroblast, enzovoort.
+
+### In een raid op level 60
+
+Cast <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> vooraf, zodat hij landt bij de pull. Cast daarna de eerste regel die klaar is en begin weer bovenaan:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10207"><img class="wf-wh__icon" src="/wh/spell_fire_soulburn.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Scorch</a> tot Improved Scorch 5 stacks heeft, en opnieuw voor ze aflopen.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a> één keer voor de spelldamage, en opnieuw als die buff afloopt.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> bij 3 stacks van Heating Up.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a> op cooldown.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a> als Missile Barrage procet.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10151"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> zolang Fire Blast nog meer dan 3 seconden nodig heeft, anders Scorch.
+
+Gebruik <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=11129"><img class="wf-wh__icon" src="/wh/spell_fire_sealoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Combustion</a> met 5 stacks van Scorch en wat Heating Up klaar, samen met je trinkets of Power Infusion.
 
 ### Basisschade op level 60
 

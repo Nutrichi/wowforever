@@ -19,7 +19,7 @@ faq:
     a: "In jeder Hauptstadt, direkt neben den Mage-Lehrern: Stormwind, Ironforge und Darnassus für die Alliance, Orgrimmar, Undercity und Thunder Bluff für die Horde."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/portals/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-portals/"
 ---
 Mages in World of Warcraft: Forever können sich in die Hauptstädte ihrer Fraktion teleportieren und Portale für ihre Gruppe öffnen. Dieser Guide zeigt jeden Zauber mit Level und Preis, die Runen, die du brauchst, und wo jeder Portal Trainer steht.
 

@@ -5,7 +5,7 @@
  "spec": "assassination",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-01",
+ "updated": "2026-12-25",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -34,8 +34,8 @@
      "source": "Reward from the quest In Dreams"
     },
     {
-     "name": "Beads of Ogre Might",
-     "source": "Reward from the quest Falrin's Vendetta"
+     "name": "Amulet of the Darkmoon",
+     "source": "Darkmoon Faire (1200 tickets)"
     },
     {
      "name": "Pendant of Celerity",
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Stormshroud Shoulders",
+     "source": "Crafted with Leatherworking"
+    },
+    {
      "name": "Theramore Pauldrons",
      "source": "Theramore Expeditionary Force or Darkspear Raiders (Exalted)"
     },
     {
      "name": "Darkmantle Spaulders",
      "source": "Reward from the quest Anthion's Parting Words"
-    },
-    {
-     "name": "Truestrike Shoulders",
-     "source": "Pyroguard Emberseer (Blackrock Spire)"
     }
    ]
   },
@@ -81,16 +81,16 @@
    "slot": "Chest",
    "items": [
     {
+     "name": "Stormshroud Armor",
+     "source": "Crafted with Leatherworking"
+    },
+    {
      "name": "Dawn Armor",
      "source": "Crafted with Leatherworking"
     },
     {
      "name": "Timbermaw Tunic",
      "source": "Crafted with Leatherworking"
-    },
-    {
-     "name": "Darkmantle Tunic",
-     "source": "Reward from the quest Saving the Best for Last"
     }
    ]
   },
@@ -98,16 +98,16 @@
    "slot": "Wrists",
    "items": [
     {
-     "name": "Bracers of the Eclipse",
-     "source": "Prince Tortheldrin (Dire Maul)"
-    },
-    {
      "name": "Darkmantle Bracers",
      "source": "Reward from the quest An Earnest Proposition"
     },
     {
-     "name": "Deepfury Bracers",
-     "source": "World drop"
+     "name": "Forest Stalker's Bracers",
+     "source": "Silverwing Sentinels or Warsong Outriders (Warsong Gulch) (Exalted)"
+    },
+    {
+     "name": "Bracers of the Eclipse",
+     "source": "Prince Tortheldrin (Dire Maul)"
     }
    ]
   },
@@ -115,15 +115,15 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Devilsaur Gauntlets",
+     "name": "Stormshroud Gloves",
      "source": "Crafted with Leatherworking"
     },
     {
-     "name": "Darkmantle Grips",
-     "source": "Reward from the quest Just Compensation"
+     "name": "Theramore Gloves",
+     "source": "Bryanna Embreeze (The Barrens), Theramore Expeditionary Force (Exalted)"
     },
     {
-     "name": "Stormshroud Gloves",
+     "name": "Devilsaur Gauntlets",
      "source": "Crafted with Leatherworking"
     }
    ]
@@ -149,16 +149,16 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Devilsaur Leggings",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Darkmantle Pants",
      "source": "Reward from the quest Anthion's Parting Words"
     },
     {
-     "name": "Shadowcraft Pants",
-     "source": "Baron Rivendare (Stratholme)"
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
+    },
+    {
+     "name": "Sentinel's Leather Pants",
+     "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
     }
    ]
   },
@@ -170,12 +170,12 @@
      "source": "Reward from the quest Anthion's Parting Words"
     },
     {
-     "name": "Swiftwalker Boots",
-     "source": "Princess Moira Bronzebeard (Blackrock Depths)"
-    },
-    {
      "name": "Shadowcraft Boots",
      "source": "Rattlegore (Scholomance)"
+    },
+    {
+     "name": "Swiftwalker Boots",
+     "source": "Princess Moira Bronzebeard (Blackrock Depths)"
     }
    ]
   },
@@ -217,16 +217,16 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Heart of Wyrmthalak",
-     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+     "name": "Darkmoon Card: Maelstrom",
+     "source": "Reward from the quest Darkmoon Elementals Deck"
     },
     {
-     "name": "Hand of Justice",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
+     "name": "Arcanite Dragonling",
+     "source": "Crafted with Engineering"
     },
     {
-     "name": "Blackhand's Breadth",
-     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+     "name": "Highborne Research Tablet",
+     "source": "Reward from the quest Your Final Reward"
     }
    ]
   },
@@ -234,16 +234,16 @@
    "slot": "Trinket 2",
    "items": [
     {
+     "name": "Heart of Wyrmthalak",
+     "source": "Overlord Wyrmthalak (Blackrock Spire)"
+    },
+    {
+     "name": "Arcanite Dragonling",
+     "source": "Crafted with Engineering"
+    },
+    {
      "name": "Highborne Research Tablet",
      "source": "Reward from the quest Your Final Reward"
-    },
-    {
-     "name": "Hand of Justice",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
-    },
-    {
-     "name": "Blackhand's Breadth",
-     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
     }
    ]
   },
@@ -259,8 +259,8 @@
      "source": "World drop"
     },
     {
-     "name": "Pip's Skinner",
-     "source": "The Beast (Blackrock Spire)"
+     "name": "Heartseeker",
+     "source": "Crafted with Blacksmithing"
     }
    ]
   },
@@ -272,12 +272,12 @@
      "source": "Prince Tortheldrin (Dire Maul)"
     },
     {
-     "name": "King Mosh's Tooth",
-     "source": "King Mosh (Un'Goro Crater)"
+     "name": "Heartseeker",
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Bonescraper",
-     "source": "Baron Rivendare (Stratholme)"
+     "name": "Alcor's Sunrazor",
+     "source": "World drop"
     }
    ]
   },
@@ -285,12 +285,12 @@
    "slot": "Ranged",
    "items": [
     {
-     "name": "Precisely Calibrated Boomstick",
-     "source": "World drop"
-    },
-    {
      "name": "Satyr's Bow",
      "source": "Zevrim Thornhoof (Dire Maul)"
+    },
+    {
+     "name": "Precisely Calibrated Boomstick",
+     "source": "World drop"
     },
     {
      "name": "Deep Jungle Rifle",

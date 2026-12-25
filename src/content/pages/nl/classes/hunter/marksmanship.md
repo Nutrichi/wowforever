@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
+    url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
 ---
 De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet spelen of hem wegsturen: Lone Wolf geeft je zonder pet 15% meer schade, maar voorlopig geeft een pet meer, en Sniper Shot is een nieuw shot op lange afstand onderaan de boom. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death, maar de focus ligt op je eigen ranged-schade. Deze gids behandelt de build voor level 60, de rotatie, mana, stats en races.
 
@@ -58,7 +58,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 ### Raidbuild, 7/39/5
 
-7 punten in Beast Mastery, 39 in Marksmanship en 5 in Survival. [Open de raidbuild in de talentcalculator](/nl/talents/hunter/?t=502-00535525015020051-5).
+7 punten in Beast Mastery, 39 in Marksmanship en 5 in Survival. [Open de raidbuild in de talentcalculator](/nl/talents/hunter/?t=502-0053552501520051-5).
 
 | Talent | Punten |
 |---|---|
@@ -83,7 +83,7 @@ De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open he
 
 ### PvP-build, 0/40/11
 
-De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/hunter/?t=-05530505115003151-500050001).
+De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/hunter/?t=-0553050511503151-500050001).
 
 ## Wat de belangrijkste talenten doen
 

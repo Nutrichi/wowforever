@@ -15,7 +15,7 @@ faq:
     a: "Oui. Torturing Poker accumule des dégâts de Fire à chaque coup, Bloody Brass Knuckles est passé du blanc au bleu, et Bloodmage Mantle est désormais bleu."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-graveyard-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-graveyard"
   tab: "loot"

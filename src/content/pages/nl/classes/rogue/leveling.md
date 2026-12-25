@@ -23,7 +23,7 @@ faq:
     a: "Ja. De levelbuild voor de Rogue geeft een talent voor elk level van 10 tot 60, een Combat-build met 15/36/0. Elke specgids heeft daarnaast eigen builds voor level 60."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

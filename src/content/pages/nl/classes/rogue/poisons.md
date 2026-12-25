@@ -19,7 +19,7 @@ faq:
     a: "Met Anti-Venom, met een Shaman of Druid die gif verwijdert, of met de laatste quests van de reeks. De debuff duurt zeven dagen en hindert je Stealth."
 sources:
   - name: "Warcraft Tavern, Rogue Poisons"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/poisons/"
+    url: "https://www.warcrafttavern.com/forever/guides/poisons/"
 ---
 Poisons zijn het handelsmerk van de Rogue, en WoW Forever houdt ze zoals ze in Classic waren: je maakt ze zelf en smeert ze op je wapens. Forever maakt ze wel een stuk sterker. Deze gids behandelt de quests die je Poisons leren, elk gif en elke rang, de reagents en wat er verandert.
 

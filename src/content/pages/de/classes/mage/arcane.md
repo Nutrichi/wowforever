@@ -3,7 +3,7 @@ title: "Arcane-Mage-Guide für WoW Forever"
 metaTitle: "WoW Forever Arcane Mage: Build, Rotation, Mana und Werte"
 description: "Der Arcane Mage in WoW Forever: Arcane Blast, Missile Barrage und Arcane Wrath, Builds für Level 60 für Raids, Leveln und PvP, die Rotation, Mana und Burn-Phasen, Überleben, Werte, Ausrüstung, Völker und Berufe."
 short: "Arcane Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/arcane/"
+    url: "https://www.warcrafttavern.com/forever/guides/arcane-mage/"
 ---
 Der Arcane Mage hat in WoW Forever endlich eigene Schadenszauber. Arcane Blast stapelt Zauberschaden, Missile Barrage macht Arcane Missiles kostenlos und schnell, und Arcane Wrath ist ein schwerer Nuke, der mit deinem Mana wächst. Die Spezialisierung schlägt hart auf ein Ziel, verbraucht aber schnell Mana und hängt von Procs ab. Dieser Guide behandelt Builds, Rotation, Mana, Überleben und Ausrüstung.
 
@@ -128,6 +128,19 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 
 **Eine Gruppe Gegner**
 - Spamme <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Nimm den Dungeon-Build, wenn du das oft tust.
+
+### Im Raid auf Level 60
+
+Wirke die erste Zeile, die bereit ist, und beginne dann wieder oben:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> bei 3 Stapeln Heating Up.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a>, sobald er bereit ist.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a>, wenn Missile Barrage auslöst.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a>, bis zu 4 Stapel.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1326079"><img class="wf-wh__icon" src="/wh/ability_mage_netherwindpresence.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Wrath</a>, sobald er bereit ist.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=133"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> Rang 1, wenn sonst nichts bereit ist. Das spart Mana in Kämpfen von mehr als etwa 3 Minuten.
+
+Nutze <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12042"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Power</a>, sobald du ein paar Stapel Arcane Blast hast. Nutze <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12043"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Presence of Mind</a> für Pyroblast, oder für Arcane Wrath, wenn der Brand von Pyroblast noch auf dem Boss ist. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12051"><img class="wf-wh__icon" src="/wh/spell_nature_purge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Evocation</a> ist dein letztes Manawerkzeug, nach Trank und Manastein.
 
 ### Grundschaden auf Level 60
 

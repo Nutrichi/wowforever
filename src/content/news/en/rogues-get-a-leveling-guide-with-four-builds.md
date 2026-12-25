@@ -7,7 +7,7 @@ lang: en
 image: ../../../assets/posts/2026-10-08-wow-forever-rogue-talent-trees.jpg
 imageAlt: "The three Rogue talent trees in World of Warcraft: Forever: Assassination, Combat and Subtlety, with 51 unspent talent points"
 source: "Warcraft Tavern"
-sourceUrl: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
+sourceUrl: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 tags: ["forever", "beta", "classes"]
 featured: false
 draft: false

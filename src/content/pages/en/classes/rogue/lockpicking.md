@@ -20,7 +20,7 @@ sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/news/the-best-way-to-level-lockpicking-to-max-in-wow-forever-383884"
   - name: "Warcraft Tavern, Lockpicking"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/lockpicking/"
+    url: "https://www.warcrafttavern.com/forever/guides/lockpicking/"
 ---
 Lockpicking lets a Rogue open locked chests, doors, lockboxes and strongboxes. WoW Forever keeps it as it was in Classic: you learn it at the trainer, level it yourself and earn gold, gear and recipes from what you open. This guide covers how to start, where to level from 1 to 300 and what it opens.
 

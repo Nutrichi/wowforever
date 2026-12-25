@@ -15,7 +15,7 @@ faq:
     a: "Teilweise. Ravager verlangsamt dich jetzt auch um 80 %, solange sein Wirbelwind dauert. Herod's Shoulder steht noch nicht in den Forever-Daten."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-armory-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-armory"
   tab: "loot"

@@ -23,7 +23,7 @@ faq:
     a: "Ja. Der Feral-Build in diesem Guide gibt ein Talent für jedes Level von 10 bis 60, und der Levelbuild für den Druid zeigt ihn Level für Level."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/druid/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/druid-leveling/"
 video: "SH5-6wVLB64"
 videoTitle: "Skyborne Druid Speed Leveling Guide (WoW Forever)"
 ---

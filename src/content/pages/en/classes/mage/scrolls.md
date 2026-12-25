@@ -20,7 +20,7 @@ faq:
     a: "Hand in your first library book. For the Alliance one lies in the Hall of Explorers in Ironforge, for the Horde in the Valley of Spirits in Orgrimmar."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/scrolls/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-scrolls/"
 ---
 Mages in World of Warcraft: Forever can decipher scrolls that drop from monsters, for buffs, weapon effects and even damage. This guide covers Comprehend Scroll, the Comprehension skill, Study for scrolls from a library, and all 28 scrolls by tier.
 

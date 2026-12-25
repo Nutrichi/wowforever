@@ -33480,7 +33480,7 @@
     },
     "Darkmantle Spaulders": {
       "kind": "item",
-      "id": 22008,
+      "id": 226826,
       "icon": "inv_shoulder_07",
       "quality": 3
     },
@@ -37935,6 +37935,24 @@
       "id": 272599,
       "icon": "inv_weapon_rifle_06",
       "quality": 4
+    },
+    "Stormshroud Shoulders": {
+      "kind": "item",
+      "id": 15058,
+      "icon": "inv_shoulder_05",
+      "quality": 3
+    },
+    "Stormshroud Armor": {
+      "kind": "item",
+      "id": 15056,
+      "icon": "inv_chest_leather_08",
+      "quality": 3
+    },
+    "Mirah's Song": {
+      "kind": "item",
+      "id": 15806,
+      "icon": "inv_sword_34",
+      "quality": 3
     }
   }
 }

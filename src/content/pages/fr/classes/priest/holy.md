@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/priest/holy/"
+    url: "https://www.warcrafttavern.com/forever/guides/holy-priest/"
 ---
 Le Holy Priest de WoW Forever est un soigneur avec une réponse à chaque blessure : Renew pour les dégâts réguliers, Flash Heal pour la vitesse, Greater Heal pour les gros coups et Prayer of Mending pour tout le raid. De nouveaux talents récompensent l’alternance des soins. Ce guide couvre le build, les soins selon la situation, le mana, le soin au survol, les stats et l’équipement.
 

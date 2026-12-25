@@ -3,7 +3,7 @@ title: "Guía del Enhancement Shaman en WoW Forever"
 metaTitle: "WoW Forever Enhancement Shaman: build, Stormstrike, tótems"
 description: "El Enhancement Shaman en WoW Forever: la build de nivel 60, Stormstrike y Maelstrom Weapon, la rotación, los tótems, el maná, tanquear, los stats y las razas."
 short: "Enhancement Shaman"
-updated: 2026-12-23
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, builds de talentos"
     url: "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/shaman/enhancement/"
+    url: "https://www.warcrafttavern.com/forever/guides/enhancement-shaman/"
 ---
 El Enhancement Shaman de WoW Forever lucha cuerpo a cuerpo y mezcla hechizos. Un arma a dos manos lenta con Windfury Weapon da los grandes golpes, mientras Stormstrike y Maelstrom Weapon añaden Lightning Bolt a la rotación. Los tótems te hacen bienvenido en cualquier grupo. Esta guía cubre la build de nivel 60, los talentos clave, la rotación, los tótems, el maná, tanquear, los stats y las razas.
 
@@ -202,7 +202,7 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 | **Muñecas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=16246"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Formula: Enchant Bracer - Superior Strength</a> / <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=274401"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Formula: Enchant Bracer - Greater Spellpower</a> |
 | **Manos** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=273623"><img class="wf-wh__icon" src="/wh/inv_misc_enchantedscroll.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Superior Strength</a> |
 | **Piernas** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18329"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Rapidity</a> |
-| **Pies** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=16245"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Formula: Enchant Boots - Greater Agility</a> |
+| **Pies** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=16245"><img class="wf-wh__icon" src="/wh/inv_misc_note_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Formula: Enchant Boots - Greater Agility</a> / <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1328948"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Speed</a> |
 
 | Tipo | Mejor opción |
 |---|---|
@@ -213,10 +213,10 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 | **Attack Power** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12820"><img class="wf-wh__icon" src="/wh/inv_potion_92.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Winterfall Firewater</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=246948"><img class="wf-wh__icon" src="/wh/inv_potion_92.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Distilled Firewater</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a> |
 | **Strength** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a> |
 | **Maná** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a> |
-| **Mejora de arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> |
+| **Mejora de arma** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> |
 | **Comida** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250067"><img class="wf-wh__icon" src="/wh/inv_misc_food_115_condorsoup.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bat Hachee</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
 
-Los efectos de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=3824"><img class="wf-wh__icon" src="/wh/inv_potion_23.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Oil</a> y <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> hacen un daño fijo: ni el poder con hechizos ni los elixires de daño de hechizos los potencian.
+El efecto de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> hace un daño fijo: ni el poder con hechizos ni los elixires de daño de hechizos lo potencian.
 
 ## Razas y profesiones
 

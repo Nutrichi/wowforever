@@ -3,7 +3,7 @@ title: "Arcane Mage in WoW Forever: de gids"
 metaTitle: "WoW Forever Arcane Mage: build, rotatie, mana en stats"
 description: "De Arcane Mage in WoW Forever: Arcane Blast, Missile Barrage en Arcane Wrath, builds voor level 60 voor raids, levelen en PvP, de rotatie, mana en burnfases, overleven, stats, gear, races en beroepen."
 short: "Arcane Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/arcane/"
+    url: "https://www.warcrafttavern.com/forever/guides/arcane-mage/"
 ---
 De Arcane Mage heeft in WoW Forever eindelijk eigen schadespells. Arcane Blast stapelt spell damage, Missile Barrage maakt Arcane Missiles gratis en snel, en Arcane Wrath is een zware nuke die meegroeit met je mana. De spec slaat hard op één doelwit, maar verbruikt snel mana en hangt af van procs. Deze gids behandelt de builds, de rotatie, mana, overleven en gear.
 
@@ -128,6 +128,19 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 **Een groep vijanden**
 - Spam <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Neem de build voor dungeons als je dat vaak doet.
+
+### In een raid op level 60
+
+Cast de eerste regel die klaar is en begin dan weer bovenaan:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> bij 3 stacks van Heating Up.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a> op cooldown.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a> als Missile Barrage procet.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a>, tot 4 stacks.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1326079"><img class="wf-wh__icon" src="/wh/ability_mage_netherwindpresence.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Wrath</a> zodra hij klaar is.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=133"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> rank 1 als er niets anders klaar is. Dat spaart mana in gevechten van meer dan ongeveer 3 minuten.
+
+Gebruik <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12042"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Power</a> zodra je een paar stacks van Arcane Blast hebt. Gebruik <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12043"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Presence of Mind</a> op Pyroblast, of op Arcane Wrath als de brand van Pyroblast nog op de boss staat. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12051"><img class="wf-wh__icon" src="/wh/spell_nature_purge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Evocation</a> is je laatste manaknop, na je potion en je mana gem.
 
 ### Basisschade op level 60
 

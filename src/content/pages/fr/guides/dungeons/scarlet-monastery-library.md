@@ -15,7 +15,7 @@ faq:
     a: "Oui. Loksey's Training Stick inflige des dégâts Physical supplémentaires et étourdit les Canines et les Hyenas, Loksey laisse un nouveau Houndmaster Boomerang, et les objets de lanceur de sorts de Doan ont gagné beaucoup de dégâts des sorts."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-library-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-library"
   tab: "loot"

@@ -3,7 +3,7 @@ title: "Fury Warrior in WoW Forever: de gids"
 metaTitle: "WoW Forever Fury Warrior: build voor level 60, rotatie en Rage"
 description: "De Fury Warrior in WoW Forever: de build voor level 60 met Cruelty, Unbridled Wrath en Death Wish, de rotatie, Rage, stance dancing, stats, wapens en races."
 short: "Fury Warrior"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: nl
 manual: true
 faq:
@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
+    url: "https://www.warcrafttavern.com/forever/guides/fury-warrior/"
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
@@ -177,9 +177,9 @@ Voor raids:
 
 ### Stats en gear
 
-Op level 60 is de volgorde: weapon skill tot 305, hit tot 9%, critical strike chance, Strength, Agility, Stamina. Wat elke stat doet:
+Op level 60 is de volgorde: weapon skill tot 305, hit tot 8%, expertise, critical strike chance, Strength, Agility, Stamina. Wat elke stat doet:
 
-- **Hit chance.** Een misser doet niets en geeft geen Rage.
+- **Hit chance.** Een misser doet niets en geeft geen Rage. Met 8% missen je abilities een raidboss niet meer, en met 305 weapon skill is 6% genoeg. Je gewone slagen missen met twee wapens nog wel, dus meer hit helpt nog een beetje.
 - **Critical strike chance.** Meer schade en meer Rage, een van de beste stats die je kunt krijgen. Agility geeft ook wat critical strike chance.
 - **Strength en attack power.** Je hoofdstat: 1 Strength geeft 2 attack power, dus Strength is per punt meer waard.
 

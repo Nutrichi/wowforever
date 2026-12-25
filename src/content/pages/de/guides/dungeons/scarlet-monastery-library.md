@@ -15,7 +15,7 @@ faq:
     a: "Ja. Loksey's Training Stick verursacht zusätzlichen Physical-Schaden und betäubt Canines und Hyenas, Loksey lässt einen neuen Houndmaster Boomerang fallen, und die Zauberergegenstände von Doan bekamen viel Zauberschaden."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-library-dungeon-overview-location-rewards"
 dungeon:
   slug: "scarlet-monastery-library"
   tab: "loot"

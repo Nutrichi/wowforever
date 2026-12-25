@@ -3,7 +3,7 @@ title: "Guide du Fury Warrior dans WoW Forever"
 metaTitle: "WoW Forever Fury Warrior : build niveau 60, rotation et Rage"
 description: "Le Fury Warrior dans WoW Forever : le build niveau 60 avec Cruelty, Unbridled Wrath et Death Wish, la rotation, la Rage, le stance dancing, les stats, les armes et les races."
 short: "Fury Warrior"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: fr
 manual: true
 faq:
@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
+    url: "https://www.warcrafttavern.com/forever/guides/fury-warrior/"
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
@@ -177,9 +177,9 @@ Pour les raids :
 
 ### Stats et équipement
 
-Au niveau 60, l’ordre est : compétence d’arme jusqu’à 305, toucher jusqu’à 9 %, critique, Force, Agilité, Endurance. Ce que fait chaque stat :
+Au niveau 60, l’ordre est : compétence d’arme jusqu’à 305, toucher jusqu’à 8 %, expertise, critique, Force, Agilité, Endurance. Ce que fait chaque stat :
 
-- **Toucher.** Un raté n’inflige rien et ne donne pas de Rage.
+- **Toucher.** Un raté n’inflige rien et ne donne pas de Rage. À 8 %, vos techniques ne ratent plus un boss de raid, et avec 305 de compétence d’arme, 6 % suffisent. Vos attaques automatiques ratent encore avec deux armes, un peu plus de toucher aide donc toujours.
 - **Chances de coup critique.** Plus de dégâts et plus de Rage, l’une des meilleures stats possibles. L’Agilité donne aussi un peu de critique.
 - **Force et puissance d’attaque.** Votre stat principale : 1 de Force donne 2 de puissance d’attaque, donc la Force vaut plus par point.
 

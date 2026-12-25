@@ -3,11 +3,11 @@ title: "Balance Druid guide for WoW Forever"
 metaTitle: "WoW Forever Balance Druid: builds, rotation, stats and races"
 description: "The Balance Druid in WoW Forever: what changes, level 60 builds for raids, leveling and PvP, the rotation, cooldowns, mana and DoTs, stats, gear, races and professions."
 short: "Balance Druid"
-updated: 2026-11-28
+updated: 2026-12-25
 lang: en
 faq:
   - q: "Is Balance Druid good in WoW Forever?"
-    a: "Yes. Improved Wrath, Moonglow and Eclipse give Balance a real rotation and much better mana than in Classic. As a hybrid it deals a little less damage than a Mage or Warlock, but it brings buffs, debuffs, a battle resurrection and some healing."
+    a: "Yes. Starlight Wrath, Moonglow and Eclipse give Balance a real rotation and much better mana than in Classic. As a hybrid it deals a little less damage than a Mage or Warlock, but it brings buffs, debuffs, a battle resurrection and some healing."
   - q: "What does Eclipse do?"
     a: "Every Wrath makes your next two Starfires cast faster, by 0.5 seconds at 3/3. It stores up to 4 charges and lasts 15 seconds. That turns Balance into a rotation of two Starfires and one Wrath."
   - q: "Does Wrath use Clearcasting?"
@@ -26,7 +26,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/druid/balance/"
+    url: "https://www.warcrafttavern.com/forever/guides/balance-druid/"
 video: "fki2RRDQKVE"
 videoTitle: "The Complete Druid Guide for WoW Forever"
 ---
@@ -36,7 +36,7 @@ The Balance Druid in WoW Forever is a caster with two damage over time spells, t
 |---|---|
 | Role | Ranged damage with damage over time, roots and utility |
 | Builds at level 60 | 38/0/13 |
-| Key talents | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16814"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Wrath</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16845"><img class="wf-wh__icon" src="/wh/spell_nature_sentinal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonglow</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5570"><img class="wf-wh__icon" src="/wh/spell_nature_insectswarm.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Insect Swarm</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17245"><img class="wf-wh__icon" src="/wh/inv_misc_herb_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Overgrowth</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=408248"><img class="wf-wh__icon" src="/wh/ability_druid_eclipse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eclipse</a> |
+| Key talents | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16814"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Starlight Wrath</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16845"><img class="wf-wh__icon" src="/wh/spell_nature_sentinal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonglow</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5570"><img class="wf-wh__icon" src="/wh/spell_nature_insectswarm.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Insect Swarm</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17245"><img class="wf-wh__icon" src="/wh/inv_misc_herb_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Overgrowth</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=408248"><img class="wf-wh__icon" src="/wh/ability_druid_eclipse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eclipse</a> |
 | Strength | A steady rotation, buffs and debuffs, utility |
 | Weakness | Hybrid damage, hard casts, no burst |
 | Leveling | [Druid leveling guide](/classes/druid/leveling/); Feral levels faster than Balance |
@@ -56,7 +56,7 @@ Blizzard wants Starfire to work with fewer points, Balance to lean less on Natur
 
 ## What changes for Balance
 
-- **Wrath is a real filler.** <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16814"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Wrath</a> cuts the cast time of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> by 0.5 seconds and its mana cost by half. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16845"><img class="wf-wh__icon" src="/wh/spell_nature_sentinal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonglow</a> makes all your damage spells 25% cheaper.
+- **Wrath is a real filler.** <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16814"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Starlight Wrath</a> cuts the cast time of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5176"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrath</a> by 0.5 seconds and its mana cost by half. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16845"><img class="wf-wh__icon" src="/wh/spell_nature_sentinal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonglow</a> makes all your damage spells 25% cheaper.
 - **Eclipse is new.** <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=408248"><img class="wf-wh__icon" src="/wh/ability_druid_eclipse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eclipse</a> makes your next two <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=2912"><img class="wf-wh__icon" src="/wh/spell_arcane_starfire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Starfire</a> casts faster after every Wrath. You alternate both spells instead of spamming one.
 - **More for your DoTs.** <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1223081"><img class="wf-wh__icon" src="/wh/spell_arcane_arcane03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Genesis</a> raises periodic damage and healing by 5%, and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1223083"><img class="wf-wh__icon" src="/wh/spell_nature_natureresistancetotem.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nature's Splendor</a> makes <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=8921"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonfire</a> last 3 seconds and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=5570"><img class="wf-wh__icon" src="/wh/spell_nature_insectswarm.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Insect Swarm</a> 2 seconds longer.
 - **Built-in critical strike chance.** <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1223082"><img class="wf-wh__icon" src="/wh/inv_staff_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nature's Majesty</a> adds 4% to your spells and attacks.
@@ -78,45 +78,46 @@ Blizzard wants Starfire to work with fewer points, Balance to lean less on Natur
 
 Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
-**Note:** these builds still use the tree from before 25 November, with Improved Starfire at 5/5 and Moonfury. We update them and the talent calculator as soon as the new tree is in the game data.
-
 ### Raid build, 38/0/13
 
-38 points in Balance and 13 in Restoration. [Open the raid build in the talent calculator](/talents/druid/?t=5232220115501351--5053).
+38 points in Balance and 13 in Restoration. [Open the raid build in the talent calculator](/talents/druid/?t=5532223115221301--5053).
 
 | Talent | Points |
 |---|---|
-| **Improved Wrath** | 5/5 |
-| **Genesis** | 2/5 |
+| **Starlight Wrath** | 5/5 |
+| **Genesis** | 5/5 |
 | **Moonglow** | 3/3 |
-| **Improved Moonfire** | 2/2 |
+| **Moon and Stars** | 2/2 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Reach** | 2/2 |
+| **Improved Entangling Roots** | 3/3 |
 | **Nature's Splendor** | 1/1 |
 | **Insect Swarm** | 1/1 |
 | **Vengeance** | 5/5 |
-| **Improved Starfire** | 5/5 |
+| **Improved Starfire** | 2/2 |
+| **Overgrowth** | 2/2 |
 | **Nature's Grace** | 1/1 |
 | **Eclipse** | 3/3 |
-| **Moonfury** | 5/5 |
 | **Moonkin Form** | 1/1 |
 | **Nature's Focus** | 5/5 |
 | **Naturalist** | 5/5 |
 | **Reflection** | 3/3 |
 
+44 of these points are the core of every raid build. The other 7 are yours to place: here they go to Overgrowth, Improved Starfire and Improved Entangling Roots, for control over extra enemies. Does your raid pull a lot of trash at once? Then take the threat build (35/0/16): 4 points in <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=408258"><img class="wf-wh__icon" src="/wh/ability_druid_dreamstate.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreamstate</a> and 3 in <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17118"><img class="wf-wh__icon" src="/wh/ability_eyeoftheowl.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Subtlety</a>, for 30% less threat and most of an Innervate you give away. [Open the threat build](/talents/druid/?t=5532220115001341--505303).
+
 ### Leveling build, 9/32/10
 
 The leveling build takes the talents that help you kill alone first. [Open it in the talent calculator](/talents/druid/?t=050022-55200002123012125001-055). The [Druid level build](/leveling/druid/) gives the talent for every level.
 
-### PvP build, 38/0/13
+### PvP build, 33/0/18
 
-The PvP build trades damage for control and survival. [Open the PvP build in the talent calculator](/talents/druid/?t=5532223115021051--5053).
+The PvP build trades damage for control and survival. [Open the PvP build in the talent calculator](/talents/druid/?t=5532220115021301--50533001001).
 
 ### What the key talents do
 
 | Talent | What it does in Forever |
 |---|---|
-| **Starlight Wrath** (was <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16814"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Wrath</a>) | Wrath casts 0.5 seconds faster and costs 50% less mana at 5/5, and Starfire casts 0.5 seconds faster |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16814"><img class="wf-wh__icon" src="/wh/spell_nature_abolishmagic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Starlight Wrath</a>** | Wrath casts 0.5 seconds faster and costs 50% less mana at 5/5, and Starfire casts 0.5 seconds faster |
 | **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16845"><img class="wf-wh__icon" src="/wh/spell_nature_sentinal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonglow</a>** | Your damage spells cost 25% less mana at 3/3 |
 | **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16819"><img class="wf-wh__icon" src="/wh/spell_nature_naturetouchgrow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nature's Reach</a>** | 20% more range and 4% more chance to hit with Balance spells at 2/2 |
 | **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16918"><img class="wf-wh__icon" src="/wh/spell_nature_stranglevines.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Improved Entangling Roots</a>** | Entangling Roots deals 75% more damage and breaks less easily at 3/3 |
@@ -160,6 +161,8 @@ Root the next enemy with Entangling Roots while your DoTs finish the first.
 
 A Wrath that misses or is resisted gives no charges, and a Starfire without charges is your slowest cast. Until you have enough hit, plan for the miss. A Clearcasting proc during a Wrath carries over to the Starfire after it. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=24858"><img class="wf-wh__icon" src="/wh/spell_nature_forceofnature.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moonkin Form</a> gives the whole raid 3% spell crit.
 
+**Several enemies in a raid.** Up to four targets: put Insect Swarm and then Moonfire on each, one target at a time, and run the normal rotation on the one that lives longest. Five or more, or trash that dies fast: channel <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=17402"><img class="wf-wh__icon" src="/wh/spell_nature_cyclone.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hurricane</a> instead.
+
 **When your mana runs low**, cast only Wrath: in Forever that keeps your damage going. Drop Moonfire first, the most expensive spell on a single target. A High Order Skyborne uses <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259705"><img class="wf-wh__icon" src="/wh/ability_mage_incantersabsorbtion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Read Leyline</a>, and between <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> Wrath keeps you busy. Use <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=29166"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Innervate</a> at about 10% mana, or give it to a healer, who often gets more out of it. Use <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1259799"><img class="wf-wh__icon" src="/wh/spell_nature_moonglow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elune's Light</a> together with a spell power potion.
 
 Nutri farms Zul'Farrak as a Balance Druid for 60 to 70 gold an hour:
@@ -185,16 +188,16 @@ Nutri farms Zul'Farrak as a Balance Druid for 60 to 70 gold an hour:
 
 ## Mana and DoTs
 
-With Improved Wrath and Moonglow, mana is much less of a problem than in Classic. Spend your Clearcasting procs on Starfire. Wrath cannot consume them, so you never waste one by accident. Casting lower ranks to save mana costs more damage than it saves.
+With Starlight Wrath and Moonglow, mana is much less of a problem than in Classic. Spend your Clearcasting procs on Starfire. Wrath cannot consume them, so you never waste one by accident. Casting lower ranks to save mana costs more damage than it saves.
 
 Do not refresh a DoT before it runs out, because you lose the ticks it had left. Only do it when you have to move and have mana to spare, or when you will not be able to refresh it in time. Skip DoTs on enemies that are about to die.
 
 ## Stats and gear
 
-At level 60 the priority is: critical strike chance, spell damage, Intellect, Stamina, Spirit. The [pre-raid BiS list](/bis/forever/preraid/druid-balance/) shows which items to aim for. What each stat does:
+At level 60 the priority is: spell penetration, hit up to 17%, critical strike chance, haste, spell damage, Intellect, Spirit, Stamina. The [pre-raid BiS list](/bis/forever/preraid/druid-balance/) shows which items to aim for. What each stat does:
 
-- **Spell damage** right after critical strike chance. Items with only Arcane or Nature damage help half of your spells.
-- **Hit.** <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16819"><img class="wf-wh__icon" src="/wh/spell_nature_naturetouchgrow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nature's Reach</a> gives 4%, enough while you level. For raids you will want to reach the hit cap.
+- **Hit.** Your spells miss a raid boss 17% of the time without it, and a Wrath that misses gives no Eclipse charges. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16819"><img class="wf-wh__icon" src="/wh/spell_nature_naturetouchgrow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nature's Reach</a> gives 4%, so you need 13% from gear.
+- **Spell damage.** Items with only Arcane damage help Starfire and Moonfire, items with only Nature damage help Wrath and Insect Swarm. Arcane counts for more.
 - **Critical strike chance.** Nature's Majesty gives 4%, Moonkin Form 3%, and every crit from a non-periodic spell triggers <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=16880"><img class="wf-wh__icon" src="/wh/spell_nature_naturesblessing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nature's Grace</a>, 10% faster casts for 3 seconds.
 - **Intellect** for more mana and critical strike chance. It is on almost every piece you want anyway.
 - **Haste** makes your casts faster, but not your DoTs. Crit is worth more.
@@ -217,6 +220,31 @@ The enchants and consumables that pay off most, by level. None of them are neede
 | **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=247754"><img class="wf-wh__icon" src="/wh/inv_potion_106.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minor Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250339"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a12.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minor Mageblood Elixir</a> | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250342"><img class="wf-wh__icon" src="/wh/inv_potion_107.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250340"><img class="wf-wh__icon" src="/wh/inv_potion_126.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Mageblood Elixir</a> | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250343"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Nature Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250337"><img class="wf-wh__icon" src="/wh/inv_potion_164.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Owl</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20007"><img class="wf-wh__icon" src="/wh/inv_potion_137.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mageblood Elixir</a> |
 | **Weapon buff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20744"><img class="wf-wh__icon" src="/wh/inv_poison_mindnumbing.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Minor Wizard Oil</a> | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20746"><img class="wf-wh__icon" src="/wh/inv_potion_103.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Wizard Oil</a> | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20749"><img class="wf-wh__icon" src="/wh/inv_potion_105.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brilliant Wizard Oil</a> |
 | **Food** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21072"><img class="wf-wh__icon" src="/wh/inv_misc_fish_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoked Sagefish</a> | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=274971"><img class="wf-wh__icon" src="/wh/inv_misc_food_154_fish_77green.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Briny Seafood Stew</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13931"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nightfin Soup</a> | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13935"><img class="wf-wh__icon" src="/wh/inv_misc_fish_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Baked Salmon</a> |
+
+The best enchants at level 60:
+
+| Slot | Best |
+|---|---|
+| **Weapon** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1219580"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant 2H Weapon - Spellblasting</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248805"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Weapon - Revelation</a> |
+| **Head** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=22844"><img class="wf-wh__icon" src="/wh/temp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Neck** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1249057"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Necklace - Spell Power</a> |
+| **Chest** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
+| **Bracers** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1220624"><img class="wf-wh__icon" src="/wh/inv_enchant_formulasuperior_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Bracer - Greater Spellpower</a> |
+| **Gloves** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1213626"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Arcane Power</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1248645"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Gloves - Natural Power</a> |
+| **Legs** | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=22844"><img class="wf-wh__icon" src="/wh/temp.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a> |
+| **Boots** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
+
+For a raid at level 60:
+
+| Type | Best |
+|---|---|
+| **Flask** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13512"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Supreme Power</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274273"><img class="wf-wh__icon" src="/wh/inv_potionc_5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Accuracy</a> |
+| **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250343"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Nature Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a> |
+| **Crit elixir (pick one)** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250337"><img class="wf-wh__icon" src="/wh/inv_potion_164.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Owl</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250338"><img class="wf-wh__icon" src="/wh/inv_potion_165.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Sages</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250348"><img class="wf-wh__icon" src="/wh/inv_potion_163.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Whale</a> |
+| **Potions** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a> |
+| **Mana** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> |
+| **Weapon buff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> |
+| **Food** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13935"><img class="wf-wh__icon" src="/wh/inv_misc_fish_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Baked Salmon</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13933"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lobster Stew</a> |
 
 ## Races and professions
 

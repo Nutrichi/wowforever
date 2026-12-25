@@ -7,7 +7,7 @@ lang: es
 image: ../../../assets/posts/2026-10-08-wow-forever-rogue-talent-trees.jpg
 imageAlt: "Los tres árboles de talentos del Rogue en World of Warcraft: Forever: Assassination, Combat y Subtlety, con 51 puntos de talento sin gastar"
 source: "Warcraft Tavern"
-sourceUrl: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
+sourceUrl: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 tags: ["forever", "beta", "classes"]
 featured: false
 draft: false

@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
+    url: "https://www.warcrafttavern.com/forever/guides/arms-warrior/"
 ---
 L’Arms Warrior de WoW Forever manie une grande arme lente. Rend continue de saigner, Overpower s’allume encore et encore, et chaque coup arrache un morceau visible à l’ennemi. Beaucoup de ses talents penchent vers le PvP, ce qui fait d’Arms le choix naturel pour les champs de bataille. Ce guide couvre le build niveau 60, la rotation, Rend et Overpower, la Rage, les stats, les armes et les races.
 

@@ -3,7 +3,7 @@ title: "Guía del Discipline Priest en WoW Forever"
 metaTitle: "WoW Forever Discipline Priest: build 31/20/0, Penance y stats"
 description: "El Discipline Priest en WoW Forever: la build 31/20/0 para nivel 60, Penance, Divine Aegis, Renewed Hope y Power Infusion, curación de tanque, maná, stats y razas."
 short: "Discipline Priest"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, builds de talentos"
     url: "https://www.wowhead.com/forever/guide/classes/priest/discipline/talent-builds-pve-healer"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/priest/discipline/"
+    url: "https://www.warcrafttavern.com/forever/guides/discipline-priest/"
 ---
 El Discipline Priest de WoW Forever escuda y cura, con Penance como nueva cura de ráfaga y Divine Aegis, que convierte las curas críticas en escudos extra. Es el mejor sanador de tanque de las tres specs de Priest, y Power Infusion hace mucho más fuerte a otro lanzador. Esta guía cubre la build, la curación según la situación, el maná, los stats y el equipo.
 
@@ -148,8 +148,8 @@ El orden para un Discipline Priest:
 
 1. **Poder de curación.** El mayor efecto sobre cuánto curas y el tamaño de tus escudos.
 2. **Intelecto.** Una reserva de maná mayor y más críticos con las curas.
-3. **Maná cada 5 segundos.** La mejor forma de recuperar maná fuera de los talentos.
-4. **Espíritu.** Ayuda al maná, pero menos que el maná cada 5 segundos.
+3. **Espíritu.** Maná entre lanzamientos, y con Meditation también mientras lanzas.
+4. **Maná cada 5 segundos.** Maná constante fuera de los talentos.
 5. **Probabilidad de golpe crítico.** Vale más que para Holy, por Divine Aegis e Inspiration, pero primero asegúrate de que el maná aguante.
 
 **Armadura.** La tela con poder de curación te sirve.
@@ -179,7 +179,7 @@ El mejor encantamiento por hueco. Ponlos en el equipo que vayas a conservar un t
 
 | Tipo | Mejor opción |
 |---|---|
-| **Frasco** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13511"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Distilled Wisdom</a> |
+| **Frasco** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13511"><img class="wf-wh__icon" src="/wh/inv_potion_97.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Distilled Wisdom</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a> |
 | **Pociones** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250949"><img class="wf-wh__icon" src="/wh/inv_potione_2.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mender's Potion</a> |
 | **Elixires** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250333"><img class="wf-wh__icon" src="/wh/inv_potion_150.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Cleric's Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250348"><img class="wf-wh__icon" src="/wh/inv_potion_163.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Whale</a> |
 | **Mejora de arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20747"><img class="wf-wh__icon" src="/wh/inv_potion_99.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Mana Oil</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20746"><img class="wf-wh__icon" src="/wh/inv_potion_103.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Wizard Oil</a> |

@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warlock/affliction/"
+    url: "https://www.warcrafttavern.com/forever/guides/affliction-warlock/"
 ---
 L'Affliction Warlock de WoW Forever pose des dégâts sur la durée et draine la vie de l'ennemi. Quatre changements façonnent la spé : de nouveaux talents de drain, des Banes séparées des Curses, des DoTs qui font des critiques et un <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1454"><img class="wf-wh__icon" src="/wh/spell_shadow_burningspirit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Life Tap</a> qui évolue avec l'Esprit. Ce guide couvre le build, la rotation et les démons.
 

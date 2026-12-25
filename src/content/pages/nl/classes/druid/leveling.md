@@ -23,7 +23,7 @@ faq:
     a: "Ja. De Feral-build in deze gids geeft een talent voor elk level van 10 tot 60, en de levelbuild voor de Druid toont hem level per level."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/druid/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/druid-leveling/"
 video: "SH5-6wVLB64"
 videoTitle: "Skyborne Druid Speed Leveling Guide (WoW Forever)"
 ---

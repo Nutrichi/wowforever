@@ -5,7 +5,7 @@
  "spec": "affliction",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -72,8 +72,8 @@
      "source": "The Barrow Deeps, boss not confirmed yet"
     },
     {
-     "name": "Fel Cape",
-     "source": "Crafted with Tailoring"
+     "name": "Sapphiron Drape",
+     "source": "Onyxia (Onyxia's Lair)"
     }
    ]
   },
@@ -102,12 +102,12 @@
      "source": "Warsong Outriders or Silverwing Sentinels (Exalted)"
     },
     {
-     "name": "Moonwake Bands",
-     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+     "name": "Bracers of the Unmade King",
+     "source": "The Wild King in Hyjal Summit"
     },
     {
-     "name": "Tearfall Bracers",
-     "source": "The Unforgiven in Stratholme"
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -174,8 +174,8 @@
      "source": "Elder Minderel in Hyjal Summit"
     },
     {
-     "name": "Master's Boots",
-     "source": "World drop"
+     "name": "Demonheart Boots",
+     "source": "Tracker Stillwind in Hyjal Summit"
     }
    ]
   },
@@ -221,12 +221,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
-    },
-    {
      "name": "Briarwood Reed",
      "source": "Jed Runewatcher in Blackrock Spire"
+    },
+    {
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
@@ -238,12 +238,12 @@
      "source": "Reward from the quest Harnessing Shadows"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
-    },
-    {
      "name": "Briarwood Reed",
      "source": "Jed Runewatcher in Blackrock Spire"
+    },
+    {
+     "name": "Eye of the Beast",
+     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },

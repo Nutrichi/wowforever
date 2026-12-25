@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warrior/arms/"
+    url: "https://www.warcrafttavern.com/forever/guides/arms-warrior/"
 ---
 De Arms Warrior in WoW Forever zwaait met één groot, traag wapen. Rend blijft bloeden, Overpower licht keer op keer op, en elke slag haalt een zichtbaar stuk van de vijand af. Veel talenten leunen naar PvP, wat Arms de vanzelfsprekende keuze maakt voor battlegrounds. Deze gids behandelt de build voor level 60, de rotatie, Rend en Overpower, Rage, stats, wapens en races.
 

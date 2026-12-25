@@ -5,7 +5,7 @@
  "spec": "demonology",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -146,12 +146,12 @@
    "slot": "Feet",
    "items": [
     {
-     "name": "Kayser's Boots of Precision",
-     "source": "War Master Voone in Blackrock Spire"
-    },
-    {
      "name": "Omnicast Boots",
      "source": "Golem Lord Argelmach in Blackrock Depths"
+    },
+    {
+     "name": "Kayser's Boots of Precision",
+     "source": "War Master Voone in Blackrock Spire"
     },
     {
      "name": "Master's Boots",
@@ -261,12 +261,12 @@
      "source": "PvP vendor Rank 14"
     },
     {
-     "name": "Staff of Sorrow",
-     "source": "Mopes in Blackmaw Hold"
+     "name": "Elemental Mage Staff",
+     "source": "World drop"
     },
     {
-     "name": "Ironbark Staff",
-     "source": "The Defilers or The League of Arathor (Exalted)"
+     "name": "Staff of Sorrow",
+     "source": "Mopes in Blackmaw Hold"
     }
    ]
   },

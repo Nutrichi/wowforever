@@ -23,7 +23,7 @@ faq:
     a: "Ja. Der Level-Build für den Rogue gibt ein Talent für jedes Level von 10 bis 60, ein Combat-Build mit 15/36/0. Jeder Spec-Guide hat zusätzlich eigene Builds für Level 60."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, builds de talentos"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
+    url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
 ---
 El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 15% más de daño sin ella, pero por ahora una mascota da más, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
 
@@ -58,7 +58,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 
 ### Build de banda, 7/39/5
 
-7 puntos en Beast Mastery, 39 en Marksmanship y 5 en Survival. [Abre la build de banda en la calculadora de talentos](/es/talents/hunter/?t=502-00535525015020051-5).
+7 puntos en Beast Mastery, 39 en Marksmanship y 5 en Survival. [Abre la build de banda en la calculadora de talentos](/es/talents/hunter/?t=502-0053552501520051-5).
 
 | Talento | Puntos |
 |---|---|
@@ -83,7 +83,7 @@ La build para subir de nivel toma primero los talentos que ayudan a matar en sol
 
 ### Build de PvP, 0/40/11
 
-La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP en la calculadora de talentos](/es/talents/hunter/?t=-05530505115003151-500050001).
+La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP en la calculadora de talentos](/es/talents/hunter/?t=-0553050511503151-500050001).
 
 ## Qué hacen los talentos clave
 

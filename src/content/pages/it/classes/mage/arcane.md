@@ -3,7 +3,7 @@ title: "Guida all’Arcane Mage in WoW Forever"
 metaTitle: "WoW Forever: Arcane Mage, build, rotazione, mana e stats"
 description: "L’Arcane Mage in WoW Forever: Arcane Blast, Missile Barrage e Arcane Wrath, build di livello 60 per raid, leveling e PvP, la rotazione, il mana e le fasi di burn, la sopravvivenza, le stats, l’equipaggiamento, le razze e le professioni."
 short: "Arcane Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: it
 manual: true
 faq:
@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, build dei talenti"
     url: "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/arcane/"
+    url: "https://www.warcrafttavern.com/forever/guides/arcane-mage/"
 ---
 L’Arcane Mage ha finalmente incantesimi di danno propri in WoW Forever. Arcane Blast accumula potere magico, Missile Barrage rende Arcane Missiles gratuito e veloce, e Arcane Wrath è un colpo pesante che cresce con il tuo mana. La spec colpisce forte su un bersaglio, ma consuma mana in fretta e dipende dai proc. Questa guida copre le build, la rotazione, il mana, la sopravvivenza e l’equipaggiamento.
 
@@ -128,6 +128,19 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 
 **Un gruppo di nemici**
 - Spamma <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Prendi la build per i dungeon se lo fai spesso.
+
+### In raid al livello 60
+
+Lancia la prima riga pronta, poi ricomincia dall’alto:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> con 3 cariche di Heating Up.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a> appena è pronto.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a> quando scatta Missile Barrage.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a>, fino a 4 cariche.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1326079"><img class="wf-wh__icon" src="/wh/ability_mage_netherwindpresence.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Wrath</a> appena è pronto.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=133"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> rango 1 quando non c’è altro. Fa risparmiare mana negli scontri più lunghi di circa 3 minuti.
+
+Usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12042"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Power</a> quando hai qualche carica di Arcane Blast. Usa <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12043"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Presence of Mind</a> su Pyroblast, o su Arcane Wrath se la bruciatura di Pyroblast è ancora sul boss. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12051"><img class="wf-wh__icon" src="/wh/spell_nature_purge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Evocation</a> è la tua ultima risorsa di mana, dopo la pozione e la gemma di mana.
 
 ### Danni base al livello 60
 

@@ -21,7 +21,7 @@ faq:
     a: "Lever je eerste bibliotheekboek in. Voor de Alliance ligt er een in de Hall of Explorers in Ironforge, voor de Horde in de Valley of Spirits in Orgrimmar."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/scrolls/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-scrolls/"
 ---
 Mages in World of Warcraft: Forever kunnen scrolls ontcijferen die bij monsters vallen, voor buffs, wapeneffecten en zelfs schade. Deze gids behandelt Comprehend Scroll, de skill Comprehension, Study voor scrolls uit een bibliotheek en alle 28 scrolls per tier.
 

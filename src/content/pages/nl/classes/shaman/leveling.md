@@ -23,7 +23,7 @@ faq:
     a: "Ja. De levelbuild voor de Shaman geeft een talent voor elk level tot 60, en elke specgids heeft builds voor raids, levelen en PvP."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/shaman/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/shaman-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

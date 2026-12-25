@@ -23,7 +23,7 @@ faq:
     a: "Sì. La build di leveling del Priest dà un talento per ogni livello fino al 60, e ogni guida di specializzazione ha build per raid, leveling e PvP."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/priest/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/priest-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

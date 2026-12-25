@@ -23,7 +23,7 @@ faq:
     a: "Sí. La build de nivel del Paladin da un talento por cada nivel hasta el 60, y cada guía de especialización tiene builds para bandas, subir de nivel y PvP."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/paladin/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

@@ -7,7 +7,7 @@ updated: 2026-11-07
 lang: en
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/razorfen-kraul-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/razerfen-kraul-dungeon-overview-location-rewards"
   - name: "Warcraft Tavern, the dungeon guide"
     url: "https://www.warcrafttavern.com/forever/guides/razorfen-kraul/"
 dungeon:

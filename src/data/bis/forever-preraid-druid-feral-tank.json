@@ -5,7 +5,7 @@
  "spec": "feral-tank",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-15",
+ "updated": "2026-12-25",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -34,6 +34,10 @@
      "source": "Reward from the quest Work Well Done"
     },
     {
+     "name": "Amulet of the Darkmoon",
+     "source": "Darkmoon Faire (1200 tickets)"
+    },
+    {
      "name": "Beads of Ogre Might",
      "source": "Reward from the quest Falrin's Vendetta (Tier 0.5 quest chain)"
     }
@@ -43,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Highlander's Leather Shoulders",
+     "source": "The League of Arathor or The Defilers (Exalted)"
+    },
+    {
      "name": "Feralheart Pauldrons",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Atal'ai Spaulders",
      "source": "The Temple of Atal'Hakkar Balcony Bosses"
-    },
-    {
-     "name": "Truestrike Shoulders",
-     "source": "Pyroguard Emberseer in Blackrock Spire"
     }
    ]
   },
@@ -99,16 +103,16 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Feralheart Grips",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
      "name": "Slaghide Gauntlets",
      "source": "Urok Doomhowl in Blackrock Spire"
     },
     {
      "name": "Warden's Leather Gauntlets",
      "source": "Crafted"
-    },
-    {
-     "name": "Feralheart Grips",
-     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -133,12 +137,12 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Feralheart Legguards",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Sentinel's Lizardhide Pants",
      "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
+    },
+    {
+     "name": "Feralheart Legguards",
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Warbear Woolies",

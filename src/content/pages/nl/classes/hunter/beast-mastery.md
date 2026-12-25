@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, talentbuilds"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
+    url: "https://www.warcrafttavern.com/forever/guides/beast-mastery-hunter/"
 ---
 Met de Beast Mastery Hunter in WoW Forever laat je een groot deel van het werk aan je dieren over. Je pet houdt het monster vast terwijl jij schiet, Summon Hawk brengt twee haviken in het gevecht, en Bestial Wrath maakt je pet 18 seconden onstuitbaar. Daardoor is de spec uitstekend solo en makkelijk te leren, met diepgang in hoe je je pet bestuurt. Deze gids behandelt de build voor level 60, de rotatie, pets, mana, stats en races.
 

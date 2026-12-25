@@ -3,7 +3,7 @@ title: "Fury-Warrior-Guide für WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: Build für Level 60, Rotation und Rage"
 description: "Der Fury Warrior in WoW Forever: der Build für Level 60 mit Cruelty, Unbridled Wrath und Death Wish, die Rotation, Rage, Stance Dancing, Werte, Waffen und Völker."
 short: "Fury Warrior"
-updated: 2026-12-16
+updated: 2026-12-25
 lang: de
 manual: true
 faq:
@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, Talent-Builds"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warrior/fury/"
+    url: "https://www.warcrafttavern.com/forever/guides/fury-warrior/"
   - name: "Wowhead, leveling"
     url: "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips"
 ---
@@ -177,9 +177,9 @@ Für Raids:
 
 ### Werte und Ausrüstung
 
-Auf Level 60 ist die Reihenfolge: Waffenfertigkeit bis 305, Trefferchance bis 9 %, kritische Trefferchance, Stärke, Beweglichkeit, Ausdauer. Was jeder Wert bringt:
+Auf Level 60 ist die Reihenfolge: Waffenfertigkeit bis 305, Trefferchance bis 8 %, Waffenkunde, kritische Trefferchance, Stärke, Beweglichkeit, Ausdauer. Was jeder Wert bringt:
 
-- **Trefferchance.** Ein Fehlschlag macht nichts und gibt keine Rage.
+- **Trefferchance.** Ein Fehlschlag macht nichts und gibt keine Rage. Mit 8 % verfehlen deine Fähigkeiten einen Raidboss nicht mehr, und mit 305 Waffenfertigkeit reichen 6 %. Deine normalen Schläge verfehlen mit zwei Waffen weiterhin, mehr Trefferchance hilft also noch ein wenig.
 - **Kritische Trefferchance.** Mehr Schaden und mehr Rage, einer der besten Werte überhaupt. Beweglichkeit gibt auch etwas kritische Trefferchance.
 - **Stärke und Angriffskraft.** Dein Hauptwert: 1 Stärke gibt 2 Angriffskraft, Stärke ist pro Punkt also mehr wert.
 

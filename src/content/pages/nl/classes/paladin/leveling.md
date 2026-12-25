@@ -23,7 +23,7 @@ faq:
     a: "Ja. De levelbuild voor de Paladin geeft een talent voor elk level tot 60, en elke specgids heeft builds voor raids, levelen en PvP."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/paladin/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

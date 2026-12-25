@@ -21,7 +21,7 @@ faq:
     a: "Ja. Der Level-Build für den Hunter gibt ein Talent für jedes Level bis 60, und jeder Spec-Guide hat Builds für Raids, Leveln und PvP."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/leveling/"
+    url: "https://www.warcrafttavern.com/forever/guides/hunter-leveling/"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---

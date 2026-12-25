@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, builds de talentos"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/beast-mastery/"
+    url: "https://www.warcrafttavern.com/forever/guides/beast-mastery-hunter/"
 ---
 Con el Beast Mastery Hunter de WoW Forever, tus bestias hacen buena parte del trabajo. Tu mascota retiene al monstruo mientras disparas, Summon Hawk suma dos halcones al combate y Bestial Wrath vuelve imparable a tu mascota durante 18 segundos. Por eso la especialización es excelente en solitario y fácil de aprender, con profundidad en el manejo de la mascota. Esta guía cubre la build de nivel 60, la rotación, las mascotas, el maná, los stats y las razas.
 

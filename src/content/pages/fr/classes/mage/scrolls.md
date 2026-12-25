@@ -21,7 +21,7 @@ faq:
     a: "Rendez votre premier livre de bibliothèque. Pour l'Alliance, il y en a un dans le Hall of Explorers d'Ironforge, pour la Horde dans la Valley of Spirits d'Orgrimmar."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/scrolls/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-scrolls/"
 ---
 Les Mages de World of Warcraft: Forever peuvent déchiffrer des parchemins lâchés par les monstres, pour des buffs, des effets d'arme et même des dégâts. Ce guide couvre Comprehend Scroll, la compétence Comprehension, Study pour les parchemins de bibliothèque et les 28 parchemins par palier.
 

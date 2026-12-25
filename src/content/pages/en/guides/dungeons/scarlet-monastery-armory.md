@@ -14,7 +14,7 @@ faq:
     a: "Partly. Ravager now also slows you by 80% while its whirlwind lasts. Herod's Shoulder is not in the Forever data yet."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/scarlet-monastery-armory-dungeon-overview-location-rewards"
   - name: "Warcraft Tavern, the dungeon guide"
     url: "https://www.warcrafttavern.com/forever/guides/scarlet-monastery-armory/"
 dungeon:

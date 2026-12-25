@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, build dei talenti"
     url: "https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/warlock/destruction/"
+    url: "https://www.warcrafttavern.com/forever/guides/destruction-warlock/"
   - name: "Mobalytics, Destruction Warlock"
     url: "https://mobalytics.gg/wow-forever/classes/destruction-warlock-guide"
 ---

@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -272,12 +272,12 @@
      "source": "Rank 14 PvP Vendor"
     },
     {
-     "name": "Lei of the Lifegiver",
-     "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
-    },
-    {
      "name": "Penelope's Rose",
      "source": "Reward from the quest Kirtonos the Herald"
+    },
+    {
+     "name": "Lei of the Lifegiver",
+     "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
     }
    ]
   },

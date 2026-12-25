@@ -25,7 +25,7 @@ sources:
   - name: "Wowhead, builds de talents"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/marksmanship/"
+    url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
 ---
 Le Marksmanship Hunter de WoW Forever est le tireur d'élite. Vous pouvez jouer avec un familier ou le renvoyer : Lone Wolf vous donne 15 % de dégâts en plus sans lui, mais pour l'instant un familier rapporte davantage, et Sniper Shot est un nouveau tir à longue portée en bas de l'arbre. Vous gardez tous les outils du Hunter pour les pulls, le contrôle et Feign Death, mais l'accent est mis sur vos propres dégâts à distance. Ce guide couvre le build niveau 60, la rotation, le mana, les stats et les races.
 
@@ -58,7 +58,7 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 
 ### Build de raid, 7/39/5
 
-7 points en Beast Mastery, 39 en Marksmanship et 5 en Survival. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/hunter/?t=502-00535525015020051-5).
+7 points en Beast Mastery, 39 en Marksmanship et 5 en Survival. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/hunter/?t=502-0053552501520051-5).
 
 | Talent | Points |
 |---|---|
@@ -83,7 +83,7 @@ Le build de leveling prend d’abord les talents qui aident à tuer seul. [L’o
 
 ### Build PvP, 0/40/11
 
-Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir le build PvP dans le calculateur de talents](/fr/talents/hunter/?t=-05530505115003151-500050001).
+Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir le build PvP dans le calculateur de talents](/fr/talents/hunter/?t=-0553050511503151-500050001).
 
 ## Ce que font les talents clés
 

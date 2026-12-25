@@ -19,7 +19,7 @@ faq:
     a: "Con Anti-Venom, con un Shaman o Druid que quite venenos, o con las últimas misiones de la cadena. El debuff dura siete días y entorpece tu Stealth."
 sources:
   - name: "Warcraft Tavern, Rogue Poisons"
-    url: "https://www.warcrafttavern.com/forever/classes/rogue/poisons/"
+    url: "https://www.warcrafttavern.com/forever/guides/poisons/"
 ---
 Los Poisons son la seña del Rogue, y WoW Forever los mantiene como en Classic: los creas tú mismo y los aplicas a tus armas. Eso sí, Forever los hace mucho más fuertes. Esta guía cubre las misiones que enseñan Poisons, cada veneno y rango, los componentes y qué cambia.
 

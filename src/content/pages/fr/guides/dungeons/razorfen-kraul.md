@@ -17,7 +17,7 @@ faq:
     a: "An Unholy Alliance. Charlga Razorflank lâche un Small Scroll qui la lance, et la chaîne continue dans Razorfen Downs."
 sources:
   - name: "Wowhead, the dungeon guide"
-    url: "https://www.wowhead.com/forever/guide/razorfen-kraul-dungeon-overview-location-rewards"
+    url: "https://www.wowhead.com/forever/guide/razerfen-kraul-dungeon-overview-location-rewards"
 dungeon:
   slug: "razorfen-kraul"
   tab: "loot"

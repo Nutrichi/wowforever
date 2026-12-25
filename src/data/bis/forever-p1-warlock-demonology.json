@@ -5,7 +5,7 @@
  "spec": "demonology",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -21,8 +21,8 @@
      "source": "Chillhowl in The Barrow Deeps"
     },
     {
-     "name": "Shawl of the Seventh Vision",
-     "source": "Ancient of Decay in Hyjal Summit"
+     "name": "Spellweaver's Turban",
+     "source": "General Drakkisath in Blackrock Spire"
     }
    ]
   },
@@ -183,8 +183,8 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Rune Band of Wizardry",
-     "source": "Lord Valthalak in Blackrock Spire"
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
     }
    ]
   },
@@ -200,8 +200,8 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Rune Band of Wizardry",
-     "source": "Lord Valthalak in Blackrock Spire"
+     "name": "Warden's Signet of Brilliance",
+     "source": "The Watchers (Exalted)"
     }
    ]
   },
@@ -213,12 +213,12 @@
      "source": "Anara Chillwind in Hyjal Summit"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
-    },
-    {
      "name": "Royal Seal of Eldre'Thalas",
      "source": "Reward from the quest Harnessing Shadows"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
     }
    ]
   },
@@ -230,12 +230,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
-    },
-    {
      "name": "Royal Seal of Eldre'Thalas",
      "source": "Reward from the quest Harnessing Shadows"
+    },
+    {
+     "name": "Briarwood Reed",
+     "source": "Jed Runewatcher in Blackrock Spire"
     }
    ]
   },
@@ -277,12 +277,12 @@
    "slot": "Two-Hand",
    "items": [
     {
-     "name": "Parallax",
-     "source": "Del'lynar Songwood in The Barrow Deeps"
-    },
-    {
      "name": "Soulrip Staff",
      "source": "Kathris in Hyjal Summit"
+    },
+    {
+     "name": "Parallax",
+     "source": "Del'lynar Songwood in The Barrow Deeps"
     },
     {
      "name": "Key to the Kingdom",
@@ -302,8 +302,8 @@
      "source": "Well of Sorrow in The Barrow Deeps"
     },
     {
-     "name": "Skul's Ghastly Touch",
-     "source": "Skul in Stratholme"
+     "name": "Bonecreeper Stylus",
+     "source": "Darkmaster Gandling in Scholomance"
     }
    ]
   }

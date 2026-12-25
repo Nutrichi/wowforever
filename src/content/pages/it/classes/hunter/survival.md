@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, build dei talenti"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
+    url: "https://www.warcrafttavern.com/forever/guides/survival-hunter/"
 ---
 Il Survival Hunter di WoW Forever combatte a distanza e in mischia. Inserisci Raptor Strike, Mongoose Bite e il nuovo Strider Kick tra i tuoi colpi, oppure resti in mischia per tutto il combattimento. I nuovi talenti rafforzano molto gli attacchi in mischia e le trappole, e Lone Wolf aggiunge danni senza famiglio. Questa guida copre la build di livello 60, la rotazione, il melee weaving, il mana, le stats e le razze.
 

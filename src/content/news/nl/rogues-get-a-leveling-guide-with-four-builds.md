@@ -7,7 +7,7 @@ lang: nl
 image: ../../../assets/posts/2026-10-08-wow-forever-rogue-talent-trees.jpg
 imageAlt: "De drie talentbomen van de Rogue in World of Warcraft: Forever: Assassination, Combat en Subtlety, met 51 ongebruikte talentpunten"
 source: "Warcraft Tavern"
-sourceUrl: "https://www.warcrafttavern.com/forever/classes/rogue/leveling/"
+sourceUrl: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 tags: ["forever", "beta", "classes"]
 featured: false
 draft: false

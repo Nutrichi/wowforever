@@ -3,7 +3,7 @@ title: "Arcane Mage guide for WoW Forever"
 metaTitle: "WoW Forever Arcane Mage: build, rotation, mana and stats"
 description: "The Arcane Mage in WoW Forever: Arcane Blast, Missile Barrage and Arcane Wrath, level 60 builds for raids, leveling and PvP, the rotation, mana and burn phases, survival, stats, gear, races and professions."
 short: "Arcane Mage"
-updated: 2026-12-24
+updated: 2026-12-25
 lang: en
 faq:
   - q: "Is Arcane Mage good in WoW Forever?"
@@ -26,7 +26,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/arcane/"
+    url: "https://www.warcrafttavern.com/forever/guides/arcane-mage/"
 ---
 The Arcane Mage in WoW Forever finally has damage spells of its own. Arcane Blast stacks spell damage, Missile Barrage makes Arcane Missiles free and fast, and Arcane Wrath is a heavy nuke that grows with your mana. The spec hits hard on one target, but it burns mana fast and depends on procs. This guide covers the builds, rotation, mana, survival and gear.
 
@@ -127,6 +127,19 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 
 **A pack of enemies**
 - Spam <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1449"><img class="wf-wh__icon" src="/wh/spell_nature_wispsplode.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Explosion</a>. Take the dungeon build if you do this a lot.
+
+### In a raid at level 60
+
+Cast the first line that is ready, then start again at the top:
+
+1. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=18809"><img class="wf-wh__icon" src="/wh/spell_fire_fireball02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyroblast</a> with 3 stacks of Heating Up.
+2. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10199"><img class="wf-wh__icon" src="/wh/spell_fire_fireball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fire Blast</a> on cooldown.
+3. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10212"><img class="wf-wh__icon" src="/wh/spell_nature_starfall.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Missiles</a> when Missile Barrage procs.
+4. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1239700"><img class="wf-wh__icon" src="/wh/spell_arcane_blast.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Blast</a>, up to 4 stacks.
+5. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1326079"><img class="wf-wh__icon" src="/wh/ability_mage_netherwindpresence.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Wrath</a> when it is ready.
+6. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=133"><img class="wf-wh__icon" src="/wh/spell_fire_flamebolt.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Fireball</a> rank 1 when nothing else is. It saves mana in fights longer than about 3 minutes.
+
+Use <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12042"><img class="wf-wh__icon" src="/wh/spell_nature_lightning.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcane Power</a> once you have a few Arcane Blast stacks. Use <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12043"><img class="wf-wh__icon" src="/wh/spell_nature_enchantarmor.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Presence of Mind</a> on Pyroblast, or on Arcane Wrath if the Pyroblast burn is still on the boss. <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=12051"><img class="wf-wh__icon" src="/wh/spell_nature_purge.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Evocation</a> is your last mana tool, after your potion and your mana gem.
 
 ### Base damage at level 60
 

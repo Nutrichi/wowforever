@@ -3,14 +3,14 @@ title: "Guida allo Shadow Priest in WoW Forever"
 metaTitle: "WoW Forever Shadow Priest: build 14/3/34, rotazione e stats"
 description: "Lo Shadow Priest in WoW Forever: la build 14/3/34 per il livello 60, Improved Mind Flay e Vampiric Embrace, la rotazione dei DoT, Shadowform, mana, stats e razze."
 short: "Shadow Priest"
-updated: 2026-12-14
+updated: 2026-12-25
 lang: it
 manual: true
 faq:
   - q: "Lo Shadow Priest è forte in WoW Forever?"
     a: "Sì. Shadow ha un mana ottimo, danni costanti con due DoT e Mind Flay, e Vampiric Embrace cura tutto il gruppo per il 10% dei tuoi danni d’Ombra, e te per il 20%. I punti deboli sono la mobilità, un avvio lento in ogni scontro e i danni contro più di quattro bersagli."
   - q: "Cosa fa Improved Mind Flay?"
-    a: "A 2/2 ogni tick di Mind Flay infligge il 20% di danni in più rispetto al precedente. Il terzo tick colpisce più forte, quindi lasci finire ogni Mind Flay invece di interromperlo."
+    a: "A 2/2 ogni tick di Mind Flay infligge il 35% di danni in più rispetto al precedente. Il terzo tick colpisce più forte, quindi lasci finire ogni Mind Flay invece di interromperlo."
   - q: "Vampiric Embrace può restare attivo sempre?"
     a: "Sì. In Forever dura 30 secondi e non ha un tempo di recupero lungo da pianificare. Rilancialo sul bersaglio principale quando scade, e il gruppo si cura con ogni incantesimo d’Ombra che lanci."
   - q: "Posso curare in Shadowform?"
@@ -29,7 +29,7 @@ sources:
   - name: "Wowhead, build dei talenti"
     url: "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/priest/shadow/"
+    url: "https://www.warcrafttavern.com/forever/guides/shadow-priest/"
 ---
 Lo Shadow Priest di WoW Forever infligge danni d’Ombra con due incantesimi di danno nel tempo, Mind Blast e Mind Flay, e intanto cura il gruppo con Vampiric Embrace. Il mana è raramente un problema. La mobilità sì: il Priest non ha quasi strumenti per muoversi. Questa guida tratta la build, la rotazione, Shadowform, il mana, le stats e l’equipaggiamento.
 
@@ -45,7 +45,7 @@ Lo Shadow Priest di WoW Forever infligge danni d’Ombra con due incantesimi di 
 
 ## Cosa cambia per Shadow
 
-- **Improved Mind Flay è nuovo.** A 2/2 ogni tick di Mind Flay infligge il 25% in più del precedente, quindi l’ultimo tick è il più forte.
+- **Improved Mind Flay è nuovo.** A 2/2 ogni tick di Mind Flay infligge il 35% in più del precedente, quindi l’ultimo tick è il più forte.
 - **Vampiric Embrace dura 30 secondi.** Cura tutti i membri del gruppo per il 10% dei danni d’Ombra che infliggi, e te per il 20%, e può restare attivo per tutto lo scontro. Fino alla manutenzione del 17 novembre anche il gruppo riceveva il 20%.
 - **Shadowform fa di più.** Il 10% di danni d’Ombra in più, il 50% di costo in mana in meno per gli incantesimi d’Ombra, il 100% di bonus in più ai danni critici degli incantesimi d’Ombra e il 15% di danni fisici subiti in meno.
 - **Silence interrompe anche.** 5 secondi di silenzio e 3 secondi di interruzione in un solo tasto.
@@ -115,7 +115,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | Talento | Cosa fa in Forever |
 |---|---|
 | **Mind Flay** | Il tuo riempitivo: danni d’Ombra in 3 secondi e un rallentamento del 50% |
-| **Improved Mind Flay** | Ogni tick di Mind Flay il 25% più forte del precedente. Non interrompere mai un Mind Flay |
+| **Improved Mind Flay** | Ogni tick di Mind Flay il 35% più forte del precedente. Non interrompere mai un Mind Flay |
 | **Vampiric Embrace** | Il 10% dei tuoi danni d’Ombra cura tutto il gruppo per 30 secondi, il 20% cura te. Il motivo principale per portarti |
 | **Shadow Weaving** | Ogni incantesimo d’Ombra fa subire al bersaglio il 3% di danni d’Ombra in più da te, fino al 15% con 5 accumuli |
 | **Silence** | 5 secondi di silenzio e 3 di interruzione. Non si sa ancora se le incursioni ne avranno bisogno |
@@ -179,6 +179,18 @@ Il miglior incantamento per slot. Mettili sull’equipaggiamento che terrai per 
 | **Mani** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
 | **Gambe** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18330"><img class="wf-wh__icon" src="/wh/inv_misc_gem_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Arcanum of Focus</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a> |
 | **Piedi** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=252487"><img class="wf-wh__icon" src="/wh/inv_misc_armorkit_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mystic Rugged Armor Kit</a>, <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1328948"><img class="wf-wh__icon" src="/wh/inv_enchant_formulagood_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Enchant Boots - Speed</a> |
+
+Per un’incursione al livello 60:
+
+| Tipo | Scelta migliore |
+|---|---|
+| **Fiala** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13512"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Supreme Power</a> |
+| **Elisir** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250337"><img class="wf-wh__icon" src="/wh/inv_potion_164.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Owl</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13454"><img class="wf-wh__icon" src="/wh/inv_potion_109.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Arcane Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=9264"><img class="wf-wh__icon" src="/wh/inv_potion_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Shadow Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250341"><img class="wf-wh__icon" src="/wh/inv_potion_168.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Mageblood Elixir</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250335"><img class="wf-wh__icon" src="/wh/inv_potion_45.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Greater Fortitude</a> |
+| **Pozioni** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13444"><img class="wf-wh__icon" src="/wh/inv_potion_76.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Mana Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13446"><img class="wf-wh__icon" src="/wh/inv_potion_54.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Healing Potion</a> |
+| **Mana** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=20520"><img class="wf-wh__icon" src="/wh/spell_shadow_sealofkings.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dark Rune</a>, <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=12662"><img class="wf-wh__icon" src="/wh/inv_misc_rune_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Demonic Rune</a> |
+| **Buff dell’arma** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20750"><img class="wf-wh__icon" src="/wh/inv_potion_104.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wizard Oil</a> |
+| **Cibo** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13933"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lobster Stew</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13935"><img class="wf-wh__icon" src="/wh/inv_misc_fish_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Baked Salmon</a> |
+| **Esplosivi** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18641"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Dynamite</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=260814"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">SAF-T Clever Dynamite</a> |
 
 ## Equipaggiamento, razze e professioni
 

@@ -19,7 +19,7 @@ faq:
     a: "In ogni capitale, proprio accanto agli istruttori dei Mage: Stormwind, Ironforge e Darnassus per l'Alliance, Orgrimmar, Undercity e Thunder Bluff per l'Horde."
 sources:
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/mage/portals/"
+    url: "https://www.warcrafttavern.com/forever/guides/mage-portals/"
 ---
 I Mage di World of Warcraft: Forever possono teletrasportarsi nelle capitali della loro fazione e aprire portali per il gruppo. Questa guida elenca ogni incantesimo con livello e costo, le rune che servono e dove si trova ogni Portal Trainer.
 

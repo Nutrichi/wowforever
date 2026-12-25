@@ -27,7 +27,7 @@ sources:
   - name: "Wowhead, build dei talenti"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/paladin/holy/"
+    url: "https://www.warcrafttavern.com/forever/guides/holy-paladin/"
 ---
 L'Holy Paladin di WoW Forever è il guaritore più semplice del gioco. Lanci cure con tempo di lancio, curi per numeri grandi e vivi di critici, che ti restituiscono mana grazie a Illumination. Niente cure nel tempo, niente scudi: curi ciò che è ferito. Questa guida copre la build di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze.
 

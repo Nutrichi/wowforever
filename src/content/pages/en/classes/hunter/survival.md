@@ -26,7 +26,7 @@ sources:
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
-    url: "https://www.warcrafttavern.com/forever/classes/hunter/survival/"
+    url: "https://www.warcrafttavern.com/forever/guides/survival-hunter/"
 ---
 The Survival Hunter in WoW Forever fights at range and in melee. You weave Raptor Strike, Mongoose Bite and the new Strider Kick into your shots, or you stay in melee the whole fight. New talents make melee attacks and traps much stronger, and Lone Wolf adds damage without a pet. This guide covers the level 60 build, the rotation, melee weaving, mana, stats and races.
 

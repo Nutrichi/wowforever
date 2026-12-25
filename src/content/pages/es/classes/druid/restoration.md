@@ -3,12 +3,12 @@ title: "Restoration Druid: la guía de sanación para WoW Forever"
 metaTitle: "Restoration Druid en WoW Forever: build, talentos, macros y FAQ"
 description: "El Restoration Druid en WoW Forever: qué cambia para el sanador, puntos fuertes y débiles, la build estándar 13/0/38, la Dual Specialization, macros útiles, marcos de unidad y las preguntas más frecuentes."
 short: "Restoration Druid"
-updated: 2026-12-21
+updated: 2026-12-25
 lang: es
 manual: true
 faq:
   - q: "¿Cuál es la mejor build de talentos para un Restoration Druid en WoW Forever?"
-    a: "La mayoría de los Restoration Druids juegan 13 puntos en Balance, 0 en Feral Combat y 38 en Restoration, con Improved Regrowth, Wild Growth y Improved Wrath. Los puntos en Balance sirven sobre todo para Nature's Splendor."
+    a: "La mayoría de los Restoration Druids juegan 13 puntos en Balance, 0 en Feral Combat y 38 en Restoration, con Improved Regrowth, Wild Growth y Starlight Wrath. Los puntos en Balance sirven sobre todo para Nature's Splendor."
   - q: "¿Swiftmend sigue consumiendo el HoT?"
     a: "No. En WoW Forever, Swiftmend ya no consume el Rejuvenation o el Regrowth que usa. Eso sí, necesita un Rejuvenation o un Regrowth sobre el objetivo, y tiene que ser tu propio HoT: el de otro Druid no cuenta. Wild Growth no cuenta."
   - q: "¿Merece la pena Healing Touch?"
@@ -83,7 +83,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 
 | Talent | Puntos |
 |---|---|
-| **Improved Wrath** | 5/5 |
+| **Starlight Wrath** | 5/5 |
 | **Genesis** | 5/5 |
 | **Nature's Majesty** | 2/2 |
 | **Nature's Splendor** | 1/1 |
@@ -100,11 +100,11 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Improved Regrowth** | 5/5 |
 | **Wild Growth** | 1/1 |
 
-Con 21 puntos en Balance por Improved Wrath, Moonglow e Insect Swarm, esta build de banda hace más daño en los momentos tranquilos (21/0/30). [Ábrela en la calculadora de talentos](/es/talents/druid/?t=5530203110001--055300510311105).
+Con 21 puntos en Balance por Starlight Wrath, Moonglow e Insect Swarm, esta build de banda hace más daño en los momentos tranquilos (21/0/30). [Ábrela en la calculadora de talentos](/es/talents/druid/?t=5530203110001--055300510311105).
 
 Para mazmorras, una build con Feral Combat te deja pasar a felino u oso cuando la sanación está tranquila, o si cae el tanque (0/32/19). [Ábrela en la calculadora de talentos](/es/talents/druid/?t=-55000032023012125001-05530011031).
 
-Los 13 puntos en Balance llegan a Nature's Splendor, con Improved Wrath para un relleno barato, Genesis para tus HoTs y Nature's Majesty para la probabilidad de golpe crítico. Wrath cuesta entonces poco y puede activar Omen of Clarity o Judgement of Wisdom entre tus sanaciones. En Restoration los puntos van a sanación y maná en lugar de a Cat Form. ¿No necesitas el relleno? Pon entonces los 5 puntos de Improved Wrath en Moonglow 3/3 y Tranquil Spirit 2/5 (11/0/40, [en la calculadora de talentos](/es/talents/druid/?t=05302001--5553005123113051)). En banda, deja Tranquility de lado por ahora: solo sana a tu grupo, pide ocho segundos de canalización y sana menos que tus otros hechizos. Mueve puntos en vez de añadirlos, y conserva Wild Growth y Living Spirit, el talento anterior.
+Los 13 puntos en Balance llegan a Nature's Splendor, con Starlight Wrath para un relleno barato, Genesis para tus HoTs y Nature's Majesty para la probabilidad de golpe crítico. Wrath cuesta entonces poco y puede activar Omen of Clarity o Judgement of Wisdom entre tus sanaciones. En Restoration los puntos van a sanación y maná en lugar de a Cat Form. ¿No necesitas el relleno? Pon entonces los 5 puntos de Starlight Wrath en Moonglow 3/3 y Tranquil Spirit 2/5 (11/0/40, [en la calculadora de talentos](/es/talents/druid/?t=05302001--5553005123113051)). En banda, deja Tranquility de lado por ahora: solo sana a tu grupo, pide ocho segundos de canalización y sana menos que tus otros hechizos. Mueve puntos en vez de añadirlos, y conserva Wild Growth y Living Spirit, el talento anterior.
 
 ### Build para subir de nivel, 9/32/10
 
