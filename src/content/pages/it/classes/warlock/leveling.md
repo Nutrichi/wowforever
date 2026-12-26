@@ -3,7 +3,7 @@ title: "Livellare un Warlock in WoW Forever: la guida"
 metaTitle: "Guida al leveling del Warlock in WoW Forever: build fino al 60"
 description: "Come livellare un Warlock in WoW Forever: la prima build, build di livello 60 per Affliction, Demonology e Destruction, la rotazione, i livelli chiave, le missioni di classe per ogni demone, bacchette, professioni, Life Tap e Fear."
 short: "Leveling del Warlock"
-updated: 2026-11-12
+updated: 2026-12-26
 lang: it
 manual: true
 faq:
@@ -31,7 +31,7 @@ Il Warlock è una delle classi più autosufficienti di WoW Forever. I tuoi danni
 
 | | |
 |---|---|
-| Spec più facile per livellare | Affliction, con la bacchetta fino al 30 e poi drain tanking |
+| Spec più facile per livellare | Affliction, con la bacchetta fino al 30, poi drain tanking e Wrack appena lo hai |
 | Talenti chiave | Improved Corruption, Improved Drains, Soul Siphon, Demonic Brand, Conflagrate |
 | Punti di forza | Beve raramente, un demone per ogni situazione, Fear |
 | Punti deboli | Inizio lento, Soul Shard da raccogliere, poco contro molti mostri insieme |
@@ -42,6 +42,8 @@ Il Warlock è una delle classi più autosufficienti di WoW Forever. I tuoi danni
 ## Con quale spec livellare
 
 Puoi livellare con tutte e tre, ma **Affliction** è la strada più fluida. Quasi tutti i suoi danni vengono da danni nel tempo istantanei, che continuano a colpire mentre vai avanti, e affronti due mostri insieme con poche pause. Fino al livello 30 finisci i mostri con la bacchetta. Al 30, il grado 3 di Drain Life e i talenti di drenaggio rendono il drain tanking più forte della bacchetta.
+
+**Wrack.** Appena hai <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a>, è il tuo incantesimo di riempimento principale. Puoi prenderlo dal livello 40; la nostra build per livellare lo prende al 47. Mentre lo canalizzi, Corruption, Siphon Life e Bane of Agony colpiscono due volte più in fretta. Metti prima i tuoi DoT, poi canalizza Wrack, e usa Drain Life solo quando ti serve vita.
 
 **Demonology** diventa comoda con Demonic Brand a 25 punti: allora il tuo demone tiene i mostri. **Destruction** è la più difficile da soli, perché resta ferma a lanciare, e i suoi incantesimi costano più mana. È forte nei dungeon.
 
@@ -167,7 +169,20 @@ Gli Human non hanno più bisogno di una spada: il loro racial Ruthless dà ora l
 Le **bacchette** sono la tua arma più importante nei primi livelli. Non costano mana, e i tuoi danni nel tempo e il tuo demone continuano a lavorare mentre spari.
 
 - <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11287"><img class="wf-wh__icon" src="/wh/inv_staff_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Magic Wand</a> al livello 5 e <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11288"><img class="wf-wh__icon" src="/wh/inv_staff_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Magic Wand</a> al livello 13 vengono da Enchanting, con 11,3 e 17,5 danni al secondo. È più della maggior parte delle bacchette prima del livello 18. Procuratene una da un incantatore o alla casa d'aste il prima possibile.
-- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> fa 29 danni al secondo, il massimo tra le bacchette prima del livello 30. È una ricompensa della missione Blackfathom Villainy a [Blackfathom Deeps](/it/guides/dungeons/blackfathom-deeps/). Puoi iniziarla al 18, ma il dungeon di solito chiede qualche livello in più.
+- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> fa 29 danni al secondo, molto più di ogni altra bacchetta a quel livello. È una ricompensa della missione Blackfathom Villainy a [Blackfathom Deeps](/it/guides/dungeons/blackfathom-deeps/). Puoi iniziarla al 18, ma il dungeon di solito chiede qualche livello in più.
+
+**Bacchette successive.** Verso il livello 40 i tuoi incantesimi fanno quasi tutto il lavoro, quindi i danni magici e le stats di una bacchetta contano più dei suoi danni.
+
+| Livello | Bacchetta | Danni al secondo | Da |
+|---|---|---|---|
+| 27 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=273043"><img class="wf-wh__icon" src="/wh/inv_wand_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Mana Concentration</a> | 31 | Arcanic Enigma, [City of Dalaran](/it/guides/dungeons/city-of-dalaran/) |
+| 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7708"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Necrotic Wand</a> | 33 | Azshir the Sleepless, [Scarlet Monastery](/it/guides/dungeons/scarlet-monastery-graveyard/) |
+| 37 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249144"><img class="wf-wh__icon" src="/wh/inv_wand_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Nether Wand</a> | 34 | Enchanting |
+| 43 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249234"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreambough Wand</a> | 39 | Enchanting |
+| 49 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249232"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Eternal Wand</a> | 45 | Enchanting |
+| 55 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249237"><img class="wf-wh__icon" src="/wh/inv_wand_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Wand</a> | 53 | Enchanting |
+| 56 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16997"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stormrager</a> | 62 | Missione in Eastern Plaguelands |
+| 60 | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279246"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Torch of Light</a> | 76 | Enchanting |
 
 **Bastoni e mani secondarie.** La missione da Warlock per l'Orb of Soran'ruk ti fa scegliere tra <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a>, un'arma a due mani con 34 danni Shadow e Fire e 14 di Stamina, e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>, una mano secondaria con 9 danni Shadow e Fire che ti cura anche per 30 secondi. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> di [Razorfen Kraul](/it/guides/dungeons/razorfen-kraul/) ha 37 danni Shadow e 15 di Stamina dal livello 22. Cade raramente, ma è un'arma eccellente per Affliction.
 

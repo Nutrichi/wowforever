@@ -37953,6 +37953,12 @@
       "id": 15806,
       "icon": "inv_sword_34",
       "quality": 3
+    },
+    "Frost Giant Belt": {
+      "kind": "item",
+      "id": 279517,
+      "icon": "inv_belt_14",
+      "quality": 4
     }
   }
 }

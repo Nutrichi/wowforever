@@ -3,7 +3,7 @@ title: "Guide du Fury Warrior dans WoW Forever"
 metaTitle: "WoW Forever Fury Warrior : build niveau 60, rotation et Rage"
 description: "Le Fury Warrior dans WoW Forever : le build niveau 60 avec Cruelty, Unbridled Wrath et Death Wish, la rotation, la Rage, le stance dancing, les stats, les armes et les races."
 short: "Fury Warrior"
-updated: 2026-12-25
+updated: 2026-12-26
 lang: fr
 manual: true
 faq:
@@ -12,7 +12,7 @@ faq:
   - q: "Quelles armes utilise un Fury Warrior ?"
     a: "Deux armes à une main, de préférence avec une main droite lente qui frappe fort. Une arme à distance ne sert que pour ses stats."
   - q: "Un Fury Warrior doit-il faire du stance dancing ?"
-    a: "Peut-être. Rend progresse mieux dans Forever et Overpower coûte peu de Rage, donc de courts passages en Battle Stance peuvent payer. Chaque point de Rage perdu en changeant de posture coûte des dégâts, alors gardez ces passages courts."
+    a: "Oui, une fois que vous l’avez pratiqué. De courts passages en Battle Stance pour Overpower et Rend rapportent environ 5 % de dégâts, mais vous en perdez s’ils vous coûtent un Whirlwind ou un Bloodthirst."
   - q: "Quand un Fury Warrior obtient-il Bloodthirst ?"
     a: "Bloodthirst est le dernier talent de l’arbre Fury et demande 30 points dedans, donc niveau 39 au plus tôt, ou quelques niveaux avant avec Talented du système Legacy."
   - q: "Quelle race choisir pour un Fury Warrior ?"
@@ -34,7 +34,7 @@ Le Fury Warrior de WoW Forever est le berserker : deux armes, des coups rapides 
 | | |
 |---|---|
 | Rôle | Dégâts en mêlée avec deux armes |
-| Build au niveau 60 | 17/34/0 |
+| Build au niveau 60 | 18/33/0 |
 | Talents clés | Cruelty, Unbridled Wrath, Furious Precision, Dual Wield Specialization, Enrage, Death Wish |
 | Force | Rotation rapide et réactive, cleave très fort |
 | Faiblesse | Un kit PvE qui ne fait rien pour votre survie |
@@ -63,9 +63,9 @@ Le Fury Warrior de WoW Forever est le berserker : deux armes, des coups rapides 
 
 Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
 
-### Build de raid, 17/34/0
+### Build de raid, 18/33/0
 
-17 points en Arms et 34 en Fury. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warrior/?t=30303213002-050530045122100231).
+18 points en Arms et 33 en Fury. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/warrior/?t=30303213102-050530035122100231).
 
 | Talent | Points |
 |---|---|
@@ -75,11 +75,12 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Improved Overpower** | 2/2 |
 | **Anger Management** | 1/1 |
 | **Deep Wounds** | 3/3 |
+| **Spearing Strike** | 1/1 |
 | **Impale** | 2/2 |
 | **Cruelty** | 5/5 |
 | **Unbridled Wrath** | 5/5 |
 | **Furious Precision** | 3/3 |
-| **Enrage** | 4/5 |
+| **Enrage** | 3/5 |
 | **Dual Wield Specialization** | 5/5 |
 | **Reckless Swings** | 1/1 |
 | **Improved Execute** | 2/2 |
@@ -88,6 +89,8 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Improved Whirlwind** | 2/2 |
 | **Flurry** | 3/3 |
 | **Bloodthirst** | 1/1 |
+
+Spearing Strike prend un point à Enrage. Si vous ne l’utilisez pas, remettez ce point dans Enrage (4/5).
 
 Pour les donjons, une variante déplace quelques points : [ouvrir le build de donjon](/fr/talents/warrior/?t=30303213002-051530055120100231).
 
@@ -118,22 +121,39 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 ## Rotation
 
-1. Dépensez la Rage en trop sur Heroic Strike, ou Cleave contre plusieurs ennemis, pour ne jamais la perdre.
-2. Gardez Battle Shout actif.
-3. Cumulez Sunder Armor.
-4. Execute quand la cible est assez basse.
-5. Bloodthirst, dès que vous l’avez.
-6. Whirlwind, dès que vous l’avez.
-7. Hamstring quand rien d’autre n’est prêt et qu’il vous reste de la Rage.
+### Une seule cible
 
-**Stance dancing.** Rend progresse mieux dans Forever et Overpower coûte peu de Rage, donc de courts passages en Battle Stance pour Rend et Overpower peuvent payer. Vous perdez l’essentiel de votre Rage en changeant, alors n’en accumulez pas en Battle Stance et gardez le passage court.
+1. Gardez Battle Shout actif.
+2. Gardez Sunder Armor actif si votre groupe s’en sert.
+3. Whirlwind.
+4. Execute, dès que la cible passe sous 20 % de vie.
+5. Bloodthirst.
+6. Overpower, quand vous êtes sous 40 Rage.
+7. Reckless Swings.
+8. Gardez Rend actif.
+9. Spearing Strike, seulement si vous êtes déjà en Battle Stance et que Whirlwind et Bloodthirst sont tous deux à plus de 1,5 seconde.
+10. Heroic Strike au-dessus de 65 Rage.
+11. Hamstring au-dessus de 85 Rage. Le coup en plus peut déclencher Flurry et Deep Wounds.
+
+### Plusieurs ennemis
+
+1. Gardez Battle Shout actif.
+2. Gardez Sunder Armor sur la cible principale si votre groupe s’en sert.
+3. Whirlwind.
+4. Execute, sur une cible qui doit mourir en premier.
+5. Bloodthirst.
+6. Reckless Swings.
+7. Overpower, quand vous êtes sous 30 Rage.
+8. Cleave au-dessus de 60 Rage.
+
+**Stance dancing.** Overpower et Rend demandent Battle Stance : vous changez un instant, puis vous revenez aussitôt en Berserker Stance. Bien joué, cela rapporte environ 5 % de dégâts, dont environ 2 % pour Rend. Si un passage vous coûte un Whirlwind ou un Bloodthirst, vous perdez des dégâts. Entraînez-vous donc d’abord, et laissez Rend de côté si cela devient trop chargé. Vous perdez l’essentiel de votre Rage en changeant, alors n’en accumulez pas en Battle Stance.
 
 ## Temps de recharge et utilité
 
 - **Retaliation** et **Shield Wall** quand c’est vous la cible.
 - **Berserker Rage** pour ignorer les effets de peur et de neutralisation.
 - **Recklessness** est le temps de recharge offensif le plus fort du jeu.
-- **Death Wish** pour Fury seulement, au plus fort avec Recklessness.
+- **Death Wish** pour Fury seulement. Gardez-le pour la phase d’Execute contre une seule cible, ou pour un moment où plusieurs ennemis sont groupés. Au plus fort avec Recklessness.
 - **Bloodrage** librement, pour plus de Rage.
 
 ## Mobilité
@@ -165,10 +185,10 @@ Pour les raids :
 
 | Type | Meilleur choix |
 |---|---|
-| **Flacon** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> |
+| **Flacon** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a> |
 | **Élixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12451"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a> |
 | **Potion** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13442"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mighty Rage Potion</a> |
-| **Buff d’arme** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12404"><img class="wf-wh__icon" src="/wh/inv_stone_sharpeningstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Sharpening Stone</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12643"><img class="wf-wh__icon" src="/wh/inv_stone_weightstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Weightstone</a> |
+| **Buff d’arme** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> |
 | **Nourriture** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20452"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoked Desert Dumplings</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250071"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Steaming Stag Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250070"><img class="wf-wh__icon" src="/wh/inv_misc_food_legion_fighterchow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bear Bruscitti</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
 | **Ingénierie** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18641"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Dynamite</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> |
 | **En plus** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11951"><img class="wf-wh__icon" src="/wh/inv_misc_food_55.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whipper Root Tuber</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=247755"><img class="wf-wh__icon" src="/wh/inv_potion_77.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Minor Force</a> |

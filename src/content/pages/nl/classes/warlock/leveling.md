@@ -3,7 +3,7 @@ title: "Warlock levelen in WoW Forever: de gids"
 metaTitle: "WoW Forever Warlock-levelgids: builds en route tot 60"
 description: "Zo level je een Warlock in WoW Forever: de eerste build, builds voor level 60 voor Affliction, Demonology en Destruction, de rotatie, de belangrijke levels, de classquests voor elke demon, wands, beroepen, Life Tap en Fear."
 short: "Warlock levelen"
-updated: 2026-11-12
+updated: 2026-12-26
 lang: nl
 manual: true
 faq:
@@ -31,7 +31,7 @@ De Warlock is een van de meest zelfstandige classes in WoW Forever. Je schade bl
 
 | | |
 |---|---|
-| Makkelijkste spec om te levelen | Affliction, met een wand tot 30 en daarna drain tanking |
+| Makkelijkste spec om te levelen | Affliction, met een wand tot 30, daarna drain tanking en Wrack zodra je het hebt |
 | Belangrijke talenten | Improved Corruption, Improved Drains, Soul Siphon, Demonic Brand, Conflagrate |
 | Sterk in | Drinkt zelden, een demon voor elke situatie, Fear |
 | Zwak in | Trage start, Soul Shards verzamelen, weinig tegen veel monsters tegelijk |
@@ -42,6 +42,8 @@ De Warlock is een van de meest zelfstandige classes in WoW Forever. Je schade bl
 ## Met welke spec levelen
 
 Je kan met alle drie levelen, maar **Affliction** is de vlotste weg. De meeste schade komt van schade over tijd zonder casttijd, die blijft tikken terwijl je verder loopt, en je neemt twee monsters tegelijk aan met weinig pauzes. Tot level 30 maak je monsters af met je wand. Op 30 maken rank 3 van Drain Life en de draintalenten drain tanking sterker dan de wand.
+
+**Wrack.** Zodra je <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> hebt, is het je belangrijkste opvulspell. Je kan het vanaf level 40 nemen; onze levelbuild neemt het op 47. Terwijl je het channelt, tikken Corruption, Siphon Life en Bane of Agony dubbel zo snel. Zet eerst je DoTs, channel dan Wrack, en gebruik Drain Life alleen als je health nodig hebt.
 
 **Demonology** wordt comfortabel met Demonic Brand op 25 punten: dan houdt je demon de monsters vast. **Destruction** is alleen het moeilijkst, want het staat stil en cast, en zijn spells kosten meer mana. In dungeons is het sterk.
 
@@ -167,7 +169,20 @@ Humans hebben geen zwaard meer nodig: hun racial Ruthless geeft nu 1% critical s
 **Wands** zijn je belangrijkste wapen in de eerste levels. Ze kosten geen mana, en je schade over tijd en je demon blijven werken terwijl je schiet.
 
 - <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11287"><img class="wf-wh__icon" src="/wh/inv_staff_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Magic Wand</a> op level 5 en <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11288"><img class="wf-wh__icon" src="/wh/inv_staff_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Magic Wand</a> op level 13 komen van Enchanting, met 11,3 en 17,5 schade per seconde. Dat is meer dan de meeste wands voor level 18. Haal er zo snel mogelijk een bij een enchanter of in het Auction House.
-- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> doet 29 schade per seconde, het meeste van alle wands voor level 30. Het is een beloning van de quest Blackfathom Villainy in [Blackfathom Deeps](/nl/guides/dungeons/blackfathom-deeps/). Je kan de quest op 18 beginnen, maar de dungeon vraagt meestal een paar levels meer.
+- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> doet 29 schade per seconde, veel meer dan elke andere wand op dat level. Het is een beloning van de quest Blackfathom Villainy in [Blackfathom Deeps](/nl/guides/dungeons/blackfathom-deeps/). Je kan de quest op 18 beginnen, maar de dungeon vraagt meestal een paar levels meer.
+
+**Latere wands.** Vanaf het einde van de dertig doen je spells het meeste werk, dus spell damage en stats op een wand tellen dan meer dan zijn eigen schade.
+
+| Level | Wand | Schade per seconde | Van |
+|---|---|---|---|
+| 27 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=273043"><img class="wf-wh__icon" src="/wh/inv_wand_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Mana Concentration</a> | 31 | Arcanic Enigma, [City of Dalaran](/nl/guides/dungeons/city-of-dalaran/) |
+| 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7708"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Necrotic Wand</a> | 33 | Azshir the Sleepless, [Scarlet Monastery](/nl/guides/dungeons/scarlet-monastery-graveyard/) |
+| 37 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249144"><img class="wf-wh__icon" src="/wh/inv_wand_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Nether Wand</a> | 34 | Enchanting |
+| 43 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249234"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreambough Wand</a> | 39 | Enchanting |
+| 49 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249232"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Eternal Wand</a> | 45 | Enchanting |
+| 55 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249237"><img class="wf-wh__icon" src="/wh/inv_wand_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Wand</a> | 53 | Enchanting |
+| 56 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16997"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stormrager</a> | 62 | Quest in Eastern Plaguelands |
+| 60 | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279246"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Torch of Light</a> | 76 | Enchanting |
 
 **Staven en off-hands.** De Warlock-quest voor de Orb of Soran'ruk laat je kiezen tussen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a>, een tweehander met 34 Shadow en Fire damage en 14 Stamina, en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>, een off-hand met 9 Shadow en Fire damage die je ook 30 seconden lang healt. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> uit [Razorfen Kraul](/nl/guides/dungeons/razorfen-kraul/) heeft 37 Shadow damage en 15 Stamina vanaf level 22. Hij valt zelden, maar is een uitstekend wapen voor Affliction.
 

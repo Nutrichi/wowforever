@@ -3,7 +3,7 @@ title: "Subir un Warlock en WoW Forever: la guía"
 metaTitle: "Guía de subida del Warlock en WoW Forever: builds hasta el 60"
 description: "Cómo subir un Warlock en WoW Forever: el primer build, builds de nivel 60 para Affliction, Demonology y Destruction, la rotación, los niveles clave, las misiones de clase para cada demonio, varitas, profesiones, Life Tap y Fear."
 short: "Subida del Warlock"
-updated: 2026-11-12
+updated: 2026-12-26
 lang: es
 manual: true
 faq:
@@ -31,7 +31,7 @@ El Warlock es una de las clases más autosuficientes de WoW Forever. Tu daño si
 
 | | |
 |---|---|
-| Spec más fácil para subir | Affliction, con varita hasta el 30 y drain tanking después |
+| Spec más fácil para subir | Affliction, con varita hasta el 30, drain tanking después y Wrack en cuanto lo tengas |
 | Talentos clave | Improved Corruption, Improved Drains, Soul Siphon, Demonic Brand, Conflagrate |
 | Puntos fuertes | Casi no bebe, un demonio para cada situación, Fear |
 | Puntos débiles | Comienzo lento, Soul Shards que farmear, poco contra muchos monstruos a la vez |
@@ -42,6 +42,8 @@ El Warlock es una de las clases más autosuficientes de WoW Forever. Tu daño si
 ## Con qué spec subir
 
 Puedes subir con las tres, pero **Affliction** es el camino más fluido. Casi todo su daño viene de daño en el tiempo instantáneo, que sigue haciendo efecto mientras avanzas, y te enfrentas a dos monstruos a la vez con pocas pausas. Hasta el nivel 30 rematas a los monstruos con la varita. En el 30, el rango 3 de Drain Life y los talentos de drenaje hacen que el drain tanking supere a la varita.
+
+**Wrack.** En cuanto tienes <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a>, es tu hechizo de relleno principal. Puedes cogerlo desde el nivel 40; nuestra build para subir de nivel lo coge en el 47. Mientras lo canalizas, Corruption, Siphon Life y Bane of Agony hacen efecto el doble de rápido. Pon primero tus DoTs, canaliza después Wrack y usa Drain Life solo cuando necesites vida.
 
 **Demonology** se vuelve cómoda con Demonic Brand a los 25 puntos: entonces tu demonio sujeta a los monstruos. **Destruction** es la más difícil en solitario, porque se queda quieta lanzando hechizos, y sus hechizos cuestan más maná. Es fuerte en mazmorras.
 
@@ -167,7 +169,20 @@ Los Humans ya no necesitan una espada: su racial Ruthless da ahora un 1 % de pro
 Las **varitas** son tu arma más importante en los primeros niveles. No cuestan maná, y tu daño en el tiempo y tu demonio siguen trabajando mientras disparas.
 
 - <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11287"><img class="wf-wh__icon" src="/wh/inv_staff_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Magic Wand</a> en el nivel 5 y <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11288"><img class="wf-wh__icon" src="/wh/inv_staff_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Magic Wand</a> en el nivel 13 salen de Enchanting, con 11,3 y 17,5 de daño por segundo. Es más que la mayoría de varitas antes del nivel 18. Consigue una de un encantador o en la casa de subastas lo antes posible.
-- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> hace 29 de daño por segundo, lo máximo de cualquier varita antes del nivel 30. Es una recompensa de la misión Blackfathom Villainy en [Blackfathom Deeps](/es/guides/dungeons/blackfathom-deeps/). Puedes empezarla en el 18, pero la mazmorra suele pedir unos niveles más.
+- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> hace 29 de daño por segundo, mucho más que cualquier otra varita a ese nivel. Es una recompensa de la misión Blackfathom Villainy en [Blackfathom Deeps](/es/guides/dungeons/blackfathom-deeps/). Puedes empezarla en el 18, pero la mazmorra suele pedir unos niveles más.
+
+**Varitas posteriores.** Al acercarte al nivel 40, tus hechizos hacen casi todo el trabajo, así que el daño con hechizos y los stats de una varita cuentan más que su propio daño.
+
+| Nivel | Varita | Daño por segundo | De |
+|---|---|---|---|
+| 27 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=273043"><img class="wf-wh__icon" src="/wh/inv_wand_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Mana Concentration</a> | 31 | Arcanic Enigma, [City of Dalaran](/es/guides/dungeons/city-of-dalaran/) |
+| 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7708"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Necrotic Wand</a> | 33 | Azshir the Sleepless, [Scarlet Monastery](/es/guides/dungeons/scarlet-monastery-graveyard/) |
+| 37 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249144"><img class="wf-wh__icon" src="/wh/inv_wand_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Nether Wand</a> | 34 | Enchanting |
+| 43 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249234"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreambough Wand</a> | 39 | Enchanting |
+| 49 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249232"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Eternal Wand</a> | 45 | Enchanting |
+| 55 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249237"><img class="wf-wh__icon" src="/wh/inv_wand_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Wand</a> | 53 | Enchanting |
+| 56 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16997"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stormrager</a> | 62 | Misión en Eastern Plaguelands |
+| 60 | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279246"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Torch of Light</a> | 76 | Enchanting |
 
 **Bastones y manos izquierdas.** La misión de Warlock del Orb of Soran'ruk te deja elegir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a>, un arma a dos manos con 34 de daño Shadow y Fire y 14 de Stamina, y <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>, una mano izquierda con 9 de daño Shadow y Fire que además te cura durante 30 segundos. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> de [Razorfen Kraul](/es/guides/dungeons/razorfen-kraul/) tiene 37 de daño Shadow y 15 de Stamina desde el nivel 22. Cae pocas veces, pero es un arma excelente para Affliction.
 

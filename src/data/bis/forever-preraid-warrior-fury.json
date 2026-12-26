@@ -5,7 +5,7 @@
  "spec": "fury",
  "role": "Melee DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-05",
+ "updated": "2026-12-26",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -149,12 +149,12 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Devilsaur Leggings",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Sentinel's Plate Legguards",
      "source": "Warsong Gulch Exalted"
+    },
+    {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Handcrafted Mastersmith Leggings",
@@ -183,8 +183,8 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Cutthroat's Signet",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Magni's Will",
@@ -200,8 +200,8 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Magni's Will",
@@ -449,12 +449,12 @@
    "slot": "Legs",
    "items": [
     {
-     "name": "Devilsaur Leggings",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Outrider's Plate Legguards",
      "source": "Warsong Gulch Exalted"
+    },
+    {
+     "name": "Devilsaur Leggings",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Handcrafted Mastersmith Leggings",
@@ -483,8 +483,8 @@
    "slot": "Ring 1",
    "items": [
     {
-     "name": "Cutthroat's Signet",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     },
     {
      "name": "Magni's Will",
@@ -500,8 +500,8 @@
    "slot": "Ring 2",
    "items": [
     {
-     "name": "Don Julio's Band",
-     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
+     "name": "Cutthroat's Signet",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Magni's Will",

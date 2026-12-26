@@ -3,7 +3,7 @@ title: "Warlock leveln in WoW Forever: der Guide"
 metaTitle: "WoW Forever Warlock-Levelguide: Builds und Route bis 60"
 description: "So levelst du einen Warlock in WoW Forever: der erste Build, Builds für Level 60 für Affliction, Demonology und Destruction, die Rotation, wichtige Level, die Klassenquests für jeden Dämon, Zauberstäbe, Berufe, Life Tap und Fear."
 short: "Warlock leveln"
-updated: 2026-11-12
+updated: 2026-12-26
 lang: de
 manual: true
 faq:
@@ -31,7 +31,7 @@ Der Warlock ist eine der selbstständigsten Klassen in WoW Forever. Dein Schaden
 
 | | |
 |---|---|
-| Einfachste Spezialisierung zum Leveln | Affliction, bis 30 mit Zauberstab und danach Drain Tanking |
+| Einfachste Spezialisierung zum Leveln | Affliction, bis 30 mit Zauberstab, danach Drain Tanking und Wrack, sobald du es hast |
 | Wichtige Talente | Improved Corruption, Improved Drains, Soul Siphon, Demonic Brand, Conflagrate |
 | Stärken | Trinkt selten, ein Dämon für jede Lage, Fear |
 | Schwächen | Langsamer Start, Soul Shards sammeln, wenig gegen viele Monster auf einmal |
@@ -42,6 +42,8 @@ Der Warlock ist eine der selbstständigsten Klassen in WoW Forever. Dein Schaden
 ## Mit welcher Spezialisierung leveln
 
 Du kannst mit allen dreien leveln, aber **Affliction** ist der flüssigste Weg. Fast der ganze Schaden kommt von sofortigem Schaden über Zeit, der weitertickt, während du weiterläufst, und du nimmst es mit zwei Monstern gleichzeitig auf, mit wenigen Pausen. Bis Level 30 erledigst du Monster mit dem Zauberstab. Auf 30 machen Rang 3 von Drain Life und die Drain-Talente das Drain Tanking stärker als den Zauberstab.
+
+**Wrack.** Sobald du <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a> hast, ist es dein wichtigster Füllzauber. Du kannst es ab Level 40 nehmen; unser Level-Build nimmt es auf 47. Während du es kanalisierst, ticken Corruption, Siphon Life und Bane of Agony doppelt so schnell. Setze zuerst deine DoTs, kanalisiere dann Wrack und nutze Drain Life nur, wenn du Gesundheit brauchst.
 
 **Demonology** wird mit Demonic Brand bei 25 Punkten bequem: Dann hält dein Dämon die Monster. **Destruction** ist allein am schwersten, weil es still steht und zaubert, und seine Zauber mehr Mana kosten. In Dungeons ist es stark.
 
@@ -167,7 +169,20 @@ Humans brauchen kein Schwert mehr: Ihr Volksbonus Ruthless gibt jetzt 1 % kritis
 **Zauberstäbe** sind auf den ersten Leveln deine wichtigste Waffe. Sie kosten kein Mana, und dein Schaden über Zeit und dein Dämon arbeiten weiter, während du schießt.
 
 - <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11287"><img class="wf-wh__icon" src="/wh/inv_staff_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Magic Wand</a> auf Level 5 und <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11288"><img class="wf-wh__icon" src="/wh/inv_staff_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Magic Wand</a> auf Level 13 kommen aus Enchanting, mit 11,3 und 17,5 Schaden pro Sekunde. Das ist mehr als die meisten Zauberstäbe vor Level 18. Hol dir so früh wie möglich einen von einem Verzauberer oder aus dem Auktionshaus.
-- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> macht 29 Schaden pro Sekunde, am meisten von allen Zauberstäben vor Level 30. Er ist eine Belohnung der Quest Blackfathom Villainy in [Blackfathom Deeps](/de/guides/dungeons/blackfathom-deeps/). Du kannst sie ab 18 annehmen, aber der Dungeon verlangt meist ein paar Level mehr.
+- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> macht 29 Schaden pro Sekunde, weit mehr als jeder andere Zauberstab auf diesem Level. Er ist eine Belohnung der Quest Blackfathom Villainy in [Blackfathom Deeps](/de/guides/dungeons/blackfathom-deeps/). Du kannst sie ab 18 annehmen, aber der Dungeon verlangt meist ein paar Level mehr.
+
+**Spätere Zauberstäbe.** Ab Ende 30 erledigen deine Zauber die meiste Arbeit, dann zählen Zauberschaden und Werte auf einem Zauberstab mehr als sein eigener Schaden.
+
+| Level | Zauberstab | Schaden pro Sekunde | Von |
+|---|---|---|---|
+| 27 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=273043"><img class="wf-wh__icon" src="/wh/inv_wand_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Mana Concentration</a> | 31 | Arcanic Enigma, [City of Dalaran](/de/guides/dungeons/city-of-dalaran/) |
+| 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7708"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Necrotic Wand</a> | 33 | Azshir the Sleepless, [Scarlet Monastery](/de/guides/dungeons/scarlet-monastery-graveyard/) |
+| 37 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249144"><img class="wf-wh__icon" src="/wh/inv_wand_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Nether Wand</a> | 34 | Enchanting |
+| 43 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249234"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreambough Wand</a> | 39 | Enchanting |
+| 49 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249232"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Eternal Wand</a> | 45 | Enchanting |
+| 55 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249237"><img class="wf-wh__icon" src="/wh/inv_wand_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Wand</a> | 53 | Enchanting |
+| 56 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16997"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stormrager</a> | 62 | Quest in Eastern Plaguelands |
+| 60 | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279246"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Torch of Light</a> | 76 | Enchanting |
 
 **Stäbe und Schildhände.** Die Warlock-Quest für den Orb of Soran'ruk lässt dich zwischen <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> wählen, einer Zweihandwaffe mit 34 Schatten- und Feuerschaden und 14 Stamina, und <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>, einer Schildhand mit 9 Schatten- und Feuerschaden, die dich außerdem 30 Sekunden lang heilt. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> aus [Razorfen Kraul](/de/guides/dungeons/razorfen-kraul/) hat 37 Schattenschaden und 15 Stamina ab Level 22. Er droppt selten, ist aber eine hervorragende Waffe für Affliction.
 

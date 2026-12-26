@@ -3,7 +3,7 @@ title: "Monter un Warlock dans WoW Forever : le guide"
 metaTitle: "Guide leveling Warlock WoW Forever : builds jusqu’au 60"
 description: "Comment monter un Warlock dans WoW Forever : le premier build, builds niveau 60 pour Affliction, Demonology et Destruction, la rotation, les niveaux clés, les quêtes de classe pour chaque démon, les baguettes, les métiers, Life Tap et Fear."
 short: "Leveling Warlock"
-updated: 2026-11-12
+updated: 2026-12-26
 lang: fr
 manual: true
 faq:
@@ -31,7 +31,7 @@ Le Warlock est l'une des classes les plus autonomes de WoW Forever. Vos dégâts
 
 | | |
 |---|---|
-| Spé la plus facile pour monter | Affliction, avec une baguette jusqu'au 30 puis le drain tanking |
+| Spé la plus facile pour monter | Affliction, avec une baguette jusqu'au 30, puis le drain tanking et Wrack dès que vous l'avez |
 | Talents clés | Improved Corruption, Improved Drains, Soul Siphon, Demonic Brand, Conflagrate |
 | Points forts | Boit rarement, un démon pour chaque situation, Fear |
 | Points faibles | Début lent, Soul Shards à farmer, peu de moyens contre beaucoup de monstres à la fois |
@@ -42,6 +42,8 @@ Le Warlock est l'une des classes les plus autonomes de WoW Forever. Vos dégâts
 ## Quelle spé pour monter
 
 Vous pouvez monter avec les trois, mais **Affliction** est la voie la plus fluide. L'essentiel de ses dégâts vient de dégâts sur la durée instantanés, qui continuent de tomber pendant que vous avancez, et vous affrontez deux monstres à la fois avec peu de pauses. Jusqu'au niveau 30, vous achevez les monstres à la baguette. Au 30, le rang 3 de Drain Life et les talents de drain rendent le drain tanking plus fort que la baguette.
+
+**Wrack.** Dès que vous avez <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a>, c'est votre sort de remplissage principal. Vous pouvez le prendre dès le niveau 40 ; notre build de leveling le prend au 47. Pendant sa canalisation, Corruption, Siphon Life et Bane of Agony infligent leurs dégâts deux fois plus vite. Posez d'abord vos DoTs, canalisez ensuite Wrack, et n'utilisez Drain Life que si vous avez besoin de vie.
 
 **Demonology** devient confortable avec Demonic Brand à 25 points : votre démon tient alors les monstres. **Destruction** est la plus difficile en solo, car elle reste immobile pour incanter, et ses sorts coûtent plus de mana. Elle est forte en donjon.
 
@@ -167,7 +169,20 @@ Les Humans n'ont plus besoin d'une épée : leur racial Ruthless donne désormai
 Les **baguettes** sont votre arme la plus importante dans les premiers niveaux. Elles ne coûtent pas de mana, et vos dégâts sur la durée et votre démon continuent de travailler pendant que vous tirez.
 
 - <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11287"><img class="wf-wh__icon" src="/wh/inv_staff_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Magic Wand</a> au niveau 5 et <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11288"><img class="wf-wh__icon" src="/wh/inv_staff_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Magic Wand</a> au niveau 13 viennent d'Enchanting, avec 11,3 et 17,5 dégâts par seconde. C'est plus que la plupart des baguettes avant le niveau 18. Procurez-vous-en une chez un enchanteur ou à l'hôtel des ventes au plus vite.
-- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> inflige 29 dégâts par seconde, le plus de toutes les baguettes avant le niveau 30. C'est une récompense de la quête Blackfathom Villainy dans [Blackfathom Deeps](/fr/guides/dungeons/blackfathom-deeps/). Vous pouvez la commencer au 18, mais le donjon demande en général quelques niveaux de plus.
+- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> inflige 29 dégâts par seconde, bien plus que toute autre baguette à ce niveau. C'est une récompense de la quête Blackfathom Villainy dans [Blackfathom Deeps](/fr/guides/dungeons/blackfathom-deeps/). Vous pouvez la commencer au 18, mais le donjon demande en général quelques niveaux de plus.
+
+**Baguettes suivantes.** À l'approche du niveau 40, vos sorts font l'essentiel du travail : les dégâts des sorts et les stats d'une baguette comptent alors plus que ses propres dégâts.
+
+| Niveau | Baguette | Dégâts par seconde | Provenance |
+|---|---|---|---|
+| 27 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=273043"><img class="wf-wh__icon" src="/wh/inv_wand_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Mana Concentration</a> | 31 | Arcanic Enigma, [City of Dalaran](/fr/guides/dungeons/city-of-dalaran/) |
+| 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7708"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Necrotic Wand</a> | 33 | Azshir the Sleepless, [Scarlet Monastery](/fr/guides/dungeons/scarlet-monastery-graveyard/) |
+| 37 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249144"><img class="wf-wh__icon" src="/wh/inv_wand_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Nether Wand</a> | 34 | Enchanting |
+| 43 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249234"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreambough Wand</a> | 39 | Enchanting |
+| 49 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249232"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Eternal Wand</a> | 45 | Enchanting |
+| 55 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249237"><img class="wf-wh__icon" src="/wh/inv_wand_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Wand</a> | 53 | Enchanting |
+| 56 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16997"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stormrager</a> | 62 | Quête dans Eastern Plaguelands |
+| 60 | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279246"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Torch of Light</a> | 76 | Enchanting |
 
 **Bâtons et mains gauches.** La quête de Warlock pour l'Orb of Soran'ruk vous laisse choisir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a>, une arme à deux mains avec 34 dégâts Shadow et Fire et 14 de Stamina, et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>, une main gauche avec 9 dégâts Shadow et Fire qui vous soigne aussi sur 30 secondes. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> de [Razorfen Kraul](/fr/guides/dungeons/razorfen-kraul/) a 37 dégâts Shadow et 15 de Stamina dès le niveau 22. Il tombe rarement, mais c'est une excellente arme pour Affliction.
 

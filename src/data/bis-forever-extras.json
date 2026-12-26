@@ -4203,10 +4203,6 @@
      "name": "Flask of Natural Aggression"
     },
     {
-     "type": "flask",
-     "name": "Flask of the Titans"
-    },
-    {
      "type": "elixir",
      "name": "Juju Power"
     },
@@ -4240,7 +4236,7 @@
     },
     {
      "type": "stone",
-     "name": "Dense Sharpening Stone"
+     "name": "Elemental Sharpening Stone"
     },
     {
      "type": "food",

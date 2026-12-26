@@ -3,7 +3,7 @@ title: "Warlock leveling guide for WoW Forever"
 metaTitle: "WoW Forever Warlock leveling guide: builds and route to 60"
 description: "How to level a Warlock in WoW Forever: the early build, level 60 builds for Affliction, Demonology and Destruction, the rotation, key levels, the class quests for every demon, wands, professions, Life Tap and Fear."
 short: "Warlock leveling"
-updated: 2026-11-12
+updated: 2026-12-26
 lang: en
 faq:
   - q: "What is the best spec to level a Warlock in WoW Forever?"
@@ -30,7 +30,7 @@ The Warlock is one of the most self-sufficient classes in WoW Forever. Your dama
 
 | | |
 |---|---|
-| Easiest spec for leveling | Affliction, with a wand until 30 and drain tanking after |
+| Easiest spec for leveling | Affliction, with a wand until 30, drain tanking after and Wrack once you have it |
 | Key talents | Improved Corruption, Improved Drains, Soul Siphon, Demonic Brand, Conflagrate |
 | Strength | Rarely drinks, a demon for every situation, Fear |
 | Weakness | Slow start, Soul Shards to farm, little to do against many monsters at once |
@@ -41,6 +41,8 @@ The Warlock is one of the most self-sufficient classes in WoW Forever. Your dama
 ## Which spec to level with
 
 You can level with all three, but **Affliction** is the smoothest route. Most of its damage comes from instant damage over time that keeps ticking while you walk on, and you can take on two monsters at once with few breaks. Until level 30 you finish monsters with your wand. At 30, rank 3 of Drain Life and the drain talents make drain tanking stronger than the wand.
+
+**Wrack.** Once you have <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1316697"><img class="wf-wh__icon" src="/wh/ability_deathknight_hemorrhagicfever.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wrack</a>, it is your main filler. You can take it from level 40; our level build takes it at 47. While you channel it, Corruption, Siphon Life and Bane of Agony tick twice as fast. Put your DoTs up first, then channel Wrack, and only use Drain Life when you need health.
 
 **Demonology** becomes comfortable with Demonic Brand at 25 points: then your demon holds the monsters. **Destruction** is the hardest alone, because it stands still and casts, and its spells cost more mana. It is strong in dungeons.
 
@@ -166,7 +168,20 @@ Humans no longer need a sword: their racial Ruthless now gives 1% critical strik
 **Wands** are your most important weapon in the early levels. They cost no mana, and your damage over time and your demon keep working while you shoot.
 
 - <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11287"><img class="wf-wh__icon" src="/wh/inv_staff_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Magic Wand</a> at level 5 and <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=11288"><img class="wf-wh__icon" src="/wh/inv_staff_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Magic Wand</a> at level 13 come from Enchanting, with 11.3 and 17.5 damage per second. That is more than most wands before level 18. Get one from an enchanter or the Auction House as soon as you can.
-- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> deals 29 damage per second, the most of any wand before level 30. It is a reward of the quest Blackfathom Villainy in [Blackfathom Deeps](/guides/dungeons/blackfathom-deeps/). You can start the quest at 18, but the dungeon usually asks for a few more levels.
+- <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> deals 29 damage per second, far more than any other wand at that level. It is a reward of the quest Blackfathom Villainy in [Blackfathom Deeps](/guides/dungeons/blackfathom-deeps/). You can start the quest at 18, but the dungeon usually asks for a few more levels.
+
+**Later wands.** From the late 30s your spells do most of the work, so spell damage and stats on a wand count for more than its own damage.
+
+| Level | Wand | Damage per second | From |
+|---|---|---|---|
+| 27 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=273043"><img class="wf-wh__icon" src="/wh/inv_wand_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wand of Mana Concentration</a> | 31 | Arcanic Enigma, [City of Dalaran](/guides/dungeons/city-of-dalaran/) |
+| 30 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7708"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Necrotic Wand</a> | 33 | Azshir the Sleepless, [Scarlet Monastery](/guides/dungeons/scarlet-monastery-graveyard/) |
+| 37 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249144"><img class="wf-wh__icon" src="/wh/inv_wand_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Twisted Nether Wand</a> | 34 | Enchanting |
+| 43 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249234"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dreambough Wand</a> | 39 | Enchanting |
+| 49 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249232"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Lesser Eternal Wand</a> | 45 | Enchanting |
+| 55 | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=249237"><img class="wf-wh__icon" src="/wh/inv_wand_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Greater Eternal Wand</a> | 53 | Enchanting |
+| 56 | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=16997"><img class="wf-wh__icon" src="/wh/inv_wand_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Stormrager</a> | 62 | Quest in Eastern Plaguelands |
+| 60 | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279246"><img class="wf-wh__icon" src="/wh/inv_torch_lit.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Torch of Light</a> | 76 | Enchanting |
 
 **Staves and off-hands.** The Warlock quest for the Orb of Soran'ruk gives the choice between <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a>, a two-hander with 34 Shadow and Fire damage and 14 Stamina, and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>, an off-hand with 9 Shadow and Fire damage that also heals you over 30 seconds. <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=2549"><img class="wf-wh__icon" src="/wh/inv_staff_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of the Shade</a> from [Razorfen Kraul](/guides/dungeons/razorfen-kraul/) has 37 Shadow damage and 15 Stamina from level 22. It drops rarely, but is an excellent Affliction weapon.
 

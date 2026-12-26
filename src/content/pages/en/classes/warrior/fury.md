@@ -3,7 +3,7 @@ title: "Fury Warrior guide for WoW Forever"
 metaTitle: "WoW Forever Fury Warrior: level 60 build, rotation and Rage"
 description: "The Fury Warrior in WoW Forever: the level 60 build with Cruelty, Unbridled Wrath and Death Wish, the rotation, Rage, stance dancing, stats, weapons and races."
 short: "Fury Warrior"
-updated: 2026-12-25
+updated: 2026-12-26
 lang: en
 faq:
   - q: "Is Fury Warrior good in WoW Forever?"
@@ -11,7 +11,7 @@ faq:
   - q: "Which weapons does a Fury Warrior use?"
     a: "Two one-handed weapons, ideally with a slow, hard-hitting main hand. A ranged weapon is only there for its stats."
   - q: "Should a Fury Warrior stance dance?"
-    a: "Maybe. Rend scales better in Forever and Overpower costs little Rage, so short trips to Battle Stance can pay off. Every point of Rage you lose by switching stances costs damage, so keep those trips short."
+    a: "Yes, once you have practiced it. Short trips to Battle Stance for Overpower and Rend are worth about 5% damage, but you lose damage if they cost you a Whirlwind or a Bloodthirst."
   - q: "When does a Fury Warrior get Bloodthirst?"
     a: "Bloodthirst is the last talent of the Fury tree and needs 30 points in it, so level 39 at the earliest, or a few levels sooner with Talented from the Legacy system."
   - q: "Which race is best for a Fury Warrior?"
@@ -33,7 +33,7 @@ The Fury Warrior in WoW Forever is the berserker: two weapons, fast swings and a
 | | |
 |---|---|
 | Role | Melee damage with two weapons |
-| Build at level 60 | 17/34/0 |
+| Build at level 60 | 18/33/0 |
 | Key talents | Cruelty, Unbridled Wrath, Furious Precision, Dual Wield Specialization, Enrage, Death Wish |
 | Strength | Quick, reactive rotation, very strong cleave |
 | Weakness | A PvE kit that does nothing for your own survival |
@@ -62,9 +62,9 @@ The Fury Warrior in WoW Forever is the berserker: two weapons, fast swings and a
 
 Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
-### Raid build, 17/34/0
+### Raid build, 18/33/0
 
-17 points in Arms and 34 in Fury. [Open the raid build in the talent calculator](/talents/warrior/?t=30303213002-050530045122100231).
+18 points in Arms and 33 in Fury. [Open the raid build in the talent calculator](/talents/warrior/?t=30303213102-050530035122100231).
 
 | Talent | Points |
 |---|---|
@@ -74,11 +74,12 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Improved Overpower** | 2/2 |
 | **Anger Management** | 1/1 |
 | **Deep Wounds** | 3/3 |
+| **Spearing Strike** | 1/1 |
 | **Impale** | 2/2 |
 | **Cruelty** | 5/5 |
 | **Unbridled Wrath** | 5/5 |
 | **Furious Precision** | 3/3 |
-| **Enrage** | 4/5 |
+| **Enrage** | 3/5 |
 | **Dual Wield Specialization** | 5/5 |
 | **Reckless Swings** | 1/1 |
 | **Improved Execute** | 2/2 |
@@ -87,6 +88,8 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Improved Whirlwind** | 2/2 |
 | **Flurry** | 3/3 |
 | **Bloodthirst** | 1/1 |
+
+Spearing Strike takes one point from Enrage. If you do not use it, put that point back into Enrage (4/5).
 
 For dungeons, a variant moves a few points: [open the dungeon build](/talents/warrior/?t=30303213002-051530055120100231).
 
@@ -117,22 +120,39 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 
 ## Rotation
 
-1. Spend extra Rage on Heroic Strike, or Cleave against several enemies, so it is never wasted.
-2. Keep Battle Shout up.
-3. Stack Sunder Armor.
-4. Execute when the target is low enough.
-5. Bloodthirst, once you have it.
-6. Whirlwind, once you have it.
-7. Hamstring when nothing else is ready and you have Rage to spare.
+### One target
 
-**Stance dancing.** Rend scales better in Forever and Overpower costs little Rage, so short trips to Battle Stance for Rend and Overpower can pay off. You lose most of your Rage when you switch, so do not build Rage in Battle Stance and keep the trip short.
+1. Keep Battle Shout up.
+2. Keep Sunder Armor up if your group uses it.
+3. Whirlwind.
+4. Execute, once the target is below 20% health.
+5. Bloodthirst.
+6. Overpower, when you are below 40 Rage.
+7. Reckless Swings.
+8. Keep Rend up.
+9. Spearing Strike, only when you are already in Battle Stance and Whirlwind and Bloodthirst are both more than 1.5 seconds away.
+10. Heroic Strike above 65 Rage.
+11. Hamstring above 85 Rage. The extra hit can trigger Flurry and Deep Wounds.
+
+### Several enemies
+
+1. Keep Battle Shout up.
+2. Keep Sunder Armor on the main target if your group uses it.
+3. Whirlwind.
+4. Execute, on a target that has to die first.
+5. Bloodthirst.
+6. Reckless Swings.
+7. Overpower, when you are below 30 Rage.
+8. Cleave above 60 Rage.
+
+**Stance dancing.** Overpower and Rend need Battle Stance, so you switch for a moment and go straight back to Berserker Stance. Done well, it is worth about 5% damage, of which Rend is about 2%. If a trip costs you a Whirlwind or a Bloodthirst, you lose damage, so practice it first and leave Rend out if it gets too busy. You lose most of your Rage when you switch, so do not build Rage in Battle Stance.
 
 ## Cooldowns and utility
 
 - **Retaliation** and **Shield Wall** when you are the target.
 - **Berserker Rage** to ignore Fear and Incapacitate effects.
 - **Recklessness** is the strongest damage cooldown in the game.
-- **Death Wish** only for Fury, strongest together with Recklessness.
+- **Death Wish** only for Fury. Use it for the Execute phase against one target, or when several enemies are together. Strongest with Recklessness.
 - **Bloodrage** freely, for extra Rage.
 
 ## Movement
@@ -164,10 +184,10 @@ For raids:
 
 | Type | Best |
 |---|---|
-| **Flask** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13510"><img class="wf-wh__icon" src="/wh/inv_potion_62.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of the Titans</a> |
+| **Flask** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=274274"><img class="wf-wh__icon" src="/wh/inv_potionc_1.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Flask of Natural Aggression</a> |
 | **Elixirs** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12451"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Power</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13452"><img class="wf-wh__icon" src="/wh/inv_potion_32.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Mongoose</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12460"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Juju Might</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250329"><img class="wf-wh__icon" src="/wh/trade_alchemy_dpotion_a25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of the Phalanx</a> |
 | **Potion** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13442"><img class="wf-wh__icon" src="/wh/inv_potion_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mighty Rage Potion</a> |
-| **Weapon buff** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12404"><img class="wf-wh__icon" src="/wh/inv_stone_sharpeningstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Sharpening Stone</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12643"><img class="wf-wh__icon" src="/wh/inv_stone_weightstone_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Weightstone</a> |
+| **Weapon buff** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18262"><img class="wf-wh__icon" src="/wh/inv_stone_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elemental Sharpening Stone</a> |
 | **Food** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=20452"><img class="wf-wh__icon" src="/wh/inv_misc_food_64.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoked Desert Dumplings</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250071"><img class="wf-wh__icon" src="/wh/inv_misc_food_meat_cooked_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Steaming Stag Steak</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250070"><img class="wf-wh__icon" src="/wh/inv_misc_food_legion_fighterchow.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bear Bruscitti</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=12217"><img class="wf-wh__icon" src="/wh/inv_drink_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dragonbreath Chili</a> |
 | **Engineering** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18641"><img class="wf-wh__icon" src="/wh/inv_misc_bomb_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Dense Dynamite</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> |
 | **Extra** | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=8410"><img class="wf-wh__icon" src="/wh/inv_stone_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">R.O.I.D.S.</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=11951"><img class="wf-wh__icon" src="/wh/inv_misc_food_55.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Whipper Root Tuber</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=247755"><img class="wf-wh__icon" src="/wh/inv_potion_77.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elixir of Minor Force</a> |
