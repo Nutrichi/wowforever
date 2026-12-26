@@ -1,0 +1,190 @@
+{
+ "minimap": true,
+ "pointNames": {
+  "A": {
+   "en": "Entrance",
+   "nl": "Ingang",
+   "fr": "Entrée",
+   "es": "Entrada",
+   "it": "Ingresso",
+   "de": "Eingang"
+  },
+  "B": {
+   "en": "Stairs to Jandice Barov",
+   "nl": "Trap naar Jandice Barov",
+   "fr": "Escalier vers Jandice Barov",
+   "es": "Escaleras a Jandice Barov",
+   "it": "Scale per Jandice Barov",
+   "de": "Treppe zu Jandice Barov"
+  },
+  "C": {
+   "en": "Stairs to the Barov Family Vault",
+   "nl": "Trap naar de Barov Family Vault",
+   "fr": "Escalier vers le Barov Family Vault",
+   "es": "Escaleras al Barov Family Vault",
+   "it": "Scale per il Barov Family Vault",
+   "de": "Treppe zum Barov Family Vault"
+  }
+ },
+ "floors": [
+  {
+   "image": "scholomance-1.jpg",
+   "label": {
+    "en": "Main halls",
+    "nl": "Hoofdzalen",
+    "fr": "Salles principales",
+    "es": "Salas principales",
+    "it": "Sale principali",
+    "de": "Haupthallen"
+   },
+   "markers": [
+    {
+     "n": 1,
+     "x": 48.2,
+     "y": 5.2
+    },
+    {
+     "n": 3,
+     "x": 26.0,
+     "y": 47.2
+    },
+    {
+     "n": 4,
+     "x": 26.0,
+     "y": 54.3
+    },
+    {
+     "n": 5,
+     "x": 42.0,
+     "y": 46.3
+    },
+    {
+     "n": 6,
+     "x": 47.2,
+     "y": 46.3
+    },
+    {
+     "n": 7,
+     "x": 33.6,
+     "y": 87.2
+    },
+    {
+     "n": 8,
+     "x": 33.6,
+     "y": 79.7
+    }
+   ],
+   "points": [
+    {
+     "k": "A",
+     "x": 41.0,
+     "y": 32.7
+    },
+    {
+     "k": "B",
+     "x": 17.4,
+     "y": 33.0
+    },
+    {
+     "k": "C",
+     "x": 62.6,
+     "y": 48.5
+    }
+   ]
+  },
+  {
+   "image": "scholomance-2.jpg",
+   "label": {
+    "en": "Room of Jandice Barov",
+    "nl": "Zaal van Jandice Barov",
+    "fr": "Salle de Jandice Barov",
+    "es": "Sala de Jandice Barov",
+    "it": "Sala di Jandice Barov",
+    "de": "Raum von Jandice Barov"
+   },
+   "markers": [
+    {
+     "n": 2,
+     "x": 91.4,
+     "y": 16.9
+    }
+   ],
+   "points": [
+    {
+     "k": "B",
+     "x": 11.6,
+     "y": 33.0
+    }
+   ]
+  },
+  {
+   "image": "scholomance-3.jpg",
+   "label": {
+    "en": "Barov Family Vault, upper floor",
+    "nl": "Barov Family Vault, bovenverdieping",
+    "fr": "Barov Family Vault, étage supérieur",
+    "es": "Barov Family Vault, piso superior",
+    "it": "Barov Family Vault, piano superiore",
+    "de": "Barov Family Vault, obere Ebene"
+   },
+   "markers": [
+    {
+     "n": 12,
+     "x": 35.3,
+     "y": 16.7
+    },
+    {
+     "n": 13,
+     "x": 73.1,
+     "y": 50.0
+    },
+    {
+     "n": 14,
+     "x": 36.4,
+     "y": 83.3
+    }
+   ],
+   "points": [
+    {
+     "k": "C",
+     "x": 10.9,
+     "y": 51.5
+    }
+   ]
+  },
+  {
+   "image": "scholomance-4.jpg",
+   "label": {
+    "en": "Barov Family Vault, lower floor",
+    "nl": "Barov Family Vault, benedenverdieping",
+    "fr": "Barov Family Vault, étage inférieur",
+    "es": "Barov Family Vault, piso inferior",
+    "it": "Barov Family Vault, piano inferiore",
+    "de": "Barov Family Vault, untere Ebene"
+   },
+   "markers": [
+    {
+     "n": 9,
+     "x": 34.5,
+     "y": 11.8
+    },
+    {
+     "n": 10,
+     "x": 82.5,
+     "y": 50.3
+    },
+    {
+     "n": 11,
+     "x": 35.6,
+     "y": 80.3
+    },
+    {
+     "n": 15,
+     "x": 36.0,
+     "y": 50.3
+    }
+   ],
+   "points": []
+  }
+ ]
+}

@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Guide zu Scholomance für WoW Forever: Route, Schlüssel und Bosse"
 description: "So spielst du Scholomance in WoW Forever: der Skeleton Key, der Viewing Room Key, die sechs Räume der Barov Family Vault und jeder Boss bis Darkmaster Gandling."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-26
 lang: de
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "scholomance"
   tab: "guide"
 ---
-Dieser Guide folgt dem Dungeon, wie er in Classic war, mit den Leveln der Bosse aus den Daten von Forever. Ob sich der Dungeon für Forever ändert, sagt Blizzard nicht. Die Karte von Blizzard zeigt die spätere Version, deshalb hat diese Seite keine.
+Dieser Guide folgt dem Dungeon, wie er in Classic war, mit den Leveln der Bosse aus den Daten von Forever. Ob sich der Dungeon für Forever ändert, sagt Blizzard nicht. Die Karte zeigt die Räume, wie sie im Client von Forever sind.
 
 ## Anreise
 

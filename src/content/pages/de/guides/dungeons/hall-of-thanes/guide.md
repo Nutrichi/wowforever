@@ -3,7 +3,7 @@ title: "The Hall of Thanes"
 metaTitle: "Guide zu The Hall of Thanes für WoW Forever: Route, Trash und Bosse"
 description: "So spielt ihr The Hall of Thanes in WoW Forever: der Weg hinein, die Route vom Portal bis zum Reliquary of Kings, der Trash, der am härtesten zuschlägt, und die vier Bosse."
 short: "Guide"
-updated: 2026-10-19
+updated: 2026-12-26
 lang: de
 manual: true
 sources:

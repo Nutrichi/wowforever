@@ -1,0 +1,57 @@
+{
+ "minimap": true,
+ "pointNames": {
+  "A": {
+   "en": "Entrance",
+   "nl": "Ingang",
+   "fr": "Entrée",
+   "es": "Entrada",
+   "it": "Ingresso",
+   "de": "Eingang"
+  }
+ },
+ "floors": [
+  {
+   "image": "ruins-of-lordaeron-1.jpg",
+   "markers": [
+    {
+     "n": 1,
+     "x": 76.0,
+     "y": 40.7
+    },
+    {
+     "n": 2,
+     "x": 59.1,
+     "y": 73.5
+    },
+    {
+     "n": 3,
+     "x": 28.5,
+     "y": 66.8
+    },
+    {
+     "n": 4,
+     "x": 31.8,
+     "y": 50.3
+    },
+    {
+     "n": 5,
+     "x": 34.2,
+     "y": 24.0
+    },
+    {
+     "n": 6,
+     "x": 39.2,
+     "y": 60.8
+    }
+   ],
+   "points": [
+    {
+     "k": "A",
+     "x": 64.2,
+     "y": 14.6
+    }
+   ]
+  }
+ ]
+}

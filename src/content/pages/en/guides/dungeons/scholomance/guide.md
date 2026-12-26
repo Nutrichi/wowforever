@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Scholomance guide for WoW Forever: route, keys and bosses"
 description: "How to run Scholomance in WoW Forever: the Skeleton Key, the Viewing Room Key, the six rooms of the Barov Family Vault and every boss up to Darkmaster Gandling."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-26
 lang: en
 sources:
   - name: "Warcraft Tavern"
@@ -12,7 +12,7 @@ dungeon:
   slug: "scholomance"
   tab: "guide"
 ---
-This guide follows the dungeon as it was in Classic, with the boss levels from the Forever data. Blizzard has not said whether the dungeon changes for Forever. The map from Blizzard shows the version that came later, so this page has none.
+This guide follows the dungeon as it was in Classic, with the boss levels from the Forever data. Blizzard has not said whether the dungeon changes for Forever. The map shows the rooms as they are in the Forever client.
 
 ## Getting there
 

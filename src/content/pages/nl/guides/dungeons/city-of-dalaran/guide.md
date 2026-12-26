@@ -3,7 +3,7 @@ title: "City of Dalaran"
 metaTitle: "City of Dalaran in WoW Forever: sleutel, trash en bazen"
 description: "Zo speel je de City of Dalaran in WoW Forever: de weg erheen voor beide facties, de Dalaran Sewer Key, de arcane trash en de tactiek voor alle acht de bazen."
 short: "Gids"
-updated: 2026-11-20
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:

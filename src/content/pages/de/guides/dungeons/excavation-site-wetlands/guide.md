@@ -3,7 +3,7 @@ title: "Excavation Site: Wetlands"
 metaTitle: "Guide zur Excavation Site für WoW Forever: Route, Trash und Bosse"
 description: "So spielst du die Excavation Site in den Wetlands in WoW Forever: der Weg hinein für beide Fraktionen, die Route durch das hohe Gras, die Raptoren, auf die du achten musst, und die vier Bosse."
 short: "Guide"
-updated: 2026-11-23
+updated: 2026-12-26
 lang: de
 manual: true
 sources:

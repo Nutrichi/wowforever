@@ -1,0 +1,111 @@
+{
+ "minimap": true,
+ "pointNames": {
+  "A": {
+   "en": "Entrance",
+   "nl": "Ingang",
+   "fr": "Entrée",
+   "es": "Entrada",
+   "it": "Ingresso",
+   "de": "Eingang"
+  },
+  "B": {
+   "en": "Way out of the sewers",
+   "nl": "Weg uit de riolen",
+   "fr": "Sortie des égouts",
+   "es": "Salida de las cloacas",
+   "it": "Uscita dalle fogne",
+   "de": "Weg aus der Kanalisation"
+  },
+  "C": {
+   "en": "Archmage Modera, portal to the last boss",
+   "nl": "Archmage Modera, portaal naar de laatste baas",
+   "fr": "Archmage Modera, portail vers le dernier boss",
+   "es": "Archmage Modera, portal al último jefe",
+   "it": "Archmage Modera, portale per l’ultimo boss",
+   "de": "Archmage Modera, Portal zum letzten Boss"
+  }
+ },
+ "floors": [
+  {
+   "image": "city-of-dalaran-1.jpg",
+   "label": {
+    "en": "Dalaran Sewers"
+   },
+   "markers": [
+    {
+     "n": 1,
+     "x": 44.4,
+     "y": 56.3
+    },
+    {
+     "n": 2,
+     "x": 86.8,
+     "y": 62.8
+    }
+   ],
+   "points": [
+    {
+     "k": "A",
+     "x": 22.9,
+     "y": 28.9
+    },
+    {
+     "k": "B",
+     "x": 51.8,
+     "y": 90.6
+    }
+   ]
+  },
+  {
+   "image": "city-of-dalaran-2.jpg",
+   "label": {
+    "en": "City of Dalaran"
+   },
+   "markers": [
+    {
+     "n": 3,
+     "x": 60.0,
+     "y": 76.9
+    },
+    {
+     "n": 4,
+     "x": 48.2,
+     "y": 50.3
+    },
+    {
+     "n": 5,
+     "x": 66.2,
+     "y": 36.7
+    },
+    {
+     "n": 6,
+     "x": 55.0,
+     "y": 31.7
+    },
+    {
+     "n": 7,
+     "x": 35.5,
+     "y": 18.9
+    },
+    {
+     "n": 8,
+     "x": 42.8,
+     "y": 73.1
+    }
+   ],
+   "points": [
+    {
+     "k": "B",
+     "x": 52.7,
+     "y": 62.5
+    },
+    {
+     "k": "C",
+     "x": 39.7,
+     "y": 32.8
+    }
+   ]
+  }
+ ]
+}

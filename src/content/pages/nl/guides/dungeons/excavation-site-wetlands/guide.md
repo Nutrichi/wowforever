@@ -3,7 +3,7 @@ title: "Excavation Site: Wetlands"
 metaTitle: "De gids van de Excavation Site voor WoW Forever: route, trash en bazen"
 description: "Zo speel je de Excavation Site in de Wetlands in WoW Forever: de weg erheen voor beide facties, de route door het hoge gras, de raptors om op te letten en de vier bazen."
 short: "Gids"
-updated: 2026-11-23
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:

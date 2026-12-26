@@ -3,7 +3,7 @@ title: "Ruins of Lordaeron"
 metaTitle: "Guida alle Ruins of Lordaeron per WoW Forever: percorso, trash e boss"
 description: "Come affrontare le Ruins of Lordaeron in WoW Forever: l’ingresso per entrambe le fazioni, il percorso a U con le sue scorciatoie, il trash e i sei boss."
 short: "Guida"
-updated: 2026-10-19
+updated: 2026-12-26
 lang: it
 manual: true
 sources:

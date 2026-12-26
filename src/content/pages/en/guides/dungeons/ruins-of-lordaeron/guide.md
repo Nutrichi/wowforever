@@ -3,7 +3,7 @@ title: "Ruins of Lordaeron"
 metaTitle: "Ruins of Lordaeron guide for WoW Forever: route, trash and bosses"
 description: "How to run the Ruins of Lordaeron in WoW Forever: the way in for both factions, the U-shaped route with its shortcuts, the trash and all six bosses."
 short: "Guide"
-updated: 2026-10-19
+updated: 2026-12-26
 lang: en
 sources:
   - name: "Wowhead, the news article"

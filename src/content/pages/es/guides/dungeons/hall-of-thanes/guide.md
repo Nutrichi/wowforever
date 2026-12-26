@@ -3,7 +3,7 @@ title: "The Hall of Thanes"
 metaTitle: "Guía de The Hall of Thanes para WoW Forever: ruta, trash y jefes"
 description: "Cómo hacer The Hall of Thanes en WoW Forever: la entrada, la ruta del portal al Reliquary of Kings, el trash que más pega y los cuatro jefes."
 short: "Guía"
-updated: 2026-10-19
+updated: 2026-12-26
 lang: es
 manual: true
 sources:

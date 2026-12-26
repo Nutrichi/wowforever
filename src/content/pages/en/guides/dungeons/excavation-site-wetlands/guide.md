@@ -3,7 +3,7 @@ title: "Excavation Site: Wetlands"
 metaTitle: "Excavation Site guide for WoW Forever: route, trash and bosses"
 description: "How to run the Excavation Site in the Wetlands in WoW Forever: the way in for both factions, the route through the tall grass, the raptors to watch and the four bosses."
 short: "Guide"
-updated: 2026-11-23
+updated: 2026-12-26
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"

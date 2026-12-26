@@ -3,7 +3,7 @@ title: "The Hall of Thanes"
 metaTitle: "De gids van The Hall of Thanes voor WoW Forever: route, trash en bazen"
 description: "Zo speel je The Hall of Thanes in WoW Forever: de weg erheen, de route van het portaal tot de Reliquary of Kings, de trash die het hardst slaat en de vier bazen."
 short: "Gids"
-updated: 2026-10-19
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:

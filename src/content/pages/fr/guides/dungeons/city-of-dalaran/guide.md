@@ -3,7 +3,7 @@ title: "City of Dalaran"
 metaTitle: "Guide de la City of Dalaran pour WoW Forever : clé, trash et boss"
 description: "Comment faire la City of Dalaran dans WoW Forever : l’accès pour les deux factions, la Dalaran Sewer Key, le trash arcanique et la tactique des huit boss."
 short: "Guide"
-updated: 2026-11-20
+updated: 2026-12-26
 lang: fr
 manual: true
 sources:

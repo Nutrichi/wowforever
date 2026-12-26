@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Guía de Scholomance para WoW Forever: ruta, llaves y jefes"
 description: "Cómo hacer Scholomance en WoW Forever: la Skeleton Key, la Viewing Room Key, las seis salas de la Barov Family Vault y cada jefe hasta Darkmaster Gandling."
 short: "Guía"
-updated: 2026-12-22
+updated: 2026-12-26
 lang: es
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "scholomance"
   tab: "guide"
 ---
-Esta guía sigue la mazmorra tal como era en Classic, con los niveles de los jefes de los datos de Forever. Blizzard no dice si la mazmorra cambia para Forever. El mapa de Blizzard muestra la versión que llegó más tarde, así que esta página no tiene mapa.
+Esta guía sigue la mazmorra tal como era en Classic, con los niveles de los jefes de los datos de Forever. Blizzard no dice si la mazmorra cambia para Forever. El mapa muestra las salas tal como están en el cliente de Forever.
 
 ## Cómo llegar
 

@@ -1,0 +1,47 @@
+{
+ "minimap": true,
+ "pointNames": {
+  "A": {
+   "en": "Entrance",
+   "nl": "Ingang",
+   "fr": "Entrée",
+   "es": "Entrada",
+   "it": "Ingresso",
+   "de": "Eingang"
+  }
+ },
+ "floors": [
+  {
+   "image": "hall-of-thanes-1.jpg",
+   "markers": [
+    {
+     "n": 1,
+     "x": 45.5,
+     "y": 66.6
+    },
+    {
+     "n": 2,
+     "x": 86.7,
+     "y": 43.2
+    },
+    {
+     "n": 3,
+     "x": 50.1,
+     "y": 49.3
+    },
+    {
+     "n": 4,
+     "x": 50.1,
+     "y": 9.4
+    }
+   ],
+   "points": [
+    {
+     "k": "A",
+     "x": 50.1,
+     "y": 94.8
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Gids voor Scholomance in WoW Forever: route, sleutels en bazen"
 description: "Zo speel je Scholomance in WoW Forever: de Skeleton Key, de Viewing Room Key, de zes kamers van de Barov Family Vault en elke baas tot Darkmaster Gandling."
 short: "Gids"
-updated: 2026-12-22
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:
@@ -13,7 +13,7 @@ dungeon:
   slug: "scholomance"
   tab: "guide"
 ---
-Deze gids volgt de dungeon zoals hij in Classic was, met de levels van de bazen uit de data van Forever. Of de dungeon verandert voor Forever, zegt Blizzard niet. De kaart van Blizzard toont de versie die later kwam, dus deze pagina heeft er geen.
+Deze gids volgt de dungeon zoals hij in Classic was, met de levels van de bazen uit de data van Forever. Of de dungeon verandert voor Forever, zegt Blizzard niet. De kaart toont de kamers zoals ze in de client van Forever zitten.
 
 ## De weg ernaartoe
 

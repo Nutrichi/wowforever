@@ -3,7 +3,7 @@ title: "City of Dalaran"
 metaTitle: "City of Dalaran guide for WoW Forever: the key, trash and bosses"
 description: "How to run the City of Dalaran in WoW Forever: the way in for both factions, the Dalaran Sewer Key, the arcane trash and the tactics for all eight bosses."
 short: "Guide"
-updated: 2026-11-20
+updated: 2026-12-26
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"

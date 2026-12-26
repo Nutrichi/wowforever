@@ -1,0 +1,47 @@
+{
+ "minimap": true,
+ "pointNames": {
+  "A": {
+   "en": "Entrance",
+   "nl": "Ingang",
+   "fr": "Entrée",
+   "es": "Entrada",
+   "it": "Ingresso",
+   "de": "Eingang"
+  }
+ },
+ "floors": [
+  {
+   "image": "excavation-site-wetlands-1.jpg",
+   "markers": [
+    {
+     "n": 1,
+     "x": 62.6,
+     "y": 37.7
+    },
+    {
+     "n": 2,
+     "x": 37.1,
+     "y": 49.8
+    },
+    {
+     "n": 3,
+     "x": 14.0,
+     "y": 34.6
+    },
+    {
+     "n": 4,
+     "x": 44.4,
+     "y": 72.7
+    }
+   ],
+   "points": [
+    {
+     "k": "A",
+     "x": 92.2,
+     "y": 21.6
+    }
+   ]
+  }
+ ]
+}

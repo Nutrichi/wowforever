@@ -3,7 +3,7 @@ title: "Excavation Site: Wetlands"
 metaTitle: "Guía de la Excavation Site para WoW Forever: ruta, trash y jefes"
 description: "Cómo hacer la Excavation Site de los Wetlands en WoW Forever: la entrada para las dos facciones, la ruta por la hierba alta, los raptores que hay que vigilar y los cuatro jefes."
 short: "Guía"
-updated: 2026-11-23
+updated: 2026-12-26
 lang: es
 manual: true
 sources:

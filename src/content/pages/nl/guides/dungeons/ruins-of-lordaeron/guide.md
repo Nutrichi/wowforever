@@ -3,7 +3,7 @@ title: "Ruins of Lordaeron"
 metaTitle: "De gids van de Ruins of Lordaeron voor WoW Forever: route, trash en bazen"
 description: "Zo speel je de Ruins of Lordaeron in WoW Forever: de weg erheen voor beide facties, de route in een U met zijn kortere wegen, de trash en alle zes de bazen."
 short: "Gids"
-updated: 2026-10-19
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:
