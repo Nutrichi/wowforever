@@ -1,0 +1,103 @@
+{
+ "minimap": true,
+ "pointNames": {
+  "A": {
+   "en": "Entrance",
+   "nl": "Ingang",
+   "fr": "Entrée",
+   "es": "Entrada",
+   "it": "Ingresso",
+   "de": "Eingang"
+  },
+  "B": {
+   "en": "Way into the Deep Archives",
+   "nl": "Weg naar de Deep Archives",
+   "fr": "Accès aux Deep Archives",
+   "es": "Acceso a los Deep Archives",
+   "it": "Accesso ai Deep Archives",
+   "de": "Weg in die Deep Archives"
+  }
+ },
+ "floors": [
+  {
+   "image": "the-drowned-city-1.jpg",
+   "label": {
+    "en": "The Drowned City"
+   },
+   "markers": [
+    {
+     "n": 1,
+     "x": 67.7,
+     "y": 49.1
+    },
+    {
+     "n": 2,
+     "x": 46.0,
+     "y": 66.0
+    },
+    {
+     "n": 4,
+     "x": 50.4,
+     "y": 29.5
+    },
+    {
+     "n": 5,
+     "x": 17.7,
+     "y": 49.5
+    },
+    {
+     "n": 6,
+     "x": 8.4,
+     "y": 50.3
+    },
+    {
+     "n": 7,
+     "x": 50.4,
+     "y": 61.1
+    },
+    {
+     "n": 9,
+     "x": 54.2,
+     "y": 26.2
+    }
+   ],
+   "points": [
+    {
+     "k": "A",
+     "x": 94.7,
+     "y": 45.2
+    },
+    {
+     "k": "B",
+     "x": 53.0,
+     "y": 78.3
+    }
+   ]
+  },
+  {
+   "image": "the-drowned-city-2.jpg",
+   "label": {
+    "en": "Deep Archives"
+   },
+   "markers": [
+    {
+     "n": 3,
+     "x": 58.1,
+     "y": 34.9
+    },
+    {
+     "n": 8,
+     "x": 44.2,
+     "y": 43.6
+    }
+   ],
+   "points": [
+    {
+     "k": "B",
+     "x": 45.6,
+     "y": 87.8
+    }
+   ]
+  }
+ ]
+}

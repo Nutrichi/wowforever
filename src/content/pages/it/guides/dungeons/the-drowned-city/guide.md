@@ -3,7 +3,7 @@ title: "The Drowned City"
 metaTitle: "Guida a The Drowned City per WoW Forever: ingresso, mappa e boss"
 description: "Come raggiungere The Drowned City sott'acqua al largo di Stranglethorn Vale in WoW Forever, i nemici da tenere d'occhio e come battere i sei boss e tre rari."
 short: "Guida"
-updated: 2026-12-13
+updated: 2026-12-26
 lang: it
 manual: true
 sources:

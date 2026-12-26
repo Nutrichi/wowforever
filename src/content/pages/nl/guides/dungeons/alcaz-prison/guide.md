@@ -3,7 +3,7 @@ title: "Alcaz Prison"
 metaTitle: "Gids voor Alcaz Prison in WoW Forever: ingang, trash, bazen"
 description: "Hoe je Alcaz Prison op Alcaz Island in WoW Forever bereikt, op welke trash je let, de vijf bazen en waarom je The Questioner laat leven voor het speeltje."
 short: "Gids"
-updated: 2026-12-16
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:

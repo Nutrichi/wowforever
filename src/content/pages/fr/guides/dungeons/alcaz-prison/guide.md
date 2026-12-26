@@ -3,7 +3,7 @@ title: "Alcaz Prison"
 metaTitle: "Guide d'Alcaz Prison pour WoW Forever : entrée, trash, boss"
 description: "Comment rejoindre Alcaz Prison sur Alcaz Island dans WoW Forever, les monstres à surveiller, ses cinq boss et pourquoi laisser The Questioner en vie pour le jouet."
 short: "Guide"
-updated: 2026-12-16
+updated: 2026-12-26
 lang: fr
 manual: true
 sources:

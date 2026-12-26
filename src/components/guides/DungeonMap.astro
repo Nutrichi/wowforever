@@ -11,7 +11,8 @@
  * nummer is de plaats van de baas in de buit (lib/dungeons.ts), dus gelijk aan de subtabs.
  * Blackmaw Hold (25 december 2026) heeft geen perkamentkaart: samengesteld uit de minimapbeelden van
  * Blizzard (tools/dungeons/blackmaw), met `minimap: true` (andere uitleg), een label per taal en
- * `points` (letters: A ingang, B ingang van de hold, C de sprong, D het gat).
+ * `points` (letters: A ingang, B ingang van de hold, C de sprong, D het gat). Alcaz Prison, The Drowned City en
+ * Shaper's Terrace (26 december 2026) op dezelfde manier, met eigen letterteksten in `pointNames`.
  * De posities komen van de kaarten van Wowhead (retail) en zijn met het oog nagekeken.
  */
 import { Image } from 'astro:assets';
@@ -20,13 +21,15 @@ import { dungeonT } from '../../i18n/dungeon';
 import type { DungeonData } from '../../lib/dungeons';
 
 type Label = string | ({ en: string } & Partial<Record<Locale, string>>);
+type PointKey = 'A' | 'B' | 'C' | 'D';
 type MapData = {
   minimap?: boolean;
+  pointNames?: Partial<Record<PointKey, Label>>;
   floors: {
     image: string;
     label?: Label;
     markers: { n: number; x: number; y: number }[];
-    points?: { k: 'A' | 'B' | 'C' | 'D'; x: number; y: number }[];
+    points?: { k: PointKey; x: number; y: number }[];
   }[];
 };
 
@@ -45,7 +48,8 @@ const image = (file: string) => images[`../../assets/dungeon-maps/${file}`]?.def
 const floors = (map?.floors ?? []).filter((f) => image(f.image));
 const several = floors.length > 1;
 const label = (l?: Label) => (typeof l === 'string' ? l : l?.[locale] ?? l?.en);
-const pointName = { A: t('mapPointA'), B: t('mapPointB'), C: t('mapPointC'), D: t('mapPointD') };
+const standard = { A: t('mapPointA'), B: t('mapPointB'), C: t('mapPointC'), D: t('mapPointD') };
+const pointName = (k: PointKey) => label(map?.pointNames?.[k]) ?? standard[k];
 const points = [...new Set(floors.flatMap((f) => (f.points ?? []).map((p) => p.k)))].sort();
 ---
 
@@ -61,7 +65,7 @@ const points = [...new Set(floors.flatMap((f) => (f.points ?? []).map((p) => p.k
               <span class="wf-dmap__pin" style={`left:${m.x}%;top:${m.y}%`} title={data.bosses[m.n - 1]?.name}>{m.n}</span>
             ))}
             {(f.points ?? []).map((p) => (
-              <span class="wf-dmap__pin is-point" style={`left:${p.x}%;top:${p.y}%`} title={pointName[p.k]}>{p.k}</span>
+              <span class="wf-dmap__pin is-point" style={`left:${p.x}%;top:${p.y}%`} title={pointName(p.k)}>{p.k}</span>
             ))}
           </div>
         </div>
@@ -69,7 +73,7 @@ const points = [...new Set(floors.flatMap((f) => (f.points ?? []).map((p) => p.k
     </div>
     <figcaption class="wf-dmap__legend">
       {data.bosses.map((b, i) => <span><i class="wf-dmap__key" aria-hidden="true">{i + 1}</i>{b.name}</span>)}
-      {points.map((k) => <span><i class="wf-dmap__key is-point" aria-hidden="true">{k}</i>{pointName[k]}</span>)}
+      {points.map((k) => <span><i class="wf-dmap__key is-point" aria-hidden="true">{k}</i>{pointName(k)}</span>)}
       <span class="wf-dmap__note">{t(map?.minimap ? 'mapMinimap' : 'mapBlizzard')}</span>
     </figcaption>
   </figure>

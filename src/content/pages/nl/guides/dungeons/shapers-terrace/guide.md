@@ -3,7 +3,7 @@ title: "Shaper's Terrace"
 metaTitle: "Gids voor Shaper's Terrace in WoW Forever: ingang, indeling, bazen"
 description: "Zo doe je Shaper's Terrace in WoW Forever: de ingang in Un'Goro Crater, de vier Archival Panels met elk 15 power crystals, de route en alle tien de bazen tot Nanaya."
 short: "Gids"
-updated: 2026-12-20
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:

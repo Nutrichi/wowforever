@@ -3,7 +3,7 @@ title: "Shaper's Terrace"
 metaTitle: "Shaper's Terrace guide for WoW Forever: entrance, layout, bosses"
 description: "How to run Shaper's Terrace in WoW Forever: the entrance in Un'Goro Crater, the four Archival Panels with 15 power crystals each, the route and all ten bosses up to Nanaya."
 short: "Guide"
-updated: 2026-12-20
+updated: 2026-12-26
 lang: en
 sources:
   - name: "Warcraft Tavern"

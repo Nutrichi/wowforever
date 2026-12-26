@@ -3,7 +3,7 @@ title: "The Drowned City"
 metaTitle: "Gids voor The Drowned City in WoW Forever: ingang, indeling, bazen"
 description: "Zo bereik je The Drowned City onder water voor Stranglethorn Vale in WoW Forever, op deze trash let je en zo versla je de zes bazen en drie rares."
 short: "Gids"
-updated: 2026-12-13
+updated: 2026-12-26
 lang: nl
 manual: true
 sources:
