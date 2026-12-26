@@ -3,7 +3,7 @@ title: "Taldramir in WoW Forever: the legendary staff step by step"
 metaTitle: "WoW Forever Taldramir: the legendary healer staff, every step"
 description: "How to get Taldramir, the Whispering Wood in WoW Forever: the Twisted Bough from Hyjal Summit, the quests in Moonglade, 25 Undying Leaves, six crafted vessels and what is still unknown."
 short: "Taldramir"
-updated: 2026-12-24
+updated: 2026-12-26
 lang: en
 faq:
   - q: "How do you start the Taldramir questline?"
@@ -21,6 +21,8 @@ sources:
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
     url: "https://www.wowhead.com/forever/guide/raids/taldramir-the-whispering-wood-legendary-walkthrough"
+  - name: "BootyBayBroker, how to get Taldramir"
+    url: "https://bootybaybroker.com/news/wow-forever-taldramir-guide"
 video: "x2FlmZqyHJM"
 videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
@@ -69,11 +71,12 @@ After the book, Zavirax and Elaren each have a new quest.
 
 * **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> from Zavirax asks for 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Every boss in Hyjal Summit has a chance to drop one, so this can take a few weeks. Hand them in to Zavirax. The leaves are Bind on Pickup, so the owner of the staff has to loot all 25.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> from Elaren gives <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, the shopping list for the six vessels. Hand it in at the supply camp of your faction: the [Azeroth Commerce Authority](/reputations/azeroth-commerce-authority/) at Three Corners in Redridge Mountains (/way 10.5 72.7), or [Durotar Supply and Logistics](/reputations/durotar-supply-and-logistics/) outside the Crossroads (/way 50.0 29.2).
-* **Letters of Recommendation.** Every crafting vendor at the camp then sells a Letter of Recommendation for its profession. The letter is Bind on Equip and goes to a crafter with 300 skill. Whether you can buy a second letter after handing one out is not known.
+* **Letters of Recommendation.** Every crafting vendor at the camp then has a Prove Your Work quest. Hand in the items from the table below and you get the Letter of Recommendation for that profession. You need these items yourself, not your crafter. The letter is Bind on Equip and goes to a level 60 crafter with 300 skill. Players also sell the letters on the auction house.
+* **Delivering the News.** Take this quest from the camp back to Elaren.
 
 ## Part 4: The six vessels
 
-Each letter starts a Prove Your Work quest for the crafter. After that the crafter learns the recipe and gets a rare reagent through a short quest line, a puzzle and a dungeon. These steps come from the game files and some materials can still change.
+Each letter starts a quest line for the crafter, with a puzzle and a dungeon, that ends with the recipe. The finished vessels can be traded, so you can also buy one on the auction house.
 
 | Profession | Prove Your Work |
 |---|---|
@@ -84,7 +87,7 @@ Each letter starts a Prove Your Work quest for the crafter. After that the craft
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
 
-This is the list of the Horde. Whether the Alliance needs exactly the same is not confirmed, so check your quest before you buy anything.
+We know of only one list, so both camps should ask for the same items. Still, check your quest before you buy anything.
 
 | Vessel | Rare reagent | Dungeon | Quest NPC |
 |---|---|---|---|
@@ -93,7 +96,7 @@ This is the list of the Horde. Whether the Alliance needs exactly the same is no
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266146"><img class="wf-wh__icon" src="/wh/inv_misc_trinket6oih_lanterna3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wisplight Lantern</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266140"><img class="wf-wh__icon" src="/wh/inv_helm_misc_candle_a_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Scholomance Ritual Candle</a> | Scholomance | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=259908">Naia Moonsong</a>, Winterspring (/way 65.4 19.4) |
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266147"><img class="wf-wh__icon" src="/wh/inv_engineering_90_scope_blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moongazer's Lens</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266141"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_70_songcrystal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Radiant Power Crystal</a> | The Shaper's Terrace | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249235">Kaylaena Springwhisper</a>, Mount Hyjal (/way 60.2 61.4) |
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266149"><img class="wf-wh__icon" src="/wh/inv_misc_drum_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Drums of Glory</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266142"><img class="wf-wh__icon" src="/wh/inv_misc_leatherfelhide.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoldering Hide of the Beast</a> | Upper Blackrock Spire | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=259909">Or'kug</a>, Burning Steppes (/way 29.8 43.4) |
-| <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266150"><img class="wf-wh__icon" src="/wh/inv_fabric_celestial_cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Stars</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266143"><img class="wf-wh__icon" src="/wh/inv_tailoring_common_cloth_violet_common-cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hexxed Cloth</a> | Sunken Temple | Any moonwell |
+| <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266150"><img class="wf-wh__icon" src="/wh/inv_fabric_celestial_cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Stars</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266143"><img class="wf-wh__icon" src="/wh/inv_tailoring_common_cloth_violet_common-cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hexxed Cloth</a> | Sunken Temple | Geenia Sunshadow, Nighthaven in Moonglade |
 
 The [Taldramir tracker](/taldramir/) shows what these materials cost on your auction house and keeps track of what you have.
 
@@ -106,7 +109,7 @@ The [Taldramir tracker](/taldramir/) shows what these materials cost on your auc
 | Drums of Glory | 1 Smoldering Hide of the Beast, 12 Cured Rugged Hide, 48 Rugged Leather |
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
-A few details of the quest lines are known. The Alchemist lights mushrooms in the right order at Jaedenar and crafts at the corrupt moonwell there. The Blacksmith needs anvil plans of 20 Dark Iron Bar, on top of the bars for the vessel; Igthar Forgefury stands inside Blackrock Mountain, near the entrance of Molten Core. The Enchanter needs 4 Illusion Dust for a lantern and crafts at a Sacred Moonstone. The Engineer solves a pylon puzzle in Un'Goro Crater and builds a bomb of 3 Fused Wiring, 1 Thorium Tube and 6 Dense Blasting Powder. The Tailor starts with Geenia Sunshadow in Nighthaven and spins a Spool of Moonthread at a moonwell, from 5 each of Linen, Woolen, Silk, Mageweave and Runecloth Moonthread.
+A few details of the quest lines are known. The Alchemist lights mushrooms in the right order at Jaedenar and crafts at the corrupt moonwell there. The Blacksmith needs anvil plans of 20 Dark Iron Bar, on top of the bars for the vessel; Igthar Forgefury stands inside Blackrock Mountain, near the entrance of Molten Core. The Enchanter needs 4 Illusion Dust for a lantern and crafts at a Sacred Moonstone. The Engineer solves a pylon puzzle in Un'Goro Crater and builds a bomb of 3 Fused Wiring, 2 Thorium Tube and 6 Dense Blasting Powder. The Tailor starts with Geenia Sunshadow in Nighthaven and spins a Spool of Moonthread at a moonwell, from 5 each of Linen, Woolen, Silk, Mageweave and Runecloth Moonthread. That thread only appears when the Tailor makes bolts of the same cloth beside the moonwell, so buy raw cloth and no finished bolts. The Leatherworker finds 5 Bundle of Steppe Lumber near the trees at the Pillar of Ash in Burning Steppes.
 
 Plan two runs of the dungeon per crafter: the first rare reagent is handed in for the recipe, the second goes into the vessel. In the pylon puzzle the blue crystal goes into the north pylon, the red one into the east and the yellow one into the west. The brazier can be made at any anvil; the lens, the drums and the shroud can be made anywhere.
 
@@ -114,7 +117,7 @@ Plan two runs of the dungeon per crafter: the first rare reagent is handed in fo
 
 The last three parts are not done in the game yet. What follows comes from the game files and is not confirmed by Blizzard.
 
-1. **The ritual.** The six vessels go to Elaren Stargrove in the Stormrage Barrow Dens. With the Bough of the World Tree you awaken the wisps, and the ritual gives <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=271789"><img class="wf-wh__icon" src="/wh/inv_collections_armor_flowerbracelet_a_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nordrassil's Hope</a>.
+1. **The ritual.** Hand in the leaves first. For Necessary Preparations, Elaren Stargrove in the Stormrage Barrow Dens asks for all six vessels. With the Bough of the World Tree you awaken the wisps, and the ritual gives <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=271789"><img class="wf-wh__icon" src="/wh/inv_collections_armor_flowerbracelet_a_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nordrassil's Hope</a>.
 2. **Archimonde's Fall.** A solo fight against Archimonde in a Battle for Mount Hyjal for one player. A wisp and a Tree of Life fight on your side. The Tree of Life starts the fight incapacitated and grows stronger the more it is healed.
 3. **The Wild King.** With Nordrassil's Hope you defeat The Wild King, the last boss of Hyjal Summit. A last quest then awakens Taldramir.
 

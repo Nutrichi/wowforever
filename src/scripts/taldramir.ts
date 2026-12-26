@@ -124,6 +124,12 @@ function start(el: HTMLElement, data: {
       one('[data-sum]', vessel).textContent = priced ? money(sum) : '...';
     }
 
+    // Het vat en de brief kant-en-klaar: alleen ter vergelijking, ze tellen niet mee in het totaal.
+    for (const cell of all('[data-price]')) {
+      const offer = house?.items[cell.dataset.price!]?.[0];
+      cell.textContent = !priced ? '...' : offer ? money(offer[0]) : tx('notListed');
+    }
+
     one('[data-left]').textContent = priced ? money(left) : '...';
     one('[data-collected]').textContent = priced ? money(total - left) : '...';
     const missingLine = one('[data-missing]');

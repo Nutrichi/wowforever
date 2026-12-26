@@ -222,7 +222,12 @@ const payload = {
                   <span class="wf-tal__cost wf-tal__cost--none">Dungeon</span>
                 </li>
               </ul>
-              {v.extra && <p class="wf-tal__extra">{t('alsoNeeded')} {v.extra}</p>}
+              <p class="wf-tal__extra wf-tal__ready">
+                <span>{t('ready')}</span>
+                <span><a class="wf-tal__q5" href={wh('item', v.id)}>{v.name}</a> <b data-price={v.id}>...</b></span>
+                <span><a class="wf-tal__q5" href={wh('item', v.letter)}>Letter of Recommendation</a> <b data-price={v.letter}>...</b></span>
+              </p>
+              {v.extra && <p class="wf-tal__extra">{t(v.extra)}</p>}
             </details>
           ))}
         </div>

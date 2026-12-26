@@ -3,7 +3,7 @@ title: "Taldramir dans WoW Forever : le bâton légendaire étape par étape"
 metaTitle: "WoW Forever Taldramir : le bâton légendaire, étape par étape"
 description: "Comment obtenir Taldramir, the Whispering Wood dans WoW Forever : la Twisted Bough de Hyjal Summit, les quêtes à Moonglade, 25 Undying Leaves, six vessels fabriqués et ce qui reste inconnu."
 short: "Taldramir"
-updated: 2026-12-24
+updated: 2026-12-26
 lang: fr
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://www.method.gg/wow-forever/how-to-get-taldramir-the-whispering-wood-legendary-healing-staff-in-wow-forever"
   - name: "Wowhead, Taldramir walkthrough"
     url: "https://www.wowhead.com/forever/guide/raids/taldramir-the-whispering-wood-legendary-walkthrough"
+  - name: "BootyBayBroker, how to get Taldramir"
+    url: "https://bootybaybroker.com/news/wow-forever-taldramir-guide"
 video: "x2FlmZqyHJM"
 videoTitle: "Hyjal Summit 8/13 as Resto Druid in WoW Forever"
 ---
@@ -70,11 +72,12 @@ Après le livre, Zavirax et Elaren ont chacun une nouvelle quête.
 
 * **Undying Leaves.** <a href="https://www.wowhead.com/forever/quest=94915">Undying Leaves</a> de Zavirax demande 25 <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266436"><img class="wf-wh__icon" src="/wh/spell_lfieblood.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Undying Leaf</a>. Chaque boss de Hyjal Summit peut en lâcher une, cela peut donc prendre quelques semaines. Rends-les à Zavirax. Les feuilles sont liées quand ramassées : le propriétaire du bâton doit donc ramasser les 25 lui-même.
 * **Make a Deal.** <a href="https://www.wowhead.com/forever/quest=95249">Make a Deal</a> d'Elaren donne <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=267309"><img class="wf-wh__icon" src="/wh/inv_misc_note_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Elaren's Ritual Notes</a>, la liste de courses des six vessels. Rends la quête au camp de ravitaillement de ta faction : l'[Azeroth Commerce Authority](/fr/reputations/azeroth-commerce-authority/) à Three Corners dans les Redridge Mountains (/way 10.5 72.7), ou [Durotar Supply and Logistics](/fr/reputations/durotar-supply-and-logistics/) juste à côté de la Crossroads (/way 50.0 29.2).
-* **Letters of Recommendation.** Chaque marchand d'artisanat du camp vend ensuite une Letter of Recommendation pour son métier. La lettre est liée quand équipée et va à un artisan avec 300 de compétence. On ne sait pas si l'on peut acheter une deuxième lettre après en avoir donné une.
+* **Letters of Recommendation.** Chaque marchand d'artisanat du camp a ensuite une quête Prove Your Work. Rends les objets du tableau ci-dessous et tu reçois la Letter of Recommendation de ce métier. C'est toi qui as besoin de ces objets, pas ton artisan. La lettre est liée quand équipée et va à un artisan de niveau 60 avec 300 de compétence. Des joueurs vendent aussi les lettres à l'hôtel des ventes.
+* **Delivering the News.** Rapporte cette quête du camp à Elaren.
 
 ## Partie 4 : Les six vessels
 
-Chaque lettre lance une quête Prove Your Work pour l'artisan. Ensuite, l'artisan apprend la recette et obtient un composant rare grâce à une courte chaîne de quêtes, une énigme et un donjon. Ces étapes viennent des fichiers du jeu et certains matériaux peuvent encore changer.
+Chaque lettre lance une chaîne de quêtes pour l'artisan, avec une énigme et un donjon, qui se termine par la recette. Les vessels terminés s'échangent, tu peux donc aussi en acheter un à l'hôtel des ventes.
 
 | Métier | Prove Your Work |
 |---|---|
@@ -85,7 +88,7 @@ Chaque lettre lance une quête Prove Your Work pour l'artisan. Ensuite, l'artisa
 | Leatherworking | 4 Rugged Armor Kit, 1 Cured Rugged Hide, 1 Nightscape Boots |
 | Tailoring | 10 Bolt of Runecloth, 1 Runecloth Belt, 1 Dreamweave Circlet |
 
-C'est la liste de la Horde. Il n'est pas confirmé que l'Alliance ait besoin d'exactement la même chose, vérifie donc ta quête avant d'acheter quoi que ce soit.
+Nous ne connaissons qu'une seule liste : les deux camps devraient donc demander les mêmes objets. Vérifie tout de même ta quête avant d'acheter quoi que ce soit.
 
 | Vessel | Composant rare | Donjon | PNJ de quête |
 |---|---|---|---|
@@ -94,7 +97,7 @@ C'est la liste de la Horde. Il n'est pas confirmé que l'Alliance ait besoin d'e
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266146"><img class="wf-wh__icon" src="/wh/inv_misc_trinket6oih_lanterna3.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wisplight Lantern</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266140"><img class="wf-wh__icon" src="/wh/inv_helm_misc_candle_a_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Scholomance Ritual Candle</a> | Scholomance | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=259908">Naia Moonsong</a>, Winterspring (/way 65.4 19.4) |
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266147"><img class="wf-wh__icon" src="/wh/inv_engineering_90_scope_blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Moongazer's Lens</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266141"><img class="wf-wh__icon" src="/wh/inv_jewelcrafting_70_songcrystal.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Radiant Power Crystal</a> | The Shaper's Terrace | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=249235">Kaylaena Springwhisper</a>, Mount Hyjal (/way 60.2 61.4) |
 | <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266149"><img class="wf-wh__icon" src="/wh/inv_misc_drum_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Drums of Glory</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266142"><img class="wf-wh__icon" src="/wh/inv_misc_leatherfelhide.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smoldering Hide of the Beast</a> | Upper Blackrock Spire | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=259909">Or'kug</a>, Burning Steppes (/way 29.8 43.4) |
-| <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266150"><img class="wf-wh__icon" src="/wh/inv_fabric_celestial_cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Stars</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266143"><img class="wf-wh__icon" src="/wh/inv_tailoring_common_cloth_violet_common-cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hexxed Cloth</a> | Sunken Temple | N'importe quel puits de lune |
+| <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=266150"><img class="wf-wh__icon" src="/wh/inv_fabric_celestial_cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shroud of Stars</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=266143"><img class="wf-wh__icon" src="/wh/inv_tailoring_common_cloth_violet_common-cloth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hexxed Cloth</a> | Sunken Temple | Geenia Sunshadow, Nighthaven à Moonglade |
 
 Le [suivi de Taldramir](/fr/taldramir/) montre le prix de ces matériaux à votre hôtel des ventes et garde le compte de ce que vous avez.
 
@@ -107,7 +110,7 @@ Le [suivi de Taldramir](/fr/taldramir/) montre le prix de ces matériaux à votr
 | Drums of Glory | 1 Smoldering Hide of the Beast, 12 Cured Rugged Hide, 48 Rugged Leather |
 | Shroud of Stars | 1 Hexxed Cloth, 12 Mooncloth, 32 Bolt of Runecloth |
 
-Quelques détails des chaînes sont connus. L'alchimiste allume des champignons dans le bon ordre à Jaedenar et fabrique au puits de lune corrompu sur place. Le forgeron a besoin de plans d'enclume de 20 Dark Iron Bar, en plus des barres pour le récipient ; Igthar Forgefury se trouve dans Blackrock Mountain, près de l'entrée de Molten Core. L'enchanteur a besoin de 4 Illusion Dust pour une lanterne et fabrique près d'une Sacred Moonstone. L'ingénieur résout une énigme de pylônes à Un'Goro Crater et construit une bombe de 3 Fused Wiring, 1 Thorium Tube et 6 Dense Blasting Powder. Le tailleur commence auprès de Geenia Sunshadow à Nighthaven et file une Spool of Moonthread à un puits de lune, avec 5 de chaque : Linen, Woolen, Silk, Mageweave et Runecloth Moonthread.
+Quelques détails des chaînes sont connus. L'alchimiste allume des champignons dans le bon ordre à Jaedenar et fabrique au puits de lune corrompu sur place. Le forgeron a besoin de plans d'enclume de 20 Dark Iron Bar, en plus des barres pour le récipient ; Igthar Forgefury se trouve dans Blackrock Mountain, près de l'entrée de Molten Core. L'enchanteur a besoin de 4 Illusion Dust pour une lanterne et fabrique près d'une Sacred Moonstone. L'ingénieur résout une énigme de pylônes à Un'Goro Crater et construit une bombe de 3 Fused Wiring, 2 Thorium Tube et 6 Dense Blasting Powder. Le tailleur commence auprès de Geenia Sunshadow à Nighthaven et file une Spool of Moonthread à un puits de lune, avec 5 de chaque : Linen, Woolen, Silk, Mageweave et Runecloth Moonthread. Ce fil n'apparaît que si le tailleur fabrique des rouleaux du même tissu à côté du puits de lune : achète donc du tissu brut, pas de rouleaux déjà faits. Le travailleur du cuir trouve 5 Bundle of Steppe Lumber près des arbres au Pillar of Ash dans les Burning Steppes.
 
 Prévois deux passages dans le donjon par artisan : le premier composant rare est rendu pour la recette, le second va dans le vessel. Pour l'énigme des pylônes, le cristal bleu va dans le pylône nord, le rouge dans celui de l'est et le jaune dans celui de l'ouest. Le brazier se fabrique à n'importe quelle enclume ; la lens, les drums et le shroud se fabriquent n'importe où.
 
@@ -115,7 +118,7 @@ Prévois deux passages dans le donjon par artisan : le premier composant rare es
 
 Les trois dernières parties ne sont pas encore faites en jeu. Ce qui suit vient des fichiers du jeu et n'est pas confirmé par Blizzard.
 
-1. **Le rituel.** Les six vessels vont à Elaren Stargrove dans les Stormrage Barrow Dens. Avec la Bough of the World Tree, tu réveilles les feux follets, et le rituel donne <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=271789"><img class="wf-wh__icon" src="/wh/inv_collections_armor_flowerbracelet_a_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nordrassil's Hope</a>.
+1. **Le rituel.** Rends d'abord les feuilles. Pour Necessary Preparations, Elaren Stargrove dans les Stormrage Barrow Dens demande les six vessels. Avec la Bough of the World Tree, tu réveilles les feux follets, et le rituel donne <a class="wf-wh wf-q5" href="https://www.wowhead.com/forever/item=271789"><img class="wf-wh__icon" src="/wh/inv_collections_armor_flowerbracelet_a_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nordrassil's Hope</a>.
 2. **Archimonde's Fall.** Un combat en solo contre Archimonde dans une Battle for Mount Hyjal pour un joueur. Un feu follet et un Tree of Life combattent à tes côtés. Le Tree of Life commence le combat neutralisé et devient plus fort à mesure qu'il est soigné.
 3. **The Wild King.** Avec Nordrassil's Hope, tu vaincs The Wild King, le dernier boss de Hyjal Summit. Une dernière quête réveille alors Taldramir.
 

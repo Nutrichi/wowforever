@@ -45,8 +45,10 @@ export interface Vessel {
   icon: string;
   reagent: { id: number; name: string; icon: string; dungeon: string };
   materials: Material[];
-  /** Nodig, maar niet op het veilinghuis te vinden. */
-  extra?: string;
+  /** De brief die de questreeks van de crafter start (Bind on Equip, ook op het veilinghuis). */
+  letter: number;
+  /** Nodig, maar niet te koop: de sleutel van de zin in i18n/taldramir.ts. */
+  extra?: 'x_lumber' | 'x_thread';
 }
 
 /** Twee per crafter: een ingeleverd voor het recept, een voor het vat. */
@@ -85,10 +87,17 @@ export const parts: Part[] = [
           horde: { npc: 'Durotar Supply and Logistics', zone: 'The Barrens', way: '50.0 29.2' },
         },
       },
+      { key: 'news', name: 'Delivering the News', quest: 100246, place: { npc: 'Elaren Stargrove', zone: 'Moonglade', way: '66.8 59.5' } },
     ],
   },
   // De zes vaten staan hier ook in de lijst; de component zet ze ertussen.
-  { key: 'vessels', steps: [{ key: 'leavesdone', name: 'Undying Leaves', quest: 94915, place: { npc: 'Zavirax', zone: 'Moonglade', way: '67.0 64.8' } }] },
+  {
+    key: 'vessels',
+    steps: [
+      { key: 'leavesdone', name: 'Undying Leaves', quest: 94915, place: { npc: 'Zavirax', zone: 'Moonglade', way: '67.0 64.8' } },
+      { key: 'prep', name: 'Necessary Preparations', quest: 95057, place: { npc: 'Elaren Stargrove', zone: 'Moonglade', way: '66.8 59.5' } },
+    ],
+  },
   {
     key: 'finale',
     steps: [
@@ -101,7 +110,7 @@ export const parts: Part[] = [
 
 export const vessels: Vessel[] = [
   {
-    key: 'v-alchemy', profession: 'Alchemy', id: 266144, name: 'Blessed Moonwell Water', icon: 'inv_potion_17',
+    key: 'v-alchemy', profession: 'Alchemy', id: 266144, letter: 268605, name: 'Blessed Moonwell Water', icon: 'inv_potion_17',
     reagent: { id: 266138, name: 'Peculiar Fungus', icon: 'spell_druid_wildmushroom_frenzy', dungeon: 'Blackmaw Hold' },
     materials: [
       { id: 13468, name: 'Black Lotus', icon: 'inv_misc_herb_blacklotus', q: 2, vessel: 12 },
@@ -112,7 +121,7 @@ export const vessels: Vessel[] = [
     ],
   },
   {
-    key: 'v-blacksmithing', profession: 'Blacksmithing', id: 266145, name: 'Dark Iron Brazier', icon: 'achievement_dungeon_blackrockcaverns',
+    key: 'v-blacksmithing', profession: 'Blacksmithing', id: 266145, letter: 268606, name: 'Dark Iron Brazier', icon: 'achievement_dungeon_blackrockcaverns',
     reagent: { id: 266139, name: "Incendius' Fury", icon: 'ability_creature_cursed_01', dungeon: 'Blackrock Depths' },
     materials: [
       { id: 12360, name: 'Arcanite Bar', icon: 'inv_misc_stonetablet_05', q: 2, vessel: 12 },
@@ -123,7 +132,7 @@ export const vessels: Vessel[] = [
     ],
   },
   {
-    key: 'v-enchanting', profession: 'Enchanting', id: 266146, name: 'Wisplight Lantern', icon: 'inv_misc_trinket6oih_lanterna3',
+    key: 'v-enchanting', profession: 'Enchanting', id: 266146, letter: 268607, name: 'Wisplight Lantern', icon: 'inv_misc_trinket6oih_lanterna3',
     reagent: { id: 266140, name: 'Scholomance Ritual Candle', icon: 'inv_helm_misc_candle_a_01', dungeon: 'Scholomance' },
     materials: [
       { id: 20725, name: 'Nexus Crystal', icon: 'inv_enchant_shardnexuslarge', q: 4, vessel: 12 },
@@ -134,11 +143,11 @@ export const vessels: Vessel[] = [
     ],
   },
   {
-    key: 'v-engineering', profession: 'Engineering', id: 266147, name: "Moongazer's Lens", icon: 'inv_engineering_90_scope_blue',
+    key: 'v-engineering', profession: 'Engineering', id: 266147, letter: 268608, name: "Moongazer's Lens", icon: 'inv_engineering_90_scope_blue',
     reagent: { id: 266141, name: 'Radiant Power Crystal', icon: 'inv_jewelcrafting_70_songcrystal', dungeon: "The Shaper's Terrace" },
     materials: [
       { id: 16006, name: 'Delicate Arcanite Converter', icon: 'inv_gizmo_07', q: 1, vessel: 12 },
-      { id: 16000, name: 'Thorium Tube', icon: 'inv_gizmo_pipe_04', q: 1, vessel: 4, prove: 3, quest: 1 },
+      { id: 16000, name: 'Thorium Tube', icon: 'inv_gizmo_pipe_04', q: 1, vessel: 4, prove: 3, quest: 2 },
       { id: 7191, name: 'Fused Wiring', icon: 'inv_misc_gear_03', q: 1, vessel: 5, quest: 3 },
       { id: 15846, name: 'Salt Shaker', icon: 'inv_egg_05', q: 1, prove: 1 },
       { id: 18641, name: 'Dense Dynamite', icon: 'inv_misc_bomb_06', q: 1, prove: 5 },
@@ -149,7 +158,7 @@ export const vessels: Vessel[] = [
     ],
   },
   {
-    key: 'v-leatherworking', profession: 'Leatherworking', id: 266149, name: 'Drums of Glory', icon: 'inv_misc_drum_01',
+    key: 'v-leatherworking', profession: 'Leatherworking', id: 266149, letter: 268609, name: 'Drums of Glory', icon: 'inv_misc_drum_01',
     reagent: { id: 266142, name: 'Smoldering Hide of the Beast', icon: 'inv_misc_leatherfelhide', dungeon: 'Upper Blackrock Spire' },
     materials: [
       { id: 15407, name: 'Cured Rugged Hide', icon: 'inv_misc_pelt_bear_03', q: 1, vessel: 12, prove: 1 },
@@ -157,10 +166,10 @@ export const vessels: Vessel[] = [
       { id: 15564, name: 'Rugged Armor Kit', icon: 'inv_misc_armorkit_09', q: 1, prove: 4 },
       { id: 8197, name: 'Nightscape Boots', icon: 'inv_boots_05', q: 2, prove: 1 },
     ],
-    extra: '5 Bundle of Steppe Lumber',
+    extra: 'x_lumber',
   },
   {
-    key: 'v-tailoring', profession: 'Tailoring', id: 266150, name: 'Shroud of Stars', icon: 'inv_fabric_celestial_cloth',
+    key: 'v-tailoring', profession: 'Tailoring', id: 266150, letter: 268610, name: 'Shroud of Stars', icon: 'inv_fabric_celestial_cloth',
     reagent: { id: 266143, name: 'Hexxed Cloth', icon: 'inv_tailoring_common_cloth_violet_common-cloth', dungeon: 'Sunken Temple' },
     materials: [
       { id: 14342, name: 'Mooncloth', icon: 'inv_fabric_moonrag_01', q: 1, vessel: 12 },
@@ -168,7 +177,7 @@ export const vessels: Vessel[] = [
       { id: 10041, name: 'Dreamweave Circlet', icon: 'inv_crown_01', q: 3, prove: 1 },
       { id: 13856, name: 'Runecloth Belt', icon: 'inv_belt_15', q: 2, prove: 1 },
     ],
-    extra: '5 Linen, Woolen, Silk, Mageweave & Runecloth Moonthread',
+    extra: 'x_thread',
   },
 ];
 
