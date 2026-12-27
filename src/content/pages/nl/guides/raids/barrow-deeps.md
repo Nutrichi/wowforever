@@ -3,7 +3,7 @@ title: "Gids voor de Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingangen, bazen, The Watchers, deur"
 description: "De raid Barrow Deeps in WoW Forever: de drie ingangen, de negen bazen, de gesloten deur en de Brooch of the Wardens, reputatie bij The Watchers en hun ringen."
 short: "Barrow Deeps"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Hoe vaak reset de Barrow Deeps?"
     a: "Eén keer per week, zoals elke raid in Forever. In Classic resetten de kleine raids om de drie dagen."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Sonya Darkhallow"
     url: "https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318"
   - name: "Blizzard, hotfixes 18 december"
@@ -198,6 +200,7 @@ De verborgen negende baas, achter Sonya Darkhallow. De nerfs van 16 december gin
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295719"><img class="wf-wh__icon" src="/wh/spell_fire_felrainoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rain of Chaos</a>** brandt 6 seconden lang een gebied. Stap er meteen uit; healers vullen de raid bij voor de volgende <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295687"><img class="wf-wh__icon" src="/wh/spell_fire_felhellfire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Infernal Slash</a>.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295984"><img class="wf-wh__icon" src="/wh/spell_warlock_demonicportal_green.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nether Tear</a>** opent op 80%, 60%, 40% en 20%. Op 80% Fel Imps: snel doden, hun <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1296425"><img class="wf-wh__icon" src="/wh/spell_fel_elementaldevastation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Phase Explosion</a> kan spelers in de buurt wipen. Op 60% een Enraged Felguard: stuns na elkaar en focus. Op 40% vier Felhunters: snel neerhalen.
 - **Op 20%** krijgt hij Might of the Legion en valt hij sneller aan, en de scheuren brengen de drie soorten adds tegelijk. Groepen die hem doden, negeren die adds en steken alles in de baas, met hun cooldowns en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> gespaard voor dit stuk.
+- **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>** roept Loren Ravenlock op in het gevecht. Hij doet ongeveer 200 schade per seconde op de baas en geeft spelers in zijn buurt ongeveer één keer per minuut 15 seconden lang 10% haste. Spelers schatten dat het zo'n 30 seconden scheelt. De trinket is de beloning voor [alle zes de Tier 1-quests](/nl/guides/raids/tier-1/).
 
 ## Reputatie bij The Watchers
 

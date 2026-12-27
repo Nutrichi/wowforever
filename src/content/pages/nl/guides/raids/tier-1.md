@@ -3,7 +3,7 @@ title: "Tier 1-tokens in WoW Forever: waar je ze krijgt en inlevert"
 metaTitle: "Tier 1-tokens in WoW Forever: inleveren, bazen en quests"
 description: "Lever Tier 1-tokens in bij Loren Ravenlock op Mount Hyjal. Elke token in WoW Forever met zijn baas, classes en quest, en de dungeonitems die je nodig hebt."
 short: "Tier 1-tokens"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -13,7 +13,11 @@ faq:
     a: "Harbinger is voor Warriors, Shamans en Warlocks, Sentinel voor Paladins, Rogues en Priests, en Warden voor Hunters, Mages en Druids."
   - q: "Kun je de Tier 1-quests alleen doen?"
     a: "Nee. Elke quest vraagt items uit een dungeon van level 60, dus je hebt een groep nodig."
+  - q: "Wat krijg je voor alle zes de Tier 1-quests?"
+    a: "Ravenlock's War Horn, een trinket die Loren Ravenlock oproept om je te helpen tegen Umbrinoth in de Barrow Deeps."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Tier 1 tokens"
     url: "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
   - name: "Wowhead, Tier 1 sets"
@@ -65,6 +69,10 @@ Elke token is van drie classes samen, dus je deelt hem maar met twee andere.
 2. **Praat met Loren Ravenlock** en neem de quest aan. De keuze tussen redemption en retribution verandert niets aan de quest of de beloning.
 3. **Haal de items** in de dungeon met een groep.
 4. **Ga terug naar Loren** en kies het stuk voor je spec.
+
+## Na alle zes de quests: Ravenlock's War Horn
+
+Heb je alle zes de quests van je class voltooid, dan geeft Loren je <a href="https://www.wowhead.com/forever/quest=92545">Ravenlock's Quest</a>. Blijf bij hem aan het vuur en je krijgt <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>, een trinket die hem oproept in het gevecht tegen [Umbrinoth](/nl/guides/raids/barrow-deeps/) in de Barrow Deeps. Tier-stukken uit de gemaakte Artisan-sets tellen niet mee.
 
 ## Plan je dungeonruns
 

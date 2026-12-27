@@ -3,7 +3,7 @@ title: "Tier 1 tokens in WoW Forever: where to get them and turn them in"
 metaTitle: "WoW Forever Tier 1 tokens: turn-in, bosses and quests"
 description: "Turn in Tier 1 tokens at Loren Ravenlock on Mount Hyjal. Every token in WoW Forever with its boss, classes and quest, plus the dungeon items you need."
 short: "Tier 1 tokens"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: en
 faq:
   - q: "Where do you turn in Tier 1 tokens in WoW Forever?"
@@ -12,7 +12,11 @@ faq:
     a: "Harbinger is for Warriors, Shamans and Warlocks, Sentinel for Paladins, Rogues and Priests, and Warden for Hunters, Mages and Druids."
   - q: "Can you do the Tier 1 quests alone?"
     a: "No. Every quest asks for items from a level 60 dungeon, so you need a group."
+  - q: "What do you get for finishing all six Tier 1 quests?"
+    a: "Ravenlock's War Horn, a trinket that calls Loren Ravenlock to help you against Umbrinoth in the Barrow Deeps."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Tier 1 tokens"
     url: "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
   - name: "Wowhead, Tier 1 sets"
@@ -64,6 +68,10 @@ Every token is shared by three classes, so you only compete with two others.
 2. **Talk to Loren Ravenlock** and take the quest. The choice between redemption and retribution changes neither the quest nor the reward.
 3. **Get the items** in the dungeon with a group.
 4. **Go back to Loren** and choose the piece for your spec.
+
+## After all six quests: Ravenlock's War Horn
+
+Once you have finished all six quests of your class, Loren gives you <a href="https://www.wowhead.com/forever/quest=92545">Ravenlock's Quest</a>. Stay with him at the fire and you get <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>, a trinket that calls him to the fight against [Umbrinoth](/guides/raids/barrow-deeps/) in the Barrow Deeps. Tier pieces from the crafted Artisan sets do not count.
 
 ## Plan your dungeon runs
 

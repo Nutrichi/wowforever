@@ -3,7 +3,7 @@ title: "Token Tier 1 in WoW Forever: dove trovarli e consegnarli"
 metaTitle: "Token Tier 1 di WoW Forever: consegna, boss e missioni"
 description: "I token Tier 1 si consegnano a Loren Ravenlock su Mount Hyjal. Ogni token di WoW Forever con il suo boss, le classi, la missione e gli oggetti dei dungeon."
 short: "Token Tier 1"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: it
 manual: true
 faq:
@@ -13,7 +13,11 @@ faq:
     a: "Harbinger è per Warriors, Shamans e Warlocks, Sentinel per Paladins, Rogues e Priests, e Warden per Hunters, Mages e Druids."
   - q: "Si possono fare le missioni Tier 1 da soli?"
     a: "No. Ogni missione chiede oggetti da un dungeon di livello 60, quindi serve un gruppo."
+  - q: "Cosa ottieni per tutte e sei le missioni del Tier 1?"
+    a: "Ravenlock's War Horn, un monile che chiama Loren Ravenlock ad aiutarti contro Umbrinoth nelle Barrow Deeps."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Tier 1 tokens"
     url: "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
   - name: "Wowhead, Tier 1 sets"
@@ -65,6 +69,10 @@ Ogni token è condiviso da tre classi, quindi lo contendi solo ad altre due.
 2. **Parla con Loren Ravenlock** e accetta la missione. La scelta tra redemption e retribution non cambia né la missione né la ricompensa.
 3. **Recupera gli oggetti** nel dungeon con un gruppo.
 4. **Torna da Loren** e scegli il pezzo per la tua specializzazione.
+
+## Dopo tutte e sei le missioni: Ravenlock's War Horn
+
+Quando hai completato tutte e sei le missioni della tua classe, Loren ti dà <a href="https://www.wowhead.com/forever/quest=92545">Ravenlock's Quest</a>. Resta con lui vicino al fuoco e ottieni <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>, un monile che lo chiama nello scontro contro [Umbrinoth](/it/guides/raids/barrow-deeps/) nelle Barrow Deeps. I pezzi di Tier dei set Artisan creati non contano.
 
 ## Pianifica i dungeon
 

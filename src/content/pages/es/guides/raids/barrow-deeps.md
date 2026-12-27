@@ -3,7 +3,7 @@ title: "Guía de las Barrow Deeps en WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: entradas, jefes, The Watchers, puerta"
 description: "La banda Barrow Deeps en WoW Forever: las tres entradas, los nueve jefes, la puerta cerrada y el Brooch of the Wardens, la reputación con The Watchers y sus anillos."
 short: "Barrow Deeps"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: es
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "¿Cada cuánto se reinician las Barrow Deeps?"
     a: "Una vez por semana, como todas las bandas de Forever. En Classic las bandas pequeñas se reiniciaban cada tres días."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Sonya Darkhallow"
     url: "https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318"
   - name: "Blizzard, correcciones del 18 de diciembre"
@@ -198,6 +200,7 @@ El noveno jefe oculto, detrás de Sonya Darkhallow. Los nerfs del 16 de diciembr
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295719"><img class="wf-wh__icon" src="/wh/spell_fire_felrainoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rain of Chaos</a>** quema una zona durante 6 segundos. Sal enseguida; los sanadores suben a la banda antes del siguiente <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295687"><img class="wf-wh__icon" src="/wh/spell_fire_felhellfire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Infernal Slash</a>.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295984"><img class="wf-wh__icon" src="/wh/spell_warlock_demonicportal_green.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nether Tear</a>** se abre al 80%, 60%, 40% y 20%. Al 80% Fel Imps: mátalos rápido, su <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1296425"><img class="wf-wh__icon" src="/wh/spell_fel_elementaldevastation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Phase Explosion</a> puede matar a los jugadores cercanos. Al 60% un Enraged Felguard: aturdimientos en cadena y foco. Al 40% cuatro Felhunters: derríbalos rápido.
 - **Al 20%** gana Might of the Legion y ataca más rápido, y las grietas traen los tres tipos de adds a la vez. Los grupos que lo matan ignoran esos adds y ponen todo en el jefe, con sus cooldowns y <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> guardados para este tramo.
+- **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>** llama a Loren Ravenlock al combate. Hace unos 200 de daño por segundo al jefe y da un 10% de Haste durante 15 segundos a los jugadores cercanos, más o menos una vez por minuto. Los jugadores calculan que ahorra unos 30 segundos. El abalorio es la recompensa por [las seis misiones de Tier 1](/es/guides/raids/tier-1/).
 
 ## Reputación con The Watchers
 

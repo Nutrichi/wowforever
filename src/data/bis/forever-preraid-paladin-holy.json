@@ -5,7 +5,7 @@
  "spec": "holy",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-08",
+ "updated": "2026-12-27",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,12 +13,12 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Living Crown",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Soulforge Crown",
      "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Living Crown",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Bad Hat",
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Theramore Mantle",
+     "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
+    },
+    {
      "name": "Premier Luminous Shoulders",
      "source": "PvP"
     },
     {
      "name": "Soulforge Epaulets",
      "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Theramore Mantle",
-     "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
     }
    ]
   },
@@ -81,16 +81,16 @@
    "slot": "Chest",
    "items": [
     {
-     "name": "Breastplate of Salvation",
-     "source": "Crafted with Blacksmithing"
-    },
-    {
      "name": "Crownroar Chestplate",
      "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
     },
     {
-     "name": "Robes of the Exalted",
-     "source": "Baron Rivendare (Stratholme)"
+     "name": "Breastplate of Salvation",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Soulforge Embrace",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -102,12 +102,12 @@
      "source": "Kirtonos the Herald (Scholomance)"
     },
     {
-     "name": "Soulforge Bindings",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Bracers of Prosperity",
      "source": "King Gordok (Dire Maul)"
+    },
+    {
+     "name": "Soulforge Bindings",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -119,12 +119,12 @@
      "source": "PvP"
     },
     {
-     "name": "Harmonious Gauntlets",
-     "source": "King Gordok (Dire Maul)"
+     "name": "Premier Champion's Lamellar Gloves",
+     "source": "PvP"
     },
     {
-     "name": "Soulforge Fists",
-     "source": "Tier 0.5 quest chain"
+     "name": "Harmonious Gauntlets",
+     "source": "King Gordok (Dire Maul)"
     }
    ]
   },
@@ -136,12 +136,12 @@
      "source": "World drop"
     },
     {
-     "name": "Soulforge Cord",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Redeemer's Waistcord",
      "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
+     "name": "Soulforge Cord",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -153,12 +153,12 @@
      "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Padre's Trousers",
-     "source": "Illyanna Ravenoak (Dire Maul)"
+     "name": "Tanglemoss Leggings",
+     "source": "Tendris Warpwood (Dire Maul)"
     },
     {
-     "name": "Ghoul Skin Leggings",
-     "source": "Scholomance"
+     "name": "Padre's Trousers",
+     "source": "Illyanna Ravenoak (Dire Maul)"
     }
    ]
   },
@@ -217,16 +217,16 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Serenity Field",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
     },
     {
      "name": "Second Wind",
      "source": "Golem Lord Argelmach (Blackrock Depths)"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     }
    ]
   },
@@ -242,8 +242,8 @@
      "source": "Golem Lord Argelmach (Blackrock Depths)"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     }
    ]
   },
@@ -260,16 +260,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
      "name": "Lei of the Lifegiver",
      "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
     },
     {
      "name": "Penelope's Rose",
      "source": "Reward from the quest Kirtonos the Herald"
-    },
-    {
-     "name": "Thaurissan's Royal Scepter",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
     }
    ]
   },
@@ -294,12 +294,12 @@
      "source": "Reals vendor in Booty Bay (50 Reals)"
     },
     {
-     "name": "Libram of Holy Alacrity",
+     "name": "Libram of Infusion",
      "source": "Crafted with Enchanting"
     },
     {
-     "name": "Libram of Divinity",
-     "source": "Scholomance"
+     "name": "Libram of Holy Alacrity",
+     "source": "Crafted with Enchanting"
     }
    ]
   }
@@ -309,12 +309,12 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Living Crown",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Soulforge Crown",
      "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Living Crown",
+     "source": "Crafted with Leatherworking"
     },
     {
      "name": "Bad Hat",
@@ -343,16 +343,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Darkspear Mantle",
+     "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
+    },
+    {
      "name": "Premier Luminous Shoulders",
      "source": "PvP"
     },
     {
      "name": "Soulforge Epaulets",
      "source": "Tier 0.5 quest chain"
-    },
-    {
-     "name": "Darkspear Mantle",
-     "source": "Darkspear Raiders/Theramore Expeditionary Force (Exalted)"
     }
    ]
   },
@@ -377,16 +377,16 @@
    "slot": "Chest",
    "items": [
     {
-     "name": "Breastplate of Salvation",
-     "source": "Crafted with Blacksmithing"
-    },
-    {
      "name": "Crownroar Chestplate",
      "source": "King Op or Snowtalon, Vitrix (The Shaper's Terrace)"
     },
     {
-     "name": "Robes of the Exalted",
-     "source": "Baron Rivendare (Stratholme)"
+     "name": "Breastplate of Salvation",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
+     "name": "Soulforge Embrace",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -398,12 +398,12 @@
      "source": "Kirtonos the Herald (Scholomance)"
     },
     {
-     "name": "Soulforge Bindings",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Bracers of Prosperity",
      "source": "King Gordok (Dire Maul)"
+    },
+    {
+     "name": "Soulforge Bindings",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -415,12 +415,12 @@
      "source": "PvP"
     },
     {
-     "name": "Harmonious Gauntlets",
-     "source": "King Gordok (Dire Maul)"
+     "name": "Premier Champion's Lamellar Gloves",
+     "source": "PvP"
     },
     {
-     "name": "Soulforge Fists",
-     "source": "Tier 0.5 quest chain"
+     "name": "Harmonious Gauntlets",
+     "source": "King Gordok (Dire Maul)"
     }
    ]
   },
@@ -432,12 +432,12 @@
      "source": "World drop"
     },
     {
-     "name": "Soulforge Cord",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Redeemer's Waistcord",
      "source": "Reals vendor in Booty Bay (100 Reals)"
+    },
+    {
+     "name": "Soulforge Cord",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -449,12 +449,12 @@
      "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Padre's Trousers",
-     "source": "Illyanna Ravenoak (Dire Maul)"
+     "name": "Tanglemoss Leggings",
+     "source": "Tendris Warpwood (Dire Maul)"
     },
     {
-     "name": "Ghoul Skin Leggings",
-     "source": "Scholomance"
+     "name": "Padre's Trousers",
+     "source": "Illyanna Ravenoak (Dire Maul)"
     }
    ]
   },
@@ -513,16 +513,16 @@
    "slot": "Trinket 1",
    "items": [
     {
-     "name": "Serenity Field",
-     "source": "Reals vendor in Booty Bay (125 Reals)"
+     "name": "Burst of Knowledge",
+     "source": "Ambassador Flamelash (Blackrock Depths)"
     },
     {
      "name": "Second Wind",
      "source": "Golem Lord Argelmach (Blackrock Depths)"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     }
    ]
   },
@@ -538,8 +538,8 @@
      "source": "Golem Lord Argelmach (Blackrock Depths)"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Serenity Field",
+     "source": "Reals vendor in Booty Bay (125 Reals)"
     }
    ]
   },
@@ -556,16 +556,16 @@
    "slot": "Off-Hand",
    "items": [
     {
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
+    },
+    {
      "name": "Lei of the Lifegiver",
      "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
     },
     {
      "name": "Penelope's Rose",
      "source": "Reward from the quest Kirtonos the Herald"
-    },
-    {
-     "name": "Thaurissan's Royal Scepter",
-     "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
     }
    ]
   },
@@ -590,12 +590,12 @@
      "source": "Reals vendor in Booty Bay (50 Reals)"
     },
     {
-     "name": "Libram of Holy Alacrity",
+     "name": "Libram of Infusion",
      "source": "Crafted with Enchanting"
     },
     {
-     "name": "Libram of Divinity",
-     "source": "Scholomance"
+     "name": "Libram of Holy Alacrity",
+     "source": "Crafted with Enchanting"
     }
    ]
   }

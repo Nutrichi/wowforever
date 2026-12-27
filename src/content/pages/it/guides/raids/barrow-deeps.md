@@ -3,7 +3,7 @@ title: "Guida alle Barrow Deeps in WoW Forever"
 metaTitle: "WoW Forever Barrow Deeps: ingressi, boss, The Watchers, porta"
 description: "L’incursione Barrow Deeps in WoW Forever: i tre ingressi, i nove boss, la porta chiusa e la Brooch of the Wardens, la reputazione con The Watchers e i loro anelli."
 short: "Barrow Deeps"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: it
 manual: true
 faq:
@@ -16,6 +16,8 @@ faq:
   - q: "Ogni quanto si azzerano le Barrow Deeps?"
     a: "Una volta a settimana, come ogni incursione di Forever. In Classic le incursioni piccole si azzeravano ogni tre giorni."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Sonya Darkhallow"
     url: "https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318"
   - name: "Blizzard, correzioni del 18 dicembre"
@@ -198,6 +200,7 @@ Il nono boss nascosto, dietro Sonya Darkhallow. I nerf del 16 dicembre non lo ha
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295719"><img class="wf-wh__icon" src="/wh/spell_fire_felrainoffire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rain of Chaos</a>** brucia un'area per 6 secondi. Esci subito; i guaritori rialzano l'incursione prima del prossimo <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295687"><img class="wf-wh__icon" src="/wh/spell_fire_felhellfire.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Infernal Slash</a>.
 - **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1295984"><img class="wf-wh__icon" src="/wh/spell_warlock_demonicportal_green.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Nether Tear</a>** si apre all'80%, 60%, 40% e 20%. All'80% Fel Imps: uccidili in fretta, il loro <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=1296425"><img class="wf-wh__icon" src="/wh/spell_fel_elementaldevastation.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Phase Explosion</a> può uccidere i giocatori vicini. Al 60% un Enraged Felguard: stordimenti a catena e focus. Al 40% quattro Felhunters: abbattili in fretta.
 - **Al 20%** ottiene Might of the Legion e attacca più veloce, e gli squarci portano i tre tipi di add insieme. I gruppi che lo uccidono ignorano questi add e mettono tutto sul boss, con i loro cooldown e <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=10646"><img class="wf-wh__icon" src="/wh/spell_fire_selfdestruct.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Goblin Sapper Charge</a> tenuti per questo tratto.
+- **<a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>** chiama Loren Ravenlock nello scontro. Infligge circa 200 danni al secondo al boss e dà il 10% di Haste per 15 secondi ai giocatori vicini, circa una volta al minuto. I giocatori stimano che faccia risparmiare circa 30 secondi. Il monile è la ricompensa per [tutte e sei le missioni del Tier 1](/it/guides/raids/tier-1/).
 
 ## Reputazione con The Watchers
 

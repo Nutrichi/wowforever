@@ -3,7 +3,7 @@ title: "Tier-1-Token in WoW Forever: woher sie kommen und wo du sie abgibst"
 metaTitle: "Tier-1-Token in WoW Forever: Abgabe, Bosse und Quests"
 description: "Gib Tier-1-Token bei Loren Ravenlock auf Mount Hyjal ab. Jeder Token in WoW Forever mit Boss, Klassen und Quest, dazu die nötigen Gegenstände aus den Dungeons."
 short: "Tier-1-Token"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: de
 manual: true
 faq:
@@ -13,7 +13,11 @@ faq:
     a: "Harbinger ist für Warriors, Shamans und Warlocks, Sentinel für Paladins, Rogues und Priests und Warden für Hunters, Mages und Druids."
   - q: "Kann man die Tier-1-Quests allein machen?"
     a: "Nein. Jede Quest verlangt Gegenstände aus einem Dungeon der Stufe 60, du brauchst also eine Gruppe."
+  - q: "Was bekommst du für alle sechs Tier-1-Quests?"
+    a: "Ravenlock's War Horn, ein Schmuckstück, das Loren Ravenlock gegen Umbrinoth in den Barrow Deeps zu Hilfe ruft."
 sources:
+  - name: "Icy Veins, Ravenlock's War Horn"
+    url: "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/"
   - name: "Wowhead, Tier 1 tokens"
     url: "https://www.wowhead.com/forever/news/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons-384297"
   - name: "Wowhead, Tier 1 sets"
@@ -65,6 +69,10 @@ Jeder Token gehört drei Klassen, du teilst ihn also nur mit zwei anderen.
 2. **Sprich mit Loren Ravenlock** und nimm die Quest an. Die Wahl zwischen redemption und retribution ändert weder die Quest noch die Belohnung.
 3. **Besorge die Gegenstände** im Dungeon mit einer Gruppe.
 4. **Geh zurück zu Loren** und wähle das Teil für deine Spezialisierung.
+
+## Nach allen sechs Quests: Ravenlock's War Horn
+
+Wenn du alle sechs Quests deiner Klasse abgeschlossen hast, gibt dir Loren <a href="https://www.wowhead.com/forever/quest=92545">Ravenlock's Quest</a>. Bleib bei ihm am Feuer und du bekommst <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=286014"><img class="wf-wh__icon" src="/wh/inv_misc_horn_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ravenlock's War Horn</a>, ein Schmuckstück, das ihn in den Kampf gegen [Umbrinoth](/de/guides/raids/barrow-deeps/) in den Barrow Deeps ruft. Tier-Teile aus den hergestellten Artisan-Sets zählen nicht.
 
 ## Plane deine Dungeonläufe
 
