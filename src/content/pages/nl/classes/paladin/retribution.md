@@ -3,7 +3,7 @@ title: "Retribution Paladin in WoW Forever: de gids"
 metaTitle: "WoW Forever Retribution Paladin: build, rotatie en seals"
 description: "De Retribution Paladin in WoW Forever: de build voor level 60, de rotatie met Seal of Command, Judgements, blessings, stats en races."
 short: "Retribution Paladin"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -61,7 +61,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Holy Conduit** | 2/2 |
 | **Divine Intellect** | 5/5 |
 | **Precision** | 3/3 |
-| **Benediction** | 5/5 |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a>** | 5/5 |
 | **Improved Judgement** | 2/2 |
 | **Conviction** | 3/3 |
 | **Sanctified Judgement** | 3/3 |
@@ -69,7 +69,7 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Seal of Command** | 1/1 |
 | **Pursuit of Justice** | 2/2 |
 | **Sacred Arbiter** | 1/1 |
-| **Two-Handed Weapon Specialization** | 3/3 |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a>** | 3/3 |
 | **Repentance** | 1/1 |
 | **Vengeance** | 3/3 |
 | **Champion of the Light** | 5/5 |
@@ -97,8 +97,8 @@ De Shockadin-build voor PvP, 21/0/30, houdt Holy Shock en Divine Favor en neemt 
 | **Seal of Command** | Kans om 70% van je wapenschade nog eens als Holy-schade te doen, dus een traag wapen wint het meest |
 | **Pursuit of Justice** | 15% snelheid, ook op je mount |
 | **Sacred Arbiter** | Holy Strike doet 20% meer schade en ververst elke Judgement op het doelwit, ook die van andere Paladins |
-| **Two-Handed Weapon Specialization** | 6% meer schade met tweehandige wapens, sinds 19 november ook op alle Holy-schade |
-| **Vengeance** | 3% meer Physical- en Holy-schade gedurende 30 seconden na een critical strike, tot 3 keer stapelbaar |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a>** | 6% meer schade met tweehandige wapens, sinds 19 november ook op alle Holy-schade |
+| **Vengeance** | 3% meer Physical- en Holy-schade gedurende 30 seconden na een critical strike, tot 5 keer stapelbaar |
 | **Champion of the Light** | Spell damage gelijk aan tot 30% van je Intellect |
 | **Unsealed Wrath** | Meleeaanvallen slaan je Seal op, tot 3 keer. Een slag met een andere Seal gebruikt de stacks voor extra kansen |
 

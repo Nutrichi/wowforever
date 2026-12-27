@@ -3,7 +3,7 @@ title: "Subir un Paladin en WoW Forever: la guía"
 metaTitle: "Guía de subida del Paladin en WoW Forever: builds hasta el 60"
 description: "Cómo subir un Paladin en WoW Forever: el primer build, builds de nivel 60 para Retribution, Protection y Shockadin, la rotación, los niveles clave, las misiones de clase y sus armas, seals, auras y blessings."
 short: "Subida del Paladin"
-updated: 2026-11-12
+updated: 2026-12-27
 lang: es
 manual: true
 faq:
@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
+  - name: "Mobalytics, Shockadin leveling guide"
+    url: "https://mobalytics.gg/wow-forever/classes/shockadin-paladin-leveling-guide-level-1-60-hybrid-whiter"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---
@@ -36,7 +38,7 @@ El Paladin sube despacio pero seguro. Te curas tú mismo, tienes una protección
 | Puntos fuertes | Difícil de matar, se cura solo, un seal para cada situación |
 | Puntos débiles | Mata un monstruo a la vez, maná entre combates, poco para escapar |
 | Talento por nivel | [Build de subida del Paladin](/es/leveling/paladin/) |
-| Guías por spec | [Retribution Paladin](/es/classes/paladin/retribution/), [Holy Paladin](/es/classes/paladin/holy/) |
+| Guías por spec | [Retribution Paladin](/es/classes/paladin/retribution/), [Protection Paladin](/es/classes/paladin/protection/), [Holy Paladin](/es/classes/paladin/holy/) |
 | Builds hasta el nivel 60 | Sí, la [build de subida](/es/leveling/paladin/) llega al 60 |
 
 ## Con qué spec subir
@@ -64,7 +66,43 @@ Estadísticas en estos niveles: primero Fuerza y poder de ataque, luego Aguante,
 
 La [build de nivel del Paladin](/es/leveling/paladin/) da el talento de cada nivel del 10 al 60. [Abre el resultado final en la calculadora de talentos](/es/talents/paladin/?t=-55300102113001531-05233301201).
 
-Para el nivel 60, cada guía de especialización tiene sus propias builds para bandas, subir de nivel y PvP: [Holy](/es/classes/paladin/holy/) y [Retribution](/es/classes/paladin/retribution/).
+Para el nivel 60, cada guía de especialización tiene sus propias builds para bandas, subir de nivel y PvP: [Holy](/es/classes/paladin/holy/), [Protection](/es/classes/paladin/protection/) y [Retribution](/es/classes/paladin/retribution/).
+
+### Shockadin: misiones en solitario y curar mazmorras
+
+El Shockadin híbrido, 31/0/20, hace misiones en solitario y cura mazmorras con los mismos talentos, así que no tienes que cambiarlos. [Abre la build en la calculadora de talentos](/es/talents/paladin/?t=05023015210121251--052330012013).
+
+| Nivel | Talento |
+|---|---|
+| 10-14 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a> 5/5 |
+| 15-17 | Sanctified Judgement 3/3 |
+| 18-19 | Improved Judgement 2/2 |
+| 20-21 | Pursuit of Justice 2/2 |
+| 22 | Seal of Command |
+| 23-27 | Divine Strength 5/5 |
+| 28-29 | Reverence 2/2 |
+| 30-32 | Improved Seals 3/5 |
+| 33-37 | Illumination 5/5 |
+| 38-39 | Holy Conduit 2/2 |
+| 40 | Oath of Light |
+| 41 | Divine Favor |
+| 42-44 | Conviction 3/3 |
+| 45 | Sacred Arbiter |
+| 46 | Divine Precision 1/2 |
+| 47 | Holy Shock |
+| 48-49 | Consecrated Ground 2/2 |
+| 50-51 | Boundless Light 2/2 |
+| 52-56 | Holy Power 5/5 |
+| 57 | Light's Vigil |
+| 58-60 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a> 3/3 |
+
+Retribution va primero, porque con ella matas más rápido. ¿Haces sobre todo mazmorras? Entonces toma Divine Precision y Holy Shock justo después de Divine Favor: tendrás Holy Shock en el nivel 43 en vez del 47.
+
+- **En solitario:** Seal of Command con un arma lenta de dos manos, Judgement y Holy Strike cada vez que estén listos, Consecration con dos monstruos o más.
+- **En mazmorra:** Holy Light al tanque y Flash of Light para curas rápidas. Desde el nivel 40 pon Oath of Light en el tanque; desde el 47 usa Holy Shock en los demás.
+- **Equipo:** Intelecto y poder con hechizos, que ayudan a tus curas y a tu daño Sagrado, y luego probabilidad de crítico.
+
+Es una build para subir de nivel. En el nivel 60, cambia a una build de [Holy](/es/classes/paladin/holy/) o [Retribution](/es/classes/paladin/retribution/).
 
 ### Niveles clave
 

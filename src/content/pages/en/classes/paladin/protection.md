@@ -3,7 +3,7 @@ title: "Protection Paladin guide for WoW Forever"
 metaTitle: "WoW Forever Protection Paladin: builds, rotation and stats"
 description: "The Protection Paladin in WoW Forever: the new Seal of Fury and Templar's Bulwark, six builds for level 60, the rotation, cooldowns, seals, stats and races."
 short: "Protection Paladin"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: en
 faq:
   - q: "Is Protection Paladin good in WoW Forever?"
@@ -21,6 +21,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/overview-pve-tank"
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
+  - name: "Mobalytics, Protection Paladin guide"
+    url: "https://mobalytics.gg/wow-forever/classes/protection-paladin-guide-progress"
 ---
 The Protection Paladin in WoW Forever is the tank with a shield, a mana bar and Holy damage. For years the spec missed one thing to be welcome in raids: a taunt. Forever fixes that with <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, and the talent trees add damage reduction and help with mana. This guide covers the changes, six builds for level 60, the rotation, cooldowns, seals, stats and races.
 
@@ -62,6 +64,8 @@ Your default build for raids. It takes every strong defensive talent in Protecti
 
 It skips two points of <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20143"><img class="wf-wh__icon" src="/wh/spell_holy_devotion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Toughness</a>: before the Defense cap, Toughness and Anticipation lower damage by about the same amount, and Anticipation makes it smoother. Sacred Arbiter keeps your Judgement debuffs up; you only need it when your raid has a Holy Paladin and no Retribution Paladin.
 
+**Without Anticipation.** The current raid bosses do not hit hard enough to make 440 Defense a must. With enough Stamina you can move the 5 points of Anticipation: 3 to Divine Intellect and 2 to Toughness, still 0/35/16. If your gear is weak, keep Anticipation. [Open the build without Anticipation](/talents/paladin/?t=-35302102513001531-50233000201).
+
 ### Dungeon build, 0/32/19
 
 Almost the same, but without Anticipation: Defense matters less against dungeon monsters. The points go to <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20174"><img class="wf-wh__icon" src="/wh/spell_holy_sealofprotection.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Guardian's Favor</a> and <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9452"><img class="wf-wh__icon" src="/wh/spell_holy_vindication.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vindication</a>. The gain over the standard build is small, so do not pay for a respec if you already have it. [Open the dungeon build](/talents/paladin/?t=-05322102313001531-50233300201).
@@ -98,6 +102,8 @@ Protection is a slow, steady tank. About 30% of your damage on one target comes 
 
 **Several targets.** The same, but on Undead or Demons <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10318"><img class="wf-wh__icon" src="/wh/spell_holy_excorcism.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holy Wrath</a> comes right after Consecration, and Holy Shield goes before Holy Shock.
 
+**Pulling a group.** Have Seal of Fury and Holy Shield up before you run in, and drop Consecration where the monsters will end up. Then spread your threat: Holy Strike on one monster, Judgement on another and your auto attacks on a third. Keep Templar's Bulwark for a pull that gets dangerous.
+
 **Opener.** Assigned seal and Holy Shield before the pull, Judgement, Seal of Fury, Judgement plus Swift Judgement, Holy Strike, Exorcism on Undead or Demons, then Consecration. With the Shockprot build, add Divine Favor before the pull and Consecration plus Holy Shock before Holy Strike.
 
 ## Seals and Judgements
@@ -129,7 +135,7 @@ Threat and survival are a scale, so start balanced. The balanced priority:
 1. Stamina
 2. Spell power, your main threat stat: Righteous Fury only boosts Holy damage
 3. Melee hit up to 8%
-4. Defense up to 440, the point where a boss can no longer crit you
+4. Defense up to 440, the point where a boss can no longer crit you; useful, but not a must for the current raids
 5. Armor
 6. Expertise up to 6.5%, the soft cap
 7. Agility and block chance

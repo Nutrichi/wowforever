@@ -3,7 +3,7 @@ title: "Paladin leveling guide for WoW Forever"
 metaTitle: "WoW Forever Paladin leveling guide: builds and route to 60"
 description: "How to level a Paladin in WoW Forever: the early build, level 60 builds for Retribution, Protection and Shockadin, the rotation, key levels, the class quests and their weapons, seals, auras and blessings."
 short: "Paladin leveling"
-updated: 2026-11-12
+updated: 2026-12-27
 lang: en
 faq:
   - q: "What is the best spec to level a Paladin in WoW Forever?"
@@ -23,6 +23,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
+  - name: "Mobalytics, Shockadin leveling guide"
+    url: "https://mobalytics.gg/wow-forever/classes/shockadin-paladin-leveling-guide-level-1-60-hybrid-whiter"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---
@@ -35,7 +37,7 @@ The Paladin levels slowly but safely. You heal yourself, you have a shield again
 | Strength | Hard to kill, heals itself, a seal for every situation |
 | Weakness | Kills one monster at a time, mana between pulls, little to escape with |
 | Talent order per level | [Paladin level build](/leveling/paladin/) |
-| Spec guides | [Retribution Paladin](/classes/paladin/retribution/), [Holy Paladin](/classes/paladin/holy/) |
+| Spec guides | [Retribution Paladin](/classes/paladin/retribution/), [Protection Paladin](/classes/paladin/protection/), [Holy Paladin](/classes/paladin/holy/) |
 | Builds to level 60 | Yes, the [level build](/leveling/paladin/) goes to 60 |
 
 ## Which spec to level with
@@ -63,7 +65,43 @@ Stats at these levels: Strength and attack power first, then Stamina, then spell
 
 The [Paladin level build](/leveling/paladin/) gives the talent for every level from 10 to 60. [Open the end result in the talent calculator](/talents/paladin/?t=-55300102113001531-05233301201).
 
-For level 60, every spec guide has its own builds for raids, leveling and PvP: [Holy](/classes/paladin/holy/) and [Retribution](/classes/paladin/retribution/).
+For level 60, every spec guide has its own builds for raids, leveling and PvP: [Holy](/classes/paladin/holy/), [Protection](/classes/paladin/protection/) and [Retribution](/classes/paladin/retribution/).
+
+### Shockadin: quest alone and heal dungeons
+
+The hybrid Shockadin, 31/0/20, quests alone and heals dungeons with the same talents, so you do not have to respec. [Open the build in the talent calculator](/talents/paladin/?t=05023015210121251--052330012013).
+
+| Level | Talent |
+|---|---|
+| 10-14 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a> 5/5 |
+| 15-17 | Sanctified Judgement 3/3 |
+| 18-19 | Improved Judgement 2/2 |
+| 20-21 | Pursuit of Justice 2/2 |
+| 22 | Seal of Command |
+| 23-27 | Divine Strength 5/5 |
+| 28-29 | Reverence 2/2 |
+| 30-32 | Improved Seals 3/5 |
+| 33-37 | Illumination 5/5 |
+| 38-39 | Holy Conduit 2/2 |
+| 40 | Oath of Light |
+| 41 | Divine Favor |
+| 42-44 | Conviction 3/3 |
+| 45 | Sacred Arbiter |
+| 46 | Divine Precision 1/2 |
+| 47 | Holy Shock |
+| 48-49 | Consecrated Ground 2/2 |
+| 50-51 | Boundless Light 2/2 |
+| 52-56 | Holy Power 5/5 |
+| 57 | Light's Vigil |
+| 58-60 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a> 3/3 |
+
+Retribution comes first, because you kill faster with it. Do you mostly run dungeons? Then take Divine Precision and Holy Shock right after Divine Favor: you have Holy Shock at level 43 instead of 47.
+
+- **Alone:** Seal of Command with a slow two-handed weapon, Judgement and Holy Strike on cooldown, Consecration on two or more monsters.
+- **In a dungeon:** Holy Light on the tank and Flash of Light for quick heals. From level 40, put Oath of Light on the tank; from 47, use Holy Shock on everyone else.
+- **Gear:** Intellect and spell power, which help your heals and your Holy damage, then critical strike chance.
+
+This is a leveling build. At level 60, switch to a [Holy](/classes/paladin/holy/) or [Retribution](/classes/paladin/retribution/) build.
 
 ### Key levels
 

@@ -3,7 +3,7 @@ title: "Retribution Paladin en WoW Forever: la guía"
 metaTitle: "WoW Forever Retribution Paladin: build, rotación y sellos"
 description: "El Retribution Paladin en WoW Forever: la build de nivel 60, la rotación con Seal of Command, los Judgements, las bendiciones, los stats y las razas."
 short: "Retribution Paladin"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: es
 manual: true
 faq:
@@ -61,7 +61,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Holy Conduit** | 2/2 |
 | **Divine Intellect** | 5/5 |
 | **Precision** | 3/3 |
-| **Benediction** | 5/5 |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a>** | 5/5 |
 | **Improved Judgement** | 2/2 |
 | **Conviction** | 3/3 |
 | **Sanctified Judgement** | 3/3 |
@@ -69,7 +69,7 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Seal of Command** | 1/1 |
 | **Pursuit of Justice** | 2/2 |
 | **Sacred Arbiter** | 1/1 |
-| **Two-Handed Weapon Specialization** | 3/3 |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a>** | 3/3 |
 | **Repentance** | 1/1 |
 | **Vengeance** | 3/3 |
 | **Champion of the Light** | 5/5 |
@@ -97,8 +97,8 @@ La build Shockadin de PvP, 21/0/30, mantiene Holy Shock y Divine Favor y añade 
 | **Seal of Command** | Probabilidad de infligir de nuevo el 70% del daño del arma como daño Sagrado, así que un arma lenta gana más |
 | **Pursuit of Justice** | Un 15% de velocidad, también con montura |
 | **Sacred Arbiter** | Holy Strike inflige un 20% más de daño y renueva cada Judgement en el objetivo, también los de otros Paladins |
-| **Two-Handed Weapon Specialization** | Un 6% más de daño con armas de dos manos, desde el 19 de noviembre también en todo el daño Holy |
-| **Vengeance** | Un 3% más de daño Físico y Sagrado durante 30 segundos tras un crítico, acumulable 3 veces |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a>** | Un 6% más de daño con armas de dos manos, desde el 19 de noviembre también en todo el daño Holy |
+| **Vengeance** | Un 3% más de daño Físico y Sagrado durante 30 segundos tras un crítico, acumulable hasta 5 veces |
 | **Champion of the Light** | Daño de hechizos igual a hasta el 30% de tu Intelecto |
 | **Unsealed Wrath** | Los ataques cuerpo a cuerpo guardan tu Seal, hasta 3 veces. Un golpe con otro Seal usa las acumulaciones para más probabilidades |
 

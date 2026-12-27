@@ -3,7 +3,7 @@ title: "Combat Rogue in WoW Forever: der Guide"
 metaTitle: "WoW Forever Combat Rogue: Hack-and-Slash-Builds bis Level 60"
 description: "Der Combat Rogue in WoW Forever: Hack and Slash für jeden Waffentyp, zwei Builds für Level 60 (Standard und Dolche), Blade Flurry, Adrenaline Rush, Energie, Gifte und Völker."
 short: "Combat Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: de
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/combat-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 Der Combat Rogue in WoW Forever macht riesigen Schaden mit automatischen Angriffen und hat mit Blade Flurry und Adrenaline Rush eine starke Schadensspitze. Forever fasst alle alten Waffenspezialisierungen in einem Talent zusammen, Hack and Slash, also funktioniert jetzt jeder Waffentyp. Gifte können kritisch treffen und skalieren mit Angriffskraft, und Combat ist die einzige Rogue-Spezialisierung, die mehrere Ziele trifft. Dieser Guide behandelt einen Build für Level 60, zwei für Level 60, die Rotation, Energie, Gifte, Werte und Völker.
 
@@ -90,9 +92,11 @@ Der Venom-Build nimmt Venom und Cold Blood in Assassination und setzt mehr auf G
 
 Der [Level-Build für den Rogue](/de/leveling/rogue/) gibt das Talent für jedes Level von 10 bis 60: ein Combat-Build, 15/36/0, mit Adrenaline Rush auf 60. [Öffne das Ergebnis auf Level 60 im Talentrechner](/de/talents/rogue/?t=025303002-3200330212012321551).
 
-#### PvP-Build
+#### PvP-Builds
 
-Der PvP-Build, 16/14/21, ist für alle drei Rogue-Spezialisierungen gleich: Subtlety für Preparation und Premeditation, mit Dirty Deeds und Elusiveness für Kontrolle und Flucht, Cold Blood für Burst sowie Endurance und Composure in Combat. [Öffne den PvP-Build](/de/talents/rogue/?t=32501020201-3203002202-023213231020101).
+Für PvP empfehlen wir einen Death-Mark-Build, für alle drei Rogue-Spezialisierungen gleich: [Ausdauer, 0/19/32](/de/talents/rogue/?t=-32003022120103-025220231321101151), oder [ausgewogen, 5/15/31](/de/talents/rogue/?t=005-320032221-024220231321101151). Opener und Werte stehen im [Subtlety-Guide](/de/classes/rogue/subtlety/#pvp-builds).
+
+Der Backstab-Build, 16/14/21, ist für Burst gemacht: Cold Blood, Preparation und Premeditation, mit Dirty Deeds und Elusiveness für Kontrolle und Flucht sowie Endurance und Composure in Combat. [Öffne den Backstab-Build](/de/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## Was die wichtigsten Talente tun
 

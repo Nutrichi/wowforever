@@ -3,7 +3,7 @@ title: "Gids voor de Protection Paladin in WoW Forever"
 metaTitle: "WoW Forever Protection Paladin: builds, rotatie en stats"
 description: "De Protection Paladin in WoW Forever: de nieuwe Seal of Fury en Templar's Bulwark, zes builds voor level 60, de rotatie, cooldowns, seals, stats en races."
 short: "Protection Paladin"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/overview-pve-tank"
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
+  - name: "Mobalytics, Protection Paladin guide"
+    url: "https://mobalytics.gg/wow-forever/classes/protection-paladin-guide-progress"
 ---
 De Protection Paladin in WoW Forever is de tank met een schild, een manabalk en Holy-schade. Jarenlang miste de spec één ding om welkom te zijn in raids: een taunt. Forever lost dat op met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, en de talentbomen voegen schadeverlaging en hulp met mana toe. Deze gids behandelt de veranderingen, zes builds voor level 60, de rotatie, cooldowns, seals, stats en races.
 
@@ -63,6 +65,8 @@ Je vaste build voor raids. Hij neemt elk sterk defensief talent in Protection, H
 
 Hij slaat twee punten <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20143"><img class="wf-wh__icon" src="/wh/spell_holy_devotion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Toughness</a> over: voor de Defense-cap verlagen Toughness en Anticipation de schade ongeveer evenveel, en Anticipation maakt ze gelijkmatiger. Sacred Arbiter houdt je Judgement-debuffs op; die heb je alleen nodig als je raid een Holy Paladin heeft en geen Retribution Paladin.
 
+**Zonder Anticipation.** De huidige raidbazen slaan niet hard genoeg om 440 Defense verplicht te maken. Met genoeg Stamina kan je de 5 punten van Anticipation verplaatsen: 3 naar Divine Intellect en 2 naar Toughness, nog altijd 0/35/16. Is je gear zwak, hou dan Anticipation. [Open de build zonder Anticipation](/nl/talents/paladin/?t=-35302102513001531-50233000201).
+
 ### Dungeonbuild, 0/32/19
 
 Bijna hetzelfde, maar zonder Anticipation: Defense telt minder tegen dungeonmonsters. De punten gaan naar <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20174"><img class="wf-wh__icon" src="/wh/spell_holy_sealofprotection.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Guardian's Favor</a> en <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9452"><img class="wf-wh__icon" src="/wh/spell_holy_vindication.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vindication</a>. De winst op de standaardbuild is klein, dus betaal geen respec als je die al hebt. [Open de dungeonbuild](/nl/talents/paladin/?t=-05322102313001531-50233300201).
@@ -99,6 +103,8 @@ Protection is een trage, rustige tank. Ongeveer 30% van je schade op één doelw
 
 **Meerdere doelwitten.** Hetzelfde, maar op Undead of Demons komt <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10318"><img class="wf-wh__icon" src="/wh/spell_holy_excorcism.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holy Wrath</a> meteen na Consecration, en Holy Shield gaat voor Holy Shock.
 
+**Een groep pullen.** Zorg dat Seal of Fury en Holy Shield actief zijn voor je erin loopt, en leg Consecration waar de monsters terechtkomen. Verdeel dan je threat: Holy Strike op het ene monster, Judgement op een ander en je auto attacks op een derde. Hou Templar's Bulwark voor een pull die gevaarlijk wordt.
+
 **Opener.** Je seal en Holy Shield voor de pull, Judgement, Seal of Fury, Judgement plus Swift Judgement, Holy Strike, Exorcism op Undead of Demons, dan Consecration. Met de Shockprot-build zet je Divine Favor voor de pull en Consecration plus Holy Shock voor Holy Strike.
 
 ## Seals en Judgements
@@ -130,7 +136,7 @@ Threat en overleven zijn een schaal, dus begin in het midden. De gebalanceerde v
 1. Stamina
 2. Spell power, je belangrijkste threatstat: Righteous Fury versterkt alleen Holy-schade
 3. Melee hit tot 8%
-4. Defense tot 440, het punt waarop een baas je niet meer kan critten
+4. Defense tot 440, het punt waarop een baas je niet meer kan critten; nuttig, maar niet verplicht voor de huidige raids
 5. Armor
 6. Expertise tot 6,5%, de soft cap
 7. Agility en block chance

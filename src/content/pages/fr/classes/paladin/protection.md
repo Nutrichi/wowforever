@@ -3,7 +3,7 @@ title: "Guide du Protection Paladin pour WoW Forever"
 metaTitle: "WoW Forever Protection Paladin : builds, rotation et stats"
 description: "Le Protection Paladin dans WoW Forever : le nouveau Seal of Fury et Templar's Bulwark, six builds pour le niveau 60, la rotation, les cooldowns, les sceaux, les stats et les races."
 short: "Protection Paladin"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: fr
 manual: true
 faq:
@@ -22,6 +22,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/overview-pve-tank"
   - name: "Wowhead, talent builds"
     url: "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
+  - name: "Mobalytics, Protection Paladin guide"
+    url: "https://mobalytics.gg/wow-forever/classes/protection-paladin-guide-progress"
 ---
 Le Protection Paladin de WoW Forever est le tank avec un bouclier, une barre de mana et des dégâts du Sacré. Pendant des années, il manquait une chose à la spécialisation pour être bienvenue en raid : une provocation. Forever règle cela avec <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20423"><img class="wf-wh__icon" src="/wh/spell_holy_retributionaura.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Seal of Fury</a>, et les arbres de talents ajoutent de la réduction de dégâts et de l’aide pour le mana. Ce guide couvre les changements, six builds pour le niveau 60, la rotation, les cooldowns, les sceaux, les stats et les races.
 
@@ -63,6 +65,8 @@ Votre build par défaut en raid. Il prend tous les talents défensifs forts de P
 
 Il laisse de côté deux points de <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20143"><img class="wf-wh__icon" src="/wh/spell_holy_devotion.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Toughness</a> : avant le cap de Défense, Toughness et Anticipation réduisent les dégâts à peu près autant, et Anticipation les lisse davantage. Sacred Arbiter garde vos affaiblissements de Judgement actifs ; vous n’en avez besoin que si votre raid a un Holy Paladin et aucun Retribution Paladin.
 
+**Sans Anticipation.** Les boss de raid actuels ne frappent pas assez fort pour rendre 440 de Défense obligatoires. Avec assez d’Endurance, vous pouvez déplacer les 5 points d’Anticipation : 3 dans Divine Intellect et 2 dans Toughness, toujours 0/35/16. Si votre équipement est faible, gardez Anticipation. [Ouvrir le build sans Anticipation](/fr/talents/paladin/?t=-35302102513001531-50233000201).
+
 ### Build de donjon, 0/32/19
 
 Presque le même, mais sans Anticipation : la Défense compte moins contre les monstres de donjon. Les points vont dans <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20174"><img class="wf-wh__icon" src="/wh/spell_holy_sealofprotection.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Guardian's Favor</a> et <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=9452"><img class="wf-wh__icon" src="/wh/spell_holy_vindication.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vindication</a>. Le gain sur le build standard est faible, donc ne payez pas de respé si vous l’avez déjà. [Ouvrir le build de donjon](/fr/talents/paladin/?t=-05322102313001531-50233300201).
@@ -99,6 +103,8 @@ Protection est un tank lent et posé. Environ 30 % de vos dégâts sur une cible
 
 **Plusieurs cibles.** Pareil, mais sur les morts-vivants ou les démons <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=10318"><img class="wf-wh__icon" src="/wh/spell_holy_excorcism.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holy Wrath</a> vient juste après Consecration, et Holy Shield passe avant Holy Shock.
 
+**Engager un groupe.** Ayez Seal of Fury et Holy Shield actifs avant de foncer, et posez Consecration là où les monstres vont arriver. Répartissez ensuite votre menace : Holy Strike sur un monstre, Judgement sur un autre et vos attaques automatiques sur un troisième. Gardez Templar's Bulwark pour un pull qui devient dangereux.
+
 **Ouverture.** Votre sceau et Holy Shield avant le pull, Judgement, Seal of Fury, Judgement plus Swift Judgement, Holy Strike, Exorcism sur les morts-vivants ou les démons, puis Consecration. Avec le build Shockprot, ajoutez Divine Favor avant le pull et Consecration plus Holy Shock avant Holy Strike.
 
 ## Sceaux et Judgements
@@ -130,7 +136,7 @@ Menace et survie forment une échelle, commencez donc équilibré. L’ordre éq
 1. Endurance
 2. Puissance des sorts, votre principale stat de menace : Righteous Fury ne renforce que les dégâts du Sacré
 3. Toucher en mêlée jusqu’à 8 %
-4. Défense jusqu’à 440, le point où un boss ne peut plus vous infliger de critique
+4. Défense jusqu’à 440, le point où un boss ne peut plus vous infliger de critique ; utile, mais pas obligatoire pour les raids actuels
 5. Armure
 6. Expertise jusqu’à 6,5 %, le cap doux
 7. Agilité et chances de blocage

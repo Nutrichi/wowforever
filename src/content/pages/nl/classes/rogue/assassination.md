@@ -3,7 +3,7 @@ title: "Assassination Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Assassination Rogue: poison-builds, Venom en rotatie"
 description: "De Assassination Rogue in WoW Forever: Venom en Shank, Mutilate vanaf level 40, de levelbuild voor de Rogue, de rotatie, Energy en poisons."
 short: "Assassination Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -20,7 +20,7 @@ faq:
   - q: "Welk ras is het beste voor een Assassination Rogue?"
     a: "Human voor de Alliance, voor 1% meer critical strike chance, wat nu ook telt voor poisons. Orc voor de Horde, voor 10% meer attack power van Blood Fury."
   - q: "Is er een build voor level 60?"
-    a: "Ja. Voor raids en dungeons is er één build, 31/19/1, met Mutilate, Seal Fate en Cold Blood. Voor PvP zijn er twee: 16/14/21 met Preparation, en 31/8/12 met Mutilate en Premeditation. Alle drie openen in onze talentcalculator."
+    a: "Ja. Voor raids en dungeons is er één build, 31/19/1, met Mutilate, Seal Fate en Cold Blood. Voor PvP raden wij een build met Death Mark aan, 0/19/32 of 5/15/31; voor burst zijn er 16/14/21 met Backstab en 31/8/12 met Mutilate. Ze openen allemaal in onze talentcalculator."
 sources:
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/assassination-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 De Assassination Rogue in WoW Forever is de gifmenger. Venom maakt je poisons sterker na elke Shank, Mutilate geeft dolken vanaf level 40 een eigen Combo Point-generator, en poisons kunnen nu critical strikes landen. Je hebt geen Stealth-trucs of pure auto attacks nodig om schade te doen. Deze gids behandelt twee builds voor level 60, de rotatie, Energy, poisons, overleven, stats en races.
 
@@ -67,7 +69,9 @@ Voor raids en dungeons is er één build: 31 punten in Assassination, 19 in Comb
 
 #### PvP-builds
 
-De standaard PvP-build, 16/14/21, neemt Subtlety voor Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, Cold Blood voor burst, en Endurance en Composure in Combat. [Open de standaard PvP-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
+Voor PvP raden wij een build met Death Mark aan, dezelfde voor alle drie de specs van de Rogue: [uithouding, 0/19/32](/nl/talents/rogue/?t=-32003022120103-025220231321101151), of [gebalanceerd, 5/15/31](/nl/talents/rogue/?t=005-320032221-024220231321101151). De opener en de stats staan in de [Subtlety-gids](/nl/classes/rogue/subtlety/#pvp-builds).
+
+De Backstab-build, 16/14/21, is gemaakt voor burst: Cold Blood, Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, en Endurance en Composure in Combat. [Open de Backstab-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 De Mutilate PvP-build, 31/8/12, houdt Cold Blood, Mutilate en Seal Fate voor burst en voegt Improved Gouge, Improved Kidney Shot en Premeditation toe. [Open de Mutilate PvP-build](/nl/talents/rogue/?t=30520021251301231-3203-0250300011).
 

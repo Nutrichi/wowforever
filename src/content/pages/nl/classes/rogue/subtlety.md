@@ -3,7 +3,7 @@ title: "Subtlety Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Subtlety Rogue: Ambush- en bleedbuilds tot 60"
 description: "De Subtlety Rogue in WoW Forever: een Ambush-build en een bleedbuild, allebei met Death Mark, voor level 60, met rotaties, Energy, Shank, poisons en races."
 short: "Subtlety Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/subtlety-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 De Subtlety Rogue in WoW Forever heeft twee echte PvE-builds. De ene deelt enorme kritieke Ambushes uit, en Ghostly Strike laat je Ambush in gevecht gebruiken. De andere bouwt op bleeds, met Hemorrhage en een sterkere Rupture. Beide eindigen in Death Mark, een finishing move die je schade opslaat en later loslaat. Poisons landen nu critical strikes en schalen met attack power. Deze gids behandelt de builds voor level 60, de rotaties, Energy, poisons, overleven, stats en races.
 
@@ -92,9 +94,26 @@ Een derde optie gebruikt Hemorrhage als builder met Seal Fate, Cold Blood en Rel
 
 De [levelbuild voor de Rogue](/nl/leveling/rogue/) geeft het talent voor elk level van 10 tot 60: een Combat-build, 15/36/0, met Adrenaline Rush op 60.
 
-#### PvP-build
+#### PvP-builds
 
-De PvP-build, 16/14/21, is dezelfde voor alle drie de specs van de Rogue: Subtlety voor Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, Cold Blood voor burst, en Endurance en Composure in Combat. [Open de PvP-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
+Stamina geeft meer health dan vroeger, dus PvP-gevechten duren langer en met burst alleen win je ze zelden. Wij raden een build met Death Mark aan: blijf op je doelwit, laat de bleeds lopen en laat de opgeslagen schade los. De builds zijn dezelfde voor alle drie de specs van de Rogue.
+
+| Build | Punten | Waarom | Calculator |
+|---|---|---|---|
+| **Death Mark, uithouding** | 0/19/32 | Endurance en Flawless Execution, om het langst te overleven | [Open](/nl/talents/rogue/?t=-32003022120103-025220231321101151) |
+| **Death Mark, gebalanceerd** | 5/15/31 | Malice voor meer critical strikes, iets minder uithouding | [Open](/nl/talents/rogue/?t=005-320032221-024220231321101151) |
+| **Backstab** | 16/14/21 | Burst met Cold Blood, controle met Dirty Deeds en Elusiveness | [Open](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101) |
+
+Alle drie nemen ze Preparation en Premeditation. De volgorde van je stats voor PvP is Stamina, attack power, Agility, critical strike chance.
+
+**Opener met Death Mark**
+1. Cheap Shot.
+2. Ghostly Strike, dan Garrote.
+3. Death Mark.
+4. Hemorrhage en Shank tot 4 Combo Points, dan Rupture.
+5. Blijf op je doelwit tot je Kidney Shot kan gebruiken en herhaal dan Ghostly Strike, Garrote en Death Mark.
+
+Druids en Mages kunnen Death Mark verwijderen als curse. Tegen hen is de Backstab-build de veiligere keuze.
 
 ## Wat de belangrijkste talenten doen
 

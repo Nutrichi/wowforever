@@ -3,7 +3,7 @@ title: "Combat Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Combat Rogue: Hack and Slash builds to level 60"
 description: "The Combat Rogue in WoW Forever: Hack and Slash for every weapon type, two level 60 builds (standard and daggers), Blade Flurry, Adrenaline Rush, Energy, poisons and races."
 short: "Combat Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: en
 faq:
   - q: "Is Combat Rogue good in WoW Forever?"
@@ -25,6 +25,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/combat-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 The Combat Rogue in WoW Forever deals huge damage with auto attacks and has a strong burst with Blade Flurry and Adrenaline Rush. Forever folds all old weapon specializations into one talent, Hack and Slash, so every weapon type now works. Poisons can land critical strikes and scale with attack power, and Combat is the only Rogue spec that can cleave. This guide covers a level 60 build, two level 60 builds, the rotation, Energy, poisons, stats and races.
 
@@ -89,9 +91,11 @@ The Venom build takes Venom and Cold Blood in Assassination and relies more on p
 
 The [Rogue level build](/leveling/rogue/) gives the talent for every level from 10 to 60: a Combat build, 15/36/0, with Adrenaline Rush at 60. [Open the level 60 result in the talent calculator](/talents/rogue/?t=025303002-3200330212012321551).
 
-#### PvP build
+#### PvP builds
 
-The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Preparation and Premeditation, with Dirty Deeds and Elusiveness for control and escapes, Cold Blood for burst, and Endurance and Composure in Combat. [Open the PvP build](/talents/rogue/?t=32501020201-3203002202-023213231020101).
+For PvP we recommend a Death Mark build, the same for all three Rogue specs: [endurance, 0/19/32](/talents/rogue/?t=-32003022120103-025220231321101151), or [balanced, 5/15/31](/talents/rogue/?t=005-320032221-024220231321101151). The opener and the stats are in the [Subtlety guide](/classes/rogue/subtlety/#pvp-builds).
+
+The Backstab build, 16/14/21, is made for burst: Cold Blood, Preparation and Premeditation, with Dirty Deeds and Elusiveness for control and escapes, and Endurance and Composure in Combat. [Open the Backstab build](/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## What the key talents do
 

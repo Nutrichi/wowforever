@@ -3,7 +3,7 @@ title: "Subtlety Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Subtlety Rogue: Ambush and bleed builds to 60"
 description: "The Subtlety Rogue in WoW Forever: an Ambush build and a bleed build, both with Death Mark, for level 60, with rotations, Energy, Shank, poisons and races."
 short: "Subtlety Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: en
 faq:
   - q: "Is Subtlety Rogue good in PvE in WoW Forever?"
@@ -25,6 +25,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/subtlety-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 The Subtlety Rogue in WoW Forever has two real PvE builds. One deals huge critical Ambushes, and Ghostly Strike lets you use Ambush in combat. The other is built on bleeds, with Hemorrhage and a stronger Rupture. Both end in Death Mark, a finishing move that stores your damage and releases it later. Poisons now land critical strikes and scale with attack power. This guide covers the builds for level 60, the rotations, Energy, poisons, survival, stats and races.
 
@@ -91,9 +93,26 @@ A third option uses Hemorrhage as builder with Seal Fate, Cold Blood and Relentl
 
 The [Rogue level build](/leveling/rogue/) gives the talent for every level from 10 to 60: a Combat build, 15/36/0, with Adrenaline Rush at 60.
 
-#### PvP build
+#### PvP builds
 
-The PvP build, 16/14/21, is the same for all three Rogue specs: Subtlety for Preparation and Premeditation, with Dirty Deeds and Elusiveness for control and escapes, Cold Blood for burst, and Endurance and Composure in Combat. [Open the PvP build](/talents/rogue/?t=32501020201-3203002202-023213231020101).
+Stamina gives more health than before, so PvP fights last longer and burst alone rarely wins them. We recommend a Death Mark build: stay on your target, let the bleeds run and release the stored damage. The builds are the same for all three Rogue specs.
+
+| Build | Points | Why | Calculator |
+|---|---|---|---|
+| **Death Mark, endurance** | 0/19/32 | Endurance and Flawless Execution, to last the longest | [Open](/talents/rogue/?t=-32003022120103-025220231321101151) |
+| **Death Mark, balanced** | 5/15/31 | Malice for more critical strikes, a little less staying power | [Open](/talents/rogue/?t=005-320032221-024220231321101151) |
+| **Backstab** | 16/14/21 | Burst with Cold Blood, control with Dirty Deeds and Elusiveness | [Open](/talents/rogue/?t=32501020201-3203002202-023213231020101) |
+
+All three take Preparation and Premeditation. The stat order for PvP is Stamina, attack power, Agility, critical strike chance.
+
+**Opener with Death Mark**
+1. Cheap Shot.
+2. Ghostly Strike, then Garrote.
+3. Death Mark.
+4. Hemorrhage and Shank up to 4 Combo Points, then Rupture.
+5. Stay on the target until you can use Kidney Shot, then repeat Ghostly Strike, Garrote and Death Mark.
+
+Druids and Mages can remove Death Mark as a curse. Against them, the Backstab build is the safer choice.
 
 ## What the key talents do
 

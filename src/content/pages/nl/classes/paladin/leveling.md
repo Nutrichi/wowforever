@@ -3,7 +3,7 @@ title: "Paladin levelen in WoW Forever: de gids"
 metaTitle: "WoW Forever Paladin-levelgids: builds en route tot 60"
 description: "Zo level je een Paladin in WoW Forever: de eerste build, builds voor level 60 voor Retribution, Protection en Shockadin, de rotatie, de belangrijke levels, de classquests en hun wapens, seals, auras en blessings."
 short: "Paladin levelen"
-updated: 2026-11-12
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
+  - name: "Mobalytics, Shockadin leveling guide"
+    url: "https://mobalytics.gg/wow-forever/classes/shockadin-paladin-leveling-guide-level-1-60-hybrid-whiter"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---
@@ -36,7 +38,7 @@ De Paladin levelt traag maar veilig. Je healt jezelf, je hebt een schild tegen b
 | Sterk in | Moeilijk te doden, healt zichzelf, een seal voor elke situatie |
 | Zwak in | Doodt één monster tegelijk, mana tussen pulls, weinig om mee te vluchten |
 | Talent per level | [Levelbuild voor de Paladin](/nl/leveling/paladin/) |
-| Gidsen per spec | [Retribution Paladin](/nl/classes/paladin/retribution/), [Holy Paladin](/nl/classes/paladin/holy/) |
+| Gidsen per spec | [Retribution Paladin](/nl/classes/paladin/retribution/), [Protection Paladin](/nl/classes/paladin/protection/), [Holy Paladin](/nl/classes/paladin/holy/) |
 | Builds tot level 60 | Ja, de [levelbuild](/nl/leveling/paladin/) gaat tot 60 |
 
 ## Met welke spec levelen
@@ -64,7 +66,43 @@ Stats op deze levels: eerst Strength en attack power, dan Stamina, dan spell pow
 
 De [levelbuild voor de Paladin](/nl/leveling/paladin/) geeft het talent voor elk level van 10 tot 60. [Open het eindresultaat in de talentcalculator](/nl/talents/paladin/?t=-55300102113001531-05233301201).
 
-Voor level 60 heeft elke specgids zijn eigen builds voor raids, levelen en PvP: [Holy](/nl/classes/paladin/holy/) en [Retribution](/nl/classes/paladin/retribution/).
+Voor level 60 heeft elke specgids zijn eigen builds voor raids, levelen en PvP: [Holy](/nl/classes/paladin/holy/), [Protection](/nl/classes/paladin/protection/) en [Retribution](/nl/classes/paladin/retribution/).
+
+### Shockadin: alleen questen en dungeons healen
+
+De hybride Shockadin, 31/0/20, quest alleen en healt dungeons met dezelfde talenten, dus je hoeft geen respec te doen. [Open de build in de talentcalculator](/nl/talents/paladin/?t=05023015210121251--052330012013).
+
+| Level | Talent |
+|---|---|
+| 10-14 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a> 5/5 |
+| 15-17 | Sanctified Judgement 3/3 |
+| 18-19 | Improved Judgement 2/2 |
+| 20-21 | Pursuit of Justice 2/2 |
+| 22 | Seal of Command |
+| 23-27 | Divine Strength 5/5 |
+| 28-29 | Reverence 2/2 |
+| 30-32 | Improved Seals 3/5 |
+| 33-37 | Illumination 5/5 |
+| 38-39 | Holy Conduit 2/2 |
+| 40 | Oath of Light |
+| 41 | Divine Favor |
+| 42-44 | Conviction 3/3 |
+| 45 | Sacred Arbiter |
+| 46 | Divine Precision 1/2 |
+| 47 | Holy Shock |
+| 48-49 | Consecrated Ground 2/2 |
+| 50-51 | Boundless Light 2/2 |
+| 52-56 | Holy Power 5/5 |
+| 57 | Light's Vigil |
+| 58-60 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a> 3/3 |
+
+Retribution komt eerst, want daarmee dood je sneller. Doe je vooral dungeons? Neem dan Divine Precision en Holy Shock meteen na Divine Favor: zo heb je Holy Shock op level 43 in plaats van 47.
+
+- **Alleen:** Seal of Command met een traag tweehandig wapen, Judgement en Holy Strike telkens ze klaar zijn, Consecration op twee of meer monsters.
+- **In een dungeon:** Holy Light op de tank en Flash of Light voor snelle heals. Vanaf level 40 zet je Oath of Light op de tank, vanaf 47 gebruik je Holy Shock op de rest.
+- **Gear:** Intellect en spell power, goed voor je heals en je Holy-schade, daarna critical strike chance.
+
+Dit is een build om te levelen. Stap op level 60 over naar een [Holy](/nl/classes/paladin/holy/)- of [Retribution](/nl/classes/paladin/retribution/)-build.
 
 ### Belangrijke levels
 

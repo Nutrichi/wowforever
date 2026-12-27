@@ -3,7 +3,7 @@ title: "Holy Paladin in WoW Forever: la guida"
 metaTitle: "WoW Forever Holy Paladin: build da guaritore, magie e mana"
 description: "L'Holy Paladin in WoW Forever: la build da guaritore di livello 60, Holy Shock e Light's Vigil, la priorità di cura, il mana, i sigilli, le stats e le razze."
 short: "Holy Paladin"
-updated: 2026-12-16
+updated: 2026-12-27
 lang: it
 manual: true
 faq:
@@ -75,7 +75,7 @@ Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon,
 | **Light's Vigil** | 1/1 |
 | **Divine Intellect** | 5/5 |
 | **Sacred Duty** | 2/2 |
-| **Benediction** | 5/5 |
+| **<a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a>** | 5/5 |
 | **Conviction** | 3/3 |
 | **Sanctified Judgement** | 3/3 |
 | **Pursuit of Justice** | 2/2 |

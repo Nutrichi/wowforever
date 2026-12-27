@@ -3,7 +3,7 @@ title: "Combat Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Combat Rogue: Hack and Slash-builds tot level 60"
 description: "De Combat Rogue in WoW Forever: Hack and Slash voor elk wapentype, twee builds voor level 60 (standaard en dolken), Blade Flurry, Adrenaline Rush, Energy, poisons en races."
 short: "Combat Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: nl
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/combat-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 De Combat Rogue in WoW Forever doet enorme schade met auto attacks en heeft een sterke uithaal met Blade Flurry en Adrenaline Rush. Forever bundelt alle oude wapenspecialisaties in één talent, Hack and Slash, dus elk wapentype werkt nu. Poisons kunnen critical strikes landen en schalen met attack power, en Combat is de enige Rogue-spec die kan cleaven. Deze gids behandelt een build voor level 60, twee voor level 60, de rotatie, Energy, poisons, stats en races.
 
@@ -90,9 +92,11 @@ De Venombuild neemt Venom en Cold Blood in Assassination en leunt meer op schade
 
 De [levelbuild voor de Rogue](/nl/leveling/rogue/) geeft het talent voor elk level van 10 tot 60: een Combat-build, 15/36/0, met Adrenaline Rush op 60. [Open het resultaat op level 60 in de talentcalculator](/nl/talents/rogue/?t=025303002-3200330212012321551).
 
-#### PvP-build
+#### PvP-builds
 
-De PvP-build, 16/14/21, is dezelfde voor alle drie de specs van de Rogue: Subtlety voor Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, Cold Blood voor burst, en Endurance en Composure in Combat. [Open de PvP-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
+Voor PvP raden wij een build met Death Mark aan, dezelfde voor alle drie de specs van de Rogue: [uithouding, 0/19/32](/nl/talents/rogue/?t=-32003022120103-025220231321101151), of [gebalanceerd, 5/15/31](/nl/talents/rogue/?t=005-320032221-024220231321101151). De opener en de stats staan in de [Subtlety-gids](/nl/classes/rogue/subtlety/#pvp-builds).
+
+De Backstab-build, 16/14/21, is gemaakt voor burst: Cold Blood, Preparation en Premeditation, met Dirty Deeds en Elusiveness voor controle en ontsnappen, en Endurance en Composure in Combat. [Open de Backstab-build](/nl/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 ## Wat de belangrijkste talenten doen
 

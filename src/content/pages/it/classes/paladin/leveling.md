@@ -3,7 +3,7 @@ title: "Livellare un Paladin in WoW Forever: la guida"
 metaTitle: "Guida al leveling del Paladin in WoW Forever: build fino al 60"
 description: "Come livellare un Paladin in WoW Forever: la prima build, build di livello 60 per Retribution, Protection e Shockadin, la rotazione, i livelli chiave, le missioni di classe e le loro armi, seal, aure e blessing."
 short: "Leveling del Paladin"
-updated: 2026-11-12
+updated: 2026-12-27
 lang: it
 manual: true
 faq:
@@ -24,6 +24,8 @@ faq:
 sources:
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/paladin-leveling/"
+  - name: "Mobalytics, Shockadin leveling guide"
+    url: "https://mobalytics.gg/wow-forever/classes/shockadin-paladin-leveling-guide-level-1-60-hybrid-whiter"
 video: "Zo8LDKebNxM"
 videoTitle: "The FASTEST way to level in WoW Forever"
 ---
@@ -36,7 +38,7 @@ Il Paladin livella lentamente ma in sicurezza. Ti curi da solo, hai una protezio
 | Punti di forza | Difficile da uccidere, si cura da solo, un seal per ogni situazione |
 | Punti deboli | Uccide un mostro alla volta, mana tra un combattimento e l'altro, poco per fuggire |
 | Talento per livello | [Build di leveling del Paladin](/it/leveling/paladin/) |
-| Guide per spec | [Retribution Paladin](/it/classes/paladin/retribution/), [Holy Paladin](/it/classes/paladin/holy/) |
+| Guide per spec | [Retribution Paladin](/it/classes/paladin/retribution/), [Protection Paladin](/it/classes/paladin/protection/), [Holy Paladin](/it/classes/paladin/holy/) |
 | Build fino al livello 60 | Sì, la [build di leveling](/it/leveling/paladin/) arriva al 60 |
 
 ## Con quale spec livellare
@@ -64,7 +66,43 @@ Statistiche a questi livelli: prima Forza e potere d'attacco, poi Tempra, poi po
 
 La [build di leveling del Paladin](/it/leveling/paladin/) dà il talento per ogni livello dal 10 al 60. [Apri il risultato finale nel calcolatore di talenti](/it/talents/paladin/?t=-55300102113001531-05233301201).
 
-Per il livello 60 ogni guida di specializzazione ha le sue build per raid, leveling e PvP: [Holy](/it/classes/paladin/holy/) e [Retribution](/it/classes/paladin/retribution/).
+Per il livello 60 ogni guida di specializzazione ha le sue build per raid, leveling e PvP: [Holy](/it/classes/paladin/holy/), [Protection](/it/classes/paladin/protection/) e [Retribution](/it/classes/paladin/retribution/).
+
+### Shockadin: missioni da solo e cure nei dungeon
+
+Lo Shockadin ibrido, 31/0/20, fa missioni da solo e cura i dungeon con gli stessi talenti, quindi non serve un reset. [Apri la build nel calcolatore di talenti](/it/talents/paladin/?t=05023015210121251--052330012013).
+
+| Livello | Talento |
+|---|---|
+| 10-14 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20101"><img class="wf-wh__icon" src="/wh/spell_frost_windwalkon.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Benediction</a> 5/5 |
+| 15-17 | Sanctified Judgement 3/3 |
+| 18-19 | Improved Judgement 2/2 |
+| 20-21 | Pursuit of Justice 2/2 |
+| 22 | Seal of Command |
+| 23-27 | Divine Strength 5/5 |
+| 28-29 | Reverence 2/2 |
+| 30-32 | Improved Seals 3/5 |
+| 33-37 | Illumination 5/5 |
+| 38-39 | Holy Conduit 2/2 |
+| 40 | Oath of Light |
+| 41 | Divine Favor |
+| 42-44 | Conviction 3/3 |
+| 45 | Sacred Arbiter |
+| 46 | Divine Precision 1/2 |
+| 47 | Holy Shock |
+| 48-49 | Consecrated Ground 2/2 |
+| 50-51 | Boundless Light 2/2 |
+| 52-56 | Holy Power 5/5 |
+| 57 | Light's Vigil |
+| 58-60 | <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=20111"><img class="wf-wh__icon" src="/wh/inv_hammer_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Two-Handed Weapon Specialization</a> 3/3 |
+
+Retribution viene prima, perché uccidi più in fretta. Fai soprattutto dungeon? Allora prendi Divine Precision e Holy Shock subito dopo Divine Favor: avrai Holy Shock al livello 43 invece che al 47.
+
+- **Da solo:** Seal of Command con un'arma lenta a due mani, Judgement e Holy Strike ogni volta che sono pronti, Consecration su due o più mostri.
+- **In un dungeon:** Holy Light sul tank e Flash of Light per cure rapide. Dal livello 40 metti Oath of Light sul tank; dal 47 usa Holy Shock sugli altri.
+- **Equipaggiamento:** Intelletto e potere magico, utili sia per le cure sia per i danni Sacri, poi probabilità di critico.
+
+È una build per livellare. Al livello 60 passa a una build [Holy](/it/classes/paladin/holy/) o [Retribution](/it/classes/paladin/retribution/).
 
 ### Livelli chiave
 

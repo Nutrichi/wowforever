@@ -3,7 +3,7 @@ title: "Guía del Assassination Rogue en WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue: builds de venenos, Venom y rotación"
 description: "El Assassination Rogue en WoW Forever: Venom y Shank, Mutilate desde el nivel 40, la build de nivel del Rogue, la rotación y los venenos."
 short: "Assassination Rogue"
-updated: 2026-12-25
+updated: 2026-12-27
 lang: es
 manual: true
 faq:
@@ -20,7 +20,7 @@ faq:
   - q: "¿Qué raza es mejor para un Assassination Rogue?"
     a: "Human para la Alianza, por un 1% más de probabilidad de crítico, que ahora también cuenta para los venenos. Orc para la Horda, por un 10% más de poder de ataque con Blood Fury."
   - q: "¿Hay una build para nivel 60?"
-    a: "Sí. Para bandas y mazmorras hay una build, 31/19/1, con Mutilate, Seal Fate y Cold Blood. Para PvP hay dos: 16/14/21 con Preparation, y 31/8/12 con Mutilate y Premeditation. Las tres se abren en nuestra calculadora de talentos."
+    a: "Sí. Para bandas y mazmorras hay una build, 31/19/1, con Mutilate, Seal Fate y Cold Blood. Para PvP recomendamos una build de Death Mark, 0/19/32 o 5/15/31; para el burst están 16/14/21 con Backstab y 31/8/12 con Mutilate. Todas se abren en nuestra calculadora de talentos."
 sources:
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
@@ -28,6 +28,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/assassination-rogue/"
+  - name: "Mobalytics, Rogue PvP guide"
+    url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
 El Assassination Rogue de WoW Forever es el envenenador. Venom refuerza tus venenos tras cada Shank, Mutilate da a las dagas su propio generador de puntos de combo desde el nivel 40, y los venenos ahora pueden hacer críticos. No necesitas trucos de Stealth ni simples ataques automáticos para hacer daño. Esta guía cubre dos builds de nivel 60, la rotación, la energía, los venenos, la supervivencia, los stats y las razas.
 
@@ -67,7 +69,9 @@ Para bandas y mazmorras hay una build: 31 puntos en Assassination, 19 en Combat 
 
 #### Builds de PvP
 
-La build de PvP estándar, 16/14/21, toma Subtlety por Preparation y Premeditation, con Dirty Deeds y Elusiveness para control y huida, Cold Blood para el burst, y Endurance y Composure en Combat. [Abre la build de PvP estándar](/es/talents/rogue/?t=32501020201-3203002202-023213231020101).
+Para PvP recomendamos una build de Death Mark, la misma para las tres especializaciones del Rogue: [resistencia, 0/19/32](/es/talents/rogue/?t=-32003022120103-025220231321101151), o [equilibrada, 5/15/31](/es/talents/rogue/?t=005-320032221-024220231321101151). La apertura y las stats están en la [guía de Subtlety](/es/classes/rogue/subtlety/#builds-de-pvp).
+
+La build de Backstab, 16/14/21, está hecha para el burst: Cold Blood, Preparation y Premeditation, con Dirty Deeds y Elusiveness para control y huida, y Endurance y Composure en Combat. [Abre la build de Backstab](/es/talents/rogue/?t=32501020201-3203002202-023213231020101).
 
 La build de PvP de Mutilate, 31/8/12, conserva Cold Blood, Mutilate y Seal Fate para el daño en ráfaga y añade Improved Gouge, Improved Kidney Shot y Premeditation. [Abre la build de PvP de Mutilate](/es/talents/rogue/?t=30520021251301231-3203-0250300011).
 
