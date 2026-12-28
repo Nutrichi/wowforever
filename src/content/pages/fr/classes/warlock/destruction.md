@@ -3,7 +3,7 @@ title: "Guide du Destruction Warlock dans WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock : builds, Conflagrate, Hellfire"
 description: "Le Destruction Warlock dans WoW Forever : le build niveau 60 avec Bane, Aftermath, Shadowburn et Conflagrate, la rotation, Hellfire en donjon, le mana, la menace, les stats et les races."
 short: "Destruction Warlock"
-updated: 2026-12-24
+updated: 2026-12-28
 lang: fr
 manual: true
 faq:
@@ -234,6 +234,22 @@ Au niveau 60, l’ordre est : **puissance des sorts et dégâts de Feu**, puis *
 - **Tailoring** a de nouvelles pièces de Flamme liées à l’âme qui renforcent Immolate, Conflagrate et Hellfire, et des pièces d’Ombre comme <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Seul le tailleur qui les fabrique peut les porter.
 - **Armes.** Votre arme est un bâton de stats, sa puissance des sorts compte plus que ses dégâts. La quête Warlock de l’Orb of Soran’ruk vous laisse choisir entre <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> et <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.
 - **Baguettes.** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> de Blackfathom Deeps est la baguette la plus forte avant le niveau 30. Utilisez-la quand vous êtes à court de mana et de vie.
+
+### Équipement par type d’ennemi
+
+Certains butins de raid donnent de la puissance des sorts contre un seul type d’ennemi. Contre ce type, ils battent un équipement de niveau supérieur : gardez-les dans vos sacs.
+
+| Ennemi | Meilleur équipement de raid |
+|---|---|
+| **Démons** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278964"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darlissa's Embrace</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278395"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Band of the Bound Wyrm</a> |
+| **Humanoïdes** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278541"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vest of Unshackled Beasts</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278976"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Footpads of Final Judgment</a> |
+| **Bêtes** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278659"><img class="wf-wh__icon" src="/wh/inv_belt_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Webwoven Sash</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=291869"><img class="wf-wh__icon" src="/wh/icon_upgradestone_beast_epic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild God's Blessing</a> |
+| **Morts-vivants** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278221"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eventide Blade</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=19812"><img class="wf-wh__icon" src="/wh/inv_misc_rune_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rune of the Dawn</a> |
+| **Élémentaires** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278454"><img class="wf-wh__icon" src="/wh/inv_knife_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Astralthorn Dagger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278419"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_life.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Old Gloomlurker Eye</a> |
+| **Draconiens** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=17064"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shard of the Scale</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278476"><img class="wf-wh__icon" src="/wh/inv_misc_herb_nightmareseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bark of the Scale</a> : ensemble, ils donnent le bonus de set |
+| **Forêts et prairies** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=270276"><img class="wf-wh__icon" src="/wh/inv_misc_coin_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansed Vilebranch Icon</a> (Alliance), <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=270225"><img class="wf-wh__icon" src="/wh/inv_qiraj_jewelglyphed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Jewel of the Guard Captain</a> (Horde) |
+
+**Contre les boss Élémentaires**, buvez <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250954"><img class="wf-wh__icon" src="/wh/inv_alchemy_80_potion02blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Potion of Elemental Purging</a> avant le pull : 105 de dégâts des sorts pendant 5 minutes. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a> est alors de nouveau prête pendant le combat.
 
 ### Races et métiers
 

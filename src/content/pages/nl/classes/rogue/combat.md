@@ -3,7 +3,7 @@ title: "Combat Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Combat Rogue: Hack and Slash-builds tot level 60"
 description: "De Combat Rogue in WoW Forever: Hack and Slash voor elk wapentype, twee builds voor level 60 (standaard en dolken), Blade Flurry, Adrenaline Rush, Energy, poisons en races."
 short: "Combat Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: nl
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Welk ras is het beste voor een Combat Rogue?"
     a: "Human voor de Alliance, voor 1% critical strike chance, en Orc voor de Horde, voor 10% attack power uit Blood Fury. Night Elf en Troll zijn de tweede keuze."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -29,7 +31,7 @@ sources:
   - name: "Mobalytics, Rogue PvP guide"
     url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
-De Combat Rogue in WoW Forever doet enorme schade met auto attacks en heeft een sterke uithaal met Blade Flurry en Adrenaline Rush. Forever bundelt alle oude wapenspecialisaties in één talent, Hack and Slash, dus elk wapentype werkt nu. Poisons kunnen critical strikes landen en schalen met attack power, en Combat is de enige Rogue-spec die kan cleaven. Deze gids behandelt een build voor level 60, twee voor level 60, de rotatie, Energy, poisons, stats en races.
+De Combat Rogue in WoW Forever doet enorme schade met auto attacks en heeft een sterke uithaal met Blade Flurry en Adrenaline Rush. Forever bundelt alle oude wapenspecialisaties in één talent, Hack and Slash, dus elk wapentype werkt nu. Poisons kunnen critical strikes landen en schalen met attack power, en Combat is de enige Rogue-spec die kan cleaven. Deze gids behandelt de builds voor level 60, de opener, de rotatie, Energy, poisons, stats en races.
 
 | | |
 |---|---|
@@ -114,7 +116,7 @@ De Backstab-build, 16/14/21, is gemaakt voor burst: Cold Blood, Preparation en P
 | **Flawless Execution** | Eviscerate kost 15 Energy minder |
 | **Efficient Strikes** | Sinister Strike en Hemorrhage kosten 5 Energy minder |
 | **Dual Wield Specialization** | Je off-hand doet 50% meer schade op 2/2 |
-| **Hack and Slash** | Zwaarden en bijlen: 5% kans op een extra slag. Dolken en vuistwapens: meer critical strike chance. Maces: 15% armor penetration |
+| **Hack and Slash** | Zwaarden en bijlen: 5% kans op een extra slag, altijd met de main hand. Alleen treffers met een zwaard of bijl activeren dat. Dolken en vuistwapens: 5% critical strike chance, alleen voor de hand die er een vasthoudt. Maces: 15% armor penetration voor beide wapens, ook met één mace |
 | **Blade Flurry** | 15 seconden 20% meer attack speed, en je aanvallen raken ook een vijand in de buurt |
 | **Weapon Expertise** | Je aanvallen worden 2% minder vaak ontweken en gepareerd |
 | **Aggression** | Sinister Strike en Eviscerate doen 30% meer schade |
@@ -123,16 +125,27 @@ De Backstab-build, 16/14/21, is gemaakt voor burst: Cold Blood, Preparation en P
 
 ## Rotatie
 
+### Opener
+
+1. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a> en gebruik Blade Flurry, tenzij je een van de twee later in het gevecht nodig hebt.
+2. Sinister Strike, of Backstab in de dolkbuild.
+3. Vanish, dan Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Adrenaline Rush. De Venom-build heeft die niet.
+7. Sinister Strike tot 5 Combo Points, of Backstab tot 4 of 5.
+8. Cold Blood en Eviscerate. De dolkbuild heeft geen Cold Blood.
+
 ### Eén doelwit
 
-1. Ga in Stealth.
-2. Open met Ambush in de dolkbuild, of met Garrote of Cheap Shot met een ander wapen.
-3. Gebruik Sinister Strike als generator, of Backstab in de dolkbuild.
-4. Gebruik Blade Flurry op cooldown.
-5. Gebruik Adrenaline Rush voor een uithaal, waar het kan samen met Blade Flurry.
-6. Op 5 Combo Points cast je Slice and Dice, en je vernieuwt hem als hij afloopt.
-7. In lange gevechten cast je Expose Armor bij de volgende 5 Combo Points.
-8. De rest gaat naar Eviscerate tot Slice and Dice of Expose Armor vernieuwd moet worden.
+1. Hou Slice and Dice altijd actief en cast hem met zo weinig mogelijk Combo Points. Het eerste punt geeft de meeste tijd, elk extra punt maar 3 seconden.
+2. Bouw op met Sinister Strike, of met Backstab in de dolkbuild.
+3. Geef de andere Combo Points uit aan Eviscerate, in de dolkbuild vanaf 4 punten. In lange gevechten helpt Expose Armor op 5 de hele groep.
+4. Gebruik Shank op cooldown voor de Energy.
+5. Gebruik Blade Flurry en Adrenaline Rush samen: meer Energy terwijl je aanvallen twee keer raken.
+6. Gebruik <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> als Adrenaline Rush voorbij is en je Energy op is.
+
+De standaardbuild en de Venom-build doen ongeveer evenveel schade, de dolkbuild zit er net achter. Een dolk in de main hand met een mace in de off hand is heel sterk voor Backstab: meer critical strikes en 15% armor penetration.
 
 ### Meerdere monsters
 
@@ -146,7 +159,7 @@ Sinister Strike blijft je generator tot level 60, tenzij je met dolken speelt. S
 
 ## Energy
 
-Energy komt nu vloeiend terug, 10 punten per seconde. Adrenaline Rush verdubbelt dat 15 seconden tot 20 per seconde, en Thistle Tea geeft een flinke hoop terug. Shank, vanaf level 24, kost 5 Energy en geeft er elke 10 seconden 15 terug, dus gebruik hem op cooldown. Gebruik nooit een generator op 5 Combo Points, sluit niet af met te weinig Combo Points, en geef geen Energy uit aan Kick, Feint, Gouge of Blind zonder reden.
+Energy komt nu vloeiend terug, 10 punten per seconde. Adrenaline Rush verdubbelt dat 15 seconden tot 20 per seconde, en Thistle Tea geeft een flinke hoop terug. Shank, vanaf level 24, kost 5 Energy en geeft er elke 10 seconden 15 terug, dus gebruik hem op cooldown. Gebruik nooit een generator op 5 Combo Points, gebruik Eviscerate niet met te weinig Combo Points, en geef geen Energy uit aan Kick, Feint, Gouge of Blind zonder reden.
 
 ## Poisons
 
@@ -217,4 +230,4 @@ Op level 60 is de volgorde: hit tot 8%, expertise tot 6,5%, weapon skill tot 308
 | Horde | Undead | Beter voor PvP; Cannibalize spaart tijd in de open wereld |
 | Horde | Skyborne | 2% haste uit Wind Blessed |
 
-**Leatherworking** met Skinning is het beste paar: sterke leather gear op elk level, armor kits, en de Camp Tent uit het kampeersysteem die het levelen versnelt. **Engineering** brengt gadgets en explosieven voor meer schade. **Herbalism** met **Alchemy** geeft je elixirs, potions en flasks. Voor een poisonbuild, zie de [gids voor de Assassination Rogue](/nl/classes/rogue/assassination/), en voor Ambush en bleeds de [gids voor de Subtlety Rogue](/nl/classes/rogue/subtlety/).
+**Leatherworking** met Skinning is het beste paar: sterke leather gear op elk level, armor kits, en de Camp Tent uit het kampeersysteem die het levelen versnelt. **Engineering** brengt gadgets en explosieven voor meer schade. **Herbalism** met **Alchemy** geeft je elixirs, potions en flasks. Voor een poisonbuild, zie de [gids voor de Assassination Rogue](/nl/classes/rogue/assassination/), en voor bleeds de [gids voor de Subtlety Rogue](/nl/classes/rogue/subtlety/).

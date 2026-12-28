@@ -3,7 +3,7 @@ title: "Assassination Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue: poison builds, Venom and rotation"
 description: "The Assassination Rogue in WoW Forever: Venom and Shank, Mutilate from level 40, the Rogue level build, the rotation, Energy, poisons and races."
 short: "Assassination Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: en
 faq:
   - q: "Is Assassination Rogue good in WoW Forever?"
@@ -21,6 +21,8 @@ faq:
   - q: "Is there a level 60 build?"
     a: "Yes. For raids and dungeons there is one build, 31/19/1, with Mutilate, Seal Fate and Cold Blood. For PvP we recommend a Death Mark build, 0/19/32 or 5/15/31; for burst there are 16/14/21 with Backstab and 31/8/12 with Mutilate. They all open in our talent calculator."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
   - name: "Wowhead, talent builds"
@@ -35,7 +37,7 @@ The Assassination Rogue in WoW Forever is the poisoner. Venom makes your poisons
 | | |
 |---|---|
 | Role | Melee damage with daggers and poisons |
-| Build at level 60 | |
+| Build at level 60 | 31/19/1 |
 | Key talents | Malice, Ruthlessness, Improved Slice and Dice, Improved Poisons, Venom, Mutilate |
 | Strength | Very high damage that scales with every level, lots of crowd control |
 | Weakness | A busy rotation, needs gear |
@@ -89,7 +91,7 @@ The [Rogue level build](/leveling/rogue/) gives the talent for every level from 
 | **Relentless Strikes** | At 3/5: a 12% chance per Combo Point to get 25 Energy back after a finishing move |
 | **Improved Expose Armor** | Cheaper Expose Armor and 2 Combo Points back at 5 points. Optional, but your group will thank you |
 | **Lethality** | A 20% bigger critical strike damage bonus for Sinister Strike, Backstab and Mutilate at 2/2, even better with Remorseless Attacks |
-| **Cold Blood** | 100% critical strike chance for your next Ambush or Mutilate |
+| **Cold Blood** | 100% critical strike chance for your next Eviscerate, Mutilate or Ambush. Save it for Eviscerate |
 | **Improved Poisons** | More poison applications and fewer used charges |
 | **Venom** | Shank raises your poison damage by 30% and your chance to apply poisons by 20% for 6 seconds |
 | **Mutilate** | Your Combo Point generator with two daggers from level 40, in the seventh row. Hits very hard with the right gear |
@@ -104,16 +106,24 @@ The [Rogue level build](/leveling/rogue/) gives the talent for every level from 
 4. Eviscerate at 5 Combo Points, or with what you have when the target is almost dead.
 5. Kick every cast, Evasion when you take the hits, Vanish when you need to get away.
 
-**Bosses**
-1. Open from Stealth with Ambush.
-2. Sinister Strike, or Mutilate from level 40, as your generator, and Shank on cooldown.
-3. Expose Armor as soon as you can.
-4. Then Slice and Dice as soon as you can.
-5. Refresh Expose Armor and Slice and Dice before they run out. Expose Armor comes first, because it is shorter.
-6. Spare Combo Points go into Eviscerate, or Kidney Shot if the boss can be stunned.
-7. Vanish and Ambush for burst, Kick on every cast, Feint when your threat gets too high.
+**Opener on bosses, level 60**
+1. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, unless you need it later in the fight.
+2. Mutilate.
+3. Vanish, then Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Mutilate to 4 or 5 Combo Points.
+7. Cold Blood and Eviscerate. If the fight is too short for a second Cold Blood, wait for 5 Combo Points.
 
-**Packs.** The Rogue has no area attacks. Kill one target at a time and never switch targets while you build Combo Points: they stay on the old target.
+**Bosses**
+1. Keep Slice and Dice up all the time and cast it at 1 Combo Point. The first point gives the most time, every extra point adds only 3 seconds.
+2. Build with Mutilate, or with Sinister Strike before level 40.
+3. Spend the other Combo Points on Eviscerate, from 3 points: Relentless Strikes then often gives Energy back.
+4. Use Shank on cooldown: it gives Energy and makes your poisons stronger through Venom.
+5. Use <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> for extra Eviscerates.
+6. Expose Armor at 5 Combo Points is optional, for groups with a lot of melee damage. Kick every cast, and Feint when your threat gets too high.
+
+**Packs.** The Rogue has no area attacks. Kill one target at a time and never switch targets while you build Combo Points: they stay on the old target. For fights with several targets, switch to [Combat](/classes/rogue/combat/) with Blade Flurry.
 
 Venom works through Shank, so keep Shank on cooldown in every fight.
 
@@ -124,7 +134,7 @@ Venom works through Shank, so keep Shank on cooldown in every fight.
 - **Sap** incapacitates a target from Stealth for a long time. Use it to pull one enemy from a pack.
 - **Kick** interrupts almost every cast in the game.
 - **Expose Armor** lowers the Armor of the target for you and your group.
-- **Cold Blood** for a sure critical strike with Ambush or Mutilate.
+- **Cold Blood** for a sure critical strike, best with a 5-point Eviscerate.
 - **Gouge** incapacitates and stops your auto attack, to buy time for Energy or cooldowns.
 - **Blind** later on, to take a dangerous enemy out of the fight.
 - **Crippling Poison** slows, **Mind-numbing Poison** makes casts slower and **Wound Poison** lowers healing.

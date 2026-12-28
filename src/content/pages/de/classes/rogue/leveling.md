@@ -3,7 +3,7 @@ title: "Rogue leveln in WoW Forever: der Guide"
 metaTitle: "WoW Forever Rogue-Levelguide: Builds für jede Spec bis 60"
 description: "So levelst du einen Rogue in WoW Forever: Builds für Level 60 für Assassination, Combat und Subtlety, Rotation, wichtige Level, Giftquests, Waffen und Berufe."
 short: "Rogue leveln"
-updated: 2026-11-23
+updated: 2026-12-28
 lang: de
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Gibt es einen Build für Level 60?"
     a: "Ja. Der Level-Build für den Rogue gibt ein Talent für jedes Level von 10 bis 60, ein Combat-Build mit 15/36/0. Jeder Spec-Guide hat zusätzlich eigene Builds für Level 60."
 sources:
+  - name: "Wowhead, Rogue leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 video: "Zo8LDKebNxM"
@@ -61,6 +63,8 @@ Werte auf diesen Leveln: Agility, dann Attack Power, Strength, Stamina und Rüst
 ### Talent-Builds
 
 Der [Level-Build für den Rogue](/de/leveling/rogue/) gibt das Talent für jedes Level von 10 bis 60: ein Combat-Build, 15/36/0, mit Adrenaline Rush auf 60.
+
+Setz deine ersten 4 Punkte in Efficient Strikes und Remorseless Attacks: ein billigeres Sinister Strike und 40 % mehr kritische Trefferchance für deinen nächsten Generator nach einem Kill. Auf Level 20 lohnt es sich, die Talente neu zu verteilen: zuerst Riposte, dann wieder 2 Punkte in Remorseless Attacks. Riposte trifft hart für wenig Energie und entwaffnet den Gegner 6 Sekunden lang. [Dieser Weg als Build für Level 60, 16/35/0](/de/talents/rogue/?t=02510320201-3200330112012321551).
 
 Für Level 60 hat jeder Spec-Guide eigene Builds für Raids, Leveln und PvP: [Assassination](/de/classes/rogue/assassination/), [Combat](/de/classes/rogue/combat/) und [Subtlety](/de/classes/rogue/subtlety/).
 
@@ -104,7 +108,13 @@ Auf Level 20 lehrt dich eine Reihe von Klassenquests die Poisons.
 | 4 | <a href="https://www.wowhead.com/forever/quest=2608">The Touch of Zanzil</a> | <a href="https://www.wowhead.com/forever/quest=2479">Hinott's Assistance</a> |
 | 5 | <a href="https://www.wowhead.com/forever/quest=2609">The Touch of Zanzil</a> | <a href="https://www.wowhead.com/forever/quest=2480">Hinott's Assistance</a> |
 
-Ob über Level 30 weitere Klassenquests mit Gegenständen als Belohnung kommen, ist noch nicht bekannt.
+Die Giftreihe gibt dir auch <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a>. Spätere Klassenquests haben Gegenstände als Belohnung, und jede beginnt erst nach der vorigen:
+
+| Klassenquest | Belohnung |
+|---|---|
+| <a href="https://www.wowhead.com/forever/quest=78307">The Horn of Xelthos</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277210"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyrewood Signet Ring</a>, ein Ring, der bis Ende 30 oder Anfang 40 hält |
+| <a href="https://www.wowhead.com/forever/quest=78699">The Eye of Bhossca</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277246"><img class="wf-wh__icon" src="/wh/inv_sword_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ruby-Adorned Blade</a>, eine starke Waffe |
+| <a href="https://www.wowhead.com/forever/quest=80411">The Talisman of Kazdor</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=219343"><img class="wf-wh__icon" src="/wh/inv_misc_cape_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filcher's Cowl</a> |
 
 Jeden Schritt beider Reihen, mit der Schwäche jedes harten Gegners, zeigt der [Guide zu den Poisons](/de/classes/rogue/poisons/).
 

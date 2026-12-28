@@ -3,7 +3,7 @@ title: "Combat Rogue dans WoW Forever : le guide"
 metaTitle: "WoW Forever Combat Rogue : builds Hack and Slash jusqu'au 60"
 description: "Le Combat Rogue dans WoW Forever : Hack and Slash pour chaque type d'arme, deux builds niveau 60 (standard et dagues), Blade Flurry, Adrenaline Rush, Énergie, poisons et races."
 short: "Combat Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: fr
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Quelle race choisir pour un Combat Rogue ?"
     a: "Human pour l'Alliance, pour 1 % de critique, et Orc pour la Horde, pour 10 % de puissance d'attaque avec Blood Fury. Night Elf et Troll sont les seconds choix."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talents"
@@ -29,7 +31,7 @@ sources:
   - name: "Mobalytics, Rogue PvP guide"
     url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
-Le Combat Rogue de WoW Forever inflige d'énormes dégâts en attaques automatiques et a une forte pointe de dégâts avec Blade Flurry et Adrenaline Rush. Forever réunit toutes les anciennes spécialisations d'arme en un seul talent, Hack and Slash, donc chaque type d'arme marche désormais. Les poisons peuvent faire des critiques et évoluent avec la puissance d'attaque, et Combat est la seule spécialisation de Rogue qui frappe plusieurs cibles. Ce guide couvre un build niveau 60, deux builds niveau 60, la rotation, l'Énergie, les poisons, les stats et les races.
+Le Combat Rogue de WoW Forever inflige d'énormes dégâts en attaques automatiques et a une forte pointe de dégâts avec Blade Flurry et Adrenaline Rush. Forever réunit toutes les anciennes spécialisations d'arme en un seul talent, Hack and Slash, donc chaque type d'arme marche désormais. Les poisons peuvent faire des critiques et évoluent avec la puissance d'attaque, et Combat est la seule spécialisation de Rogue qui frappe plusieurs cibles. Ce guide couvre les builds niveau 60, l'ouverture, la rotation, l'Énergie, les poisons, les stats et les races.
 
 | | |
 |---|---|
@@ -114,7 +116,7 @@ Le build Backstab, 16/14/21, est fait pour le burst : Cold Blood, Preparation et
 | **Flawless Execution** | Eviscerate coûte 15 Énergie de moins |
 | **Efficient Strikes** | Sinister Strike et Hemorrhage coûtent 5 Énergie de moins |
 | **Dual Wield Specialization** | Votre arme en main gauche inflige 50 % de dégâts en plus à 2/2 |
-| **Hack and Slash** | Épées et haches : 5 % de chances de frapper une fois de plus. Dagues et armes de pugilat : plus de critique. Masses : 15 % de pénétration d'armure |
+| **Hack and Slash** | Épées et haches : 5 % de chances d'un coup de plus, toujours avec la main droite. Seuls les coups d'épée ou de hache le déclenchent. Dagues et armes de pugilat : 5 % de critique, seulement pour la main qui en porte une. Masses : 15 % de pénétration d'armure pour les deux armes, même avec une seule masse |
 | **Blade Flurry** | 20 % de vitesse d'attaque en plus, et vos attaques touchent aussi un ennemi proche, pendant 15 secondes |
 | **Weapon Expertise** | Vos attaques sont esquivées et parées 2 % moins souvent |
 | **Aggression** | Sinister Strike et Eviscerate infligent 30 % de dégâts en plus |
@@ -123,16 +125,27 @@ Le build Backstab, 16/14/21, est fait pour le burst : Cold Blood, Preparation et
 
 ## Rotation
 
+### Ouverture
+
+1. Buvez <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a> et utilisez Blade Flurry, sauf si vous en avez besoin plus tard dans le combat.
+2. Sinister Strike, ou Backstab dans le build dagues.
+3. Vanish, puis Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Adrenaline Rush. Le build Venom ne l'a pas.
+7. Sinister Strike jusqu'à 5 points de combo, ou Backstab jusqu'à 4 ou 5.
+8. Cold Blood et Eviscerate. Le build dagues n'a pas Cold Blood.
+
 ### Mono-cible
 
-1. Entrez en Stealth.
-2. Ouvrez avec Ambush dans le build dagues, ou avec Garrote ou Cheap Shot avec une autre arme.
-3. Utilisez Sinister Strike comme générateur, ou Backstab dans le build dagues.
-4. Utilisez Blade Flurry dès qu'il est prêt.
-5. Utilisez Adrenaline Rush pour une pointe de dégâts, avec Blade Flurry quand c'est possible.
-6. À 5 points de combo, lancez Slice and Dice et renouvelez-le quand il expire.
-7. Dans les longs combats, lancez Expose Armor aux 5 points de combo suivants.
-8. Dépensez le reste en Eviscerate jusqu'à ce que Slice and Dice ou Expose Armor doive être renouvelé.
+1. Gardez Slice and Dice toujours actif et lancez-le avec le moins de points de combo possible. Le premier point donne le plus de temps, chaque point de plus n'ajoute que 3 secondes.
+2. Montez vos points avec Sinister Strike, ou Backstab dans le build dagues.
+3. Dépensez les autres points de combo en Eviscerate, dès 4 points dans le build dagues. Dans les longs combats, Expose Armor à 5 points aide tout le groupe.
+4. Utilisez Shank dès qu'il est prêt, pour l'Énergie.
+5. Utilisez Blade Flurry et Adrenaline Rush ensemble : plus d'Énergie pendant que vos attaques touchent deux fois.
+6. Utilisez <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> quand Adrenaline Rush est fini et que votre Énergie est vide.
+
+Le build standard et le build Venom font à peu près les mêmes dégâts, le build dagues est légèrement derrière. Une dague en main droite avec une masse en main gauche est très forte pour Backstab : plus de critiques et 15 % de pénétration d'armure.
 
 ### Plusieurs monstres
 
@@ -146,7 +159,7 @@ Sinister Strike reste votre générateur jusqu'au niveau 60, sauf avec des dague
 
 ## Énergie
 
-L'Énergie revient désormais de façon continue, 10 points par seconde. Adrenaline Rush double cela à 20 par seconde pendant 15 secondes, et Thistle Tea en rend une grosse quantité. Shank, dès le niveau 24, coûte 5 Énergie et en rend 15 toutes les 10 secondes : utilisez-le dès qu'il est prêt. N'utilisez jamais de générateur à 5 points de combo, ne finissez pas avec trop peu de points, et ne dépensez pas d'Énergie en Kick, Feint, Gouge ou Blind sans raison.
+L'Énergie revient désormais de façon continue, 10 points par seconde. Adrenaline Rush double cela à 20 par seconde pendant 15 secondes, et Thistle Tea en rend une grosse quantité. Shank, dès le niveau 24, coûte 5 Énergie et en rend 15 toutes les 10 secondes : utilisez-le dès qu'il est prêt. N'utilisez jamais de générateur à 5 points de combo, n'utilisez pas Eviscerate avec trop peu de points, et ne dépensez pas d'Énergie en Kick, Feint, Gouge ou Blind sans raison.
 
 ## Poisons
 
@@ -217,4 +230,4 @@ Au niveau 60, l’ordre est : toucher jusqu’à 8 %, expertise jusqu’à 6,5 %
 | Horde | Undead | Meilleur en PvP ; Cannibalize fait gagner du temps en monde ouvert |
 | Horde | Skyborne | 2 % de hâte avec Wind Blessed |
 
-**Leatherworking** avec Skinning est le meilleur duo : un bon équipement en cuir à tous les niveaux, des kits d'armure, et la Camp Tent du camping qui accélère le leveling. **Engineering** apporte gadgets et explosifs pour plus de dégâts. **Herbalism** avec **Alchemy** vous donne élixirs, potions et flacons. Pour un build aux poisons, voyez le [guide de l'Assassination Rogue](/fr/classes/rogue/assassination/), et pour Ambush et saignements le [guide du Subtlety Rogue](/fr/classes/rogue/subtlety/).
+**Leatherworking** avec Skinning est le meilleur duo : un bon équipement en cuir à tous les niveaux, des kits d'armure, et la Camp Tent du camping qui accélère le leveling. **Engineering** apporte gadgets et explosifs pour plus de dégâts. **Herbalism** avec **Alchemy** vous donne élixirs, potions et flacons. Pour un build aux poisons, voyez le [guide de l'Assassination Rogue](/fr/classes/rogue/assassination/), et pour les saignements le [guide du Subtlety Rogue](/fr/classes/rogue/subtlety/).

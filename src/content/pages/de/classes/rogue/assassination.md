@@ -3,7 +3,7 @@ title: "Assassination-Rogue-Guide für WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue: Gift-Builds, Venom und Rotation"
 description: "Der Assassination Rogue in WoW Forever: Venom und Shank, Mutilate ab Level 40, der Level-Build für den Rogue, Rotation, Energie und Gifte."
 short: "Assassination Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: de
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Gibt es einen Build für Level 60?"
     a: "Ja. Für Raids und Dungeons gibt es einen Build, 31/19/1, mit Mutilate, Seal Fate und Cold Blood. Für PvP empfehlen wir einen Death-Mark-Build, 0/19/32 oder 5/15/31; für Burst gibt es 16/14/21 mit Backstab und 31/8/12 mit Mutilate. Alle öffnen sich in unserem Talentrechner."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
   - name: "Wowhead, Talent-Builds"
@@ -36,7 +38,7 @@ Der Assassination Rogue in WoW Forever ist der Giftmischer. Venom macht deine Gi
 | | |
 |---|---|
 | Rolle | Nahkampfschaden mit Dolchen und Giften |
-| Build auf Level 60 | |
+| Build auf Level 60 | 31/19/1 |
 | Wichtige Talente | Malice, Ruthlessness, Improved Slice and Dice, Improved Poisons, Venom, Mutilate |
 | Stärke | Sehr hoher Schaden, der mit jedem Level wächst, viel Kontrolle |
 | Schwäche | Eine anspruchsvolle Rotation, braucht Ausrüstung |
@@ -90,7 +92,7 @@ Der [Level-Build für den Rogue](/de/leveling/rogue/) gibt das Talent für jedes
 | **Relentless Strikes** | Auf 3/5: 12 % Chance pro Combopunkt, nach einem Finishing Move 25 Energie zurückzubekommen |
 | **Improved Expose Armor** | Billigeres Expose Armor und 2 Combopunkte zurück bei 5 Punkten. Optional, aber deine Gruppe wird dir danken |
 | **Lethality** | Bei 2/2 20 % mehr Bonus auf kritischen Schaden für Sinister Strike, Backstab und Mutilate, mit Remorseless Attacks noch besser |
-| **Cold Blood** | 100 % kritische Trefferchance für dein nächstes Ambush oder Mutilate |
+| **Cold Blood** | 100 % kritische Trefferchance für dein nächstes Eviscerate, Mutilate oder Ambush. Spar es für Eviscerate |
 | **Improved Poisons** | Mehr Giftanwendungen und weniger verbrauchte Ladungen |
 | **Venom** | Shank erhöht deinen Giftschaden um 30 % und deine Chance, Gifte aufzutragen, um 20 %, für 6 Sekunden |
 | **Mutilate** | Dein Combopunkt-Generator mit zwei Dolchen ab Level 40, in der siebten Reihe. Trifft mit der richtigen Ausrüstung sehr hart |
@@ -105,16 +107,24 @@ Der [Level-Build für den Rogue](/de/leveling/rogue/) gibt das Talent für jedes
 4. Eviscerate bei 5 Combopunkten, oder mit dem, was du hast, wenn das Ziel fast tot ist.
 5. Kick auf jeden Zauber, Evasion, wenn du die Treffer abbekommst, Vanish, wenn du weg musst.
 
-**Bosse**
-1. Eröffne aus Stealth mit Ambush.
-2. Sinister Strike, oder Mutilate ab Level 40, als Generator, und Shank, sobald er bereit ist.
-3. Expose Armor so früh wie möglich.
-4. Dann Slice and Dice so früh wie möglich.
-5. Erneuere Expose Armor und Slice and Dice, bevor sie auslaufen. Expose Armor zuerst, weil es kürzer hält.
-6. Übrige Combopunkte gehen in Eviscerate, oder in Kidney Shot, wenn der Boss betäubt werden kann.
-7. Vanish und Ambush für Burst, Kick auf jeden Zauber, Feint, wenn deine Bedrohung zu hoch wird.
+**Opener gegen Bosse, Level 60**
+1. Trink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, außer du brauchst es später im Kampf.
+2. Mutilate.
+3. Vanish, dann Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Mutilate bis 4 oder 5 Combopunkte.
+7. Cold Blood und Eviscerate. Ist der Kampf zu kurz für ein zweites Cold Blood, warte auf 5 Combopunkte.
 
-**Gruppen.** Der Rogue hat keine Flächenangriffe. Töte ein Ziel nach dem anderen und wechsle nie das Ziel, während du Combopunkte aufbaust: Sie bleiben auf dem alten Ziel.
+**Bosse**
+1. Halte Slice and Dice immer aktiv und wirke es bei 1 Combopunkt. Der erste Punkt bringt die meiste Zeit, jeder weitere nur 3 Sekunden.
+2. Baue mit Mutilate auf, oder vor Level 40 mit Sinister Strike.
+3. Gib die übrigen Combopunkte für Eviscerate aus, ab 3 Punkten: Relentless Strikes gibt dann oft Energie zurück.
+4. Nutze Shank, sobald es bereit ist: Es gibt Energie und stärkt über Venom deine Gifte.
+5. Nutze <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> für zusätzliche Eviscerates.
+6. Expose Armor bei 5 Combopunkten ist optional, für Gruppen mit viel Nahkampfschaden. Kick auf jeden Zauber, und Feint, wenn deine Bedrohung zu hoch wird.
+
+**Gruppen.** Der Rogue hat keine Flächenangriffe. Töte ein Ziel nach dem anderen und wechsle nie das Ziel, während du Combopunkte aufbaust: Sie bleiben auf dem alten Ziel. Für Kämpfe mit mehreren Zielen wechselst du zu [Combat](/de/classes/rogue/combat/) mit Blade Flurry.
 
 Venom wirkt über Shank, also nutze Shank in jedem Kampf, sobald er bereit ist.
 
@@ -125,7 +135,7 @@ Venom wirkt über Shank, also nutze Shank in jedem Kampf, sobald er bereit ist.
 - **Sap** setzt ein Ziel aus Stealth lange außer Gefecht. Nutze es, um einen Gegner aus einer Gruppe zu holen.
 - **Kick** unterbricht fast jeden Zauber im Spiel.
 - **Expose Armor** senkt die Rüstung des Ziels für dich und deine Gruppe.
-- **Cold Blood** für einen sicheren kritischen Treffer mit Ambush oder Mutilate.
+- **Cold Blood** für einen sicheren kritischen Treffer, am besten mit einem Eviscerate bei 5 Punkten.
 - **Gouge** setzt außer Gefecht und stoppt deinen automatischen Angriff, um Zeit für Energie oder Abklingzeiten zu gewinnen.
 - **Blind** später, um einen gefährlichen Gegner aus dem Kampf zu nehmen.
 - **Crippling Poison** verlangsamt, **Mind-numbing Poison** verlängert Zauber und **Wound Poison** senkt Heilung.

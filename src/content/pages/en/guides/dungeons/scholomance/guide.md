@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Scholomance guide for WoW Forever: route, keys and bosses"
 description: "How to run Scholomance in WoW Forever: the Skeleton Key, the Viewing Room Key, the six rooms of the Barov Family Vault and every boss up to Darkmaster Gandling."
 short: "Guide"
-updated: 2026-12-26
+updated: 2026-12-28
 lang: en
 sources:
   - name: "Warcraft Tavern"
@@ -56,7 +56,7 @@ Clear the room first. Keep the tank in sight of the healer, also when he fears. 
 
 ### Kormok (summoned)
 
-Kormok is not part of a normal run. Players on the Tier 0.5 quest chain summon him in the room of Ras Frostwhisper with a <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22052"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Beckoning</a>, and he drops a piece of Lord Valthalak's amulet. Every step is in the [Dungeon Set 2 guide](/guides/dungeon-set-2/).
+Kormok is not part of a normal run. Players on the Tier 0.5 quest chain summon him in the room of Ras Frostwhisper with a <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22052"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Beckoning</a>, and he drops a piece of Lord Valthalak's amulet. He casts Shadow Bolt Volley, Bone Shield and Bloodlust. Every step is in the [Dungeon Set 2 guide](/guides/dungeon-set-2/).
 
 ### The six rooms of the vault
 
@@ -73,6 +73,6 @@ He appears when the six are dead, and attacks right away. He teleports players i
 
 ## What is not known yet
 
-- **The rewards** of <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a> and <a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>.
-- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
+- **The reward** of <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a>.
+- **<a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>**: you choose a reward, but whether <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=14002"><img class="wf-wh__icon" src="/wh/inv_shield_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darrowshire Strongguard</a> is part of that choice or comes on top, is not confirmed.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them.

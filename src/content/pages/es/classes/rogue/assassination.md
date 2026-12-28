@@ -3,7 +3,7 @@ title: "Guía del Assassination Rogue en WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue: builds de venenos, Venom y rotación"
 description: "El Assassination Rogue en WoW Forever: Venom y Shank, Mutilate desde el nivel 40, la build de nivel del Rogue, la rotación y los venenos."
 short: "Assassination Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: es
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "¿Hay una build para nivel 60?"
     a: "Sí. Para bandas y mazmorras hay una build, 31/19/1, con Mutilate, Seal Fate y Cold Blood. Para PvP recomendamos una build de Death Mark, 0/19/32 o 5/15/31; para el burst están 16/14/21 con Backstab y 31/8/12 con Mutilate. Todas se abren en nuestra calculadora de talentos."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talentos"
@@ -36,7 +38,7 @@ El Assassination Rogue de WoW Forever es el envenenador. Venom refuerza tus vene
 | | |
 |---|---|
 | Rol | Daño cuerpo a cuerpo con dagas y venenos |
-| Build a nivel 60 | |
+| Build a nivel 60 | 31/19/1 |
 | Talentos clave | Malice, Ruthlessness, Improved Slice and Dice, Improved Poisons, Venom, Mutilate |
 | Fuerte en | Daño muy alto que crece con cada nivel, mucho control de masas |
 | Débil en | Una rotación intensa, necesita equipo |
@@ -90,7 +92,7 @@ La [build de nivel del Rogue](/es/leveling/rogue/) da el talento de cada nivel d
 | **Relentless Strikes** | A 3/5: un 12% de probabilidad por punto de combo de recuperar 25 de energía tras un remate |
 | **Improved Expose Armor** | Expose Armor más barato y 2 puntos de combo de vuelta con 5 puntos. Opcional, pero tu grupo te lo agradecerá |
 | **Lethality** | Un 20% más de bonificación al daño crítico para Sinister Strike, Backstab y Mutilate a 2/2, aún mejor con Remorseless Attacks |
-| **Cold Blood** | Un 100% de crítico para tu próximo Ambush o Mutilate |
+| **Cold Blood** | Un 100% de crítico para tu próximo Eviscerate, Mutilate o Ambush. Guárdalo para Eviscerate |
 | **Improved Poisons** | Más aplicaciones de veneno y menos cargas gastadas |
 | **Venom** | Shank sube tu daño de veneno un 30% y tu probabilidad de aplicar venenos un 20% durante 6 segundos |
 | **Mutilate** | Tu generador de puntos de combo con dos dagas desde el nivel 40, en la séptima fila. Golpea muy fuerte con el equipo adecuado |
@@ -105,16 +107,24 @@ La [build de nivel del Rogue](/es/leveling/rogue/) da el talento de cada nivel d
 4. Eviscerate con 5 puntos de combo, o con los que tengas si el objetivo está casi muerto.
 5. Kick en cada lanzamiento, Evasion cuando recibas los golpes, Vanish cuando tengas que escapar.
 
-**Jefes**
-1. Abre desde Stealth con Ambush.
-2. Sinister Strike, o Mutilate desde el nivel 40, como generador, y Shank en cuanto esté listo.
-3. Expose Armor lo antes posible.
-4. Luego Slice and Dice lo antes posible.
-5. Renueva Expose Armor y Slice and Dice antes de que expiren. Expose Armor primero, porque dura menos.
-6. Los puntos de combo sobrantes van a Eviscerate, o a Kidney Shot si el jefe se puede aturdir.
-7. Vanish y Ambush para la ráfaga, Kick en cada lanzamiento, Feint cuando tu amenaza suba demasiado.
+**Apertura contra jefes, nivel 60**
+1. Bebe <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, salvo que la necesites más tarde en el combate.
+2. Mutilate.
+3. Vanish y luego Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Mutilate hasta 4 o 5 puntos de combo.
+7. Cold Blood y Eviscerate. Si el combate es demasiado corto para un segundo Cold Blood, espera a tener 5 puntos de combo.
 
-**Grupos de enemigos.** El Rogue no tiene ataques en área. Mata un objetivo cada vez y nunca cambies de objetivo mientras acumulas puntos de combo: se quedan en el objetivo anterior.
+**Jefes**
+1. Mantén Slice and Dice siempre activo y lánzalo con 1 punto de combo. El primer punto da más tiempo, cada punto extra solo añade 3 segundos.
+2. Genera puntos con Mutilate, o con Sinister Strike antes del nivel 40.
+3. Gasta los demás puntos de combo en Eviscerate, desde 3 puntos: Relentless Strikes devuelve entonces energía a menudo.
+4. Usa Shank en cuanto esté listo: da energía y refuerza tus venenos gracias a Venom.
+5. Usa <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> para lanzar más Eviscerate.
+6. Expose Armor con 5 puntos de combo es opcional, para grupos con mucho daño cuerpo a cuerpo. Kick en cada lanzamiento, y Feint cuando tu amenaza suba demasiado.
+
+**Grupos de enemigos.** El Rogue no tiene ataques en área. Mata un objetivo cada vez y nunca cambies de objetivo mientras acumulas puntos de combo: se quedan en el objetivo anterior. Para combates con varios objetivos, cambia a [Combat](/es/classes/rogue/combat/) con Blade Flurry.
 
 Venom funciona a través de Shank, así que usa Shank en cuanto esté listo en cada combate.
 
@@ -125,7 +135,7 @@ Venom funciona a través de Shank, así que usa Shank en cuanto esté listo en c
 - **Sap** incapacita a un objetivo desde Stealth durante mucho tiempo. Úsalo para sacar a un enemigo de un grupo.
 - **Kick** interrumpe casi cualquier lanzamiento del juego.
 - **Expose Armor** reduce la armadura del objetivo para ti y tu grupo.
-- **Cold Blood** para un crítico seguro con Ambush o Mutilate.
+- **Cold Blood** para un crítico seguro, mejor con un Eviscerate de 5 puntos.
 - **Gouge** incapacita y detiene tu ataque automático, para ganar tiempo para la energía o los tiempos de reutilización.
 - **Blind** más adelante, para sacar del combate a un enemigo peligroso.
 - **Crippling Poison** ralentiza, **Mind-numbing Poison** alarga los lanzamientos y **Wound Poison** reduce la curación.

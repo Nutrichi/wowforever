@@ -3,7 +3,7 @@ title: "Rogue levelen in WoW Forever: de gids"
 metaTitle: "WoW Forever Rogue levelgids: builds voor elke spec tot 60"
 description: "Zo level je een Rogue in WoW Forever: builds voor level 60 voor Assassination, Combat en Subtlety, de rotatie, belangrijke levels, gifquests, wapens en beroepen."
 short: "Rogue levelen"
-updated: 2026-11-23
+updated: 2026-12-28
 lang: nl
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Is er een build voor level 60?"
     a: "Ja. De levelbuild voor de Rogue geeft een talent voor elk level van 10 tot 60, een Combat-build met 15/36/0. Elke specgids heeft daarnaast eigen builds voor level 60."
 sources:
+  - name: "Wowhead, Rogue leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 video: "Zo8LDKebNxM"
@@ -61,6 +63,8 @@ Stats op deze levels: Agility, dan Attack Power, Strength, Stamina en armor.
 ### Talentbuilds
 
 De [levelbuild voor de Rogue](/nl/leveling/rogue/) geeft het talent voor elk level van 10 tot 60: een Combat-build, 15/36/0, met Adrenaline Rush op 60.
+
+Zet je eerste 4 punten in Efficient Strikes en Remorseless Attacks: een goedkopere Sinister Strike, en 40% meer critical strike chance op je volgende builder na een kill. Op level 20 loont het om te respeccen en eerst Riposte te nemen, en daarna weer 2 punten in Remorseless Attacks te zetten. Riposte slaat hard voor weinig Energy en ontwapent de vijand 6 seconden. [Deze route als build voor level 60, 16/35/0](/nl/talents/rogue/?t=02510320201-3200330112012321551).
 
 Voor level 60 heeft elke specgids zijn eigen builds voor raids, levelen en PvP: [Assassination](/nl/classes/rogue/assassination/), [Combat](/nl/classes/rogue/combat/) en [Subtlety](/nl/classes/rogue/subtlety/).
 
@@ -104,7 +108,13 @@ Op level 20 leert een reeks classquests je Poisons.
 | 4 | <a href="https://www.wowhead.com/forever/quest=2608">The Touch of Zanzil</a> | <a href="https://www.wowhead.com/forever/quest=2479">Hinott's Assistance</a> |
 | 5 | <a href="https://www.wowhead.com/forever/quest=2609">The Touch of Zanzil</a> | <a href="https://www.wowhead.com/forever/quest=2480">Hinott's Assistance</a> |
 
-Of er boven level 30 meer classquests met items als beloning komen, is nog niet bekend.
+De gifreeks geeft je ook <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a>. Latere classquests hebben items als beloning, en elke quest begint pas na de vorige:
+
+| Classquest | Beloning |
+|---|---|
+| <a href="https://www.wowhead.com/forever/quest=78307">The Horn of Xelthos</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277210"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyrewood Signet Ring</a>, een ring die tot eind de 30 of begin de 40 meegaat |
+| <a href="https://www.wowhead.com/forever/quest=78699">The Eye of Bhossca</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277246"><img class="wf-wh__icon" src="/wh/inv_sword_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ruby-Adorned Blade</a>, een sterk wapen |
+| <a href="https://www.wowhead.com/forever/quest=80411">The Talisman of Kazdor</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=219343"><img class="wf-wh__icon" src="/wh/inv_misc_cape_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filcher's Cowl</a> |
 
 Elke stap van beide reeksen, met de zwakte van elke lastige mob, staat in de [gids voor de Poisons](/nl/classes/rogue/poisons/).
 

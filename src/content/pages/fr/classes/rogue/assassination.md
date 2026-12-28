@@ -3,7 +3,7 @@ title: "Guide de l’Assassination Rogue dans WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue : builds poisons, Venom et rotation"
 description: "L’Assassination Rogue dans WoW Forever : Venom et Shank, Mutilate au niveau 40, le build de leveling du Rogue, la rotation, l’énergie et les poisons."
 short: "Assassination Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: fr
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Existe-t-il un build pour le niveau 60 ?"
     a: "Oui. Pour les raids et les donjons, il y a un build, 31/19/1, avec Mutilate, Seal Fate et Cold Blood. Pour le PvP, nous conseillons un build Death Mark, 0/19/32 ou 5/15/31 ; pour le burst, il y a 16/14/21 avec Backstab et 31/8/12 avec Mutilate. Tous s'ouvrent dans notre calculateur de talents."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
   - name: "Wowhead, builds de talents"
@@ -36,7 +38,7 @@ L’Assassination Rogue de WoW Forever est l’empoisonneur. Venom renforce vos 
 | | |
 |---|---|
 | Rôle | Dégâts en mêlée avec dagues et poisons |
-| Build au niveau 60 | |
+| Build au niveau 60 | 31/19/1 |
 | Talents clés | Malice, Ruthlessness, Improved Slice and Dice, Improved Poisons, Venom, Mutilate |
 | Force | Des dégâts très élevés qui grandissent à chaque niveau, beaucoup de contrôle |
 | Faiblesse | Une rotation chargée, a besoin d’équipement |
@@ -90,7 +92,7 @@ Le [build de leveling du Rogue](/fr/leveling/rogue/) donne le talent de chaque n
 | **Relentless Strikes** | À 3/5 : 12 % de chances par point de combo de récupérer 25 d’énergie après un coup de grâce |
 | **Improved Expose Armor** | Expose Armor moins cher et 2 points de combo rendus à 5 points. Optionnel, mais votre groupe vous remerciera |
 | **Lethality** | 20 % de bonus de dégâts critiques en plus pour Sinister Strike, Backstab et Mutilate à 2/2, encore mieux avec Remorseless Attacks |
-| **Cold Blood** | 100 % de critique pour votre prochain Ambush ou Mutilate |
+| **Cold Blood** | 100 % de critique pour votre prochain Eviscerate, Mutilate ou Ambush. Gardez-le pour Eviscerate |
 | **Improved Poisons** | Plus d’applications de poison et moins de charges consommées |
 | **Venom** | Shank augmente vos dégâts de poison de 30 % et vos chances d’appliquer les poisons de 20 % pendant 6 secondes |
 | **Mutilate** | Votre générateur de points de combo avec deux dagues dès le niveau 40, au septième rang. Frappe très fort avec le bon équipement |
@@ -105,16 +107,24 @@ Le [build de leveling du Rogue](/fr/leveling/rogue/) donne le talent de chaque n
 4. Eviscerate à 5 points de combo, ou avec ce que vous avez quand la cible est presque morte.
 5. Kick sur chaque incantation, Evasion quand c’est vous qui prenez les coups, Vanish quand il faut fuir.
 
-**Boss**
-1. Ouvrez depuis Stealth avec Ambush.
-2. Sinister Strike, ou Mutilate dès le niveau 40, comme générateur, et Shank dès qu’il est prêt.
-3. Expose Armor dès que possible.
-4. Puis Slice and Dice dès que possible.
-5. Rafraîchissez Expose Armor et Slice and Dice avant qu’ils expirent. Expose Armor d’abord, car il est plus court.
-6. Les points de combo en trop vont dans Eviscerate, ou dans Kidney Shot si le boss peut être étourdi.
-7. Vanish et Ambush pour le burst, Kick sur chaque incantation, Feint quand votre menace monte trop.
+**Ouverture sur les boss, niveau 60**
+1. Buvez <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, sauf si vous en avez besoin plus tard dans le combat.
+2. Mutilate.
+3. Vanish, puis Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Mutilate jusqu’à 4 ou 5 points de combo.
+7. Cold Blood et Eviscerate. Si le combat est trop court pour un second Cold Blood, attendez 5 points de combo.
 
-**Packs.** Le Rogue n’a pas d’attaque de zone. Tuez une cible à la fois et ne changez jamais de cible pendant que vous accumulez des points de combo : ils restent sur l’ancienne cible.
+**Boss**
+1. Gardez Slice and Dice toujours actif et lancez-le à 1 point de combo. Le premier point donne le plus de temps, chaque point de plus n’ajoute que 3 secondes.
+2. Montez vos points avec Mutilate, ou avec Sinister Strike avant le niveau 40.
+3. Dépensez les autres points de combo en Eviscerate, dès 3 points : Relentless Strikes rend alors souvent de l’énergie.
+4. Utilisez Shank dès qu’il est prêt : il donne de l’énergie et renforce vos poisons grâce à Venom.
+5. Utilisez <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> pour des Eviscerate en plus.
+6. Expose Armor à 5 points de combo est optionnel, pour les groupes avec beaucoup de dégâts en mêlée. Kick sur chaque incantation, et Feint quand votre menace monte trop.
+
+**Packs.** Le Rogue n’a pas d’attaque de zone. Tuez une cible à la fois et ne changez jamais de cible pendant que vous accumulez des points de combo : ils restent sur l’ancienne cible. Pour les combats à plusieurs cibles, passez à [Combat](/fr/classes/rogue/combat/) avec Blade Flurry.
 
 Venom passe par Shank, alors utilisez Shank dès qu’il est prêt dans chaque combat.
 
@@ -125,7 +135,7 @@ Venom passe par Shank, alors utilisez Shank dès qu’il est prêt dans chaque c
 - **Sap** neutralise longtemps une cible depuis Stealth. Utilisez-le pour isoler un ennemi d’un pack.
 - **Kick** interrompt presque toutes les incantations du jeu.
 - **Expose Armor** réduit l’armure de la cible pour vous et votre groupe.
-- **Cold Blood** pour un critique assuré avec Ambush ou Mutilate.
+- **Cold Blood** pour un critique assuré, de préférence avec un Eviscerate à 5 points.
 - **Gouge** neutralise et coupe votre attaque automatique, pour gagner du temps pour l’énergie ou les temps de recharge.
 - **Blind** plus tard, pour sortir un ennemi dangereux du combat.
 - **Crippling Poison** ralentit, **Mind-numbing Poison** ralentit les incantations et **Wound Poison** réduit les soins.

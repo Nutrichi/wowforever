@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: der Guide"
 metaTitle: "WoW Forever Restoration Shaman: Heilbuild, Totems, Mana"
 description: "Der Restoration Shaman in WoW Forever: der Heilbuild für Level 60, Water Shield, Riptide und Chain Heal, Totems, Mana, Werte und Völker."
 short: "Restoration Shaman"
-updated: 2026-12-25
+updated: 2026-12-28
 lang: de
 manual: true
 faq:
@@ -60,20 +60,21 @@ Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 
 ### Raid-Build, 0/17/34
 
-17 Punkte in Enhancement und 34 in Restoration. [Raid-Build im Talentrechner öffnen](/de/talents/shaman/?t=-0550302000002-5330003315013151).
+17 Punkte in Enhancement und 34 in Restoration. [Raid-Build im Talentrechner öffnen](/de/talents/shaman/?t=-2552000100002-5530003115013151).
 
 | Talent | Punkte |
 |---|---|
+| **Earth's Grasp** | 2/2 |
 | **Thundering Strikes** | 5/5 |
 | **Ancestral Knowledge** | 5/5 |
-| **Mental Dexterity** | 3/3 |
-| **Elemental Weapons** | 2/3 |
+| **Guardian Totems** | 2/2 |
+| **Shamanistic Focus** | 1/1 |
 | **Improved Ghost Wolf** | 2/2 |
 | **Improved Healing Wave** | 5/5 |
-| **Tidal Focus** | 3/5 |
+| **Tidal Focus** | 5/5 |
 | **Mindfulness** | 3/3 |
 | **Ancestral Healing** | 3/3 |
-| **Healing Focus** | 3/3 |
+| **Healing Focus** | 1/3 |
 | **Water Shield** | 1/1 |
 | **Tidal Mastery** | 5/5 |
 | **Mana Tide Totem** | 1/1 |
@@ -88,16 +89,16 @@ Der Leveling-Build nimmt zuerst die Talente, die beim Töten allein helfen. [Im 
 
 ### PvP-Build, 0/17/34
 
-Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Talentrechner öffnen](/de/talents/shaman/?t=-2552000100002-5330003315013151).
+Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Talentrechner öffnen](/de/talents/shaman/?t=-2552000100002-3530003315013151).
 
-Ein anderer Raid-Build setzt 41 Punkte in Restoration und nur 10 in Enhancement (0/10/41). [Im Talentrechner öffnen](/de/talents/shaman/?t=-055-5530003315513151).
+Ein anderer Raid-Build setzt 41 Punkte in Restoration und nur 10 in Enhancement (0/10/41). Restorative Totems stärkt dein Mana Spring Totem und dein Healing Stream Totem, du heilst also mehr. Dafür verlierst du den sofortigen Ghost Wolf, der auch drinnen wirkt: Nimm den Build für Kämpfe mit wenig Bewegung. [Im Talentrechner öffnen](/de/talents/shaman/?t=-055-5530003315513151).
 
 ## Was die wichtigsten Talente tun
 
 | Talent | Was es in Forever tut |
 |---|---|
 | **Improved Healing Wave** | Healing Wave wirkt 0,5 Sekunden schneller |
-| **Tidal Focus** | Bei 3/5: Heilzauber kosten 6 % weniger Mana, und 3 % mehr Trefferchance |
+| **Tidal Focus** | Bei 5/5: Heilzauber kosten 10 % weniger Mana, und 5 % mehr Trefferchance |
 | **Mindfulness** | 50 % deiner Manaregeneration laufen beim Zaubern weiter |
 | **Ancestral Healing** | Eine kritische Heilung erhöht die Rüstung des Ziels 15 Sekunden lang um 25 % |
 | **Water Shield** | Drei Wasserkugeln; ein Treffer auf dich oder ein kritischer Zauber gibt pro Kugel 2 % deines maximalen Manas zurück |

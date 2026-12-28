@@ -3,7 +3,7 @@ title: "Combat Rogue guide for WoW Forever"
 metaTitle: "WoW Forever Combat Rogue: Hack and Slash builds to level 60"
 description: "The Combat Rogue in WoW Forever: Hack and Slash for every weapon type, two level 60 builds (standard and daggers), Blade Flurry, Adrenaline Rush, Energy, poisons and races."
 short: "Combat Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: en
 faq:
   - q: "Is Combat Rogue good in WoW Forever?"
@@ -19,6 +19,8 @@ faq:
   - q: "Which race is best for a Combat Rogue?"
     a: "Human for the Alliance, for 1% critical strike chance, and Orc for the Horde, for 10% attack power from Blood Fury. Night Elf and Troll are the second choices."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/enchants-consumables-pve-dps"
   - name: "Wowhead, talent builds"
@@ -28,7 +30,7 @@ sources:
   - name: "Mobalytics, Rogue PvP guide"
     url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
-The Combat Rogue in WoW Forever deals huge damage with auto attacks and has a strong burst with Blade Flurry and Adrenaline Rush. Forever folds all old weapon specializations into one talent, Hack and Slash, so every weapon type now works. Poisons can land critical strikes and scale with attack power, and Combat is the only Rogue spec that can cleave. This guide covers a level 60 build, two level 60 builds, the rotation, Energy, poisons, stats and races.
+The Combat Rogue in WoW Forever deals huge damage with auto attacks and has a strong burst with Blade Flurry and Adrenaline Rush. Forever folds all old weapon specializations into one talent, Hack and Slash, so every weapon type now works. Poisons can land critical strikes and scale with attack power, and Combat is the only Rogue spec that can cleave. This guide covers the builds for level 60, the opener, the rotation, Energy, poisons, stats and races.
 
 | | |
 |---|---|
@@ -113,7 +115,7 @@ The Backstab build, 16/14/21, is made for burst: Cold Blood, Preparation and Pre
 | **Flawless Execution** | Eviscerate costs 15 Energy less |
 | **Efficient Strikes** | Sinister Strike and Hemorrhage cost 5 Energy less |
 | **Dual Wield Specialization** | Your off-hand weapon deals 50% more damage at 2/2 |
-| **Hack and Slash** | Swords and axes: 5% chance for an extra swing. Daggers and fist weapons: more critical strike chance. Maces: 15% armor penetration |
+| **Hack and Slash** | Swords and axes: 5% chance for an extra swing, always with the main hand. Only hits with a sword or axe trigger it. Daggers and fist weapons: 5% critical strike chance, only for the hand that holds one. Maces: 15% armor penetration for both weapons, from one mace in either hand |
 | **Blade Flurry** | 20% more attack speed, and your attacks also hit a nearby enemy, for 15 seconds |
 | **Weapon Expertise** | Your attacks are dodged and parried 2% less often |
 | **Aggression** | Sinister Strike and Eviscerate deal 30% more damage |
@@ -122,16 +124,27 @@ The Backstab build, 16/14/21, is made for burst: Cold Blood, Preparation and Pre
 
 ## Rotation
 
+### Opener
+
+1. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a> and use Blade Flurry, unless you need one of them later in the fight.
+2. Sinister Strike, or Backstab in the dagger build.
+3. Vanish, then Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Adrenaline Rush. The Venom build does not have it.
+7. Sinister Strike to 5 Combo Points, or Backstab to 4 or 5.
+8. Cold Blood and Eviscerate. The dagger build does not have Cold Blood.
+
 ### Single target
 
-1. Go into Stealth.
-2. Open with Ambush in the dagger build, or with Garrote or Cheap Shot with any other weapon.
-3. Use Sinister Strike as your generator, or Backstab in the dagger build.
-4. Use Blade Flurry on cooldown.
-5. Use Adrenaline Rush for burst, together with Blade Flurry where you can.
-6. At 5 Combo Points, cast Slice and Dice and renew it when it runs out.
-7. In long fights, cast Expose Armor at the next 5 Combo Points.
-8. Spend the rest on Eviscerate until Slice and Dice or Expose Armor needs renewing.
+1. Keep Slice and Dice up all the time and cast it with as few Combo Points as you can. The first point gives the most time, every extra point adds only 3 seconds.
+2. Build with Sinister Strike, or Backstab in the dagger build.
+3. Spend the other Combo Points on Eviscerate, in the dagger build from 4 points. In long fights, Expose Armor at 5 helps the whole group.
+4. Use Shank on cooldown for the Energy.
+5. Use Blade Flurry and Adrenaline Rush together: more Energy while your attacks hit twice.
+6. Use <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> when Adrenaline Rush is over and your Energy is empty.
+
+The standard and the Venom build deal about the same damage, and the dagger build is slightly behind. A dagger in the main hand with a mace in the off hand is very strong for Backstab: more critical strikes and 15% armor penetration.
 
 ### Several monsters
 
@@ -145,7 +158,7 @@ Sinister Strike stays your generator all the way to level 60, unless you play da
 
 ## Energy
 
-Energy now regenerates smoothly, 10 points per second. Adrenaline Rush doubles that to 20 per second for 15 seconds, and Thistle Tea gives a large amount back. Shank, from level 24, costs 5 Energy and gives 15 back every 10 seconds, so use it on cooldown. Never use a generator at 5 Combo Points, do not finish with too few Combo Points, and do not spend Energy on Kick, Feint, Gouge or Blind without a reason.
+Energy now regenerates smoothly, 10 points per second. Adrenaline Rush doubles that to 20 per second for 15 seconds, and Thistle Tea gives a large amount back. Shank, from level 24, costs 5 Energy and gives 15 back every 10 seconds, so use it on cooldown. Never use a generator at 5 Combo Points, do not use Eviscerate with too few Combo Points, and do not spend Energy on Kick, Feint, Gouge or Blind without a reason.
 
 ## Poisons
 
@@ -216,4 +229,4 @@ At level 60 the priority is: hit up to 8%, expertise up to 6.5%, weapon skill up
 | Horde | Undead | Better for PvP; Cannibalize saves time in the open world |
 | Horde | Skyborne | 2% haste from Wind Blessed |
 
-**Leatherworking** with Skinning is the best pair: strong leather gear at every level, armor kits, and the Camp Tent from camping that speeds up leveling. **Engineering** brings gadgets and explosives for more damage. **Herbalism** with **Alchemy** gives you elixirs, potions and flasks. For a poison build, see the [Assassination Rogue guide](/classes/rogue/assassination/), and for Ambush and bleeds the [Subtlety Rogue guide](/classes/rogue/subtlety/).
+**Leatherworking** with Skinning is the best pair: strong leather gear at every level, armor kits, and the Camp Tent from camping that speeds up leveling. **Engineering** brings gadgets and explosives for more damage. **Herbalism** with **Alchemy** gives you elixirs, potions and flasks. For a poison build, see the [Assassination Rogue guide](/classes/rogue/assassination/), and for bleeds the [Subtlety Rogue guide](/classes/rogue/subtlety/).

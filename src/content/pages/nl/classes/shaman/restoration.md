@@ -3,7 +3,7 @@ title: "Restoration Shaman in WoW Forever: de gids"
 metaTitle: "WoW Forever Restoration Shaman: healbuild, totems, mana"
 description: "De Restoration Shaman in WoW Forever: de healbuild voor level 60, Water Shield, Riptide en Chain Heal, totems, mana, stats en races."
 short: "Restoration Shaman"
-updated: 2026-12-25
+updated: 2026-12-28
 lang: nl
 manual: true
 faq:
@@ -60,20 +60,21 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 
 ### Raidbuild, 0/17/34
 
-17 punten in Enhancement en 34 in Restoration. [Open de raidbuild in de talentcalculator](/nl/talents/shaman/?t=-0550302000002-5330003315013151).
+17 punten in Enhancement en 34 in Restoration. [Open de raidbuild in de talentcalculator](/nl/talents/shaman/?t=-2552000100002-5530003115013151).
 
 | Talent | Punten |
 |---|---|
+| **Earth's Grasp** | 2/2 |
 | **Thundering Strikes** | 5/5 |
 | **Ancestral Knowledge** | 5/5 |
-| **Mental Dexterity** | 3/3 |
-| **Elemental Weapons** | 2/3 |
+| **Guardian Totems** | 2/2 |
+| **Shamanistic Focus** | 1/1 |
 | **Improved Ghost Wolf** | 2/2 |
 | **Improved Healing Wave** | 5/5 |
-| **Tidal Focus** | 3/5 |
+| **Tidal Focus** | 5/5 |
 | **Mindfulness** | 3/3 |
 | **Ancestral Healing** | 3/3 |
-| **Healing Focus** | 3/3 |
+| **Healing Focus** | 1/3 |
 | **Water Shield** | 1/1 |
 | **Tidal Mastery** | 5/5 |
 | **Mana Tide Totem** | 1/1 |
@@ -88,16 +89,16 @@ De levelbuild neemt eerst de talenten die je helpen om alleen te doden. [Open he
 
 ### PvP-build, 0/17/34
 
-De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/shaman/?t=-2552000100002-5330003315013151).
+De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in de talentcalculator](/nl/talents/shaman/?t=-2552000100002-3530003315013151).
 
-Een andere raidbuild zet 41 punten in Restoration en maar 10 in Enhancement (0/10/41). [Open hem in de talentcalculator](/nl/talents/shaman/?t=-055-5530003315513151).
+Een andere raidbuild zet 41 punten in Restoration en maar 10 in Enhancement (0/10/41). Je Mana Spring Totem en Healing Stream Totem worden sterker door Restorative Totems, dus je healt meer. Je verliest de instant Ghost Wolf die ook binnen werkt, dus neem hem voor gevechten waarin je weinig beweegt. [Open hem in de talentcalculator](/nl/talents/shaman/?t=-055-5530003315513151).
 
 ## Wat de belangrijkste talenten doen
 
 | Talent | Wat het doet in Forever |
 |---|---|
 | **Improved Healing Wave** | Healing Wave cast 0,5 seconden sneller |
-| **Tidal Focus** | Op 3/5: healspells kosten 6% minder mana, en 3% meer kans om te raken |
+| **Tidal Focus** | Op 5/5: healspells kosten 10% minder mana, en 5% meer kans om te raken |
 | **Mindfulness** | 50% van je manaregeneratie loopt door terwijl je cast |
 | **Ancestral Healing** | Een kritieke heal verhoogt de armor van het doelwit 15 seconden met 25% |
 | **Water Shield** | Drie waterbollen; een treffer op jou of een kritieke spell geeft per bol 2% van je maximale mana terug |

@@ -1,25 +1,27 @@
 ---
 title: "Subtlety Rogue in WoW Forever: de gids"
-metaTitle: "WoW Forever Subtlety Rogue: Ambush- en bleedbuilds tot 60"
-description: "De Subtlety Rogue in WoW Forever: een Ambush-build en een bleedbuild, allebei met Death Mark, voor level 60, met rotaties, Energy, Shank, poisons en races."
+metaTitle: "WoW Forever Subtlety Rogue: builds met Death Mark en Seal Fate"
+description: "De Subtlety Rogue in WoW Forever: de build met Death Mark en de Hemorrhage-build met Seal Fate voor level 60, met openers, rotaties, Energy, Shank, poisons en races."
 short: "Subtlety Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: nl
 manual: true
 faq:
   - q: "Is de Subtlety Rogue goed in PvE in WoW Forever?"
-    a: "Ja, voor het eerst. Forever gaf Subtlety twee echte PvE-builds: een met kritieke Ambushes, die je dankzij Ghostly Strike in gevecht gebruikt, en een met bleeds en Hemorrhage. Beide eindigen in Death Mark, en poisons kunnen nu critical strikes landen en schalen met attack power."
+    a: "Ja, voor het eerst. De build met bleeds, Hemorrhage en Death Mark is een van de sterkste op één doelwit. Een tweede build combineert Hemorrhage met Seal Fate en is beter als je van doelwit wisselt. Poisons kunnen nu critical strikes landen en schalen met attack power."
   - q: "Wat doet Death Mark?"
     a: "Het is sinds 2 november het laatste talent van de Subtlety-boom: een finishing move die per Combo Point een deel van je schade opslaat, Garrote en Rupture dubbel zo snel, en die na 6 seconden uitdeelt. 25 Energy, 20 meter, 10 seconden cooldown."
   - q: "Wat doet Boot Knife?"
     a: "Het is nieuw in de zesde rij: op 5/5 geeft elke Shank 2 Combo Points, en de volgende finishing move kost 10 Energy minder. Shank is een goedkope off-hand-slag die elke Rogue leert op level 24."
-  - q: "Ambush of bleed: welke Subtlety-build kies ik?"
-    a: "Voor raids de bleedbuild: hij negeert armor en is op dit moment de sterkste van de twee. Hij werkt ook als je een monster alleen bevecht, maar sommige monsters zijn immuun voor bleeds. De Ambush-build heeft dolken nodig en moet achter het doelwit staan."
+  - q: "Welke Subtlety-build kies ik?"
+    a: "Voor één doelwit dat lang leeft de raidbuild met Death Mark, 12/8/31. Voor trash en gevechten waarin je van doelwit wisselt de Hemorrhage-build met Seal Fate, 28/2/21. Sommige monsters zijn immuun voor bleeds, en dat verzwakt ze allebei."
   - q: "Welk ras is het beste voor een Subtlety Rogue?"
     a: "Human voor de Alliance, voor 1% critical strike chance, en Orc voor de Horde, voor 10% attack power uit Blood Fury. Night Elf en Troll zijn de tweede keuze."
   - q: "Waarom voelt Subtlety zwak op lage levels?"
     a: "De beste talenten zitten onderaan de boom. Veel spelers levelen met een andere spec en stappen op een hoger level over naar Subtlety."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -29,12 +31,12 @@ sources:
   - name: "Mobalytics, Rogue PvP guide"
     url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
-De Subtlety Rogue in WoW Forever heeft twee echte PvE-builds. De ene deelt enorme kritieke Ambushes uit, en Ghostly Strike laat je Ambush in gevecht gebruiken. De andere bouwt op bleeds, met Hemorrhage en een sterkere Rupture. Beide eindigen in Death Mark, een finishing move die je schade opslaat en later loslaat. Poisons landen nu critical strikes en schalen met attack power. Deze gids behandelt de builds voor level 60, de rotaties, Energy, poisons, overleven, stats en races.
+De Subtlety Rogue in WoW Forever heeft twee PvE-builds, allebei rond Hemorrhage en bleeds. De raidbuild gaat tot Death Mark, een finishing move die je schade opslaat en later loslaat. De andere build neemt Seal Fate en Cold Blood uit Assassination en geeft zijn Combo Points uit aan Eviscerate. Poisons landen nu critical strikes en schalen met attack power. Deze gids behandelt de builds voor level 60, de openers en rotaties, Energy, poisons, overleven, stats en races.
 
 | | |
 |---|---|
-| Rol | Melee-schade, met dolken of bleeds |
-| Builds | Ambush (12/8/31) en bleed (12/8/31), allebei met Death Mark, op level 60 |
+| Rol | Melee-schade met bleeds en poisons |
+| Builds | Death Mark (12/8/31) en Hemorrhage met Seal Fate (28/2/21), op level 60 |
 | Belangrijkste talenten | Malice, Opportunity, Initiative, Ghostly Strike, Serrated Blades, Preparation, Hemorrhage, Boot Knife, Death Mark |
 | Sterk in | Twee speelstijlen, bleeds negeren armor, veel crowd control |
 | Zwak in | Heeft gear nodig, beste talenten pas op hoog level |
@@ -42,13 +44,13 @@ De Subtlety Rogue in WoW Forever heeft twee echte PvE-builds. De ene deelt enorm
 
 ## Sterktes en zwaktes
 
-**Twee speelstijlen.** Ambush met Ghostly Strike of bleeds met Hemorrhage, allebei met Death Mark onderaan. Beide houden goed stand in lange gevechten.
+**Twee speelstijlen.** Bleeds met Death Mark voor één doelwit dat lang leeft, of Hemorrhage met Seal Fate voor gevechten met meer beweging en meer doelwitten.
 
 **Bleeds negeren armor.** Rupture en Garrote negeren armor volledig, en dat loont tegen zwaar gepantserde monsters en bosses.
 
 **Crowd control.** Kick, Gouge, Sap, Cheap Shot, Kidney Shot en Blind, plus poisons die vertragen, casts verlengen of genezing verlagen.
 
-**Hangt af van het gevecht.** De Ambush-build moet achter het doelwit staan, wat beter past bij dungeons en raids dan bij de open wereld. Sommige monsters zijn immuun voor bleeds.
+**Hangt af van het gevecht.** Death Mark en Rupture hebben tijd nodig, dus doelwitten die snel sterven, passen minder bij de raidbuild. Sommige monsters zijn immuun voor bleeds.
 
 **Heeft gear nodig.** Rupture, Garrote en poisons schalen met attack power en kunnen critical strikes landen, dus je hebt allebei nodig.
 
@@ -86,9 +88,9 @@ Twee builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Boot Knife** | 5/5 |
 | **Death Mark** | 1/1 |
 
-Dit is de bleedbuild, met Hemorrhage, Garrote en een sterkere Rupture. De Ambush-build deelt in de plaats grote kritieke Ambushes uit, ook 12/8/31: [open de Ambush-build](/nl/talents/rogue/?t=00530301-320003-005233031321001151).
+De raidbuild is de bleedbuild, met Hemorrhage, Garrote, een sterkere Rupture en Death Mark. Hij is gemaakt voor één doelwit dat lang leeft.
 
-Een derde optie gebruikt Hemorrhage als builder met Seal Fate, Cold Blood en Relentless Strikes uit Assassination, zonder Death Mark (28/2/21). [Open hem in de talentcalculator](/nl/talents/rogue/?t=0053031121135102-02-0052030313210001).
+De tweede build gebruikt Hemorrhage als builder met Seal Fate, Cold Blood en Relentless Strikes uit Assassination, zonder Death Mark (28/2/21). Hij is beter voor trash en voor gevechten waarin je van doelwit wisselt. [Open hem in de talentcalculator](/nl/talents/rogue/?t=0053031121135102-02-0052030313210001).
 
 ### Levelbuild
 
@@ -139,28 +141,52 @@ Druids en Mages kunnen Death Mark verwijderen als curse. Tegen hen is de Backsta
 
 ## Rotatie
 
-### Bleedbuild
+### Raidbuild met Death Mark
 
+**Opener zonder Stealth**
 1. Cast Premeditation voor de pull.
-2. Open met <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=703"><img class="wf-wh__icon" src="/wh/ability_rogue_garrote.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Garrote</a> vanuit Stealth. Zonder Stealth gebruik je eerst Ghostly Strike en dan Garrote.
-3. Gebruik Hemorrhage als generator en hou de debuff op het doelwit.
-4. Cast Death Mark met 4 of 5 Combo Points zodra hij klaar is. Hij gaat voor Rupture.
-5. Hou Rupture actief, ook vanaf 4 of 5 Combo Points.
-6. Gebruik Shank op cooldown: hij geeft 2 Combo Points en maakt je volgende finishing move goedkoper.
-7. Vernieuw Garrote met Ghostly Strike. Mist die, gebruik dan Vanish.
-8. Sla Slice and Dice over in deze build. Gebruik <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> terwijl Death Mark loopt, en Preparation om je cooldowns te resetten.
+2. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, tenzij je hem later in het gevecht nodig hebt.
+3. Ghostly Strike, dan <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=703"><img class="wf-wh__icon" src="/wh/ability_rogue_garrote.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Garrote</a>.
+4. Death Mark.
+5. Shank.
+6. Hemorrhage.
+7. Rupture.
 
-### Ambush-build
+**Opener met Stealth**
+1. Cast Premeditation voor de pull.
+2. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, tenzij je hem later in het gevecht nodig hebt.
+3. Garrote.
+4. Hemorrhage.
+5. Death Mark.
+6. Shank.
+7. Hemorrhage tot 4 Combo Points, dan Rupture.
 
-1. Ga in Stealth en cast Premeditation.
-2. Open met Ambush.
-3. Blijf achter het doelwit en gebruik Backstab als generator. Waar je niet achter kunt staan, gebruik je Hemorrhage.
-4. Gebruik Ghostly Strike op cooldown.
-5. Gebruik Ambush meteen na Ghostly Strike, dat hem 7 seconden zonder Stealth toelaat. Op 5 Combo Points eerst een finishing move.
-6. Op 5 Combo Points cast je Slice and Dice, en je vernieuwt hem als hij afloopt.
-7. In lange gevechten cast je Expose Armor bij de volgende 5 Combo Points.
-8. Cast Death Mark op 5 Combo Points zodra hij klaar is, en de rest gaat naar Eviscerate.
-9. Vanish en Ambush voor een uithaal, en Preparation om je cooldowns te resetten of te ontsnappen.
+**Na de opener**
+1. Hou Garrote actief met Ghostly Strike. Mist die, gebruik dan Vanish.
+2. Cast Death Mark met 4 of 5 Combo Points zodra hij klaar is. Hij gaat voor Rupture.
+3. Hou Rupture actief, ook vanaf 4 of 5 Combo Points.
+4. Bouw op met Hemorrhage en hou de debuff op het doelwit.
+5. Gebruik Shank op cooldown: hij geeft 2 Combo Points en maakt je volgende finishing move goedkoper.
+6. Sla Slice and Dice over in deze build. Gebruik <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> terwijl Death Mark loopt, en Preparation om je cooldowns te resetten.
+
+### Hemorrhage-build met Seal Fate
+
+**Opener**
+1. Cast Premeditation voor de pull, dan Slice and Dice.
+2. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, tenzij je hem later in het gevecht nodig hebt.
+3. Vanish, dan Garrote.
+4. Hemorrhage.
+5. Shank.
+6. Rupture.
+7. Hemorrhage tot 4 of 5 Combo Points, dan Cold Blood en Eviscerate.
+
+**Na de opener**
+1. Hou Garrote actief met Ghostly Strike. Mist die, gebruik dan Vanish.
+2. Hou Slice and Dice actief met zo weinig mogelijk Combo Points. Elk extra punt geeft maar 3 seconden.
+3. Hou Rupture actief, vanaf 4 of 5 Combo Points.
+4. Bouw op met Hemorrhage en geef de andere Combo Points uit aan Eviscerate, op 4 of 5.
+5. Gebruik Shank op cooldown: hij geeft Energy en maakt je poisons sterker via Venom.
+6. Gebruik <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> voor extra Eviscerates.
 
 ### Meerdere monsters
 
@@ -170,7 +196,7 @@ Rogues hebben geen schade rondom: dood één monster tegelijk. Wissel nooit van 
 
 Stealth vertraagt je, tot 50% op lage levels en 30% op level 60, dus je reist er niet mee, maar je gebruikt hem wel tegen de meeste monsters. In Stealth krijg je openers: Ambush voor een grote klap, Garrote voor een bleed, Sap en Cheap Shot om uit te schakelen.
 
-Je generators zijn eerst Sinister Strike, later Backstab, Ghostly Strike en Hemorrhage, plus Shank vanaf level 24. Je finishing moves zijn Eviscerate, Slice and Dice, Expose Armor, Rupture en, onderaan de boom, Death Mark. Slice and Dice actief houden is de grootste schadeboost die je hebt. Kidney Shot stunt een gevaarlijk monster.
+Je generators zijn eerst Sinister Strike, later Backstab, Ghostly Strike en Hemorrhage, plus Shank vanaf level 24. Je finishing moves zijn Eviscerate, Slice and Dice, Expose Armor, Rupture en, onderaan de boom, Death Mark. Slice and Dice is een grote schadeboost in de build met Seal Fate en tijdens het levelen; de build met Death Mark slaat hem over. Kidney Shot stunt een gevaarlijk monster.
 
 ## Energy
 
@@ -229,7 +255,7 @@ Op level 60 is de volgorde: hit tot 8%, expertise tot 6,5%, weapon skill tot 308
 
 **Armor.** Leather met de stats hierboven. Sets als Defias Leather en Embrace of the Viper zijn goed tijdens het levelen.
 
-**Wapens.** Wapens zijn nu op elk level veel sterker. Elk type werkt, maar je abilities schalen het best met dolken, en de Ambush-build heeft ze nodig. Goede voorbeelden zijn Meteor Shard, Toxic Revenger, Assassin's Blade en Torturing Poker.
+**Wapens.** Wapens zijn nu op elk level veel sterker. Elk type werkt, maar je abilities schalen het best met dolken. Goede voorbeelden zijn Meteor Shard, Toxic Revenger, Assassin's Blade en Torturing Poker.
 
 ### Races en beroepen
 

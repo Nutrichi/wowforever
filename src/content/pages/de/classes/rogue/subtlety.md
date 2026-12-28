@@ -1,25 +1,27 @@
 ---
 title: "Subtlety Rogue in WoW Forever: der Guide"
-metaTitle: "WoW Forever Subtlety Rogue: Ambush- und Blutungsbuilds bis 60"
-description: "Der Subtlety Rogue in WoW Forever: ein Ambush-Build und ein Blutungsbuild, beide mit Death Mark, für Level 60, mit Rotationen, Energie, Shank, Giften und Völkern."
+metaTitle: "WoW Forever Subtlety Rogue: Builds mit Death Mark und Seal Fate"
+description: "Der Subtlety Rogue in WoW Forever: der Build mit Death Mark und der Hemorrhage-Build mit Seal Fate für Level 60, mit Openern, Rotationen, Energie, Shank, Giften und Völkern."
 short: "Subtlety Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: de
 manual: true
 faq:
   - q: "Ist der Subtlety Rogue im PvE in WoW Forever gut?"
-    a: "Ja, zum ersten Mal. Forever hat Subtlety zwei echte PvE-Builds gegeben: einen mit kritischen Ambushes, die du dank Ghostly Strike im Kampf nutzt, und einen mit Blutungen und Hemorrhage. Beide enden in Death Mark, und Gifte können jetzt kritisch treffen und skalieren mit Angriffskraft."
+    a: "Ja, zum ersten Mal. Der Build mit Blutungen, Hemorrhage und Death Mark ist einer der stärksten gegen ein einzelnes Ziel. Ein zweiter Build verbindet Hemorrhage mit Seal Fate und ist besser, wenn du das Ziel wechselst. Gifte können jetzt kritisch treffen und skalieren mit Angriffskraft."
   - q: "Was macht Death Mark?"
     a: "Es ist seit dem 2. November das letzte Talent im Subtlety-Baum: ein Finishing Move, der pro Combopunkt einen Teil deines Schadens speichert, Garrote und Rupture doppelt so schnell, und ihn nach 6 Sekunden austeilt. 25 Energie, 20 Meter, 10 Sekunden Abklingzeit."
   - q: "Was macht Boot Knife?"
     a: "Es ist neu in der sechsten Reihe: Auf 5/5 gibt jeder Shank 2 Combopunkte, und der nächste Finishing Move kostet 10 Energie weniger. Shank ist ein günstiger Schlag mit der Nebenhand, den jeder Rogue auf Level 24 lernt."
-  - q: "Ambush oder Blutung: Welchen Subtlety-Build wähle ich?"
-    a: "Für Raids den Blutungsbuild: Er ignoriert Rüstung und ist im Moment der stärkere der beiden. Er funktioniert auch allein gegen ein Monster, aber manche Monster sind immun gegen Blutungen. Der Ambush-Build braucht Dolche und muss hinter dem Ziel stehen."
+  - q: "Welchen Subtlety-Build wähle ich?"
+    a: "Für ein Ziel, das lange lebt, den Raid-Build mit Death Mark, 12/8/31. Für Trash und Kämpfe mit Zielwechseln den Hemorrhage-Build mit Seal Fate, 28/2/21. Manche Monster sind immun gegen Blutungen, das schwächt beide."
   - q: "Welches Volk ist für einen Subtlety Rogue am besten?"
     a: "Human für die Alliance, wegen 1 % kritischer Trefferchance, und Orc für die Horde, wegen 10 % Angriffskraft durch Blood Fury. Night Elf und Troll sind die zweite Wahl."
   - q: "Warum fühlt sich Subtlety auf niedrigen Stufen schwach an?"
     a: "Die besten Talente liegen unten im Baum. Viele Spieler leveln mit einer anderen Spezialisierung und wechseln später zu Subtlety."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/enchants-consumables-pve-dps"
   - name: "Wowhead, Talent-Builds"
@@ -29,12 +31,12 @@ sources:
   - name: "Mobalytics, Rogue PvP guide"
     url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
-Der Subtlety Rogue in WoW Forever hat zwei echte PvE-Builds. Der eine teilt riesige kritische Ambushes aus, und Ghostly Strike lässt dich Ambush im Kampf nutzen. Der andere setzt auf Blutungen, mit Hemorrhage und einem stärkeren Rupture. Beide enden in Death Mark, einem Finishing Move, der deinen Schaden speichert und später freisetzt. Gifte treffen jetzt kritisch und skalieren mit Angriffskraft. Dieser Guide behandelt die Builds für Level 60, die Rotationen, Energie, Gifte, Überleben, Werte und Völker.
+Der Subtlety Rogue in WoW Forever hat zwei PvE-Builds, beide rund um Hemorrhage und Blutungen. Der Raid-Build geht bis Death Mark, einem Finishing Move, der deinen Schaden speichert und später freisetzt. Der andere Build nimmt Seal Fate und Cold Blood aus Assassination und gibt seine Combopunkte für Eviscerate aus. Gifte treffen jetzt kritisch und skalieren mit Angriffskraft. Dieser Guide behandelt die Builds für Level 60, die Opener und Rotationen, Energie, Gifte, Überleben, Werte und Völker.
 
 | | |
 |---|---|
-| Rolle | Nahkampfschaden, mit Dolchen oder Blutungen |
-| Builds | Ambush (12/8/31) und Blutung (12/8/31), beide mit Death Mark, auf Level 60 |
+| Rolle | Nahkampfschaden mit Blutungen und Giften |
+| Builds | Death Mark (12/8/31) und Hemorrhage mit Seal Fate (28/2/21), auf Level 60 |
 | Wichtigste Talente | Malice, Opportunity, Initiative, Ghostly Strike, Serrated Blades, Preparation, Hemorrhage, Boot Knife, Death Mark |
 | Stärken | Zwei Spielstile, Blutungen ignorieren Rüstung, viel Kontrolle |
 | Schwächen | Braucht Ausrüstung, beste Talente erst auf hoher Stufe |
@@ -42,13 +44,13 @@ Der Subtlety Rogue in WoW Forever hat zwei echte PvE-Builds. Der eine teilt ries
 
 ## Stärken und Schwächen
 
-**Zwei Spielstile.** Ambush mit Ghostly Strike oder Blutungen mit Hemorrhage, beide mit Death Mark am Ende. Beide halten in langen Kämpfen gut mit.
+**Zwei Spielstile.** Blutungen mit Death Mark für ein Ziel, das lange lebt, oder Hemorrhage mit Seal Fate für Kämpfe mit mehr Bewegung und mehr Zielen.
 
 **Blutungen ignorieren Rüstung.** Rupture und Garrote ignorieren Rüstung vollständig, und das zahlt sich gegen schwer gepanzerte Monster und Bosse aus.
 
 **Kontrolle.** Kick, Gouge, Sap, Cheap Shot, Kidney Shot und Blind, dazu Gifte, die verlangsamen, Zauberzeiten verlängern oder Heilung senken.
 
-**Hängt vom Kampf ab.** Der Ambush-Build muss hinter dem Ziel stehen, was besser zu Dungeons und Schlachtzügen passt als zur offenen Welt. Manche Monster sind immun gegen Blutungen.
+**Hängt vom Kampf ab.** Death Mark und Rupture brauchen Zeit, also passen Ziele, die schnell sterben, weniger zum Raid-Build. Manche Monster sind immun gegen Blutungen.
 
 **Braucht Ausrüstung.** Rupture, Garrote und Gifte skalieren mit Angriffskraft und können kritisch treffen, du brauchst also beides.
 
@@ -86,9 +88,9 @@ Zwei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 | **Boot Knife** | 5/5 |
 | **Death Mark** | 1/1 |
 
-Das ist der Blutungsbuild, mit Hemorrhage, Garrote und einem stärkeren Rupture. Der Ambush-Build teilt stattdessen große kritische Ambushes aus, auch 12/8/31: [Ambush-Build öffnen](/de/talents/rogue/?t=00530301-320003-005233031321001151).
+Der Raid-Build ist der Blutungsbuild, mit Hemorrhage, Garrote, einem stärkeren Rupture und Death Mark. Er ist für ein Ziel gemacht, das lange lebt.
 
-Eine dritte Option nutzt Hemorrhage als Generator mit Seal Fate, Cold Blood und Relentless Strikes aus Assassination, ohne Death Mark (28/2/21). [Im Talentrechner öffnen](/de/talents/rogue/?t=0053031121135102-02-0052030313210001).
+Der zweite Build nutzt Hemorrhage als Generator mit Seal Fate, Cold Blood und Relentless Strikes aus Assassination, ohne Death Mark (28/2/21). Er ist besser für Trash und für Kämpfe mit Zielwechseln. [Im Talentrechner öffnen](/de/talents/rogue/?t=0053031121135102-02-0052030313210001).
 
 ### Leveling-Build
 
@@ -139,28 +141,52 @@ Druids und Mages können Death Mark als Fluch entfernen. Gegen sie ist der Backs
 
 ## Rotation
 
-### Blutungsbuild
+### Raid-Build mit Death Mark
 
+**Opener ohne Stealth**
 1. Wirke Premeditation vor dem Pull.
-2. Eröffne mit <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=703"><img class="wf-wh__icon" src="/wh/ability_rogue_garrote.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Garrote</a> aus Stealth. Ohne Stealth nutzt du zuerst Ghostly Strike und dann Garrote.
-3. Nutze Hemorrhage als Generator und halte den Debuff auf dem Ziel.
-4. Setze Death Mark mit 4 oder 5 Combopunkten ein, sobald es bereit ist. Es geht vor Rupture.
-5. Halte Rupture aktiv, auch ab 4 oder 5 Combopunkten.
-6. Nutze Shank, sobald es bereit ist: Es gibt 2 Combopunkte und macht deinen nächsten Finisher billiger.
-7. Erneuere Garrote mit Ghostly Strike. Verfehlt der, nutze Vanish.
-8. Lass Slice and Dice in diesem Build weg. Nutze <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a>, während Death Mark läuft, und Preparation, um deine Abklingzeiten zurückzusetzen.
+2. Trink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, außer du brauchst es später im Kampf.
+3. Ghostly Strike, dann <a class="wf-wh wf-spell" href="https://www.wowhead.com/forever/spell=703"><img class="wf-wh__icon" src="/wh/ability_rogue_garrote.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Garrote</a>.
+4. Death Mark.
+5. Shank.
+6. Hemorrhage.
+7. Rupture.
 
-### Ambush-Build
+**Opener mit Stealth**
+1. Wirke Premeditation vor dem Pull.
+2. Trink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, außer du brauchst es später im Kampf.
+3. Garrote.
+4. Hemorrhage.
+5. Death Mark.
+6. Shank.
+7. Hemorrhage bis 4 Combopunkte, dann Rupture.
 
-1. Geh in Stealth und wirk Premeditation.
-2. Eröffne mit Ambush.
-3. Bleib hinter dem Ziel und nutze Backstab als Generator. Wo du nicht hinter ihm stehen kannst, nutze Hemorrhage.
-4. Nutze Ghostly Strike bei Abklingzeit.
-5. Nutze Ambush direkt nach Ghostly Strike, das es 7 Sekunden lang ohne Stealth erlaubt. Bei 5 Combopunkten zuerst ein Finishing Move.
-6. Bei 5 Combopunkten wirkst du Slice and Dice und erneuerst es, wenn es ausläuft.
-7. In langen Kämpfen wirkst du Expose Armor bei den nächsten 5 Combopunkten.
-8. Wirk Death Mark bei 5 Combopunkten, sobald es bereit ist, der Rest geht in Eviscerate.
-9. Vanish und Ambush für eine Schadensspitze, und Preparation, um deine Abklingzeiten zurückzusetzen oder zu fliehen.
+**Nach dem Opener**
+1. Halte Garrote mit Ghostly Strike aktiv. Verfehlt der, nutze Vanish.
+2. Setze Death Mark mit 4 oder 5 Combopunkten ein, sobald es bereit ist. Es geht vor Rupture.
+3. Halte Rupture aktiv, auch ab 4 oder 5 Combopunkten.
+4. Baue mit Hemorrhage auf und halte den Debuff auf dem Ziel.
+5. Nutze Shank, sobald es bereit ist: Es gibt 2 Combopunkte und macht deinen nächsten Finisher billiger.
+6. Lass Slice and Dice in diesem Build weg. Nutze <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a>, während Death Mark läuft, und Preparation, um deine Abklingzeiten zurückzusetzen.
+
+### Hemorrhage-Build mit Seal Fate
+
+**Opener**
+1. Wirke Premeditation vor dem Pull, dann Slice and Dice.
+2. Trink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, außer du brauchst es später im Kampf.
+3. Vanish, dann Garrote.
+4. Hemorrhage.
+5. Shank.
+6. Rupture.
+7. Hemorrhage bis 4 oder 5 Combopunkte, dann Cold Blood und Eviscerate.
+
+**Nach dem Opener**
+1. Halte Garrote mit Ghostly Strike aktiv. Verfehlt der, nutze Vanish.
+2. Halte Slice and Dice mit so wenigen Combopunkten wie möglich aktiv. Jeder weitere Punkt bringt nur 3 Sekunden.
+3. Halte Rupture aktiv, ab 4 oder 5 Combopunkten.
+4. Baue mit Hemorrhage auf und gib die übrigen Combopunkte bei 4 oder 5 für Eviscerate aus.
+5. Nutze Shank, sobald es bereit ist: Es gibt Energie und stärkt über Venom deine Gifte.
+6. Nutze <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> für zusätzliche Eviscerates.
 
 ### Mehrere Monster
 
@@ -170,7 +196,7 @@ Rogues haben keinen Flächenschaden: Töte ein Monster nach dem anderen. Wechsle
 
 Stealth verlangsamt dich, bis zu 50 % auf niedrigen Stufen und 30 % auf Level 60, du reist also nicht damit, nutzt es aber gegen die meisten Monster. In Stealth bekommst du Eröffner: Ambush für einen großen Treffer, Garrote für eine Blutung, Sap und Cheap Shot zum Ausschalten.
 
-Deine Generatoren sind zuerst Sinister Strike, später Backstab, Ghostly Strike und Hemorrhage, dazu Shank ab Level 24. Deine Finishing Moves sind Eviscerate, Slice and Dice, Expose Armor, Rupture und, ganz unten im Baum, Death Mark. Slice and Dice aktiv zu halten ist dein größter Schadensbonus. Kidney Shot betäubt ein gefährliches Monster.
+Deine Generatoren sind zuerst Sinister Strike, später Backstab, Ghostly Strike und Hemorrhage, dazu Shank ab Level 24. Deine Finishing Moves sind Eviscerate, Slice and Dice, Expose Armor, Rupture und, ganz unten im Baum, Death Mark. Slice and Dice ist ein großer Schadensbonus im Build mit Seal Fate und beim Leveln; der Build mit Death Mark lässt es weg. Kidney Shot betäubt ein gefährliches Monster.
 
 ## Energie
 
@@ -229,7 +255,7 @@ Auf Level 60 ist die Reihenfolge: Trefferchance bis 8 %, Waffenkunde bis 6,5 %, 
 
 **Rüstung.** Leder mit den Werten oben. Sets wie Defias Leather und Embrace of the Viper sind beim Leveln gut.
 
-**Waffen.** Waffen sind jetzt auf jeder Stufe viel stärker. Jeder Typ funktioniert, aber deine Fähigkeiten skalieren am besten mit Dolchen, und der Ambush-Build braucht sie. Gute Beispiele sind Meteor Shard, Toxic Revenger, Assassin's Blade und Torturing Poker.
+**Waffen.** Waffen sind jetzt auf jeder Stufe viel stärker. Jeder Typ funktioniert, aber deine Fähigkeiten skalieren am besten mit Dolchen. Gute Beispiele sind Meteor Shard, Toxic Revenger, Assassin's Blade und Torturing Poker.
 
 ### Völker und Berufe
 

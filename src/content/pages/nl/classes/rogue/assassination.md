@@ -3,7 +3,7 @@ title: "Assassination Rogue in WoW Forever: de gids"
 metaTitle: "WoW Forever Assassination Rogue: poison-builds, Venom en rotatie"
 description: "De Assassination Rogue in WoW Forever: Venom en Shank, Mutilate vanaf level 40, de levelbuild voor de Rogue, de rotatie, Energy en poisons."
 short: "Assassination Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: nl
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "Is er een build voor level 60?"
     a: "Ja. Voor raids en dungeons is er één build, 31/19/1, met Mutilate, Seal Fate en Cold Blood. Voor PvP raden wij een build met Death Mark aan, 0/19/32 of 5/15/31; voor burst zijn er 16/14/21 met Backstab en 31/8/12 met Mutilate. Ze openen allemaal in onze talentcalculator."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
   - name: "Wowhead, talentbuilds"
@@ -36,7 +38,7 @@ De Assassination Rogue in WoW Forever is de gifmenger. Venom maakt je poisons st
 | | |
 |---|---|
 | Rol | Melee-schade met dolken en poisons |
-| Build op level 60 | |
+| Build op level 60 | 31/19/1 |
 | Belangrijkste talenten | Malice, Ruthlessness, Improved Slice and Dice, Improved Poisons, Venom, Mutilate |
 | Sterk in | Heel hoge schade die met elk level groeit, veel crowd control |
 | Zwak in | Een drukke rotatie, heeft gear nodig |
@@ -90,7 +92,7 @@ De [levelbuild voor de Rogue](/nl/leveling/rogue/) geeft het talent voor elk lev
 | **Relentless Strikes** | Op 3/5: 12% kans per Combo Point om na een finishing move 25 Energy terug te krijgen |
 | **Improved Expose Armor** | Goedkopere Expose Armor en 2 Combo Points terug bij 5 punten. Optioneel, maar je groep zal je dankbaar zijn |
 | **Lethality** | 20% meer bonus op critical strike-schade voor Sinister Strike, Backstab en Mutilate bij 2/2, nog beter met Remorseless Attacks |
-| **Cold Blood** | 100% critical strike chance voor je volgende Ambush of Mutilate |
+| **Cold Blood** | 100% critical strike chance voor je volgende Eviscerate, Mutilate of Ambush. Bewaar het voor Eviscerate |
 | **Improved Poisons** | Meer poison-toepassingen en minder verbruikte charges |
 | **Venom** | Shank verhoogt je poison-schade met 30% en je kans om poisons aan te brengen met 20%, 6 seconden lang |
 | **Mutilate** | Je Combo Point-generator met twee dolken vanaf level 40, in de zevende rij. Slaat heel hard met de juiste gear |
@@ -105,16 +107,24 @@ De [levelbuild voor de Rogue](/nl/leveling/rogue/) geeft het talent voor elk lev
 4. Eviscerate bij 5 Combo Points, of met wat je hebt als het doelwit bijna dood is.
 5. Kick op elke cast, Evasion als jij de klappen krijgt, Vanish als je weg moet.
 
-**Bosses**
-1. Open vanuit Stealth met Ambush.
-2. Sinister Strike, of Mutilate vanaf level 40, als generator, en Shank op cooldown.
-3. Expose Armor zo snel mogelijk.
-4. Dan Slice and Dice zo snel mogelijk.
-5. Ververs Expose Armor en Slice and Dice voor ze aflopen. Expose Armor eerst, want het is korter.
-6. Overige Combo Points gaan naar Eviscerate, of naar Kidney Shot als de boss gestund kan worden.
-7. Vanish en Ambush voor burst, Kick op elke cast, Feint als je threat te hoog wordt.
+**Opener op bosses, level 60**
+1. Drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, tenzij je hem later in het gevecht nodig hebt.
+2. Mutilate.
+3. Vanish, dan Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Mutilate tot 4 of 5 Combo Points.
+7. Cold Blood en Eviscerate. Is het gevecht te kort voor een tweede Cold Blood, wacht dan op 5 Combo Points.
 
-**Groepen.** De Rogue heeft geen aanvallen rondom zich. Dood één doelwit tegelijk en wissel nooit van doelwit terwijl je Combo Points opbouwt: ze blijven op het oude doelwit staan.
+**Bosses**
+1. Hou Slice and Dice altijd actief en cast het op 1 Combo Point. Het eerste punt geeft de meeste tijd, elk extra punt maar 3 seconden.
+2. Bouw op met Mutilate, of met Sinister Strike voor level 40.
+3. Geef de andere Combo Points uit aan Eviscerate, vanaf 3 punten: Relentless Strikes geeft dan vaak Energy terug.
+4. Gebruik Shank op cooldown: het geeft Energy en maakt je poisons sterker via Venom.
+5. Gebruik <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> voor extra Eviscerates.
+6. Expose Armor op 5 Combo Points is optioneel, voor groepen met veel melee-schade. Kick op elke cast, en Feint als je threat te hoog wordt.
+
+**Groepen.** De Rogue heeft geen aanvallen rondom zich. Dood één doelwit tegelijk en wissel nooit van doelwit terwijl je Combo Points opbouwt: ze blijven op het oude doelwit staan. Voor gevechten met meer doelwitten wissel je naar [Combat](/nl/classes/rogue/combat/) met Blade Flurry.
 
 Venom werkt via Shank, dus hou Shank in elk gevecht op cooldown.
 
@@ -125,7 +135,7 @@ Venom werkt via Shank, dus hou Shank in elk gevecht op cooldown.
 - **Sap** schakelt een doelwit vanuit Stealth lang uit. Gebruik het om één vijand uit een groep te halen.
 - **Kick** onderbreekt bijna elke cast in het spel.
 - **Expose Armor** verlaagt de Armor van het doelwit voor jou en je groep.
-- **Cold Blood** voor een zekere critical strike met Ambush of Mutilate.
+- **Cold Blood** voor een zekere critical strike, het best met een Eviscerate van 5 punten.
 - **Gouge** schakelt uit en stopt je auto attack, om tijd te winnen voor Energy of cooldowns.
 - **Blind** later, om een gevaarlijke vijand uit het gevecht te halen.
 - **Crippling Poison** vertraagt, **Mind-numbing Poison** maakt casts trager en **Wound Poison** verlaagt healing.

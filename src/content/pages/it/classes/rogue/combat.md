@@ -3,7 +3,7 @@ title: "Combat Rogue in WoW Forever: la guida"
 metaTitle: "WoW Forever Combat Rogue: build Hack and Slash fino al 60"
 description: "Il Combat Rogue in WoW Forever: Hack and Slash per ogni tipo d'arma, due build di livello 60 (standard e pugnali), Blade Flurry, Adrenaline Rush, energia, veleni e razze."
 short: "Combat Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: it
 manual: true
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: "Quale razza scegliere per un Combat Rogue?"
     a: "Human per l'Alliance, per l'1% di critico, e Orc per l'Horde, per il 10% di potere d'attacco con Blood Fury. Night Elf e Troll sono la seconda scelta."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/enchants-consumables-pve-dps"
   - name: "Wowhead, build dei talenti"
@@ -29,7 +31,7 @@ sources:
   - name: "Mobalytics, Rogue PvP guide"
     url: "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide"
 ---
-Il Combat Rogue di WoW Forever infligge danni enormi con gli attacchi automatici e ha un forte picco di danni con Blade Flurry e Adrenaline Rush. Forever riunisce tutte le vecchie specializzazioni d'arma in un solo talento, Hack and Slash, quindi ora va bene ogni tipo d'arma. I veleni possono fare critici e scalano con il potere d'attacco, e Combat è l'unica specializzazione del Rogue che colpisce più bersagli. Questa guida copre una build di livello 60, due di livello 60, la rotazione, l'energia, i veleni, le stats e le razze.
+Il Combat Rogue di WoW Forever infligge danni enormi con gli attacchi automatici e ha un forte picco di danni con Blade Flurry e Adrenaline Rush. Forever riunisce tutte le vecchie specializzazioni d'arma in un solo talento, Hack and Slash, quindi ora va bene ogni tipo d'arma. I veleni possono fare critici e scalano con il potere d'attacco, e Combat è l'unica specializzazione del Rogue che colpisce più bersagli. Questa guida copre le build di livello 60, l'apertura, la rotazione, l'energia, i veleni, le stats e le razze.
 
 | | |
 |---|---|
@@ -114,7 +116,7 @@ La build Backstab, 16/14/21, è fatta per il burst: Cold Blood, Preparation e Pr
 | **Flawless Execution** | Eviscerate costa 15 di energia in meno |
 | **Efficient Strikes** | Sinister Strike e Hemorrhage costano 5 di energia in meno |
 | **Dual Wield Specialization** | L'arma nella mano secondaria infligge il 50% di danni in più a 2/2 |
-| **Hack and Slash** | Spade e asce: il 5% di probabilità di un colpo extra. Pugnali e armi da pugno: più critico. Mazze: il 15% di penetrazione dell'armatura |
+| **Hack and Slash** | Spade e asce: il 5% di probabilità di un colpo extra, sempre con la mano principale. Lo attivano solo i colpi di spada o ascia. Pugnali e armi da pugno: il 5% di critico, solo per la mano che li impugna. Mazze: il 15% di penetrazione dell'armatura per entrambe le armi, anche con una sola mazza |
 | **Blade Flurry** | Il 20% di velocità d'attacco in più, e gli attacchi colpiscono anche un nemico vicino, per 15 secondi |
 | **Weapon Expertise** | I tuoi attacchi vengono schivati e parati il 2% in meno |
 | **Aggression** | Sinister Strike ed Eviscerate infliggono il 30% di danni in più |
@@ -123,16 +125,27 @@ La build Backstab, 16/14/21, è fatta per il burst: Cold Blood, Preparation e Pr
 
 ## Rotazione
 
+### Apertura
+
+1. Bevi <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a> e usa Blade Flurry, a meno che uno dei due non ti serva più avanti nello scontro.
+2. Sinister Strike, o Backstab nella build a pugnali.
+3. Vanish, poi Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Adrenaline Rush. La build Venom non ce l'ha.
+7. Sinister Strike fino a 5 punti combo, o Backstab fino a 4 o 5.
+8. Cold Blood ed Eviscerate. La build a pugnali non ha Cold Blood.
+
 ### Un bersaglio
 
-1. Entra in Stealth.
-2. Apri con Ambush nella build a pugnali, o con Garrote o Cheap Shot con un'altra arma.
-3. Usa Sinister Strike come generatore, o Backstab nella build a pugnali.
-4. Usa Blade Flurry appena è pronto.
-5. Usa Adrenaline Rush per un picco di danni, insieme a Blade Flurry quando puoi.
-6. Con 5 punti combo, lancia Slice and Dice e rinnovalo quando scade.
-7. Negli scontri lunghi, lancia Expose Armor con i 5 punti combo successivi.
-8. Spendi il resto in Eviscerate finché non va rinnovato Slice and Dice o Expose Armor.
+1. Tieni sempre attivo Slice and Dice e lancialo con meno punti combo possibile. Il primo punto dà più tempo, ogni punto in più aggiunge solo 3 secondi.
+2. Genera punti con Sinister Strike, o con Backstab nella build a pugnali.
+3. Spendi gli altri punti combo in Eviscerate, da 4 punti nella build a pugnali. Negli scontri lunghi, Expose Armor con 5 aiuta tutto il gruppo.
+4. Usa Shank appena è pronto, per l'energia.
+5. Usa Blade Flurry e Adrenaline Rush insieme: più energia mentre i tuoi attacchi colpiscono due volte.
+6. Usa <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> quando Adrenaline Rush è finito e la tua energia è a zero.
+
+La build standard e la build Venom fanno più o meno gli stessi danni, quella a pugnali è appena dietro. Un pugnale nella mano principale con una mazza nella secondaria è molto forte per Backstab: più critici e il 15% di penetrazione dell'armatura.
 
 ### Più mostri
 
@@ -146,7 +159,7 @@ Sinister Strike resta il tuo generatore fino al livello 60, a meno che tu non gi
 
 ## Energia
 
-L'energia ora torna in modo continuo, 10 punti al secondo. Adrenaline Rush la raddoppia a 20 al secondo per 15 secondi, e Thistle Tea ne restituisce una bella quantità. Shank, dal livello 24, costa 5 di energia e ne restituisce 15 ogni 10 secondi, quindi usalo appena è pronto. Non usare mai un generatore con 5 punti combo, non chiudere con troppo pochi punti, e non spendere energia in Kick, Feint, Gouge o Blind senza motivo.
+L'energia ora torna in modo continuo, 10 punti al secondo. Adrenaline Rush la raddoppia a 20 al secondo per 15 secondi, e Thistle Tea ne restituisce una bella quantità. Shank, dal livello 24, costa 5 di energia e ne restituisce 15 ogni 10 secondi, quindi usalo appena è pronto. Non usare mai un generatore con 5 punti combo, non usare Eviscerate con troppo pochi punti, e non spendere energia in Kick, Feint, Gouge o Blind senza motivo.
 
 ## Veleni
 
@@ -217,4 +230,4 @@ Al livello 60 l’ordine è: colpo fino all’8%, maestria fino al 6,5%, abilit�
 | Horde | Undead | Meglio in PvP; Cannibalize fa risparmiare tempo nel mondo aperto |
 | Horde | Skyborne | Il 2% di celerità con Wind Blessed |
 
-**Leatherworking** con Skinning è la coppia migliore: un buon equipaggiamento in cuoio a ogni livello, kit d'armatura e la Camp Tent del campeggio, che velocizza il leveling. **Engineering** porta aggeggi ed esplosivi per più danni. **Herbalism** con **Alchemy** ti dà elisir, pozioni e fiale. Per una build a veleni, vedi la [guida all'Assassination Rogue](/it/classes/rogue/assassination/), e per Ambush e sanguinamenti la [guida al Subtlety Rogue](/it/classes/rogue/subtlety/).
+**Leatherworking** con Skinning è la coppia migliore: un buon equipaggiamento in cuoio a ogni livello, kit d'armatura e la Camp Tent del campeggio, che velocizza il leveling. **Engineering** porta aggeggi ed esplosivi per più danni. **Herbalism** con **Alchemy** ti dà elisir, pozioni e fiale. Per una build a veleni, vedi la [guida all'Assassination Rogue](/it/classes/rogue/assassination/), e per i sanguinamenti la [guida al Subtlety Rogue](/it/classes/rogue/subtlety/).

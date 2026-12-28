@@ -3,7 +3,7 @@ title: "Destruction Warlock guide for WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: builds, Conflagrate, Hellfire"
 description: "The Destruction Warlock in WoW Forever: the level 60 build with Bane, Aftermath, Shadowburn and Conflagrate, the rotation, Hellfire in dungeons, mana, threat, stats and races."
 short: "Destruction Warlock"
-updated: 2026-12-24
+updated: 2026-12-28
 lang: en
 faq:
   - q: "When does a Destruction Warlock get Conflagrate?"
@@ -233,6 +233,22 @@ At level 60 the order is: **Spell Power and Fire damage**, then **hit** (up to 1
 - **Tailoring** has new soulbound Flame pieces that boost Immolate, Conflagrate and Hellfire, and Shadow pieces such as <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Only the tailor can wear them.
 - **Weapons.** Your weapon is a stat stick, its Spell Power matters more than its damage. The Warlock quest for the Orb of Soran'ruk lets you choose between <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> and <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.
 - **Wands.** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> from Blackfathom Deeps is the strongest wand before level 30. Use it when you are low on both mana and health.
+
+### Gear per enemy type
+
+Some raid drops add Spell Power against one type of enemy only. Against that type they beat gear with a higher item level, so keep them in your bags.
+
+| Enemy | Better raid gear |
+|---|---|
+| **Demons** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278964"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darlissa's Embrace</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278395"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Band of the Bound Wyrm</a> |
+| **Humanoids** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278541"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vest of Unshackled Beasts</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278976"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Footpads of Final Judgment</a> |
+| **Beasts** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278659"><img class="wf-wh__icon" src="/wh/inv_belt_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Webwoven Sash</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=291869"><img class="wf-wh__icon" src="/wh/icon_upgradestone_beast_epic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild God's Blessing</a> |
+| **Undead** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278221"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eventide Blade</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=19812"><img class="wf-wh__icon" src="/wh/inv_misc_rune_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rune of the Dawn</a> |
+| **Elementals** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278454"><img class="wf-wh__icon" src="/wh/inv_knife_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Astralthorn Dagger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278419"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_life.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Old Gloomlurker Eye</a> |
+| **Dragonkin** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=17064"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shard of the Scale</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278476"><img class="wf-wh__icon" src="/wh/inv_misc_herb_nightmareseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bark of the Scale</a>: both together give the set bonus |
+| **Forests and grassland** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=270276"><img class="wf-wh__icon" src="/wh/inv_misc_coin_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansed Vilebranch Icon</a> (Alliance), <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=270225"><img class="wf-wh__icon" src="/wh/inv_qiraj_jewelglyphed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Jewel of the Guard Captain</a> (Horde) |
+
+**Against Elemental bosses**, drink <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250954"><img class="wf-wh__icon" src="/wh/inv_alchemy_80_potion02blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Potion of Elemental Purging</a> before the pull: 105 Spell Damage for 5 minutes. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a> is then ready again during the fight.
 
 ### Races and professions
 

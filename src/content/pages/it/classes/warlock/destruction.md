@@ -3,7 +3,7 @@ title: "Guida al Destruction Warlock in WoW Forever"
 metaTitle: "WoW Forever Destruction Warlock: build, Conflagrate, Hellfire"
 description: "Il Destruction Warlock in WoW Forever: la build di livello 60 con Bane, Aftermath, Shadowburn e Conflagrate, la rotazione, Hellfire nei dungeon, mana, minaccia, statistiche e razze."
 short: "Destruction Warlock"
-updated: 2026-12-24
+updated: 2026-12-28
 lang: it
 manual: true
 faq:
@@ -234,6 +234,22 @@ Al livello 60 l’ordine è: **potere magico e danni da Fuoco**, poi **colpire**
 - **Tailoring** ha nuovi pezzi di Fiamma vincolati che potenziano Immolate, Conflagrate e Hellfire, e pezzi d’Ombra come <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=253967"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_48.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadow Gown</a>. Solo il sarto che li crea può indossarli.
 - **Armi.** La tua arma è un bastone di statistiche, il suo potere magico conta più dei danni. La missione Warlock dell’Orb of Soran'ruk ti fa scegliere tra <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=15109"><img class="wf-wh__icon" src="/wh/inv_staff_09.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Staff of Soran'ruk</a> e <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=6898"><img class="wf-wh__icon" src="/wh/inv_misc_orb_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Orb of Soran'ruk</a>.
 - **Bacchette.** <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=7001"><img class="wf-wh__icon" src="/wh/inv_wand_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravestone Scepter</a> da Blackfathom Deeps è la bacchetta più forte prima del livello 30. Usala quando sei a corto di mana e di vita.
+
+### Equipaggiamento per tipo di nemico
+
+Alcuni bottini delle incursioni danno potere magico contro un solo tipo di nemico. Contro quel tipo battono pezzi di livello più alto, quindi tienili nelle borse.
+
+| Nemico | Equipaggiamento migliore dalle incursioni |
+|---|---|
+| **Demoni** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278964"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darlissa's Embrace</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278395"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_41.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Band of the Bound Wyrm</a> |
+| **Umanoidi** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278541"><img class="wf-wh__icon" src="/wh/inv_chest_cloth_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Vest of Unshackled Beasts</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278976"><img class="wf-wh__icon" src="/wh/inv_boots_cloth_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Footpads of Final Judgment</a> |
+| **Bestie** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278659"><img class="wf-wh__icon" src="/wh/inv_belt_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Webwoven Sash</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=291869"><img class="wf-wh__icon" src="/wh/icon_upgradestone_beast_epic.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wild God's Blessing</a> |
+| **Non morti** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278221"><img class="wf-wh__icon" src="/wh/inv_sword_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Eventide Blade</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=19812"><img class="wf-wh__icon" src="/wh/inv_misc_rune_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Rune of the Dawn</a> |
+| **Elementali** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278454"><img class="wf-wh__icon" src="/wh/inv_knife_1h_raidhyjalc60_d_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Astralthorn Dagger</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278419"><img class="wf-wh__icon" src="/wh/inv_elemental_primal_life.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Old Gloomlurker Eye</a> |
+| **Dragonidi** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=17064"><img class="wf-wh__icon" src="/wh/inv_misc_monsterscales_15.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shard of the Scale</a>, <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=278476"><img class="wf-wh__icon" src="/wh/inv_misc_herb_nightmareseed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Bark of the Scale</a>: insieme danno il bonus del set |
+| **Foreste e praterie** | <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=270276"><img class="wf-wh__icon" src="/wh/inv_misc_coin_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Cleansed Vilebranch Icon</a> (Alleanza), <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=270225"><img class="wf-wh__icon" src="/wh/inv_qiraj_jewelglyphed.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Jewel of the Guard Captain</a> (Orda) |
+
+**Contro i boss Elementali**, bevi <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250954"><img class="wf-wh__icon" src="/wh/inv_alchemy_80_potion02blue.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Potion of Elemental Purging</a> prima del pull: 105 danni magici per 5 minuti. <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250937"><img class="wf-wh__icon" src="/wh/inv_potione_4.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Spellblasting Potion</a> è poi di nuovo pronta durante lo scontro.
 
 ### Razze e professioni
 

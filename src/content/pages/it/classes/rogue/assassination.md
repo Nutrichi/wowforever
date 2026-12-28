@@ -3,7 +3,7 @@ title: "Guida all’Assassination Rogue in WoW Forever"
 metaTitle: "WoW Forever Assassination Rogue: build con veleni, Venom e rotazione"
 description: "L’Assassination Rogue in WoW Forever: Venom e Shank, Mutilate dal livello 40, la build di leveling del Rogue, la rotazione e i veleni."
 short: "Assassination Rogue"
-updated: 2026-12-27
+updated: 2026-12-28
 lang: it
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "C'è una build per il livello 60?"
     a: "Sì. Per raid e dungeon c'è una build, 31/19/1, con Mutilate, Seal Fate e Cold Blood. Per il PvP consigliamo una build Death Mark, 0/19/32 o 5/15/31; per il burst ci sono 16/14/21 con Backstab e 31/8/12 con Mutilate. Si aprono tutte nel nostro calcolatore di talenti."
 sources:
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps"
   - name: "Wowhead, enchants and consumables"
     url: "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps"
   - name: "Wowhead, build dei talenti"
@@ -36,7 +38,7 @@ L’Assassination Rogue di WoW Forever è l’avvelenatore. Venom rafforza i tuo
 | | |
 |---|---|
 | Ruolo | Danni in mischia con pugnali e veleni |
-| Build al livello 60 | |
+| Build al livello 60 | 31/19/1 |
 | Talenti chiave | Malice, Ruthlessness, Improved Slice and Dice, Improved Poisons, Venom, Mutilate |
 | Punti forti | Danni molto alti che crescono a ogni livello, tanto controllo |
 | Punti deboli | Una rotazione intensa, ha bisogno di equipaggiamento |
@@ -90,7 +92,7 @@ La [build di leveling del Rogue](/it/leveling/rogue/) dà il talento per ogni li
 | **Relentless Strikes** | A 3/5: il 12% di probabilità per punto combo di recuperare 25 di energia dopo una mossa finale |
 | **Improved Expose Armor** | Expose Armor più economico e 2 punti combo restituiti con 5 punti. Opzionale, ma il gruppo ti ringrazierà |
 | **Lethality** | Il 20% di bonus ai danni critici in più per Sinister Strike, Backstab e Mutilate a 2/2, ancora meglio con Remorseless Attacks |
-| **Cold Blood** | Il 100% di critico per il prossimo Ambush o Mutilate |
+| **Cold Blood** | Il 100% di critico per il prossimo Eviscerate, Mutilate o Ambush. Tienilo per Eviscerate |
 | **Improved Poisons** | Più applicazioni di veleno e meno cariche consumate |
 | **Venom** | Shank aumenta i tuoi danni da veleno del 30% e la probabilità di applicare i veleni del 20% per 6 secondi |
 | **Mutilate** | Il tuo generatore di punti combo con due pugnali dal livello 40, nella settima riga. Colpisce molto forte con l’equipaggiamento giusto |
@@ -105,16 +107,24 @@ La [build di leveling del Rogue](/it/leveling/rogue/) dà il talento per ogni li
 4. Eviscerate con 5 punti combo, o con quelli che hai quando il bersaglio è quasi morto.
 5. Kick su ogni lancio, Evasion quando i colpi li prendi tu, Vanish quando devi fuggire.
 
-**Boss**
-1. Apri da Stealth con Ambush.
-2. Sinister Strike, o Mutilate dal livello 40, come generatore, e Shank appena è pronto.
-3. Expose Armor il prima possibile.
-4. Poi Slice and Dice il prima possibile.
-5. Rinnova Expose Armor e Slice and Dice prima che scadano. Expose Armor per primo, perché dura meno.
-6. I punti combo in più vanno su Eviscerate, o su Kidney Shot se il boss si può stordire.
-7. Vanish e Ambush per il burst, Kick su ogni lancio, Feint quando la minaccia sale troppo.
+**Apertura sui boss, livello 60**
+1. Bevi <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=250943"><img class="wf-wh__icon" src="/wh/inv_potione_6.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Major Frenzy Potion</a>, a meno che non ti serva più avanti nello scontro.
+2. Mutilate.
+3. Vanish, poi Garrote.
+4. Shank.
+5. Slice and Dice.
+6. Mutilate fino a 4 o 5 punti combo.
+7. Cold Blood ed Eviscerate. Se lo scontro è troppo breve per un secondo Cold Blood, aspetta 5 punti combo.
 
-**Gruppi di nemici.** Il Rogue non ha attacchi ad area. Uccidi un bersaglio alla volta e non cambiare mai bersaglio mentre accumuli punti combo: restano sul bersaglio precedente.
+**Boss**
+1. Tieni sempre attivo Slice and Dice e lancialo con 1 punto combo. Il primo punto dà più tempo, ogni punto in più aggiunge solo 3 secondi.
+2. Genera punti con Mutilate, o con Sinister Strike prima del livello 40.
+3. Spendi gli altri punti combo in Eviscerate, da 3 punti: Relentless Strikes restituisce allora spesso energia.
+4. Usa Shank appena è pronto: dà energia e rafforza i tuoi veleni grazie a Venom.
+5. Usa <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a> per altri Eviscerate.
+6. Expose Armor con 5 punti combo è opzionale, per i gruppi con molti danni in mischia. Kick su ogni lancio, e Feint quando la minaccia sale troppo.
+
+**Gruppi di nemici.** Il Rogue non ha attacchi ad area. Uccidi un bersaglio alla volta e non cambiare mai bersaglio mentre accumuli punti combo: restano sul bersaglio precedente. Per gli scontri con più bersagli passa a [Combat](/it/classes/rogue/combat/) con Blade Flurry.
 
 Venom funziona tramite Shank, quindi usa Shank appena è pronto in ogni scontro.
 
@@ -125,7 +135,7 @@ Venom funziona tramite Shank, quindi usa Shank appena è pronto in ogni scontro.
 - **Sap** inabilita un bersaglio da Stealth a lungo. Usalo per isolare un nemico da un gruppo.
 - **Kick** interrompe quasi ogni lancio del gioco.
 - **Expose Armor** riduce l’armatura del bersaglio per te e il tuo gruppo.
-- **Cold Blood** per un critico sicuro con Ambush o Mutilate.
+- **Cold Blood** per un critico sicuro, meglio con un Eviscerate da 5 punti.
 - **Gouge** inabilita e ferma l’attacco automatico, per guadagnare tempo per l’energia o i tempi di recupero.
 - **Blind** più avanti, per togliere dallo scontro un nemico pericoloso.
 - **Crippling Poison** rallenta, **Mind-numbing Poison** allunga i lanci e **Wound Poison** riduce le cure.

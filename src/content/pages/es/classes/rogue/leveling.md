@@ -3,7 +3,7 @@ title: "Subir un Rogue en WoW Forever: la guía"
 metaTitle: "Subida de Rogue en WoW Forever: builds de cada spec hasta el 60"
 description: "Cómo subir un Rogue en WoW Forever: builds de nivel 60 para Assassination, Combat y Subtlety, la rotación, niveles clave, misiones de venenos y armas."
 short: "Subir un Rogue"
-updated: 2026-11-23
+updated: 2026-12-28
 lang: es
 manual: true
 faq:
@@ -22,6 +22,8 @@ faq:
   - q: "¿Hay una build para nivel 60?"
     a: "Sí. La build de nivel del Rogue da un talento por cada nivel del 10 al 60, una build Combat con 15/36/0. Cada guía de especialización tiene además sus propias builds para nivel 60."
 sources:
+  - name: "Wowhead, Rogue leveling"
+    url: "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/rogue-leveling/"
 video: "Zo8LDKebNxM"
@@ -61,6 +63,8 @@ Estadísticas en estos niveles: Agility, luego Attack Power, Strength, Stamina y
 ### Builds de talentos
 
 La [build de nivel del Rogue](/es/leveling/rogue/) da el talento de cada nivel del 10 al 60: una build Combat, 15/36/0, con Adrenaline Rush al 60.
+
+Pon tus 4 primeros puntos en Efficient Strikes y Remorseless Attacks: un Sinister Strike más barato y un 40% más de crítico en tu siguiente generador tras una muerte. En el nivel 20 compensa reiniciar los talentos: primero Riposte y luego otra vez 2 puntos en Remorseless Attacks. Riposte pega fuerte por poca energía y desarma al enemigo durante 6 segundos. [Esta ruta como build de nivel 60, 16/35/0](/es/talents/rogue/?t=02510320201-3200330112012321551).
 
 Para el nivel 60, cada guía de especialización tiene sus propias builds para bandas, subir de nivel y PvP: [Assassination](/es/classes/rogue/assassination/), [Combat](/es/classes/rogue/combat/) y [Subtlety](/es/classes/rogue/subtlety/).
 
@@ -104,7 +108,13 @@ En el nivel 20, una cadena de misiones de clase te enseña los Poisons.
 | 4 | <a href="https://www.wowhead.com/forever/quest=2608">The Touch of Zanzil</a> | <a href="https://www.wowhead.com/forever/quest=2479">Hinott's Assistance</a> |
 | 5 | <a href="https://www.wowhead.com/forever/quest=2609">The Touch of Zanzil</a> | <a href="https://www.wowhead.com/forever/quest=2480">Hinott's Assistance</a> |
 
-Aún no se sabe si hay más misiones de clase con objetos de recompensa por encima del nivel 30.
+La cadena de venenos también te da <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=7676"><img class="wf-wh__icon" src="/wh/inv_drink_milk_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Thistle Tea</a>. Las misiones de clase posteriores dan objetos, y cada una solo empieza tras la anterior:
+
+| Misión de clase | Recompensa |
+|---|---|
+| <a href="https://www.wowhead.com/forever/quest=78307">The Horn of Xelthos</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277210"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pyrewood Signet Ring</a>, un anillo que aguanta hasta casi el nivel 40 o poco más |
+| <a href="https://www.wowhead.com/forever/quest=78699">The Eye of Bhossca</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277246"><img class="wf-wh__icon" src="/wh/inv_sword_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ruby-Adorned Blade</a>, un arma fuerte |
+| <a href="https://www.wowhead.com/forever/quest=80411">The Talisman of Kazdor</a> | <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=219343"><img class="wf-wh__icon" src="/wh/inv_misc_cape_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Filcher's Cowl</a> |
 
 Cada paso de las dos cadenas, con el punto débil de cada enemigo duro, está en la [guía de los Poisons](/es/classes/rogue/poisons/).
 

@@ -1,9 +1,9 @@
 ---
 title: "Scholomance"
 metaTitle: "Scholomance in WoW Forever: loot, bazen en drops"
-description: "De loot van Scholomance in WoW Forever: wat er in de data van Forever staat, en de drops uit Classic van elke baas van Kirtonos the Herald tot Darkmaster Gandling."
+description: "De loot van Scholomance in WoW Forever: de drops van elke baas van Kirtonos the Herald tot Darkmaster Gandling, de vier sets, de gedeelde drops en de questbeloningen."
 short: "Scholomance"
-updated: 2026-11-13
+updated: 2026-12-28
 lang: nl
 faq:
   - q: "Welk level is Scholomance in WoW Forever?"
@@ -20,22 +20,10 @@ dungeon:
   slug: "scholomance"
   tab: "loot"
 ---
-De lijst volgt de drops uit Classic, en alleen items die in de data van Forever bestaan, krijgen een kaart. Dat zijn er 24 van de 71. Of Blizzard de loot voor Forever verandert of de andere items gewoon nog niet in de data staan, is niet bekend.
+Scholomance houdt zijn loot uit Classic en krijgt er vier nieuwe items voor level 54 en 56 bij. Marduk Blackpool laat <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=276071"><img class="wf-wh__icon" src="/wh/inv_helmet_25.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">The Black Helm</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=276069"><img class="wf-wh__icon" src="/wh/inv_mace_14.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gravetoll Gavel</a> vallen, Vectus <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=276072"><img class="wf-wh__icon" src="/wh/inv_misc_cape_20.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Soulwoven Drape</a> en <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=276073"><img class="wf-wh__icon" src="/wh/inv_jewelry_ring_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Band of the Damned</a>.
 
-Deze drops uit Classic staan nog niet in de data van Forever:
+**De zes bazen van de vault** delen één lijst, onder Andere drops: de vier sets Bloodmail, Deathbone, Necropile en Cadaverous, vijf andere items, een libram en een totem. Lady Illucia Barov heeft geen eigen drop. De andere items daar kunnen van elke vijand in de dungeon vallen en binden pas als je ze draagt.
 
-| Baas | Loot in Classic |
-|---|---|
-| Kirtonos the Herald | [Stoneform Shoulders](https://www.wowhead.com/classic/item=13955), [Clutch of Andros](https://www.wowhead.com/classic/item=13956), [Heart of the Fiend](https://www.wowhead.com/classic/item=13960), [Windreaver Greaves](https://www.wowhead.com/classic/item=13967), [Loomguard Armbraces](https://www.wowhead.com/classic/item=13969), [Gravestone War Axe](https://www.wowhead.com/classic/item=13983), [Frightalon](https://www.wowhead.com/classic/item=14024) |
-| Jandice Barov | [Barovian Family Sword](https://www.wowhead.com/classic/item=14541), [Ghostloom Leggings](https://www.wowhead.com/classic/item=14545), [Royal Cap Spaulders](https://www.wowhead.com/classic/item=14548), [Phantasmal Cloak](https://www.wowhead.com/classic/item=18689), [Wraithplate Leggings](https://www.wowhead.com/classic/item=18690), [Staff of Metanoia](https://www.wowhead.com/classic/item=22394) |
-| Rattlegore | [Frightskull Shaft](https://www.wowhead.com/classic/item=14531), [Corpselight Greaves](https://www.wowhead.com/classic/item=14537), [Deadwalker Mantle](https://www.wowhead.com/classic/item=14538), [Bone Ring Helm](https://www.wowhead.com/classic/item=14539), [Bone Golem Shoulders](https://www.wowhead.com/classic/item=18686) |
-| Death Knight Darkreaver | [Specter's Blade](https://www.wowhead.com/classic/item=18758), [Malicious Axe](https://www.wowhead.com/classic/item=18759), [Oblivion's Touch](https://www.wowhead.com/classic/item=18761) |
-| Marduk Blackpool | [Ebon Hilt of Marduk](https://www.wowhead.com/classic/item=14576), [Death Knight Sabatons](https://www.wowhead.com/classic/item=18692) |
-| Vectus | [Skullsmoke Pants](https://www.wowhead.com/classic/item=14577), [Dark Advisor's Pendant](https://www.wowhead.com/classic/item=18691) |
-| Ras Frostwhisper | [Iceblade Hacker](https://www.wowhead.com/classic/item=13952), [Freezing Lich Robes](https://www.wowhead.com/classic/item=14340), [Bonechill Hammer](https://www.wowhead.com/classic/item=14487), [Frostbite Girdle](https://www.wowhead.com/classic/item=14502), [Death's Clutch](https://www.wowhead.com/classic/item=14503), [Maelstrom Leggings](https://www.wowhead.com/classic/item=14522), [Shivery Handwraps](https://www.wowhead.com/classic/item=18693), [Spellbound Tome](https://www.wowhead.com/classic/item=18695), [Intricately Runed Shield](https://www.wowhead.com/classic/item=18696) |
-| Lord Alexei Barov | [Cadaverous Armor](https://www.wowhead.com/classic/item=14637), [Ancient Bone Bow](https://www.wowhead.com/classic/item=18680), [Burial Shawl](https://www.wowhead.com/classic/item=18681), [Ghoul Skin Leggings](https://www.wowhead.com/classic/item=18682), [Hammer of the Vesper](https://www.wowhead.com/classic/item=18683), [Dimly Opalescent Ring](https://www.wowhead.com/classic/item=18684) |
-| Darkmaster Gandling | [Boots of the Shrieker](https://www.wowhead.com/classic/item=13398), [Bonecreeper Stylus](https://www.wowhead.com/classic/item=13938), [Tombstone Breastplate](https://www.wowhead.com/classic/item=13944), [Vigorsteel Vambraces](https://www.wowhead.com/classic/item=13951), [Silent Fang](https://www.wowhead.com/classic/item=13953), [Witchblade](https://www.wowhead.com/classic/item=13964), [Don Mauricio's Band of Domination](https://www.wowhead.com/classic/item=22433) |
+**Opgeroepen bazen.** <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14516">Death Knight Darkreaver</a> verschijnt alleen voor de Shaman-quest The Darkreaver Menace. Kormok verschijnt alleen voor spelers in de [reeks van Dungeon Set 2](/nl/guides/dungeon-set-2/).
 
 **Voor Mages:** de Witchblade van Darkmaster Gandling wordt <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=276632"><img class="wf-wh__icon" src="/wh/inv_sword_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Wit's Edge</a> met de scroll <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=277504"><img class="wf-wh__icon" src="/wh/inv_10_inscription2_repcontracts_scroll_02_uprez_color5.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Scroll of Wit</a>. Het zwaard geeft Clearcasting bij een meleeslag, meer in [onze post](/nl/news/mages-turn-the-witchblade-into-wits-edge/).
-
-Lady Illucia Barov, The Ravenian en Instructor Malicia laten in Classic stukken van de vier sets van Scholomance vallen: Bloodmail, Deathbone, Necropile en Cadaverous. Death Knight Darkreaver verschijnt alleen voor de Shaman-quest The Darkreaver Menace.

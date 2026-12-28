@@ -3,7 +3,7 @@ title: "Restoration Shaman guide for WoW Forever"
 metaTitle: "WoW Forever Restoration Shaman: healing build, totems, mana"
 description: "The Restoration Shaman in WoW Forever: the level 60 healing build, Water Shield, Riptide and Chain Heal, totems, mana, stats and races."
 short: "Restoration Shaman"
-updated: 2026-12-25
+updated: 2026-12-28
 lang: en
 faq:
   - q: "Is Restoration Shaman a good healer in WoW Forever?"
@@ -59,20 +59,21 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 
 ### Raid build, 0/17/34
 
-17 points in Enhancement and 34 in Restoration. [Open the raid build in the talent calculator](/talents/shaman/?t=-0550302000002-5330003315013151).
+17 points in Enhancement and 34 in Restoration. [Open the raid build in the talent calculator](/talents/shaman/?t=-2552000100002-5530003115013151).
 
 | Talent | Points |
 |---|---|
+| **Earth's Grasp** | 2/2 |
 | **Thundering Strikes** | 5/5 |
 | **Ancestral Knowledge** | 5/5 |
-| **Mental Dexterity** | 3/3 |
-| **Elemental Weapons** | 2/3 |
+| **Guardian Totems** | 2/2 |
+| **Shamanistic Focus** | 1/1 |
 | **Improved Ghost Wolf** | 2/2 |
 | **Improved Healing Wave** | 5/5 |
-| **Tidal Focus** | 3/5 |
+| **Tidal Focus** | 5/5 |
 | **Mindfulness** | 3/3 |
 | **Ancestral Healing** | 3/3 |
-| **Healing Focus** | 3/3 |
+| **Healing Focus** | 1/3 |
 | **Water Shield** | 1/1 |
 | **Tidal Mastery** | 5/5 |
 | **Mana Tide Totem** | 1/1 |
@@ -87,16 +88,16 @@ The leveling build takes the talents that help you kill alone first. [Open it in
 
 ### PvP build, 0/17/34
 
-The PvP build trades damage for control and survival. [Open the PvP build in the talent calculator](/talents/shaman/?t=-2552000100002-5330003315013151).
+The PvP build trades damage for control and survival. [Open the PvP build in the talent calculator](/talents/shaman/?t=-2552000100002-3530003315013151).
 
-An alternative raid build puts 41 points in Restoration and only 10 in Enhancement (0/10/41). [Open it in the talent calculator](/talents/shaman/?t=-055-5530003315513151).
+An alternative raid build puts 41 points in Restoration and only 10 in Enhancement (0/10/41). Your Mana Spring and Healing Stream Totems get stronger through Restorative Totems, so you heal more. You lose the instant Ghost Wolf that also works indoors, so take it for fights where you hardly move. [Open it in the talent calculator](/talents/shaman/?t=-055-5530003315513151).
 
 ## What the key talents do
 
 | Talent | What it does in Forever |
 |---|---|
 | **Improved Healing Wave** | Healing Wave casts 0.5 seconds faster |
-| **Tidal Focus** | At 3/5: healing spells cost 6% less mana, and 3% more chance to hit |
+| **Tidal Focus** | At 5/5: healing spells cost 10% less mana, and 5% more chance to hit |
 | **Mindfulness** | 50% of your mana regeneration continues while you cast |
 | **Ancestral Healing** | A critical heal raises the armor of the target by 25% for 15 seconds |
 | **Water Shield** | Three water globes; a hit on you or a critical spell restores 2% of your maximum mana per globe |

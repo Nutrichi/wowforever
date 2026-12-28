@@ -3,7 +3,7 @@ title: "Scholomance"
 metaTitle: "Guide zu Scholomance für WoW Forever: Route, Schlüssel und Bosse"
 description: "So spielst du Scholomance in WoW Forever: der Skeleton Key, der Viewing Room Key, die sechs Räume der Barov Family Vault und jeder Boss bis Darkmaster Gandling."
 short: "Guide"
-updated: 2026-12-26
+updated: 2026-12-28
 lang: de
 manual: true
 sources:
@@ -57,7 +57,7 @@ Räum zuerst den Raum. Halte den Tank in Sicht des Heilers, auch bei Furcht. Unt
 
 ### Kormok (beschworen)
 
-Kormok gehört nicht zu einem normalen Run. Spieler in der Tier-0.5-Questreihe beschwören ihn im Raum von Ras Frostwhisper mit einer <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22052"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Beckoning</a>, und er droppt ein Teil des Amuletts von Lord Valthalak. Jeder Schritt steht im [Guide zu Dungeon Set 2](/de/guides/dungeon-set-2/).
+Kormok gehört nicht zu einem normalen Run. Spieler in der Tier-0.5-Questreihe beschwören ihn im Raum von Ras Frostwhisper mit einer <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=22052"><img class="wf-wh__icon" src="/wh/inv_misc_enggizmos_24.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Brazier of Beckoning</a>, und er droppt ein Teil des Amuletts von Lord Valthalak. Er wirkt Shadow Bolt Volley, Bone Shield und Bloodlust. Jeder Schritt steht im [Guide zu Dungeon Set 2](/de/guides/dungeon-set-2/).
 
 ### Die sechs Räume der Gruft
 
@@ -74,6 +74,6 @@ Er erscheint, wenn die sechs tot sind, und greift sofort an. Er teleportiert Spi
 
 ## Was noch nicht bekannt ist
 
-- **Die Belohnungen** von <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a> und <a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>.
-- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
+- **Die Belohnung** von <a href="https://www.wowhead.com/forever/quest=4771">Dawn's Gambit</a>.
+- **<a href="https://www.wowhead.com/forever/quest=5466">The Lich, Ras Frostwhisper</a>**: Du wählst eine Belohnung. Ob <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=14002"><img class="wf-wh__icon" src="/wh/inv_shield_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Darrowshire Strongguard</a> zu dieser Auswahl gehört oder dazukommt, ist nicht bestätigt.
 - **Änderungen für Forever**: noch nicht bekannt.
