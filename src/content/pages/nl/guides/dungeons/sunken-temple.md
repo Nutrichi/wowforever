@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
 metaTitle: "Sunken Temple in WoW Forever: loot, bazen en drops"
-description: "De loot van de Sunken Temple in WoW Forever: de drops van Jammal'an the Prophet, de Wardens of the Dream, de Shade of Eranikus en de Avatar of Hakkar, de meeste in de data van Forever."
+description: "De loot van de Sunken Temple in WoW Forever: de drops van Jammal'an the Prophet, de Wardens of the Dream, de Shade of Eranikus en de Avatar of Hakkar."
 short: "Sunken Temple"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: nl
 manual: true
 faq:
@@ -20,13 +20,6 @@ dungeon:
   slug: "sunken-temple"
   tab: "loot"
 ---
-De lijst volgt het dungeon journal dat Blizzard voor de Temple of Atal'Hakkar maakte, en alleen items die in de data van Forever bestaan, krijgen een kaart. 22 van de 25 items staan nu in die data. In het journal delen de vier draken Weaver, Dreamscythe, Hazzas en Morphaz één lijst als de Wardens of the Dream. Of Blizzard de rest voor Forever verandert of die items er gewoon nog niet in staan, is niet bekend.
-
-Deze drops uit Classic staan nog niet in de data van Forever:
-
-| Baas | Loot in Classic |
-|---|---|
-| Wardens of the Dream | [Bloodfire Talons](https://www.wowhead.com/classic/item=12464), [Firebreather](https://www.wowhead.com/classic/item=10797) |
-| Avatar of Hakkar | [Embrace of the Wind Serpent](https://www.wowhead.com/classic/item=12462) |
+De lootlijst volgt het dungeon journal dat Blizzard voor de Temple of Atal'Hakkar maakte in Classic. Elk item eruit bestaat nu in WoW Forever, en elke kaart toont de stats die het daar heeft. In het journal delen de vier draken Weaver, Dreamscythe, Hazzas en Morphaz één lijst als de Wardens of the Dream.
 
 Atal'alarion en de zes trollenwachters op de balkons hebben geen items in het journal.

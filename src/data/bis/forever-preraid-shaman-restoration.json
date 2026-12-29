@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-22",
+ "updated": "2026-12-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -34,12 +34,12 @@
      "source": "Ramstein the Gorger (Stratholme)"
     },
     {
-     "name": "Heart of the Fiend",
-     "source": "Kirtonos the Herald (Scholomance)"
+     "name": "Jeweled Amulet of Cainwyn",
+     "source": "World drop"
     },
     {
-     "name": "Tooth of Gnarr",
-     "source": "General Drakkisath (Blackrock Spire)"
+     "name": "Heart of the Fiend",
+     "source": "Kirtonos the Herald (Scholomance)"
     }
    ]
   },
@@ -174,8 +174,8 @@
      "source": "Tier 0.5 quest chain"
     },
     {
-     "name": "Verdant Footpads",
-     "source": "Stonespine (Stratholme)"
+     "name": "Ogreseer Tower Boots",
+     "source": "Spirestone Lord Magus (Blackrock Spire)"
     }
    ]
   },
@@ -187,12 +187,12 @@
      "source": "Reward from the quest In Dreams"
     },
     {
-     "name": "Blessed Band of Light",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Emerald Flame Ring",
+     "source": "Prince Tortheldrin (Dire Maul)"
     },
     {
-     "name": "Ring of Nature's Cycles",
-     "source": "Reward from the quest Work Well Done"
+     "name": "High Clerist's Seal",
+     "source": "Scarlet High Clerist (Western Plaguelands)"
     }
    ]
   },
@@ -204,12 +204,12 @@
      "source": "Zone Drop (Stratholme)"
     },
     {
-     "name": "Blessed Band of Light",
-     "source": "Reals vendor in Booty Bay (75 Reals)"
+     "name": "Emerald Flame Ring",
+     "source": "Prince Tortheldrin (Dire Maul)"
     },
     {
-     "name": "Ring of Nature's Cycles",
-     "source": "Reward from the quest Work Well Done"
+     "name": "High Clerist's Seal",
+     "source": "Scarlet High Clerist (Western Plaguelands)"
     }
    ]
   },
@@ -221,12 +221,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
     },
     {
-     "name": "Royal Seal of Eldre'Thalas",
-     "source": "Reward from the quest Frost Shock and You"
+     "name": "Enamored Water Spirit",
+     "source": "Reward from the quest Da Voodoo"
     }
    ]
   },
@@ -238,12 +238,12 @@
      "source": "Golem Lord Argelmach (Blackrock Depths)"
     },
     {
-     "name": "Burst of Knowledge",
-     "source": "Ambassador Flamelash (Blackrock Depths)"
+     "name": "Darkmoon Card: Blue Dragon",
+     "source": "Reward from the quest Darkmoon Beast Deck"
     },
     {
-     "name": "Royal Seal of Eldre'Thalas",
-     "source": "Reward from the quest Frost Shock and You"
+     "name": "Enamored Water Spirit",
+     "source": "Reward from the quest Da Voodoo"
     }
    ]
   },
@@ -276,8 +276,8 @@
      "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Penelope's Rose",
-     "source": "Reward from the quest Kirtonos the Herald"
+     "name": "Tome of Divine Right",
+     "source": "Mor Grayhoof (Blackrock Spire)"
     }
    ]
   },

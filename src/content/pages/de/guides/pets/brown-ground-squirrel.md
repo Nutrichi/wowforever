@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Brown Ground Squirrel in WoW Forever?"
-    a: "Halpa verkauft es in Thunder Bluff für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Horde."
+    a: "Halpa verkauft es in Thunder Bluff für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Horde."
   - q: "Ist Brown Ground Squirrel neu in WoW Forever?"
     a: "Ja. Brown Ground Squirrel ist neu in WoW Forever und gab es in Classic nicht."
 sources:
@@ -34,7 +34,7 @@ Brown Ground Squirrel ist ein Haustier, das neu in World of Warcraft: Forever is
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a> verkauft es in Thunder Bluff für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Horde.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a> verkauft es in Thunder Bluff für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Horde.
 
 ## Gut zu wissen
 

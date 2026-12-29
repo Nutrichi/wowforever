@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Sunken-Temple-Guide für WoW Forever: Karte, Beute pro Boss, Quests"
 description: "Der Sunken Temple in WoW Forever: eine Karte mit den Bossen, ein Video, die Beute pro Boss, alle Quests Schritt für Schritt und die Route zu Eranikus."
 short: "Guide"
-updated: 2026-12-25
+updated: 2026-12-29
 lang: de
 manual: true
 sources:
@@ -77,7 +77,3 @@ Jede Klasse hat hier ab Stufe 50 eine Questreihe, und sie beginnt bei deinem Kla
 | Paladin, Shaman, Warlock, Warrior | Hol dir zwei von jeder Voodoo Feather bei den Trollwächtern |
 
 Jeder Schritt und jede Belohnung pro Klasse steht auf der [Questseite](/de/guides/dungeons/sunken-temple/quests/).
-
-## Was noch nicht bekannt ist
-
-- **Die Beute**: Die Beuteliste folgt den Daten von Forever, und nicht jeder Gegenstand aus Classic steht darin.

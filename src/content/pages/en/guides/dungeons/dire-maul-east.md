@@ -1,9 +1,9 @@
 ---
 title: "Dire Maul East"
 metaTitle: "Dire Maul East in WoW Forever: loot, bosses and drops"
-description: "The loot of Dire Maul East in WoW Forever: the Classic drops of Lethtendris, Zevrim Thornhoof, Hydrospawn and Alzzin the Wildshaper, and what the Forever data holds so far."
+description: "The loot of Dire Maul East in WoW Forever: the Classic drops of Lethtendris, Zevrim Thornhoof, Hydrospawn and Alzzin the Wildshaper."
 short: "Dire Maul East"
-updated: 2026-11-13
+updated: 2026-12-29
 lang: en
 faq:
   - q: "What level is Dire Maul East in WoW Forever?"
@@ -19,15 +19,6 @@ dungeon:
   slug: "dire-maul-east"
   tab: "loot"
 ---
-The loot list follows the dungeon journal that Blizzard made for Dire Maul in Classic, and only items that exist in the Forever data appear as cards. 7 of the 24 items of the four bosses are in that data now. Whether Blizzard changes the loot for Forever or the items simply are not in the data yet, is not known.
-
-These drops from Classic are not in the Forever data yet:
-
-| Boss | Loot in Classic |
-|---|---|
-| Lethtendris | [Lethtendris's Wand](https://www.wowhead.com/classic/item=18301), [Felhide Cap](https://www.wowhead.com/classic/item=18325), [Quel'dorai Channeling Rod](https://www.wowhead.com/classic/item=18311) |
-| Zevrim Thornhoof | [Helm of Awareness](https://www.wowhead.com/classic/item=18313), [Gloves of Shadowy Mist](https://www.wowhead.com/classic/item=18306), [Clever Hat](https://www.wowhead.com/classic/item=18308) |
-| Hydrospawn | [Waterspout Boots](https://www.wowhead.com/classic/item=18322), [Riptide Shoes](https://www.wowhead.com/classic/item=18307), [Tempest Talisman](https://www.wowhead.com/classic/item=18317) |
-| Alzzin the Wildshaper | [Energetic Rod](https://www.wowhead.com/classic/item=18321), [Gloves of Restoration](https://www.wowhead.com/classic/item=18309), [Fiendish Machete](https://www.wowhead.com/classic/item=18310), [Whipvine Cord](https://www.wowhead.com/classic/item=18327), [Shadewood Cloak](https://www.wowhead.com/classic/item=18328), [Energized Chestplate](https://www.wowhead.com/classic/item=18312), [Ring of Demonic Guile](https://www.wowhead.com/classic/item=18314), [Merciful Greaves](https://www.wowhead.com/classic/item=18318) |
+The loot list follows the dungeon journal that Blizzard made for Dire Maul in Classic. Every item in it now exists in WoW Forever, and each card shows the stats it has there.
 
 Pusillin has no gear of his own. He drops the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18249"><img class="wf-wh__icon" src="/wh/inv_misc_key_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crescent Key</a> and the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18261"><img class="wf-wh__icon" src="/wh/inv_misc_book_07.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Book of Incantations</a> for the quest.

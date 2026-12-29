@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -85,12 +85,12 @@
      "source": "The Wild King (Hyjal Summit)"
     },
     {
-     "name": "Robe of Unseen Whispers",
-     "source": "Old Gloomlurker (Hyjal Summit)"
+     "name": "Demonhide Harness",
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
-     "name": "Echoesworn Brigandine",
-     "source": "Time-Lost Battalion (Hyjal Summit)"
+     "name": "Robe of Unseen Whispers",
+     "source": "Old Gloomlurker (Hyjal Summit)"
     }
    ]
   },

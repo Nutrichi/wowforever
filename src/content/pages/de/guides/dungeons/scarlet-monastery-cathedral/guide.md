@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Cathedral"
 metaTitle: "WoW Forever Scarlet Monastery Cathedral: Route, Trash und Bosse"
 description: "So spielst du die Cathedral von Scarlet Monastery in WoW Forever: der Scarlet Key, die Chapel Gardens, der Kampf gegen Mograine und Whitemane und High Inquisitor Fairbanks."
 short: "Guide"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: de
 manual: true
 sources:
@@ -50,5 +50,4 @@ Holy Smite, Heal und Power Word: Shield. Bei halber Gesundheit schläfert sie al
 
 ## Was noch nicht bekannt ist
 
-- **Whitemane's Chapeau und das Triune Amulet**: ob sie in Forever noch droppen.
 - **Die Dropchancen** der Beute der Bosse.

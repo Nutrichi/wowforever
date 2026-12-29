@@ -3,7 +3,7 @@ title: "Razorfen Downs"
 metaTitle: "Guía de Razorfen Downs para WoW Forever: ruta, trash y jefes"
 description: "Cómo hacer Razorfen Downs en WoW Forever: la entrada al sur de The Barrens, el gong de Tuten'kash, la escolta de Belnistrasz y los jefes hasta Amnennar the Coldbringer."
 short: "Guía"
-updated: 2026-11-22
+updated: 2026-12-29
 lang: es
 manual: true
 sources:
@@ -83,6 +83,4 @@ El último jefe. Tanquéalo de cara a la tienda donde está para bloquear Amnenn
 
 ## Lo que aún no se sabe
 
-- **Las misiones**: los datos de Forever aún no tienen ninguna para Razorfen Downs.
-- **El Dragonclaw Ring**: si sigue cayendo.
 - **Las probabilidades de botín** de los jefes.

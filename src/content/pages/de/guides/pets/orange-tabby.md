@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Orange Tabby in WoW Forever?"
-    a: "Donni Anthania verkauft es in Elwynn Forest für 42 Silber 10 Kupfer. Der Händler ist freundlich zu die Allianz."
+    a: "Donni Anthania verkauft es in Elwynn Forest für 42 Silber 10 Kupfer. Der Händler ist freundlich zur Allianz."
   - q: "Ist Orange Tabby neu in WoW Forever?"
     a: "Nein. Orange Tabby gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ Orange Tabby ist ein Haustier aus Classic, das in World of Warcraft: Forever zur
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=6367">Donni Anthania</a> verkauft es in Elwynn Forest für 42 Silber 10 Kupfer. Der Händler ist freundlich zu die Allianz.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=6367">Donni Anthania</a> verkauft es in Elwynn Forest für 42 Silber 10 Kupfer. Der Händler ist freundlich zur Allianz.
 
 ## Was sich seit Classic geändert hat
 

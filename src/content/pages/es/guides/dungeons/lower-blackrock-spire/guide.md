@@ -3,7 +3,7 @@ title: "Lower Blackrock Spire"
 metaTitle: "Guía de Lower Blackrock Spire para WoW Forever: ruta, Urok y jefes"
 description: "Cómo hacer Lower Blackrock Spire en WoW Forever: la subida por Blackrock Mountain, la ruta por nueve jefes, el evento de Urok Doomhowl, los raros y el Seal of Ascension."
 short: "Guía"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: es
 manual: true
 sources:
@@ -68,5 +68,4 @@ Tanquéalo contra la pared de detrás por Cleave y Sweeping Slam. Al 50 % llama 
 
 ## Lo que aún no se sabe
 
-- **El botín**: aún no están todos los objetos de Classic en los datos de Forever; la lista de botín muestra los que faltan.
 - **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16080">Mor Grayhoof</a> se invoca en la sala de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9237">War Master Voone</a> para el [Dungeon Set 2](/es/guides/dungeon-set-2/).

@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man White Kitten in WoW Forever?"
-    a: "Lil Timmy verkauft es in Stormwind City für 60 Silber. Der Händler ist freundlich zu die Allianz. Xaphod Bizznox verkauft es in Stonetalon Mountains für 60 Silber."
+    a: "Lil Timmy verkauft es in Stormwind City für 60 Silber. Der Händler ist freundlich zur Allianz. Xaphod Bizznox verkauft es in Stonetalon Mountains für 60 Silber."
   - q: "Ist White Kitten neu in WoW Forever?"
     a: "Nein. White Kitten gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ White Kitten ist ein Haustier aus Classic, das in World of Warcraft: Forever zur
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8666">Lil Timmy</a> verkauft es in Stormwind City für 60 Silber. Der Händler ist freundlich zu die Allianz.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8666">Lil Timmy</a> verkauft es in Stormwind City für 60 Silber. Der Händler ist freundlich zur Allianz.
 
 <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=262471">Xaphod Bizznox</a> verkauft es in Stonetalon Mountains für 60 Silber.
 

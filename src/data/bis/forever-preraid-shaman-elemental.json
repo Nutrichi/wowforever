@@ -5,7 +5,7 @@
  "spec": "elemental",
  "role": "Ranged DPS",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -85,12 +85,12 @@
      "source": "Impaan the Imprisoner in Blackmaw Hold"
     },
     {
-     "name": "Ironfeather Breastplate",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Alanna's Embrace",
      "source": "Ras Frostwhisper in Scholomance"
+    },
+    {
+     "name": "Vest of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -187,12 +187,12 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Elemental Focus Band",
-     "source": "Prince Skaldrenox in Silithus"
-    },
-    {
      "name": "Songstone of Ironforge",
      "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    },
+    {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     }
    ]
   },
@@ -204,12 +204,12 @@
      "source": "Lord Valthalak in Blackrock Spire"
     },
     {
-     "name": "Elemental Focus Band",
-     "source": "Prince Skaldrenox in Silithus"
-    },
-    {
      "name": "Songstone of Ironforge",
      "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+    },
+    {
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     }
    ]
   },
@@ -221,12 +221,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Briarwood Reed",
-     "source": "Jed Runewatcher in Blackrock Spire"
+     "name": "Zarla's Snack Pouch",
+     "source": "Blazeroar (Alcaz Prison)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+     "name": "Smolderweb's Eye",
+     "source": "Mother Smolderweb in Blackrock Spire"
     }
    ]
   },
@@ -238,12 +238,12 @@
      "source": "Reward from the quest Frost Shock and You"
     },
     {
-     "name": "Briarwood Reed",
-     "source": "Jed Runewatcher in Blackrock Spire"
+     "name": "Zarla's Snack Pouch",
+     "source": "Blazeroar (Alcaz Prison)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+     "name": "Smolderweb's Eye",
+     "source": "Mother Smolderweb in Blackrock Spire"
     }
    ]
   },
@@ -272,12 +272,12 @@
      "source": "Alterac Valley Vendors Exalted"
     },
     {
-     "name": "Premier Grand Marshal's Tome of Power",
-     "source": "PVP Vendors"
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Obsidian Bauble",
-     "source": "Pusillin in Dire Maul"
+     "name": "Premier Grand Marshal's Tome of Power",
+     "source": "PVP Vendors"
     }
    ]
   },
@@ -293,8 +293,8 @@
      "source": "Arathi Basin Vendors Exalted"
     },
     {
-     "name": "Headmaster's Charge",
-     "source": "Darkmaster Gandling in Scholomance"
+     "name": "Nanaya's Control Spire",
+     "source": "Nanaya (Shaper's Terrace)"
     }
    ]
   },
@@ -393,12 +393,12 @@
      "source": "Impaan the Imprisoner in Blackmaw Hold"
     },
     {
-     "name": "Ironfeather Breastplate",
-     "source": "Crafted with Leatherworking"
-    },
-    {
      "name": "Alanna's Embrace",
      "source": "Ras Frostwhisper in Scholomance"
+    },
+    {
+     "name": "Vest of The Five Thunders",
+     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -495,12 +495,12 @@
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
-     "name": "Elemental Focus Band",
-     "source": "Prince Skaldrenox in Silithus"
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
-     "name": "Eye of Orgrimmar",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     }
    ]
   },
@@ -512,12 +512,12 @@
      "source": "Lord Valthalak in Blackrock Spire"
     },
     {
-     "name": "Elemental Focus Band",
-     "source": "Prince Skaldrenox in Silithus"
+     "name": "Songstone of Ironforge",
+     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
     },
     {
-     "name": "Eye of Orgrimmar",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Don Julio's Band",
+     "source": "Stormpike Guard or Frostwolf Clan (Exalted)"
     }
    ]
   },
@@ -529,12 +529,12 @@
      "source": "Reals vendor in Booty Bay (125 Reals)"
     },
     {
-     "name": "Briarwood Reed",
-     "source": "Jed Runewatcher in Blackrock Spire"
+     "name": "Zarla's Snack Pouch",
+     "source": "Blazeroar (Alcaz Prison)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+     "name": "Smolderweb's Eye",
+     "source": "Mother Smolderweb in Blackrock Spire"
     }
    ]
   },
@@ -546,12 +546,12 @@
      "source": "Reward from the quest Frost Shock and You"
     },
     {
-     "name": "Briarwood Reed",
-     "source": "Jed Runewatcher in Blackrock Spire"
+     "name": "Zarla's Snack Pouch",
+     "source": "Blazeroar (Alcaz Prison)"
     },
     {
-     "name": "Eye of the Beast",
-     "source": "Reward from the quest General Drakkisath's Demise or For The Horde!"
+     "name": "Smolderweb's Eye",
+     "source": "Mother Smolderweb in Blackrock Spire"
     }
    ]
   },
@@ -580,12 +580,12 @@
      "source": "Alterac Valley Vendors Exalted"
     },
     {
-     "name": "Premier High Warlord's Tome of Destruction",
-     "source": "PVP Vendors"
+     "name": "Evergreen Shield",
+     "source": "Crafted with Blacksmithing"
     },
     {
-     "name": "Obsidian Bauble",
-     "source": "Pusillin in Dire Maul"
+     "name": "Premier High Warlord's Tome of Destruction",
+     "source": "PVP Vendors"
     }
    ]
   },
@@ -601,8 +601,8 @@
      "source": "Arathi Basin Vendors Exalted"
     },
     {
-     "name": "Headmaster's Charge",
-     "source": "Darkmaster Gandling in Scholomance"
+     "name": "Nanaya's Control Spire",
+     "source": "Nanaya (Shaper's Terrace)"
     }
    ]
   },

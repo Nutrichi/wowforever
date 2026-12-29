@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Guía de Upper Blackrock Spire para WoW Forever: Seal, ruta y jefes"
 description: "Cómo hacer Upper Blackrock Spire en WoW Forever: la subida por Blackrock Mountain, el Seal of Ascension, Emberseer, la Rookery, Rend Blackhand y Gyth, The Beast y General Drakkisath."
 short: "Guía"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: es
 manual: true
 sources:
@@ -75,5 +75,4 @@ Lord Valthalak, el último jefe de la cadena de misiones del Tier 0.5, en 3 minu
 ## Lo que aún no se sabe
 
 - **Las recompensas** de <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
-- **El botín**: aún no están todos los objetos de Classic en los datos de Forever; la lista de botín muestra los que faltan.
 - **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> se invoca en la sala de <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> para el [Dungeon Set 2](/es/guides/dungeon-set-2/).

@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Guida al Sunken Temple, WoW Forever: mappa, bottino per boss, missioni"
 description: "Il Sunken Temple in WoW Forever: una mappa con i boss, un video, il bottino per boss, tutte le missioni passo passo e il percorso fino a Eranikus."
 short: "Guida"
-updated: 2026-12-25
+updated: 2026-12-29
 lang: it
 manual: true
 sources:
@@ -77,7 +77,3 @@ Ogni classe ha qui una catena di missioni dal livello 50, che parte dal tuo istr
 | Paladin, Shaman, Warlock, Warrior | Raccogli due di ogni Voodoo Feather dai guardiani troll |
 
 Ogni passo e ricompensa per classe è nella [pagina delle missioni](/it/guides/dungeons/sunken-temple/quests/).
-
-## Cosa non si sa ancora
-
-- **Il bottino**: la lista del bottino segue i dati di Forever, e non ci sono tutti gli oggetti di Classic.

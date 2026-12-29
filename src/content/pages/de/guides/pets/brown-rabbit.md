@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Brown Rabbit in WoW Forever?"
-    a: "Yarlyn Amberstill verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zu die Allianz."
+    a: "Yarlyn Amberstill verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zur Allianz."
   - q: "Ist Brown Rabbit neu in WoW Forever?"
     a: "Ja. Brown Rabbit ist neu in WoW Forever und gab es in Classic nicht."
 sources:
@@ -34,7 +34,7 @@ Brown Rabbit ist ein Haustier, das neu in World of Warcraft: Forever ist. Du ler
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=1263">Yarlyn Amberstill</a> verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zu die Allianz.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=1263">Yarlyn Amberstill</a> verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zur Allianz.
 
 ## Gut zu wissen
 

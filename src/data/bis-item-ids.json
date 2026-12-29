@@ -37959,6 +37959,54 @@
       "id": 279517,
       "icon": "inv_belt_14",
       "quality": 4
+    },
+    "Demonhide Harness": {
+      "kind": "item",
+      "id": 278608,
+      "icon": "inv_chest_leather_05",
+      "quality": 4
+    },
+    "Spiritbound Wristguards": {
+      "kind": "item",
+      "id": 278257,
+      "icon": "inv_bracer_06",
+      "quality": 4
+    },
+    "Enamored Water Spirit": {
+      "kind": "item",
+      "id": 20503,
+      "icon": "inv_wand_01",
+      "quality": 3
+    },
+    "Premier High Warlord's Battle Mace": {
+      "kind": "item",
+      "id": 272681,
+      "icon": "inv_hammer_02",
+      "quality": 4
+    },
+    "Zarla's Snack Pouch": {
+      "kind": "item",
+      "id": 276744,
+      "icon": "inv_misc_bag_06",
+      "quality": 3
+    },
+    "Tome of Divine Right": {
+      "kind": "item",
+      "id": 22319,
+      "icon": "inv_misc_book_07",
+      "quality": 3
+    },
+    "Temerabor, Greatsword of Reckoning": {
+      "kind": "item",
+      "id": 278478,
+      "icon": "inv_sword_2h_raidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Quel'Shalla, the Perfect Darkness": {
+      "kind": "item",
+      "id": 276786,
+      "icon": "inv_sword_1h_raidbarrowc60_d_01",
+      "quality": 4
     }
   }
 }

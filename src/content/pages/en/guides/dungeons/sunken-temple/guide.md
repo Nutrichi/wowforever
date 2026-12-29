@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Sunken Temple guide for WoW Forever: map, boss loot and quests"
 description: "The Sunken Temple in WoW Forever: a map with the bosses, a video, the loot per boss, all quests step by step and the route past the troll guardians to Eranikus."
 short: "Guide"
-updated: 2026-12-25
+updated: 2026-12-29
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -76,7 +76,3 @@ Every class has a quest chain here from level 50, and it starts at your class tr
 | Paladin, Shaman, Warlock, Warrior | Loot two of each Voodoo Feather from the troll guardians |
 
 Every step and reward per class is on the [quests page](/guides/dungeons/sunken-temple/quests/).
-
-## What is not known yet
-
-- **The loot**: the loot list follows the Forever data, and not every Classic item is in there.

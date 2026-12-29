@@ -3,7 +3,7 @@ title: "Dire Maul North"
 metaTitle: "Dire Maul North in WoW Forever: bottino, boss e drop"
 description: "Il bottino di Dire Maul North in WoW Forever: i drop di Classic delle guardie Gordok, di Captain Kromcrush, di Cho'Rush the Observer e di King Gordok, e il Tribute Run."
 short: "Dire Maul North"
-updated: 2026-11-13
+updated: 2026-12-29
 lang: it
 manual: true
 faq:
@@ -20,15 +20,6 @@ dungeon:
   slug: "dire-maul-north"
   tab: "loot"
 ---
-La lista segue il diario dei dungeon che Blizzard ha fatto per Dire Maul in Classic, e solo gli oggetti che esistono nei dati di Forever hanno una scheda. 10 dei 30 oggetti ora sono in quei dati. Non si sa se Blizzard cambi il bottino per Forever o se gli oggetti semplicemente non ci siano ancora.
+La lista segue il diario dei dungeon che Blizzard ha fatto per Dire Maul in Classic. Tutti i suoi oggetti ora esistono in WoW Forever, e ogni scheda mostra le statistiche che hanno lì. Le tre guardie condividono una sola lista.
 
-Questi drop di Classic non sono ancora nei dati di Forever. Le tre guardie condividono una sola lista nel diario:
-
-| Boss | Bottino in Classic |
-|---|---|
-| Guard Mol'dar, Guard Fengus, Guard Slip'kik | [Heliotrope Cloak](https://www.wowhead.com/classic/item=18496), [Gordok Nose Ring](https://www.wowhead.com/classic/item=18464), [Sublime Wristguards](https://www.wowhead.com/classic/item=18497), [Robe of Combustion](https://www.wowhead.com/classic/item=18450), [Hedgecutter](https://www.wowhead.com/classic/item=18498), [Hyena Hide Belt](https://www.wowhead.com/classic/item=18451), [Modest Armguards](https://www.wowhead.com/classic/item=18458), [Gallant's Wristguards](https://www.wowhead.com/classic/item=18459), [Unsophisticated Hand Cannon](https://www.wowhead.com/classic/item=18460), [Bulky Iron Spaulders](https://www.wowhead.com/classic/item=18493), [Jagged Bone Fist](https://www.wowhead.com/classic/item=18462), [Denwatcher's Shoulders](https://www.wowhead.com/classic/item=18494), [Ogre Pocket Knife](https://www.wowhead.com/classic/item=18463) |
-| Stomper Kreeg | [Kreeg's Mug](https://www.wowhead.com/classic/item=18425) |
-| Captain Kromcrush | [Mugger's Belt](https://www.wowhead.com/classic/item=18505), [Boots of the Full Moon](https://www.wowhead.com/classic/item=18507), [Monstrous Glaive](https://www.wowhead.com/classic/item=18502), [Kromcrush's Chestplate](https://www.wowhead.com/classic/item=18503) |
-| Cho'Rush the Observer | [Insightful Hood](https://www.wowhead.com/classic/item=18490), [Cho'Rush's Blade](https://www.wowhead.com/classic/item=18484) |
-
-Le chiavi della run sono invece nei dati di Forever: la <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18266"><img class="wf-wh__icon" src="/wh/inv_misc_key_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Courtyard Key</a> di Guard Mol'dar, la <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18268"><img class="wf-wh__icon" src="/wh/inv_misc_key_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Inner Door Key</a> dallo scrigno di Guard Fengus e la <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18250"><img class="wf-wh__icon" src="/wh/inv_misc_key_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Shackle Key</a> per Knot Thimblejack.
+Le chiavi della run sono invece nei dati di Forever: la <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18268"><img class="wf-wh__icon" src="/wh/inv_misc_key_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Inner Door Key</a> di Guard Mol'dar, la <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18266"><img class="wf-wh__icon" src="/wh/inv_misc_key_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Courtyard Key</a> dallo scrigno di Guard Fengus e la <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18250"><img class="wf-wh__icon" src="/wh/inv_misc_key_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gordok Shackle Key</a> per Knot Thimblejack.

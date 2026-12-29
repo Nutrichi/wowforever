@@ -1,9 +1,9 @@
 ---
 title: "Stratholme Living"
 metaTitle: "Stratholme Living dans WoW Forever : butin, boss et drops"
-description: "Le butin du côté vivant de Stratholme dans WoW Forever : ce que contiennent les données de Forever, et les drops de Classic de chaque boss, de Skul à Balnazzar."
+description: "Le butin du côté vivant de Stratholme dans WoW Forever : les drops de chaque boss, de Skul à Balnazzar."
 short: "Stratholme Living"
-updated: 2026-11-13
+updated: 2026-12-29
 lang: fr
 faq:
   - q: "Quel est le niveau de Stratholme Living dans WoW Forever ?"
@@ -20,19 +20,6 @@ dungeon:
   slug: "stratholme-living"
   tab: "loot"
 ---
-La liste suit les drops de Classic, et seuls les objets qui existent dans les données de Forever ont une carte. Cela fait 22 objets sur 46. On ne sait pas si Blizzard change le butin pour Forever ou si les autres objets ne sont simplement pas encore dans les données.
-
-Ces drops de Classic ne sont pas encore dans les données de Forever :
-
-| Boss | Butin dans Classic |
-|---|---|
-| Skul | [Skul's Cold Embrace](https://www.wowhead.com/classic/item=13394), [Skul's Ghastly Touch](https://www.wowhead.com/classic/item=13396) |
-| The Unforgiven | [Tearfall Bracers](https://www.wowhead.com/classic/item=13409) |
-| Hearthsinger Forresten | [Songbird Blouse](https://www.wowhead.com/classic/item=13378), [Woollies of the Prancing Minstrel](https://www.wowhead.com/classic/item=13383), [Rainbow Girdle](https://www.wowhead.com/classic/item=13384) |
-| Postmaster Malown | [The Postmaster's Tunic](https://www.wowhead.com/classic/item=13388), [The Postmaster's Trousers](https://www.wowhead.com/classic/item=13389), [The Postmaster's Treads](https://www.wowhead.com/classic/item=13391), [The Postmaster's Seal](https://www.wowhead.com/classic/item=13392), [Malown's Slam](https://www.wowhead.com/classic/item=13393) |
-| Timmy the Cruel | [The Cruel Hand of Timmy](https://www.wowhead.com/classic/item=13401) |
-| Cannon Master Willey | [Miniature Cannon Balls](https://www.wowhead.com/classic/item=13377), [Willey's Portable Howitzer](https://www.wowhead.com/classic/item=13380), [Master Cannoneer Boots](https://www.wowhead.com/classic/item=13381), [Cannonball Runner](https://www.wowhead.com/classic/item=13382), [Barrage Girdle](https://www.wowhead.com/classic/item=18721) |
-| Archivist Galford | [Archivist Cape](https://www.wowhead.com/classic/item=13386) |
-| Balnazzar | [Gift of the Elven Magi](https://www.wowhead.com/classic/item=13360), [Demonshear](https://www.wowhead.com/classic/item=13348), [Star of Mystaria](https://www.wowhead.com/classic/item=12103), [Fire Striders](https://www.wowhead.com/classic/item=13369), [Book of the Dead](https://www.wowhead.com/classic/item=13353), [Grand Crusader's Helm](https://www.wowhead.com/classic/item=18718) |
+La liste suit les drops de Classic. Chacun de ses objets existe maintenant dans WoW Forever, et chaque carte montre les stats qu’il y a.
 
 Postmaster Malown n'apparaît qu'après l'ouverture de trois boîtes aux lettres avec les clés du Stratholme Courier. Balnazzar laisse aussi tomber le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13250"><img class="wf-wh__icon" src="/wh/spell_shadow_possession.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Head of Balnazzar</a> pour la quête The Truth Comes Crashing Down.

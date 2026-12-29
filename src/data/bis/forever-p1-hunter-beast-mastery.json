@@ -5,7 +5,7 @@
  "spec": "beast-mastery",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-24",
+ "updated": "2026-12-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -95,7 +95,7 @@
     },
     {
      "name": "Destructive Bindings",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Umbrinoth (The Barrow Deeps)"
     }
    ]
   },

@@ -3,7 +3,7 @@ title: "Blackrock Depths"
 metaTitle: "Guida a Blackrock Depths per WoW Forever: chiavi, percorso e boss"
 description: "Come fare Blackrock Depths in WoW Forever: l’ingresso da Blackrock Mountain, le chiavi, il Ring of Law, il Grim Guzzler, The Seven e ogni boss fino a Emperor Dagran Thaurissan."
 short: "Guida"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: it
 manual: true
 sources:
@@ -104,5 +104,4 @@ Princess Moira Bronzebeard lo cura. Uccidila, oppure tienila occupata e interrom
 
 ## Cosa non si sa ancora
 
-- **Il bottino**: non tutti gli oggetti di Classic sono già nei dati di Forever; la lista del bottino mostra quelli che mancano.
 - **Le modifiche per Forever**: non ancora note. Questa pagina verrà aggiornata appena i giocatori le scopriranno.

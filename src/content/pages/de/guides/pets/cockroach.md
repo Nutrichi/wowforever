@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Cockroach in WoW Forever?"
-    a: "Jeremiah Payson verkauft es in Undercity für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Horde."
+    a: "Jeremiah Payson verkauft es in Undercity für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Horde."
   - q: "Ist Cockroach neu in WoW Forever?"
     a: "Nein. Cockroach gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ Cockroach ist ein Haustier aus Classic, das in World of Warcraft: Forever zurüc
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8403">Jeremiah Payson</a> verkauft es in Undercity für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Horde.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8403">Jeremiah Payson</a> verkauft es in Undercity für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Horde.
 
 ## Was sich seit Classic geändert hat
 

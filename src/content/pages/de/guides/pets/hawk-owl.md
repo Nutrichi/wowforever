@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Hawk Owl in WoW Forever?"
-    a: "Shylenai verkauft es in Darnassus für 50 Silber. Der Händler ist freundlich zu die Allianz."
+    a: "Shylenai verkauft es in Darnassus für 50 Silber. Der Händler ist freundlich zur Allianz."
   - q: "Ist Hawk Owl neu in WoW Forever?"
     a: "Nein. Hawk Owl gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ Hawk Owl ist ein Haustier aus Classic, das in World of Warcraft: Forever zurück
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a> verkauft es in Darnassus für 50 Silber. Der Händler ist freundlich zu die Allianz.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a> verkauft es in Darnassus für 50 Silber. Der Händler ist freundlich zur Allianz.
 
 ## Was sich seit Classic geändert hat
 

@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Armory"
 metaTitle: "WoW Forever Scarlet Monastery Armory: percorso, trash e Herod"
 description: "Come affrontare l’Armory di Scarlet Monastery in WoW Forever: la Scarlet Key, il percorso nei Training Grounds e nelle armerie, il trash e lo scontro con Herod."
 short: "Guida"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: it
 manual: true
 sources:
@@ -41,5 +41,4 @@ Cleave e Whirlwind, e si infuria con poca salute. Mentre gira, tutti si allontan
 
 ## Cosa non si sa ancora
 
-- **Herod's Shoulder**: se cade ancora in Forever.
 - **Le probabilità di drop** del suo bottino.

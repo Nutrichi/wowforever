@@ -3,7 +3,7 @@ title: "Dire Maul East"
 metaTitle: "De gids van Dire Maul East voor WoW Forever: route, Pusillin en bazen"
 description: "Zo speel je Dire Maul East in WoW Forever: de drie ingangen, de achtervolging van Pusillin voor de Crescent Key, Old Ironbark en elke baas tot Alzzin the Wildshaper."
 short: "Gids"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: nl
 manual: true
 sources:
@@ -35,7 +35,7 @@ Veel groepen springen vanaf de ingang naar beneden en slaan zo de zwaardere tras
 
 ### Pusillin
 
-Een elite imp van level 57. Markeer hem, zodat de groep hem in de drukte kan volgen. Bij het begin van het gevecht roept hij vier Wildspawn Imps. Onderbreek zijn Fireball en Blast Wave. Een Warlock kan een van de imps overnemen. Hij laat de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18249"><img class="wf-wh__icon" src="/wh/inv_misc_key_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crescent Key</a> vallen, die Dire Maul West en North opent.
+Een elite imp van level 57. Markeer hem, zodat de groep hem in de drukte kan volgen. Bij het begin van het gevecht roept hij vier Wildspawn Imps. Onderbreek zijn Fireball en Blast Wave. Een Warlock kan een van de imps overnemen. Hij laat de <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18249"><img class="wf-wh__icon" src="/wh/inv_misc_key_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crescent Key</a> vallen, die Dire Maul West en North opent. Hij kan ook het <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18267"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Runn Tum Tuber Surprise</a> laten vallen.
 
 ### Lethtendris
 
@@ -51,10 +51,8 @@ Een water elemental. Ruim de adds rond de vijver op voor je pullt. Tijdens het g
 
 ### Alzzin the Wildshaper
 
-Ruim eerst de Warpwood Crushers op de helling op, anders doen ze mee. Alzzin wisselt tussen satyr, wolf en treant en verliest bij elke wissel zijn threat, dus de tank moet hem telkens terugpakken. Als wolf slaat hij de tank het hardst. Op 35% health komen er adds bij; raak ze met area damage. Achter hem liggen twee of drie Rich Thorium Veins.
+Ruim eerst de Warpwood Crushers op de helling op, anders doen ze mee. Alzzin wisselt tussen satyr, wolf en treant en verliest bij elke wissel zijn threat, dus de tank moet hem telkens terugpakken. Als wolf slaat hij de tank het hardst. Op 35% health komen er adds bij; raak ze met area damage. Achter hem liggen twee of drie Rich Thorium Veins. Haal in zijn satyrvorm zijn gif en zijn ziekte weg: het gif kost mana.
 
 ## Wat nog niet bekend is
 
-- **De beloningen** van <a href="https://www.wowhead.com/forever/quest=5526">Shards of the Felvine</a>.
-- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
-- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> wordt in de zaal van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/).
+- **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> wordt in de zaal van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/). Isalien kan <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22472"><img class="wf-wh__icon" src="/wh/inv_boots_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boots of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22315"><img class="wf-wh__icon" src="/wh/inv_hammer_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hammer of Revitalization</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22314"><img class="wf-wh__icon" src="/wh/inv_spear_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Huntsman's Harpoon</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22304"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ironweave Gloves</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22401"><img class="wf-wh__icon" src="/wh/inv_relics_libramofhope.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Libram of Hope</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22345"><img class="wf-wh__icon" src="/wh/inv_relics_totemofrebirth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem of Tides</a> laten vallen.

@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Armory"
 metaTitle: "Scarlet Monastery Armory guide for WoW Forever: route, trash and Herod"
 description: "How to run the Armory of Scarlet Monastery in WoW Forever: the Scarlet Key, the route through the Training Grounds and the armories, the trash and the fight with Herod."
 short: "Guide"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -40,5 +40,4 @@ Cleave and Whirlwind, and he enrages at low health. While he whirls, everyone, t
 
 ## What is not known yet
 
-- **Herod's Shoulder**: whether it still drops in Forever.
 - **The drop rates** of his loot.

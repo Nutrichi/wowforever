@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Armory"
 metaTitle: "WoW Forever Scarlet Monastery Armory: route, trash en Herod"
 description: "Zo speel je de Armory van Scarlet Monastery in WoW Forever: de Scarlet Key, de route door de Training Grounds en de wapenkamers, de trash en het gevecht met Herod."
 short: "Gids"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: nl
 manual: true
 sources:
@@ -41,5 +41,4 @@ Cleave en Whirlwind, en hij wordt woest bij weinig health. Terwijl hij rondtolt,
 
 ## Wat nog niet bekend is
 
-- **Herod's Shoulder**: of die nog valt in Forever.
 - **De dropkansen** van zijn loot.

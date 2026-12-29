@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "De gids van Upper Blackrock Spire voor WoW Forever: route en bazen"
 description: "Zo speel je Upper Blackrock Spire in WoW Forever: de weg naar boven in Blackrock Mountain, de Seal of Ascension, Emberseer, de Rookery, Rend Blackhand en Gyth, The Beast en General Drakkisath."
 short: "Gids"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: nl
 manual: true
 sources:
@@ -75,5 +75,4 @@ Lord Valthalak, de laatste baas van de questketen voor Tier 0.5, in 3 minuten:
 ## Wat nog niet bekend is
 
 - **De beloningen** van <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
-- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> wordt in de zaal van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/).

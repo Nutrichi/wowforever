@@ -1,9 +1,9 @@
 ---
 title: "Lower Blackrock Spire"
 metaTitle: "Lower Blackrock Spire en WoW Forever: botín, jefes y drops"
-description: "El botín de Lower Blackrock Spire en WoW Forever: los drops de Classic de los nueve jefes, de Highlord Omokk a Overlord Wyrmthalak, y cuáles están en los datos de Forever."
+description: "El botín de Lower Blackrock Spire en WoW Forever: los drops de Classic de los nueve jefes, de Highlord Omokk a Overlord Wyrmthalak."
 short: "Lower Blackrock Spire"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: es
 manual: true
 faq:
@@ -20,20 +20,6 @@ dungeon:
   slug: "lower-blackrock-spire"
   tab: "loot"
 ---
-La lista sigue el diario de mazmorras que Blizzard hizo para Blackrock Spire en Classic, y solo los objetos que existen en los datos de Forever tienen una tarjeta. 17 de los 37 objetos ya están en esos datos. No se sabe si Blizzard cambia el resto para Forever o si esos objetos simplemente aún no están.
-
-Estos drops de Classic aún no están en los datos de Forever:
-
-| Jefe | Botín en Classic |
-|---|---|
-| Highlord Omokk | [Slamshot Shoulders](https://www.wowhead.com/classic/item=13166), [Fist of Omokk](https://www.wowhead.com/classic/item=13167) |
-| Shadow Hunter Vosh'gajin | [Demonic Runed Spaulders](https://www.wowhead.com/classic/item=13257), [Funeral Cuffs](https://www.wowhead.com/classic/item=12626), [Trueaim Gauntlets](https://www.wowhead.com/classic/item=13255) |
-| War Master Voone | [Talisman of Evasion](https://www.wowhead.com/classic/item=13177), [Kayser's Boots of Precision](https://www.wowhead.com/classic/item=22231) |
-| Mother Smolderweb | [None](https://www.wowhead.com/classic/item=68673), [Gilded Gauntlets](https://www.wowhead.com/classic/item=13244) |
-| Urok Doomhowl | [Marksman's Girdle](https://www.wowhead.com/classic/item=22232), [Slaghide Gauntlets](https://www.wowhead.com/classic/item=13258), [Rosewine Circle](https://www.wowhead.com/classic/item=13178), [Ribsteel Footguards](https://www.wowhead.com/classic/item=13259) |
-| Quartermaster Zigris | [Cloudrunner Girdle](https://www.wowhead.com/classic/item=13252), [Hands of Power](https://www.wowhead.com/classic/item=13253) |
-| Halycon | [Pads of the Dread Wolf](https://www.wowhead.com/classic/item=13210) |
-| Gizrul the Slavener | [Bleak Howler Armguards](https://www.wowhead.com/classic/item=13208) |
-| Overlord Wyrmthalak | [Heart of Wyrmthalak](https://www.wowhead.com/classic/item=22321), [Relentless Scythe](https://www.wowhead.com/classic/item=13163), [Mark of the Dragon Lord](https://www.wowhead.com/classic/item=13143) |
+La lista sigue el diario de mazmorras que Blizzard hizo para Blackrock Spire en Classic. Todos sus objetos existen ahora en WoW Forever, y cada tarjeta muestra las estadísticas que tienen allí.
 
 Los raros Spirestone Butcher, Bannok Grimaxe, Crystal Fang y Ghok Bashguud no están en el diario.

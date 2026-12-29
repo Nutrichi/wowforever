@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Brown Prairie Dog in WoW Forever?"
-    a: "Halpa verkauft es in Thunder Bluff für 50 Silber. Der Händler ist freundlich zu die Horde."
+    a: "Halpa verkauft es in Thunder Bluff für 50 Silber. Der Händler ist freundlich zur Horde."
   - q: "Ist Brown Prairie Dog neu in WoW Forever?"
     a: "Nein. Brown Prairie Dog gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ Brown Prairie Dog ist ein Haustier aus Classic, das in World of Warcraft: Foreve
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a> verkauft es in Thunder Bluff für 50 Silber. Der Händler ist freundlich zu die Horde.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8401">Halpa</a> verkauft es in Thunder Bluff für 50 Silber. Der Händler ist freundlich zur Horde.
 
 ## Was sich seit Classic geändert hat
 

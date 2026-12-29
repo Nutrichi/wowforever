@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Cathedral"
 metaTitle: "WoW Forever Scarlet Monastery Cathedral: route, trash en bazen"
 description: "Zo speel je de Cathedral van Scarlet Monastery in WoW Forever: de Scarlet Key, de Chapel Gardens, het gevecht met Mograine en Whitemane en High Inquisitor Fairbanks."
 short: "Gids"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: nl
 manual: true
 sources:
@@ -50,5 +50,4 @@ Holy Smite, Heal en Power Word: Shield. Op de helft van haar health laat ze iede
 
 ## Wat nog niet bekend is
 
-- **Whitemane's Chapeau en de Triune Amulet**: of die nog vallen in Forever.
 - **De dropkansen** van de loot van de bazen.

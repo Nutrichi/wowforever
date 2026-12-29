@@ -5,7 +5,7 @@
  "spec": "elemental",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-18",
+ "updated": "2026-12-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -191,8 +191,8 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Songstone of Ironforge",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -208,8 +208,8 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Songstone of Ironforge",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -304,6 +304,14 @@
     {
      "name": "Totem of the Storm",
      "source": "World drop"
+    },
+    {
+     "name": "Totem of Thunder",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Burning Totem",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }
@@ -491,8 +499,8 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Eye of Orgrimmar",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -508,8 +516,8 @@
      "source": "The Watchers (Exalted)"
     },
     {
-     "name": "Eye of Orgrimmar",
-     "source": "Reward from the quest The Princess's Surprise or The Princess Saved?"
+     "name": "Channeler's Ring",
+     "source": "Reals vendor in Booty Bay (75 Reals)"
     }
    ]
   },
@@ -604,6 +612,14 @@
     {
      "name": "Totem of the Storm",
      "source": "World drop"
+    },
+    {
+     "name": "Totem of Thunder",
+     "source": "Crafted with Enchanting"
+    },
+    {
+     "name": "Burning Totem",
+     "source": "Reals vendor in Booty Bay (50 Reals)"
     }
    ]
   }

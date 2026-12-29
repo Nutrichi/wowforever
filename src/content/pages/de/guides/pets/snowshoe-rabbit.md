@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Snowshoe Rabbit in WoW Forever?"
-    a: "Yarlyn Amberstill verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zu die Allianz."
+    a: "Yarlyn Amberstill verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zur Allianz."
   - q: "Ist Snowshoe Rabbit neu in WoW Forever?"
     a: "Nein. Snowshoe Rabbit gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ Snowshoe Rabbit ist ein Haustier aus Classic, das in World of Warcraft: Forever 
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=1263">Yarlyn Amberstill</a> verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zu die Allianz.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=1263">Yarlyn Amberstill</a> verkauft es in Dun Morogh für 21 Silber 5 Kupfer. Der Händler ist freundlich zur Allianz.
 
 ## Was sich seit Classic geändert hat
 

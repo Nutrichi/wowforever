@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Cathedral"
 metaTitle: "WoW Forever Scarlet Monastery Cathedral: route, trash and bosses"
 description: "How to run the Cathedral of Scarlet Monastery in WoW Forever: the Scarlet Key, the Chapel Gardens, the fight with Mograine and Whitemane and High Inquisitor Fairbanks."
 short: "Guide"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -49,5 +49,4 @@ Holy Smite, Heal and Power Word: Shield. At half health she puts everyone to sle
 
 ## What is not known yet
 
-- **Whitemane's Chapeau and the Triune Amulet**: whether they still drop in Forever.
 - **The drop rates** of the boss loot.

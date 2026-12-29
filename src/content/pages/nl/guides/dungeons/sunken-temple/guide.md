@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Sunken Temple-gids voor WoW Forever: kaart, buit per baas, quests"
 description: "De Sunken Temple in WoW Forever: een kaart met de bazen, een video, de buit per baas, alle quests stap voor stap en de route langs de trollenwachters naar Eranikus."
 short: "Gids"
-updated: 2026-12-25
+updated: 2026-12-29
 lang: nl
 manual: true
 sources:
@@ -77,7 +77,3 @@ Elke class heeft hier een questreeks vanaf level 50, en die begint bij je classt
 | Paladin, Shaman, Warlock, Warrior | Loot twee van elke Voodoo Feather bij de trollenwachters |
 
 Elke stap en beloning per class staat op de [questpagina](/nl/guides/dungeons/sunken-temple/quests/).
-
-## Wat nog niet bekend is
-
-- **De loot**: de lootlijst volgt de data van Forever, en niet elk item uit Classic staat daarin.

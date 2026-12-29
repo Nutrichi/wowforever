@@ -3,7 +3,7 @@ title: "Lower Blackrock Spire"
 metaTitle: "De gids van Lower Blackrock Spire voor WoW Forever: route en bazen"
 description: "Zo speel je Lower Blackrock Spire in WoW Forever: de weg naar boven in Blackrock Mountain, de route langs negen bazen, het event van Urok Doomhowl, de rares en de Seal of Ascension."
 short: "Gids"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: nl
 manual: true
 sources:
@@ -68,5 +68,4 @@ Tank hem tegen de muur achter hem door Cleave en Sweeping Slam. Op 50% roept hij
 
 ## Wat nog niet bekend is
 
-- **De loot**: nog niet elk item uit Classic staat in de data van Forever; de lootlijst toont wat ontbreekt.
 - **Veranderingen voor Forever**: nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers ze vinden. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16080">Mor Grayhoof</a> wordt in de zaal van <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=9237">War Master Voone</a> opgeroepen voor [Dungeon Set 2](/nl/guides/dungeon-set-2/).

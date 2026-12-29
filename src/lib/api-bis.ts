@@ -138,6 +138,8 @@ const TWO_HAND_BEST = new Set<string>([
   // overview, so they stay on main hand and off hand.
   'forever-p1-druid-balance',
   'forever-p1-mage-arcane',
+  // 29 December 2026: the raid set of the source has the staff Gallowsbough as weapon.
+  'forever-p1-shaman-restoration',
   'forever-p1-priest-shadow',
 ]);
 const SETUP_OF: Record<string, WeaponSetup> = {

@@ -3,7 +3,7 @@ title: "Dire Maul East"
 metaTitle: "Dire Maul East guide for WoW Forever: route, Pusillin and bosses"
 description: "How to run Dire Maul East in WoW Forever: the three ways in, the chase after Pusillin for the Crescent Key, Old Ironbark and every boss up to Alzzin the Wildshaper."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -34,7 +34,7 @@ Many groups jump down from the entrance to the lower level and skip the tougher 
 
 ### Pusillin
 
-A level 57 elite imp. Mark him, so the group can follow him through the crowd. When the fight starts he calls four Wildspawn Imps. Interrupt his Fireball and Blast Wave. A Warlock can enslave one of the imps. He drops the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18249"><img class="wf-wh__icon" src="/wh/inv_misc_key_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crescent Key</a>, which opens Dire Maul West and North.
+A level 57 elite imp. Mark him, so the group can follow him through the crowd. When the fight starts he calls four Wildspawn Imps. Interrupt his Fireball and Blast Wave. A Warlock can enslave one of the imps. He drops the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=18249"><img class="wf-wh__icon" src="/wh/inv_misc_key_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Crescent Key</a>, which opens Dire Maul West and North. He can also drop the <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=18267"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Runn Tum Tuber Surprise</a>.
 
 ### Lethtendris
 
@@ -50,10 +50,8 @@ A water elemental. Clear the adds around the pool before the pull. During the fi
 
 ### Alzzin the Wildshaper
 
-Clear the Warpwood Crushers on the ramp first, or they join the fight. Alzzin changes between satyr, wolf and treant form and drops his threat at every change, so the tank has to pull him back each time. The wolf form hits the tank hardest. At 35% health adds join; hit them with area damage. Behind him lie two or three Rich Thorium Veins.
+Clear the Warpwood Crushers on the ramp first, or they join the fight. Alzzin changes between satyr, wolf and treant form and drops his threat at every change, so the tank has to pull him back each time. The wolf form hits the tank hardest. At 35% health adds join; hit them with area damage. Behind him lie two or three Rich Thorium Veins. In satyr form, remove his poison and his disease: the poison drains mana.
 
 ## What is not known yet
 
-- **The rewards** of <a href="https://www.wowhead.com/forever/quest=5526">Shards of the Felvine</a>.
-- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
-- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> is summoned in the room of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> for [Dungeon Set 2](/guides/dungeon-set-2/).
+- **Changes for Forever**: not known yet. This page gets updated as soon as players find them. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16097">Isalien</a> is summoned in the room of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11492">Alzzin the Wildshaper</a> for [Dungeon Set 2](/guides/dungeon-set-2/). Isalien can drop <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22472"><img class="wf-wh__icon" src="/wh/inv_boots_08.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Boots of Ferocity</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22315"><img class="wf-wh__icon" src="/wh/inv_hammer_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Hammer of Revitalization</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22314"><img class="wf-wh__icon" src="/wh/inv_spear_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Huntsman's Harpoon</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22304"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Ironweave Gloves</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22401"><img class="wf-wh__icon" src="/wh/inv_relics_libramofhope.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Libram of Hope</a>, <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=22345"><img class="wf-wh__icon" src="/wh/inv_relics_totemofrebirth.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Totem of Tides</a>.

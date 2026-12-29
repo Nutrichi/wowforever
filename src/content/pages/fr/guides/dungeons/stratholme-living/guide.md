@@ -3,7 +3,7 @@ title: "Stratholme Living"
 metaTitle: "Guide de Stratholme Living pour WoW Forever : parcours, clés et boss"
 description: "Comment faire le côté vivant de Stratholme dans WoW Forever : la porte principale, The Scarlet Key, les six boîtes aux lettres et chaque boss jusqu'à Grand Crusader Dathrohan et Balnazzar."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: fr
 manual: true
 sources:
@@ -88,5 +88,4 @@ Le combat commence facilement. Puis Dathrohan se change en démon, Balnazzar. Ta
 
 ## Ce qu’on ne sait pas encore
 
-- **Le butin** : tous les objets de Classic ne sont pas encore dans les données de Forever ; la liste du butin montre ce qui manque.
 - **Les changements pour Forever** : pas encore connus. Jarien et Sothos sont invoqués dans la salle de Balnazzar pour le [Dungeon Set 2](/fr/guides/dungeon-set-2/). Depuis les hotfixes du 1er décembre, leur butin revient à tout le groupe.

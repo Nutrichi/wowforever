@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
 metaTitle: "Sunken Temple in WoW Forever: Beute, Bosse und Drops"
-description: "Die Beute des Sunken Temple in WoW Forever: die Drops von Jammal'an the Prophet, den Wardens of the Dream, der Shade of Eranikus und dem Avatar of Hakkar, die meisten davon in den Daten von Forever."
+description: "Die Beute des Sunken Temple in WoW Forever: die Drops von Jammal'an the Prophet, den Wardens of the Dream, der Shade of Eranikus und dem Avatar of Hakkar."
 short: "Sunken Temple"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: de
 manual: true
 faq:
@@ -20,13 +20,6 @@ dungeon:
   slug: "sunken-temple"
   tab: "loot"
 ---
-Die Liste folgt dem Dungeonjournal, das Blizzard für den Temple of Atal'Hakkar gemacht hat, und nur Gegenstände, die es in den Daten von Forever gibt, bekommen eine Karte. 22 der 25 Gegenstände stehen jetzt dort. Im Journal teilen sich die vier Drachen Weaver, Dreamscythe, Hazzas und Morphaz als Wardens of the Dream eine Liste. Ob Blizzard den Rest für Forever ändert oder diese Gegenstände einfach noch fehlen, ist nicht bekannt.
-
-Diese Drops aus Classic stehen noch nicht in den Daten von Forever:
-
-| Boss | Beute in Classic |
-|---|---|
-| Wardens of the Dream | [Bloodfire Talons](https://www.wowhead.com/classic/item=12464), [Firebreather](https://www.wowhead.com/classic/item=10797) |
-| Avatar of Hakkar | [Embrace of the Wind Serpent](https://www.wowhead.com/classic/item=12462) |
+Die Beuteliste folgt dem Dungeonjournal, das Blizzard für den Temple of Atal'Hakkar in Classic gemacht hat. Jeder Gegenstand daraus existiert jetzt in WoW Forever, und jede Karte zeigt die Werte, die er dort hat. Im Journal teilen sich die vier Drachen Weaver, Dreamscythe, Hazzas und Morphaz als Wardens of the Dream eine Liste.
 
 Atal'alarion und die sechs Trollwächter auf den Balkonen haben keine Gegenstände im Journal.

@@ -1,9 +1,9 @@
 ---
 title: "Sunken Temple"
 metaTitle: "Sunken Temple in WoW Forever: bottino, boss e drop"
-description: "Il bottino del Sunken Temple in WoW Forever: i drop di Jammal'an the Prophet, dei Wardens of the Dream, della Shade of Eranikus e dell’Avatar of Hakkar, quasi tutti nei dati di Forever."
+description: "Il bottino del Sunken Temple in WoW Forever: i drop di Jammal'an the Prophet, dei Wardens of the Dream, della Shade of Eranikus e dell’Avatar of Hakkar."
 short: "Sunken Temple"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: it
 manual: true
 faq:
@@ -20,13 +20,6 @@ dungeon:
   slug: "sunken-temple"
   tab: "loot"
 ---
-La lista segue il diario dei dungeon che Blizzard ha fatto per il Temple of Atal'Hakkar, e solo gli oggetti che esistono nei dati di Forever hanno una scheda. 22 dei 25 oggetti ora sono in quei dati. Nel diario i quattro draghi Weaver, Dreamscythe, Hazzas e Morphaz condividono una lista come Wardens of the Dream. Non si sa se Blizzard cambi il resto per Forever o se quegli oggetti semplicemente non ci siano ancora.
-
-Questi drop di Classic non sono ancora nei dati di Forever:
-
-| Boss | Bottino in Classic |
-|---|---|
-| Wardens of the Dream | [Bloodfire Talons](https://www.wowhead.com/classic/item=12464), [Firebreather](https://www.wowhead.com/classic/item=10797) |
-| Avatar of Hakkar | [Embrace of the Wind Serpent](https://www.wowhead.com/classic/item=12462) |
+La lista segue il diario dei dungeon che Blizzard ha fatto per il Temple of Atal'Hakkar in Classic. Tutti i suoi oggetti ora esistono in WoW Forever, e ogni scheda mostra le statistiche che hanno lì. Nel diario i quattro draghi Weaver, Dreamscythe, Hazzas e Morphaz condividono una lista come Wardens of the Dream.
 
 Atal'alarion e i sei guardiani troll sui balconi non hanno oggetti nel diario.

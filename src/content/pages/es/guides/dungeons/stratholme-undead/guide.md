@@ -3,7 +3,7 @@ title: "Stratholme Undead"
 metaTitle: "Guía de Stratholme Undead para WoW Forever: ruta, zigurats y jefes"
 description: "Cómo hacer el lado no muerto de Stratholme en WoW Forever: la Key to the City, los tres zigurats, Slaughter Square y cada jefe hasta Baron Rivendare."
 short: "Guía"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: es
 manual: true
 sources:
@@ -73,5 +73,4 @@ Entrad juntos: la puerta se cierra. El tank lo lleva al fondo a la derecha, de e
 ## Lo que aún no se sabe
 
 - **Las recompensas** de <a href="https://www.wowhead.com/forever/quest=6163">Ramstein</a>.
-- **El botín**: aún no están todos los objetos de Classic en los datos de Forever; la lista de botín muestra los que faltan, y no se sabe si cae Deathcharger's Reins.
 - **Cambios para Forever**: aún no se conocen. Esta página se actualizará en cuanto los jugadores los encuentren. Tras una reja de Slaughter Square se veía en Classic un portal cerrado a Naxxramas; no se sabe qué hace Forever con él.

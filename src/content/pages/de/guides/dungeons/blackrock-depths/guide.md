@@ -3,7 +3,7 @@ title: "Blackrock Depths"
 metaTitle: "Guide zu Blackrock Depths für WoW Forever: Schlüssel, Route und Bosse"
 description: "So spielst du Blackrock Depths in WoW Forever: der Weg durch Blackrock Mountain, die Schlüssel, der Ring of Law, der Grim Guzzler, The Seven und jeder Boss bis Emperor Dagran Thaurissan."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: de
 manual: true
 sources:
@@ -104,5 +104,4 @@ Princess Moira Bronzebeard heilt ihn. Töte sie, oder beschäftige sie und unter
 
 ## Was noch nicht bekannt ist
 
-- **Die Beute**: Noch nicht jeder Gegenstand aus Classic steht in den Daten von Forever; die Beuteliste zeigt, was fehlt.
 - **Änderungen für Forever**: noch nicht bekannt. Diese Seite wird aktualisiert, sobald Spieler sie finden.

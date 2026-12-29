@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-20",
+ "updated": "2026-12-29",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -120,7 +120,7 @@
     },
     {
      "name": "Talons of the Iron Raven",
-     "source": "The Barrow Deeps, boss not confirmed yet"
+     "source": "Sonya Darkhallow (The Barrow Deeps)"
     },
     {
      "name": "Premier Champion's Mortarplate Gauntlets",

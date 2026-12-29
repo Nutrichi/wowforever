@@ -3,7 +3,7 @@ title: "Upper Blackrock Spire"
 metaTitle: "Upper Blackrock Spire guide for WoW Forever: Seal, route and bosses"
 description: "How to run Upper Blackrock Spire in WoW Forever: the way up Blackrock Mountain, the Seal of Ascension, Emberseer, the Rookery, Rend Blackhand and Gyth, The Beast and General Drakkisath."
 short: "Guide"
-updated: 2026-12-22
+updated: 2026-12-29
 lang: en
 sources:
   - name: "Warcraft Tavern, the dungeon guide"
@@ -74,5 +74,4 @@ Lord Valthalak, the last boss of the Tier 0.5 quest chain, in 3 minutes:
 ## What is not known yet
 
 - **The rewards** of <a href="https://www.wowhead.com/forever/quest=84377">End of the Dark Horde</a>.
-- **The loot**: not every Classic item is in the Forever data yet; the loot list shows which ones are missing.
 - **Changes for Forever**: not known yet. This page gets updated as soon as players find them. <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=16042">Lord Valthalak</a> is summoned in the room of <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=10430">The Beast</a> for [Dungeon Set 2](/guides/dungeon-set-2/).

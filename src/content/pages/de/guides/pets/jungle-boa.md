@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Jungle Boa in WoW Forever?"
-    a: "Xan'tish verkauft es in Orgrimmar für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Horde."
+    a: "Xan'tish verkauft es in Orgrimmar für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Horde."
   - q: "Ist Jungle Boa neu in WoW Forever?"
     a: "Ja. Jungle Boa ist neu in WoW Forever und gab es in Classic nicht."
 sources:
@@ -34,7 +34,7 @@ Jungle Boa ist ein Haustier, das neu in World of Warcraft: Forever ist. Du lerns
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a> verkauft es in Orgrimmar für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Horde.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a> verkauft es in Orgrimmar für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Horde.
 
 ## Gut zu wissen
 

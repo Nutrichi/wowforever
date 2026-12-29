@@ -1,9 +1,9 @@
 ---
 title: "Stratholme Undead"
 metaTitle: "Stratholme Undead in WoW Forever: Beute, Bosse und Drops"
-description: "Die Beute der untoten Seite von Stratholme in WoW Forever: was in den Daten von Forever steht, Deathcharger's Reins und die Drops aus Classic von jedem Boss bis Baron Rivendare."
+description: "Die Beute der untoten Seite von Stratholme in WoW Forever: Deathcharger's Reins und die Drops von jedem Boss bis Baron Rivendare."
 short: "Stratholme Undead"
-updated: 2026-11-13
+updated: 2026-12-29
 lang: de
 faq:
   - q: "Welches Level hat Stratholme Undead in WoW Forever?"
@@ -11,7 +11,7 @@ faq:
   - q: "Wo ist der Eingang von Stratholme Undead?"
     a: "Durch das Eastwall Gate, ein Stück östlich vom Haupttor im Nordwesten der Eastern Plaguelands. Es braucht den Key to the City, den Magistrate Barthilas fallen lässt."
   - q: "Lässt Baron Rivendare in WoW Forever Deathcharger's Reins fallen?"
-    a: "Deathcharger's Reins steht in den Daten von Forever. Ob Baron Rivendare es in Forever fallen lässt und wie oft, ist nicht bekannt."
+    a: "Ja. Baron Rivendare lässt Deathcharger's Reins auch in Forever fallen, aber nur bei einem winzigen Teil der Kills."
 manual: true
 sources:
   - name: "Warcraft Tavern"
@@ -20,18 +20,6 @@ dungeon:
   slug: "stratholme-undead"
   tab: "loot"
 ---
-Die Liste folgt den Drops aus Classic, und nur Gegenstände, die es in den Daten von Forever gibt, bekommen eine Karte. Das sind 29 von 53. Ob Blizzard die Beute für Forever ändert oder die übrigen Gegenstände einfach noch nicht in den Daten stehen, ist nicht bekannt.
+Die Beuteliste folgt den Drops aus Classic. Jeder Gegenstand daraus existiert jetzt in WoW Forever, und jede Karte zeigt die Werte, die er dort hat.
 
-Diese Drops aus Classic stehen noch nicht in den Daten von Forever:
-
-| Boss | Beute in Classic |
-|---|---|
-| Nerub'enkan | [Carapace Spine Crossbow](https://www.wowhead.com/classic/item=18738), [Chitinous Plate Legguards](https://www.wowhead.com/classic/item=18739), [Thuzadin Sash](https://www.wowhead.com/classic/item=18740) |
-| Stonespine | [Gargoyle Shredder Talons](https://www.wowhead.com/classic/item=13399) |
-| Baroness Anastari | [Banshee Finger](https://www.wowhead.com/classic/item=13534), [Anastari Heirloom](https://www.wowhead.com/classic/item=18728), [Screeching Bow](https://www.wowhead.com/classic/item=18729) |
-| Maleki the Pallid | [Pale Moon Cloak](https://www.wowhead.com/classic/item=18734), [Maleki's Footwraps](https://www.wowhead.com/classic/item=18735) |
-| Magistrate Barthilas | [Royal Tribunal Cloak](https://www.wowhead.com/classic/item=13376), [Magistrate's Cuffs](https://www.wowhead.com/classic/item=18726) |
-| Ramstein the Gorger | [Slavedriver's Cane](https://www.wowhead.com/classic/item=13372), [Band of Flesh](https://www.wowhead.com/classic/item=13373), [Crest of Retribution](https://www.wowhead.com/classic/item=13375), [Ramstein's Lightning Bolts](https://www.wowhead.com/classic/item=13515) |
-| Baron Rivendare | [Dracorian Gauntlets](https://www.wowhead.com/classic/item=13344), [Seal of Rivendare](https://www.wowhead.com/classic/item=13345), [Scepter of the Unholy](https://www.wowhead.com/classic/item=13349), [Skullforge Reaver](https://www.wowhead.com/classic/item=13361), [Bonescraper](https://www.wowhead.com/classic/item=13368), [Tunic of the Crescent Moon](https://www.wowhead.com/classic/item=22409), [Gauntlets of Deftness](https://www.wowhead.com/classic/item=22410), [Helm of the Executioner](https://www.wowhead.com/classic/item=22411), [Thuzadin Mantle](https://www.wowhead.com/classic/item=22412) |
-
-In Classic war Baron Rivendare für <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> bekannt, einen seltenen Drop. Das Reittier steht in den Daten von Forever; ob der Baron es fallen lässt, ist nicht bekannt. Er lässt auch den <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13251"><img class="wf-wh__icon" src="/wh/spell_shadow_charm.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Head of Baron Rivendare</a> für Above and Beyond fallen.
+In Classic war Baron Rivendare für <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13335"><img class="wf-wh__icon" src="/wh/ability_mount_undeadhorse.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Deathcharger's Reins</a> bekannt, einen seltenen Drop. Auch in Forever lässt er das Reittier fallen, aber nur bei einem winzigen Teil der Kills. Er lässt auch den <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=13251"><img class="wf-wh__icon" src="/wh/spell_shadow_charm.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Head of Baron Rivendare</a> für Above and Beyond fallen.

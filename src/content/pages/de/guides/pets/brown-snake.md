@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Brown Snake in WoW Forever?"
-    a: "Xan'tish verkauft es in Orgrimmar für 50 Silber. Der Händler ist freundlich zu die Horde."
+    a: "Xan'tish verkauft es in Orgrimmar für 50 Silber. Der Händler ist freundlich zur Horde."
   - q: "Ist Brown Snake neu in WoW Forever?"
     a: "Nein. Brown Snake gab es schon in Classic, und es kehrt in WoW Forever zurück."
 sources:
@@ -34,7 +34,7 @@ Brown Snake ist ein Haustier aus Classic, das in World of Warcraft: Forever zur�
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a> verkauft es in Orgrimmar für 50 Silber. Der Händler ist freundlich zu die Horde.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8404">Xan'tish</a> verkauft es in Orgrimmar für 50 Silber. Der Händler ist freundlich zur Horde.
 
 ## Was sich seit Classic geändert hat
 

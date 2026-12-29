@@ -8,7 +8,7 @@ lang: de
 manual: true
 faq:
   - q: "Wie bekommt man Eagle Owl in WoW Forever?"
-    a: "Shylenai verkauft es in Darnassus für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Allianz."
+    a: "Shylenai verkauft es in Darnassus für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Allianz."
   - q: "Ist Eagle Owl neu in WoW Forever?"
     a: "Ja. Eagle Owl ist neu in WoW Forever und gab es in Classic nicht."
 sources:
@@ -34,7 +34,7 @@ Eagle Owl ist ein Haustier, das neu in World of Warcraft: Forever ist. Du lernst
 
 ## So bekommst du es
 
-<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a> verkauft es in Darnassus für 52 Silber 63 Kupfer. Der Händler ist freundlich zu die Allianz.
+<a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a> verkauft es in Darnassus für 52 Silber 63 Kupfer. Der Händler ist freundlich zur Allianz.
 
 ## Gut zu wissen
 

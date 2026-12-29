@@ -3,7 +3,7 @@ title: "Sunken Temple"
 metaTitle: "Guide du Sunken Temple, WoW Forever : carte, butin par boss, quêtes"
 description: "Le Sunken Temple dans WoW Forever : une carte avec les boss, une vidéo, le butin par boss, toutes les quêtes pas à pas et le parcours jusqu’à Eranikus."
 short: "Guide"
-updated: 2026-12-25
+updated: 2026-12-29
 lang: fr
 manual: true
 sources:
@@ -77,7 +77,3 @@ Chaque classe a ici une chaîne de quêtes à partir du niveau 50, qui commence 
 | Paladin, Shaman, Warlock, Warrior | Ramasser deux de chaque Voodoo Feather sur les gardiens trolls |
 
 Chaque étape et récompense par classe est sur la [page des quêtes](/fr/guides/dungeons/sunken-temple/quests/).
-
-## Ce qu’on ne sait pas encore
-
-- **Le butin** : la liste du butin suit les données de Forever, et tous les objets de Classic n’y sont pas.

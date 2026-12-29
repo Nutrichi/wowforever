@@ -3,7 +3,7 @@ title: "Scarlet Monastery: Cathedral"
 metaTitle: "WoW Forever Scarlet Monastery Cathedral: percorso, trash e boss"
 description: "Come affrontare la Cathedral di Scarlet Monastery in WoW Forever: la Scarlet Key, i Chapel Gardens, lo scontro con Mograine e Whitemane e High Inquisitor Fairbanks."
 short: "Guida"
-updated: 2026-10-19
+updated: 2026-12-29
 lang: it
 manual: true
 sources:
@@ -50,5 +50,4 @@ Holy Smite, Heal e Power Word: Shield. A metà salute addormenta tutti con Deep 
 
 ## Cosa non si sa ancora
 
-- **Whitemane's Chapeau e il Triune Amulet**: se cadono ancora in Forever.
 - **Le probabilità di drop** del bottino dei boss.
