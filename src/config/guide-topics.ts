@@ -80,7 +80,7 @@ export const topics: Topic[] = [
     featured: ['raids/onyxias-lair', 'raids/barrow-deeps', 'raids/hyjal-summit', 'raids/taldramir'],
     groups: [
       { key: 'raids', cards: ['raids/onyxias-lair', 'raids/barrow-deeps', 'raids/hyjal-summit'] },
-      { key: 'ready', cards: ['raids/tier-1', 'dungeon-set-2', 'raids/taldramir', 'raids/quelshalla', 'raid-consumables'] },
+      { key: 'ready', cards: ['raids/tier-1', 'dungeon-set-2', 'raids/taldramir', 'raids/quelshalla', 'raid-consumables', 'arcanums', 'spell-pierce'] },
     ],
   },
   {
@@ -101,7 +101,7 @@ export const topics: Topic[] = [
     groups: [
       { key: 'travel', cards: ['flight-paths', 'capital-city-travel', 'barbershops', 'biomes'] },
       { key: 'events', cards: ['winter-veil', 'darkmoon-faire'] },
-      { key: 'ways', cards: ['/forever', 'races-and-classes', 'rulesets', 'hardcore', 'pvp'] },
+      { key: 'ways', cards: ['/forever', 'races-and-classes', 'rulesets', 'hardcore', 'pvp', 'warsong-gulch', 'arathi-basin'] },
     ],
   },
   {

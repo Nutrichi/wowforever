@@ -181,6 +181,9 @@ export default function whAutolink(fctx) {
         const key = name.replace(/’/g, "'");
         let entry = byKey.get(key);
         if (!entry) continue;
+        // Flame Crest is een plaats, en Berserking is op een battleground een buff, niet de racial van de Troll (30 december 2026).
+        if (key === 'Flame' && text.startsWith(' Crest', m.index + name.length)) continue;
+        if (key === 'Berserking' && /\/(warsong-gulch|arathi-basin)\.md$/.test(path)) continue;
         // Een naam van één woord niet in een citaat: daar is het vaak een gewoon woord ("Ignite the target").
         if (inQuote && !key.includes(' ')) continue;
         if (entry.alt && preferSpell && entry.t === 'i' && entry.alt.t === 's') entry = entry.alt;

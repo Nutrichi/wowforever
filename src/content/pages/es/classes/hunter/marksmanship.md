@@ -3,7 +3,7 @@ title: "Marksmanship Hunter en WoW Forever: la guía"
 metaTitle: "WoW Forever Marksmanship Hunter: build de nivel 60 y rotación"
 description: "El Marksmanship Hunter en WoW Forever: la build 7/39/5 para el nivel 60 con Sniper Shot, la rotación, el maná con Rapid Recuperation, los stats y las razas."
 short: "Marksmanship Hunter"
-updated: 2026-12-24
+updated: 2026-12-30
 lang: es
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps"
 ---
 El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar con mascota o despedirla: Lone Wolf te da un 15% más de daño sin ella, pero por ahora una mascota da más, y Sniper Shot es un nuevo disparo de largo alcance al final del árbol. Conservas todas las herramientas del Hunter para pulls, control y Feign Death, pero el foco está en tu propio daño a distancia. Esta guía cubre la build de nivel 60, la rotación, el maná, los stats y las razas.
 
@@ -44,7 +46,7 @@ El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar 
 
 **Fácil de aprender.** La rotación es corta. La posición, las reutilizaciones y no cortar tus disparos marcan la diferencia.
 
-**Flexible.** Lleva mascota en solitario, despídela para el máximo daño en grupo.
+**Flexible.** Lleva mascota para el máximo daño a un objetivo, o despídela y usa Lone Wolf cuando haya muchos.
 
 **Mucho maná.** Sniper Shot y Aimed Shot son caros, y los combates largos te vacían.
 
@@ -54,11 +56,11 @@ El Marksmanship Hunter de WoW Forever es el tirador de precisión. Puedes jugar 
 
 ## Builds para nivel 60
 
-Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas y mazmorras, una para subir de nivel y una para PvP. Cada build se abre en nuestra calculadora de talentos.
+Cinco builds, cada una con los 51 puntos de talento del nivel 60: tres para bandas y mazmorras, una para subir de nivel y una para PvP. Cada build se abre en nuestra calculadora de talentos.
 
 ### Build de banda, 7/39/5
 
-7 puntos en Beast Mastery, 39 en Marksmanship y 5 en Survival. [Abre la build de banda en la calculadora de talentos](/es/talents/hunter/?t=502-0053552501520051-5).
+7 puntos en Beast Mastery, 39 en Marksmanship y 5 en Survival. [Abre la build de banda en la calculadora de talentos](/es/talents/hunter/?t=502-0053252501523051-5).
 
 | Talento | Puntos |
 |---|---|
@@ -66,13 +68,62 @@ Tres builds, cada una con los 51 puntos de talento del nivel 60: una para bandas
 | **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
-| **Efficiency** | 5/5 |
+| **Efficiency** | 2/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 5/5 |
+
+**Mueve puntos según el combate.** Efficiency, Barrage y Lone Wolf son intercambiables. ¿Te falta maná? Pasa puntos de Barrage a Efficiency. ¿Tu mascota muere en un jefe o quieres despedirla para un combate con muchos objetivos? Pon 1 punto en Lone Wolf.
+
+### Build de banda con halcón, 16/32/3
+
+Desde cinco piezas de Tier 1, esta build llega más alto que la anterior. Conserva la mascota y añade Summon Hawk. No tiene puntos en Efficiency y gasta mucho más maná, así que lleva más pociones. [Abre la build del halcón en la calculadora de talentos](/es/talents/hunter/?t=51202005001-0053052001523051-3).
+
+| Talento | Puntos |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Endurance Training** | 1/5 |
+| **Focused Fire** | 2/2 |
+| **Improved Revive Pet** | 2/2 |
+| **Unleashed Fury** | 5/5 |
+| **Summon Hawk** | 1/1 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 3/5 |
+
+### Build de Lone Wolf para muchos objetivos, 5/41/5
+
+Sin mascota, para combates con mucho daño en área. Contra un solo objetivo queda por detrás de la build con mascota. [Abre la build de Lone Wolf en la calculadora de talentos](/es/talents/hunter/?t=5-0053352511523051-5).
+
+| Talento | Puntos |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Efficiency** | 3/5 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Improved Arcane Shot** | 5/5 |
+| **Lone Wolf** | 1/1 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -101,7 +152,7 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 | **Trueshot Aura** | Poder de ataque a distancia para tu grupo o banda: 90 en el rango máximo desde el 4 de diciembre (antes 100), menos en rangos inferiores |
 | **Mortal Shots** | Los críticos de las habilidades a distancia infligen un 30% más de daño extra |
 | **Rapid Recuperation** | Serpent Sting deja que el 50% de tu regeneración de maná siga mientras lanzas durante 15 segundos, el 100% tras Rapid Killing |
-| **Barrage** | Multi-Shot, Aimed Shot y Volley infligen un 10% más de daño |
+| **Barrage** | Multi-Shot, Aimed Shot y Volley infligen un 15% más de daño |
 | **Ranged Weapon Specialization** | Un 5% más de daño con armas a distancia |
 | **Sniper Shot** | Un disparo de largo alcance, 4 segundos de lanzamiento, 15 de reutilización, hasta 45 metros; tus 3 disparos siguientes ganan 10 metros de alcance |
 
@@ -109,20 +160,25 @@ La build de PvP cambia daño por control y supervivencia. [Abre la build de PvP 
 
 ### Un objetivo
 
-1. Pon una Immolation Trap donde se colocará el tanque, si puedes.
-2. Lanza Sniper Shot al empezar el pull, y de nuevo en cuanto esté listo.
-3. Lanza Serpent Sting y renuévala cuando expire.
-4. Lanza Aimed Shot en cuanto esté listo.
-5. Lanza Arcane Shot en cuanto esté listo.
-6. Lanza Rapid Fire en cuanto esté listo.
+Pon una Immolation Trap donde se colocará el tanque, si puedes, y lanza Sniper Shot al empezar el pull. Después usa siempre la primera habilidad de esta lista que esté lista:
+
+1. Mantén Hunter's Mark en el objetivo.
+2. Mantén Serpent Sting en el objetivo.
+3. Arcane Shot.
+4. Aimed Shot.
+5. Sniper Shot.
+
+**Con la build del halcón**, Summon Hawk sustituye a Arcane Shot, porque comparten reutilización. Uno de cada tres lanzamientos debe ser un Arcane Shot.
+
+Lanza Rapid Fire en cuanto esté listo, junto con un abalorio o una habilidad racial que puedas usar.
 
 ### Varios objetivos
 
-1. Pon una Explosive Trap donde se colocará el tanque, si puedes.
+1. Pon Hunter's Mark en el objetivo que debe morir primero.
 2. Lanza Multi-Shot en cuanto esté listo.
-3. Pon Serpent Sting en cada objetivo que viva lo bastante.
-4. Lanza Sniper Shot y Arcane Shot en cuanto estén listos.
-5. Pon Explosive Trap bajo el grupo en cuanto esté lista.
+3. Acércate para poner una Explosive Trap en cuanto esté lista, salvo que te falte maná o necesites otra trampa.
+4. Lanza Volley durante toda su duración.
+5. Completa con Serpent Sting y Arcane Shot.
 6. Lanza Rapid Fire en cuanto esté listo.
 
 ## Tiempos de reutilización y utilidad
@@ -142,7 +198,7 @@ Marksmanship gasta mucho maná: Sniper Shot y Aimed Shot son caros y los dos est
 
 ## Con o sin mascota
 
-Lone Wolf da un 15% más de daño sin mascota, pero por ahora una mascota hace más, así que la build de banda la conserva y coge Focused Fire. En el mundo abierto una mascota además aparta a los monstruos de ti. Lone Wolf sigue en la build de PvP. Usa **Stay** y **Move To** para mantenerla fuera del daño en área.
+Lone Wolf da un 15% más de daño sin mascota, pero por ahora una mascota hace más, así que la build de banda la conserva y coge Focused Fire. En el mundo abierto una mascota además aparta a los monstruos de ti. Lone Wolf sigue en la build de PvP y en la build para muchos objetivos. Usa **Stay** y **Move To** para mantenerla fuera del daño en área.
 
 **Bonus contra un tipo de criatura.** El poder de ataque contra no-muertos, bestias u otro tipo, como el de <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, también cuenta para tu mascota y para el Hawk de Summon Hawk.
 

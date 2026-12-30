@@ -157,6 +157,9 @@ export const hubCategories: HubCategory[] = [
       { key: 'hardcore', image: '2026-09-21-wow-forever-ruleset-selection.png', isNew: true },
       // PvP: Rank Points, Honor, ranks, battlegrounds (9 november 2026).
       { key: 'pvp', image: '2026-10-07-wow-forever-alterac-valley-pvp.jpg', isNew: true },
+      // De twee klassieke battlegrounds (Nutri, 30 december 2026).
+      { key: 'warsong-gulch', image: '2026-09-21-wow-forever-ashenvale.jpg', isNew: true },
+      { key: 'arathi-basin', image: '2026-10-07-wow-forever-pvp-pane.jpg', isNew: true },
       // Feast of Winter Veil: quests, recepten, cadeaus, pets (15 december 2026).
       { key: 'winter-veil', image: '2026-10-31-wow-forever-dun-morogh-snow.jpg', isNew: true },
       // Darkmoon Faire: data, Sayge, tickets, decks (10 november 2026).
@@ -183,6 +186,9 @@ export const hubCategories: HubCategory[] = [
       // Item suffixes: de 49 willekeurige suffixes, nieuw, veranderd, gelijk en weg (Nutri, 8 december 2026).
       { key: 'item-suffixes', image: '2026-10-03-wow-forever-scarlet-monastery-armory.jpg', isNew: true },
       { key: 'raid-consumables', image: '2026-09-29-wow-forever-cooking-at-a-campfire.jpg', isNew: true },
+      // Arcanums en Spell Pierce (Nutri, 30 december 2026).
+      { key: 'arcanums', image: '2026-10-03-wow-forever-books-on-a-library-shelf.jpg', isNew: true },
+      { key: 'spell-pierce', image: '2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.jpg', isNew: true },
       { key: 'biomes', image: '2026-09-17-wow-forever-dustwallow-marsh.jpg', isNew: true },
       { key: 'library-books', image: '2026-10-06-wow-forever-library-reading-table.jpg' },
       { key: 'night-watchmans-torch', image: '2026-10-09-wow-forever-night-watchmans-torch.jpg' },

@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: de gids"
 metaTitle: "WoW Forever Marksmanship Hunter: build voor level 60 en rotatie"
 description: "De Marksmanship Hunter in WoW Forever: de build 7/39/5 voor level 60 met Sniper Shot, de rotatie, mana met Rapid Recuperation, stats en races."
 short: "Marksmanship Hunter"
-updated: 2026-12-24
+updated: 2026-12-30
 lang: nl
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps"
 ---
 De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet spelen of hem wegsturen: Lone Wolf geeft je zonder pet 15% meer schade, maar voorlopig geeft een pet meer, en Sniper Shot is een nieuw shot op lange afstand onderaan de boom. Je houdt elk hulpmiddel van de Hunter voor pulls, crowd control en Feign Death, maar de focus ligt op je eigen ranged-schade. Deze gids behandelt de build voor level 60, de rotatie, mana, stats en races.
 
@@ -44,7 +46,7 @@ De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet 
 
 **Makkelijk te leren.** De rotatie is kort. Positie, cooldowns en je shots laten doorlopen maken het verschil.
 
-**Flexibel.** Hou een pet om solo te spelen, stuur hem weg voor de meeste schade in groepen.
+**Flexibel.** Hou een pet voor de meeste schade op één doelwit, of stuur hem weg en gebruik Lone Wolf als het er veel zijn.
 
 **Veel mana.** Sniper Shot en Aimed Shot zijn duur, en lange gevechten putten je uit.
 
@@ -54,11 +56,11 @@ De Marksmanship Hunter in WoW Forever is de scherpschutter. Je kunt met een pet 
 
 ## Builds voor level 60
 
-Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
+Vijf builds, elk met de 51 talentpunten van level 60: drie voor raids en dungeons, een om te levelen en een voor PvP. Elke build opent in onze talentcalculator.
 
 ### Raidbuild, 7/39/5
 
-7 punten in Beast Mastery, 39 in Marksmanship en 5 in Survival. [Open de raidbuild in de talentcalculator](/nl/talents/hunter/?t=502-0053552501520051-5).
+7 punten in Beast Mastery, 39 in Marksmanship en 5 in Survival. [Open de raidbuild in de talentcalculator](/nl/talents/hunter/?t=502-0053252501523051-5).
 
 | Talent | Punten |
 |---|---|
@@ -66,13 +68,62 @@ Drie builds, elk met de 51 talentpunten van level 60: een voor raids en dungeons
 | **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
-| **Efficiency** | 5/5 |
+| **Efficiency** | 2/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 5/5 |
+
+**Verschuif punten per gevecht.** Efficiency, Barrage en Lone Wolf zijn onderling te ruilen. Tekort aan mana? Verplaats punten van Barrage naar Efficiency. Sterft je pet bij een baas, of wil je hem wegsturen voor één gevecht met veel doelwitten? Zet 1 punt in Lone Wolf.
+
+### Raidbuild met een hawk, 16/32/3
+
+Vanaf vijf stukken Tier 1 haalt deze build meer schade dan die hierboven. Hij houdt de pet en voegt Summon Hawk toe. Er gaan geen punten naar Efficiency en hij kost veel meer mana, dus neem meer potions mee. [Open de hawk-build in de talentcalculator](/nl/talents/hunter/?t=51202005001-0053052001523051-3).
+
+| Talent | Punten |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Endurance Training** | 1/5 |
+| **Focused Fire** | 2/2 |
+| **Improved Revive Pet** | 2/2 |
+| **Unleashed Fury** | 5/5 |
+| **Summon Hawk** | 1/1 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 3/5 |
+
+### Lone Wolf-build voor veel doelwitten, 5/41/5
+
+Zonder pet, voor gevechten met veel schade rondom. Op één doelwit blijft hij achter op de build met een pet. [Open de Lone Wolf-build in de talentcalculator](/nl/talents/hunter/?t=5-0053352511523051-5).
+
+| Talent | Punten |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Efficiency** | 3/5 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Improved Arcane Shot** | 5/5 |
+| **Lone Wolf** | 1/1 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -101,7 +152,7 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 | **Trueshot Aura** | Ranged attack power voor je party of raid: 90 op de hoogste rang sinds 4 december (was 100), minder op lagere rangen |
 | **Mortal Shots** | Critical strikes met ranged-abilities doen 30% meer extra schade |
 | **Rapid Recuperation** | Serpent Sting laat 15 seconden 50% van je manaregeneratie doorlopen terwijl je cast, 100% na Rapid Killing |
-| **Barrage** | Multi-Shot, Aimed Shot en Volley doen 10% meer schade |
+| **Barrage** | Multi-Shot, Aimed Shot en Volley doen 15% meer schade |
 | **Ranged Weapon Specialization** | 5% meer schade met ranged-wapens |
 | **Sniper Shot** | Een shot op lange afstand, casttijd 4 seconden, cooldown 15 seconden, tot 45 meter; je volgende 3 shots krijgen 10 meter meer bereik |
 
@@ -109,20 +160,25 @@ De PvP-build ruilt schade in voor controle en overleven. [Open de PvP-build in d
 
 ### Eén doelwit
 
-1. Zet een Immolation Trap waar de tank gaat staan, als dat kan.
-2. Cast Sniper Shot bij de start van de pull, en opnieuw zodra hij klaar is.
-3. Cast Serpent Sting en vernieuw hem als hij afloopt.
-4. Cast Aimed Shot zodra hij klaar is.
-5. Cast Arcane Shot zodra hij klaar is.
-6. Cast Rapid Fire op cooldown.
+Zet een Immolation Trap waar de tank gaat staan, als dat kan, en cast Sniper Shot bij de start van de pull. Gebruik daarna altijd de eerste ability in deze lijst die klaar is:
+
+1. Hou Hunter's Mark op het doelwit.
+2. Hou Serpent Sting op het doelwit.
+3. Arcane Shot.
+4. Aimed Shot.
+5. Sniper Shot.
+
+**Met de hawk-build** komt Summon Hawk in de plaats van Arcane Shot, want ze delen een cooldown. Maak van elke derde cast een Arcane Shot.
+
+Cast Rapid Fire op cooldown, samen met een trinket of racial die je kunt gebruiken.
 
 ### Meerdere doelwitten
 
-1. Zet een Explosive Trap waar de tank gaat staan, als dat kan.
+1. Zet Hunter's Mark op het doelwit dat eerst dood moet.
 2. Cast Multi-Shot zodra hij klaar is.
-3. Zet Serpent Sting op elk doelwit dat lang genoeg leeft.
-4. Cast Sniper Shot en Arcane Shot zodra ze klaar zijn.
-5. Gooi Explosive Trap op cooldown onder de groep.
+3. Loop naar voren voor een Explosive Trap zodra die klaar is, tenzij je weinig mana hebt of een andere trap nodig hebt.
+4. Cast Volley voor de volle duur.
+5. Vul de rest met Serpent Sting en Arcane Shot.
 6. Cast Rapid Fire op cooldown.
 
 ## Cooldowns en utility
@@ -142,7 +198,7 @@ Marksmanship verbruikt veel mana: Sniper Shot en Aimed Shot zijn duur en zitten 
 
 ## Met of zonder pet
 
-Lone Wolf geeft zonder pet 15% meer schade, maar voorlopig doet een pet meer, dus de raidbuild houdt hem en neemt Focused Fire. In de open wereld houdt een pet ook monsters van je weg. Lone Wolf blijft in de PvP-build. Gebruik **Stay** en **Move To** om hem uit schade rondom te houden.
+Lone Wolf geeft zonder pet 15% meer schade, maar voorlopig doet een pet meer, dus de raidbuild houdt hem en neemt Focused Fire. In de open wereld houdt een pet ook monsters van je weg. Lone Wolf blijft in de PvP-build en in de build voor veel doelwitten. Gebruik **Stay** en **Move To** om hem uit schade rondom te houden.
 
 **Bonussen tegen één soort wezens.** Attack power tegen Undead, Beasts of een andere soort, zoals op <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, telt ook voor je pet en voor de Hawk van Summon Hawk.
 

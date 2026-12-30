@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: la guida"
 metaTitle: "WoW Forever Marksmanship Hunter: build di livello 60 e rotazione"
 description: "Il Marksmanship Hunter in WoW Forever: la build 7/39/5 per il livello 60 con Sniper Shot, la rotazione, il mana con Rapid Recuperation, le stats e le razze."
 short: "Marksmanship Hunter"
-updated: 2026-12-24
+updated: 2026-12-30
 lang: it
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps"
 ---
 Il Marksmanship Hunter di WoW Forever è il tiratore scelto. Puoi giocare con un famiglio o mandarlo via: Lone Wolf ti dà il 15% di danni in più senza, ma per ora un famiglio dà di più, e Sniper Shot è un nuovo colpo a lunga distanza in fondo all'albero. Mantieni tutti gli strumenti del Hunter per pull, controllo e Feign Death, ma il punto sono i tuoi danni a distanza. Questa guida copre la build di livello 60, la rotazione, il mana, le stats e le razze.
 
@@ -44,7 +46,7 @@ Il Marksmanship Hunter di WoW Forever è il tiratore scelto. Puoi giocare con un
 
 **Facile da imparare.** La rotazione è corta. Posizione, tempi di recupero e colpi continui fanno la differenza.
 
-**Flessibile.** Tieni un famiglio in solitaria, mandalo via per il massimo dei danni in gruppo.
+**Flessibile.** Tieni un famiglio per il massimo dei danni su un bersaglio, o mandalo via e usa Lone Wolf quando sono tanti.
 
 **Molto mana.** Sniper Shot e Aimed Shot sono costosi, e gli scontri lunghi ti prosciugano.
 
@@ -54,11 +56,11 @@ Il Marksmanship Hunter di WoW Forever è il tiratore scelto. Puoi giocare con un
 
 ## Build per il livello 60
 
-Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon, una per livellare e una per il PvP. Ogni build si apre nel nostro calcolatore di talenti.
+Cinque build, ognuna con i 51 punti talento del livello 60: tre per raid e dungeon, una per livellare e una per il PvP. Ogni build si apre nel nostro calcolatore di talenti.
 
 ### Build da raid, 7/39/5
 
-7 punti in Beast Mastery, 39 in Marksmanship e 5 in Survival. [Apri la build da raid nel calcolatore di talenti](/it/talents/hunter/?t=502-0053552501520051-5).
+7 punti in Beast Mastery, 39 in Marksmanship e 5 in Survival. [Apri la build da raid nel calcolatore di talenti](/it/talents/hunter/?t=502-0053252501523051-5).
 
 | Talento | Punti |
 |---|---|
@@ -66,13 +68,62 @@ Tre build, ognuna con i 51 punti talento del livello 60: una per raid e dungeon,
 | **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
-| **Efficiency** | 5/5 |
+| **Efficiency** | 2/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 5/5 |
+
+**Sposta i punti in base allo scontro.** Efficiency, Barrage e Lone Wolf sono intercambiabili. Poco mana? Sposta punti da Barrage a Efficiency. Il famiglio muore contro un boss, o vuoi mandarlo via per uno scontro con molti bersagli? Metti 1 punto in Lone Wolf.
+
+### Build da raid con il falco, 16/32/3
+
+Da cinque pezzi di Tier 1 in poi, questa build arriva più in alto della precedente. Tiene il famiglio e aggiunge Summon Hawk. Non ha punti in Efficiency e costa molto più mana, quindi porta più pozioni. [Apri la build con il falco nel calcolatore di talenti](/it/talents/hunter/?t=51202005001-0053052001523051-3).
+
+| Talento | Punti |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Endurance Training** | 1/5 |
+| **Focused Fire** | 2/2 |
+| **Improved Revive Pet** | 2/2 |
+| **Unleashed Fury** | 5/5 |
+| **Summon Hawk** | 1/1 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 3/5 |
+
+### Build Lone Wolf per molti bersagli, 5/41/5
+
+Senza famiglio, per gli scontri con molti danni ad area. Su un solo bersaglio resta dietro la build con il famiglio. [Apri la build Lone Wolf nel calcolatore di talenti](/it/talents/hunter/?t=5-0053352511523051-5).
+
+| Talento | Punti |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Efficiency** | 3/5 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Improved Arcane Shot** | 5/5 |
+| **Lone Wolf** | 1/1 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -101,7 +152,7 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 | **Trueshot Aura** | Potere d'attacco a distanza per il gruppo o l'incursione: 90 al grado massimo dal 4 dicembre (prima 100), meno ai gradi inferiori |
 | **Mortal Shots** | I critici delle abilità a distanza infliggono il 30% di danni extra in più |
 | **Rapid Recuperation** | Serpent Sting fa continuare il 50% della rigenerazione di mana mentre lanci per 15 secondi, il 100% dopo Rapid Killing |
-| **Barrage** | Multi-Shot, Aimed Shot e Volley infliggono il 10% di danni in più |
+| **Barrage** | Multi-Shot, Aimed Shot e Volley infliggono il 15% di danni in più |
 | **Ranged Weapon Specialization** | Il 5% di danni in più con le armi a distanza |
 | **Sniper Shot** | Un colpo a lunga distanza, 4 secondi di lancio, 15 di recupero, fino a 45 metri; i tuoi 3 colpi successivi ottengono 10 metri di portata |
 
@@ -109,20 +160,25 @@ La build PvP scambia danni con controllo e sopravvivenza. [Apri la build PvP nel
 
 ### Un bersaglio
 
-1. Piazza una Immolation Trap dove si metterà il tank, se puoi.
-2. Lancia Sniper Shot all'inizio del pull, e di nuovo appena è pronto.
-3. Lancia Serpent Sting e rinnovalo quando scade.
-4. Lancia Aimed Shot appena è pronto.
-5. Lancia Arcane Shot appena è pronto.
-6. Lancia Rapid Fire appena è pronto.
+Metti un'Immolation Trap dove starà il tank, se puoi, e lancia Sniper Shot all'inizio del pull. Poi usa sempre la prima abilità pronta di questa lista:
+
+1. Tieni Hunter's Mark sul bersaglio.
+2. Tieni Serpent Sting sul bersaglio.
+3. Arcane Shot.
+4. Aimed Shot.
+5. Sniper Shot.
+
+**Con la build del falco**, Summon Hawk prende il posto di Arcane Shot, perché condividono il tempo di recupero. Un lancio su tre deve essere un Arcane Shot.
+
+Lancia Rapid Fire appena è pronto, insieme a un monile o a una abilità razziale utilizzabile.
 
 ### Più bersagli
 
-1. Piazza una Explosive Trap dove si metterà il tank, se puoi.
+1. Metti Hunter's Mark sul bersaglio che deve morire per primo.
 2. Lancia Multi-Shot appena è pronto.
-3. Metti Serpent Sting su ogni bersaglio che vive abbastanza.
-4. Lancia Sniper Shot e Arcane Shot appena sono pronti.
-5. Piazza Explosive Trap sotto il gruppo appena è pronta.
+3. Avvicinati per un'Explosive Trap appena è pronta, a meno che ti manchi il mana o ti serva un'altra trappola.
+4. Lancia Volley per tutta la durata.
+5. Completa con Serpent Sting e Arcane Shot.
 6. Lancia Rapid Fire appena è pronto.
 
 ## Tempi di recupero e utilità
@@ -142,7 +198,7 @@ Marksmanship consuma molto mana: Sniper Shot e Aimed Shot sono costosi e sono en
 
 ## Con o senza famiglio
 
-Lone Wolf dà il 15% di danni in più senza famiglio, ma per ora un famiglio fa di più, quindi la build da incursione lo tiene e prende Focused Fire. Nel mondo aperto il famiglio tiene anche lontani i mostri. Lone Wolf resta nella build PvP. Usa **Stay** e **Move To** per tenerlo fuori dai danni ad area.
+Lone Wolf dà il 15% di danni in più senza famiglio, ma per ora un famiglio fa di più, quindi la build da incursione lo tiene e prende Focused Fire. Nel mondo aperto il famiglio tiene anche lontani i mostri. Lone Wolf resta nella build PvP e nella build per molti bersagli. Usa **Stay** e **Move To** per tenerlo fuori dai danni ad area.
 
 **Bonus contro un tipo di creatura.** La potenza d’attacco contro non morti, bestie o un altro tipo, come su <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, vale anche per il famiglio e per lo Hawk di Summon Hawk.
 

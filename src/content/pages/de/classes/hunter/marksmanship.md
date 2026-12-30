@@ -3,7 +3,7 @@ title: "Marksmanship Hunter in WoW Forever: der Guide"
 metaTitle: "WoW Forever Marksmanship Hunter: Build für Level 60 und Rotation"
 description: "Der Marksmanship Hunter in WoW Forever: der Build 7/39/5 für Level 60 mit Sniper Shot, die Rotation, Mana mit Rapid Recuperation, Werte und Völker."
 short: "Marksmanship Hunter"
-updated: 2026-12-24
+updated: 2026-12-30
 lang: de
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps"
 ---
 Der Marksmanship Hunter in WoW Forever ist der Scharfschütze. Du kannst mit Begleiter spielen oder ihn wegschicken: Lone Wolf gibt dir ohne Begleiter 15 % mehr Schaden, aber im Moment bringt ein Begleiter mehr, und Sniper Shot ist ein neuer Schuss auf große Distanz unten im Baum. Du behältst jedes Werkzeug des Hunter für Pulls, Kontrolle und Feign Death, aber der Fokus liegt auf deinem eigenen Fernkampfschaden. Dieser Guide behandelt den Build für Level 60, die Rotation, Mana, Werte und Völker.
 
@@ -44,7 +46,7 @@ Der Marksmanship Hunter in WoW Forever ist der Scharfschütze. Du kannst mit Beg
 
 **Leicht zu lernen.** Die Rotation ist kurz. Position, Abklingzeiten und durchgehende Schüsse machen den Unterschied.
 
-**Flexibel.** Behalte einen Begleiter fürs Solospiel, schick ihn weg für den meisten Schaden in Gruppen.
+**Flexibel.** Behalte den Begleiter für den meisten Schaden an einem Ziel, oder schick ihn weg und nutze Lone Wolf, wenn es viele sind.
 
 **Viel Mana.** Sniper Shot und Aimed Shot sind teuer, und lange Kämpfe zehren an dir.
 
@@ -54,11 +56,11 @@ Der Marksmanship Hunter in WoW Forever ist der Scharfschütze. Du kannst mit Beg
 
 ## Builds für Level 60
 
-Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und Dungeons, einer zum Leveln und einer für PvP. Jeder Build öffnet sich in unserem Talentrechner.
+Fünf Builds, jeder mit den 51 Talentpunkten von Level 60: drei für Raids und Dungeons, einer zum Leveln und einer für PvP. Jeder Build öffnet sich in unserem Talentrechner.
 
 ### Raid-Build, 7/39/5
 
-7 Punkte in Beast Mastery, 39 in Marksmanship und 5 in Survival. [Raid-Build im Talentrechner öffnen](/de/talents/hunter/?t=502-0053552501520051-5).
+7 Punkte in Beast Mastery, 39 in Marksmanship und 5 in Survival. [Raid-Build im Talentrechner öffnen](/de/talents/hunter/?t=502-0053252501523051-5).
 
 | Talent | Punkte |
 |---|---|
@@ -66,13 +68,62 @@ Drei Builds, jeder mit den 51 Talentpunkten von Level 60: einer für Raids und D
 | **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
-| **Efficiency** | 5/5 |
+| **Efficiency** | 2/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 5/5 |
+
+**Verschiebe Punkte je nach Kampf.** Efficiency, Barrage und Lone Wolf sind untereinander austauschbar. Zu wenig Mana? Verschiebe Punkte von Barrage zu Efficiency. Stirbt dein Begleiter bei einem Boss, oder willst du ihn für einen Kampf mit vielen Zielen wegschicken? Setz 1 Punkt in Lone Wolf.
+
+### Raid-Build mit Falke, 16/32/3
+
+Ab fünf Teilen Tier 1 kommt dieser Build höher als der obige. Er behält den Begleiter und nimmt Summon Hawk dazu. Er hat keine Punkte in Efficiency und kostet deutlich mehr Mana, also nimm mehr Tränke mit. [Falken-Build im Talentrechner öffnen](/de/talents/hunter/?t=51202005001-0053052001523051-3).
+
+| Talent | Punkte |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Endurance Training** | 1/5 |
+| **Focused Fire** | 2/2 |
+| **Improved Revive Pet** | 2/2 |
+| **Unleashed Fury** | 5/5 |
+| **Summon Hawk** | 1/1 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 3/5 |
+
+### Lone-Wolf-Build für viele Ziele, 5/41/5
+
+Ohne Begleiter, für Kämpfe mit viel Flächenschaden. An einem einzelnen Ziel bleibt er hinter dem Build mit Begleiter. [Lone-Wolf-Build im Talentrechner öffnen](/de/talents/hunter/?t=5-0053352511523051-5).
+
+| Talent | Punkte |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Efficiency** | 3/5 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Improved Arcane Shot** | 5/5 |
+| **Lone Wolf** | 1/1 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -101,7 +152,7 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 | **Trueshot Aura** | Fernkampfangriffskraft für deine Gruppe oder deinen Schlachtzug: 90 auf dem höchsten Rang seit dem 4. Dezember (vorher 100), weniger auf niedrigeren Rängen |
 | **Mortal Shots** | Kritische Treffer von Fernkampffähigkeiten verursachen 30 % mehr Zusatzschaden |
 | **Rapid Recuperation** | Serpent Sting lässt 15 Sekunden lang 50 % deiner Manaregeneration beim Wirken weiterlaufen, 100 % nach Rapid Killing |
-| **Barrage** | Multi-Shot, Aimed Shot und Volley verursachen 10 % mehr Schaden |
+| **Barrage** | Multi-Shot, Aimed Shot und Volley verursachen 15 % mehr Schaden |
 | **Ranged Weapon Specialization** | 5 % mehr Schaden mit Fernkampfwaffen |
 | **Sniper Shot** | Ein Schuss auf große Distanz, 4 Sekunden Zauberzeit, 15 Sekunden Abklingzeit, bis 45 Meter; deine nächsten 3 Schüsse erhalten 10 Meter mehr Reichweite |
 
@@ -109,20 +160,25 @@ Der PvP-Build tauscht Schaden gegen Kontrolle und Überleben. [PvP-Build im Tale
 
 ### Ein Ziel
 
-1. Leg eine Immolation Trap dorthin, wo der Tank stehen wird, wenn möglich.
-2. Wirk Sniper Shot zum Start des Pulls und erneut, sobald er bereit ist.
-3. Wirk Serpent Sting und erneuere ihn, wenn er ausläuft.
-4. Wirk Aimed Shot, sobald er bereit ist.
-5. Wirk Arcane Shot, sobald er bereit ist.
-6. Wirk Rapid Fire bei Abklingzeit.
+Leg eine Immolation Trap dorthin, wo der Tank stehen wird, wenn möglich, und wirk Sniper Shot zum Start des Pulls. Danach nutzt du immer die erste Fähigkeit in dieser Liste, die bereit ist:
+
+1. Halte Hunter's Mark auf dem Ziel.
+2. Halte Serpent Sting auf dem Ziel.
+3. Arcane Shot.
+4. Aimed Shot.
+5. Sniper Shot.
+
+**Mit dem Falken-Build** ersetzt Summon Hawk den Arcane Shot, denn sie teilen sich eine Abklingzeit. Mach jeden dritten Einsatz zu einem Arcane Shot.
+
+Wirk Rapid Fire bei Abklingzeit, zusammen mit einem Schmuckstück oder einer Volksfähigkeit zum Benutzen.
 
 ### Mehrere Ziele
 
-1. Leg eine Explosive Trap dorthin, wo der Tank stehen wird, wenn möglich.
+1. Setz Hunter's Mark auf das Ziel, das zuerst sterben muss.
 2. Wirk Multi-Shot, sobald er bereit ist.
-3. Setz Serpent Sting auf jedes Ziel, das lange genug lebt.
-4. Wirk Sniper Shot und Arcane Shot, sobald sie bereit sind.
-5. Leg Explosive Trap bei Abklingzeit unter die Gruppe.
+3. Lauf für eine Explosive Trap nach vorn, sobald sie bereit ist, außer dir fehlt Mana oder du brauchst eine andere Falle.
+4. Wirk Volley über die volle Dauer.
+5. Füll den Rest mit Serpent Sting und Arcane Shot.
 6. Wirk Rapid Fire bei Abklingzeit.
 
 ## Abklingzeiten und Nutzen
@@ -142,7 +198,7 @@ Marksmanship verbraucht viel Mana: Sniper Shot und Aimed Shot sind teuer und bei
 
 ## Mit oder ohne Begleiter
 
-Lone Wolf gibt ohne Begleiter 15 % mehr Schaden, aber im Moment macht ein Begleiter mehr, deshalb behält der Raid-Build ihn und nimmt Focused Fire. In der offenen Welt hält ein Begleiter dir außerdem Monster fern. Lone Wolf bleibt im PvP-Build. Nutze **Stay** und **Move To**, um ihn aus Flächenschaden herauszuhalten.
+Lone Wolf gibt ohne Begleiter 15 % mehr Schaden, aber im Moment macht ein Begleiter mehr, deshalb behält der Raid-Build ihn und nimmt Focused Fire. In der offenen Welt hält ein Begleiter dir außerdem Monster fern. Lone Wolf bleibt im PvP-Build und im Build für viele Ziele. Nutze **Stay** und **Move To**, um ihn aus Flächenschaden herauszuhalten.
 
 **Boni gegen eine Art von Kreatur.** Angriffskraft gegen Untote, Wildtiere oder eine andere Art, wie auf <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, zählt auch für deinen Begleiter und für den Hawk von Summon Hawk.
 

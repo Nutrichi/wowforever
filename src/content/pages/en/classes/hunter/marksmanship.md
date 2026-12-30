@@ -3,7 +3,7 @@ title: "Marksmanship Hunter guide for WoW Forever"
 metaTitle: "WoW Forever Marksmanship Hunter: level 60 build and rotation"
 description: "The Marksmanship Hunter in WoW Forever: the 7/39/5 build for level 60 with Sniper Shot, the rotation, mana with Rapid Recuperation, stats and races."
 short: "Marksmanship Hunter"
-updated: 2026-12-24
+updated: 2026-12-30
 lang: en
 faq:
   - q: "Is Marksmanship Hunter good in WoW Forever?"
@@ -25,6 +25,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps"
 ---
 The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a pet or send it away: Lone Wolf gives you 15% more damage without one, but for now a pet gives more, and Sniper Shot is a new long-range shot at the bottom of the tree. You keep every Hunter tool for pulls, crowd control and Feign Death, but the focus is your own ranged damage. This guide covers the level 60 build, the rotation, mana, stats and races.
 
@@ -43,7 +45,7 @@ The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a 
 
 **Easy to learn.** The rotation is short. Positioning, cooldowns and keeping your shots going make the difference.
 
-**Flexible.** Keep a pet for solo play, send it away for the most damage in groups.
+**Flexible.** Keep a pet for the most damage on one target, or send it away and use Lone Wolf when there are many.
 
 **A lot of mana.** Sniper Shot and Aimed Shot are expensive, and long fights drain you.
 
@@ -53,11 +55,11 @@ The Marksmanship Hunter in WoW Forever is the sharpshooter. You can play with a 
 
 ## Builds for level 60
 
-Three builds, each with the 51 talent points of level 60: one for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
+Five builds, each with the 51 talent points of level 60: three for raids and dungeons, one for leveling and one for PvP. Every build opens in our talent calculator.
 
 ### Raid build, 7/39/5
 
-7 points in Beast Mastery, 39 in Marksmanship and 5 in Survival. [Open the raid build in the talent calculator](/talents/hunter/?t=502-0053552501520051-5).
+7 points in Beast Mastery, 39 in Marksmanship and 5 in Survival. [Open the raid build in the talent calculator](/talents/hunter/?t=502-0053252501523051-5).
 
 | Talent | Points |
 |---|---|
@@ -65,13 +67,62 @@ Three builds, each with the 51 talent points of level 60: one for raids and dung
 | **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
-| **Efficiency** | 5/5 |
+| **Efficiency** | 2/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 5/5 |
+
+**Swap points to fit the fight.** Efficiency, Barrage and Lone Wolf are interchangeable. Short on mana? Move points from Barrage to Efficiency. Does your pet die on a boss, or do you want to send it away for one area fight? Put 1 point in Lone Wolf.
+
+### Raid build with a hawk, 16/32/3
+
+From five pieces of Tier 1 on, this build has a higher ceiling than the one above. It keeps the pet and adds Summon Hawk. It has no points in Efficiency and costs a lot more mana, so bring more potions. [Open the hawk build in the talent calculator](/talents/hunter/?t=51202005001-0053052001523051-3).
+
+| Talent | Points |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Endurance Training** | 1/5 |
+| **Focused Fire** | 2/2 |
+| **Improved Revive Pet** | 2/2 |
+| **Unleashed Fury** | 5/5 |
+| **Summon Hawk** | 1/1 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 3/5 |
+
+### Lone Wolf build for many targets, 5/41/5
+
+Without a pet, for fights with a lot of area damage. On a single target it stays behind the build with a pet. [Open the Lone Wolf build in the talent calculator](/talents/hunter/?t=5-0053352511523051-5).
+
+| Talent | Points |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Efficiency** | 3/5 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Improved Arcane Shot** | 5/5 |
+| **Lone Wolf** | 1/1 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -100,7 +151,7 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 | **Trueshot Aura** | Ranged attack power for your party or raid: 90 at the highest rank since 4 December (was 100), less at lower ranks |
 | **Mortal Shots** | Critical strikes with ranged abilities deal 30% more extra damage |
 | **Rapid Recuperation** | Serpent Sting lets 50% of your mana regeneration continue while you cast for 15 seconds, 100% after Rapid Killing |
-| **Barrage** | Multi-Shot, Aimed Shot and Volley deal 10% more damage |
+| **Barrage** | Multi-Shot, Aimed Shot and Volley deal 15% more damage |
 | **Ranged Weapon Specialization** | 5% more damage with ranged weapons |
 | **Sniper Shot** | A long-range shot, 4 second cast, 15 second cooldown, up to 45 yards; your next 3 shots get 10 yards more range |
 
@@ -108,20 +159,25 @@ The PvP build trades damage for control and survival. [Open the PvP build in the
 
 ### Single target
 
-1. Put an Immolation Trap where the tank will stand, if you can.
-2. Cast Sniper Shot as the pull starts, and again whenever it is ready.
-3. Cast Serpent Sting and renew it when it runs out.
-4. Cast Aimed Shot whenever it is ready.
-5. Cast Arcane Shot whenever it is ready.
-6. Cast Rapid Fire on cooldown.
+Put an Immolation Trap where the tank will stand, if you can, and cast Sniper Shot as the pull starts. After that, always use the first ability in this list that is ready:
+
+1. Keep Hunter's Mark on the target.
+2. Keep Serpent Sting on the target.
+3. Arcane Shot.
+4. Aimed Shot.
+5. Sniper Shot.
+
+**With the hawk build**, Summon Hawk takes the place of Arcane Shot, because they share a cooldown. Make every third cast an Arcane Shot.
+
+Cast Rapid Fire on cooldown, together with a trinket or racial you can use.
 
 ### Several targets
 
-1. Put an Explosive Trap where the tank will stand, if you can.
+1. Put Hunter's Mark on the target that has to die first.
 2. Cast Multi-Shot whenever it is ready.
-3. Put Serpent Sting on every target that lives long enough.
-4. Cast Sniper Shot and Arcane Shot whenever they are ready.
-5. Drop Explosive Trap under the group on cooldown.
+3. Run in for an Explosive Trap when it is ready, unless you are short on mana or need another trap.
+4. Cast Volley for its full duration.
+5. Fill the rest with Serpent Sting and Arcane Shot.
 6. Cast Rapid Fire on cooldown.
 
 ## Cooldowns and utility
@@ -141,7 +197,7 @@ Marksmanship uses a lot of mana: Sniper Shot and Aimed Shot are expensive and bo
 
 ## With or without a pet
 
-Lone Wolf gives 15% more damage without a pet, but for now a pet deals more, so the raid build keeps the pet and takes Focused Fire. In the open world a pet also holds monsters off you. Lone Wolf stays in the PvP build. Use **Stay** and **Move To** to keep it out of area damage.
+Lone Wolf gives 15% more damage without a pet, but for now a pet deals more, so the raid build keeps the pet and takes Focused Fire. In the open world a pet also holds monsters off you. Lone Wolf stays in the PvP build and in the build for many targets. Use **Stay** and **Move To** to keep it out of area damage.
 
 **Bonuses against one type of creature.** Attack power against Undead, Beasts or another type, such as on <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, also counts for your pet and for the Hawk of Summon Hawk.
 

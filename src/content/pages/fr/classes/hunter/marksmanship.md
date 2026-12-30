@@ -3,7 +3,7 @@ title: "Marksmanship Hunter dans WoW Forever : le guide"
 metaTitle: "WoW Forever Marksmanship Hunter : build niveau 60 et rotation"
 description: "Le Marksmanship Hunter dans WoW Forever : le build 7/39/5 pour le niveau 60 avec Sniper Shot, la rotation, le mana avec Rapid Recuperation, les stats et les races."
 short: "Marksmanship Hunter"
-updated: 2026-12-24
+updated: 2026-12-30
 lang: fr
 manual: true
 faq:
@@ -26,6 +26,8 @@ sources:
     url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
   - name: "Warcraft Tavern"
     url: "https://www.warcrafttavern.com/forever/guides/marksmanship-hunter/"
+  - name: "Wowhead, rotation"
+    url: "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps"
 ---
 Le Marksmanship Hunter de WoW Forever est le tireur d'élite. Vous pouvez jouer avec un familier ou le renvoyer : Lone Wolf vous donne 15 % de dégâts en plus sans lui, mais pour l'instant un familier rapporte davantage, et Sniper Shot est un nouveau tir à longue portée en bas de l'arbre. Vous gardez tous les outils du Hunter pour les pulls, le contrôle et Feign Death, mais l'accent est mis sur vos propres dégâts à distance. Ce guide couvre le build niveau 60, la rotation, le mana, les stats et les races.
 
@@ -44,7 +46,7 @@ Le Marksmanship Hunter de WoW Forever est le tireur d'élite. Vous pouvez jouer 
 
 **Facile à apprendre.** La rotation est courte. Le placement, les temps de recharge et la continuité des tirs font la différence.
 
-**Flexible.** Gardez un familier en solo, renvoyez-le pour un maximum de dégâts en groupe.
+**Flexible.** Gardez un familier pour un maximum de dégâts sur une cible, ou renvoyez-le et utilisez Lone Wolf quand il y en a beaucoup.
 
 **Beaucoup de mana.** Sniper Shot et Aimed Shot coûtent cher, et les longs combats vous vident.
 
@@ -54,11 +56,11 @@ Le Marksmanship Hunter de WoW Forever est le tireur d'élite. Vous pouvez jouer 
 
 ## Les builds pour le niveau 60
 
-Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
+Cinq builds, chacun avec les 51 points de talent du niveau 60 : trois pour les raids et les donjons, un pour monter de niveau et un pour le PvP. Chaque build s’ouvre dans notre calculateur de talents.
 
 ### Build de raid, 7/39/5
 
-7 points en Beast Mastery, 39 en Marksmanship et 5 en Survival. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/hunter/?t=502-0053552501520051-5).
+7 points en Beast Mastery, 39 en Marksmanship et 5 en Survival. [Ouvrir le build de raid dans le calculateur de talents](/fr/talents/hunter/?t=502-0053252501523051-5).
 
 | Talent | Points |
 |---|---|
@@ -66,13 +68,62 @@ Trois builds, chacun avec les 51 points de talent du niveau 60 : un pour les rai
 | **Focused Fire** | 2/2 |
 | **Lethal Attacks** | 5/5 |
 | **Improved Stings** | 3/3 |
-| **Efficiency** | 5/5 |
+| **Efficiency** | 2/5 |
 | **Careful Aim** | 5/5 |
 | **Rapid Killing** | 2/2 |
 | **Improved Arcane Shot** | 5/5 |
 | **Trueshot Aura** | 1/1 |
 | **Mortal Shots** | 5/5 |
 | **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 5/5 |
+
+**Déplacez des points selon le combat.** Efficiency, Barrage et Lone Wolf sont interchangeables. À court de mana ? Passez des points de Barrage à Efficiency. Votre familier meurt sur un boss, ou vous voulez le renvoyer pour un combat à cibles multiples ? Mettez 1 point dans Lone Wolf.
+
+### Build de raid avec faucon, 16/32/3
+
+À partir de cinq pièces de Tier 1, ce build monte plus haut que le précédent. Il garde le familier et ajoute Summon Hawk. Il n'a aucun point dans Efficiency et coûte bien plus de mana : emportez plus de potions. [Ouvrir le build faucon dans le calculateur de talents](/fr/talents/hunter/?t=51202005001-0053052001523051-3).
+
+| Talent | Points |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Endurance Training** | 1/5 |
+| **Focused Fire** | 2/2 |
+| **Improved Revive Pet** | 2/2 |
+| **Unleashed Fury** | 5/5 |
+| **Summon Hawk** | 1/1 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
+| **Ranged Weapon Specialization** | 5/5 |
+| **Sniper Shot** | 1/1 |
+| **Improved Tracking** | 3/5 |
+
+### Build Lone Wolf pour plusieurs cibles, 5/41/5
+
+Sans familier, pour les combats avec beaucoup de dégâts de zone. Sur une seule cible, il reste derrière le build avec familier. [Ouvrir le build Lone Wolf dans le calculateur de talents](/fr/talents/hunter/?t=5-0053352511523051-5).
+
+| Talent | Points |
+|---|---|
+| **Deadly Aspects** | 5/5 |
+| **Lethal Attacks** | 5/5 |
+| **Improved Stings** | 3/3 |
+| **Efficiency** | 3/5 |
+| **Careful Aim** | 5/5 |
+| **Rapid Killing** | 2/2 |
+| **Improved Arcane Shot** | 5/5 |
+| **Lone Wolf** | 1/1 |
+| **Trueshot Aura** | 1/1 |
+| **Mortal Shots** | 5/5 |
+| **Rapid Recuperation** | 2/2 |
+| **Barrage** | 3/3 |
 | **Ranged Weapon Specialization** | 5/5 |
 | **Sniper Shot** | 1/1 |
 | **Improved Tracking** | 5/5 |
@@ -101,7 +152,7 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 | **Trueshot Aura** | Puissance d'attaque à distance pour votre groupe ou raid : 90 au rang maximum depuis le 4 décembre (au lieu de 100), moins aux rangs inférieurs |
 | **Mortal Shots** | Les coups critiques des techniques à distance infligent 30 % de dégâts supplémentaires en plus |
 | **Rapid Recuperation** | Serpent Sting laisse 50 % de votre régénération de mana continuer pendant l'incantation pendant 15 secondes, 100 % après Rapid Killing |
-| **Barrage** | Multi-Shot, Aimed Shot et Volley infligent 10 % de dégâts en plus |
+| **Barrage** | Multi-Shot, Aimed Shot et Volley infligent 15 % de dégâts en plus |
 | **Ranged Weapon Specialization** | 5 % de dégâts en plus avec les armes à distance |
 | **Sniper Shot** | Un tir à longue portée, 4 secondes d'incantation, 15 secondes de recharge, jusqu'à 45 mètres ; vos 3 tirs suivants gagnent 10 mètres de portée |
 
@@ -109,20 +160,25 @@ Le build PvP échange des dégâts contre du contrôle et de la survie. [Ouvrir 
 
 ### Mono-cible
 
-1. Posez un Immolation Trap là où le tank va se placer, si possible.
-2. Lancez Sniper Shot au début du pull, puis dès qu'il est prêt.
-3. Lancez Serpent Sting et renouvelez-le quand il expire.
-4. Lancez Aimed Shot dès qu'il est prêt.
-5. Lancez Arcane Shot dès qu'il est prêt.
-6. Lancez Rapid Fire dès qu'il est prêt.
+Posez un Immolation Trap là où le tank va se placer, si possible, et lancez Sniper Shot au début du pull. Ensuite, utilisez toujours la première technique prête de cette liste :
+
+1. Gardez Hunter's Mark sur la cible.
+2. Gardez Serpent Sting sur la cible.
+3. Arcane Shot.
+4. Aimed Shot.
+5. Sniper Shot.
+
+**Avec le build faucon**, Summon Hawk remplace Arcane Shot, car ils partagent un temps de recharge. Un lancer sur trois doit être un Arcane Shot.
+
+Lancez Rapid Fire dès qu'il est prêt, avec un bijou ou une technique raciale à utiliser.
 
 ### Plusieurs cibles
 
-1. Posez un Explosive Trap là où le tank va se placer, si possible.
+1. Mettez Hunter's Mark sur la cible qui doit mourir en premier.
 2. Lancez Multi-Shot dès qu'il est prêt.
-3. Placez Serpent Sting sur chaque cible qui vit assez longtemps.
-4. Lancez Sniper Shot et Arcane Shot dès qu'ils sont prêts.
-5. Posez Explosive Trap sous le groupe dès qu'il est prêt.
+3. Avancez pour poser un Explosive Trap dès qu'il est prêt, sauf si le mana manque ou s'il vous faut un autre piège.
+4. Lancez Volley pendant toute sa durée.
+5. Complétez avec Serpent Sting et Arcane Shot.
 6. Lancez Rapid Fire dès qu'il est prêt.
 
 ## Temps de recharge et utilité
@@ -142,7 +198,7 @@ Marksmanship consomme beaucoup de mana : Sniper Shot et Aimed Shot sont chers et
 
 ## Avec ou sans familier
 
-Lone Wolf donne 15 % de dégâts en plus sans familier, mais pour l'instant un familier en inflige davantage : le build de raid le garde et prend Focused Fire. En monde ouvert, un familier retient aussi les monstres loin de vous. Lone Wolf reste dans le build PvP. Utilisez **Stay** et **Move To** pour le tenir hors des dégâts de zone.
+Lone Wolf donne 15 % de dégâts en plus sans familier, mais pour l'instant un familier en inflige davantage : le build de raid le garde et prend Focused Fire. En monde ouvert, un familier retient aussi les monstres loin de vous. Lone Wolf reste dans le build PvP et dans le build pour plusieurs cibles. Utilisez **Stay** et **Move To** pour le tenir hors des dégâts de zone.
 
 **Bonus contre un type de créature.** La puissance d’attaque contre les morts-vivants, les bêtes ou un autre type, comme sur <a class="wf-wh wf-q3" href="https://www.wowhead.com/forever/item=13246"><img class="wf-wh__icon" src="/wh/inv_sword_05.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Argent Avenger</a>, compte aussi pour votre familier et pour le Hawk de Summon Hawk.
 
