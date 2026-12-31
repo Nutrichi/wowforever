@@ -12,6 +12,8 @@ tags: ["forever", "dungeon"]
 featured: false
 draft: false
 ---
+> **Update 31 December:** the bosses, the vendor and every price are now known, see our [guide to Tarnished Undermine Reals](/guides/tarnished-undermine-reals/).
+
 Tarnished Undermine Reals are coming to World of Warcraft: Forever. Developer Josh Greenfield announced it during the live Q&A on 17 September. The currency comes from Season of Discovery. How players earn it, Blizzard did not say.
 
 In Season of Discovery the currency dropped in various dungeons. Players spent it on gear, toys, patterns, reagents and more.

@@ -176,6 +176,9 @@ export const hubCategories: HubCategory[] = [
       { key: 'bmah', image: '2026-09-27-wow-forever-black-market-agents.jpg' },
       // Engineering-specialisaties (17 november 2026).
       { key: 'engineering-specializations', image: '2026-10-03-wow-forever-gnomeregan-front-entrance.jpg', isNew: true },
+      // Leatherworking-specialisaties en Tarnished Undermine Reals (31 december 2026).
+      { key: 'leatherworking-specializations', image: '2026-12-02-wow-forever-merchant-camp-crates.jpg', isNew: true },
+      { key: 'tarnished-undermine-reals', image: '2026-10-07-wow-forever-booty-bay-harbour.jpg', isNew: true },
     ],
   },
   {

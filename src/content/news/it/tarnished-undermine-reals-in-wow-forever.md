@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Aggiornamento del 31 dicembre:** ora si conoscono i boss, il venditore e tutti i prezzi, vedi la nostra [guida ai Tarnished Undermine Reals](/it/guides/tarnished-undermine-reals/).
+
 I Tarnished Undermine Reals arrivano in World of Warcraft: Forever. Lo sviluppatore Josh Greenfield lo ha annunciato durante il Q&A in diretta del 17 settembre. La moneta viene da Season of Discovery. Come si ottiene, Blizzard non l'ha detto.
 
 In Season of Discovery la moneta cadeva in varie dungeon. I giocatori ci compravano gear, toys, patterns, reagents e altro.

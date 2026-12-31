@@ -356,7 +356,9 @@ export const hubBlurbs: Record<Locale, Record<string, string>> = {
     "dungeons/shapers-terrace": "The titan facility in Un'Goro Crater: the way up, the layout, the power crystals, all six quests and the ten bosses",
     "winter-veil": "Quests, recipes, presents and pets, until 2 January",
     "darkmoon-faire": "Dates, Sayge, tickets and decks",
-    "engineering-specializations": "Goblin or Gnomish: what each one makes"
+    "engineering-specializations": "Goblin or Gnomish: what each one makes",
+    "leatherworking-specializations": "Elemental, Tribal or Dragonscale: quests, materials and recipes",
+    "tarnished-undermine-reals": "Which bosses drop them and what Pix Xizzix sells"
   },
   "nl": {
     "classes/druid": "Balance, Feral, Restoration: gidsen, talenten, BiS en levelen",
@@ -491,7 +493,9 @@ export const hubBlurbs: Record<Locale, Record<string, string>> = {
     "dungeons/shapers-terrace": "Het titancomplex in Un'Goro Crater: de weg erheen, de indeling, de power crystals, alle zes de quests en de tien bazen",
     "winter-veil": "Quests, recepten, cadeaus en pets, tot 2 januari",
     "darkmoon-faire": "Data, Sayge, tickets en decks",
-    "engineering-specializations": "Goblin of Gnomish: wat elke richting maakt"
+    "engineering-specializations": "Goblin of Gnomish: wat elke richting maakt",
+    "leatherworking-specializations": "Elemental, Tribal of Dragonscale: quests, materialen en recepten",
+    "tarnished-undermine-reals": "Welke bazen ze geven en wat Pix Xizzix verkoopt"
   },
   "fr": {
     "classes/druid": "Balance, Feral, Restoration: guides, talents, BiS et montée en niveau",
@@ -626,7 +630,9 @@ export const hubBlurbs: Record<Locale, Record<string, string>> = {
     "dungeons/shapers-terrace": "Le site titan d’Un'Goro Crater : l’accès, le plan, les power crystals, les six quêtes et les dix boss",
     "winter-veil": "Quêtes, recettes, cadeaux et mascottes, jusqu’au 2 janvier",
     "darkmoon-faire": "Dates, Sayge, tickets et suites de cartes",
-    "engineering-specializations": "Goblin ou Gnomish : ce que chacune fabrique"
+    "engineering-specializations": "Goblin ou Gnomish : ce que chacune fabrique",
+    "leatherworking-specializations": "Elemental, Tribal ou Dragonscale : quêtes, matériaux et recettes",
+    "tarnished-undermine-reals": "Les boss qui en donnent et ce que vend Pix Xizzix"
   },
   "es": {
     "classes/druid": "Balance, Feral, Restoration: guías, talentos, BiS y subida de nivel",
@@ -761,7 +767,9 @@ export const hubBlurbs: Record<Locale, Record<string, string>> = {
     "dungeons/shapers-terrace": "La instalación titánica de Un'Goro Crater: la subida, la distribución, los power crystals, las seis misiones y los diez jefes",
     "winter-veil": "Misiones, recetas, regalos y mascotas, hasta el 2 de enero",
     "darkmoon-faire": "Fechas, Sayge, boletos y barajas",
-    "engineering-specializations": "Goblin o Gnomish: lo que fabrica cada una"
+    "engineering-specializations": "Goblin o Gnomish: lo que fabrica cada una",
+    "leatherworking-specializations": "Elemental, Tribal o Dragonscale: misiones, materiales y recetas",
+    "tarnished-undermine-reals": "Qué jefes los dan y qué vende Pix Xizzix"
   },
   "it": {
     "classes/druid": "Balance, Feral, Restoration: guide, talenti, BiS e livellamento",
@@ -896,7 +904,9 @@ export const hubBlurbs: Record<Locale, Record<string, string>> = {
     "dungeons/shapers-terrace": "Il complesso dei titani in Un'Goro Crater: la salita, la struttura, i power crystals, le sei missioni e i dieci boss",
     "winter-veil": "Missioni, ricette, regali e mascotte, fino al 2 gennaio",
     "darkmoon-faire": "Date, Sayge, biglietti e mazzi",
-    "engineering-specializations": "Goblin o Gnomish: cosa crea ognuna"
+    "engineering-specializations": "Goblin o Gnomish: cosa crea ognuna",
+    "leatherworking-specializations": "Elemental, Tribal o Dragonscale: missioni, materiali e ricette",
+    "tarnished-undermine-reals": "Quali boss li danno e cosa vende Pix Xizzix"
   },
   "de": {
     "classes/druid": "Balance, Feral, Restoration: Guides, Talente, BiS und Leveln",
@@ -1031,7 +1041,9 @@ export const hubBlurbs: Record<Locale, Record<string, string>> = {
     "dungeons/shapers-terrace": "Die Titanenanlage in Un'Goro Crater: der Weg hinauf, der Aufbau, die Power Crystals, alle sechs Quests und die zehn Bosse",
     "winter-veil": "Quests, Rezepte, Geschenke und Haustiere, bis 2. Januar",
     "darkmoon-faire": "Termine, Sayge, Lose und Kartensets",
-    "engineering-specializations": "Goblin oder Gnomish: was jede herstellt"
+    "engineering-specializations": "Goblin oder Gnomish: was jede herstellt",
+    "leatherworking-specializations": "Elemental, Tribal oder Dragonscale: Quests, Materialien und Rezepte",
+    "tarnished-undermine-reals": "Welche Bosse sie geben und was Pix Xizzix verkauft"
   }
 };
 

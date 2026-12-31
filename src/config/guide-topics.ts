@@ -110,8 +110,8 @@ export const topics: Topic[] = [
     view: 'table',
     featured: ['gold-farming', 'bmah', 'camping', 'engineering-specializations'],
     groups: [
-      { key: 'gold', cards: ['gold-farming', 'bmah'] },
-      { key: 'features', cards: ['camping', 'engineering-specializations', 'built-in-ui-tools', 'item-suffixes'] },
+      { key: 'gold', cards: ['gold-farming', 'bmah', 'tarnished-undermine-reals'] },
+      { key: 'features', cards: ['camping', 'engineering-specializations', 'leatherworking-specializations', 'built-in-ui-tools', 'item-suffixes'] },
     ],
   },
 ];

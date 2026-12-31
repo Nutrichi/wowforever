@@ -13,6 +13,8 @@ featured: false
 draft: false
 manual: true
 ---
+> **Update 31 december:** de bazen, de verkoper en alle prijzen zijn nu bekend, zie onze [gids over Tarnished Undermine Reals](/nl/guides/tarnished-undermine-reals/).
+
 Tarnished Undermine Reals komen naar World of Warcraft: Forever. Ontwikkelaar Josh Greenfield kondigde het aan tijdens de live Q&A op 17 september. De munt komt uit Season of Discovery. Hoe spelers eraan komen, zei Blizzard niet.
 
 In Season of Discovery viel de munt in verschillende dungeons. Spelers kochten er gear, toys, patterns, reagents en meer mee.
