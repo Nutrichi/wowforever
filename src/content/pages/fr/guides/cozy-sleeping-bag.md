@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag : la chaîne de quêtes complète dans WoW Forever"
 metaTitle: "Cozy Sleeping Bag dans WoW Forever : lieux, coordonnées et récompenses"
 description: "Chaque étape de la chaîne du Cozy Sleeping Bag dans WoW Forever, avec les coordonnées, le départ séparé pour l’Alliance et la Horde, les quêtes dans l’ordre et ce que rapporte le trajet."
 short: "Cozy Sleeping Bag"
-updated: 2026-12-16
+updated: 2026-12-31
 lang: fr
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "La chaîne diffère-t-elle entre l’Alliance et la Horde ?"
     a: "Seulement au départ. L’Alliance commence à Westfall et la Horde dans The Barrens ; à partir des Stonetalon Mountains, les deux factions suivent le même trajet."
   - q: "D’où vient le Cozy Sleeping Bag ?"
-    a: "Il est arrivé avec Season of Discovery et revient dans WoW Forever. Des joueurs ont trouvé la chaîne active sur la bêta."
+    a: "Il est arrivé avec Season of Discovery et revient dans WoW Forever, au bout d’une chaîne de quêtes à partir du niveau 14."
   - q: "Puis-je utiliser le sac de couchage d'un autre joueur ?"
     a: "Oui, si vous êtes dans le même groupe. Allongez-vous dans son sac et vous obtenez le même buff Well-Rested."
 sources:
@@ -25,7 +25,7 @@ sources:
 video: "kYvgaUnDl7A"
 videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
-Le [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) est un objet qui permet de s’allonger n’importe où et de gagner de l’expérience bonus pendant le repos. Il est apparu dans Season of Discovery et il revient dans WoW Forever, au bout d’une chaîne de quêtes qui traverse la moitié d’Azeroth. Des joueurs l’ont trouvé sur la bêta ; Blizzard ne l’a pas annoncé.
+Le [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) est un objet qui permet de s’allonger n’importe où et de gagner de l’expérience bonus pendant le repos. Il est apparu dans Season of Discovery et il revient dans WoW Forever, au bout d’une chaîne de quêtes qui traverse la moitié d’Azeroth.
 
 Il faut être niveau 14 pour commencer.
 
@@ -67,6 +67,9 @@ Les deux factions commencent à des endroits différents. Elles cherchent la mê
 
 L’étape 4 se trouve en terre alliée. Les joueurs de la Horde qui font le trajet à 14 doivent s’attendre à de la compagnie.
 
-## Une chose à savoir avant de partir
+## Les sauts au Thoradin Wall
 
-Sur la bêta, les quêtes de cette chaîne étaient visiblement marquées dans le monde. On ne sait pas si c’est pareil dans le jeu en ligne. Ceux qui préfèrent chercher eux-mêmes attendront peut-être la sortie.
+- **La charrette.** Sautez d’abord sur le tonneau rond, puis sur la poutre plus haute à droite. De là, sautez vers l’échelle, et en quelques sauts vous êtes sur le mur.
+- **Les rochers.** Commencez par le groupe en bas à gauche et montez par les plus gros rochers.
+- **La dernière partie.** Sautez d’abord sur la poutre à gauche, puis grimpez à partir de là.
+- **Bonus de vitesse.** Désactivez les effets comme Aspect of the Cheetah : les sauts sont plus faciles à vitesse normale.

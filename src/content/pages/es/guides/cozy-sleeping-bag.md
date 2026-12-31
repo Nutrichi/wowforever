@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: la cadena de misiones completa en WoW Forever"
 metaTitle: "Cozy Sleeping Bag en WoW Forever: lugares, coordenadas y recompensas"
 description: "Cada paso de la cadena del Cozy Sleeping Bag en WoW Forever, con las coordenadas, el inicio distinto para Alianza y Horda, las misiones en orden y lo que da el recorrido."
 short: "Cozy Sleeping Bag"
-updated: 2026-12-16
+updated: 2026-12-31
 lang: es
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "¿La cadena es distinta para Alianza y Horda?"
     a: "Solo el inicio. La Alianza empieza en Westfall y la Horda en The Barrens; desde Stonetalon Mountains ambas facciones siguen el mismo recorrido."
   - q: "¿De dónde viene el Cozy Sleeping Bag?"
-    a: "Llegó con Season of Discovery y vuelve en WoW Forever. Los jugadores encontraron la cadena activa en la beta."
+    a: "Llegó con Season of Discovery y vuelve en WoW Forever, al final de una cadena de misiones desde el nivel 14."
   - q: "¿Puedo usar el saco de dormir de otro jugador?"
     a: "Sí, si estás en su mismo grupo. Túmbate en su saco y recibes el mismo efecto Well-Rested."
 sources:
@@ -25,7 +25,7 @@ sources:
 video: "kYvgaUnDl7A"
 videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
-El [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) es un objeto que te deja tumbarte en cualquier sitio y ganar experiencia extra mientras descansas. Apareció en Season of Discovery y vuelve en WoW Forever, al final de una cadena de misiones que cruza medio Azeroth. Lo encontraron los jugadores en la beta; Blizzard no lo ha anunciado.
+El [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) es un objeto que te deja tumbarte en cualquier sitio y ganar experiencia extra mientras descansas. Apareció en Season of Discovery y vuelve en WoW Forever, al final de una cadena de misiones que cruza medio Azeroth.
 
 Hay que ser nivel 14 para empezar.
 
@@ -67,6 +67,9 @@ Desde ahí el recorrido es igual para todos, y empieza con [Stepping Stones](htt
 
 El paso 4 está en terreno de la Alianza. Los jugadores de la Horda que hagan el viaje a nivel 14 pueden esperar compañía.
 
-## Una cosa que conviene saber antes
+## Los saltos en el Thoradin Wall
 
-En la beta las misiones de esta cadena estaban marcadas a la vista en el mundo. No se sabe si es igual en el juego en vivo. Quien prefiera encontrar el rastro por su cuenta quizá haga mejor en esperar al lanzamiento.
+- **El carro.** Salta primero al barril redondo y luego a la viga más alta de la derecha. Desde ahí salta a la escalera, y con unos saltos más estás en el muro.
+- **Las rocas.** Empieza en el grupo de abajo a la izquierda y sube por las rocas más grandes.
+- **La última parte.** Salta primero a la viga de la izquierda y trepa desde ahí.
+- **Mejoras de velocidad.** Quita efectos como Aspect of the Cheetah: los saltos son más fáciles a velocidad normal.

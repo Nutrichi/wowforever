@@ -3,7 +3,7 @@ title: "Library books in WoW Forever: every location and reward"
 metaTitle: "WoW Forever library books: all 39 locations, rewards and hand-ins"
 description: "Where to find every library book in WoW Forever: 39 books with /way coordinates in four level bands, where the Alliance and the Horde hand them in, and the rewards for 10, 20, 25 and 35 books."
 short: "Library books"
-updated: 2026-11-30
+updated: 2026-12-31
 lang: en
 faq:
   - q: "How many library books are there in WoW Forever?"
@@ -45,7 +45,7 @@ The two necklaces dropped to [green quality](/news/necklaces-for-10-books-drop-t
 
 The Alliance goes to the Mage Tower in the Mage Quarter of Stormwind, the Horde to the Magic Quarter of Undercity. The three quests for 20, 25 and 35 books carry the same name, Greater Friend of the Library.
 
-Until 13 November a bug made both librarians refuse every book. A hotfix fixed it, so hand in your books again.
+Until 13 November a bug made both librarians refuse every book. A hotfix fixed it, so hand in your books again. If the librarian does not take a level 60 book, try the Mage trainer next to them.
 
 Mages get something extra: the first book gives them the spell Study, which makes scrolls in a library. See the [Mage scrolls guide](/classes/mage/scrolls/).
 

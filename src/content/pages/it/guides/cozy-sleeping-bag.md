@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: la catena di missioni completa in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: luoghi, coordinate e ricompense"
 description: "Ogni passo della catena del Cozy Sleeping Bag in WoW Forever, con le coordinate, la partenza separata per Alleanza e Orda, le missioni in ordine e quello che rende il percorso."
 short: "Cozy Sleeping Bag"
-updated: 2026-12-16
+updated: 2026-12-31
 lang: it
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "La catena è diversa per Alleanza e Orda?"
     a: "Solo la partenza. L’Alleanza comincia a Westfall e l’Orda in The Barrens; dalle Stonetalon Mountains in poi entrambe le fazioni fanno lo stesso percorso."
   - q: "Da dove viene il Cozy Sleeping Bag?"
-    a: "È arrivato con Season of Discovery e torna in WoW Forever. I giocatori hanno trovato la catena attiva sulla beta."
+    a: "È arrivato con Season of Discovery e torna in WoW Forever, alla fine di una catena di missioni dal livello 14."
   - q: "Posso usare il sacco a pelo di un altro giocatore?"
     a: "Sì, se siete nello stesso gruppo. Sdraiati nel suo sacco e ottieni lo stesso buff Well-Rested."
 sources:
@@ -25,7 +25,7 @@ sources:
 video: "kYvgaUnDl7A"
 videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
-Il [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) è un oggetto che ti permette di sdraiarti ovunque e raccogliere esperienza bonus mentre riposi. È comparso in Season of Discovery ed è tornato in WoW Forever, alla fine di una catena di missioni che attraversa mezza Azeroth. L’hanno trovato i giocatori sulla beta; Blizzard non l’ha annunciato.
+Il [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) è un oggetto che ti permette di sdraiarti ovunque e raccogliere esperienza bonus mentre riposi. È comparso in Season of Discovery ed è tornato in WoW Forever, alla fine di una catena di missioni che attraversa mezza Azeroth.
 
 Serve il livello 14 per cominciare.
 
@@ -67,6 +67,9 @@ Da lì il percorso è uguale per tutti, e comincia con [Stepping Stones](https:/
 
 Il passo 4 è in terra dell’Alleanza. I giocatori dell’Orda che fanno il viaggio a 14 devono aspettarsi compagnia.
 
-## Una cosa da sapere prima di partire
+## I salti al Thoradin Wall
 
-Sulla beta le missioni di questa catena erano segnate in modo visibile nel mondo. Non si sa se nel gioco live sia uguale. Chi preferisce trovare la strada da solo forse fa meglio ad aspettare l’uscita.
+- **Il carro.** Salta prima sul barile rotondo, poi sulla trave più alta a destra. Da lì salta sulla scala, e con qualche altro salto sei sul muro.
+- **Le rocce.** Parti dal gruppo in basso a sinistra e sali sulle rocce più grandi.
+- **L’ultima parte.** Salta prima sulla trave a sinistra, poi arrampicati da lì.
+- **Bonus di velocità.** Togli effetti come Aspect of the Cheetah: i salti sono più facili a velocità normale.

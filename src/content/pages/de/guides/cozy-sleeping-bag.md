@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: die ganze Questreihe in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: Orte, Koordinaten und Belohnungen"
 description: "Jeder Schritt der Cozy-Sleeping-Bag-Reihe in WoW Forever, mit den Koordinaten, dem getrennten Start für Allianz und Horde, den Quests der Reihe nach und dem, was der Weg einbringt."
 short: "Cozy Sleeping Bag"
-updated: 2026-12-16
+updated: 2026-12-31
 lang: de
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Unterscheidet sich die Reihe für Allianz und Horde?"
     a: "Nur der Start. Die Allianz beginnt in Westfall, die Horde in The Barrens; ab den Stonetalon Mountains gehen beide Fraktionen denselben Weg."
   - q: "Woher kommt die Cozy Sleeping Bag?"
-    a: "Sie kam mit Season of Discovery und kehrt in WoW Forever zurück. Spieler fanden die Reihe auf der Beta aktiv."
+    a: "Sie kam mit Season of Discovery und kehrt in WoW Forever zurück, am Ende einer Questreihe ab Stufe 14."
   - q: "Kann ich den Schlafsack eines anderen Spielers nutzen?"
     a: "Ja, wenn ihr in derselben Gruppe seid. Leg dich in seinen Schlafsack und du bekommst denselben Well-Rested-Buff."
 sources:
@@ -25,7 +25,7 @@ sources:
 video: "kYvgaUnDl7A"
 videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
-Die [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) ist ein Gegenstand, mit dem du dich überall hinlegen und beim Rasten Bonuserfahrung mitnehmen kannst. Sie tauchte in Season of Discovery auf und ist in WoW Forever zurück, am Ende einer Questreihe, die durch das halbe Azeroth führt. Spieler fanden sie auf der Beta; Blizzard hat sie nicht angekündigt.
+Die [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) ist ein Gegenstand, mit dem du dich überall hinlegen und beim Rasten Bonuserfahrung mitnehmen kannst. Sie tauchte in Season of Discovery auf und ist in WoW Forever zurück, am Ende einer Questreihe, die durch das halbe Azeroth führt.
 
 Für den Start braucht es Stufe 14.
 
@@ -67,6 +67,9 @@ Ab da ist der Weg für alle gleich, und er beginnt mit [Stepping Stones](https:/
 
 Schritt 4 liegt auf Allianzgebiet. Hordenspieler, die den Weg mit 14 gehen, sollten mit Gesellschaft rechnen.
 
-## Eine Sache vorab
+## Die Sprünge an der Thoradin Wall
 
-Auf der Beta waren die Quests dieser Reihe sichtbar in der Welt markiert. Ob das im Live-Spiel genauso ist, ist nicht bekannt. Wer die Spur lieber selbst sucht, wartet vielleicht besser bis zum Start.
+- **Der Karren.** Spring zuerst auf das runde Fass, dann auf den höheren Balken rechts. Von dort springst du zur Leiter, und mit ein paar weiteren Sprüngen stehst du auf der Mauer.
+- **Die Felsen.** Fang bei der Gruppe unten links an und arbeite dich über die größeren Felsen nach oben.
+- **Das letzte Stück.** Spring zuerst auf den Balken links und klettere von dort hoch.
+- **Tempo-Buffs.** Schalte Effekte wie Aspect of the Cheetah aus: Bei normalem Tempo sind die Sprünge leichter.

@@ -3,7 +3,7 @@ title: "Mossmane Groverunner: so bekommst du das Reittier in WoW Forever"
 metaTitle: "So bekommst du das Reittier Mossmane Groverunner in WoW Forever"
 description: "Mossmane Groverunner ist ein Reittier, das neu in World of Warcraft: Forever ist. Quelle: Beute: The Wild King."
 short: "Mossmane Groverunner"
-updated: 2026-12-21
+updated: 2026-12-31
 lang: "de"
 manual: true
 faq:
@@ -20,17 +20,17 @@ sources:
     url: "https://www.wowhead.com/forever/item=280603"
 ---
 
-Mossmane Groverunner ist ein Reittier, das neu in World of Warcraft: Forever ist. Es ist ein Reittier ab Stufe 60. Du lernst es mit <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a>. Blizzard hat es am 21. Dezember 2026 umbenannt: bis dahin hieß es Gray Druid Moose.
+Mossmane Groverunner ist ein Reittier, das neu in World of Warcraft: Forever ist. Es ist ein Reittier ab Stufe 60. Du lernst es mit <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mossmane Groverunner</a>. Blizzard hat es am 21. Dezember 2026 umbenannt: bis dahin hieß es Gray Druid Moose.
 
 <div class="wf-items">
-<div class="wf-item"><img class="wf-item__icon" src="/wh/7949972.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280603">Gray Druid Moose Mount</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when picked up</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable moose.</span></div></div>
+<div class="wf-item"><img class="wf-item__icon" src="/wh/7949972.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280603">Mossmane Groverunner</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when picked up</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable moose.</span></div></div>
 </div>
 
 ## Auf einen Blick
 
 | | |
 |---|---|
-| Gegenstand | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Druid Moose Mount</a> |
+| Gegenstand | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280603"><img class="wf-wh__icon" src="/wh/7949972.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Mossmane Groverunner</a> |
 | Quelle | Beute: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=256466">The Wild King</a> |
 | Dropchance | 0,78% |
 | Wo | Hyjal Summit |

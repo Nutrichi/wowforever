@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: de volledige questreeks in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: locaties, coordinaten en beloningen"
 description: "Elke stap van de Cozy Sleeping Bag-reeks in WoW Forever, met de coordinaten, het aparte begin voor Alliance en Horde, de quests op volgorde en wat de tocht opbrengt."
 short: "Cozy Sleeping Bag"
-updated: 2026-12-16
+updated: 2026-12-31
 lang: nl
 manual: true
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Verschilt de reeks voor Alliance en Horde?"
     a: "Alleen het begin. De Alliance start in Westfall en de Horde in The Barrens; vanaf Stonetalon Mountains lopen beide facties dezelfde tocht."
   - q: "Waar komt de Cozy Sleeping Bag vandaan?"
-    a: "Hij kwam in Season of Discovery en keert terug in WoW Forever. Spelers vonden de reeks draaiend op de beta."
+    a: "Hij kwam in Season of Discovery en keert terug in WoW Forever, aan het eind van een questreeks vanaf level 14."
   - q: "Kan ik de slaapzak van een andere speler gebruiken?"
     a: "Ja, als je in dezelfde party zit. Ga in zijn slaapzak liggen en je krijgt dezelfde Well-Rested-buff."
 sources:
@@ -25,7 +25,7 @@ sources:
 video: "kYvgaUnDl7A"
 videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
-De [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) is een item waarmee je overal kan gaan liggen en tijdens het rusten extra ervaring oppikt. Hij dook op in Season of Discovery en is terug in WoW Forever, aan het eind van een questreeks die over het halve Azeroth loopt. Spelers vonden hem op de beta; Blizzard heeft hem niet aangekondigd.
+De [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) is een item waarmee je overal kan gaan liggen en tijdens het rusten extra ervaring oppikt. Hij dook op in Season of Discovery en is terug in WoW Forever, aan het eind van een questreeks die over het halve Azeroth loopt.
 
 Je moet level 14 zijn om te beginnen.
 
@@ -67,6 +67,9 @@ Vanaf daar is de tocht voor iedereen gelijk, en die begint met [Stepping Stones]
 
 Stap 4 ligt op Alliance-grond. Hordespelers die de tocht op 14 maken, mogen gezelschap verwachten.
 
-## Een ding om vooraf te weten
+## De sprongen bij de Thoradin Wall
 
-Op de beta stonden de quests van deze reeks zichtbaar aangeduid in de wereld. Of dat in het live spel ook zo is, is niet bekend. Wie de tocht liever zelf uitzoekt, wacht misschien beter tot de lancering.
+- **De kar.** Spring eerst op de ronde ton, dan op de hogere balk rechts. Spring van daar naar de ladder, en met nog een paar sprongen sta je op de muur.
+- **De rotsen.** Begin op het groepje linksonder en werk je over de grotere rotsen naar boven.
+- **Het laatste stuk.** Spring eerst op de balk links en klim van daar omhoog.
+- **Snelheidsbuffs.** Zet effecten zoals Aspect of the Cheetah uit: op normale snelheid gaan de sprongen makkelijker.

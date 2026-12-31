@@ -3,7 +3,7 @@ title: "Cozy Sleeping Bag: the full quest chain in WoW Forever"
 metaTitle: "Cozy Sleeping Bag in WoW Forever: locations, coordinates and rewards"
 description: "Every step of the Cozy Sleeping Bag chain in WoW Forever, with the coordinates, the separate start for Alliance and Horde, the quests in order and what the trail pays out."
 short: "Cozy Sleeping Bag"
-updated: 2026-12-16
+updated: 2026-12-31
 lang: en
 faq:
   - q: "What level do you need for the Cozy Sleeping Bag?"
@@ -13,7 +13,7 @@ faq:
   - q: "Is the chain different for Alliance and Horde?"
     a: "Only the start. The Alliance begins in Westfall and the Horde in The Barrens; from Stonetalon Mountains onwards both factions walk the same trail."
   - q: "Where does the Cozy Sleeping Bag come from?"
-    a: "It was introduced in Season of Discovery and returns in WoW Forever. Players found the chain running on the beta."
+    a: "It was introduced in Season of Discovery and returns in WoW Forever, at the end of a quest chain from level 14."
   - q: "Can I use the sleeping bag of another player?"
     a: "Yes, if you are in the same party. Lie in their bag and you get the same Well-Rested buff."
 sources:
@@ -24,7 +24,7 @@ sources:
 video: "kYvgaUnDl7A"
 videoTitle: "WoW Forever Camping Guide: Your First Camp in 5 Steps"
 ---
-The [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) is an item that lets you lie down anywhere and pick up bonus experience while you rest. It first appeared in Season of Discovery and it is back in WoW Forever, at the end of a quest chain that runs across half of Azeroth. Players found it on the beta; Blizzard has not announced it.
+The [Cozy Sleeping Bag](https://www.wowhead.com/forever/item=211527/cozy-sleeping-bag) is an item that lets you lie down anywhere and pick up bonus experience while you rest. It first appeared in Season of Discovery and it is back in WoW Forever, at the end of a quest chain that runs across half of Azeroth.
 
 You need to be level 14 to start.
 
@@ -66,6 +66,9 @@ From there the trail is the same for everyone, and it begins with [Stepping Ston
 
 Step 4 crosses Alliance ground. Horde players making the trip at 14 should expect company.
 
-## One thing to know before you start
+## The jumps at the Thoradin Wall
 
-On the beta the quests in this chain were visibly marked in the world. Whether that is the same in the live game, is not known. Players who would rather find the trail themselves may want to wait until launch.
+- **The cart.** Jump on the round barrel first, then on the higher beam to the right. From there jump to the ladder, and with a few more jumps you are on the wall.
+- **The rocks.** Start on the cluster at the lower left and work your way up over the larger rocks.
+- **The last part.** Jump on the beam to the left first, then climb up from there.
+- **Speed buffs.** Turn off effects such as Aspect of the Cheetah: the jumps are easier at normal speed.

@@ -3,7 +3,7 @@ title: "Bibliotheekboeken in WoW Forever: elke plek en beloning"
 metaTitle: "WoW Forever bibliotheekboeken: alle 39 plekken, beloningen, inleveren"
 description: "Waar je elk bibliotheekboek in WoW Forever vindt: 39 boeken met /way in vier levelgroepen, waar de Alliance en de Horde ze inleveren, en de beloningen voor 10, 20, 25 en 35 boeken."
 short: "Bibliotheekboeken"
-updated: 2026-11-30
+updated: 2026-12-31
 lang: nl
 manual: true
 faq:
@@ -46,7 +46,7 @@ De twee kettingen zakten op de beta naar [groene kwaliteit](/nl/news/necklaces-f
 
 De Alliance gaat naar de Mage Tower in de Mage Quarter van Stormwind, de Horde naar de Magic Quarter van Undercity. De drie quests voor 20, 25 en 35 boeken dragen dezelfde naam, Greater Friend of the Library.
 
-Tot 13 november weigerden beide bibliothecarissen door een bug elk boek. Een hotfix loste dat op, dus lever je boeken gerust weer in.
+Tot 13 november weigerden beide bibliothecarissen door een bug elk boek. Een hotfix loste dat op, dus lever je boeken gerust weer in. Neemt de bibliothecaris een boek van level 60 niet aan, probeer dan de Mage-trainer ernaast.
 
 Mages krijgen iets extra: het eerste boek geeft hen de spell Study, die in een bibliotheek scrolls maakt. Zie de [gids over Mage-scrolls](/nl/classes/mage/scrolls/).
 

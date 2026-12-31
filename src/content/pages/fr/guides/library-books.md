@@ -3,7 +3,7 @@ title: "Livres de bibliothèque dans WoW Forever : emplacements et récompenses"
 metaTitle: "Livres de bibliothèque WoW Forever : les 39 lieux et récompenses"
 description: "Où trouver chaque livre de bibliothèque dans WoW Forever : 39 livres avec /way en quatre tranches de niveau, où l’Alliance et la Horde les rendent, et les récompenses pour 10, 20, 25 et 35 livres."
 short: "Livres de bibliothèque"
-updated: 2026-11-30
+updated: 2026-12-31
 lang: fr
 manual: true
 faq:
@@ -46,7 +46,7 @@ Les deux colliers sont passés en [qualité verte](/fr/news/necklaces-for-10-boo
 
 L’Alliance va à la Mage Tower du Mage Quarter de Stormwind, la Horde au Magic Quarter d’Undercity. Les trois quêtes pour 20, 25 et 35 livres portent le même nom, Greater Friend of the Library.
 
-Jusqu'au 13 novembre, un bug faisait refuser tous les livres aux deux bibliothécaires. Un correctif l'a réglé, vous pouvez de nouveau rendre vos livres.
+Jusqu'au 13 novembre, un bug faisait refuser tous les livres aux deux bibliothécaires. Un correctif l'a réglé, vous pouvez de nouveau rendre vos livres. Si le bibliothécaire refuse un livre de niveau 60, essayez l’instructeur des Mages juste à côté.
 
 Les Mages reçoivent un bonus : le premier livre leur donne le sort Study, qui crée des parchemins dans une bibliothèque. Voir le [guide des parchemins du Mage](/fr/classes/mage/scrolls/).
 

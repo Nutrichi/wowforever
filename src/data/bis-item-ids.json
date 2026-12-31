@@ -38031,6 +38031,36 @@
       "id": 278665,
       "icon": "inv_axe_1h_raidbarrowc60_d_01",
       "quality": 4
+    },
+    "Breastplate of Bloodthirst": {
+      "kind": "item",
+      "id": 12757,
+      "icon": "inv_chest_chain_13",
+      "quality": 4
+    },
+    "Cloak of Warding": {
+      "kind": "item",
+      "id": 18413,
+      "icon": "inv_misc_cape_06",
+      "quality": 3
+    },
+    "Boots of Ferocity": {
+      "kind": "item",
+      "id": 22472,
+      "icon": "inv_boots_08",
+      "quality": 3
+    },
+    "Premier Knight-Captain's Beasthide Bracers": {
+      "kind": "item",
+      "id": 272754,
+      "icon": "inv_bracer_02",
+      "quality": 4
+    },
+    "Wild Leather Armor Kit": {
+      "kind": "item",
+      "id": 279258,
+      "icon": "inv_10_inscription_runedwrithebark_color1",
+      "quality": 3
     }
   }
 }

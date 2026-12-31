@@ -307,12 +307,12 @@
     },
     {
      "slot": "Chest",
-     "name": "Rugged Armor Kit",
+     "name": "Wild Leather Armor Kit",
      "rank": 1
     },
     {
      "slot": "Chest",
-     "name": "Enchant Chest - Major Stamina",
+     "name": "Rugged Armor Kit",
      "rank": 2
     },
     {
@@ -327,32 +327,42 @@
     },
     {
      "slot": "Hands",
-     "name": "Rugged Armor Kit",
+     "name": "Wild Leather Armor Kit",
      "rank": 1
     },
     {
      "slot": "Hands",
-     "name": "Forceful Rugged Armor Kit",
+     "name": "Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Legs",
-     "name": "Rugged Armor Kit",
+     "name": "Wild Leather Armor Kit",
      "rank": 1
     },
     {
      "slot": "Legs",
-     "name": "Lesser Arcanum of Voracity (Strength)",
+     "name": "Rugged Armor Kit",
      "rank": 2
     },
     {
      "slot": "Feet",
-     "name": "Rugged Armor Kit",
+     "name": "Wild Leather Armor Kit",
      "rank": 1
     },
     {
      "slot": "Feet",
-     "name": "Enchant Boots - Speed",
+     "name": "Rugged Armor Kit",
+     "rank": 2
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant Weapon - Recovery",
+     "rank": 1
+    },
+    {
+     "slot": "Two-Hand",
+     "name": "Enchant 2H Weapon - Agility",
      "rank": 2
     }
    ],
