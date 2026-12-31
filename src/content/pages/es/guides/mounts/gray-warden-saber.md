@@ -1,32 +1,32 @@
 ---
-title: "Gray Warden Saber: cómo conseguir la montura en WoW Forever"
-metaTitle: "Cómo conseguir la montura Gray Warden Saber en WoW Forever"
-description: "Gray Warden Saber es una montura nueva en World of Warcraft: Forever. Fuente: Vendedor: Nelanna Keeneye, 180 de oro."
-short: "Gray Warden Saber"
-updated: 2026-12-10
+title: "Shadowsong Prowler: cómo conseguir la montura en WoW Forever"
+metaTitle: "Cómo conseguir la montura Shadowsong Prowler en WoW Forever"
+description: "Shadowsong Prowler es una montura nueva en World of Warcraft: Forever. Fuente: Vendedor: Nelanna Keeneye, 180 de oro."
+short: "Shadowsong Prowler"
+updated: 2026-12-31
 lang: "es"
 manual: true
 faq:
-  - q: "¿Cómo se consigue Gray Warden Saber en WoW Forever?"
+  - q: "¿Cómo se consigue Shadowsong Prowler en WoW Forever?"
     a: "Nelanna Keeneye la vende en Winterspring por 180 de oro. Comprarla o usarla requiere Exalted con The Watchers."
-  - q: "¿Es Gray Warden Saber nueva en WoW Forever?"
-    a: "Sí. Gray Warden Saber es nueva en WoW Forever y no estaba en Classic."
+  - q: "¿Es Shadowsong Prowler nueva en WoW Forever?"
+    a: "Sí. Shadowsong Prowler es nueva en WoW Forever y no estaba en Classic."
 sources:
   - name: "Wowhead"
     url: "https://www.wowhead.com/forever/item=280579"
 ---
 
-Gray Warden Saber es una montura nueva en World of Warcraft: Forever. Es una montura a partir del nivel 60. Se aprende con <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a>.
+Shadowsong Prowler es una montura nueva en World of Warcraft: Forever. Es una montura a partir del nivel 60. Se aprende con <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowsong Prowler</a>. La montura se llamaba al principio Gray Warden Saber. Blizzard le ha cambiado el nombre desde entonces.
 
 <div class="wf-items">
-<div class="wf-item"><img class="wf-item__icon" src="/wh/7967614.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280579">Gray Warden Saber Mount</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when used</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line">Requires The Watchers - Exalted</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable warden saber.</span></div></div>
+<div class="wf-item"><img class="wf-item__icon" src="/wh/7967614.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q4" href="https://www.wowhead.com/forever/item=280579">Shadowsong Prowler</a><span class="wf-item__line wf-item__meta">Item Level 60</span><span class="wf-item__line">Binds when picked up</span><span class="wf-item__line">Mount (Account-wide)</span><span class="wf-item__line">Requires Level 60</span><span class="wf-item__line">Requires Journeyman Riding</span><span class="wf-item__line">Requires The Watchers - Exalted</span><span class="wf-item__line wf-item__use">Use: Teaches you how to summon this mount.</span><span class="wf-item__line">Summons and dismisses a rideable warden saber.</span></div></div>
 </div>
 
 ## En resumen
 
 | | |
 |---|---|
-| Objeto | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gray Warden Saber Mount</a> |
+| Objeto | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=280579"><img class="wf-wh__icon" src="/wh/7967614.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Shadowsong Prowler</a> |
 | Fuente | Vendedor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=266861">Nelanna Keeneye</a>, 180 de oro |
 | Dónde | Winterspring |
 | Precio | 180 de oro |

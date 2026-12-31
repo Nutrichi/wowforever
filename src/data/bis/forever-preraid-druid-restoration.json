@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -89,8 +89,8 @@
      "source": "Baron Rivendare (Stratholme)"
     },
     {
-     "name": "Forest's Embrace",
-     "source": "Reward from the quest A Better Ingredient"
+     "name": "Ironfeather Breastplate",
+     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -157,8 +157,8 @@
      "source": "Tier 0.5 quest chain"
     },
     {
-     "name": "Padre's Trousers",
-     "source": "Illyanna Ravenoak (Dire Maul West)"
+     "name": "Senior Designer's Pantaloons",
+     "source": "Fineous Darkvire (Blackrock Depths)"
     }
    ]
   },

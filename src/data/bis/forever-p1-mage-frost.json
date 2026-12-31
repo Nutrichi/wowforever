@@ -5,7 +5,7 @@
  "spec": "frost",
  "role": "Ranged DPS",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-19",
+ "updated": "2026-12-31",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -102,12 +102,12 @@
      "source": "The Wild King in Hyjal Summit"
     },
     {
-     "name": "Moonwake Bands",
-     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+     "name": "Manaflow Bracers",
+     "source": "Well of Sorrow (The Barrow Deeps)"
     },
     {
-     "name": "Dryad's Wrist Bindings",
-     "source": "Warsong Gulch Exalted Reputation"
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -289,12 +289,12 @@
      "source": "Onyxia in Onyxia's Lair"
     },
     {
-     "name": "Ironbark Staff",
-     "source": "Arathi Basin Reputation Exalted"
+     "name": "Soulrip Staff",
+     "source": "Kathris (Hyjal Summit)"
     },
     {
-     "name": "Headmaster's Charge",
-     "source": "Darkmaster Gandling in Scholomance"
+     "name": "Parallax",
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },
@@ -410,12 +410,12 @@
      "source": "The Wild King in Hyjal Summit"
     },
     {
-     "name": "Moonwake Bands",
-     "source": "Bandalar, Summit Guardian in Hyjal Summit"
+     "name": "Manaflow Bracers",
+     "source": "Well of Sorrow (The Barrow Deeps)"
     },
     {
-     "name": "Dryad's Wrist Bindings",
-     "source": "Warsong Gulch Exalted Reputation"
+     "name": "Moonwake Bands",
+     "source": "Bandalar, Summit Guardian in Hyjal Summit"
     }
    ]
   },
@@ -597,12 +597,12 @@
      "source": "Onyxia in Onyxia's Lair"
     },
     {
-     "name": "Ironbark Staff",
-     "source": "Arathi Basin Reputation Exalted"
+     "name": "Soulrip Staff",
+     "source": "Kathris (Hyjal Summit)"
     },
     {
-     "name": "Headmaster's Charge",
-     "source": "Darkmaster Gandling in Scholomance"
+     "name": "Parallax",
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     }
    ]
   },

@@ -45,7 +45,7 @@ Zum Reiten braucht es Journeyman Riding.
 - [Cerulean Prideclaw](/de/guides/mounts/cerulean-prideclaw/)
 - [Crimson Rooster](/de/guides/mounts/crimson-rooster/)
 - [Golden Rooster](/de/guides/mounts/golden-rooster/)
-- [Gray Warden Saber](/de/guides/mounts/gray-warden-saber/)
+- [Shadowsong Prowler](/de/guides/mounts/gray-warden-saber/)
 - [Pack Kodo](/de/guides/mounts/pack-kodo/)
 - [Rivendare's Deathcharger](/de/guides/mounts/rivendares-deathcharger/)
 - [Spectral Bear](/de/guides/mounts/spectral-bear/)

@@ -64,7 +64,7 @@ Il gioco nasconde questa cavalcatura nella collezione finché un personaggio non
 - [Crimson Rooster](/it/guides/mounts/crimson-rooster/)
 - [Golden Rooster](/it/guides/mounts/golden-rooster/)
 - [Golden Sea Turtle](/it/guides/mounts/golden-sea-turtle/)
-- [Gray Warden Saber](/it/guides/mounts/gray-warden-saber/)
+- [Shadowsong Prowler](/it/guides/mounts/gray-warden-saber/)
 - [Pack Kodo](/it/guides/mounts/pack-kodo/)
 - [Rivendare's Deathcharger](/it/guides/mounts/rivendares-deathcharger/)
 - [Spectral Bear](/it/guides/mounts/spectral-bear/)

@@ -45,7 +45,7 @@ Cavalcarla richiede Journeyman Riding.
 - [Cerulean Prideclaw](/it/guides/mounts/cerulean-prideclaw/)
 - [Crimson Rooster](/it/guides/mounts/crimson-rooster/)
 - [Golden Sea Turtle](/it/guides/mounts/golden-sea-turtle/)
-- [Gray Warden Saber](/it/guides/mounts/gray-warden-saber/)
+- [Shadowsong Prowler](/it/guides/mounts/gray-warden-saber/)
 - [Pack Kodo](/it/guides/mounts/pack-kodo/)
 - [Rivendare's Deathcharger](/it/guides/mounts/rivendares-deathcharger/)
 - [Spectral Bear](/it/guides/mounts/spectral-bear/)

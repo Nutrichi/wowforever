@@ -44,7 +44,7 @@ Riding it needs Journeyman Riding.
 - [Cerulean Prideclaw](/guides/mounts/cerulean-prideclaw/)
 - [Crimson Rooster](/guides/mounts/crimson-rooster/)
 - [Golden Sea Turtle](/guides/mounts/golden-sea-turtle/)
-- [Gray Warden Saber](/guides/mounts/gray-warden-saber/)
+- [Shadowsong Prowler](/guides/mounts/gray-warden-saber/)
 - [Pack Kodo](/guides/mounts/pack-kodo/)
 - [Rivendare's Deathcharger](/guides/mounts/rivendares-deathcharger/)
 - [Spectral Bear](/guides/mounts/spectral-bear/)

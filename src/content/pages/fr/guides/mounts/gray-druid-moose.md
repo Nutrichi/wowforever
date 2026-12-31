@@ -64,7 +64,7 @@ Le jeu cache cette monture dans la collection tant qu'un personnage ne l'a pas a
 - [Crimson Rooster](/fr/guides/mounts/crimson-rooster/)
 - [Golden Rooster](/fr/guides/mounts/golden-rooster/)
 - [Golden Sea Turtle](/fr/guides/mounts/golden-sea-turtle/)
-- [Gray Warden Saber](/fr/guides/mounts/gray-warden-saber/)
+- [Shadowsong Prowler](/fr/guides/mounts/gray-warden-saber/)
 - [Pack Kodo](/fr/guides/mounts/pack-kodo/)
 - [Rivendare's Deathcharger](/fr/guides/mounts/rivendares-deathcharger/)
 - [Spectral Bear](/fr/guides/mounts/spectral-bear/)

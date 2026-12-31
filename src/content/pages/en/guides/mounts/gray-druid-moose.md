@@ -63,7 +63,7 @@ The game hides this mount in the mount collection until a character has learned 
 - [Crimson Rooster](/guides/mounts/crimson-rooster/)
 - [Golden Rooster](/guides/mounts/golden-rooster/)
 - [Golden Sea Turtle](/guides/mounts/golden-sea-turtle/)
-- [Gray Warden Saber](/guides/mounts/gray-warden-saber/)
+- [Shadowsong Prowler](/guides/mounts/gray-warden-saber/)
 - [Pack Kodo](/guides/mounts/pack-kodo/)
 - [Rivendare's Deathcharger](/guides/mounts/rivendares-deathcharger/)
 - [Spectral Bear](/guides/mounts/spectral-bear/)

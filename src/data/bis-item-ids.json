@@ -38007,6 +38007,30 @@
       "id": 276786,
       "icon": "inv_sword_1h_raidbarrowc60_d_01",
       "quality": 4
+    },
+    "Manaflow Bracers": {
+      "kind": "item",
+      "id": 278928,
+      "icon": "inv_bracer_12",
+      "quality": 4
+    },
+    "Armplates of Dominion": {
+      "kind": "item",
+      "id": 278685,
+      "icon": "inv_bracer_17",
+      "quality": 4
+    },
+    "Primeval Beast Girdle": {
+      "kind": "item",
+      "id": 278393,
+      "icon": "inv_belt_12",
+      "quality": 4
+    },
+    "Riftbite": {
+      "kind": "item",
+      "id": 278665,
+      "icon": "inv_axe_1h_raidbarrowc60_d_01",
+      "quality": 4
     }
   }
 }

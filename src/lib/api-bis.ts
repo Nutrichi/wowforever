@@ -140,6 +140,8 @@ const TWO_HAND_BEST = new Set<string>([
   'forever-p1-mage-arcane',
   // 29 December 2026: the raid set of the source has the staff Gallowsbough as weapon.
   'forever-p1-shaman-restoration',
+  // 31 December 2026: the raid set of the source has the staff Key to the Kingdom as weapon.
+  'forever-p1-mage-frost',
   'forever-p1-priest-shadow',
 ]);
 const SETUP_OF: Record<string, WeaponSetup> = {

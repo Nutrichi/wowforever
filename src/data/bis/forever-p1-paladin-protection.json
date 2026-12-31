@@ -5,7 +5,7 @@
  "spec": "protection",
  "role": "Tank",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-19",
+ "updated": "2026-12-31",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -38,8 +38,8 @@
      "source": "Ravus and Darlissa (The Barrow Deeps)"
     },
     {
-     "name": "Horn of Ve'han",
-     "source": "Reward from the quest Work Well Done"
+     "name": "Great Bear's Mark",
+     "source": "Elder Minderel (Hyjal Summit)"
     }
    ]
   },
@@ -102,12 +102,12 @@
      "source": "Nythus the Dreambound in Hyjal Summit"
     },
     {
-     "name": "Bracers of Borrowed Power",
-     "source": "The Wild King in Hyjal Summit"
+     "name": "Armplates of Dominion",
+     "source": "Umbrinoth (The Barrow Deeps)"
     },
     {
-     "name": "Soulforge Wristguards",
-     "source": "Tier 0.5 quest chain"
+     "name": "Bracers of Borrowed Power",
+     "source": "The Wild King in Hyjal Summit"
     }
    ]
   },
@@ -136,12 +136,12 @@
      "source": "Ancient of Decay in Hyjal Summit"
     },
     {
-     "name": "Fallen World Girdle",
-     "source": "Umbrinoth in The Barrow Deeps"
+     "name": "Girdle of the Drowned",
+     "source": "Old Gloomlurker (Hyjal Summit)"
     },
     {
-     "name": "Warder's Waistguard",
-     "source": "Crafted with Blacksmithing"
+     "name": "Primeval Beast Girdle",
+     "source": "Tracker Stillwind (Hyjal Summit)"
     }
    ]
   },
@@ -255,12 +255,12 @@
      "source": "The Wild King in Hyjal Summit"
     },
     {
-     "name": "Sageblade",
-     "source": "Crafted with Blacksmithing"
+     "name": "Riftbite",
+     "source": "Del'lynar Songwood (The Barrow Deeps)"
     },
     {
-     "name": "Hand of Edward the Odd",
-     "source": "World drop"
+     "name": "Yjn'raathma, Sword of the Still Wind",
+     "source": "Tracker Stillwind (Hyjal Summit)"
     }
    ]
   },
