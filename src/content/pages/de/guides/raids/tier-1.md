@@ -3,7 +3,7 @@ title: "Tier-1-Token in WoW Forever: woher sie kommen und wo du sie abgibst"
 metaTitle: "Tier-1-Token in WoW Forever: Abgabe, Bosse und Quests"
 description: "Gib Tier-1-Token bei Loren Ravenlock auf Mount Hyjal ab. Jeder Token in WoW Forever mit Boss, Klassen und Quest, dazu die nötigen Gegenstände aus den Dungeons."
 short: "Tier-1-Token"
-updated: 2026-12-27
+updated: 2027-01-01
 lang: de
 manual: true
 faq:
@@ -62,6 +62,41 @@ Jeder Token gehört drei Klassen, du teilst ihn also nur mit zwei anderen.
 | **Hände** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a> |
 | **Beine** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a> |
 | **Stiefel** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+## Setboni von Tier 1
+
+Die Boni für 2 und 4 Teile hängen von deiner Rolle ab. Die für 3 und 5 Teile sind bei jedem Set anders.
+
+| Rolle | 2 Teile | 4 Teile |
+|---|---|---|
+| **Nahkampf und Hunter** | 1 % schnellere Angriffe und Zauber | 24 Attack Power und 36 mehr gegen eine Kreaturenart |
+| **Rogue** | 1 % mehr Trefferchance | 24 Attack Power und 36 mehr gegen eine Kreaturenart |
+| **Zauberschaden** | 1 % mehr Trefferchance | 14 Schaden und Heilung und 21 mehr Schaden gegen eine Kreaturenart |
+| **Heiler** | 10 Spirit | 26 Heilung und 9 Schaden |
+| **Tank** | 7 Defense | 1,2 % weniger Chance, dass deinen Angriffen ausgewichen wird oder sie pariert werden |
+
+Um welche Kreaturen es geht, steht unten in der letzten Spalte.
+
+| Klasse | Spec | 3 Teile | 5 Teile | 4 Teile: extra gegen |
+|---|---|---|---|---|
+| **Druid** | Balance | Abklingzeit von Nature's Grasp 15 Sek. kürzer | Insect Swarm hält 4 Sek. länger | Demons |
+| **Druid** | Feral, DPS | Hibernate geht in Cat Form und zaubert dort 1,5 Sek. schneller, mit 15 Sek. Abklingzeit | Abklingzeit von Shifting Power 1 Sek. kürzer | Demons |
+| **Druid** | Feral, Tank | Abklingzeit von Challenging Roar 300 Sek. kürzer | Abklingzeit von Barkskin 20 Sek. kürzer | - |
+| **Druid** | Restoration | Rebirth hat 15 Meter mehr Reichweite und kostet 50 % weniger Mana | Abklingzeit von Swiftmend 3 Sek. kürzer | - |
+| **Hunter** | Alle | Abklingzeit von Traps 3 Sek. kürzer | Abklingzeit von Aimed Shot, Multi-Shot und Strider Kick 1 Sek. kürzer | Beasts |
+| **Mage** | Alle | Abklingzeit von Counterspell 5 Sek. kürzer | Abklingzeit von Arcane Power 60 Sek. kürzer, Combustion hält 4 kritische Treffer, 5 % mehr Chance auf Fingers of Frost | Elementals |
+| **Paladin** | Holy | Abklingzeit von Blessing of Protection 30 Sek. kürzer | Abklingzeit von Holy Shock 1 Sek. kürzer | - |
+| **Paladin** | Protection | Zauberzeit von Turn Undead 1,5 Sek. kürzer | Forbearance hält 10 Sek. kürzer | - |
+| **Paladin** | Retribution | Abklingzeit von Hammer of Justice 5 Sek. kürzer | Abklingzeit von Judgement 0,5 Sek. kürzer | Undead |
+| **Priest** | Discipline, Holy | Abklingzeit von Fear Ward 60 Sek. kürzer | Abklingzeit von Penance und Prayer of Mending 1 Sek. kürzer | - |
+| **Priest** | Shadow | Shackle Undead hält 10 Sek. länger | Abklingzeit von Shadow Word: Death 3 Sek. kürzer | Undead |
+| **Rogue** | Alle | Abklingzeit von Kidney Shot 3 Sek. kürzer | Eviscerate und Death Mark kosten 5 Energy weniger | Humanoids |
+| **Shaman** | Elemental | Abklingzeit von Earthbind Totem 2 Sek. kürzer | Abklingzeit von Lightning Mastery 30 Sek. kürzer | Elementals |
+| **Shaman** | Enhancement | Totems von Air und Earth reichen 10 Meter weiter | Abklingzeit von Stormstrike 0,5 Sek. kürzer | Elementals |
+| **Shaman** | Restoration | Totems von Fire und Water reichen 10 Meter weiter | Abklingzeit von Riptide 1 Sek. kürzer | - |
+| **Warlock** | Alle | Zauberzeit von Banish 1,5 Sek. kürzer | Life Tap gibt 20 % mehr Mana für dieselbe Health | Demons |
+| **Warrior** | Arms, Fury | Abklingzeit von Intimidating Shout 30 Sek. kürzer | Abklingzeit von Bloodrage 30 Sek. kürzer | Humanoids |
+| **Warrior** | Protection | Abklingzeit von Challenging Shout 300 Sek. kürzer | Abklingzeit von Last Stand 60 Sek. kürzer | - |
 
 ## So gibst du einen Token ab
 

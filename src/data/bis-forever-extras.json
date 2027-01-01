@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2027-01-01",
  "specs": {
   "druid-balance": {
    "enchants": [
@@ -1875,12 +1875,12 @@
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Crusader",
+     "name": "Enchant Weapon - Fiery Weapon",
      "rank": 1
     },
     {
      "slot": "Main-Hand",
-     "name": "Enchant Weapon - Fiery Weapon",
+     "name": "Enchant Weapon - Crusader",
      "rank": 2
     },
     {

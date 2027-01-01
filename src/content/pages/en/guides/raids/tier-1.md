@@ -3,7 +3,7 @@ title: "Tier 1 tokens in WoW Forever: where to get them and turn them in"
 metaTitle: "WoW Forever Tier 1 tokens: turn-in, bosses and quests"
 description: "Turn in Tier 1 tokens at Loren Ravenlock on Mount Hyjal. Every token in WoW Forever with its boss, classes and quest, plus the dungeon items you need."
 short: "Tier 1 tokens"
-updated: 2026-12-27
+updated: 2027-01-01
 lang: en
 faq:
   - q: "Where do you turn in Tier 1 tokens in WoW Forever?"
@@ -61,6 +61,41 @@ Every token is shared by three classes, so you only compete with two others.
 | **Gloves** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a> |
 | **Legs** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a> |
 | **Boots** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+## Set bonuses of Tier 1
+
+The bonuses for 2 and 4 pieces depend on your role. Those for 3 and 5 pieces are different for every set.
+
+| Role | 2 pieces | 4 pieces |
+|---|---|---|
+| **Melee and Hunter** | 1% faster attacks and casts | 24 Attack Power, and 36 more against one creature type |
+| **Rogue** | 1% more chance to hit | 24 Attack Power, and 36 more against one creature type |
+| **Spell damage** | 1% more chance to hit | 14 damage and healing, and 21 more damage against one creature type |
+| **Healer** | 10 Spirit | 26 healing and 9 damage |
+| **Tank** | 7 Defense | 1.2% less chance that your attacks are dodged or parried |
+
+The creature type is in the last column below.
+
+| Class | Spec | 3 pieces | 5 pieces | 4 pieces: extra against |
+|---|---|---|---|---|
+| **Druid** | Balance | Nature's Grasp cooldown 15 sec shorter | Insect Swarm lasts 4 sec longer | Demons |
+| **Druid** | Feral, DPS | Hibernate works in Cat Form and casts 1.5 sec faster there, with a cooldown of 15 sec | Shifting Power cooldown 1 sec shorter | Demons |
+| **Druid** | Feral, tank | Challenging Roar cooldown 300 sec shorter | Barkskin cooldown 20 sec shorter | - |
+| **Druid** | Restoration | Rebirth has 15 yards more range and costs 50% less Mana | Swiftmend cooldown 3 sec shorter | - |
+| **Hunter** | All | Trap cooldown 3 sec shorter | Aimed Shot, Multi-Shot and Strider Kick cooldown 1 sec shorter | Beasts |
+| **Mage** | All | Counterspell cooldown 5 sec shorter | Arcane Power cooldown 60 sec shorter, Combustion lasts for 4 crits, 5% more chance on Fingers of Frost | Elementals |
+| **Paladin** | Holy | Blessing of Protection cooldown 30 sec shorter | Holy Shock cooldown 1 sec shorter | - |
+| **Paladin** | Protection | Turn Undead cast time 1.5 sec shorter | Forbearance lasts 10 sec less | - |
+| **Paladin** | Retribution | Hammer of Justice cooldown 5 sec shorter | Judgement cooldown 0.5 sec shorter | Undead |
+| **Priest** | Discipline, Holy | Fear Ward cooldown 60 sec shorter | Penance and Prayer of Mending cooldown 1 sec shorter | - |
+| **Priest** | Shadow | Shackle Undead lasts 10 sec longer | Shadow Word: Death cooldown 3 sec shorter | Undead |
+| **Rogue** | All | Kidney Shot cooldown 3 sec shorter | Eviscerate and Death Mark cost 5 Energy less | Humanoids |
+| **Shaman** | Elemental | Earthbind Totem cooldown 2 sec shorter | Lightning Mastery cooldown 30 sec shorter | Elementals |
+| **Shaman** | Enhancement | Air and Earth totems reach 10 yards further | Stormstrike cooldown 0.5 sec shorter | Elementals |
+| **Shaman** | Restoration | Fire and Water totems reach 10 yards further | Riptide cooldown 1 sec shorter | - |
+| **Warlock** | All | Banish cast time 1.5 sec shorter | Life Tap gives 20% more Mana for the same Health | Demons |
+| **Warrior** | Arms, Fury | Intimidating Shout cooldown 30 sec shorter | Bloodrage cooldown 30 sec shorter | Humanoids |
+| **Warrior** | Protection | Challenging Shout cooldown 300 sec shorter | Last Stand cooldown 60 sec shorter | - |
 
 ## How to turn in a token
 

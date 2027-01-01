@@ -5,7 +5,7 @@
  "spec": "discipline",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-20",
+ "updated": "2027-01-01",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -30,16 +30,16 @@
    "slot": "Neck",
    "items": [
     {
+     "name": "Umbrinoth's Heart",
+     "source": "Umbrinoth (The Barrow Deeps)"
+    },
+    {
      "name": "Animated Chain Necklace",
      "source": "Ramstein the Gorger (Stratholme)"
     },
     {
      "name": "Jeweled Amulet of Cainwyn",
      "source": "World drop"
-    },
-    {
-     "name": "Orb of the Darkmoon",
-     "source": "Darkmoon Faire (1200 tickets)"
     }
    ]
   },
@@ -278,6 +278,23 @@
     {
      "name": "Thaurissan's Royal Scepter",
      "source": "Emperor Dagran Thaurissan (Blackrock Depths)"
+    }
+   ]
+  },
+  {
+   "slot": "Two-Hand",
+   "items": [
+    {
+     "name": "Taldramir, the Whispering Wood",
+     "source": "Legendary Questline (Hyjal Summit)"
+    },
+    {
+     "name": "Glowing Brightwood Staff",
+     "source": "World drop"
+    },
+    {
+     "name": "Staff of Metanoia",
+     "source": "Jandice Barov (Scholomance)"
     }
    ]
   },

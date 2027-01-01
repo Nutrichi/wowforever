@@ -3,7 +3,7 @@ title: "Tokens Tier 1 dans WoW Forever : où les obtenir et les rendre"
 metaTitle: "Tokens Tier 1 de WoW Forever : où les rendre, boss, quêtes"
 description: "Les tokens Tier 1 se rendent à Loren Ravenlock sur Mount Hyjal. Chaque token de WoW Forever avec son boss, ses classes, sa quête et les objets de donjon requis."
 short: "Tokens Tier 1"
-updated: 2026-12-27
+updated: 2027-01-01
 lang: fr
 manual: true
 faq:
@@ -62,6 +62,41 @@ Chaque token est partagé par trois classes : vous n'avez donc que deux classes 
 | **Gants** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a> |
 | **Jambes** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a> |
 | **Bottes** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+## Les bonus de set du Tier 1
+
+Les bonus à 2 et 4 pièces dépendent de votre rôle. Ceux à 3 et 5 pièces changent pour chaque set.
+
+| Rôle | 2 pièces | 4 pièces |
+|---|---|---|
+| **Mêlée et Hunter** | Attaques et sorts 1 % plus rapides | 24 Attack Power, et 36 de plus contre un type de créature |
+| **Rogue** | 1 % de chances de toucher en plus | 24 Attack Power, et 36 de plus contre un type de créature |
+| **Dégâts des sorts** | 1 % de chances de toucher en plus | 14 dégâts et soins, et 21 dégâts de plus contre un type de créature |
+| **Healer** | 10 Spirit | 26 soins et 9 dégâts |
+| **Tank** | 7 Defense | 1,2 % de risque en moins que vos attaques soient esquivées ou parées |
+
+Le type de créature est dans la dernière colonne ci-dessous.
+
+| Classe | Spé | 3 pièces | 5 pièces | 4 pièces : en plus contre |
+|---|---|---|---|---|
+| **Druid** | Balance | Temps de recharge de Nature's Grasp réduit de 15 s | Insect Swarm dure 4 s de plus | Demons |
+| **Druid** | Feral, DPS | Hibernate s'utilise en Cat Form et s'y lance 1,5 s plus vite, avec un temps de recharge de 15 s | Temps de recharge de Shifting Power réduit de 1 s | Demons |
+| **Druid** | Feral, tank | Temps de recharge de Challenging Roar réduit de 300 s | Temps de recharge de Barkskin réduit de 20 s | - |
+| **Druid** | Restoration | Rebirth a 15 mètres de portée en plus et coûte 50 % de Mana en moins | Temps de recharge de Swiftmend réduit de 3 s | - |
+| **Hunter** | Toutes | Temps de recharge des Traps réduit de 3 s | Temps de recharge d'Aimed Shot, Multi-Shot et Strider Kick réduit de 1 s | Beasts |
+| **Mage** | Toutes | Temps de recharge de Counterspell réduit de 5 s | Temps de recharge d'Arcane Power réduit de 60 s, Combustion dure 4 coups critiques, 5 % de chances en plus pour Fingers of Frost | Elementals |
+| **Paladin** | Holy | Temps de recharge de Blessing of Protection réduit de 30 s | Temps de recharge de Holy Shock réduit de 1 s | - |
+| **Paladin** | Protection | Temps d'incantation de Turn Undead réduit de 1,5 s | Forbearance dure 10 s de moins | - |
+| **Paladin** | Retribution | Temps de recharge de Hammer of Justice réduit de 5 s | Temps de recharge de Judgement réduit de 0,5 s | Undead |
+| **Priest** | Discipline, Holy | Temps de recharge de Fear Ward réduit de 60 s | Temps de recharge de Penance et Prayer of Mending réduit de 1 s | - |
+| **Priest** | Shadow | Shackle Undead dure 10 s de plus | Temps de recharge de Shadow Word: Death réduit de 3 s | Undead |
+| **Rogue** | Toutes | Temps de recharge de Kidney Shot réduit de 3 s | Eviscerate et Death Mark coûtent 5 Energy de moins | Humanoids |
+| **Shaman** | Elemental | Temps de recharge d'Earthbind Totem réduit de 2 s | Temps de recharge de Lightning Mastery réduit de 30 s | Elementals |
+| **Shaman** | Enhancement | Les totems Air et Earth portent 10 mètres plus loin | Temps de recharge de Stormstrike réduit de 0,5 s | Elementals |
+| **Shaman** | Restoration | Les totems Fire et Water portent 10 mètres plus loin | Temps de recharge de Riptide réduit de 1 s | - |
+| **Warlock** | Toutes | Temps d'incantation de Banish réduit de 1,5 s | Life Tap donne 20 % de Mana en plus pour la même Health | Demons |
+| **Warrior** | Arms, Fury | Temps de recharge d'Intimidating Shout réduit de 30 s | Temps de recharge de Bloodrage réduit de 30 s | Humanoids |
+| **Warrior** | Protection | Temps de recharge de Challenging Shout réduit de 300 s | Temps de recharge de Last Stand réduit de 60 s | - |
 
 ## Comment rendre un token
 

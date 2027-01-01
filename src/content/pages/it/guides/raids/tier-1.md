@@ -3,7 +3,7 @@ title: "Token Tier 1 in WoW Forever: dove trovarli e consegnarli"
 metaTitle: "Token Tier 1 di WoW Forever: consegna, boss e missioni"
 description: "I token Tier 1 si consegnano a Loren Ravenlock su Mount Hyjal. Ogni token di WoW Forever con il suo boss, le classi, la missione e gli oggetti dei dungeon."
 short: "Token Tier 1"
-updated: 2026-12-27
+updated: 2027-01-01
 lang: it
 manual: true
 faq:
@@ -62,6 +62,41 @@ Ogni token è condiviso da tre classi, quindi lo contendi solo ad altre due.
 | **Guanti** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a> |
 | **Gambe** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a> |
 | **Stivali** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+## Bonus dei set Tier 1
+
+I bonus da 2 e 4 pezzi dipendono dal tuo ruolo. Quelli da 3 e 5 pezzi sono diversi per ogni set.
+
+| Ruolo | 2 pezzi | 4 pezzi |
+|---|---|---|
+| **Mischia e Hunter** | Attacchi e incantesimi più veloci dell'1% | 24 Attack Power, e 36 in più contro un tipo di creatura |
+| **Rogue** | 1% di probabilità di colpire in più | 24 Attack Power, e 36 in più contro un tipo di creatura |
+| **Danni da incantesimo** | 1% di probabilità di colpire in più | 14 danni e cure, e 21 danni in più contro un tipo di creatura |
+| **Healer** | 10 Spirit | 26 cure e 9 danni |
+| **Tank** | 7 Defense | 1,2% di probabilità in meno che i tuoi attacchi vengano schivati o parati |
+
+Il tipo di creatura è nell'ultima colonna qui sotto.
+
+| Classe | Spec | 3 pezzi | 5 pezzi | 4 pezzi: extra contro |
+|---|---|---|---|---|
+| **Druid** | Balance | Ricarica di Nature's Grasp più corta di 15 s | Insect Swarm dura 4 s in più | Demons |
+| **Druid** | Feral, DPS | Hibernate funziona in Cat Form e lì si lancia 1,5 s più in fretta, con una ricarica di 15 s | Ricarica di Shifting Power più corta di 1 s | Demons |
+| **Druid** | Feral, tank | Ricarica di Challenging Roar più corta di 300 s | Ricarica di Barkskin più corta di 20 s | - |
+| **Druid** | Restoration | Rebirth ha 15 metri di portata in più e costa il 50% di Mana in meno | Ricarica di Swiftmend più corta di 3 s | - |
+| **Hunter** | Tutte | Ricarica di Traps più corta di 3 s | Ricarica di Aimed Shot, Multi-Shot e Strider Kick più corta di 1 s | Beasts |
+| **Mage** | Tutte | Ricarica di Counterspell più corta di 5 s | Ricarica di Arcane Power più corta di 60 s, Combustion dura 4 critici, 5% di probabilità in più per Fingers of Frost | Elementals |
+| **Paladin** | Holy | Ricarica di Blessing of Protection più corta di 30 s | Ricarica di Holy Shock più corta di 1 s | - |
+| **Paladin** | Protection | Lancio di Turn Undead più corto di 1,5 s | Forbearance dura 10 s in meno | - |
+| **Paladin** | Retribution | Ricarica di Hammer of Justice più corta di 5 s | Ricarica di Judgement più corta di 0,5 s | Undead |
+| **Priest** | Discipline, Holy | Ricarica di Fear Ward più corta di 60 s | Ricarica di Penance e Prayer of Mending più corta di 1 s | - |
+| **Priest** | Shadow | Shackle Undead dura 10 s in più | Ricarica di Shadow Word: Death più corta di 3 s | Undead |
+| **Rogue** | Tutte | Ricarica di Kidney Shot più corta di 3 s | Eviscerate e Death Mark costano 5 Energy in meno | Humanoids |
+| **Shaman** | Elemental | Ricarica di Earthbind Totem più corta di 2 s | Ricarica di Lightning Mastery più corta di 30 s | Elementals |
+| **Shaman** | Enhancement | I totem di Air e Earth arrivano 10 metri più lontano | Ricarica di Stormstrike più corta di 0,5 s | Elementals |
+| **Shaman** | Restoration | I totem di Fire e Water arrivano 10 metri più lontano | Ricarica di Riptide più corta di 1 s | - |
+| **Warlock** | Tutte | Lancio di Banish più corto di 1,5 s | Life Tap dà il 20% di Mana in più per la stessa Health | Demons |
+| **Warrior** | Arms, Fury | Ricarica di Intimidating Shout più corta di 30 s | Ricarica di Bloodrage più corta di 30 s | Humanoids |
+| **Warrior** | Protection | Ricarica di Challenging Shout più corta di 300 s | Ricarica di Last Stand più corta di 60 s | - |
 
 ## Come consegnare un token
 

@@ -3,7 +3,7 @@ title: "Tier 1-tokens in WoW Forever: waar je ze krijgt en inlevert"
 metaTitle: "Tier 1-tokens in WoW Forever: inleveren, bazen en quests"
 description: "Lever Tier 1-tokens in bij Loren Ravenlock op Mount Hyjal. Elke token in WoW Forever met zijn baas, classes en quest, en de dungeonitems die je nodig hebt."
 short: "Tier 1-tokens"
-updated: 2026-12-27
+updated: 2027-01-01
 lang: nl
 manual: true
 faq:
@@ -62,6 +62,41 @@ Elke token is van drie classes samen, dus je deelt hem maar met twee andere.
 | **Handen** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a> |
 | **Benen** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a> |
 | **Laarzen** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+## Setbonussen van Tier 1
+
+De bonussen voor 2 en 4 stukken hangen af van je rol. Die voor 3 en 5 stukken zijn bij elke set anders.
+
+| Rol | 2 stukken | 4 stukken |
+|---|---|---|
+| **Melee en Hunter** | 1% snellere aanvallen en spells | 24 Attack Power, en 36 extra tegen één soort wezens |
+| **Rogue** | 1% meer kans om te raken | 24 Attack Power, en 36 extra tegen één soort wezens |
+| **Spellschade** | 1% meer kans om te raken | 14 schade en healing, en 21 extra schade tegen één soort wezens |
+| **Healer** | 10 Spirit | 26 healing en 9 schade |
+| **Tank** | 7 Defense | 1,2% minder kans dat je aanvallen ontweken of gepareerd worden |
+
+Om welke wezens het gaat, staat in de laatste kolom hieronder.
+
+| Class | Spec | 3 stukken | 5 stukken | 4 stukken: extra tegen |
+|---|---|---|---|---|
+| **Druid** | Balance | Cooldown van Nature's Grasp 15 sec korter | Insect Swarm duurt 4 sec langer | Demons |
+| **Druid** | Feral, DPS | Hibernate werkt in Cat Form en cast daar 1,5 sec sneller, met een cooldown van 15 sec | Cooldown van Shifting Power 1 sec korter | Demons |
+| **Druid** | Feral, tank | Cooldown van Challenging Roar 300 sec korter | Cooldown van Barkskin 20 sec korter | - |
+| **Druid** | Restoration | Rebirth heeft 15 yards meer bereik en kost 50% minder Mana | Cooldown van Swiftmend 3 sec korter | - |
+| **Hunter** | Alle | Cooldown van Traps 3 sec korter | Cooldown van Aimed Shot, Multi-Shot en Strider Kick 1 sec korter | Beasts |
+| **Mage** | Alle | Cooldown van Counterspell 5 sec korter | Cooldown van Arcane Power 60 sec korter, Combustion duurt 4 crits, 5% meer kans op Fingers of Frost | Elementals |
+| **Paladin** | Holy | Cooldown van Blessing of Protection 30 sec korter | Cooldown van Holy Shock 1 sec korter | - |
+| **Paladin** | Protection | Casttijd van Turn Undead 1,5 sec korter | Forbearance duurt 10 sec korter | - |
+| **Paladin** | Retribution | Cooldown van Hammer of Justice 5 sec korter | Cooldown van Judgement 0,5 sec korter | Undead |
+| **Priest** | Discipline, Holy | Cooldown van Fear Ward 60 sec korter | Cooldown van Penance en Prayer of Mending 1 sec korter | - |
+| **Priest** | Shadow | Shackle Undead duurt 10 sec langer | Cooldown van Shadow Word: Death 3 sec korter | Undead |
+| **Rogue** | Alle | Cooldown van Kidney Shot 3 sec korter | Eviscerate en Death Mark kosten 5 Energy minder | Humanoids |
+| **Shaman** | Elemental | Cooldown van Earthbind Totem 2 sec korter | Cooldown van Lightning Mastery 30 sec korter | Elementals |
+| **Shaman** | Enhancement | Totems van Air en Earth reiken 10 yards verder | Cooldown van Stormstrike 0,5 sec korter | Elementals |
+| **Shaman** | Restoration | Totems van Fire en Water reiken 10 yards verder | Cooldown van Riptide 1 sec korter | - |
+| **Warlock** | Alle | Casttijd van Banish 1,5 sec korter | Life Tap geeft 20% meer Mana voor dezelfde Health | Demons |
+| **Warrior** | Arms, Fury | Cooldown van Intimidating Shout 30 sec korter | Cooldown van Bloodrage 30 sec korter | Humanoids |
+| **Warrior** | Protection | Cooldown van Challenging Shout 300 sec korter | Cooldown van Last Stand 60 sec korter | - |
 
 ## Zo lever je een token in
 

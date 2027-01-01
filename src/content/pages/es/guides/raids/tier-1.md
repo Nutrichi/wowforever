@@ -3,7 +3,7 @@ title: "Tokens Tier 1 en WoW Forever: dónde conseguirlos y entregarlos"
 metaTitle: "Tokens Tier 1 de WoW Forever: entrega, jefes y misiones"
 description: "Los tokens Tier 1 se entregan a Loren Ravenlock en Mount Hyjal. Cada token de WoW Forever con su jefe, sus clases, su misión y los objetos de mazmorra que pide."
 short: "Tokens Tier 1"
-updated: 2026-12-27
+updated: 2027-01-01
 lang: es
 manual: true
 faq:
@@ -62,6 +62,41 @@ Cada token lo comparten tres clases, así que solo compites con otras dos.
 | **Guantes** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279036"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279035"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279034"><img class="wf-wh__icon" src="/wh/inv_gauntlets_27.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Gloves of the Warden</a> |
 | **Piernas** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279039"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279038"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279037"><img class="wf-wh__icon" src="/wh/inv_pants_plate_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Leggings of the Warden</a> |
 | **Botas** | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279042"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Harbinger</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279041"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Sentinel</a> | <a class="wf-wh wf-q4" href="https://www.wowhead.com/forever/item=279040"><img class="wf-wh__icon" src="/wh/inv_boots_plate_04.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Corrupted Boots of the Warden</a> |
+
+## Bonus de conjunto del Tier 1
+
+Los bonus de 2 y 4 piezas dependen de tu rol. Los de 3 y 5 piezas son distintos en cada conjunto.
+
+| Rol | 2 piezas | 4 piezas |
+|---|---|---|
+| **Cuerpo a cuerpo y Hunter** | Ataques y hechizos un 1 % más rápidos | 24 Attack Power, y 36 más contra un tipo de criatura |
+| **Rogue** | 1 % más de probabilidad de golpear | 24 Attack Power, y 36 más contra un tipo de criatura |
+| **Daño con hechizos** | 1 % más de probabilidad de golpear | 14 de daño y sanación, y 21 más de daño contra un tipo de criatura |
+| **Sanador** | 10 Spirit | 26 de sanación y 9 de daño |
+| **Tanque** | 7 Defense | 1,2 % menos de probabilidad de que esquiven o paren tus ataques |
+
+El tipo de criatura está en la última columna de abajo.
+
+| Clase | Spec | 3 piezas | 5 piezas | 4 piezas: extra contra |
+|---|---|---|---|---|
+| **Druid** | Balance | Reutilización de Nature's Grasp 15 s más corta | Insect Swarm dura 4 s más | Demons |
+| **Druid** | Feral, DPS | Hibernate funciona en Cat Form y allí se lanza 1,5 s más rápido, con 15 s de reutilización | Reutilización de Shifting Power 1 s más corta | Demons |
+| **Druid** | Feral, tanque | Reutilización de Challenging Roar 300 s más corta | Reutilización de Barkskin 20 s más corta | - |
+| **Druid** | Restoration | Rebirth tiene 15 metros más de alcance y cuesta un 50 % menos de Mana | Reutilización de Swiftmend 3 s más corta | - |
+| **Hunter** | Todas | Reutilización de Traps 3 s más corta | Reutilización de Aimed Shot, Multi-Shot y Strider Kick 1 s más corta | Beasts |
+| **Mage** | Todas | Reutilización de Counterspell 5 s más corta | Reutilización de Arcane Power 60 s más corta, Combustion dura 4 críticos, 5 % más de probabilidad de Fingers of Frost | Elementals |
+| **Paladin** | Holy | Reutilización de Blessing of Protection 30 s más corta | Reutilización de Holy Shock 1 s más corta | - |
+| **Paladin** | Protection | Lanzamiento de Turn Undead 1,5 s más corto | Forbearance dura 10 s menos | - |
+| **Paladin** | Retribution | Reutilización de Hammer of Justice 5 s más corta | Reutilización de Judgement 0,5 s más corta | Undead |
+| **Priest** | Discipline, Holy | Reutilización de Fear Ward 60 s más corta | Reutilización de Penance y Prayer of Mending 1 s más corta | - |
+| **Priest** | Shadow | Shackle Undead dura 10 s más | Reutilización de Shadow Word: Death 3 s más corta | Undead |
+| **Rogue** | Todas | Reutilización de Kidney Shot 3 s más corta | Eviscerate y Death Mark cuestan 5 de Energy menos | Humanoids |
+| **Shaman** | Elemental | Reutilización de Earthbind Totem 2 s más corta | Reutilización de Lightning Mastery 30 s más corta | Elementals |
+| **Shaman** | Enhancement | Los tótems de Air y Earth llegan 10 metros más lejos | Reutilización de Stormstrike 0,5 s más corta | Elementals |
+| **Shaman** | Restoration | Los tótems de Fire y Water llegan 10 metros más lejos | Reutilización de Riptide 1 s más corta | - |
+| **Warlock** | Todas | Lanzamiento de Banish 1,5 s más corto | Life Tap da un 20 % más de Mana por la misma Health | Demons |
+| **Warrior** | Arms, Fury | Reutilización de Intimidating Shout 30 s más corta | Reutilización de Bloodrage 30 s más corta | Humanoids |
+| **Warrior** | Protection | Reutilización de Challenging Shout 300 s más corta | Reutilización de Last Stand 60 s más corta | - |
 
 ## Cómo entregar un token
 
