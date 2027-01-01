@@ -93,6 +93,7 @@ const rules: Rule[] = [
   { pattern: /\bSpirit Shard vendor\b/g, nl: 'Verkoper van Spirit Shards', fr: 'Vendeur de Spirit Shards', es: 'Vendedor de Spirit Shards', it: 'Venditore di Spirit Shards', de: 'Händler für Spirit Shards' },
 
   // Maken, vinden, bazen.
+  { pattern: /\bor crafted with\b/g, nl: 'of gemaakt met', fr: 'ou fabriqué avec', es: 'o fabricado con', it: 'o creato con', de: 'oder hergestellt mit' },
   { pattern: /\bCrafted (?:with|through)\b/g, nl: 'Gemaakt met', fr: 'Fabriqué avec', es: 'Fabricado con', it: 'Creato con', de: 'Hergestellt mit' },
   { pattern: /\bBind on equip items from the AH\b/g, nl: 'BoE-items uit het veilinghuis', fr: 'objets BoE de l’hôtel des ventes', es: 'objetos BoE de la casa de subastas', it: 'oggetti BoE dall’asta', de: 'BoE-Gegenstände aus dem Auktionshaus' },
   { pattern: /\b[Rr]andom world drop, bind on equip\b/g, en: 'World drop (BoE)', nl: 'World drop (BoE)', fr: 'Butin du monde (BoE)', es: 'Botín del mundo (BoE)', it: 'Bottino del mondo (BoE)', de: 'Weltdrop (BoE)' },
