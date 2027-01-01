@@ -1,5 +1,6 @@
 ---
 title: "Les Paladins et les Warlocks attendent un correctif pour la monte épique"
+metaTitle: "Monte épique : Paladins et Warlocks attendent un correctif"
 description: "Les Paladins et les Warlocks de WoW Forever n'apprennent pas la monte épique avec leur quête de classe au niveau 60. Blizzard a trouvé le bug et prévoit un correctif d'ici un jour ou deux."
 date: 2026-11-24T18:35:00+01:00
 category: forever

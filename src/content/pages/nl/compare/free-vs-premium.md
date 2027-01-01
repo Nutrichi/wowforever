@@ -1,6 +1,6 @@
 ---
 title: "Gratis en betaalde levelhulp vergeleken"
-metaTitle: "Gratis vs betaalde levelgidsen in WoW Classic: Questie, Guidelime, RestedXP en Zygor"
+metaTitle: "Gratis vs betaalde levelgidsen in WoW Classic: Questie tot RestedXP"
 description: "Wat gratis leveladdons zoals Questie en Guidelime doen, wat betaalde gidsen zoals RestedXP en Zygor toevoegen, en wanneer welke soort hulp het meest zin heeft."
 short: "Gratis vs betaald"
 updated: 2026-09-15

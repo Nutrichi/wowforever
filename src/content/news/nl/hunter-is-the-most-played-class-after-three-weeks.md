@@ -29,7 +29,7 @@ Drie weken na de launch van World of Warcraft: Forever is Hunter de meest gespee
 | Priest | 9,5% | 688.478 |
 | Rogue | 8,4% | 609.541 |
 
-De meeste Hunters kiezen [Beast Mastery](/nl/guides/beast-mastery-hunter/) (74%). Paladins spelen vooral [Retribution](/nl/guides/retribution-paladin/) (63,9%) voor Protection (24%), en 70,3% van alle Druids is [Feral](/nl/guides/feral-druid/), met Balance en Restoration allebei rond 14%. Warriors gaan voor Protection (56%) voor Arms (25%), en Mages voor Frost (57%) voor Arcane (28%).
+De meeste Hunters kiezen [Beast Mastery](/nl/classes/hunter/beast-mastery/) (74%). Paladins spelen vooral [Retribution](/nl/classes/paladin/retribution/) (63,9%) voor Protection (24%), en 70,3% van alle Druids is [Feral](/nl/classes/druid/feral/), met Balance en Restoration allebei rond 14%. Warriors gaan voor Protection (56%) voor Arms (25%), en Mages voor Frost (57%) voor Arcane (28%).
 
 ## Rassen
 

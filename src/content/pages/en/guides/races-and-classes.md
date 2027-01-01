@@ -1,6 +1,6 @@
 ---
 title: "Races and classes in WoW Forever: every combination"
-metaTitle: "WoW Forever races and classes: every combination for Alliance and Horde"
+metaTitle: "WoW Forever races and classes: every Alliance and Horde combination"
 description: "Which race can play which class in WoW Forever: a table for the Horde and one for the Alliance, the combinations that are new compared to Classic, and the classes of the Skyborne."
 short: "Races and classes"
 updated: 2026-10-10

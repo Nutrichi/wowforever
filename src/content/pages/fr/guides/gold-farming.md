@@ -1,6 +1,6 @@
 ---
 title: "Farmer de l'or dans WoW Forever : du niveau 16 à 60"
-metaTitle: "Farmer de l'or dans WoW Forever : les meilleures farms du niveau 16 à 60"
+metaTitle: "Farmer de l'or dans WoW Forever : les meilleures farms du 16 au 60"
 description: "Où farmer de l'or dans WoW Forever : des farms faciles en montant de niveau, des élémentaires en Arathi, du Runecloth à Winterspring, Zul'Farrak en solo pour 60 à 70 pièces d'or par heure et les temps de recharge des métiers."
 short: "Farmer de l'or"
 updated: 2026-12-22

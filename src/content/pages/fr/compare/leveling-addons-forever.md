@@ -1,6 +1,6 @@
 ---
 title: "Les addons de leveling pour WoW Forever comparés"
-metaTitle: "Addons de leveling WoW Forever comparés : RestedXP, Journey, Joana, Zygor"
+metaTitle: "Addons de leveling WoW Forever : RestedXP, Journey, Joana, Zygor"
 description: "Comparez les addons de leveling pour WoW Forever : RestedXP, Journey, Joana's Guides et Zygor côte à côte, avec leurs prix, ce que chacun couvre au lancement le 4 novembre et lequel vous convient."
 short: "Addons de leveling comparés"
 updated: 2026-10-25

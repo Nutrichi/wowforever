@@ -1,6 +1,6 @@
 ---
 title: "Kostenlose und kostenpflichtige Levelhilfe im Vergleich"
-metaTitle: "Kostenlose vs kostenpflichtige Levelguides in WoW Classic: Questie, Guidelime, RestedXP und Zygor"
+metaTitle: "Kostenlose vs kostenpflichtige Levelguides in WoW Classic"
 description: "Was kostenlose Level-Addons wie Questie und Guidelime tun, was kostenpflichtige Guides wie RestedXP und Zygor hinzufügen und wann welche Art von Hilfe am meisten Sinn ergibt."
 short: "Kostenlos vs kostenpflichtig"
 updated: 2026-09-15

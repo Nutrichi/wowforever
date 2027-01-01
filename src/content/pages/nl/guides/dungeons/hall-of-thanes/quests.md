@@ -1,6 +1,6 @@
 ---
 title: "The Hall of Thanes"
-metaTitle: "De quests van The Hall of Thanes in WoW Forever: start, stappen en beloningen"
+metaTitle: "Quests van The Hall of Thanes in WoW Forever: start en beloningen"
 description: "Alle vijf de quests van The Hall of Thanes in WoW Forever: waar elke quest begint, de reeks in Dun Morogh, wat je moet doen, waar je inlevert en de beloningen."
 short: "Quests"
 updated: 2026-10-19

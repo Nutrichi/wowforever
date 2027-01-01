@@ -1,6 +1,6 @@
 ---
 title: "Level-addons voor WoW Forever vergeleken"
-metaTitle: "Level-addons voor WoW Forever vergeleken: RestedXP, Journey, Joana, Zygor"
+metaTitle: "Level-addons WoW Forever: RestedXP, Journey, Joana, Zygor"
 description: "Vergelijk de level-addons voor WoW Forever: RestedXP, Journey, Joana's Guides en Zygor naast elkaar, met hun prijzen, wat elk dekt bij de launch op 4 november en welke bij jou past."
 short: "Level-addons vergeleken"
 updated: 2026-10-25

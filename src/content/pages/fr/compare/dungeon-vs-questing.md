@@ -1,6 +1,6 @@
 ---
 title: "Donjons ou quêtes pendant le leveling"
-metaTitle: "Donjons vs quêtes dans WoW Classic : ce qui fait monter le plus vite selon l'extension"
+metaTitle: "Donjons vs quêtes dans WoW Classic : le plus rapide par extension"
 description: "Quand les quêtes sont plus rapides, quand les donjons valent le coup, et comment cela change de Classic Era à MoP Classic, pour les joueurs solo, les groupes, les tanks et les soigneurs."
 short: "Donjons vs quêtes"
 updated: 2026-09-15

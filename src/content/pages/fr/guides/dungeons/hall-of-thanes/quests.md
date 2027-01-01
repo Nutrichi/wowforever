@@ -1,6 +1,6 @@
 ---
 title: "The Hall of Thanes"
-metaTitle: "Les quêtes du Hall of Thanes dans WoW Forever : départ, étapes et récompenses"
+metaTitle: "Quêtes du Hall of Thanes dans WoW Forever : départ et récompenses"
 description: "Les cinq quêtes du Hall of Thanes dans WoW Forever : où chacune commence, la chaîne de Dun Morogh, ce qu’il faut faire, où la rendre et les récompenses."
 short: "Quêtes"
 updated: 2026-10-19

@@ -28,7 +28,7 @@ Three weeks after the launch of World of Warcraft: Forever, Hunter is the most p
 | Priest | 9.5% | 688,478 |
 | Rogue | 8.4% | 609,541 |
 
-Most Hunters pick [Beast Mastery](/guides/beast-mastery-hunter/) (74%). Paladins mostly play [Retribution](/guides/retribution-paladin/) (63.9%) ahead of Protection (24%), and 70.3% of all Druids are [Feral](/guides/feral-druid/), with Balance and Restoration both around 14%. Warriors go Protection (56%) before Arms (25%), and Mages Frost (57%) before Arcane (28%).
+Most Hunters pick [Beast Mastery](/classes/hunter/beast-mastery/) (74%). Paladins mostly play [Retribution](/classes/paladin/retribution/) (63.9%) ahead of Protection (24%), and 70.3% of all Druids are [Feral](/classes/druid/feral/), with Balance and Restoration both around 14%. Warriors go Protection (56%) before Arms (25%), and Mages Frost (57%) before Arcane (28%).
 
 ## Races
 

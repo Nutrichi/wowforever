@@ -1,6 +1,6 @@
 ---
 title: "Livellamento del Druid Skyborne, da 6 a 10"
-metaTitle: "WoW Forever, livellamento del Druid Skyborne 6-10: il percorso in video"
+metaTitle: "WoW Forever, Druid Skyborne 6-10: il percorso in video"
 description: "Dal livello 6 al 10 come Druid Skyborne dell'High Order in WoW Forever: tutto il percorso in video, con un capitolo per livello."
 short: "Druid Skyborne 6-10"
 updated: 2026-10-09

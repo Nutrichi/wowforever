@@ -68,12 +68,25 @@ const p1 = forever && !preraid ? P1[locale] : undefined;
  */
 const h1 = p1 ? p1.h1 : beta ? t('betaH1') : preraid ? t('preraidH1', { era: info.name }) : t('phaseH1', { era: info.name, phase: label });
 
+/*
+ * At most 70 characters (1 January 2027): a longer title is cut off in the search results and Bing
+ * reports it. First the short wording, then raids drop off at the end; the description keeps them all.
+ */
+const raidTitle = () => {
+  const vars = { era: info.name, phase: label };
+  const full = t('phaseMetaWithRaids', { raids, ...vars });
+  if (full.length <= 70) return full;
+  const names = raids.split(', ');
+  while (names.length > 1 && t('phaseMetaShort', { raids: names.join(', '), ...vars }).length > 70) names.pop();
+  return t('phaseMetaShort', { raids: names.join(', '), ...vars });
+};
+
 const metaTitle = p1 ? p1.meta : beta
   ? t('betaMeta')
   : preraid
     ? t('preraidMeta', { era: info.name })
     : raids
-      ? t('phaseMetaWithRaids', { raids, era: info.name, phase: label })
+      ? raidTitle()
       : t('phaseMetaNoRaids', { era: info.name, phase: label });
 
 const description = p1 ? p1.desc.replace('{raids}', raids) : beta

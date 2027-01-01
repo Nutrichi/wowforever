@@ -1,6 +1,6 @@
 ---
 title: "Dungeons oder Questen beim Leveln"
-metaTitle: "Dungeons vs Questen in WoW Classic: was pro Erweiterung schneller levelt"
+metaTitle: "Dungeons vs Questen in WoW Classic: Was levelt schneller?"
 description: "Wann Questen schneller ist, wann sich Dungeons lohnen und wie sich das von Classic Era bis MoP Classic ändert, für Solospieler, Gruppen, Tanks und Heiler."
 short: "Dungeons vs Questen"
 updated: 2026-09-15

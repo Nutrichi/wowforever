@@ -1,6 +1,6 @@
 ---
 title: "Dungeon o missioni durante il livellamento"
-metaTitle: "Dungeon vs missioni in WoW Classic: cosa fa salire più in fretta in ogni espansione"
+metaTitle: "Dungeon vs missioni in WoW Classic: cosa fa salire più in fretta?"
 description: "Quando le missioni sono più veloci, quando i dungeon convengono e come cambia da Classic Era a MoP Classic, per giocatori in solitaria, gruppi, tank e guaritori."
 short: "Dungeon vs missioni"
 updated: 2026-09-15

@@ -1,6 +1,6 @@
 ---
 title: "Journey, l'addon di leveling per WoW Forever"
-metaTitle: "Addon Journey per WoW Forever: guida al leveling, prezzo e codice NUTRI"
+metaTitle: "Addon Journey per WoW Forever: leveling, prezzo e codice NUTRI"
 description: "Journey è un addon di guida al leveling fatto per WoW Forever: gratis dal livello 1 al 30, un prezzo unico per il percorso fino al 60, come installarlo, e il 10% di sconto con il codice NUTRI."
 short: "Addon di leveling Journey"
 updated: 2026-10-25

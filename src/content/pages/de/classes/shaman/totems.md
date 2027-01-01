@@ -1,6 +1,6 @@
 ---
 title: "Guide zu den Totems des Shamans in WoW Forever"
-metaTitle: "WoW Forever Shaman Totems: jedes Totem, Call of the Elements und Totemic Recall"
+metaTitle: "WoW Forever Shaman-Totems: jedes Totem und Call of the Elements"
 description: "So funktionieren die Totems des Shamans in WoW Forever: die vier Elemente und wann du sie freischaltest, Buffs für den ganzen Schlachtzug, Call of the Elements, Totemic Recall, Totemic Call und jedes Totem pro Element."
 short: "Shaman Totems"
 updated: 2026-12-11

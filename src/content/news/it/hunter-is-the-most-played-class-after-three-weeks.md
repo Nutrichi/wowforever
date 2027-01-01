@@ -29,7 +29,7 @@ Tre settimane dopo il lancio di World of Warcraft: Forever, Hunter è la classe 
 | Priest | 9,5% | 688.478 |
 | Rogue | 8,4% | 609.541 |
 
-La maggior parte degli Hunter sceglie [Beast Mastery](/it/guides/beast-mastery-hunter/) (74%). I Paladin giocano soprattutto [Retribution](/it/guides/retribution-paladin/) (63,9%) davanti a Protection (24%), e il 70,3% dei Druid è [Feral](/it/guides/feral-druid/), con Balance e Restoration entrambe intorno al 14%. I Warrior preferiscono Protection (56%) ad Arms (25%), e i Mage Frost (57%) ad Arcane (28%).
+La maggior parte degli Hunter sceglie [Beast Mastery](/it/classes/hunter/beast-mastery/) (74%). I Paladin giocano soprattutto [Retribution](/it/classes/paladin/retribution/) (63,9%) davanti a Protection (24%), e il 70,3% dei Druid è [Feral](/it/classes/druid/feral/), con Balance e Restoration entrambe intorno al 14%. I Warrior preferiscono Protection (56%) ad Arms (25%), e i Mage Frost (57%) ad Arcane (28%).
 
 ## Razze
 

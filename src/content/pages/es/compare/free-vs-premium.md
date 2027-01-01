@@ -1,6 +1,6 @@
 ---
 title: "Ayuda para subir gratuita y de pago comparadas"
-metaTitle: "Guías de subida gratuitas vs de pago en WoW Classic: Questie, Guidelime, RestedXP y Zygor"
+metaTitle: "Guías de subida de WoW Classic: gratuitas vs de pago"
 description: "Qué hacen los addons de subida gratuitos como Questie y Guidelime, qué añaden las guías de pago como RestedXP y Zygor, y cuándo tiene más sentido cada tipo de ayuda."
 short: "Gratis vs de pago"
 updated: 2026-09-15

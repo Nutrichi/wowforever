@@ -1,6 +1,6 @@
 ---
 title: "Völker und Klassen in WoW Forever: alle Kombinationen"
-metaTitle: "WoW Forever Völker und Klassen: alle Kombinationen für Alliance und Horde"
+metaTitle: "WoW Forever Völker und Klassen: alle Kombinationen im Überblick"
 description: "Welches Volk welche Klasse in WoW Forever spielen kann: eine Tabelle für die Horde und eine für die Alliance, die Kombinationen, die gegenüber Classic neu sind, und die Klassen der Skyborne."
 short: "Völker und Klassen"
 updated: 2026-10-10

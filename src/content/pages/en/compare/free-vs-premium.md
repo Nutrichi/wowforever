@@ -1,6 +1,6 @@
 ---
 title: "Free and paid leveling help compared"
-metaTitle: "Free vs paid leveling guides in WoW Classic: Questie, Guidelime, RestedXP and Zygor"
+metaTitle: "Free vs paid WoW Classic leveling guides: Questie to RestedXP"
 description: "What free leveling addons such as Questie and Guidelime do, what paid guides such as RestedXP and Zygor add, and when each kind of help makes the most sense."
 short: "Free vs paid"
 updated: 2026-09-15

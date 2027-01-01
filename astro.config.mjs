@@ -1,6 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import whAutolink from './src/plugins/rehype-wh-autolink.mjs';
@@ -56,6 +56,32 @@ const classGuideRedirects = Object.fromEntries(
   Object.entries(JSON.parse(readFileSync(new URL('./src/config/class-guides.json', import.meta.url), 'utf8')))
     .flatMap(([old, key]) => ['', '/nl', '/fr', '/es', '/it', '/de'].map((l) => [`${l}/guides/${old}`, `${l}/${key}/`])),
 );
+
+/*
+ * Real 301 redirects on Cloudflare (1 January 2027). Astro writes a small page with a meta refresh for
+ * every old address, and search engines report those pages as having no h1 and no description. This
+ * writes the same list, from `redirects` below, to dist/_redirects, which Cloudflare Workers applies
+ * before it looks for a file. Both spellings, with and without the last slash. GitHub Pages (the
+ * reserve) ignores the file and keeps using the small pages.
+ */
+const cloudflareRedirects = () => {
+  let map = {};
+  return {
+    name: 'cloudflare-redirects',
+    hooks: {
+      'astro:config:done': ({ config }) => { map = config.redirects; },
+      'astro:build:done': ({ dir, logger }) => {
+        const rules = Object.entries(map).flatMap(([from, to]) => {
+          const target = typeof to === 'string' ? to : to.destination;
+          return [`${from} ${target} 301`, `${from}/ ${target} 301`];
+        });
+        if (rules.length > 2000) throw new Error(`_redirects: ${rules.length} rules, Cloudflare allows 2000`);
+        writeFileSync(new URL('_redirects', dir), `${rules.join('\n')}\n`);
+        logger.info(`${rules.length} rules in _redirects`);
+      },
+    },
+  };
+};
 
 export default defineConfig({
   site: 'https://wowforever.be',
@@ -204,6 +230,7 @@ export default defineConfig({
         return item;
       },
     }),
+    cloudflareRedirects(),
   ],
 
   vite: {

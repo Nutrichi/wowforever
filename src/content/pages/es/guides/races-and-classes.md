@@ -1,6 +1,6 @@
 ---
 title: "Razas y clases en WoW Forever: todas las combinaciones"
-metaTitle: "WoW Forever razas y clases: todas las combinaciones de Alliance y Horde"
+metaTitle: "WoW Forever razas y clases: combinaciones de Alliance y Horde"
 description: "Qué raza puede jugar qué clase en WoW Forever: una tabla para la Horde y otra para la Alliance, las combinaciones nuevas respecto a Classic y las clases de los Skyborne."
 short: "Razas y clases"
 updated: 2026-10-10

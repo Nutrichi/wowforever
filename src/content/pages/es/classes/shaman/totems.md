@@ -1,6 +1,6 @@
 ---
 title: "Guía de los Tótems del Shaman en WoW Forever"
-metaTitle: "WoW Forever Shaman Totems: cada tótem, Call of the Elements y Totemic Recall"
+metaTitle: "WoW Forever tótems de Shaman: cada tótem y Call of the Elements"
 description: "Cómo funcionan los tótems del Shaman en WoW Forever: los cuatro elementos y cuándo se desbloquean, beneficios para toda la banda, Call of the Elements, Totemic Recall, Totemic Call y cada tótem por elemento."
 short: "Shaman Totems"
 updated: 2026-12-11

@@ -1,6 +1,6 @@
 ---
 title: "Ruins of Lordaeron"
-metaTitle: "Guide zu den Ruins of Lordaeron für WoW Forever: Route, Trash und Bosse"
+metaTitle: "Ruins of Lordaeron in WoW Forever: Guide zu Route, Trash und Bossen"
 description: "So spielst du die Ruins of Lordaeron in WoW Forever: der Weg hinein für beide Fraktionen, die Route in U-Form mit ihren Abkürzungen, der Trash und alle sechs Bosse."
 short: "Guide"
 updated: 2026-12-26

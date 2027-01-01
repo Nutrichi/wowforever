@@ -1,6 +1,6 @@
 ---
 title: "Aide au leveling gratuite et payante comparées"
-metaTitle: "Guides de leveling gratuits vs payants dans WoW Classic : Questie, Guidelime, RestedXP et Zygor"
+metaTitle: "Guides de leveling WoW Classic gratuits vs payants : le comparatif"
 description: "Ce que font les addons de leveling gratuits comme Questie et Guidelime, ce qu'ajoutent les guides payants comme RestedXP et Zygor, et quand chaque type d'aide a le plus de sens."
 short: "Gratuit vs payant"
 updated: 2026-09-15

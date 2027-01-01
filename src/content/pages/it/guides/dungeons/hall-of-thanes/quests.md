@@ -1,6 +1,6 @@
 ---
 title: "The Hall of Thanes"
-metaTitle: "Le missioni di The Hall of Thanes in WoW Forever: inizio, passaggi e ricompense"
+metaTitle: "Missioni di The Hall of Thanes in WoW Forever: inizio e ricompense"
 description: "Le cinque missioni di The Hall of Thanes in WoW Forever: dove inizia ognuna, la catena di Dun Morogh, cosa fare, dove consegnarla e le ricompense."
 short: "Missioni"
 updated: 2026-10-19

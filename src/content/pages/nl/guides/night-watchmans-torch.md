@@ -1,6 +1,6 @@
 ---
 title: "Night Watchman's Torch: zo krijg je hem in WoW Forever"
-metaTitle: "Night Watchman's Torch in WoW Forever: plek, nachtelijke spawn en gebruik"
+metaTitle: "Night Watchman's Torch in WoW Forever: plek, spawn en gebruik"
 description: "Zo krijg je de Night Watchman's Torch in WoW Forever: de Night Watch Guard in Duskwood, wanneer hij verschijnt, waar hij ligt, de route voor de Horde en wat de fakkel doet."
 short: "Night Watchman's Torch"
 updated: 2026-10-25

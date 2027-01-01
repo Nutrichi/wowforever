@@ -1,6 +1,6 @@
 ---
 title: "Gids voor de Totems van de Shaman in WoW Forever"
-metaTitle: "WoW Forever Shaman Totems: elke totem, Call of the Elements en Totemic Recall"
+metaTitle: "WoW Forever Shaman totems: elke totem en Call of the Elements"
 description: "Zo werken de totems van de Shaman in WoW Forever: de vier elementen en wanneer je ze vrijspeelt, buffs voor de hele raid, Call of the Elements, Totemic Recall, Totemic Call en elke totem per element."
 short: "Shaman Totems"
 updated: 2026-12-11

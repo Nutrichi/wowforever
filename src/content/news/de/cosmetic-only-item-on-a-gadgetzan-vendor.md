@@ -1,5 +1,6 @@
 ---
 title: "Ein rein kosmetischer Gegenstand taucht bei einem Händler in Gadgetzan auf"
+metaTitle: "Rein kosmetischer Gegenstand bei einem Händler in Gadgetzan"
 description: "Die Stolen Wastewander Cowl kostet 10 Gold bei Respektvoll mit Gadgetzan und ändert nur, wie der Kopf aussieht. Es ist der erste Gegenstand dieser Art in der Beta."
 date: 2026-09-23T01:30:00+02:00
 category: forever

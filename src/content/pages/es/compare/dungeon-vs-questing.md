@@ -1,6 +1,6 @@
 ---
 title: "Mazmorras o misiones mientras subes"
-metaTitle: "Mazmorras vs misiones en WoW Classic: qué sube más rápido en cada expansión"
+metaTitle: "Mazmorras vs misiones en WoW Classic: ¿qué sube más rápido?"
 description: "Cuándo son más rápidas las misiones, cuándo compensan las mazmorras y cómo cambia eso de Classic Era a MoP Classic, para jugadores en solitario, grupos, tanques y sanadores."
 short: "Mazmorras vs misiones"
 updated: 2026-09-15

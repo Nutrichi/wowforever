@@ -1,5 +1,6 @@
 ---
 title: "Un sac gratuit de 16 places grâce à l'ancienne suite de quêtes de Shockwave"
+metaTitle: "Un sac gratuit de 16 places grâce aux quêtes de Shockwave"
 description: "La suite de quêtes de Season of Discovery pour la rune de Warrior Shockwave est dans WoW Forever pour toutes les classes. À mi-chemin, vous obtenez le Red Bag, un sac gratuit de 16 places."
 date: 2026-11-19T20:50:00+01:00
 category: forever

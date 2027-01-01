@@ -155,7 +155,7 @@ const words = {
   de: {
     switch: 'Class Picker',
     title: 'Class Picker für neue Spieler',
-    metaTitle: 'WoW Forever Class Picker: Welche Klasse und Spezialisierung passt zu dir?',
+    metaTitle: 'WoW Forever Class Picker: Welche Klasse und Spec passt zu dir?',
     description: 'Neu in WoW Forever? Beantworte 14 kurze Fragen und finde die Klasse und Spezialisierung, die zu dir passen, mit unserer Wahl fürs Leveln, Dungeons, Raids, Solospiel und PvP.',
     cardText: 'Neu im Spiel? 14 kurze Fragen bestimmen deine Klasse und Spezialisierung, mit unserer Wahl fürs Leveln, Dungeons, Raids, Solospiel und PvP.',
     intro: 'Beantworte 14 kurze Fragen. Es gibt keine falschen Antworten.',

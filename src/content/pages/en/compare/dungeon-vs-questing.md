@@ -1,6 +1,6 @@
 ---
 title: "Dungeons or questing while leveling"
-metaTitle: "Dungeons vs questing in WoW Classic: which levels you faster per expansion"
+metaTitle: "Dungeons vs questing in WoW Classic: which levels you faster?"
 description: "When questing is faster, when running dungeons pays off, and how that changes from Classic Era to MoP Classic, for solo players, groups, tanks and healers."
 short: "Dungeons vs questing"
 updated: 2026-09-15

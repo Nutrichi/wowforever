@@ -1,6 +1,6 @@
 ---
 title: "Night Watchman's Torch: cómo conseguirla en WoW Forever"
-metaTitle: "Night Watchman's Torch en WoW Forever: ubicación, aparición nocturna y uso"
+metaTitle: "Night Watchman's Torch en WoW Forever: ubicación, aparición y uso"
 description: "Cómo conseguir la Night Watchman's Torch en WoW Forever: el Night Watch Guard de Duskwood, cuándo aparece, dónde está, la ruta para la Horda y qué hace la antorcha."
 short: "Night Watchman's Torch"
 updated: 2026-10-25
