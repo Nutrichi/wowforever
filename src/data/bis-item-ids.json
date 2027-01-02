@@ -38067,6 +38067,36 @@
       "id": 12756,
       "icon": "inv_pants_05",
       "quality": 4
+    },
+    "Grovekeeper Spaulders (Crafted)": {
+      "kind": "item",
+      "id": 273898,
+      "icon": "inv_shoulder_leather_raiddruidhyjalc60_d_01",
+      "quality": 4
+    },
+    "Warstrife Leggings": {
+      "kind": "item",
+      "id": 11821,
+      "icon": "inv_pants_09",
+      "quality": 3
+    },
+    "Ravasaur Hide Footpads": {
+      "kind": "item",
+      "id": 279905,
+      "icon": "inv_boots_05",
+      "quality": 3
+    },
+    "Potent Treads": {
+      "kind": "item",
+      "id": 279906,
+      "icon": "inv_boots_05",
+      "quality": 3
+    },
+    "Ancient Verdict": {
+      "kind": "item",
+      "id": 278991,
+      "icon": "inv_hammer_10",
+      "quality": 4
     }
   }
 }

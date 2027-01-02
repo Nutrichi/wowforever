@@ -5,7 +5,7 @@
  "spec": "feral-tank",
  "role": "Tank",
  "notes": "Pre-raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -13,12 +13,12 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Feralheart Faceguard",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Warbear Helm",
      "source": "Crafted"
+    },
+    {
+     "name": "Feralheart Faceguard",
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Mask of the Unforgiven",
@@ -47,16 +47,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Grovekeeper Spaulders (Crafted)",
+     "source": "Crafted with Leatherworking"
+    },
+    {
      "name": "Feralheart Pauldrons",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Highlander's Leather Shoulders",
      "source": "The League of Arathor or The Defilers (Exalted)"
-    },
-    {
-     "name": "Atal'ai Spaulders",
-     "source": "The Temple of Atal'Hakkar Balcony Bosses"
     }
    ]
   },
@@ -64,16 +64,16 @@
    "slot": "Back",
    "items": [
     {
+     "name": "Cloak of Warding",
+     "source": "Crafted"
+    },
+    {
      "name": "Stalwart Cloak",
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Howler's Furs",
      "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
-     "name": "Cloak of Warding",
-     "source": "Crafted"
     }
    ]
   },
@@ -81,12 +81,12 @@
    "slot": "Chest",
    "items": [
     {
-     "name": "Feralheart Armor",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Breastplate of Bloodthirst",
      "source": "Crafted"
+    },
+    {
+     "name": "Feralheart Armor",
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Songbird Blouse",
@@ -115,12 +115,12 @@
    "slot": "Hands",
    "items": [
     {
-     "name": "Slaghide Gauntlets",
-     "source": "Urok Doomhowl in Blackrock Spire"
-    },
-    {
      "name": "Feralheart Grips",
      "source": "Tier 0.5 quest chain"
+    },
+    {
+     "name": "Slaghide Gauntlets",
+     "source": "Urok Doomhowl in Blackrock Spire"
     },
     {
      "name": "Warden's Leather Gauntlets",
@@ -149,16 +149,16 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Warstrife Leggings",
+     "source": "General Angerforge in Blackrock Depths"
+    },
+    {
      "name": "Feralheart Legguards",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Sentinel's Lizardhide Pants",
      "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
-    },
-    {
-     "name": "Warbear Woolies",
-     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -166,16 +166,16 @@
    "slot": "Feet",
    "items": [
     {
+     "name": "Ravasaur Hide Footpads",
+     "source": "Reward from the quest Panic at the Digsite (The Shaper's Terrace)"
+    },
+    {
      "name": "Feralheart Treads",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Warden's Leather Boots",
      "source": "Crafted"
-    },
-    {
-     "name": "Boots of Ferocity",
-     "source": "Isalien in Dire Maul"
     }
    ]
   },
@@ -234,22 +234,26 @@
    "slot": "Trinket 2",
    "items": [
     {
+     "name": "Cleansed Vilebranch Medallion",
+     "source": "Reward from the quest Saving Sharpbeak"
+    },
+    {
      "name": "Talisman of Arathor",
      "source": "The League of Arathor or The Defilers"
     },
     {
      "name": "Glimmering Mithril Insignia",
      "source": "Reward from the quest Did You Lose This? in Blacksmithing"
-    },
-    {
-     "name": "Mark of Tyranny",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
   {
    "slot": "Two-Hand",
    "items": [
+    {
+     "name": "Ancient Verdict",
+     "source": "Trash in The Barrow Deeps"
+    },
     {
      "name": "Unyielding Maul",
      "source": "Gordok Tribute in Dire Maul"
@@ -279,12 +283,12 @@
    "slot": "Head",
    "items": [
     {
-     "name": "Feralheart Faceguard",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Warbear Helm",
      "source": "Crafted"
+    },
+    {
+     "name": "Feralheart Faceguard",
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Mask of the Unforgiven",
@@ -313,16 +317,16 @@
    "slot": "Shoulders",
    "items": [
     {
+     "name": "Grovekeeper Spaulders (Crafted)",
+     "source": "Crafted with Leatherworking"
+    },
+    {
      "name": "Feralheart Pauldrons",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Atal'ai Spaulders",
      "source": "The Temple of Atal'Hakkar Balcony Bosses"
-    },
-    {
-     "name": "Truestrike Shoulders",
-     "source": "Pyroguard Emberseer in Blackrock Spire"
     }
    ]
   },
@@ -330,16 +334,16 @@
    "slot": "Back",
    "items": [
     {
+     "name": "Cloak of Warding",
+     "source": "Crafted"
+    },
+    {
      "name": "Stalwart Cloak",
      "source": "Reals vendor in Booty Bay (75 Reals)"
     },
     {
      "name": "Howler's Furs",
      "source": "Reals vendor in Booty Bay (75 Reals)"
-    },
-    {
-     "name": "Cloak of Warding",
-     "source": "Crafted"
     }
    ]
   },
@@ -347,12 +351,12 @@
    "slot": "Chest",
    "items": [
     {
-     "name": "Feralheart Armor",
-     "source": "Tier 0.5 quest chain"
-    },
-    {
      "name": "Breastplate of Bloodthirst",
      "source": "Crafted"
+    },
+    {
+     "name": "Feralheart Armor",
+     "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Songbird Blouse",
@@ -381,16 +385,16 @@
    "slot": "Hands",
    "items": [
     {
+     "name": "Feralheart Grips",
+     "source": "Tier 0.5 quest chain"
+    },
+    {
      "name": "Slaghide Gauntlets",
      "source": "Urok Doomhowl in Blackrock Spire"
     },
     {
      "name": "Warden's Leather Gauntlets",
      "source": "Crafted"
-    },
-    {
-     "name": "Feralheart Grips",
-     "source": "Tier 0.5 quest chain"
     }
    ]
   },
@@ -415,16 +419,16 @@
    "slot": "Legs",
    "items": [
     {
+     "name": "Warstrife Leggings",
+     "source": "General Angerforge in Blackrock Depths"
+    },
+    {
      "name": "Feralheart Legguards",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Outrider's Lizardhide Pants",
      "source": "Silverwing Sentinels or Warsong Outriders (Exalted)"
-    },
-    {
-     "name": "Warbear Woolies",
-     "source": "Crafted with Leatherworking"
     }
    ]
   },
@@ -432,16 +436,16 @@
    "slot": "Feet",
    "items": [
     {
+     "name": "Potent Treads",
+     "source": "Reward from the quest Crystalline Elements (The Shaper's Terrace)"
+    },
+    {
      "name": "Feralheart Treads",
      "source": "Tier 0.5 quest chain"
     },
     {
      "name": "Warden's Leather Boots",
      "source": "Crafted"
-    },
-    {
-     "name": "Boots of Ferocity",
-     "source": "Isalien in Dire Maul"
     }
    ]
   },
@@ -449,16 +453,16 @@
    "slot": "Ring 1",
    "items": [
     {
+     "name": "Thrall's Resolve",
+     "source": "Reward from the quest The Princess Saved?"
+    },
+    {
      "name": "Ring of Protection",
      "source": "Reward from the quest Hidden Treasures"
     },
     {
      "name": "Band of Flesh",
      "source": "Ramstein the Gorger"
-    },
-    {
-     "name": "Naglering",
-     "source": "Golem Lord Argelmach in Blackrock Depths"
     }
    ]
   },
@@ -500,22 +504,26 @@
    "slot": "Trinket 2",
    "items": [
     {
+     "name": "Rune of the Guard Captain",
+     "source": "Reward from the quest Job Opening: Guard Captain of Revantusk Village"
+    },
+    {
      "name": "Defiler's Talisman",
      "source": "The League of Arathor or The Defilers"
     },
     {
      "name": "Glimmering Mithril Insignia",
      "source": "Reward from the quest Did You Lose This? in Blacksmithing"
-    },
-    {
-     "name": "Mark of Tyranny",
-     "source": "Reward from the quest For The Horde! or General Drakkisath's Demise"
     }
    ]
   },
   {
    "slot": "Two-Hand",
    "items": [
+    {
+     "name": "Ancient Verdict",
+     "source": "Trash in The Barrow Deeps"
+    },
     {
      "name": "Unyielding Maul",
      "source": "Gordok Tribute in Dire Maul"
