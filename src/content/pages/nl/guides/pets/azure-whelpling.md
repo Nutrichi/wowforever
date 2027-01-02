@@ -47,6 +47,6 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 - [Bronze Whelpling](/nl/guides/pets/bronze-whelpling/)
 - [Corrupted Kitten](/nl/guides/pets/corrupted-kitten/)
 - [Disgusting Oozeling](/nl/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/nl/guides/pets/father-winters-helper/)
+- [Festival Lantern](/nl/guides/pets/festival-lantern/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

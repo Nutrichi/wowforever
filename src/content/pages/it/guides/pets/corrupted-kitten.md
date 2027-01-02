@@ -49,6 +49,6 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 - [Blossoming Ancient](/it/guides/pets/blossoming-ancient/)
 - [Bronze Whelpling](/it/guides/pets/bronze-whelpling/)
 - [Disgusting Oozeling](/it/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/it/guides/pets/father-winters-helper/)
+- [Festival Lantern](/it/guides/pets/festival-lantern/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

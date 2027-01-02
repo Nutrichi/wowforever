@@ -54,6 +54,5 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 - [Cockroach](/de/guides/pets/cockroach/)
 - [Plagued Cockroach](/de/guides/pets/plagued-cockroach/)
 - [Undercity Cockroach](/de/guides/pets/undercity-cockroach/)
-- [Winter Reindeer](/de/guides/pets/winter-reindeer/)
 
 Jedes Haustier von WoW Forever, mit seiner Herkunft, steht im [Haustier-Guide](/de/guides/pets/).

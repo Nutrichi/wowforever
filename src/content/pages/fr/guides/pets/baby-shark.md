@@ -49,6 +49,6 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 - [Bronze Whelpling](/fr/guides/pets/bronze-whelpling/)
 - [Corrupted Kitten](/fr/guides/pets/corrupted-kitten/)
 - [Disgusting Oozeling](/fr/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/fr/guides/pets/father-winters-helper/)
+- [Festival Lantern](/fr/guides/pets/festival-lantern/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

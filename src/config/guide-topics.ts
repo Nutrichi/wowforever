@@ -100,7 +100,7 @@ export const topics: Topic[] = [
     featured: ['flight-paths', 'capital-city-travel', 'barbershops', 'biomes'],
     groups: [
       { key: 'travel', cards: ['flight-paths', 'capital-city-travel', 'barbershops', 'biomes'] },
-      { key: 'events', cards: ['winter-veil', 'darkmoon-faire'] },
+      { key: 'events', cards: ['darkmoon-faire', 'winter-veil'] },
       { key: 'ways', cards: ['/forever', 'races-and-classes', 'rulesets', 'hardcore', 'pvp', 'warsong-gulch', 'arathi-basin'] },
     ],
   },

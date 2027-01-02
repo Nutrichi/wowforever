@@ -3,7 +3,7 @@ title: "Pets in WoW Forever: every companion and how to get it"
 metaTitle: "WoW Forever pets: every companion pet and where to get it"
 description: "Every companion pet in the files of WoW Forever, new and from Classic: which vendor sells it, which monster drops it, which quest gives it, with a guide per pet."
 short: "Pets"
-updated: 2026-12-25
+updated: 2027-01-02
 lang: en
 faq:
   - q: "How do you summon a companion in WoW Forever?"
@@ -93,7 +93,7 @@ The list comes from the game files and the item database of WoW Forever. For pet
 | [Dark Whelpling](/guides/pets/dark-whelpling/ "wh:item=10822:q1:inv_misc_head_dragon_black") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2725">Scalding Whelp</a> (and 1 more) | Badlands and Dustwallow Marsh |
 | [Disgusting Oozeling](/guides/pets/disgusting-oozeling/ "wh:item=20769:q1:ability_creature_poison_05") | Not known yet |  |
 | [Emerald Whelpling](/guides/pets/emerald-whelpling/ "wh:item=8498:q1:inv_misc_head_dragon_green") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=741">Dreaming Whelp</a> | Swamp of Sorrows |
-| [Father Winter's Helper](/guides/pets/father-winters-helper/ "wh:item=21301:q1:inv_holiday_christmas_present_03") | Not known yet |  |
+| [Father Winter's Helper](/guides/pets/father-winters-helper/ "wh:item=21301:q1:inv_holiday_christmas_present_03") | Holiday: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Great Horned Owl](/guides/pets/great-horned-owl/ "wh:item=8500:q1:ability_eyeoftheowl") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a>, 50 silver | Darnassus |
 | [Green Wing Macaw](/guides/pets/green-wing-macaw/ "wh:item=8492:q1:spell_nature_forceofnature") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=657">Defias Pirate</a> | The Deadmines |
 | [Hawk Owl](/guides/pets/hawk-owl/ "wh:item=8501:q1:ability_eyeoftheowl") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a>, 50 silver | Darnassus |
@@ -125,13 +125,13 @@ The list comes from the game files and the item database of WoW Forever. For pet
 | [Terky](/guides/pets/terky/ "wh:item=22780:q1:inv_egg_03") | Quest: <a href="https://www.wowhead.com/forever/quest=8021">Redeem iCoke Prize Voucher</a> |  |
 | [Tiny Green Dragon](/guides/pets/tiny-green-dragon/ "wh:item=19055:q1:inv_misc_orb_01") | Not known yet |  |
 | [Tiny Red Dragon](/guides/pets/tiny-red-dragon/ "wh:item=19054:q1:inv_misc_orb_05") | Not known yet |  |
-| [Tiny Snowman](/guides/pets/tiny-snowman/ "wh:item=21309:q1:inv_misc_bag_17") | Not known yet |  |
+| [Tiny Snowman](/guides/pets/tiny-snowman/ "wh:item=21309:q1:inv_misc_bag_17") | Holiday: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Tiny Walking Bomb](/guides/pets/tiny-walking-bomb/ "wh:item=11825:q1:inv_misc_bomb_04") | Crafted: Engineering 205 |  |
 | [Tranquil Mechanical Yeti](/guides/pets/tranquil-mechanical-yeti/ "wh:item=21277:q1:ability_hunter_pet_gorilla") | Crafted: Engineering 250 |  |
 | [Tree Frog](/guides/pets/tree-frog/ "wh:item=11026:q1:inv_crate_02") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14860">Flik</a>, 1 gold 5 silver 26 copper | Elwynn Forest and Mulgore |
 | [White Kitten](/guides/pets/white-kitten/ "wh:item=8489:q1:inv_box_petcarrier_01") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8666">Lil Timmy</a>, 60 silver | Stonetalon Mountains and Stormwind City |
-| [Winter Reindeer](/guides/pets/winter-reindeer/ "wh:item=21308:q1:inv_misc_bell_01") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11870">Archibald</a> | Undercity |
-| [Winter's Little Helper](/guides/pets/winters-little-helper/ "wh:item=21305:q1:inv_holiday_christmas_present_01") | Not known yet |  |
+| [Winter Reindeer](/guides/pets/winter-reindeer/ "wh:item=21308:q1:inv_misc_bell_01") | Holiday: Feast of Winter Veil | Ironforge, Orgrimmar |
+| [Winter's Little Helper](/guides/pets/winters-little-helper/ "wh:item=21305:q1:inv_holiday_christmas_present_01") | Holiday: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Wood Frog](/guides/pets/wood-frog/ "wh:item=11027:q1:inv_crate_02") | Vendor: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14860">Flik</a>, 1 gold 5 silver 26 copper | Elwynn Forest and Mulgore |
 | [Zergling](/guides/pets/zergling/ "wh:item=281167:q3:inv_zerglingpet_c60") | Edition: Skyborne Epic Pack, Warcraft Forever Collection |  |
 

@@ -3,12 +3,12 @@ title: "Feast of Winter Veil-gids voor WoW Forever"
 metaTitle: "WoW Forever Winter Veil: data, quests, recepten, cadeaus, pets"
 description: "Alles over de Feast of Winter Veil in WoW Forever: de data, elke quest met zijn beloning, de zes willekeurige recepten, de cadeaus met de nieuwe toy, de pets, de mutsen en waar de verkopers staan."
 short: "Winter Veil"
-updated: 2026-12-29
+updated: 2027-01-02
 lang: nl
 manual: true
 faq:
   - q: "Wanneer is de Feast of Winter Veil in WoW Forever?"
-    a: "Van dinsdag 15 december 2026 tot de vroege uren van zaterdag 2 januari 2027. De cadeaus onder de boom in Ironforge en Orgrimmar gaan open vanaf 25 december."
+    a: "De eerste liep van 15 december 2026 tot de vroege uren van 2 januari 2027 en is voorbij. In Classic komt het event elk jaar terug, half december. Blizzard heeft nog geen datum voor de volgende gegeven."
   - q: "Hoe krijg ik de recepten van Winter Veil?"
     a: "Dood The Abominable Greench in Alterac Mountains voor de quest You're a Mean One... en lever daarna A Smokywood Pastures' Thank You! in bij Greatfather Winter. De Smokywood Pastures Special Gift bevat willekeurig een van zes recepten."
   - q: "Hoe krijg ik de pets van Winter Veil?"
@@ -25,11 +25,11 @@ sources:
   - name: "Warcraft Tavern, Feast of Winter Veil Holiday Event Guide"
     url: "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
 ---
-De Feast of Winter Veil is de eerste feestdag van WoW Forever. Greatfather Winter bezoekt Ironforge en Orgrimmar, goblins van Smokywood Pastures verkopen feestmaaltijden in elke hoofdstad, en een paar quests geven zes zeldzame recepten, hulst voor een rendiermount en cadeaus met pets.
+De Feast of Winter Veil was de eerste feestdag van WoW Forever. Hij eindigde op 2 januari 2027, en in Classic komt hij elk jaar in december terug. Tijdens het event bezoekt Greatfather Winter Ironforge en Orgrimmar, goblins van Smokywood Pastures verkopen feestmaaltijden in elke hoofdstad, en een paar quests geven zes zeldzame recepten, hulst voor een rendiermount en cadeaus met pets.
 
 | | |
 |---|---|
-| **Wanneer** | 15 december 2026 tot 2 januari 2027 |
+| **Wanneer** | 15 december 2026 tot 2 januari 2027, nu voorbij |
 | **Waar** | Ironforge voor de Alliance, Orgrimmar voor de Horde |
 | **Cadeaus** | onder de boom vanaf 25 december |
 | **Beste beloning** | een willekeurig recept uit <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17726"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smokywood Pastures Special Gift</a> |
@@ -75,7 +75,7 @@ De <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17726"><img
 
 De verkopers van Smokywood Pastures verkopen ook <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17200"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Gingerbread Cookie</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17201"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Egg Nog</a> voor Cooking. Het Frost Power-elixir en Winter's Might voegen Frost-schade toe, en daarom zoeken Frost Mages vooral die twee.
 
-De verkopers van algemene waren hebben ook patronen die alleen nu te koop zijn. <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34262"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Winter Boots</a> kost 50 zilver en vraagt Leatherworking 285. Voor Tailoring 250 verkopen de verkopers in de steden van de Alliance <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34319"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Red Winter Clothes</a> en die in de steden van de Horde <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34261"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Green Winter Clothes</a>.
+De verkopers van algemene waren hebben ook patronen die alleen tijdens het event te koop zijn. <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34262"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Winter Boots</a> kost 50 zilver en vraagt Leatherworking 285. Voor Tailoring 250 verkopen de verkopers in de steden van de Alliance <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34319"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Red Winter Clothes</a> en die in de steden van de Horde <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34261"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Green Winter Clothes</a>.
 
 ## Cadeaus onder de boom
 
@@ -110,7 +110,7 @@ Smokywood Pastures staat in elke hoofdstad: goblins van Jinglepocket voor de All
 | **Thunder Bluff** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13431">Whulwert Copperpinch</a> | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13432">Seersa Copperpinch</a> |
 | **Undercity** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13430">Jaycrue Copperpinch</a> | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13429">Nardstrum Copperpinch</a> |
 
-De verkopers van algemene waren verkopen <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17202"><img class="wf-wh__icon" src="/wh/inv_ammo_snowball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowball</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17194"><img class="wf-wh__icon" src="/wh/inv_misc_bag_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spices</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17196"><img class="wf-wh__icon" src="/wh/inv_drink_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spirits</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17344"><img class="wf-wh__icon" src="/wh/inv_misc_food_61.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Candy Cane</a> en drie soorten inpakpapier die alleen nu te koop zijn: <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17303"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blue Ribboned Wrapping Paper</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17304"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Ribboned Wrapping Paper</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17307"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Purple Ribboned Wrapping Paper</a>.
+De verkopers van algemene waren verkopen <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17202"><img class="wf-wh__icon" src="/wh/inv_ammo_snowball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowball</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17194"><img class="wf-wh__icon" src="/wh/inv_misc_bag_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spices</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17196"><img class="wf-wh__icon" src="/wh/inv_drink_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spirits</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17344"><img class="wf-wh__icon" src="/wh/inv_misc_food_61.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Candy Cane</a> en drie soorten inpakpapier die alleen tijdens het event te koop zijn: <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17303"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blue Ribboned Wrapping Paper</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17304"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Ribboned Wrapping Paper</a> en <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17307"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Purple Ribboned Wrapping Paper</a>.
 
 ## Mutsen, sneeuwballen en de Wondervolt
 

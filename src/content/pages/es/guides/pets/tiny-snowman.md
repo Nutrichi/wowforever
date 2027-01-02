@@ -1,14 +1,14 @@
 ---
 title: "Tiny Snowman: cómo conseguir la mascota en WoW Forever"
 metaTitle: "Cómo conseguir Tiny Snowman en WoW Forever"
-description: "Tiny Snowman es una mascota de compañía de Classic que vuelve en World of Warcraft: Forever."
+description: "Tiny Snowman es una mascota de compañía de Classic que vuelve en World of Warcraft: Forever. Sale del Gaily Wrapped Present de Winter Veil."
 short: "Tiny Snowman"
-updated: 2026-09-30
+updated: 2027-01-02
 lang: es
 manual: true
 faq:
   - q: "¿Cómo se consigue Tiny Snowman en WoW Forever?"
-    a: "Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren."
+    a: "Sale del Gaily Wrapped Present bajo el árbol de Ironforge y Orgrimmar durante Winter Veil. El regalo pide nivel 20 y contiene una de cuatro mascotas. El primer Winter Veil terminó el 2 de enero de 2027."
   - q: "¿Es Tiny Snowman nueva en WoW Forever?"
     a: "No. Tiny Snowman ya estaba en Classic y vuelve en WoW Forever."
 sources:
@@ -26,13 +26,16 @@ Tiny Snowman es una mascota de compañía de Classic que vuelve en World of Warc
 | | |
 |---|---|
 | Objeto | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21309"><img class="wf-wh__icon" src="/wh/inv_misc_bag_17.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowman Kit</a> |
-| Origen | Aún no se sabe |
+| Origen | Festividad: Feast of Winter Veil |
+| Dónde | Ironforge, Orgrimmar |
 | Nueva en Forever | no, de Classic |
 | Para toda la cuenta | sí, según los datos del juego |
 
 ## Cómo conseguirla
 
-Los archivos del juego WoW Forever contienen esta mascota, pero aún no se sabe de dónde sale. Esta página se actualizará en cuanto los jugadores lo encuentren.
+Sale del <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21310"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gaily Wrapped Present</a> de Winter Veil. Es uno de los regalos bajo el árbol de Ironforge y Orgrimmar. Pide nivel 20, se abre a partir del 25 de diciembre y contiene una de cuatro mascotas, cada una más o menos una de cada cuatro veces.
+
+El primer Winter Veil terminó el 2 de enero de 2027, así que toca esperar al próximo. Todo sobre el evento está en la [guía de Winter Veil](/es/guides/winter-veil/).
 
 ## Qué cambió desde Classic
 
@@ -42,13 +45,8 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 
 ## Más mascotas del mismo origen
 
-- [Albino Snapjaw](/es/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/es/guides/pets/azure-whelpling/)
-- [Azurky](/es/guides/pets/azurky/)
-- [Baby Shark](/es/guides/pets/baby-shark/)
-- [Blossoming Ancient](/es/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/es/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/es/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/es/guides/pets/disgusting-oozeling/)
+- [Father Winter's Helper](/es/guides/pets/father-winters-helper/)
+- [Winter Reindeer](/es/guides/pets/winter-reindeer/)
+- [Winter's Little Helper](/es/guides/pets/winters-little-helper/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

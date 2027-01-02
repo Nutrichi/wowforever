@@ -54,6 +54,5 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 - [Cockroach](/it/guides/pets/cockroach/)
 - [Plagued Cockroach](/it/guides/pets/plagued-cockroach/)
 - [Undercity Cockroach](/it/guides/pets/undercity-cockroach/)
-- [Winter Reindeer](/it/guides/pets/winter-reindeer/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

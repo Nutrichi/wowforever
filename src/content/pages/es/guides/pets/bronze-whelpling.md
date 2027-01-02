@@ -47,6 +47,6 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 - [Blossoming Ancient](/es/guides/pets/blossoming-ancient/)
 - [Corrupted Kitten](/es/guides/pets/corrupted-kitten/)
 - [Disgusting Oozeling](/es/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/es/guides/pets/father-winters-helper/)
+- [Festival Lantern](/es/guides/pets/festival-lantern/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

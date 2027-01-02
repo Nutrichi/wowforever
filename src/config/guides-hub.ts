@@ -161,7 +161,7 @@ export const hubCategories: HubCategory[] = [
       { key: 'warsong-gulch', image: '2026-09-21-wow-forever-ashenvale.jpg', isNew: true },
       { key: 'arathi-basin', image: '2026-10-07-wow-forever-pvp-pane.jpg', isNew: true },
       // Feast of Winter Veil: quests, recepten, cadeaus, pets (15 december 2026).
-      { key: 'winter-veil', image: '2026-10-31-wow-forever-dun-morogh-snow.jpg', isNew: true },
+      { key: 'winter-veil', image: '2026-10-31-wow-forever-dun-morogh-snow.jpg' },
       // Darkmoon Faire: data, Sayge, tickets, decks (10 november 2026).
       { key: 'darkmoon-faire', image: '2026-11-09-wow-forever-darkmoon-faire-sayge.jpg', isNew: true },
       { key: 'flight-paths', image: '2026-09-28-wow-forever-flight-and-ship-routes-map.jpg' },

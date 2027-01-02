@@ -1,14 +1,14 @@
 ---
 title: "Winter's Little Helper : comment obtenir la mascotte dans WoW Forever"
 metaTitle: "Comment obtenir Winter's Little Helper dans WoW Forever"
-description: "Winter's Little Helper est une mascotte de compagnie de Classic qui revient dans World of Warcraft: Forever."
+description: "Winter's Little Helper est une mascotte de compagnie de Classic qui revient dans World of Warcraft: Forever. Elle vient du Gaily Wrapped Present de Winter Veil."
 short: "Winter's Little Helper"
-updated: 2026-09-30
+updated: 2027-01-02
 lang: fr
 manual: true
 faq:
   - q: "Comment obtenir Winter's Little Helper dans WoW Forever ?"
-    a: "Les fichiers du jeu WoW Forever contiennent cette mascotte, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront."
+    a: "Elle vient du Gaily Wrapped Present sous le sapin d'Ironforge et d'Orgrimmar pendant Winter Veil. Le cadeau demande le niveau 20 et contient une des quatre mascottes. La première Winter Veil s'est terminée le 2 janvier 2027."
   - q: "Winter's Little Helper est-elle nouvelle dans WoW Forever ?"
     a: "Non. Winter's Little Helper existait déjà dans Classic et revient dans WoW Forever."
 sources:
@@ -26,13 +26,16 @@ Winter's Little Helper est une mascotte de compagnie de Classic qui revient dans
 | | |
 |---|---|
 | Objet | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21305"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Red Helper Box</a> |
-| Source | Pas encore connue |
+| Source | Fête: Feast of Winter Veil |
+| Où | Ironforge, Orgrimmar |
 | Nouvelle dans Forever | non, de Classic |
 | Pour tout le compte | oui, selon les données du jeu |
 
 ## Comment l'obtenir
 
-Les fichiers du jeu WoW Forever contiennent cette mascotte, mais on ne sait pas encore d'où elle vient. Cette page sera mise à jour dès que les joueurs le trouveront.
+Elle vient du <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21310"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gaily Wrapped Present</a> de Winter Veil. C'est un des cadeaux sous le sapin d'Ironforge et d'Orgrimmar. Il demande le niveau 20, s'ouvre à partir du 25 décembre et contient une des quatre mascottes, chacune environ une fois sur quatre.
+
+La première Winter Veil s'est terminée le 2 janvier 2027, il faut donc attendre la prochaine. Tout sur l'événement se trouve dans le [guide de Winter Veil](/fr/guides/winter-veil/).
 
 ## Ce qui a changé depuis Classic
 
@@ -42,13 +45,8 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 
 ## Autres mascottes de même source
 
-- [Albino Snapjaw](/fr/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/fr/guides/pets/azure-whelpling/)
-- [Azurky](/fr/guides/pets/azurky/)
-- [Baby Shark](/fr/guides/pets/baby-shark/)
-- [Blossoming Ancient](/fr/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/fr/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/fr/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/fr/guides/pets/disgusting-oozeling/)
+- [Father Winter's Helper](/fr/guides/pets/father-winters-helper/)
+- [Tiny Snowman](/fr/guides/pets/tiny-snowman/)
+- [Winter Reindeer](/fr/guides/pets/winter-reindeer/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

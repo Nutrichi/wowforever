@@ -48,6 +48,6 @@ The game data marks the pet as account-wide: learned once, it would be there for
 - [Bronze Whelpling](/guides/pets/bronze-whelpling/)
 - [Corrupted Kitten](/guides/pets/corrupted-kitten/)
 - [Disgusting Oozeling](/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/guides/pets/father-winters-helper/)
+- [Festival Lantern](/guides/pets/festival-lantern/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

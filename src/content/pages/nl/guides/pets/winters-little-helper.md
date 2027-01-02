@@ -1,14 +1,14 @@
 ---
 title: "Winter's Little Helper: zo krijg je de pet in WoW Forever"
 metaTitle: "Zo krijg je Winter's Little Helper in WoW Forever"
-description: "Winter's Little Helper is een companion pet uit Classic die terugkomt in World of Warcraft: Forever."
+description: "Winter's Little Helper is een companion pet uit Classic die terugkomt in World of Warcraft: Forever. Hij komt uit het Gaily Wrapped Present van Winter Veil."
 short: "Winter's Little Helper"
-updated: 2026-09-30
+updated: 2027-01-02
 lang: nl
 manual: true
 faq:
   - q: "Hoe krijg je Winter's Little Helper in WoW Forever?"
-    a: "De spelbestanden van WoW Forever bevatten deze pet, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden."
+    a: "Hij komt uit het Gaily Wrapped Present onder de boom in Ironforge en Orgrimmar tijdens Winter Veil. Het cadeau vraagt level 20 en bevat een van vier pets. De eerste Winter Veil eindigde op 2 januari 2027."
   - q: "Is Winter's Little Helper nieuw in WoW Forever?"
     a: "Nee. Winter's Little Helper zat al in Classic en komt terug in WoW Forever."
 sources:
@@ -26,13 +26,16 @@ Winter's Little Helper is een companion pet uit Classic die terugkomt in World o
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21305"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Red Helper Box</a> |
-| Bron | Nog niet bekend |
+| Bron | Feestdag: Feast of Winter Veil |
+| Waar | Ironforge, Orgrimmar |
 | Nieuw in Forever | nee, uit Classic |
 | Voor het hele account | ja, volgens de spelgegevens |
 
 ## Zo krijg je hem
 
-De spelbestanden van WoW Forever bevatten deze pet, maar waar hij vandaan komt, is nog niet bekend. Deze pagina wordt bijgewerkt zodra spelers het vinden.
+Hij komt uit het <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21310"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gaily Wrapped Present</a> van Winter Veil. Dat is een van de cadeaus onder de boom in Ironforge en Orgrimmar. Het vraagt level 20, gaat open vanaf 25 december en bevat een van vier pets, elk ongeveer een keer op vier.
+
+De eerste Winter Veil eindigde op 2 januari 2027, dus je moet wachten op de volgende. Alles over het event staat in de [Winter Veil-gids](/nl/guides/winter-veil/).
 
 ## Wat er veranderde sinds Classic
 
@@ -42,13 +45,8 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 
 ## Meer pets uit dezelfde bron
 
-- [Albino Snapjaw](/nl/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/nl/guides/pets/azure-whelpling/)
-- [Azurky](/nl/guides/pets/azurky/)
-- [Baby Shark](/nl/guides/pets/baby-shark/)
-- [Blossoming Ancient](/nl/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/nl/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/nl/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/nl/guides/pets/disgusting-oozeling/)
+- [Father Winter's Helper](/nl/guides/pets/father-winters-helper/)
+- [Tiny Snowman](/nl/guides/pets/tiny-snowman/)
+- [Winter Reindeer](/nl/guides/pets/winter-reindeer/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

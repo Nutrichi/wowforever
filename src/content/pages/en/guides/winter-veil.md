@@ -3,11 +3,11 @@ title: "Feast of Winter Veil guide for WoW Forever"
 metaTitle: "WoW Forever Winter Veil: dates, quests, recipes, presents, pets"
 description: "Everything about the Feast of Winter Veil in WoW Forever: the dates, every quest with its reward, the six random recipes, the presents with the new toy, the pets, the hats and where the vendors stand."
 short: "Winter Veil"
-updated: 2026-12-29
+updated: 2027-01-02
 lang: en
 faq:
   - q: "When is the Feast of Winter Veil in WoW Forever?"
-    a: "From Tuesday 15 December 2026 until the early hours of Saturday 2 January 2027. The presents under the tree in Ironforge and Orgrimmar can be opened from 25 December."
+    a: "The first one ran from 15 December 2026 to the early hours of 2 January 2027 and is over. In Classic the event comes back every year in mid-December. Blizzard has not given a date for the next one yet."
   - q: "How do I get the Winter Veil recipes?"
     a: "Kill The Abominable Greench in Alterac Mountains for the quest You're a Mean One..., then turn in A Smokywood Pastures' Thank You! at Greatfather Winter. The Smokywood Pastures Special Gift holds one of six recipes at random."
   - q: "How do I get the Winter Veil pets?"
@@ -24,11 +24,11 @@ sources:
   - name: "Warcraft Tavern, Feast of Winter Veil Holiday Event Guide"
     url: "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
 ---
-The Feast of Winter Veil is the first holiday of WoW Forever. Greatfather Winter visits Ironforge and Orgrimmar, goblins of Smokywood Pastures sell holiday food in every capital, and a few quests give six rare recipes, holly for a reindeer mount and presents with pets.
+The Feast of Winter Veil was the first holiday of WoW Forever. It ended on 2 January 2027, and in Classic it comes back every December. During the event, Greatfather Winter visits Ironforge and Orgrimmar, goblins of Smokywood Pastures sell holiday food in every capital, and a few quests give six rare recipes, holly for a reindeer mount and presents with pets.
 
 | | |
 |---|---|
-| **When** | 15 December 2026 to 2 January 2027 |
+| **When** | 15 December 2026 to 2 January 2027, now over |
 | **Where** | Ironforge for the Alliance, Orgrimmar for the Horde |
 | **Presents** | under the tree from 25 December |
 | **Best reward** | a random recipe from <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17726"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smokywood Pastures Special Gift</a> |
@@ -74,7 +74,7 @@ The <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17726"><im
 
 The Smokywood Pastures vendors also sell <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17200"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Gingerbread Cookie</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17201"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Egg Nog</a> for Cooking. The Frost Power elixir and Winter's Might add Frost damage, which makes them the two Frost Mages look for.
 
-The general goods vendors also have patterns that are only sold now. <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34262"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Winter Boots</a> costs 50 silver and needs Leatherworking 285. For Tailoring 250, vendors in the Alliance cities sell <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34319"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Red Winter Clothes</a> and those in the Horde cities <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34261"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Green Winter Clothes</a>.
+The general goods vendors also have patterns that are only sold during the event. <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34262"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Winter Boots</a> costs 50 silver and needs Leatherworking 285. For Tailoring 250, vendors in the Alliance cities sell <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34319"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Red Winter Clothes</a> and those in the Horde cities <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34261"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Green Winter Clothes</a>.
 
 ## Presents under the tree
 
@@ -109,7 +109,7 @@ Smokywood Pastures stands in every capital: Jinglepocket goblins for the Allianc
 | **Thunder Bluff** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13431">Whulwert Copperpinch</a> | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13432">Seersa Copperpinch</a> |
 | **Undercity** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13430">Jaycrue Copperpinch</a> | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13429">Nardstrum Copperpinch</a> |
 
-The general goods vendors sell <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17202"><img class="wf-wh__icon" src="/wh/inv_ammo_snowball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowball</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17194"><img class="wf-wh__icon" src="/wh/inv_misc_bag_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spices</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17196"><img class="wf-wh__icon" src="/wh/inv_drink_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spirits</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17344"><img class="wf-wh__icon" src="/wh/inv_misc_food_61.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Candy Cane</a> and three kinds of wrapping paper that are only sold now: <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17303"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blue Ribboned Wrapping Paper</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17304"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Ribboned Wrapping Paper</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17307"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Purple Ribboned Wrapping Paper</a>.
+The general goods vendors sell <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17202"><img class="wf-wh__icon" src="/wh/inv_ammo_snowball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowball</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17194"><img class="wf-wh__icon" src="/wh/inv_misc_bag_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spices</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17196"><img class="wf-wh__icon" src="/wh/inv_drink_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spirits</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17344"><img class="wf-wh__icon" src="/wh/inv_misc_food_61.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Candy Cane</a> and three kinds of wrapping paper that are only sold during the event: <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17303"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blue Ribboned Wrapping Paper</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17304"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Ribboned Wrapping Paper</a> and <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17307"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Purple Ribboned Wrapping Paper</a>.
 
 ## Hats, snowballs and the Wondervolt
 

@@ -1,14 +1,14 @@
 ---
 title: "Father Winter's Helper: come ottenere la mascotte in WoW Forever"
 metaTitle: "Come ottenere Father Winter's Helper in WoW Forever"
-description: "Father Winter's Helper è una mascotte da compagnia di Classic che torna in World of Warcraft: Forever."
+description: "Father Winter's Helper è una mascotte da compagnia di Classic che torna in World of Warcraft: Forever. Viene dal Gaily Wrapped Present di Winter Veil."
 short: "Father Winter's Helper"
-updated: 2026-09-30
+updated: 2027-01-02
 lang: it
 manual: true
 faq:
   - q: "Come si ottiene Father Winter's Helper in WoW Forever?"
-    a: "I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno."
+    a: "Viene dal Gaily Wrapped Present sotto l'albero di Ironforge e Orgrimmar durante Winter Veil. Il regalo richiede il livello 20 e contiene una di quattro mascotte. La prima Winter Veil è finita il 2 gennaio 2027."
   - q: "Father Winter's Helper è nuova in WoW Forever?"
     a: "No. Father Winter's Helper c'era già in Classic e torna in WoW Forever."
 sources:
@@ -26,13 +26,16 @@ Father Winter's Helper è una mascotte da compagnia di Classic che torna in Worl
 | | |
 |---|---|
 | Oggetto | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21301"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Helper Box</a> |
-| Fonte | Non ancora noto |
+| Fonte | Festività: Feast of Winter Veil |
+| Dove | Ironforge, Orgrimmar |
 | Nuova in Forever | no, da Classic |
 | Per tutto l'account | sì, secondo i dati del gioco |
 
 ## Come ottenerla
 
-I file di gioco di WoW Forever contengono questa mascotte, ma da dove venga non è ancora noto. Questa pagina verrà aggiornata appena i giocatori lo scopriranno.
+Viene dal <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21310"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gaily Wrapped Present</a> di Winter Veil. È uno dei regali sotto l'albero di Ironforge e Orgrimmar. Richiede il livello 20, si apre dal 25 dicembre e contiene una di quattro mascotte, ciascuna circa una volta su quattro.
+
+La prima Winter Veil è finita il 2 gennaio 2027, quindi bisogna aspettare la prossima. Tutto sull'evento è nella [guida a Winter Veil](/it/guides/winter-veil/).
 
 ## Cosa è cambiato da Classic
 
@@ -42,13 +45,8 @@ I dati del gioco segnano la mascotte come valida per tutto l'account: imparata u
 
 ## Altre mascotte dalla stessa fonte
 
-- [Albino Snapjaw](/it/guides/pets/albino-snapjaw/)
-- [Azure Whelpling](/it/guides/pets/azure-whelpling/)
-- [Azurky](/it/guides/pets/azurky/)
-- [Baby Shark](/it/guides/pets/baby-shark/)
-- [Blossoming Ancient](/it/guides/pets/blossoming-ancient/)
-- [Bronze Whelpling](/it/guides/pets/bronze-whelpling/)
-- [Corrupted Kitten](/it/guides/pets/corrupted-kitten/)
-- [Disgusting Oozeling](/it/guides/pets/disgusting-oozeling/)
+- [Tiny Snowman](/it/guides/pets/tiny-snowman/)
+- [Winter Reindeer](/it/guides/pets/winter-reindeer/)
+- [Winter's Little Helper](/it/guides/pets/winters-little-helper/)
 
 Ogni mascotte di WoW Forever, con la sua provenienza, è nella [guida alle mascotte](/it/guides/pets/).

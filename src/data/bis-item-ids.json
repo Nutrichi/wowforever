@@ -38061,6 +38061,12 @@
       "id": 279258,
       "icon": "inv_10_inscription_runedwrithebark_color1",
       "quality": 3
+    },
+    "Leggings of Arcana": {
+      "kind": "item",
+      "id": 12756,
+      "icon": "inv_pants_05",
+      "quality": 4
     }
   }
 }

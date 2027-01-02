@@ -47,6 +47,6 @@ Die Spieldaten führen das Haustier als accountweit: einmal gelernt, wäre es f�
 - [Blossoming Ancient](/de/guides/pets/blossoming-ancient/)
 - [Corrupted Kitten](/de/guides/pets/corrupted-kitten/)
 - [Disgusting Oozeling](/de/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/de/guides/pets/father-winters-helper/)
+- [Festival Lantern](/de/guides/pets/festival-lantern/)
 
 Jedes Haustier von WoW Forever, mit seiner Herkunft, steht im [Haustier-Guide](/de/guides/pets/).

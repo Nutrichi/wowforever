@@ -3,12 +3,12 @@ title: "Guide de la Feast of Winter Veil pour WoW Forever"
 metaTitle: "WoW Forever Winter Veil : dates, quêtes, recettes, cadeaux, mascottes"
 description: "Tout sur la Feast of Winter Veil dans WoW Forever : les dates, chaque quête et sa récompense, les six recettes aléatoires, les cadeaux et leur nouveau jouet, les mascottes, les bonnets et l'emplacement des marchands."
 short: "Winter Veil"
-updated: 2026-12-29
+updated: 2027-01-02
 lang: fr
 manual: true
 faq:
   - q: "Quand a lieu la Feast of Winter Veil dans WoW Forever ?"
-    a: "Du mardi 15 décembre 2026 jusqu'aux premières heures du samedi 2 janvier 2027. Les cadeaux sous le sapin d'Ironforge et d'Orgrimmar s'ouvrent à partir du 25 décembre."
+    a: "La première a duré du 15 décembre 2026 aux premières heures du 2 janvier 2027 et elle est terminée. Dans Classic, l'événement revient chaque année à la mi-décembre. Blizzard n'a pas encore donné de date pour la prochaine."
   - q: "Comment obtenir les recettes de Winter Veil ?"
     a: "Tuez The Abominable Greench dans Alterac Mountains pour la quête You're a Mean One..., puis rendez A Smokywood Pastures' Thank You! à Greatfather Winter. Le Smokywood Pastures Special Gift contient une des six recettes au hasard."
   - q: "Comment obtenir les mascottes de Winter Veil ?"
@@ -25,11 +25,11 @@ sources:
   - name: "Warcraft Tavern, Feast of Winter Veil Holiday Event Guide"
     url: "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/"
 ---
-La Feast of Winter Veil est la première fête de WoW Forever. Greatfather Winter rend visite à Ironforge et Orgrimmar, les gobelins de Smokywood Pastures vendent des mets de fête dans chaque capitale, et quelques quêtes donnent six recettes rares, du houx pour une monture renne et des cadeaux avec des mascottes.
+La Feast of Winter Veil a été la première fête de WoW Forever. Elle s'est terminée le 2 janvier 2027, et dans Classic elle revient chaque année en décembre. Pendant l'événement, Greatfather Winter rend visite à Ironforge et Orgrimmar, les gobelins de Smokywood Pastures vendent des mets de fête dans chaque capitale, et quelques quêtes donnent six recettes rares, du houx pour une monture renne et des cadeaux avec des mascottes.
 
 | | |
 |---|---|
-| **Quand** | du 15 décembre 2026 au 2 janvier 2027 |
+| **Quand** | du 15 décembre 2026 au 2 janvier 2027, terminée |
 | **Où** | Ironforge pour l'Alliance, Orgrimmar pour la Horde |
 | **Cadeaux** | sous le sapin à partir du 25 décembre |
 | **Meilleure récompense** | une recette au hasard du <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17726"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Smokywood Pastures Special Gift</a> |
@@ -75,7 +75,7 @@ Le <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17726"><img
 
 Les marchands de Smokywood Pastures vendent aussi <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17200"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Gingerbread Cookie</a> et <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17201"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Recipe: Egg Nog</a> pour Cooking. L'élixir Frost Power et Winter's Might ajoutent des dégâts de Frost, et ce sont donc les deux que cherchent les Frost Mages.
 
-Les marchands de marchandises ont aussi des patrons vendus uniquement maintenant. <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34262"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Winter Boots</a> coûte 50 pa et demande Leatherworking 285. Pour Tailoring 250, les marchands des villes de l'Alliance vendent <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34319"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Red Winter Clothes</a> et ceux des villes de la Horde <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34261"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Green Winter Clothes</a>.
+Les marchands de marchandises ont aussi des patrons vendus uniquement pendant l'événement. <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34262"><img class="wf-wh__icon" src="/wh/inv_scroll_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Winter Boots</a> coûte 50 pa et demande Leatherworking 285. Pour Tailoring 250, les marchands des villes de l'Alliance vendent <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34319"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Red Winter Clothes</a> et ceux des villes de la Horde <a class="wf-wh wf-q2" href="https://www.wowhead.com/forever/item=34261"><img class="wf-wh__icon" src="/wh/inv_scroll_06.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Pattern: Green Winter Clothes</a>.
 
 ## Les cadeaux sous le sapin
 
@@ -110,7 +110,7 @@ Smokywood Pastures est présent dans chaque capitale : les gobelins Jinglepocket
 | **Thunder Bluff** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13431">Whulwert Copperpinch</a> | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13432">Seersa Copperpinch</a> |
 | **Undercity** | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13430">Jaycrue Copperpinch</a> | <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=13429">Nardstrum Copperpinch</a> |
 
-Les marchands de marchandises vendent <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17202"><img class="wf-wh__icon" src="/wh/inv_ammo_snowball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowball</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17194"><img class="wf-wh__icon" src="/wh/inv_misc_bag_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spices</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17196"><img class="wf-wh__icon" src="/wh/inv_drink_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spirits</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17344"><img class="wf-wh__icon" src="/wh/inv_misc_food_61.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Candy Cane</a> et trois papiers cadeaux vendus uniquement maintenant : <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17303"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blue Ribboned Wrapping Paper</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17304"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Ribboned Wrapping Paper</a> et <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17307"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Purple Ribboned Wrapping Paper</a>.
+Les marchands de marchandises vendent <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17202"><img class="wf-wh__icon" src="/wh/inv_ammo_snowball.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Snowball</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17194"><img class="wf-wh__icon" src="/wh/inv_misc_bag_11.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spices</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17196"><img class="wf-wh__icon" src="/wh/inv_drink_10.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Holiday Spirits</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17344"><img class="wf-wh__icon" src="/wh/inv_misc_food_61.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Candy Cane</a> et trois papiers cadeaux vendus uniquement pendant l'événement : <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17303"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_03.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Blue Ribboned Wrapping Paper</a>, <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17304"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Green Ribboned Wrapping Paper</a> et <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=17307"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_wrapping_02.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Purple Ribboned Wrapping Paper</a>.
 
 ## Bonnets, boules de neige et Wondervolt
 

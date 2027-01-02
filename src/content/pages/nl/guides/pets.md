@@ -3,7 +3,7 @@ title: "Pets in WoW Forever: elke companion en hoe je hem krijgt"
 metaTitle: "Pets in WoW Forever: elke companion pet en waar je hem haalt"
 description: "Elke companion pet in de bestanden van WoW Forever, nieuw en uit Classic: welke verkoper hem verkoopt, welk monster hem laat vallen, welke quest hem geeft, met een gids per pet."
 short: "Pets"
-updated: 2026-12-25
+updated: 2027-01-02
 lang: nl
 manual: true
 faq:
@@ -94,7 +94,7 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets 
 | [Dark Whelpling](/nl/guides/pets/dark-whelpling/ "wh:item=10822:q1:inv_misc_head_dragon_black") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2725">Scalding Whelp</a> (en nog 1) | Badlands en Dustwallow Marsh |
 | [Disgusting Oozeling](/nl/guides/pets/disgusting-oozeling/ "wh:item=20769:q1:ability_creature_poison_05") | Nog niet bekend |  |
 | [Emerald Whelpling](/nl/guides/pets/emerald-whelpling/ "wh:item=8498:q1:inv_misc_head_dragon_green") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=741">Dreaming Whelp</a> | Swamp of Sorrows |
-| [Father Winter's Helper](/nl/guides/pets/father-winters-helper/ "wh:item=21301:q1:inv_holiday_christmas_present_03") | Nog niet bekend |  |
+| [Father Winter's Helper](/nl/guides/pets/father-winters-helper/ "wh:item=21301:q1:inv_holiday_christmas_present_03") | Feestdag: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Great Horned Owl](/nl/guides/pets/great-horned-owl/ "wh:item=8500:q1:ability_eyeoftheowl") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a>, 50 zilver | Darnassus |
 | [Green Wing Macaw](/nl/guides/pets/green-wing-macaw/ "wh:item=8492:q1:spell_nature_forceofnature") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=657">Defias Pirate</a> | The Deadmines |
 | [Hawk Owl](/nl/guides/pets/hawk-owl/ "wh:item=8501:q1:ability_eyeoftheowl") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a>, 50 zilver | Darnassus |
@@ -126,13 +126,13 @@ De lijst komt uit de spelbestanden en de itemdatabase van WoW Forever. Bij pets 
 | [Terky](/nl/guides/pets/terky/ "wh:item=22780:q1:inv_egg_03") | Quest: <a href="https://www.wowhead.com/forever/quest=8021">Redeem iCoke Prize Voucher</a> |  |
 | [Tiny Green Dragon](/nl/guides/pets/tiny-green-dragon/ "wh:item=19055:q1:inv_misc_orb_01") | Nog niet bekend |  |
 | [Tiny Red Dragon](/nl/guides/pets/tiny-red-dragon/ "wh:item=19054:q1:inv_misc_orb_05") | Nog niet bekend |  |
-| [Tiny Snowman](/nl/guides/pets/tiny-snowman/ "wh:item=21309:q1:inv_misc_bag_17") | Nog niet bekend |  |
+| [Tiny Snowman](/nl/guides/pets/tiny-snowman/ "wh:item=21309:q1:inv_misc_bag_17") | Feestdag: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Tiny Walking Bomb](/nl/guides/pets/tiny-walking-bomb/ "wh:item=11825:q1:inv_misc_bomb_04") | Gemaakt: Engineering 205 |  |
 | [Tranquil Mechanical Yeti](/nl/guides/pets/tranquil-mechanical-yeti/ "wh:item=21277:q1:ability_hunter_pet_gorilla") | Gemaakt: Engineering 250 |  |
 | [Tree Frog](/nl/guides/pets/tree-frog/ "wh:item=11026:q1:inv_crate_02") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14860">Flik</a>, 1 goud en 5 zilver en 26 koper | Elwynn Forest en Mulgore |
 | [White Kitten](/nl/guides/pets/white-kitten/ "wh:item=8489:q1:inv_box_petcarrier_01") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8666">Lil Timmy</a>, 60 zilver | Stonetalon Mountains en Stormwind City |
-| [Winter Reindeer](/nl/guides/pets/winter-reindeer/ "wh:item=21308:q1:inv_misc_bell_01") | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11870">Archibald</a> | Undercity |
-| [Winter's Little Helper](/nl/guides/pets/winters-little-helper/ "wh:item=21305:q1:inv_holiday_christmas_present_01") | Nog niet bekend |  |
+| [Winter Reindeer](/nl/guides/pets/winter-reindeer/ "wh:item=21308:q1:inv_misc_bell_01") | Feestdag: Feast of Winter Veil | Ironforge, Orgrimmar |
+| [Winter's Little Helper](/nl/guides/pets/winters-little-helper/ "wh:item=21305:q1:inv_holiday_christmas_present_01") | Feestdag: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Wood Frog](/nl/guides/pets/wood-frog/ "wh:item=11027:q1:inv_crate_02") | Verkoper: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14860">Flik</a>, 1 goud en 5 zilver en 26 koper | Elwynn Forest en Mulgore |
 | [Zergling](/nl/guides/pets/zergling/ "wh:item=281167:q3:inv_zerglingpet_c60") | Editie: Skyborne Epic Pack, Warcraft Forever Collection |  |
 

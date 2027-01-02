@@ -54,6 +54,5 @@ Los datos del juego marcan la mascota como de toda la cuenta: aprendida una vez,
 - [Cockroach](/es/guides/pets/cockroach/)
 - [Plagued Cockroach](/es/guides/pets/plagued-cockroach/)
 - [Undercity Cockroach](/es/guides/pets/undercity-cockroach/)
-- [Winter Reindeer](/es/guides/pets/winter-reindeer/)
 
 Cada mascota de WoW Forever, con su origen, está en la [guía de mascotas](/es/guides/pets/).

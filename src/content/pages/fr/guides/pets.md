@@ -3,7 +3,7 @@ title: "Mascottes dans WoW Forever : chaque compagnon et comment l'obtenir"
 metaTitle: "Mascottes de WoW Forever : chaque compagnon et où l'obtenir"
 description: "Chaque mascotte de compagnie des fichiers de WoW Forever, nouvelle ou de Classic : quel marchand la vend, quel monstre la laisse tomber, quelle quête la donne, avec un guide par mascotte."
 short: "Mascottes"
-updated: 2026-12-25
+updated: 2027-01-02
 lang: fr
 manual: true
 faq:
@@ -94,7 +94,7 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour l
 | [Dark Whelpling](/fr/guides/pets/dark-whelpling/ "wh:item=10822:q1:inv_misc_head_dragon_black") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=2725">Scalding Whelp</a> (et 1 autres) | Badlands et Dustwallow Marsh |
 | [Disgusting Oozeling](/fr/guides/pets/disgusting-oozeling/ "wh:item=20769:q1:ability_creature_poison_05") | Pas encore connue |  |
 | [Emerald Whelpling](/fr/guides/pets/emerald-whelpling/ "wh:item=8498:q1:inv_misc_head_dragon_green") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=741">Dreaming Whelp</a> | Swamp of Sorrows |
-| [Father Winter's Helper](/fr/guides/pets/father-winters-helper/ "wh:item=21301:q1:inv_holiday_christmas_present_03") | Pas encore connue |  |
+| [Father Winter's Helper](/fr/guides/pets/father-winters-helper/ "wh:item=21301:q1:inv_holiday_christmas_present_03") | Fête: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Great Horned Owl](/fr/guides/pets/great-horned-owl/ "wh:item=8500:q1:ability_eyeoftheowl") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a>, 50 pa | Darnassus |
 | [Green Wing Macaw](/fr/guides/pets/green-wing-macaw/ "wh:item=8492:q1:spell_nature_forceofnature") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=657">Defias Pirate</a> | The Deadmines |
 | [Hawk Owl](/fr/guides/pets/hawk-owl/ "wh:item=8501:q1:ability_eyeoftheowl") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8665">Shylenai</a>, 50 pa | Darnassus |
@@ -126,13 +126,13 @@ La liste vient des fichiers du jeu et de la base d'objets de WoW Forever. Pour l
 | [Terky](/fr/guides/pets/terky/ "wh:item=22780:q1:inv_egg_03") | Quête: <a href="https://www.wowhead.com/forever/quest=8021">Redeem iCoke Prize Voucher</a> |  |
 | [Tiny Green Dragon](/fr/guides/pets/tiny-green-dragon/ "wh:item=19055:q1:inv_misc_orb_01") | Pas encore connue |  |
 | [Tiny Red Dragon](/fr/guides/pets/tiny-red-dragon/ "wh:item=19054:q1:inv_misc_orb_05") | Pas encore connue |  |
-| [Tiny Snowman](/fr/guides/pets/tiny-snowman/ "wh:item=21309:q1:inv_misc_bag_17") | Pas encore connue |  |
+| [Tiny Snowman](/fr/guides/pets/tiny-snowman/ "wh:item=21309:q1:inv_misc_bag_17") | Fête: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Tiny Walking Bomb](/fr/guides/pets/tiny-walking-bomb/ "wh:item=11825:q1:inv_misc_bomb_04") | Fabriquée: Engineering 205 |  |
 | [Tranquil Mechanical Yeti](/fr/guides/pets/tranquil-mechanical-yeti/ "wh:item=21277:q1:ability_hunter_pet_gorilla") | Fabriquée: Engineering 250 |  |
 | [Tree Frog](/fr/guides/pets/tree-frog/ "wh:item=11026:q1:inv_crate_02") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14860">Flik</a>, 1 po 5 pa 26 pc | Elwynn Forest et Mulgore |
 | [White Kitten](/fr/guides/pets/white-kitten/ "wh:item=8489:q1:inv_box_petcarrier_01") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=8666">Lil Timmy</a>, 60 pa | Stonetalon Mountains et Stormwind City |
-| [Winter Reindeer](/fr/guides/pets/winter-reindeer/ "wh:item=21308:q1:inv_misc_bell_01") | Butin: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11870">Archibald</a> | Undercity |
-| [Winter's Little Helper](/fr/guides/pets/winters-little-helper/ "wh:item=21305:q1:inv_holiday_christmas_present_01") | Pas encore connue |  |
+| [Winter Reindeer](/fr/guides/pets/winter-reindeer/ "wh:item=21308:q1:inv_misc_bell_01") | Fête: Feast of Winter Veil | Ironforge, Orgrimmar |
+| [Winter's Little Helper](/fr/guides/pets/winters-little-helper/ "wh:item=21305:q1:inv_holiday_christmas_present_01") | Fête: Feast of Winter Veil | Ironforge, Orgrimmar |
 | [Wood Frog](/fr/guides/pets/wood-frog/ "wh:item=11027:q1:inv_crate_02") | Marchand: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=14860">Flik</a>, 1 po 5 pa 26 pc | Elwynn Forest et Mulgore |
 | [Zergling](/fr/guides/pets/zergling/ "wh:item=281167:q3:inv_zerglingpet_c60") | Édition: Skyborne Epic Pack, Warcraft Forever Collection |  |
 

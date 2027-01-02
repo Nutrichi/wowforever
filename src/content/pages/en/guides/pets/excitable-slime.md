@@ -53,6 +53,5 @@ The game data marks the pet as account-wide: learned once, it would be there for
 - [Cockroach](/guides/pets/cockroach/)
 - [Plagued Cockroach](/guides/pets/plagued-cockroach/)
 - [Undercity Cockroach](/guides/pets/undercity-cockroach/)
-- [Winter Reindeer](/guides/pets/winter-reindeer/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

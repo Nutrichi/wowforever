@@ -54,6 +54,5 @@ De spelgegevens markeren de pet als geldig voor het hele account: een keer gelee
 - [Cockroach](/nl/guides/pets/cockroach/)
 - [Plagued Cockroach](/nl/guides/pets/plagued-cockroach/)
 - [Undercity Cockroach](/nl/guides/pets/undercity-cockroach/)
-- [Winter Reindeer](/nl/guides/pets/winter-reindeer/)
 
 Elke pet van WoW Forever, met waar hij vandaan komt, staat in de [petgids](/nl/guides/pets/).

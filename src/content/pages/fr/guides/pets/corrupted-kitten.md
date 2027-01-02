@@ -49,6 +49,6 @@ Les données du jeu indiquent que la mascotte vaut pour tout le compte : apprise
 - [Blossoming Ancient](/fr/guides/pets/blossoming-ancient/)
 - [Bronze Whelpling](/fr/guides/pets/bronze-whelpling/)
 - [Disgusting Oozeling](/fr/guides/pets/disgusting-oozeling/)
-- [Father Winter's Helper](/fr/guides/pets/father-winters-helper/)
+- [Festival Lantern](/fr/guides/pets/festival-lantern/)
 
 Chaque mascotte de WoW Forever, avec son origine, figure dans le [guide des mascottes](/fr/guides/pets/).

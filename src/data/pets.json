@@ -776,23 +776,26 @@
    "icon": "inv_holiday_christmas_present_03",
    "quality": 1,
    "new": false,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "event",
+   "zones": [
+    "Ironforge",
+    "Orgrimmar"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Holiday: Feast of Winter Veil",
+    "nl": "Feestdag: Feast of Winter Veil",
+    "fr": "Fête: Feast of Winter Veil",
+    "es": "Festividad: Feast of Winter Veil",
+    "it": "Festività: Feast of Winter Veil",
+    "de": "Feiertag: Feast of Winter Veil"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Ironforge, Orgrimmar",
+    "nl": "Ironforge, Orgrimmar",
+    "fr": "Ironforge, Orgrimmar",
+    "es": "Ironforge, Orgrimmar",
+    "it": "Ironforge, Orgrimmar",
+    "de": "Ironforge, Orgrimmar"
    }
   },
   {
@@ -853,23 +856,25 @@
    "icon": "inv_10_herb_seed_magiccolor1",
    "quality": 1,
    "new": true,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "quest",
+   "zones": [
+    "Blackmaw Hold"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Quest: Feeding Time!",
+    "nl": "Quest: Feeding Time!",
+    "fr": "Quête: Feeding Time!",
+    "es": "Misión: Feeding Time!",
+    "it": "Missione: Feeding Time!",
+    "de": "Quest: Feeding Time!"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Blackmaw Hold",
+    "nl": "Blackmaw Hold",
+    "fr": "Blackmaw Hold",
+    "es": "Blackmaw Hold",
+    "it": "Blackmaw Hold",
+    "de": "Blackmaw Hold"
    }
   },
   {
@@ -1315,23 +1320,25 @@
    "icon": "spell_shadow_summoninfernal",
    "quality": 3,
    "new": true,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "drop",
+   "zones": [
+    "Felwood"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Drop: Immolatus",
+    "nl": "Drop: Immolatus",
+    "fr": "Butin: Immolatus",
+    "es": "Botín: Immolatus",
+    "it": "Bottino: Immolatus",
+    "de": "Beute: Immolatus"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Felwood",
+    "nl": "Felwood",
+    "fr": "Felwood",
+    "es": "Felwood",
+    "it": "Felwood",
+    "de": "Felwood"
    }
   },
   {
@@ -1829,6 +1836,33 @@
    }
   },
   {
+   "slug": "shendorei-wisp",
+   "name": "Shen'dorei Wisp",
+   "icon": "spell_frost_wisp",
+   "quality": 1,
+   "new": true,
+   "kind": "quest",
+   "zones": [
+    "Zephras Isle"
+   ],
+   "source": {
+    "en": "Quest: The Dawn Waker secret",
+    "nl": "Quest: Het geheim van de Dawn Waker",
+    "fr": "Quête: Le secret de la Dawn Waker",
+    "es": "Misión: El secreto de la Dawn Waker",
+    "it": "Missione: Il segreto della Dawn Waker",
+    "de": "Quest: Das Geheimnis der Dawn Waker"
+   },
+   "where": {
+    "en": "Zephras Isle",
+    "nl": "Zephras Isle",
+    "fr": "Zephras Isle",
+    "es": "Zephras Isle",
+    "it": "Zephras Isle",
+    "de": "Zephras Isle"
+   }
+  },
+  {
    "slug": "siamese",
    "name": "Siamese",
    "icon": "inv_box_petcarrier_01",
@@ -1965,23 +1999,25 @@
    "icon": "inv_qiraj_skinsandworm",
    "quality": 2,
    "new": true,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "drop",
+   "zones": [
+    "Silithus"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Drop: Grubthor",
+    "nl": "Drop: Grubthor",
+    "fr": "Butin: Grubthor",
+    "es": "Botín: Grubthor",
+    "it": "Bottino: Grubthor",
+    "de": "Beute: Grubthor"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Silithus",
+    "nl": "Silithus",
+    "fr": "Silithus",
+    "es": "Silithus",
+    "it": "Silithus",
+    "de": "Silithus"
    }
   },
   {
@@ -2167,23 +2203,26 @@
    "icon": "inv_misc_bag_17",
    "quality": 1,
    "new": false,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "event",
+   "zones": [
+    "Ironforge",
+    "Orgrimmar"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Holiday: Feast of Winter Veil",
+    "nl": "Feestdag: Feast of Winter Veil",
+    "fr": "Fête: Feast of Winter Veil",
+    "es": "Festividad: Feast of Winter Veil",
+    "it": "Festività: Feast of Winter Veil",
+    "de": "Feiertag: Feast of Winter Veil"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Ironforge, Orgrimmar",
+    "nl": "Ironforge, Orgrimmar",
+    "fr": "Ironforge, Orgrimmar",
+    "es": "Ironforge, Orgrimmar",
+    "it": "Ironforge, Orgrimmar",
+    "de": "Ironforge, Orgrimmar"
    }
   },
   {
@@ -2375,23 +2414,25 @@
    "icon": "inv_egg_02",
    "quality": 1,
    "new": true,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "object",
+   "zones": [
+    "Mount Hyjal"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Found in the world: Wild Chicken Egg",
+    "nl": "In de wereld: Wild Chicken Egg",
+    "fr": "Dans le monde: Wild Chicken Egg",
+    "es": "En el mundo: Wild Chicken Egg",
+    "it": "Nel mondo: Wild Chicken Egg",
+    "de": "In der Welt: Wild Chicken Egg"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Mount Hyjal",
+    "nl": "Mount Hyjal",
+    "fr": "Mount Hyjal",
+    "es": "Mount Hyjal",
+    "it": "Mount Hyjal",
+    "de": "Mount Hyjal"
    }
   },
   {
@@ -2427,25 +2468,26 @@
    "icon": "inv_misc_bell_01",
    "quality": 1,
    "new": false,
-   "kind": "drop",
+   "kind": "event",
    "zones": [
-    "Undercity"
+    "Ironforge",
+    "Orgrimmar"
    ],
    "source": {
-    "en": "Drop: Archibald",
-    "nl": "Drop: Archibald",
-    "fr": "Butin: Archibald",
-    "es": "Botín: Archibald",
-    "it": "Bottino: Archibald",
-    "de": "Beute: Archibald"
+    "en": "Holiday: Feast of Winter Veil",
+    "nl": "Feestdag: Feast of Winter Veil",
+    "fr": "Fête: Feast of Winter Veil",
+    "es": "Festividad: Feast of Winter Veil",
+    "it": "Festività: Feast of Winter Veil",
+    "de": "Feiertag: Feast of Winter Veil"
    },
    "where": {
-    "en": "Undercity",
-    "nl": "Undercity",
-    "fr": "Undercity",
-    "es": "Undercity",
-    "it": "Undercity",
-    "de": "Undercity"
+    "en": "Ironforge, Orgrimmar",
+    "nl": "Ironforge, Orgrimmar",
+    "fr": "Ironforge, Orgrimmar",
+    "es": "Ironforge, Orgrimmar",
+    "it": "Ironforge, Orgrimmar",
+    "de": "Ironforge, Orgrimmar"
    }
   },
   {
@@ -2454,23 +2496,26 @@
    "icon": "inv_holiday_christmas_present_01",
    "quality": 1,
    "new": false,
-   "kind": "unknown",
-   "zones": [],
+   "kind": "event",
+   "zones": [
+    "Ironforge",
+    "Orgrimmar"
+   ],
    "source": {
-    "en": "Not known yet",
-    "nl": "Nog niet bekend",
-    "fr": "Pas encore connue",
-    "es": "Aún no se sabe",
-    "it": "Non ancora noto",
-    "de": "Noch nicht bekannt"
+    "en": "Holiday: Feast of Winter Veil",
+    "nl": "Feestdag: Feast of Winter Veil",
+    "fr": "Fête: Feast of Winter Veil",
+    "es": "Festividad: Feast of Winter Veil",
+    "it": "Festività: Feast of Winter Veil",
+    "de": "Feiertag: Feast of Winter Veil"
    },
    "where": {
-    "en": "",
-    "nl": "",
-    "fr": "",
-    "es": "",
-    "it": "",
-    "de": ""
+    "en": "Ironforge, Orgrimmar",
+    "nl": "Ironforge, Orgrimmar",
+    "fr": "Ironforge, Orgrimmar",
+    "es": "Ironforge, Orgrimmar",
+    "it": "Ironforge, Orgrimmar",
+    "de": "Ironforge, Orgrimmar"
    }
   },
   {

@@ -1,13 +1,13 @@
 ---
 title: "Winter Reindeer: how to get the pet in WoW Forever"
 metaTitle: "How to get Winter Reindeer in WoW Forever"
-description: "Winter Reindeer is a companion pet from Classic that returns in World of Warcraft: Forever. It drops from Archibald in Undercity."
+description: "Winter Reindeer is a companion pet from Classic that returns in World of Warcraft: Forever. It comes from the Gaily Wrapped Present at Winter Veil."
 short: "Winter Reindeer"
-updated: 2026-09-30
+updated: 2027-01-02
 lang: en
 faq:
   - q: "How do you get Winter Reindeer in WoW Forever?"
-    a: "It drops from Archibald in Undercity."
+    a: "It comes from the Gaily Wrapped Present under the tree in Ironforge and Orgrimmar during Winter Veil. The present needs level 20 and holds one of four pets. The first Winter Veil ended on 2 January 2027."
   - q: "Is Winter Reindeer new in WoW Forever?"
     a: "No. Winter Reindeer was already in Classic and returns in WoW Forever."
 sources:
@@ -17,7 +17,7 @@ sources:
 Winter Reindeer is a companion pet from Classic that returns in World of Warcraft: Forever. You learn it from <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21308"><img class="wf-wh__icon" src="/wh/inv_misc_bell_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Jingling Bell</a>.
 
 <div class="wf-items">
-<div class="wf-item"><img class="wf-item__icon" src="/wh/inv_misc_bell_01.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q1" href="https://www.wowhead.com/forever/item=21308">Jingling Bell</a><span class="wf-item__line wf-item__meta">Item Level 1</span><span class="wf-item__line">Binds when used</span><span class="wf-item__line">Right Click to summon and dismiss your reindeer.</span><span class="wf-item__line wf-item__meta">"Teaches you how to summon this companion."</span><span class="wf-item__line">Dropped by: Archibald</span></div></div>
+<div class="wf-item"><img class="wf-item__icon" src="/wh/inv_misc_bell_01.jpg" alt="" width="36" height="36" loading="lazy"><div class="wf-item__tip"><a class="wf-item__name wf-q1" href="https://www.wowhead.com/forever/item=21308">Jingling Bell</a><span class="wf-item__line wf-item__meta">Item Level 1</span><span class="wf-item__line">Binds when used</span><span class="wf-item__line">Right Click to summon and dismiss your reindeer.</span><span class="wf-item__line wf-item__meta">"Teaches you how to summon this companion."</span></div></div>
 </div>
 
 ## In short
@@ -25,14 +25,16 @@ Winter Reindeer is a companion pet from Classic that returns in World of Warcraf
 | | |
 |---|---|
 | Item | <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21308"><img class="wf-wh__icon" src="/wh/inv_misc_bell_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Jingling Bell</a> |
-| Source | Drop: <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11870">Archibald</a> |
-| Where | Undercity |
+| Source | Holiday: Feast of Winter Veil |
+| Where | Ironforge, Orgrimmar |
 | New in Forever | no, from Classic |
 | Account-wide | yes, in the game data |
 
 ## How to get it
 
-It drops from <a class="wf-wh wf-plain" href="https://www.wowhead.com/forever/npc=11870">Archibald</a> in Undercity.
+It comes from the <a class="wf-wh wf-q1" href="https://www.wowhead.com/forever/item=21310"><img class="wf-wh__icon" src="/wh/inv_holiday_christmas_present_01.jpg" alt="" width="18" height="18" loading="lazy" decoding="async">Gaily Wrapped Present</a> at Winter Veil. That is one of the presents under the tree in Ironforge and Orgrimmar. It needs level 20, opens from 25 December and holds one of four pets, each about one time in four.
+
+The first Winter Veil ended on 2 January 2027, so you have to wait for the next one. Everything about the event is in the [Winter Veil guide](/guides/winter-veil/).
 
 ## What changed since Classic
 
@@ -40,11 +42,10 @@ The item now teaches the pet: it becomes a spell and no longer takes a spot in y
 
 The game data marks the pet as account-wide: learned once, it would be there for every character. Blizzard has not confirmed that itself.
 
-## More pets in Undercity
+## More pets from the same source
 
-- [Cockroach](/guides/pets/cockroach/)
-- [Excitable Slime](/guides/pets/excitable-slime/)
-- [Plagued Cockroach](/guides/pets/plagued-cockroach/)
-- [Undercity Cockroach](/guides/pets/undercity-cockroach/)
+- [Father Winter's Helper](/guides/pets/father-winters-helper/)
+- [Tiny Snowman](/guides/pets/tiny-snowman/)
+- [Winter's Little Helper](/guides/pets/winters-little-helper/)
 
 Every pet of WoW Forever, with where it comes from, is in the [pet guide](/guides/pets/).

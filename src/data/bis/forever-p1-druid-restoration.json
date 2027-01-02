@@ -5,7 +5,7 @@
  "spec": "restoration",
  "role": "Healer",
  "notes": "Phase 1 raid gear at level 60, three options per slot, the best first.",
- "updated": "2026-12-29",
+ "updated": "2027-01-02",
  "enchants": [],
  "gems": [],
  "slots": [
@@ -276,8 +276,8 @@
      "source": "Reward from the quest Kirtonos the Herald"
     },
     {
-     "name": "Lei of the Lifegiver",
-     "source": "Thanthaldis Snowgleam or Jekyll Flandring (Alterac Valley)"
+     "name": "Ancient Cornerstone Grimoire",
+     "source": "Onyxia (Onyxia's Lair)"
     }
    ]
   },
